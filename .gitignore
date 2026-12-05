@@ -1,0 +1,7 @@
+gen.py
+shot_*
+prev_*
+*.jpg
+!assets/*.jpg
+assets/logo.txt
+clips/
