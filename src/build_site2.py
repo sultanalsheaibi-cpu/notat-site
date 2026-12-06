@@ -204,7 +204,6 @@ def about_p():
     return buildx('about.html', main)
 
 
-FOOT = FOOT.replace('</div></footer>', '<p style="margin:10px 0 0;font-size:13px;opacity:.75">بعض الصور التوضيحية في الموقع مولّدة بالذكاء الاصطناعي ومعلَّمة في مكانها، وصور الأفلام واللقاءات حقيقية من نوتات.</p></div></footer>')
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
          "ingredients.html":ing_p(),"bulletin.html":bull_p(),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p()}
