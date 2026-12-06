@@ -155,7 +155,7 @@ def ing_p():
 
 def bull_p():
     rows = ''.join(f'<tr><td><b>{b["no"]}</b></td><td>{b["topic"]}</td><td style="white-space:nowrap">{dt(b["date"])}</td><td><a class="btn" style="min-height:44px;padding:0 18px;font-size:15px" href="{b["pdf"]}" download>تحميل PDF</a></td></tr>' for b in bull)
-    main = head("bull","النشرة","«نوتات للأبحاث»: تقرير قطاعي أسبوعي يصدر كل أحد عن قطاعات العطور والتجميل والأزياء في السعودية والخليج. أحدث الأرقام من إفصاحات الشركات والبيانات وتقارير بيوت الاستثمار، بالعربي ومعه نسخة إنجليزية كاملة.") + f'''
+    main = head("bull","النشرة","«نوتات للأبحاث» تقرير قطاعي أسبوعي يصدر كل أحد، عن قطاعات العطور والتجميل والأزياء في منطقتنا. يجمع لك في ملف واحد أحدث الأرقام من إفصاحات الشركات والبيانات، وتقارير بيوت الاستثمار. الهدف إنه يصير المرجع الأسبوعي اللي يرسله الرئيس التنفيذي لفريقه. بالعربي، ومعه نسخة إنجليزية كاملة.") + f'''
 <section class="sec" style="padding-top:10px"><div class="wrap" style="overflow-x:auto"><table class="tbl"><thead><tr><th>العدد</th><th>الموضوع</th><th>التاريخ</th><th>الملف</th></tr></thead><tbody>{rows}</tbody></table>
 <p class="meta" style="margin-top:16px">النظرة التشغيلية للقطاع في النشرة ليست تصنيفًا استثماريًا.</p></div></section>'''
     return buildx('bulletin.html', main)
