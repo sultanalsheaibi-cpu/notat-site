@@ -26,6 +26,7 @@ refs = set()
 os.makedirs(f'{REPO}/en', exist_ok=True)
 for p in PAGES + ['lisan','lodore']:
     e = open(f'{SRC}/en/{p}.html', encoding='utf-8').read()
+    refs |= set(re.findall(r'(?:src|href)="\.\./(assets/[^"#?]+)"', e))
     open(f'{REPO}/en/{p}.html', 'w', encoding='utf-8').write(toggle(e, p, 'en'))
 lh = open(f'{SRC}/lodore.html', encoding='utf-8').read().replace('href="lisan.html"', 'href="../lisan/"')
 refs |= set(re.findall(r'(?:src|href)="(assets/[^"#?]+)"', lh))
