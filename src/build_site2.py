@@ -103,7 +103,7 @@ def comm_p():
         st = '<p class="badge">اللقاء القادم</p>' if c['status']=='upcoming' else ''
         axes = ('<p><b>محاور اللقاء:</b> '+'، '.join(c['axes'])+'</p>') if c['axes'] else ''
         guest = f'<div class="guest"><b>{c["guest"]}</b><span>{c["bio"]}</span></div>'
-        extra = f'<p class="meta">{c["book"]}</p>' if c.get('book') else ''
+        extra = (f'<p style="margin:18px 0 0"><a class="btn" href="{c["book_url"]}" target="_blank" rel="noopener">{c["book"]}</a></p>' if c.get('book_url') else f'<p class="meta">{c["book"]}</p>') if c.get('book') else ''
         out += f'''<article class="meet rv">{st}<p class="meta">اللقاء {c["no"]} · {c["time"]}{" · "+c["place"] if c["place"] else ""}</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">{c["topic"]}</h2>{guest}{axes}{extra}
 {gallery(c["photos"], "من لقاء مجتمع نوتات "+c["no"], sq=True)}<p style="margin-top:12px"><a class="ytl" href="{c["ig"]}" target="_blank" rel="noopener">المنشور على إنستغرام</a></p></article>'''
     main = head("comm","المجتمع","لقاءات تجمع المهتمين والمختصين في عالم العطور والعود، لتبادل المعرفة والتجارب.") + f'<section class="sec" style="padding-top:10px"><div class="wrap">{out}</div></section>'

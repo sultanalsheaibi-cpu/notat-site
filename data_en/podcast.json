@@ -4,28 +4,66 @@
   "date": "2026-12-04",
   "guest": "HRH Prince Mohammed Al Faisal Al Saud",
   "bio": "Founder of Batlah.",
-  "topic": "From Saudi Arabia to the world: what goes into building a Saudi fragrance house? A conversation about fragrance, Batlah’s identity, and the ambition to reach a global audience."
+  "topic": "From Saudi Arabia to the world: what goes into building a Saudi fragrance house? A conversation about fragrance, Batlah’s identity, and the ambition to reach a global audience.",
+  "no": 5,
+  "title": "Batlah, from Saudi Arabia to the world",
+  "hook": "From Saudi Arabia to the world: what goes into building a Saudi fragrance house?",
+  "role": "Founder of Batlah",
+  "summary": "Sultan Alsheaibi welcomes HRH Prince Mohammed Al Faisal Al Saud, founder of Batlah, for a conversation about fragrance, Batlah’s identity, and the ambition to reach a global audience.",
+  "axes": [
+   "Fragrance",
+   "Batlah’s identity",
+   "The ambition to reach a global audience"
+  ]
  },
  {
   "yt": "biJE-yjMoHg",
   "date": "2026-11-28",
   "guest": "Saeed Al-Salmi",
   "bio": "Of Al Nawar Lil Teeb.",
-  "topic": "A conversation about fragrance and perfume."
+  "topic": "A conversation about fragrance and perfume.",
+  "no": 4,
+  "title": "A conversation about fragrance",
+  "hook": "A conversation about fragrance with Saeed Al-Salmi.",
+  "role": "Al Nawar Lil Teeb",
+  "summary": "Sultan Alsheaibi welcomes Saeed Al-Salmi of Al Nawar Lil Teeb for a conversation about fragrance.",
+  "axes": [
+   "Teeb (traditional scents)",
+   "Fragrance"
+  ]
  },
  {
   "yt": "8aiYYodzF8A",
   "date": "2026-11-22",
   "guest": "Saeed Alqarni",
   "bio": "Perfumer.",
-  "topic": "How does an idea become a fragrance? A conversation about perfume composition, choosing ingredients, and the details that give a fragrance its character."
+  "topic": "How does an idea become a fragrance? A conversation about perfume composition, choosing ingredients, and the details that give a fragrance its character.",
+  "no": 3,
+  "title": "The secrets of perfume composition",
+  "hook": "How does an idea become a fragrance?",
+  "role": "Perfumer",
+  "summary": "Sultan Alsheaibi welcomes perfumer Saeed Alqarni for a conversation about perfume composition, choosing ingredients, and the details that give a fragrance its character.",
+  "axes": [
+   "Perfume composition",
+   "Choosing ingredients",
+   "The details that give a fragrance its character"
+  ]
  },
  {
   "yt": "uAYL2bgkWAg",
   "date": "2026-11-15",
   "guest": "Abdullah Bahabri",
   "bio": "Engineer and entrepreneur, founder of Nota Nota.",
-  "topic": "How does technology meet the world of fragrance? On the Nota Nota device, the perfume-blending experience, and developing scent identities and fragrance experiences for brands."
+  "topic": "How does technology meet the world of fragrance? On the Nota Nota device, the perfume-blending experience, and developing scent identities and fragrance experiences for brands.",
+  "no": 2,
+  "title": "Nota Nota: where technology meets fragrance",
+  "hook": "How does technology meet the world of fragrance?",
+  "role": "Engineer and entrepreneur, founder of Nota Nota",
+  "summary": "Sultan Alsheaibi welcomes engineer and entrepreneur Abdullah Bahabri, founder of Nota Nota, to discuss the Nota Nota device, the perfume-blending experience, and his work developing scent identities and fragrance experiences for brands.",
+  "axes": [
+   "The Nota Nota device and the perfume-blending experience",
+   "Developing scent identities and fragrance experiences for brands"
+  ]
  },
  {
   "yt": "Xe1Z1uWra1I",
@@ -33,6 +71,17 @@
   "label": "Episode one",
   "guest": "Sultan Alsheaibi",
   "bio": "Founder of Notat, and owner of a store dedicated to niche perfumes in Riyadh.",
-  "topic": "My journey in the world of fragrance: where the passion came from, how his taste was shaped, and a visit to Villa L’Odore Ramadan."
+  "topic": "My journey in the world of fragrance: where the passion came from, how his taste was shaped, and a visit to Villa L’Odore Ramadan.",
+  "no": 1,
+  "title": "My journey in the world of fragrance",
+  "hook": "How does a person fall so deeply in love with fragrance that they build an entire world around it?",
+  "role": "Host of Notat",
+  "summary": "In the first episode of Notat, Sultan Alsheaibi shares his journey in the world of fragrance from the very beginning. Midway through, we step inside Villa L’Odore Ramadan, the space where he launched his oud oil collection and exclusive fragrances for the first time.",
+  "axes": [
+   "Where the passion came from",
+   "How his taste was shaped",
+   "The road to a niche perfume store in Riyadh",
+   "Inside Villa L’Odore Ramadan"
+  ]
  }
 ]
