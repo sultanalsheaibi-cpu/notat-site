@@ -1,3 +1,4 @@
+import os
 import re
 import pathlib, json, re, html as H
 src = pathlib.Path('/home/claude/site2/build_site.py').read_text(encoding='utf-8').split("DESC={")[0]
@@ -160,6 +161,57 @@ def bull_p():
 <p class="meta" style="margin-top:16px">النظرة التشغيلية للقطاع في النشرة ليست تصنيفًا استثماريًا.</p></div></section>'''
     return buildx('bulletin.html', main)
 
+BCSS = """<style>
+.bk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.bk div{background:var(--w);border:1px solid var(--line,rgba(0,0,0,.12));border-radius:16px;padding:14px 16px}
+.bk span{display:block;font-size:15px;color:var(--m)}.bk b{display:block;font-size:24px;margin-top:6px;font-variant-numeric:tabular-nums}
+.bk i{font-style:normal;font-size:15px;font-weight:700}.bk .up{color:#3d6b3d}.bk .down{color:#9b3b2f}
+.outl{border:1.5px solid var(--o);border-radius:16px;padding:14px 18px;margin:18px 0}.outl small{display:block;color:var(--m);font-size:15px}.outl p{font-family:var(--font-display);font-size:30px;margin:4px 0 0;line-height:1.5}
+.bmeta{font-size:15px;color:var(--m);display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 8px}
+.feat-b{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px;align-items:start}
+.feat-b img.cv{width:100%;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.18);display:block}
+.pts{padding-inline-start:20px;margin:10px 0 0}.pts li{margin:6px 0}
+.arch{list-style:none;padding:0;margin:20px 0 0}.arch li{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:18px;align-items:start;padding:18px 0;border-top:1px solid var(--line,rgba(0,0,0,.12))}
+.arch img{width:74px;border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.14)}.arch h3{font-size:18px;font-weight:700;margin:4px 0;line-height:1.6}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}.bgrid img{width:100%;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.16);display:block}.bgrid h3{font-size:18px;font-weight:700;line-height:1.6;margin:12px 0 6px}
+.dband{background:var(--o);color:var(--w);border-radius:24px;padding:26px 24px}.dband .bk div{background:rgba(244,237,228,.08);border-color:rgba(244,237,228,.2)}.dband .bk span{color:rgba(244,237,228,.75)}
+.dband .bk .up{color:#a9d39a}.dband .bk .down{color:#f2a08e}
+.bfil{margin:18px 0 6px}.bfil select{min-height:48px;border-radius:999px;border:1.5px solid var(--o);background:var(--w);color:var(--o);padding:0 18px;font:inherit;font-size:16px;max-width:100%;margin-bottom:12px}.bfil .ntools{display:flex;flex-wrap:wrap;gap:8px}.bfil .ntools button{min-height:44px;border-radius:999px;border:1.5px solid var(--o);background:transparent;color:var(--o);padding:0 16px;font-weight:700;cursor:pointer}.bfil .ntools button.on{background:var(--o);color:var(--w)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tags span{font-size:15px;border-radius:999px;padding:2px 12px;background:var(--d)}
+@media(max-width:900px){.bk{grid-template-columns:repeat(2,minmax(0,1fr))}.feat-b{grid-template-columns:minmax(0,1fr)}.feat-b img.cv{max-width:220px}.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.arch li{grid-template-columns:64px minmax(0,1fr)}.arch li .btn{grid-column:2}.arch img{width:64px}.bgrid{grid-template-columns:minmax(0,1fr)}}
+</style>"""
+def _kpis(b): return '<div class="bk">'+''.join(f'<div><span>{l}</span><b>{v}</b>'+(f'<i class="{"up" if t=="up" or t.startswith("+") else "down" if t=="down" or t.startswith("−") else ""}">{t if t not in ("up","down") else ""}</i>' if t else '')+'</div>' for l,v,t in b['kpis'])+'</div>'
+def _meta(b): return f'<p class="bmeta"><span>العدد {b["no"]}</span><span>{dt(b["date"])}</span><span>{b["pages"]} صفحة</span><span>عربي، ومعه النسخة الإنجليزية من ص{b["en_page"]}</span></p>'
+def _dl(b,cls="btn"): return f'<a class="{cls}" href="{b["pdf"]}" download>تحميل PDF</a>'
+def bull_v(v):
+    B=bull; L=B[0]; rest=B[1:]
+    lead = head("bull","النشرة","«نوتات للأبحاث» تقرير قطاعي أسبوعي يصدر كل أحد، عن قطاعات العطور والتجميل والأزياء في منطقتنا. يجمع لك في ملف واحد أحدث الأرقام من إفصاحات الشركات والبيانات، وتقارير بيوت الاستثمار. الهدف إنه يصير المرجع الأسبوعي اللي يرسله الرئيس التنفيذي لفريقه. بالعربي، ومعه نسخة إنجليزية كاملة.")
+    TOPS=['العطور والعود','التجميل والعناية','الأزياء والمجوهرات','الإنفاق ونقاط البيع','الاقتصاد الكلي','نتائج الشركات','صفقات واستحواذات','بيوت الاستثمار والتوقعات']
+    cnt={t:sum(t in b['topics'] for b in B) for t in TOPS}
+    weeks=''.join(f'<option value="{b["date"]}">الأسبوع المنتهي {dt(b["date"])}، العدد {b["no"]}</option>' for b in B)
+    disc=f'''<div class="bfil"><label class="sr" for="bw">الأسبوع</label><select id="bw"><option value="">كل الأسابيع</option>{weeks}</select>
+<div class="ntools" role="group" aria-label="تصفية حسب الموضوع"><button class="on" data-t="" aria-pressed="true">الكل {len(B)}</button>{''.join(f'<button data-t="{t}" aria-pressed="false">{t} {cnt[t]}</button>' for t in TOPS)}</div></div>'''
+    js='''<script>(function(){var w=document.getElementById('bw'),bs=[].slice.call(document.querySelectorAll('.bfil [data-t]')),t='';function f(){var n=0;document.querySelectorAll('[data-issue]').forEach(function(e){var ok=(!w.value||e.dataset.date===w.value)&&(!t||e.dataset.topics.split('|').indexOf(t)>-1);e.hidden=!ok;if(ok)n++});var m=document.getElementById('bnone');if(m)m.hidden=n>0}w.addEventListener('change',f);bs.forEach(function(b){b.addEventListener('click',function(){t=b.dataset.t;bs.forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});f()})})})();</script>'''
+    none='<p id="bnone" hidden style="margin-top:18px">ما فيه أعداد تطابق هذا الاختيار.</p>'
+    at=lambda b: f' data-issue data-date="{b["date"]}" data-topics="{"|".join(b["topics"])}"'
+    tg=lambda b: '<div class="tags">'+''.join(f'<span>{x}</span>' for x in b['topics'])+'</div>'
+    if v=='A':
+        arch=''.join(f'<li{at(b)}><img src="{A}{b["cover"][7:]}" alt="غلاف العدد {b["no"]}" loading="lazy"><div>{_meta(b)}<h3>{b["topic"]}</h3><p style="margin:0;color:var(--m)">النظرة: {b["outlook"]}</p>{tg(b)}</div>{_dl(b,"btn ghost")}</li>' for b in B)
+        body=f"""<section class="sec" style="padding-top:10px"><div class="wrap"><span class="cap" style="background:var(--d)">أحدث عدد</span>
+<div class="feat-b" style="margin-top:20px"><a href="{L["pdf"]}" download><img class="cv" src="{A}{L["cover"][7:]}" alt="غلاف العدد {L["no"]}"></a><div>{_meta(L)}<h2 class="h2" style="font-family:inherit;font-weight:700;font-size:clamp(24px,3vw,34px);line-height:1.5">{L["topic"]}</h2>
+<div class="outl"><small>النظرة التشغيلية للقطاع (ليست تصنيفًا استثماريًا)</small><p>{L["outlook"]}</p></div>{_kpis(L)}<h3 style="font-weight:700;font-size:20px;margin:6px 0 0">أبرز النقاط</h3><ul class="pts">{''.join(f'<li>{x}</li>' for x in L["points"])}</ul>
+<p style="margin-top:22px">{_dl(L)}</p></div></div></div></section>
+<section class="sec" style="background:var(--d)"><div class="wrap"><h2 class="h2">كل الأعداد</h2>{disc}<ul class="arch">{arch}</ul>{none}</div></section>"""+js
+    elif v=='B':
+        cards=''.join(f'<article{at(b)}><a href="{b["pdf"]}" download><img src="{A}{b["cover"][7:]}" alt="غلاف العدد {b["no"]}" loading="lazy"></a>{"<span class=cap style=background:var(--p);margin-top:14px;display:inline-block>أحدث عدد</span>" if i==0 else ""}<div style="margin-top:12px">{_meta(b)}</div><h3>{b["topic"]}</h3><p style="margin:0 0 6px;color:var(--m)">النظرة: {b["outlook"]}</p>{tg(b)}<p style="margin-top:14px">{_dl(b,"btn" if i==0 else "btn ghost")}</p></article>' for i,b in enumerate(B))
+        body=f'<section class="sec" style="padding-top:10px"><div class="wrap"><h2 class="h2">مكتبة الأعداد</h2>{disc}<div class="bgrid">{cards}</div>{none}</div></section>'+js
+    else:
+        rows=''.join(f'<li{at(b)} style="grid-template-columns:minmax(0,1fr) auto"><div>{_meta(b)}<h3>{b["topic"]}</h3><p style="margin:0;color:var(--m)">النظرة: {b["outlook"]}</p>{tg(b)}</div>{_dl(b,"btn ghost")}</li>' for b in B)
+        body=f"""<section class="sec" style="padding-top:10px"><div class="wrap"><div class="dband"><p class="bmeta" style="color:rgba(244,237,228,.8)"><span>مؤشرات العدد {L["no"]}</span><span>{dt(L["date"])}</span></p><p style="font-family:var(--font-display);font-size:32px;margin:0;line-height:1.5">{L["outlook"]}</p>{_kpis(L)}{_dl(L,"btn light")}</div>
+<h2 class="h2" style="margin-top:44px">كل الأعداد</h2>{disc}<ul class="arch">{rows}</ul>{none}</div></section>"""+js
+    return buildx('bulletin.html', BCSS+lead+body)
+
 def body_html(b):
     out=''
     for blk in b:
@@ -260,7 +312,7 @@ details.mnav{position:relative}
 </style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
 
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
-         "ingredients.html":ing_p(),"bulletin.html":bull_p(),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p()}
+         "ingredients.html":ing_p(),"bulletin.html":bull_v(os.environ.get("BULL_V","A")),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p()}
 for m in moms: pages[m['slug']+'.html'] = mom_page(m)
 for n,h in pages.items():
     h = h.replace('href="c.html"','href="index.html"').replace('href="c-lisan.html"','href="lisan.html"').replace('href="c-about.html"','href="about.html"').replace('href="c-ingredients.html"','href="ingredients.html"')

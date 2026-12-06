@@ -3,18 +3,137 @@
   "no": "03",
   "date": "2026-12-06",
   "topic": "Black Friday lifts spending, non-oil growth slows, and Puig pays €1.2bn for niche fragrance",
-  "pdf": "assets/bulletin/notat-03.pdf"
+  "pdf": "assets/bulletin/notat-03.pdf",
+  "outlook": "Seasonal peak, margins under pressure",
+  "kpis": [
+   [
+    "POS (22–28 Nov)",
+    "SAR 15.65bn",
+    "+15.9%"
+   ],
+   [
+    "PMI (Nov)",
+    "52.3",
+    ""
+   ],
+   [
+    "Retail (Q3, YoY)",
+    "+3.9%",
+    "up"
+   ],
+   [
+    "Fragrance stocks up",
+    "14 of 15",
+    ""
+   ]
+  ],
+  "points": [
+   "POS spending SAR 15.65bn (+15.9%) in White Friday week.",
+   "PMI falls to 52.3, the lowest since April.",
+   "Puig buys 75% of the owner of Parfums de Marly and Initio for about €1.2bn."
+  ],
+  "new": "First-ever Notat Oud Price Index.",
+  "cover": "assets/bulletin/cover-03-en.jpg",
+  "pages": 16,
+  "en_page": 9,
+  "topics": [
+   "العطور والعود",
+   "التجميل والعناية",
+   "الأزياء والمجوهرات",
+   "الإنفاق ونقاط البيع",
+   "الاقتصاد الكلي",
+   "صفقات واستحواذات"
+  ]
  },
  {
   "no": "02",
   "date": "2026-11-29",
   "topic": "Consumers buy gold and postpone clothing before Black Friday, while the regional war shows up in global fragrance companies’ margins",
-  "pdf": "assets/bulletin/notat-02.pdf"
+  "pdf": "assets/bulletin/notat-02.pdf",
+  "outlook": "Selective demand, elevated cost",
+  "kpis": [
+   [
+    "POS (15–21 Nov)",
+    "SAR 13.5bn",
+    ""
+   ],
+   [
+    "Jewelry",
+    "+60.6%",
+    "up"
+   ],
+   [
+    "Apparel",
+    "−13.5%",
+    "down"
+   ],
+   [
+    "PMI (Oct)",
+    "54.0",
+    ""
+   ]
+  ],
+  "points": [
+   "Jewelry +60.6% and apparel −13.5% in POS spend, week of 15–21 Nov.",
+   "L’azurde back to profit: SAR 1.8m in Q3 vs a loss.",
+   "Coty: gross margin −120bp on war-related freight and material costs."
+  ],
+  "cover": "assets/bulletin/cover-02-en.jpg",
+  "pages": 16,
+  "en_page": 9,
+  "topics": [
+   "العطور والعود",
+   "الأزياء والمجوهرات",
+   "الإنفاق ونقاط البيع",
+   "الاقتصاد الكلي",
+   "نتائج الشركات"
+  ]
  },
  {
   "no": "01",
   "date": "2026-11-22",
   "topic": "Al Majed for Oud returns to profitable growth: Q3 net profit +50.5%, revenue +26.2%; apparel spending jumps 16% in the latest data",
-  "pdf": "assets/bulletin/notat-01.pdf"
+  "pdf": "assets/bulletin/notat-01.pdf",
+  "outlook": "Demand holds, margins under pressure",
+  "kpis": [
+   [
+    "Al Majed Q3 net profit",
+    "SAR 45.3m",
+    "+50.5%"
+   ],
+   [
+    "POS (8–14 Nov)",
+    "SAR 14.03bn",
+    ""
+   ],
+   [
+    "Apparel (8–14 Nov)",
+    "+16.3%",
+    "up"
+   ],
+   [
+    "CPI (Oct)",
+    "1.7%",
+    ""
+   ]
+  ],
+  "points": [
+   "Profitability improving: Al Majed’s profit (+50.5%) outpaced revenue (+26.2%).",
+   "Spending resilient: POS at SAR 14.03bn a week; apparel +16.3%.",
+   "Cost is the risk: wholesale prices +4.5% vs CPI 1.7%."
+  ],
+  "cover": "assets/bulletin/cover-01-en.jpg",
+  "pages": 26,
+  "en_page": 14,
+  "topics": [
+   "العطور والعود",
+   "التجميل والعناية",
+   "الأزياء والمجوهرات",
+   "الإنفاق ونقاط البيع",
+   "الاقتصاد الكلي",
+   "نتائج الشركات",
+   "صفقات واستحواذات",
+   "بيوت الاستثمار والتوقعات"
+  ]
  }
 ]
