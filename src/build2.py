@@ -4,7 +4,8 @@ exec('\n'.join(src_lines))  # BASE, logo(), _fix, TRACKS, VALUES, STATS
 BASE = BASE.replace('body::after{content:"";position:fixed;inset:0;','body{position:relative}\nbody::after{content:"";position:absolute;inset:0;') + '\nbody::before{content:"";position:absolute;inset:0;pointer-events:none;background:url(./assets/texture.png);background-size:600px;filter:invert(1);opacity:.14;mix-blend-mode:screen;z-index:21}\n'
 
 STATS = [("+53 ألف","صفحة من 182 مصدرًا"),("نحو 7 آلاف","ساعة صوت ومرئي"),("نحو 9 ملايين","كلمة (تقديرًا)")]
-OUT = pathlib.Path('/home/claude/site2')
+import os
+OUT = pathlib.Path(os.environ.get('NOTAT_OUT','/home/claude/site2'))
 A = 'assets/'
 NAVITEMS = [("عن نوتات","#about"),("مكونات نوتات","#ingredients"),("لسان معتسال","#lisan"),("المسارات","#tracks"),("تواصل","#contact")]
 def nav(dark=False):
@@ -49,7 +50,7 @@ LISAN_DICT = '''<div class="dict"><div class="pos">مدخل من المعجم ·
 <div class="w">لسان معتسال</div>
 <p class="lead" style="margin:6px 0 0">الدليل التوليدي لألفاظ اللهجة النجدية المحكية: مدوّنة لغوية ومعجم توليدي يحفظ الكلمة النجدية مثل ما نطقها أهلها، بشاهدها ومصدرها، ويعلّم الآلة كيف تفهمها.</p></div>'''
 def stats_html():
-    return '<div class="stats">'+''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in STATS)+'</div>'
+    return '<div class="stats">'+''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in STATS)+'</div><p style="font-size:15px;color:var(--m);margin-top:14px">المنجز حتى الآن: نحو 10,400 صفحة منسوخة. والأرقام المسبوقة بـ«نحو» تقديرية.</p>'
 
 # ---------------- Direction A: المتحف (archive / magazine) ----------------
 CSS_A = COMMON + '''

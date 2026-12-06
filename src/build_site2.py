@@ -1,3 +1,4 @@
+import re
 import pathlib, json, re, html as H
 src = pathlib.Path('/home/claude/site2/build_site.py').read_text(encoding='utf-8').split("DESC={")[0]
 exec(src)
@@ -9,7 +10,10 @@ for n in news:
 
 # real images on covers
 REAL = {"film":"rosemen/laqta_08.jpg","comm":"ig/DfosvLgCNBP_1.jpg","news":"ig/"+news[0]['id']+".jpg","mom":"ig/DgIdM7ZieES_0.jpg"}
-cnt = {"film":f"{len(films)} أفلام","pod":f"{len(pod)} حلقات","comm":f"{len([c for c in comm if c['status']=='done'])} لقاءات","news":f"{len(news)} خبر","ing":f"{len(ingv)} حلقات","bull":f"العدد {bull[0]['no']}","mom":f"{len(moms)} حلقات"}
+def arc(n,one,two,pl,sg):
+    return one if n==1 else two if n==2 else f"{n} {pl}" if n<=10 else f"{n} {sg}"
+cnt0 = {"film":f"{len(films)} أفلام","pod":f"{len(pod)} حلقات","comm":f"{len([c for c in comm if c['status']=='done'])} لقاءات","news":f"{len(news)} خبر","ing":f"{len(ingv)} حلقات","bull":f"العدد {bull[0]['no']}","mom":f"{len(moms)} حلقات"}
+cnt = {"film":arc(len(films),"فيلم","فيلمان","أفلام","فيلمًا"),"pod":arc(len(pod),"حلقة","حلقتان","حلقات","حلقة"),"comm":arc(len([c for c in comm if c['status']=='done']),"لقاء","لقاءان","لقاءات","لقاءً"),"news":arc(len(news),"خبر","خبران","أخبار","خبرًا"),"ing":arc(len(ingv),"حلقة","حلقتان","حلقات","حلقة"),"bull":f"العدد {bull[0]['no']}","mom":arc(len(moms),"حلقة","حلقتان","حلقات","حلقة")}
 INIT = [(k,n,s,p,bg,fg,REAL.get(k,img),cnt.get(k,c)) for k,n,s,p,bg,fg,img,c in INIT]
 IK = {k:(n,s,p,bg,fg,img,c) for k,n,s,p,bg,fg,img,c in INIT}
 
@@ -120,7 +124,7 @@ def news_p():
     strip=''.join(f'<a href="#d{d}"><b>{int(d[8:])}</b><small>{MONTHS[int(d[5:7])-1]}</small><i>{len(v)}</i></a>' for d,v in days.items())
     secs=''
     for k,(d,v) in enumerate(days.items()):
-        secs+=f'<section class="dsec" id="d{d}"{" data-old" if k>=7 else ""}><h2 class="day">{dt(d)} <small>{len(v)} أخبار</small></h2>{nlead(v[0])}<div class="nlist">{"".join(nrow(n) for n in v[1:])}</div></section>'
+        secs+=f'<section class="dsec" id="d{d}"{" data-old" if k>=7 else ""}><h2 class="day">{dt(d)} <small>{arc(len(v),"خبر واحد","خبران","أخبار","خبرًا")}</small></h2>{nlead(v[0])}<div class="nlist">{"".join(nrow(n) for n in v[1:])}</div></section>'
     js='''<script>(function(){var f='الكل',q='';var bs=document.querySelectorAll('.nf button'),inp=document.getElementById('nq'),more=document.getElementById('nmore');
 document.querySelectorAll('.dsec[data-old]').forEach(function(s){s.hidden=true});
 function apply(){var any=false;document.querySelectorAll('.nlead,.nrow').forEach(function(a){var ok=(f==='الكل'||a.dataset.cat===f)&&(!q||a.dataset.q.indexOf(q)>-1);a.hidden=!ok});
@@ -140,7 +144,7 @@ def ing_p():
     for v in ingv:
         link = YT(v['yt']) if v.get('yt') else v['ig']
         where = 'يوتيوب' if v.get('yt') else 'إنستغرام'
-        vids += f'''<article class="feat rv"><a class="thumb" href="{link}" target="_blank" rel="noopener"><img src="{A}{v["img"]}" alt="{v["name"]}" loading="lazy" style="aspect-ratio:{'16/9' if v.get('yt') else '4/5'}"><span class="play">شاهد على {where}</span></a><div><p class="meta">{v["label"]} · {dt(v["date"])}{" · "+v["place"] if v["place"] else ""}</p><h2>{v["name"]}</h2><p class="lat" style="font-family:C,serif;font-style:italic;font-weight:600;font-size:20px;direction:ltr;text-align:right;margin:0 0 8px">{v["lat"]}</p><p><b>{v["hook"]}</b></p><p>{v["note"]}</p><p class="meta">المرجع العلمي: {"، ".join(f'<a href="{u}">{t}</a>' for t,u in v["src"])}</p></div></article>'''
+        vids += f'''<article class="feat rv"><a class="thumb" href="{link}" target="_blank" rel="noopener"><img src="{A}{v["img"]}" alt="{v["name"]}" loading="lazy" style="aspect-ratio:{'16/9' if v.get('yt') else '4/5'}"><span class="play">شاهد على {where}</span></a><div><p class="meta">{v["label"]} · {dt(v["date"])}{" · "+v["place"] if v["place"] else ""}</p><h2>{v["name"]}</h2><p class="lat" style="font-family:C,serif;font-style:italic;font-weight:600;font-size:20px;direction:ltr;text-align:right;margin:0 0 8px">{v["lat"]}</p><p><b>{v["hook"]}</b></p><p>{v["note"]}</p>{f'<p class="meta">{v["gen"]}</p>' if v.get("gen") else ''}{f'<p><b>من المرجع العلمي:</b> {v["sci"]}</p>' if v.get("sci") else ''}<p class="meta">المرجع العلمي: {"، ".join(f'<a href="{u}">{t}</a>' for t,u in v["src"])}</p></div></article>'''
     arts = ''.join(f'''<article class="rv"><img src="{A}{img}" alt="{n}"><div><h3>{n}</h3><p class="lat">{lat}</p><dl><dt>الجزء المستخدم</dt><dd>{part}</dd><dt>الموطن</dt><dd>{org}</dd></dl><p style="margin:10px 0 0">{d}</p></div></article>''' for (n,lat,img,part,org,d) in ING)
     srcl = ''.join(f'<li><a href="{u}">{t}</a></li>' for t,u in SOURCES)
     main = head("ing","المكوّنات","مقاطع قصيرة، كل مقطع يحكي قصة مكوّن واحد من أرضه: أصله، وأهله، ومكانه في العطر.") + f'''
@@ -177,7 +181,7 @@ def mom_page(m):
 <div class="by"><span>نوتات</span><span>{dt(m["date"])}</span></div>
 <figure><img src="{A}{m["img"]}" alt=""><figcaption>{m["cap"]}</figcaption></figure>
 <div class="body">{body_html(m["body"])}</div>
-{f'<h2 style="font-weight:700;font-size:20px;margin:40px 0 0">المصادر</h2><ul class="src-list" style="columns:1">{src}</ul>' if src else ''}
+{f'<h2 style="font-weight:700;font-size:20px;margin:40px 0 0">المصادر</h2><ul class="src-list" style="columns:1">{src}</ul>' if src else '<p class="meta" style="margin-top:30px">لم تُذكر المصادر في منشور هذه الحلقة.</p>'}
 <p style="margin-top:24px"><a class="ytl" href="{m["ig"]}" target="_blank" rel="noopener">الحلقة على إنستغرام</a></p>
 <p class="meta" style="margin-top:24px">لحظات مفصلية: كل ثلاثاء لحظة غيّرت صناعة العطر والجمال والأزياء خلال المئة سنة الأخيرة.</p></div></div></article>'''
     return buildx('moments.html', main)
@@ -206,11 +210,30 @@ def about_p():
 
 
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
+FIX = """<style>
+button,input,select,textarea{font:inherit}
+.c,.dstrip small{font-size:15px!important}
+.s,.ncard .s{font-size:16px!important}
+.dstrip{top:76px}
+@media(max-width:1399px){.dstrip{top:var(--hh,64px)}}
+header nav a,footer a,.src a,.refs a,.sources a{min-height:44px;display:inline-flex;align-items:center}
+footer a{padding-inline:4px}
+.dict .pos,.refs,.src,.meta{color:#353524}
+summary:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.phead h1.w{margin:0;font-weight:inherit}
+@media(max-width:720px){.tbl thead{display:none}.tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}.tbl tr{border-bottom:1px solid var(--d);padding:14px 0}.tbl td{border:0;padding:4px 0}}
+details.mnav{position:relative}
+@media(max-width:1399px){details.mnav[open]>:not(summary){position:absolute;inset-inline-end:0;top:100%;z-index:6;background:var(--w);min-width:min(320px,92vw);box-shadow:0 12px 30px rgba(0,0,0,.18);padding:12px 18px}}
+</style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
+
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
          "ingredients.html":ing_p(),"bulletin.html":bull_p(),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p()}
 for m in moms: pages[m['slug']+'.html'] = mom_page(m)
 for n,h in pages.items():
     h = h.replace('href="c.html"','href="index.html"').replace('href="c-lisan.html"','href="lisan.html"').replace('href="c-about.html"','href="about.html"').replace('href="c-ingredients.html"','href="ingredients.html"')
-    h = h.replace('–',' إلى ').replace(' · ','، ')
+    if n!='news.html': h = h.replace(' · ','، ')
+    h = h.replace('</head>', FIX+'</head>', 1)
+    if '<section class="phead">' in h and '<h1' not in h: h = re.sub(r'<p class="w">(.*?)</p>', r'<h1 class="w">\1</h1>', h, count=1)
+    h = h.replace('مساحة جيم','مساحة\u00a0جيم').replace('مساحة Gym','مساحة\u00a0Gym')
     (OUT/n).write_text(h, encoding='utf-8')
 print('built', len(pages))

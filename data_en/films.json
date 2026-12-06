@@ -1,0 +1,59 @@
+[
+ {
+  "id": "rosemen",
+  "status": "upcoming",
+  "title": "The Rosemen",
+  "en": "رجال الورد",
+  "tag": "Before the sun rises over Taif",
+  "place": "Taif",
+  "premiere": "Premiere: Wednesday 16 December 2026 · 7:30 pm · Sard Cultural Centre",
+  "poster": "rosemen/poster.jpg",
+  "stills": [
+   "rosemen/laqta_08.jpg",
+   "rosemen/laqta_01.jpg",
+   "rosemen/laqta_06.jpg",
+   "rosemen/laqta_13.jpg",
+   "rosemen/laqta_16.jpg",
+   "rosemen/laqta_17.jpg",
+   "rosemen/laqta_05.jpg",
+   "rosemen/laqta_19.jpg",
+   "rosemen/laqta_10.jpg",
+   "rosemen/laqta_20.jpg"
+  ],
+  "about": [
+   "The film tells the story of the men whose lives are tied to the Taif rose, a flower that over generations has become one of the foremost symbols of cultural identity in Saudi Arabia. From the farms of Al Hada and Al Shafa, high in the Sarawat Mountains, where the roses bloom for one short season each spring, to the traditional distilleries fragrant with rose oil and rose water, the film traces a bond between people and land that Taif’s families have kept alive and handed down, generation after generation.",
+   "The film follows the farmers from first light, when the roses are picked before the sun’s heat sets in. Moving between fields, distilleries and markets, it records the picking and the distilling in copper stills, and draws out the craft and trade secrets that sons inherit from their fathers. It also explores the Taif rose’s role in social custom, in hospitality, gatherings and celebrations, and its spiritual place in the perfuming of the Two Holy Mosques: part of the way of life in Taif, and a symbol of generosity, fragrance and authenticity.",
+   "Through documentary imagery and interviews with farmers, distillery owners, researchers and members of the local community, the film offers a sensory, human journey. It reveals how one short season shapes the memory of a whole year, and how the Rosemen of Taif carry stories of patience, belonging and sustainability. The Taif rose endures as a witness to the continuity of Saudi heritage and its power to inspire and to renew itself."
+  ]
+ },
+ {
+  "id": "oman",
+  "status": "out",
+  "yt": "KX9TVq-6mFY",
+  "title": "Bakhoor and Rose Culture in Oman",
+  "en": "ثقافة البخور والورد في عُمان",
+  "tag": "",
+  "place": "Sultanate of Oman",
+  "premiere": "Premiere: 27 October 2026 · Cinema House, Riyadh · Produced and presented by Sultan Alsheaibi",
+  "poster": "yt/KX9TVq-6mFY.jpg",
+  "stills": [
+   "ig/De4Kn1PDe-5.jpg",
+   "ig/De6WgAxiPhT.jpg",
+   "ig/DfEj8b9iEly_0.jpg",
+   "ig/DfEj8b9iEly_1.jpg",
+   "ig/DfEj8b9iEly_2.jpg",
+   "ig/DfEj8b9iEly_3.jpg",
+   "ig/DfEj8b9iEly_4.jpg",
+   "ig/DfEj8b9iEly_5.jpg",
+   "ig/DfEj8b9iEly_6.jpg",
+   "ig/DfEj8b9iEly_7.jpg",
+   "ig/DfEj8b9iEly_8.jpg",
+   "ig/DfEj8b9iEly_9.jpg"
+  ],
+  "about": [
+   "The film traces the deep bond between Omani society and the world of fragrance, bakhoor and rose, two elements rooted in cultural identity and daily life. From the Omani frankincense for which Dhofar became famous along the historic Frankincense Route, to the rose water drawn from the roses of Al Jabal Al Akhdar, it tells the story of a civilisation that has kept its traditions and passed them down through the generations.",
+   "The film goes inside homes, markets and traditional workshops, recording the stages of perfume making and showing the craft skills and inherited expertise that are still alive today. It also sheds light on the place of these products in social occasions, hospitality and daily rituals, as part of the Omani way of life and a symbol of generosity and authenticity.",
+   "Through documentary imagery and interviews with craftspeople, researchers and members of the local community, the film offers a sensory and cultural journey that reveals how scents become memory, and how bakhoor and rose in Oman carry stories of history, identity and sustainability, standing as witnesses to the continuity of Omani heritage and its power to inspire and renew."
+  ]
+ }
+]

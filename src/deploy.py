@@ -2,10 +2,37 @@
 import re, glob, os, shutil, sys
 SRC = '/home/claude/site2'; REPO = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/notat-site'
 PAGES = ['index','films','podcast','community','news','ingredients','bulletin','moments','about'] + sorted(os.path.basename(p)[:-5] for p in glob.glob(SRC + '/moment-*.html') if 'template' not in p)
+import subprocess
+subprocess.run(['python3', SRC + '/build_en.py'], check=True)
+TCSS = '<style>.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-inline-start:14px;border:1.5px solid currentColor;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;color:inherit;white-space:nowrap}.lang:hover{background:var(--o);color:#fff;border-color:var(--o)}</style>'
+DETECT = "<script>(function(){try{var c=localStorage.getItem('notat-lang');if(c==='ar')return;var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();if(c==='en'||!/(^|,)ar/.test(l)){location.replace('/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')+location.search+location.hash)}}catch(e){}})();</script>"
+def toggle(h, page, lang):
+    ar_url = 'https://notat.sa/' + ('lisan/' if page == 'lisan' else ('' if page == 'index' else page + '.html'))
+    en_url = 'https://notat.sa/en/' + ('' if page == 'index' else page + '.html')
+    alt = f'<link rel="alternate" hreflang="ar" href="{ar_url}"><link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">'
+    if lang == 'ar':
+        btn = f'<a class="lang" href="{"../" if page == "lisan" else ""}en/{page}.html" hreflang="en" lang="en" onclick="try{{localStorage.setItem(\'notat-lang\',\'en\')}}catch(e){{}}">English</a>'
+        head = alt + TCSS + (DETECT if page != 'lisan' else DETECT.replace("'/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')", "'/en/lisan.html'"))
+    else:
+        tgt = '../lisan/' if page == 'lisan' else '../' + ('' if page == 'index' else page + '.html')
+        btn = f'<a class="lang" href="{tgt}" hreflang="ar" lang="ar" dir="rtl" onclick="try{{localStorage.setItem(\'notat-lang\',\'ar\')}}catch(e){{}}">عربي</a>'
+        head = alt + TCSS
+    h = h.replace('</head>', head + '</head>', 1)
+    i = h.find('</svg></a>', h.find('<header'))
+    if i < 0: i = h.find('</a>', h.find('<header')); j = i + 4
+    else: j = i + 10
+    return h[:j] + btn + h[j:]
 refs = set()
+os.makedirs(f'{REPO}/en', exist_ok=True)
+for p in PAGES + ['lisan']:
+    e = open(f'{SRC}/en/{p}.html', encoding='utf-8').read()
+    open(f'{REPO}/en/{p}.html', 'w', encoding='utf-8').write(toggle(e, p, 'en'))
+lz = f'{REPO}/lisan/index.html'; lh = open(lz, encoding='utf-8').read()
+if 'class="lang"' not in lh: open(lz, 'w', encoding='utf-8').write(toggle(lh, 'lisan', 'ar'))
 for p in PAGES:
     h = open(f'{SRC}/{p}.html', encoding='utf-8').read()
     h = h.replace('href="lisan.html"', 'href="lisan/"')
+    h = toggle(h, p, 'ar')
     refs |= set(re.findall(r'(?:src|href)="(assets/[^"#?]+)"', h)) | set(re.findall(r"url\(\./(assets/[^)]+)\)", h))
     open(f'{REPO}/{p}.html', 'w', encoding='utf-8').write(h)
 n = 0
@@ -14,8 +41,10 @@ for r in refs:
     if os.path.exists(s) and (not os.path.exists(d) or os.path.getsize(s) != os.path.getsize(d)):
         os.makedirs(os.path.dirname(d), exist_ok=True); shutil.copy2(s, d); n += 1
 os.makedirs(f'{REPO}/src', exist_ok=True); os.makedirs(f'{REPO}/data', exist_ok=True)
-for f in ['build2.py','build_c.py','build_site.py','build_site2.py','sync.py','shot_c.py','deploy.py']: shutil.copy2(f'{SRC}/{f}', f'{REPO}/src/{f}')
+for f in ['build2.py','build_c.py','build_site.py','build_site2.py','build_en.py','en_dict.json','sync.py','shot_c.py','deploy.py']: shutil.copy2(f'{SRC}/{f}', f'{REPO}/src/{f}')
 shutil.copy2('/home/claude/redesign/build.py', f'{REPO}/src/redesign_build.py')
 for f in glob.glob(SRC + '/data/*.json'): shutil.copy2(f, f'{REPO}/data/')
+os.makedirs(f'{REPO}/data_en', exist_ok=True)
+for f in glob.glob(SRC + '/data_en/*.json'): shutil.copy2(f, f'{REPO}/data_en/')
 missing = [r for r in refs if not os.path.exists(f'{SRC}/{r}')]
 print('pages', len(PAGES), 'assets copied', n, 'missing', missing)

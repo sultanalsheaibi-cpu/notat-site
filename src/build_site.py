@@ -11,7 +11,8 @@ FOOT = f'''<footer id="contact"><div class="wrap">
 <p style="margin:18px 0 0;font-size:15px;opacity:.9">نوتات برعاية <a href="https://lodore.com">لودوريه</a> <span aria-hidden="true">·</span> <span class="en">Powered by</span> <a class="en" href="https://lodore.com">L’Odore</a> <span aria-hidden="true">·</span> <a href="https://notat.sa/lodore/">عن لودوريه</a></p>
 </div></footer>'''
 
-D = lambda n: json.load(open(f'/home/claude/site2/data/{n}.json', encoding='utf-8'))
+import os
+D = lambda n: json.load(open(os.environ.get('NOTAT_DATA','/home/claude/site2/data')+f'/{n}.json', encoding='utf-8'))
 films, pod, ingv, comm, news, bull, moms = D('films'), D('podcast'), D('ingredients'), D('community'), D('news'), D('bulletin'), D('moments')
 MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
 def dt(s): y,m,d = s.split('-'); return f'{int(d)} {MONTHS[int(m)-1]} {y}'
@@ -112,7 +113,7 @@ def films_p():
 
 def pod_p():
     items = ''.join(f'''<article class="feat rv">{thumb(e["yt"], e["guest"])}<div><p class="meta">{e.get("label","حلقة")} · {dt(e["date"])}</p><h3>{e["topic"].split("؟")[0]+"؟" if "؟" in e["topic"] else e["guest"]}</h3><div class="guest"><b>{e["guest"]}</b><span>{e["bio"]}</span></div><p>{e["topic"]}</p><a class="ytl" href="{YT(e["yt"])}" target="_blank" rel="noopener">شاهد الحلقة على يوتيوب</a></div></article>''' for e in pod)
-    main = head("pod","البودكاست","حوارات مع صنّاع العطر وأهله عن الصنعة والذاكرة، يقدّمها سلطان الشعيبي.") + f'<section class="sec" style="padding-top:10px"><div class="wrap">{items}<p class="meta" style="margin-top:20px">نبذ الضيوف ومواضيع الحلقات منقولة من وصف كل حلقة في قناة نوتات على يوتيوب.</p><p style="margin-top:30px;text-align:center"><a class="btn ghost" href="{CH}" target="_blank" rel="noopener">قناة نوتات على يوتيوب</a></p></div></section>'
+    main = head("pod","البودكاست","حوارات مع صنّاع العطر وأهله عن الصنعة والذاكرة، يقدّمها سلطان الشعيبي.") + f'<section class="sec" style="padding-top:10px"><div class="wrap">{items}<p class="meta" style="margin-top:20px">نبذ الضيوف ومواضيع الحلقات مأخوذة بتصرّف من وصف كل حلقة في قناة نوتات على يوتيوب.</p><p style="margin-top:30px;text-align:center"><a class="btn ghost" href="{CH}" target="_blank" rel="noopener">قناة نوتات على يوتيوب</a></p></div></section>'
     return buildx('podcast.html', main)
 
 def ing_p():

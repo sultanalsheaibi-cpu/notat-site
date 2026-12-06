@@ -1,0 +1,73 @@
+[
+ {
+  "ig": "https://www.instagram.com/p/Dgf_nuKBJcN/",
+  "img": "ig/Dgf_nuKBJcN.jpg",
+  "date": "2026-12-03",
+  "label": "Episode four",
+  "name": "Bitter orange (neroli)",
+  "lat": "Citrus × aurantium",
+  "place": "Nabeul, Tunisia",
+  "hook": "What does joy smell like?",
+  "note": "Every March in Nabeul, Tunisia, families spread nets under the bitter orange trees, hand-pick the white blossoms one by one, and distill them at home in a copper pot under a clay jar. Orange blossom water is sprinkled on guests, dropped into coffee, and no bride leaves her family home without bottles of it. The same flower gives neroli: a ton of blossoms yields about one kilo of oil.",
+  "src": [
+   [
+    "JIRCAS: Citrus aurantium",
+    "https://www.jircas.go.jp/en/database/thaivege/029"
+   ]
+  ]
+ },
+ {
+  "yt": "Ucz-3ZR1fa0",
+  "img": "yt/Ucz-3ZR1fa0.jpg",
+  "date": "2026-11-23",
+  "label": "Episode three",
+  "name": "Tonka beans",
+  "lat": "Dipteryx odorata",
+  "place": "Caura basin, southern Venezuela",
+  "hook": "What’s the story behind “the seed no one picks”?",
+  "note": "That warm smell of hay drying in the sun? It comes from a small wrinkled seed from the Caura basin forests of southern Venezuela: the tonka bean, known locally as “sarrapia”. No one picks it. The fruit falls on its own, and collectors gather it from the forest floor one by one, then crack it open between two stones. After soaking and drying, a white glittering frost appears on the seed: coumarin, the tree’s own defense, and one of perfumery’s most important materials.",
+  "src": [
+   [
+    "Wikipedia: Dipteryx odorata",
+    "https://en.wikipedia.org/wiki/Dipteryx_odorata"
+   ]
+  ],
+  "gen": "Generated dramatized scenes inspired by the lives of sarrapia collectors in the Caura basin.",
+  "sci": "Scientific name Dipteryx odorata, of the pea family; coumarin is named after it."
+ },
+ {
+  "ig": "https://www.instagram.com/p/Df-PBW_AjM9/",
+  "img": "ig/Df-PBW_AjM9.jpg",
+  "date": "2026-11-20",
+  "label": "Episode two",
+  "name": "Vanilla",
+  "lat": "Vanilla planifolia",
+  "place": "Madagascar",
+  "hook": "A flower that opens for a single day…",
+  "note": "And unless a human hand pollinates it, it wilts and falls. From Madagascar, the story of vanilla: from flower to pod, from patience to scent. The flower gives you the pod… patience gives you the scent.",
+  "src": [
+   [
+    "Britannica: Vanilla",
+    "https://www.britannica.com/plant/vanilla"
+   ]
+  ]
+ },
+ {
+  "yt": "3UZmayUULsQ",
+  "img": "yt/3UZmayUULsQ.jpg",
+  "date": "2026-11-19",
+  "label": "Episode one",
+  "name": "Patchouli",
+  "lat": "Pogostemon cablin",
+  "place": "",
+  "hook": "The leaf that exposed the counterfeit shawl",
+  "note": "A small green leaf that once exposed fake Kashmir shawls, and today might be in your perfume.",
+  "src": [
+   [
+    "PMC: Pogostemon cablin",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6272783/"
+   ]
+  ],
+  "sci": "A herb of the mint family; its oil is distilled from the leaves after drying in the shade."
+ }
+]

@@ -21,7 +21,7 @@ COVERS = [("ing","ورد","pat_rose.jpg","مكوّن 01"),("ing","لبان","pat
           ("lisan","السوالف","najd_door.jpg","كلمة"),("film","الهدا","distill.jpg","قريبًا"),("pod","المبخرة","mabkhara.jpg","قريبًا")]
 
 # botanical facts, each from a cited scientific / reference source (see c-ingredients sources list)
-ING = [("ورد طائفي","Rosa × damascena","pat_rose.jpg","البتلات","الطائف","زهرة وردية شبه مزدوجة، بتلاتها متموّجة، ومنها ماء الورد ودهنه."),
+ING = [("ورد طائفي","Rosa × damascena","pat_rose.jpg","البتلات","يُزرع في الطائف","زهرة وردية شبه مزدوجة، بتلاتها متموّجة، ومنها ماء الورد ودهنه."),
        ("عود","Aquilaria spp.","pat_oud.jpg","خشب القلب المتشبّع بالراتنج","جنوب شرق آسيا","الخشب السليم فاتح وبلا رائحة، ولمّا تُصاب الشجرة يغمق ويثقل بالراتنج."),
        ("لبان","Boswellia sacra","pat_luban.jpg","الراتنج الصمغي","جنوب الجزيرة العربية","يسيل من جرح اللحاء حليبيًا ثم يتصلّب دموعًا صفراء فاتحة."),
        ("صندل","Santalum album","ing_sandal.jpg","خشب القلب","الهند وإندونيسيا","خشب القلب أصفر مائل للبني وقوي الرائحة، والخشب الخارجي أبيض بلا رائحة."),
@@ -159,7 +159,7 @@ def lisan():
 <h2 style="font-weight:700;font-size:20px;margin:34px 0 0">الشواهد</h2><ul class="sh">{sh}</ul>
 <p style="font-size:15px;color:var(--m);margin-top:22px">النصوص منقولة حرفيًا كما طُبعت في مصادرها.</p></div>
 <img class="rv" src="{A}najd_door.jpg" alt="باب نجدي خشبي في جدار طين" style="border-radius:28px;aspect-ratio:4/5;object-fit:cover;width:100%"></div></section>
-<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">المسار</span><h2 class="h2" style="margin-top:14px">من المصدر إلى الأداة</h2>{stats_html()}<p style="font-size:15px;color:var(--m);margin-top:20px">الأرقام المسبوقة بـ«نحو» تقديرية.</p>
+<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">المسار</span><h2 class="h2" style="margin-top:14px">من المصدر إلى الأداة</h2>{stats_html()}
 <div class="soon" style="margin-top:40px;background:var(--w)"><p class="r" style="font-size:34px;margin:0">كن أول من يجرّب لسان معتسال</p>{soon_form("ml")}</div></div></section>'''
     return build('c-lisan.html', main)
 
