@@ -211,6 +211,22 @@ def about_p():
 
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
 FIX = """<style>
+.fz{margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
+.fz a{text-decoration:none;color:inherit}
+.fsoc{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}
+.fA .fsoc a{display:grid;place-items:center;width:48px;height:48px;border-radius:999px;border:1.5px solid rgba(244,237,228,.45);transition:background .2s,color .2s,border-color .2s}
+.fA .fsoc a:hover,.fA .fsoc a:focus-visible{background:var(--w);color:var(--k,#353524);border-color:var(--w)}
+.fmail{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(244,237,228,.45);font-weight:700}
+.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
+.fmeta{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:15px;opacity:.85}
+.fmeta a{text-decoration:underline;text-underline-offset:4px}
+.fB .fsoc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fB .fsoc a{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border-radius:16px;background:rgba(244,237,228,.08);font-weight:700}
+.fB .fsoc a:hover{background:rgba(244,237,228,.16)}
+@media(max-width:600px){.fB .fsoc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fC .fsoc{gap:4px}.fC .fsoc a{display:grid;place-items:center;width:48px;height:48px;opacity:.85}.fC .fsoc a:hover{opacity:1}
+.fC .spon{margin-top:26px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 22px;border-radius:18px;background:rgba(244,237,228,.07)}
+.fC .spon b{font-family:var(--font-latin);font-style:italic;font-size:22px;font-weight:600}
 button,input,select,textarea{font:inherit}
 .c,.dstrip small{font-size:15px!important}
 .s,.ncard .s{font-size:16px!important}
