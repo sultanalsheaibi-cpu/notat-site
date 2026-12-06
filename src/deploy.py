@@ -7,14 +7,14 @@ subprocess.run(['python3', SRC + '/build_en.py'], check=True)
 TCSS = '<style>.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-inline-start:14px;border:1.5px solid currentColor;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;color:inherit;white-space:nowrap}.lang:hover{background:var(--o);color:#fff;border-color:var(--o)}</style>'
 DETECT = "<script>(function(){try{var c=localStorage.getItem('notat-lang');if(c==='ar')return;var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();if(c==='en'||!/(^|,)ar/.test(l)){location.replace('/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')+location.search+location.hash)}}catch(e){}})();</script>"
 def toggle(h, page, lang):
-    ar_url = 'https://notat.sa/' + ('lisan/' if page == 'lisan' else ('' if page == 'index' else page + '.html'))
+    ar_url = 'https://notat.sa/' + (page + '/' if page in ('lisan','lodore') else ('' if page == 'index' else page + '.html'))
     en_url = 'https://notat.sa/en/' + ('' if page == 'index' else page + '.html')
     alt = f'<link rel="alternate" hreflang="ar" href="{ar_url}"><link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">'
     if lang == 'ar':
-        btn = f'<a class="lang" href="{"../" if page == "lisan" else ""}en/{page}.html" hreflang="en" lang="en" onclick="try{{localStorage.setItem(\'notat-lang\',\'en\')}}catch(e){{}}">English</a>'
-        head = alt + TCSS + (DETECT if page != 'lisan' else DETECT.replace("'/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')", "'/en/lisan.html'"))
+        btn = f'<a class="lang" href="{"../" if page in ("lisan","lodore") else ""}en/{page}.html" hreflang="en" lang="en" onclick="try{{localStorage.setItem(\'notat-lang\',\'en\')}}catch(e){{}}">English</a>'
+        head = alt + TCSS + (DETECT if page not in ('lisan','lodore') else DETECT.replace("'/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')", f"'/en/{page}.html'"))
     else:
-        tgt = '../lisan/' if page == 'lisan' else '../' + ('' if page == 'index' else page + '.html')
+        tgt = f'../{page}/' if page in ('lisan','lodore') else '../' + ('' if page == 'index' else page + '.html')
         btn = f'<a class="lang" href="{tgt}" hreflang="ar" lang="ar" dir="rtl" onclick="try{{localStorage.setItem(\'notat-lang\',\'ar\')}}catch(e){{}}">عربي</a>'
         head = alt + TCSS
     h = h.replace('</head>', head + '</head>', 1)
@@ -24,9 +24,14 @@ def toggle(h, page, lang):
     return h[:j] + btn + h[j:]
 refs = set()
 os.makedirs(f'{REPO}/en', exist_ok=True)
-for p in PAGES + ['lisan']:
+for p in PAGES + ['lisan','lodore']:
     e = open(f'{SRC}/en/{p}.html', encoding='utf-8').read()
     open(f'{REPO}/en/{p}.html', 'w', encoding='utf-8').write(toggle(e, p, 'en'))
+lh = open(f'{SRC}/lodore.html', encoding='utf-8').read().replace('href="lisan.html"', 'href="../lisan/"')
+refs |= set(re.findall(r'(?:src|href)="(assets/[^"#?]+)"', lh))
+lh = re.sub(r'(src|href)="(?!https?:|mailto:|tel:|#|/|\.\./)([^"]+)"', r'\1="../\2"', lh)
+lh = lh.replace('url(./assets/', 'url(../assets/'); refs |= set(re.findall(r'url\(\.\./(assets/[^)]+)\)', lh))
+os.makedirs(f'{REPO}/lodore', exist_ok=True); open(f'{REPO}/lodore/index.html', 'w', encoding='utf-8').write(toggle(lh, 'lodore', 'ar'))
 lz = f'{REPO}/lisan/index.html'; lh = open(lz, encoding='utf-8').read()
 if 'class="lang"' not in lh: open(lz, 'w', encoding='utf-8').write(toggle(lh, 'lisan', 'ar'))
 for p in PAGES:

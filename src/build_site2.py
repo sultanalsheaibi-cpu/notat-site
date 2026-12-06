@@ -209,6 +209,21 @@ def about_p():
     return buildx('about.html', main)
 
 
+STORES=[("مانسارد","حي الربيع، الرياض","mansard","https://maps.app.goo.gl/7qxT75mFhvBbEBot7"),("غرناطة مول","الرياض","granada","https://maps.app.goo.gl/dAk36Z5KMkYPkkYW8"),("كابسول","حي الملقا، الرياض","capsule","https://maps.app.goo.gl/Dos9r1xWYrk5jC3q8"),("بارك أفنيو","الرياض","park-avenue","https://maps.app.goo.gl/YNz9JbReRoRZE7pQ6"),("لاسترادا","الرياض","la-strada","https://maps.app.goo.gl/ywm9nxDgvC8QvyX88")]
+def lodore_p():
+    st=''.join(f'<article class="store rv"><img src="{A}lodore/stores/{img}.jpg" alt="متجر لودوريه {n}" loading="lazy"><h3>لودوريه {n}</h3><p>{a}</p><a class="btn ghost" href="{u}" target="_blank" rel="noopener">الموقع على الخريطة</a></article>' for n,a,img,u in STORES)
+    main=f"""<style>.stores{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}}.store img{{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;display:block}}.store h3{{font-weight:700;font-size:22px;margin:16px 0 4px}}.store p{{margin:0 0 12px;color:var(--m)}}@media(max-width:900px){{.stores{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:560px){{.stores{{grid-template-columns:minmax(0,1fr)}}}}.lodlogos{{display:flex;flex-direction:column;align-items:center;gap:26px;padding:20px 0 10px}}.lodlogos img{{height:auto}}</style>
+<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">راعي نوتات</span><p class="w">نوتات برعاية لودوريه</p><p class="lead">تحمل نوتات حكاية العطر من أرضه إلى أهله، ولودوريه تدعم هذي الرحلة.</p></div></section>
+<section class="sec" style="padding-top:10px"><div class="wrap split"><div class="rv"><h2 class="h2">وجهة لعطور النيش</h2>
+<p class="lead">لودوريه وجهة سعودية لعطور النيش، ما تصنع العطور، بل تختارها: عطور خاصة تُنتج بكميات محدودة ولا تُباع إلا في أماكن منتقاة، تنتقيها لودوريه بعناية لتناسب الذائقة الشرقية.</p>
+<p class="lead">وفي متاجرها يلتقي الزائر بخبراء العطر، يتعرّف على المكوّنات وحكاية كل عطر، ويختار عطره باستشارة شخصية، وتوصل الطلبات بخدمة توصيل سريعة.</p>
+<p class="lead">ومن الدور اللي تقدّمها: <span class="en">Nicolai</span>، <span class="en">Sospiro</span>، <span class="en">Jovoy</span>، <span class="en">Lorenzo Villoresi</span>، <span class="en">Rosendo Mateu</span>، <span class="en">Atelier des Ors</span>. وهي الوكيل الرسمي لـ <span class="en">Sospiro</span> في المملكة.</p>
+<a class="btn" href="https://lodore.com" target="_blank" rel="noopener">زر موقع لودوريه</a></div>
+<div class="lodlogos rv"><img src="{A}lodore/logotype-arabic-navy.png" alt="لودوريه" width="300" style="max-width:80%"><img src="{A}lodore/logotype-latin-navy.png" alt="L’Odore" width="220" style="max-width:60%"></div></div></section>
+<section class="sec" style="background:var(--d)"><div class="wrap"><h2 class="h2">فروع لودوريه في الرياض</h2><p class="lead">خمسة متاجر، وللطلب والتواصل: <a href="https://lodore.com" class="en">lodore.com</a>، <a href="tel:920035545" class="en">920035545</a></p>
+<div class="stores">{st}</div><p class="meta" style="margin-top:22px">صور الفروع والتعريف مأخوذة بتصرّف من موقع لودوريه.</p></div></section>"""
+    return buildx('lodore.html', main)
+
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
 FIX = """<style>
 .fz{margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
@@ -219,7 +234,7 @@ FIX = """<style>
 .fmail{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(244,237,228,.45);font-weight:700}
 .fbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
 .fmeta{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:15px;opacity:.85}
-.fmeta a{text-decoration:underline;text-underline-offset:4px}
+.fmeta a{text-decoration:none}.fspon{display:inline-flex;align-items:center;min-height:44px;font-weight:700;opacity:1}
 .fB .fsoc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .fB .fsoc a{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border-radius:16px;background:rgba(244,237,228,.08);font-weight:700}
 .fB .fsoc a:hover{background:rgba(244,237,228,.16)}
@@ -243,7 +258,7 @@ details.mnav{position:relative}
 </style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
 
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
-         "ingredients.html":ing_p(),"bulletin.html":bull_p(),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p()}
+         "ingredients.html":ing_p(),"bulletin.html":bull_p(),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p()}
 for m in moms: pages[m['slug']+'.html'] = mom_page(m)
 for n,h in pages.items():
     h = h.replace('href="c.html"','href="index.html"').replace('href="c-lisan.html"','href="lisan.html"').replace('href="c-about.html"','href="about.html"').replace('href="c-ingredients.html"','href="ingredients.html"')
