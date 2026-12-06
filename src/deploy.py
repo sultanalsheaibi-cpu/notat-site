@@ -5,18 +5,18 @@ PAGES = ['index','films','podcast','community','news','ingredients','bulletin','
 import subprocess
 subprocess.run(['python3', SRC + '/build_en.py'], check=True)
 TCSS = '<style>.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-inline-start:14px;border:1.5px solid currentColor;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;color:inherit;white-space:nowrap}.lang:hover{background:var(--o);color:#fff;border-color:var(--o)}</style>'
-DETECT = "<script>(function(){try{var c=localStorage.getItem('notat-lang');if(c==='ar')return;var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();if(c==='en'||!/(^|,)ar/.test(l)){location.replace('/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')+location.search+location.hash)}}catch(e){}})();</script>"
+DETECT_T = "<script>(function(){try{var L='%s',T='%s';if(/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))return;var c=localStorage.getItem('notat-lang');if(c){if(c!==L)location.replace(T+location.search+location.hash);return}var A=',SA,AE,KW,QA,BH,OM,YE,IQ,JO,SY,LB,PS,EG,SD,LY,TN,DZ,MA,MR,SO,DJ,KM,';function go(w){if(w!==L)location.replace(T+location.search+location.hash)}var k=sessionStorage.getItem('notat-geo');if(k){go(k);return}var done=0,t=setTimeout(function(){if(done)return;done=1;var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();go(/(^|,)ar/.test(l)?'ar':'en')},2500);fetch('https://one.one.one.one/cdn-cgi/trace').then(function(r){return r.text()}).then(function(x){if(done)return;done=1;clearTimeout(t);var m=x.match(/loc=([A-Z]{2})/);var w=m&&A.indexOf(','+m[1]+',')>-1?'ar':'en';sessionStorage.setItem('notat-geo',w);go(w)}).catch(function(){})}catch(e){}})();</script>"
 def toggle(h, page, lang):
     ar_url = 'https://notat.sa/' + (page + '/' if page in ('lisan','lodore') else ('' if page == 'index' else page + '.html'))
     en_url = 'https://notat.sa/en/' + ('' if page == 'index' else page + '.html')
     alt = f'<link rel="alternate" hreflang="ar" href="{ar_url}"><link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">'
     if lang == 'ar':
         btn = f'<a class="lang" href="{"../" if page in ("lisan","lodore") else ""}en/{page}.html" hreflang="en" lang="en" onclick="try{{localStorage.setItem(\'notat-lang\',\'en\')}}catch(e){{}}">English</a>'
-        head = alt + TCSS + (DETECT if page not in ('lisan','lodore') else DETECT.replace("'/en/'+(location.pathname.split('/').pop()||'index.html').replace(/^$/,'index.html')", f"'/en/{page}.html'"))
+        head = alt + TCSS + DETECT_T % ('ar', '/en/' + ('index.html' if page == 'index' else page + '.html'))
     else:
         tgt = f'../{page}/' if page in ('lisan','lodore') else '../' + ('' if page == 'index' else page + '.html')
         btn = f'<a class="lang" href="{tgt}" hreflang="ar" lang="ar" dir="rtl" onclick="try{{localStorage.setItem(\'notat-lang\',\'ar\')}}catch(e){{}}">عربي</a>'
-        head = alt + TCSS
+        head = alt + TCSS + DETECT_T % ('en', '/' + (page + '/' if page in ('lisan','lodore') else ('' if page == 'index' else page + '.html')))
     h = h.replace('</head>', head + '</head>', 1)
     i = h.find('</svg></a>', h.find('<header'))
     if i < 0: i = h.find('</a>', h.find('<header')); j = i + 4

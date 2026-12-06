@@ -285,7 +285,7 @@ FIX = """<style>
 .fmail{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(244,237,228,.45);font-weight:700}
 .fbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
 .fmeta{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:15px;opacity:.85}
-.fmeta a{text-decoration:none}.fspon{display:inline-flex;align-items:center;min-height:44px;font-weight:700;opacity:1}
+.fmeta a{text-decoration:none}.fspon{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;opacity:1}.lchip{display:inline-flex;align-items:center;background:#fff;border-radius:999px;padding:6px 16px}.lchip img{height:26px;width:auto;display:block}
 .fB .fsoc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .fB .fsoc a{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border-radius:16px;background:rgba(244,237,228,.08);font-weight:700}
 .fB .fsoc a:hover{background:rgba(244,237,228,.16)}
@@ -294,14 +294,16 @@ FIX = """<style>
 .fC .spon{margin-top:26px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 22px;border-radius:18px;background:rgba(244,237,228,.07)}
 .fC .spon b{font-family:var(--font-latin);font-style:italic;font-size:22px;font-weight:600}
 button,input,select,textarea{font:inherit}
+.cover{border:1.5px solid var(--o)}
+html[lang=en] .dnav ul{gap:9px!important}
 .hlead{max-width:720px;margin:18px auto 0;text-align:center}.ipills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:28px auto 0;max-width:900px}.ipill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--o)}.ipill:hover{transform:translateY(-1px)}
 .art .kicker{margin:0 0 22px!important}.art h1{line-height:1.45!important;margin-top:0}
-@media(min-width:1400px){.dnav ul{gap:13px!important}.nav{gap:14px}}
+@media(min-width:1500px){.dnav ul{gap:13px!important;flex-wrap:nowrap}.nav{gap:14px;flex-wrap:nowrap}.dnav{order:2;margin-inline-start:auto}.dnav a{white-space:nowrap}.lang{order:3}}
 @media(max-width:600px){.nav{flex-wrap:nowrap;gap:10px}.nav>a:first-child svg{width:88px;height:auto}.lang{padding:0 12px;margin-inline-start:auto;font-size:14px}}
 .c,.dstrip small{font-size:15px!important}
 .s,.ncard .s{font-size:16px!important}
 .dstrip{top:76px}
-@media(max-width:1399px){.dstrip{top:var(--hh,64px)}}
+@media(max-width:1499px){.dstrip{top:var(--hh,64px)}}
 header nav a,footer a,.src a,.refs a,.sources a{min-height:44px;display:inline-flex;align-items:center}
 footer a{padding-inline:4px}
 .dict .pos,.refs,.src,.meta{color:#353524}
@@ -309,7 +311,7 @@ summary:focus-visible{outline:3px solid var(--o);outline-offset:3px}
 .phead .w,.phead h1.w{margin:30px 0 0;line-height:1.35;font-weight:inherit}
 @media(max-width:720px){.tbl thead{display:none}.tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}.tbl tr{border-bottom:1px solid var(--d);padding:14px 0}.tbl td{border:0;padding:4px 0}}
 details.mnav{position:relative}
-@media(max-width:1399px){details.mnav[open]>:not(summary){position:absolute;inset-inline-end:0;top:100%;z-index:6;background:var(--w);min-width:min(320px,92vw);box-shadow:0 12px 30px rgba(0,0,0,.18);padding:12px 18px}}
+@media(max-width:1499px){details.mnav[open]>:not(summary){position:absolute;inset-inline-end:0;top:100%;z-index:6;background:var(--w);min-width:min(320px,92vw);box-shadow:0 12px 30px rgba(0,0,0,.18);padding:12px 18px}}
 </style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
 
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
