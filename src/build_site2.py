@@ -173,7 +173,7 @@ def body_html(b):
     return out
 
 def mom_page(m):
-    src = ''.join(f'<li>{t}</li>' for t,u in m['sources'])
+    src = ''.join((f'<li><a href="{u}" target="_blank" rel="noopener">{t}</a></li>' if u else f'<li>{t}</li>') for t,u in m['sources'])
     main = f'''<article class="sec" style="padding-top:50px"><div class="wrap"><div class="art">
 <a class="cap" href="moments.html" style="background:var(--o);color:var(--p);text-decoration:none">لحظات مفصلية</a>
 <p class="kicker" style="margin-top:18px">{m["place"]} · الحلقة {m["no"]} · {m["kicker"]}</p>
@@ -181,7 +181,7 @@ def mom_page(m):
 <div class="by"><span>نوتات</span><span>{dt(m["date"])}</span></div>
 <figure><img src="{A}{m["img"]}" alt=""><figcaption>{m["cap"]}</figcaption></figure>
 <div class="body">{body_html(m["body"])}</div>
-{f'<h2 style="font-weight:700;font-size:20px;margin:40px 0 0">المصادر</h2><ul class="src-list" style="columns:1">{src}</ul>' if src else '<p class="meta" style="margin-top:30px">لم تُذكر المصادر في منشور هذه الحلقة.</p>'}
+{f'<h2 style="font-weight:700;font-size:20px;margin:40px 0 0">المصادر</h2>'+('<p class="meta">مراجع تؤكد معلومات الحلقة، أضيفت بعد النشر لأن المنشور ما ذكر مصادره.</p>' if m.get('sources_note') else '')+f'<ul class="src-list" style="columns:1">{src}</ul>' if src else '<p class="meta" style="margin-top:30px">لم تُذكر المصادر في منشور هذه الحلقة.</p>'}
 <p style="margin-top:24px"><a class="ytl" href="{m["ig"]}" target="_blank" rel="noopener">الحلقة على إنستغرام</a></p>
 <p class="meta" style="margin-top:24px">لحظات مفصلية: كل ثلاثاء لحظة غيّرت صناعة العطر والجمال والأزياء خلال المئة سنة الأخيرة.</p></div></div></article>'''
     return buildx('moments.html', main)
@@ -220,7 +220,7 @@ header nav a,footer a,.src a,.refs a,.sources a{min-height:44px;display:inline-f
 footer a{padding-inline:4px}
 .dict .pos,.refs,.src,.meta{color:#353524}
 summary:focus-visible{outline:3px solid var(--o);outline-offset:3px}
-.phead h1.w{margin:0;font-weight:inherit}
+.phead .w,.phead h1.w{margin:30px 0 0;line-height:1.35;font-weight:inherit}
 @media(max-width:720px){.tbl thead{display:none}.tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}.tbl tr{border-bottom:1px solid var(--d);padding:14px 0}.tbl td{border:0;padding:4px 0}}
 details.mnav{position:relative}
 @media(max-width:1399px){details.mnav[open]>:not(summary){position:absolute;inset-inline-end:0;top:100%;z-index:6;background:var(--w);min-width:min(320px,92vw);box-shadow:0 12px 30px rgba(0,0,0,.18);padding:12px 18px}}
