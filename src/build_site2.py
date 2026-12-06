@@ -1,0 +1,216 @@
+import pathlib, json, re, html as H
+src = pathlib.Path('/home/claude/site2/build_site.py').read_text(encoding='utf-8').split("DESC={")[0]
+exec(src)
+moms = D('moments'); news = D('news'); films = D('films'); comm = D('community'); bull = D('bulletin'); ingv = D('ingredients')
+esc = H.escape
+CATS = {"عطور","عطور النيش","مكونات وأنظمة","صفقات واستثمار","تجزئة وأسواق","تجميل وعناية","أزياء ومجوهرات"}
+for n in news:
+    if n['cat'] not in CATS: n['cat'] = 'عطور'
+
+# real images on covers
+REAL = {"film":"rosemen/laqta_08.jpg","comm":"ig/DfosvLgCNBP_1.jpg","news":"ig/"+news[0]['id']+".jpg","mom":"ig/DgIdM7ZieES_0.jpg"}
+cnt = {"film":f"{len(films)} أفلام","pod":f"{len(pod)} حلقات","comm":f"{len([c for c in comm if c['status']=='done'])} لقاءات","news":f"{len(news)} خبر","ing":f"{len(ingv)} حلقات","bull":f"العدد {bull[0]['no']}","mom":f"{len(moms)} حلقات"}
+INIT = [(k,n,s,p,bg,fg,REAL.get(k,img),cnt.get(k,c)) for k,n,s,p,bg,fg,img,c in INIT]
+IK = {k:(n,s,p,bg,fg,img,c) for k,n,s,p,bg,fg,img,c in INIT}
+
+CSS2 += '''
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.gal img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.gal.sq img{aspect-ratio:1/1}
+.film{border-top:2px solid var(--o);padding:40px 0}
+.film .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:start}
+.poster{width:100%;border-radius:24px}
+.badge{display:inline-block;background:var(--p);color:var(--o);border-radius:999px;padding:6px 16px;font-weight:700;font-size:15px}
+.nf{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 30px}
+.nf button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--o);background:transparent;color:var(--o);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.nf button[aria-pressed=true]{background:var(--o);color:var(--w)}
+.day{font-family:R,serif;font-size:32px;margin:40px 0 14px;border-bottom:1px solid var(--b);padding-bottom:8px}
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.ncard{background:var(--w);border:1px solid var(--b);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.ncard img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ncard .in{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ncard p{margin:0;font-size:16px;line-height:1.7}
+.ncard .s{font-size:14px;color:var(--m)}
+.ncard details summary{cursor:pointer;font-weight:700;font-size:15px;min-height:32px}
+.lead-n{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:center;margin-bottom:20px}
+.lead-n img{width:100%;border-radius:24px;aspect-ratio:4/5;object-fit:cover}
+.meet{border-top:2px solid var(--o);padding:40px 0}
+.art .box{background:var(--d);border-radius:20px;padding:18px 22px;margin:24px 0}
+.art .stat{background:var(--o);color:var(--w);border-radius:20px;padding:24px;margin:24px 0}
+.art .stat b{font-size:clamp(44px,6vw,72px);display:block;line-height:1.1}
+.tl{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tl li{border-top:2px solid var(--o);padding-top:8px;font-size:15px}.tl b{display:block;font-size:24px}
+.mlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.mcard{display:block;text-decoration:none;background:var(--o);color:var(--w);border-radius:28px;overflow:hidden}
+.mcard img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.mcard .in{padding:20px 22px}
+.mcard h3{font-family:R,serif;font-weight:400;font-size:40px;margin:6px 0;color:var(--p)}
+
+.dstrip{display:flex;gap:8px;overflow-x:auto;padding:6px 0 14px;position:sticky;top:0;background:var(--w);z-index:4;scrollbar-width:thin}
+.dstrip a{flex:none;display:grid;justify-items:center;min-width:64px;padding:8px 6px;border:1.5px solid var(--b);border-radius:16px;text-decoration:none;line-height:1.2}
+.dstrip b{font-size:22px}.dstrip small{font-size:13px;color:var(--m)}.dstrip i{font-style:normal;font-size:12px;background:var(--d);border-radius:999px;padding:0 8px;margin-top:4px}
+.ntools{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:10px 0 10px}
+.ntools .nf{margin:0}.nf button span{font-weight:400;opacity:.75}
+#nq{min-height:44px;border-radius:999px;border:1.5px solid var(--o);background:var(--w);padding:0 18px;font:inherit;min-width:240px;color:var(--o)}
+.day small{font-family:F,sans-serif;font-size:15px;color:var(--m)}
+.c{display:inline-block;background:var(--d);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+.nlead{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:10px}
+.nlead img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+.nlead h3{font-family:F,sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,30px);line-height:1.4;margin:10px 0}
+.nlead p{margin:0 0 10px}.s{font-size:14px;color:var(--m)}
+.nlist{border-top:1px solid var(--b)}
+.nrow{border-bottom:1px solid var(--b)}
+.nrow summary{list-style:none;display:flex;gap:16px;align-items:center;padding:12px 0;cursor:pointer;min-height:44px}
+.nrow summary::-webkit-details-marker{display:none}
+.nrow summary img{width:76px;height:76px;object-fit:cover;border-radius:14px;flex:none}
+.nrow .t{display:grid;gap:4px;justify-items:start}.nrow .t b{font-size:18px;line-height:1.5}
+.nrow summary::after{content:"+";margin-inline-start:auto;font-size:24px;color:var(--m)}
+.nrow details[open] summary::after{content:"−"}
+.nrow .nb{padding:0 92px 16px 0}.nrow .nb p{margin:0 0 10px}
+@media (max-width:700px){.nlead{grid-template-columns:minmax(0,1fr)}.nlead img{aspect-ratio:16/10}.nrow .nb{padding:0 0 16px}#nq{min-width:0;width:100%}}
+@media (max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.film .top,.lead-n{grid-template-columns:minmax(0,1fr)}.news{grid-template-columns:repeat(2,minmax(0,1fr))}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.news,.mlist{grid-template-columns:minmax(0,1fr)}}
+'''
+
+def gallery(imgs, alt, sq=False):
+    return f'<div class="gal{" sq" if sq else ""}">' + ''.join(f'<img src="{A}{i}" alt="{alt}" loading="lazy">' for i in imgs) + '</div>'
+
+def films_p():
+    out=''
+    for f in films:
+        if f['status']=='upcoming':
+            act = f'<p class="badge">قريبًا</p>'
+            btn = ''
+        else:
+            act = ''
+            btn = f'<a class="btn" href="{YT(f["yt"])}" target="_blank" rel="noopener">شاهد الفيلم على يوتيوب</a>'
+        out += f'''<article class="film rv" id="{f["id"]}"><div class="top"><img class="poster" src="{A}{f["poster"]}" alt="ملصق فيلم {f["title"]}">
+<div>{act}<p class="meta">فيلم وثائقي · {f["place"]}</p><h2 class="h2" style="margin:6px 0 0">{f["title"]}</h2><p class="en" style="margin:0 0 6px">{f["en"]}</p>{f'<p class="lead" style="margin:0 0 12px"><b>{f["tag"]}</b></p>' if f["tag"] else ''}
+{''.join(f"<p>{p}</p>" for p in f["about"])}<p class="meta">{f["premiere"]}</p>{btn}</div></div>
+<h3 style="font-weight:700;font-size:20px;margin:34px 0 0">لقطات من الفيلم</h3>{gallery(f["stills"], "لقطة من فيلم "+f["title"])}</article>'''
+    main = head("film","الأفلام","أعمال تستكشف ثقافة العطور وموروثها، وتوثّق قصصها وصلتها بالإنسان والمكان.") + f'<section class="sec" style="padding-top:10px"><div class="wrap">{out}</div></section>'
+    return buildx('films.html', main)
+
+def comm_p():
+    out=''
+    for c in comm:
+        st = '<p class="badge">اللقاء القادم</p>' if c['status']=='upcoming' else ''
+        axes = ('<p><b>محاور اللقاء:</b> '+'، '.join(c['axes'])+'</p>') if c['axes'] else ''
+        guest = f'<div class="guest"><b>{c["guest"]}</b><span>{c["bio"]}</span></div>'
+        extra = f'<p class="meta">{c["book"]}</p>' if c.get('book') else ''
+        out += f'''<article class="meet rv">{st}<p class="meta">اللقاء {c["no"]} · {c["time"]}{" · "+c["place"] if c["place"] else ""}</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">{c["topic"]}</h2>{guest}{axes}{extra}
+{gallery(c["photos"], "من لقاء مجتمع نوتات "+c["no"], sq=True)}<p style="margin-top:12px"><a class="ytl" href="{c["ig"]}" target="_blank" rel="noopener">المنشور على إنستغرام</a></p></article>'''
+    main = head("comm","المجتمع","لقاءات تجمع المهتمين والمختصين في عالم العطور والعود، لتبادل المعرفة والتجارب.") + f'<section class="sec" style="padding-top:10px"><div class="wrap">{out}</div></section>'
+    return buildx('community.html', main)
+
+NCATS=["عطور","عطور النيش","مكونات وأنظمة","صفقات واستثمار","تجزئة وأسواق","تجميل وعناية","أزياء ومجوهرات"]
+def nbody(n):
+    return ''.join(f'<p>{esc(p)}</p>' for p in n['body'])+(f'<p class="s">{esc(n["src"])}</p>' if n['src'] else '')+f'<a class="ytl" style="font-size:14px" href="{n["url"]}" target="_blank" rel="noopener">الخبر على إنستغرام</a>'
+def nrow(n):
+    return f'''<article class="nrow" data-cat="{esc(n["cat"])}" data-q="{esc(n["title"]+" "+" ".join(n["body"]))}"><details><summary><img src="{A}ig/{n["id"]}.jpg" alt="" loading="lazy"><span class="t"><span class="c">{esc(n["cat"])}</span><b>{esc(n["title"])}</b></span></summary><div class="nb">{nbody(n)}</div></details></article>'''
+def nlead(n):
+    return f'''<article class="nlead" data-cat="{esc(n["cat"])}" data-q="{esc(n["title"]+" "+" ".join(n["body"]))}"><img src="{A}ig/{n["id"]}.jpg" alt="" loading="lazy"><div><span class="c">{esc(n["cat"])}</span><h3>{esc(n["title"])}</h3>{nbody(n)}</div></article>'''
+def news_p():
+    from collections import Counter, OrderedDict
+    cc=Counter(n['cat'] for n in news)
+    btns='<button type="button" data-f="الكل" aria-pressed="true">الكل <span>'+str(len(news))+'</span></button>'+''.join(f'<button type="button" data-f="{c}" aria-pressed="false">{c} <span>{cc[c]}</span></button>' for c in NCATS)
+    days=OrderedDict()
+    for n in news: days.setdefault(n['date'],[]).append(n)
+    strip=''.join(f'<a href="#d{d}"><b>{int(d[8:])}</b><small>{MONTHS[int(d[5:7])-1]}</small><i>{len(v)}</i></a>' for d,v in days.items())
+    secs=''
+    for k,(d,v) in enumerate(days.items()):
+        secs+=f'<section class="dsec" id="d{d}"{" data-old" if k>=7 else ""}><h2 class="day">{dt(d)} <small>{len(v)} أخبار</small></h2>{nlead(v[0])}<div class="nlist">{"".join(nrow(n) for n in v[1:])}</div></section>'
+    js='''<script>(function(){var f='الكل',q='';var bs=document.querySelectorAll('.nf button'),inp=document.getElementById('nq'),more=document.getElementById('nmore');
+document.querySelectorAll('.dsec[data-old]').forEach(function(s){s.hidden=true});
+function apply(){var any=false;document.querySelectorAll('.nlead,.nrow').forEach(function(a){var ok=(f==='الكل'||a.dataset.cat===f)&&(!q||a.dataset.q.indexOf(q)>-1);a.hidden=!ok});
+document.querySelectorAll('.dsec').forEach(function(s){var vis=s.querySelector('.nlead:not([hidden]),.nrow:not([hidden])');if(f!=='الكل'||q){s.hidden=!vis}else{s.hidden=s.hasAttribute('data-old')&&more&&!more.dataset.open};});}
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');f=b.dataset.f;apply()})});
+if(inp)inp.addEventListener('input',function(){q=inp.value.trim();apply()});
+if(more)more.addEventListener('click',function(){more.dataset.open=1;more.hidden=true;apply()});})();</script>'''
+    main = head("news","الأخبار",f"أخبار قطاع العطور والتجميل والأزياء كل يوم، بمصدرها. {len(news)} خبرًا منذ {dt(news[-1]['date'])}.") + f'''
+<section class="sec" style="padding-top:0"><div class="wrap">
+<nav class="dstrip" aria-label="الأيام">{strip}</nav>
+<div class="ntools"><div class="nf" role="group" aria-label="تصفية حسب نوع الخبر">{btns}</div><label class="sr" for="nq">ابحث في الأخبار</label><input id="nq" type="search" placeholder="ابحث باسم دار أو شركة"></div>
+{secs}{'<p style="text-align:center;margin-top:30px"><button id="nmore" class="btn ghost" type="button">أيام أقدم</button></p>' if len(days)>7 else ''}</div></section>{js}'''
+    return buildx('news.html', main)
+
+def ing_p():
+    vids=''
+    for v in ingv:
+        link = YT(v['yt']) if v.get('yt') else v['ig']
+        where = 'يوتيوب' if v.get('yt') else 'إنستغرام'
+        vids += f'''<article class="feat rv"><a class="thumb" href="{link}" target="_blank" rel="noopener"><img src="{A}{v["img"]}" alt="{v["name"]}" loading="lazy" style="aspect-ratio:{'16/9' if v.get('yt') else '4/5'}"><span class="play">شاهد على {where}</span></a><div><p class="meta">{v["label"]} · {dt(v["date"])}{" · "+v["place"] if v["place"] else ""}</p><h2>{v["name"]}</h2><p class="lat" style="font-family:C,serif;font-style:italic;font-weight:600;font-size:20px;direction:ltr;text-align:right;margin:0 0 8px">{v["lat"]}</p><p><b>{v["hook"]}</b></p><p>{v["note"]}</p><p class="meta">المرجع العلمي: {"، ".join(f'<a href="{u}">{t}</a>' for t,u in v["src"])}</p></div></article>'''
+    arts = ''.join(f'''<article class="rv"><img src="{A}{img}" alt="{n}"><div><h3>{n}</h3><p class="lat">{lat}</p><dl><dt>الجزء المستخدم</dt><dd>{part}</dd><dt>الموطن</dt><dd>{org}</dd></dl><p style="margin:10px 0 0">{d}</p></div></article>''' for (n,lat,img,part,org,d) in ING)
+    srcl = ''.join(f'<li><a href="{u}">{t}</a></li>' for t,u in SOURCES)
+    main = head("ing","المكوّنات","مقاطع قصيرة، كل مقطع يحكي قصة مكوّن واحد من أرضه: أصله، وأهله، ومكانه في العطر.") + f'''
+<section class="sec" style="padding-top:10px"><div class="wrap">{vids}</div></section>
+<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">مكتبة المكوّنات</span><h2 class="h2" style="margin-top:14px">بطاقات علمية للمكوّنات</h2><p class="lead">لكل مكوّن اسمه العلمي والجزء اللي يُستخدم منه وموطنه، من مراجع نباتية.</p><div class="ing" style="margin-top:34px">{arts}</div>
+<h2 style="font-weight:700;font-size:20px;margin:60px 0 0">المراجع العلمية</h2><ol class="src-list">{srcl}</ol><p style="font-size:15px;color:var(--m)">صور البطاقات مولّدة بالذكاء الاصطناعي ومراجَعة على وصف هذه المراجع.</p></div></section>'''
+    return buildx('ingredients.html', main)
+
+def bull_p():
+    rows = ''.join(f'<tr><td><b>{b["no"]}</b></td><td>{b["topic"]}</td><td style="white-space:nowrap">{dt(b["date"])}</td><td><a class="btn" style="min-height:44px;padding:0 18px;font-size:15px" href="{b["pdf"]}" download>تحميل PDF</a></td></tr>' for b in bull)
+    main = head("bull","النشرة","«نوتات للأبحاث»: تقرير قطاعي أسبوعي يصدر كل أحد عن قطاعات العطور والتجميل والأزياء في السعودية والخليج. أحدث الأرقام من إفصاحات الشركات والبيانات وتقارير بيوت الاستثمار، بالعربي ومعه نسخة إنجليزية كاملة.") + f'''
+<section class="sec" style="padding-top:10px"><div class="wrap" style="overflow-x:auto"><table class="tbl"><thead><tr><th>العدد</th><th>الموضوع</th><th>التاريخ</th><th>الملف</th></tr></thead><tbody>{rows}</tbody></table>
+<p class="meta" style="margin-top:16px">النظرة التشغيلية للقطاع في النشرة ليست تصنيفًا استثماريًا.</p></div></section>'''
+    return buildx('bulletin.html', main)
+
+def body_html(b):
+    out=''
+    for blk in b:
+        t=blk[0]
+        if t=='p': out+=f'<p>{blk[1]}</p>'
+        elif t=='h': out+=f'<h2 style="font-family:R,serif;font-weight:400;font-size:clamp(30px,3vw,40px);margin:40px 0 6px">{blk[1]}</h2>'
+        elif t=='pull': out+=f'<p class="pull">{blk[1]}</p>'
+        elif t=='box': out+=f'<div class="box"><b>{blk[1]}</b><p style="margin:6px 0 0;font-size:17px">{blk[2]}</p></div>'
+        elif t=='stat': out+=f'<div class="stat"><b>{blk[1]}</b><span>{blk[2]}</span></div>'
+        elif t=='timeline': out+='<ol class="tl">'+''.join(f'<li><b>{x.split(": ",1)[0]}</b>{x.split(": ",1)[1]}</li>' for x in blk[1].split('|'))+'</ol>'
+    return out
+
+def mom_page(m):
+    src = ''.join(f'<li>{t}</li>' for t,u in m['sources'])
+    main = f'''<article class="sec" style="padding-top:50px"><div class="wrap"><div class="art">
+<a class="cap" href="moments.html" style="background:var(--o);color:var(--p);text-decoration:none">لحظات مفصلية</a>
+<p class="kicker" style="margin-top:18px">{m["place"]} · الحلقة {m["no"]} · {m["kicker"]}</p>
+<h1>{m["title"]}</h1><p class="dek">{m["dek"]}</p>
+<div class="by"><span>نوتات</span><span>{dt(m["date"])}</span></div>
+<figure><img src="{A}{m["img"]}" alt=""><figcaption>{m["cap"]}</figcaption></figure>
+<div class="body">{body_html(m["body"])}</div>
+{f'<h2 style="font-weight:700;font-size:20px;margin:40px 0 0">المصادر</h2><ul class="src-list" style="columns:1">{src}</ul>' if src else ''}
+<p style="margin-top:24px"><a class="ytl" href="{m["ig"]}" target="_blank" rel="noopener">الحلقة على إنستغرام</a></p>
+<p class="meta" style="margin-top:24px">لحظات مفصلية: كل ثلاثاء لحظة غيّرت صناعة العطر والجمال والأزياء خلال المئة سنة الأخيرة.</p></div></div></article>'''
+    return buildx('moments.html', main)
+
+def mom_p():
+    cards = ''.join(f'''<a class="mcard rv" href="{m["slug"]}.html"><img src="{A}{m["img"] if m["no"]!="1" else "ig/DgIdM7ZieES_0.jpg"}" alt=""><div class="in"><span class="meta" style="color:var(--b)">الحلقة {m["no"]} · {dt(m["date"])}</span><h3>{m["title"]}</h3><p style="margin:0">{m["dek"][:150]}…</p></div></a>''' for m in moms)
+    main = head("mom","لحظات مفصلية","كل ثلاثاء لحظة غيّرت صناعة العطر والجمال والأزياء خلال المئة سنة الأخيرة، تنزل كأنها مقال صحفي.") + f'<section class="sec" style="padding-top:10px"><div class="wrap"><div class="mlist">{cards}</div></div></section>'
+    return buildx('moments.html', main)
+
+def about_p():
+    inits = ''.join(f'''<a class="cover rv{' wbg' if bg=='--w' else ''}" href="{p}" style="background:var({bg});color:var({fg})"><p class="w" style="font-size:40px">{s}</p><p style="margin:0">{DESC[k]}</p></a>''' for k,n,s,p,bg,fg,img,c in INIT)
+    vals = ''.join(f'<div><h3>{t}</h3><p>{d}</p></div>' for t,d in VALUES)
+    soc = ''.join(f'<li><a href="{u}">{t}</a></li>' for t,u in SOC)
+    main = f'''<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">عن نوتات</span><p class="w">نوتات</p><p class="en" style="font-size:22px;margin:0">NOTAT</p>
+<p class="lead">نوتات منصة إعلامية معرفية تُعنى بثقافة العطور والعود، وتقدّم قصصها ومعارفها عبر اللقاءات والحوارات والأفلام الوثائقية.</p></div></section>
+<section class="sec" style="padding-top:10px"><div class="wrap split"><div class="rv"><h2 class="h2">منصة نوتات</h2><p class="lead">نوتات هي منصة وثائقية إبداعية متخصصة في إنتاج المحتوى الثقافي والمعرفي، تسعى إلى تقديم قصص إنسانية ووثائقية ذات قيمة عالية، تستند إلى البحث والتوثيق، وتُقدَّم بأساليب بصرية معاصرة تجمع بين الجودة الفنية والعمق المعرفي.</p>
+<h2 class="h2" style="margin-top:40px">هدفنا</h2><p class="lead">تؤمن المنصة بأن الفيلم الوثائقي ليس مجرد وسيلة لسرد الأحداث، بل أداة لحفظ الذاكرة، وإبراز الهوية، وتعزيز الحوار بين الثقافات، من خلال إنتاج أعمال تروي حكايات المكان والإنسان والتراث بروح إبداعية تلامس الجمهور محليًا وعالميًا.</p></div>
+<img class="rv" src="{A}rosemen/laqta_13.jpg" alt="لقطة من فيلم رجال الورد" style="border-radius:28px;aspect-ratio:4/5;object-fit:cover;width:100%"></div></section>
+<section class="sec" style="background:var(--d)"><div class="wrap"><h2 class="h2">مبادرات نوتات</h2>
+<div class="vals" style="margin-bottom:30px"><div><h3>مجتمع نوتات</h3><p>لقاءات تجمع المهتمين والمختصين في عالم العطور والعود، لتبادل المعرفة والتجارب.</p></div><div><h3>أفلام نوتات الوثائقية</h3><p>أعمال تستكشف ثقافة العطور وموروثها، وتوثّق قصصها وصلتها بالإنسان والمكان.</p></div><div><h3>بودكاست نوتات</h3><p>حوارات مع شخصيات وخبراء يشاركون تجاربهم ومعارفهم في عالم العطور.</p></div></div>
+<p class="lead">وكل مبادرة لها صفحتها ولونها:</p><div class="grid6 g4">{inits}</div></div></section>
+<section class="sec"><div class="wrap"><h2 class="h2">قيمنا</h2><div class="vals">{vals}</div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="h2">تابع نوتات</h2><ul style="list-style:none;padding:0;display:flex;gap:20px;flex-wrap:wrap;font-weight:700">{soc}</ul>
+<p class="meta" style="margin-top:30px">برعاية لودوريه <span aria-hidden="true">·</span> <span class="en">Powered by L’Odore</span></p></div></section>'''
+    return buildx('about.html', main)
+
+
+FOOT = FOOT.replace('</div></footer>', '<p style="margin:10px 0 0;font-size:13px;opacity:.75">بعض الصور التوضيحية في الموقع مولّدة بالذكاء الاصطناعي ومعلَّمة في مكانها، وصور الأفلام واللقاءات حقيقية من نوتات.</p></div></footer>')
+DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
+pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
+         "ingredients.html":ing_p(),"bulletin.html":bull_p(),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p()}
+for m in moms: pages[m['slug']+'.html'] = mom_page(m)
+for n,h in pages.items():
+    h = h.replace('href="c.html"','href="index.html"').replace('href="c-lisan.html"','href="lisan.html"').replace('href="c-about.html"','href="about.html"').replace('href="c-ingredients.html"','href="ingredients.html"')
+    h = h.replace('–',' إلى ').replace(' · ','، ')
+    (OUT/n).write_text(h, encoding='utf-8')
+print('built', len(pages))

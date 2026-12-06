@@ -1,0 +1,64 @@
+[
+ {
+  "no": "3",
+  "status": "upcoming",
+  "date": "2026-12-08",
+  "time": "الثلاثاء 8 ديسمبر · 7:30–9:30 مساءً",
+  "place": "مساحة جيم",
+  "guest": "مزون أشقر",
+  "bio": "مؤسسة «مزن» للعناية بالجسم.",
+  "topic": "كيف تتحول فكرة إلى منتج… ثم إلى مصنع؟",
+  "axes": [
+   "تطوير منتج من الصفر",
+   "تأسيس مصنعها الخاص"
+  ],
+  "book": "حجز التذاكر عبر منصة «وي بوك» (الرابط في حساب نوتات على إنستغرام)",
+  "photos": [
+   "ig/DgMtB8XIv9Q_0.jpg"
+  ],
+  "ig": "https://www.instagram.com/p/DgMtB8XIv9Q/"
+ },
+ {
+  "no": "2",
+  "status": "done",
+  "date": "2026-11-11",
+  "time": "الأربعاء 11 نوفمبر · 8 مساءً",
+  "place": "مزرعة الفهد",
+  "guest": "د. عماد كتبي",
+  "bio": "",
+  "topic": "العطور المقلدة… وش قصتها؟",
+  "axes": [
+   "العطور المقلدة"
+  ],
+  "photos": [
+   "ig/DfosvLgCNBP_0.jpg",
+   "ig/DfosvLgCNBP_1.jpg",
+   "ig/DfosvLgCNBP_2.jpg",
+   "ig/DfosvLgCNBP_3.jpg",
+   "ig/DfosvLgCNBP_4.jpg",
+   "ig/DfO7riBIvAj_0.jpg"
+  ],
+  "ig": "https://www.instagram.com/p/DfosvLgCNBP/"
+ },
+ {
+  "no": "1",
+  "status": "done",
+  "date": "2026-09",
+  "time": "سبتمبر 2026",
+  "place": "",
+  "guest": "الأمير محمد الفيصل آل سعود",
+  "bio": "ضيف الشرف، مؤسس دار عطور بتلة.",
+  "topic": "أمسية جمعت أهل العطر حول الشغف والمعرفة، بحضور نخبة من قادة وخبراء العطور في المملكة.",
+  "axes": [],
+  "photos": [
+   "ig/DdjHfGICO8p_0.jpg",
+   "ig/DdjHfGICO8p_1.jpg",
+   "ig/DdjHfGICO8p_2.jpg",
+   "ig/DdjHfGICO8p_3.jpg",
+   "ig/DdjHfGICO8p_4.jpg",
+   "ig/DdjHfGICO8p_5.jpg",
+   "ig/DdjHfGICO8p_6.jpg"
+  ],
+  "ig": "https://www.instagram.com/p/DdjHfGICO8p/"
+ }
+]
