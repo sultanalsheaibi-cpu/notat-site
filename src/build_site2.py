@@ -296,6 +296,7 @@ FIX = """<style>
 .fC .spon{margin-top:26px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 22px;border-radius:18px;background:rgba(244,237,228,.07)}
 .fC .spon b{font-family:var(--font-latin);font-style:italic;font-size:22px;font-weight:600}
 button,input,select,textarea{font:inherit}
+.meta+h1,.meta+h2,.meta+h3,.bmeta+h2,.bmeta+h3{margin-top:14px!important;line-height:1.55!important}.feat h2,.feat h3,.mcard h3{line-height:1.55!important}
 .day{font-family:var(--font-body)!important;font-weight:700;font-size:24px!important}.day small{font-weight:400}
 .nlead{grid-template-columns:minmax(0,420px) minmax(0,1fr)!important}.nlead img{aspect-ratio:auto!important;object-fit:contain;height:auto;border-radius:18px}
 @media(max-width:900px){.nlead{grid-template-columns:minmax(0,1fr)!important}.nlead img{max-width:520px}}
