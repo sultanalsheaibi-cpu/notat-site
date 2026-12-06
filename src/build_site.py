@@ -28,7 +28,7 @@ INIT = [("film","الأفلام الوثائقية","الأفلام","films.html
         ("mom","لحظات مفصلية","لحظات مفصلية","moments.html","--o","--p","hero_oud.jpg", f"{len(moms)} مقالات" if moms else "قريبًا"),
         ("lisan","لسان معتسال","لسان معتسال","lisan.html","--p","--o","najd_door.jpg","المنتج الأول")]
 IK = {k:(n,s,p,bg,fg,img,c) for k,n,s,p,bg,fg,img,c in INIT}
-NAV = [(s,p) for k,n,s,p,bg,fg,img,c in INIT] + [("عن نوتات","about.html")]
+NAV = [("عن نوتات","about.html"),("مجتمع نوتات","community.html"),("الأفلام","films.html"),("البودكاست","podcast.html"),("سلسلة مكونات عطرية","ingredients.html"),("الأخبار","news.html"),("النشرة الاقتصادية","bulletin.html"),("مقالات","moments.html"),("لسان معتسال","lisan.html")]
 
 def navx(cur=""):
     li = ''.join(f'<li><a href="{h}"{" aria-current=\"page\"" if h==cur else ""}>{t}</a></li>' for t,h in NAV)
@@ -163,7 +163,10 @@ def mom_t():
     return buildx('moments.html', main)
 
 def lisan_p():
-    return lisan().replace(navc('c-lisan.html'), navx('lisan.html'))
+    g = globals(); _orig = g['build']; g['build'] = lambda cur, main: main
+    try: main = lisan()
+    finally: g['build'] = _orig
+    return buildx('lisan.html', main)
 
 def about_p():
     inits = ''.join(f'''<a class="cover rv{' wbg' if bg=='--w' else ''}" href="{p}" style="background:var({bg});color:var({fg})"><p class="w" style="font-size:40px">{s}</p><p style="margin:0">{DESC[k]}</p></a>''' for k,n,s,p,bg,fg,img,c in INIT)

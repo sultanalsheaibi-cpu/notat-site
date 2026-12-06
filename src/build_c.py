@@ -159,8 +159,7 @@ def lisan():
 <h2 style="font-weight:700;font-size:20px;margin:34px 0 0">الشواهد</h2><ul class="sh">{sh}</ul>
 <p style="font-size:15px;color:var(--m);margin-top:22px">النصوص منقولة حرفيًا كما طُبعت في مصادرها.</p></div>
 <img class="rv" src="{A}najd_door.jpg" alt="باب نجدي خشبي في جدار طين" style="border-radius:28px;aspect-ratio:4/5;object-fit:cover;width:100%"></div></section>
-<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">المسار</span><h2 class="h2" style="margin-top:14px">من المصدر إلى الأداة</h2>{stats_html()}
-<div class="soon" style="margin-top:40px;background:var(--w)"><p class="r" style="font-size:34px;margin:0">كن أول من يجرّب لسان معتسال</p>{soon_form("ml")}</div></div></section>'''
+<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">المسار</span><h2 class="h2" style="margin-top:14px">من المصدر إلى الأداة</h2>{stats_html()}</div></section>'''
     return build('c-lisan.html', main)
 
 def soon_page(k, word, lead, img, alt, cur, fid):
