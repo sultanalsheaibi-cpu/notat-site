@@ -173,7 +173,7 @@ def about_p():
 <h2 class="h2" style="margin-top:40px">هدفنا</h2><p class="lead">خلف كل عطر حكاية، وفي نوتات نلتقي بأصحابها. نحفظ ذاكرة العطر وأهله، ونقرّب الناس من الأرض اللي يطلع منها العطر واليد اللي تصنعه، ومن الثقافة اللي تحيط بالعطر نبني منتجات معرفية تخدم الناس، أولها لسان معتسال.</p></div>
 <img class="rv" src="{A}hands_vial.jpg" alt="يدان تمسكان قارورة دهن" style="border-radius:28px;aspect-ratio:4/5;object-fit:cover;width:100%"></div></section>
 <section class="sec" style="background:var(--d)"><div class="wrap"><h2 class="h2">مبادرات نوتات</h2><p class="lead">كل مبادرة لها صفحتها ولونها.</p><div class="grid6 g4">{inits}</div></div></section>
-<section class="sec"><div class="wrap"><h2 class="h2">قيمنا</h2><div class="vals">{vals}</div></div></section>
+
 <section class="sec" style="padding-top:0"><div class="wrap" style="text-align:center"><p class="meta">نوتات برعاية</p><p class="r" style="font-size:40px;margin:6px 0">لودوريه</p><a class="ytl" href="https://lodore.com">lodore.com</a></div></section>'''
     return buildx('about.html', main)
 

@@ -203,7 +203,7 @@ def about_p():
 <section class="sec" style="background:var(--d)"><div class="wrap"><h2 class="h2">مبادرات نوتات</h2>
 <div class="vals" style="margin-bottom:30px"><div><h3>مجتمع نوتات</h3><p>لقاءات تجمع المهتمين والمختصين في عالم العطور والعود، لتبادل المعرفة والتجارب.</p></div><div><h3>أفلام نوتات الوثائقية</h3><p>أعمال تستكشف ثقافة العطور وموروثها، وتوثّق قصصها وصلتها بالإنسان والمكان.</p></div><div><h3>بودكاست نوتات</h3><p>حوارات مع شخصيات وخبراء يشاركون تجاربهم ومعارفهم في عالم العطور.</p></div></div>
 <p class="lead">وكل مبادرة لها صفحتها ولونها:</p><div class="grid6 g4">{inits}</div></div></section>
-<section class="sec"><div class="wrap"><h2 class="h2">قيمنا</h2><div class="vals">{vals}</div></div></section>
+
 '''
     return buildx('about.html', main)
 
