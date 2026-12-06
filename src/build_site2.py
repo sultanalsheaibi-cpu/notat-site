@@ -294,6 +294,7 @@ FIX = """<style>
 .fC .spon{margin-top:26px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 22px;border-radius:18px;background:rgba(244,237,228,.07)}
 .fC .spon b{font-family:var(--font-latin);font-style:italic;font-size:22px;font-weight:600}
 button,input,select,textarea{font:inherit}
+.hlead{max-width:720px;margin:18px auto 0;text-align:center}.ipills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:28px auto 0;max-width:900px}.ipill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--o)}.ipill:hover{transform:translateY(-1px)}
 .art .kicker{margin:0 0 22px!important}.art h1{line-height:1.45!important;margin-top:0}
 @media(min-width:1400px){.dnav ul{gap:13px!important}.nav{gap:14px}}
 @media(max-width:600px){.nav{flex-wrap:nowrap;gap:10px}.nav>a:first-child svg{width:88px;height:auto}.lang{padding:0 12px;margin-inline-start:auto;font-size:14px}}

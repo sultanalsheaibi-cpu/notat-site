@@ -90,13 +90,14 @@ def legend2():
     return f'<div class="legend">{out}</div>'
 
 def home():
-    e = ENTRY
     latest = pod[0]
     main = f'''
-<section class="hero"><div class="wrap"><span class="cap" style="background:var(--d)"><span class="dia" style="color:var(--p)"></span>كلمة من لسان معتسال</span>
-<p class="w">{e["w"]}</p><p class="pos">{e["pos"]}</p><p class="def">{e["def"]}</p><p class="src">{e["src"]}</p>
+<section class="hero"><div class="wrap"><span class="cap" style="background:var(--d)">منصة عطرية ثقافية</span>
+<p class="w">نوتات</p>
 <h1>خلف كل عطر حكاية، وفي نوتات نلتقي بأصحابها.</h1>
-<p style="margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><a class="btn" href="#initiatives">مبادرات نوتات</a><a class="btn ghost" href="lisan.html">لسان معتسال</a></p></div></section>
+<p class="lead hlead">نوتات منصة إعلامية معرفية تُعنى بثقافة العطور والعود، وتقدّم قصصها ومعارفها عبر اللقاءات والحوارات والأفلام الوثائقية.</p>
+<nav class="ipills" aria-label="مبادرات نوتات">{''.join(f'<a class="ipill" href="{IK[k][2]}" style="background:var({IK[k][3]});color:var({IK[k][4]})">{dict((h,t) for t,h in NAV)[IK[k][2]]}</a>' for k in ["comm","film","pod","ing","news","bull","mom","lisan"])}</nav>
+<p style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><a class="btn" href="#initiatives">اكتشف المبادرات</a><a class="btn ghost" href="about.html">عن نوتات</a></p></div></section>
 <section class="sec" id="initiatives" style="padding-top:10px"><div class="wrap"><span class="cap" style="background:var(--d)">المبادرات</span><h2 class="h2" style="margin-top:14px">مبادرات نوتات، كل وحدة بلونها</h2><p class="lead">أفلام وثائقية، وبودكاست، ولقاءات المجتمع، وأخبار يومية، ومقاطع المكوّنات، ونشرة اقتصادية، ومقالات «لحظات مفصلية»، ولسان معتسال.</p>{legend2()}
 <div class="grid6 g4">{''.join(cover2(k) for k in ["film","pod","comm","news","ing","bull","mom","lisan"])}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="feat rv" style="border-top:2px solid var(--o)">{thumb(latest["yt"], latest["guest"])}<div><p class="meta">أحدث حلقة · {dt(latest["date"])}</p><h2>{latest["guest"]}</h2><p>{latest["topic"]}</p><a class="btn ghost" href="podcast.html">كل الحلقات</a></div></div></div></section>
