@@ -214,6 +214,40 @@ def bull_v(v):
 <h2 class="h2" style="margin-top:44px">كل الأعداد</h2>{disc}<ul class="arch">{rows}</ul>{none}</div></section>"""+js
     return buildx('bulletin.html', BCSS+lead+body)
 
+PCSS="""<style>
+.ep-feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:start}
+.lyt{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#000;cursor:pointer;border:0;padding:0;width:100%}
+.lyt img{width:100%;height:100%;object-fit:cover;display:block}.lyt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lyt .pb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(244,237,228,.92);color:var(--o);display:grid;place-items:center;font-size:24px;box-shadow:0 6px 20px rgba(0,0,0,.3)}.lyt .pb span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.epno{font-size:15px;color:var(--m);font-weight:700}.ephook{font-family:var(--font-display);font-size:clamp(26px,3vw,36px);line-height:1.55;margin:10px 0}
+.gcard{display:flex;gap:12px;align-items:center;background:var(--d);border-radius:18px;padding:14px 16px;margin:14px 0}.gcard b{display:block}.gcard span{color:var(--m)}
+.axes{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px}.axes li{border:1.5px solid var(--o);border-radius:999px;padding:4px 14px;font-size:15px;font-weight:700}
+.epgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:24px}.epgrid h3{font-weight:700;font-size:20px;line-height:1.6;margin:12px 0 4px}
+.eprow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line,rgba(0,0,0,.12))}.eprow img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover}.eprow h3{font-weight:700;font-size:18px;line-height:1.6;margin:4px 0}
+.eprow details summary{cursor:pointer;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:900px){.ep-feat,.epgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.eprow{grid-template-columns:110px minmax(0,1fr);gap:12px}}
+</style>"""
+PJS="""<script>document.querySelectorAll('.lyt').forEach(function(b){b.addEventListener('click',function(){var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';i.allow='autoplay; encrypted-media; picture-in-picture';i.allowFullscreen=true;i.title=b.getAttribute('aria-label');b.appendChild(i);b.querySelector('.pb').remove()},{once:true})})</script>"""
+def _lyt(e): return f'<button class="lyt" data-id="{e["yt"]}" aria-label="تشغيل الحلقة {e["no"]}: {e["title"]}"><img src="{A}yt/{e["yt"]}.jpg" alt="" loading="lazy"><span class="pb" aria-hidden="true">▶<span>تشغيل الحلقة</span></span></button>'
+def _guest(e): return f'<div class="gcard"><div><b>{e["guest"]}</b><span>{e["role"]}</span></div></div>'
+def _axes(e): return '<p style="margin:14px 0 0;font-weight:700">محاور الحوار</p><ul class="axes">'+''.join(f'<li>{a}</li>' for a in e['axes'])+'</ul>'
+def _ytl(e): return f'<a class="ytl" href="{YT(e["yt"])}" target="_blank" rel="noopener">شاهد على يوتيوب</a>'
+def pod_v(v):
+    P=sorted(pod,key=lambda e:-e['no']); L=P[0]
+    lead=head("pod","البودكاست","حوارات مع صنّاع العطر وأهله عن الصنعة والذاكرة، يقدّمها سلطان الشعيبي.")
+    meta=lambda e: f'<p class="epno">الحلقة {e["no"]}، {dt(e["date"])}</p>'
+    if v=='A':
+        rest=''.join(f'<article>{_lyt(e)}{meta(e)}<h3>{e["title"]}</h3><p style="margin:0">{e["hook"]}</p>{_guest(e)}<details><summary>عن الحلقة ومحاورها</summary><p>{e["summary"]}</p>{_axes(e)}</details></article>' for e in P[1:])
+        body=f'<section class="sec" style="padding-top:10px"><div class="wrap"><span class="cap" style="background:var(--d)">أحدث حلقة</span><div class="ep-feat" style="margin-top:18px">{_lyt(L)}<div>{meta(L)}<h2 class="h2" style="font-family:inherit;font-weight:700;font-size:clamp(22px,2.6vw,30px);line-height:1.5">{L["title"]}</h2><p class="ephook">{L["hook"]}</p><p>{L["summary"]}</p>{_guest(L)}{_axes(L)}<p style="margin-top:16px">{_ytl(L)}</p></div></div></div></section><section class="sec" style="background:var(--d)"><div class="wrap"><h2 class="h2">كل الحلقات</h2><div class="epgrid">{rest}</div></div></section>'
+    elif v=='B':
+        cards=''.join(f'<article>{_lyt(e)}{meta(e)}<h3>{e["title"]}</h3><p class="ephook" style="font-size:24px">{e["hook"]}</p>{_guest(e)}<p>{e["summary"]}</p>{_axes(e)}</article>' for e in P)
+        body=f'<section class="sec" style="padding-top:10px"><div class="wrap"><div class="epgrid">{cards}</div></div></section>'
+    else:
+        rows=''.join(f'<article class="eprow"><a href="{YT(e["yt"])}" target="_blank" rel="noopener"><img src="{A}yt/{e["yt"]}.jpg" alt="{e["title"]}" loading="lazy"></a><div>{meta(e)}<h3>{e["title"]}</h3><p style="margin:0;color:var(--m)">{e["guest"]}، {e["role"]}</p><details><summary>عن الحلقة ومحاورها</summary><p class="ephook" style="font-size:22px">{e["hook"]}</p><p>{e["summary"]}</p>{_axes(e)}<p>{_ytl(e)}</p></details></div></article>' for e in P)
+        body=f'<section class="sec" style="padding-top:10px"><div class="wrap">{rows}</div></section>'
+    return buildx('podcast.html', PCSS+lead+body+PJS)
+
 def body_html(b):
     out=''
     for blk in b:
@@ -321,7 +355,7 @@ details.mnav{position:relative}
 @media(max-width:1499px){details.mnav[open]>:not(summary){position:absolute;inset-inline-end:0;top:100%;z-index:6;background:var(--w);min-width:min(320px,92vw);box-shadow:0 12px 30px rgba(0,0,0,.18);padding:12px 18px}}
 </style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
 
-pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_p(),"community.html":comm_p(),"news.html":news_p(),
+pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_v(os.environ.get("POD_V","A")),"community.html":comm_p(),"news.html":news_p(),
          "ingredients.html":ing_p(),"bulletin.html":bull_v(os.environ.get("BULL_V","A")),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p()}
 for m in moms: pages[m['slug']+'.html'] = mom_page(m)
 for n,h in pages.items():

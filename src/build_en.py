@@ -13,6 +13,7 @@ html[lang=en] .r,html[lang=en] .h2,html[lang=en] .hero .w,html[lang=en] .phead .
 html[lang=en] .hero .w{font-size:clamp(72px,11vw,150px)}
 html[lang=en] .phead .w{font-size:clamp(56px,8vw,112px)}
 html[lang=en] .lat{direction:ltr;text-align:left!important}
+html[lang=en] .ephook{font-family:var(--font-latin)!important;font-style:italic;font-weight:600}
 html[lang=en] .hero .ar{font-family:var(--font-display);font-style:normal;font-size:clamp(40px,6vw,72px);margin:0}
 </style>'''
 def tr(h):
