@@ -1,5 +1,5 @@
 import re, pathlib
-src = pathlib.Path('/home/claude/notat-site/index.html').read_text(encoding='utf-8')
+src = pathlib.Path('/home/claude/site2/notat_logo_source.html').read_text(encoding='utf-8')
 logo_dark = re.search(r'<svg role="img".*?</svg>', src, re.S).group(0)
 paths = re.search(r'<g fill="#353524">(.*?)</g>', logo_dark, re.S).group(1)
 def logo(color, w):
