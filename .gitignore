@@ -5,3 +5,4 @@ prev_*
 !assets/*.jpg
 assets/logo.txt
 clips/
+!assets/**/*.jpg
