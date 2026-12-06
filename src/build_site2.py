@@ -122,19 +122,21 @@ def news_p():
     btns='<button type="button" data-f="الكل" aria-pressed="true">الكل <span>'+str(len(news))+'</span></button>'+''.join(f'<button type="button" data-f="{c}" aria-pressed="false">{c} <span>{cc[c]}</span></button>' for c in NCATS)
     days=OrderedDict()
     for n in news: days.setdefault(n['date'],[]).append(n)
-    strip=''.join(f'<a href="#d{d}"><b>{int(d[8:])}</b><small>{MONTHS[int(d[5:7])-1]}</small><i>{len(v)}</i></a>' for d,v in days.items())
+    strip=''.join(f'<a href="#d{d}"><b>{int(d[8:])}</b><small>{MONTHS[int(d[5:7])-1]}</small></a>' for d,v in days.items())
     secs=''
     for k,(d,v) in enumerate(days.items()):
         secs+=f'<section class="dsec" id="d{d}"{" data-old" if k>=7 else ""}><h2 class="day">{dt(d)} <small>{arc(len(v),"خبر واحد","خبران","أخبار","خبرًا")}</small></h2>{nlead(v[0])}<div class="nlist">{"".join(nrow(n) for n in v[1:])}</div></section>'
-    js='''<script>(function(){var f='الكل',q='';var bs=document.querySelectorAll('.nf button'),inp=document.getElementById('nq'),more=document.getElementById('nmore');
+    js='''<script>(function(){var f='الكل',q='',dd='';var nd=document.getElementById('nd'),ndc=document.getElementById('ndc'),ndn=document.getElementById('ndn');var bs=document.querySelectorAll('.nf button'),inp=document.getElementById('nq'),more=document.getElementById('nmore');
 document.querySelectorAll('.dsec[data-old]').forEach(function(s){s.hidden=true});
 function apply(){var any=false;document.querySelectorAll('.nlead,.nrow').forEach(function(a){var ok=(f==='الكل'||a.dataset.cat===f)&&(!q||a.dataset.q.indexOf(q)>-1);a.hidden=!ok});
-document.querySelectorAll('.dsec').forEach(function(s){var vis=s.querySelector('.nlead:not([hidden]),.nrow:not([hidden])');if(f!=='الكل'||q){s.hidden=!vis}else{s.hidden=s.hasAttribute('data-old')&&more&&!more.dataset.open};});}
+document.querySelectorAll('.dsec').forEach(function(s){var vis=s.querySelector('.nlead:not([hidden]),.nrow:not([hidden])');if(dd){s.hidden=s.id!=='d'+dd||!vis}else if(f!=='الكل'||q){s.hidden=!vis}else{s.hidden=s.hasAttribute('data-old')&&more&&!more.dataset.open};});if(ndn)ndn.hidden=!dd||!!document.querySelector('.dsec:not([hidden])');if(more)more.hidden=!!dd||!!more.dataset.open;}
+if(nd)nd.addEventListener('change',function(){dd=nd.value;ndc.hidden=!dd;apply();var t=document.getElementById('d'+dd);if(t&&!t.hidden)t.scrollIntoView({behavior:'smooth',block:'start'})});if(ndc)ndc.addEventListener('click',function(){nd.value='';dd='';ndc.hidden=true;apply()});
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');f=b.dataset.f;apply()})});
 if(inp)inp.addEventListener('input',function(){q=inp.value.trim();apply()});
 if(more)more.addEventListener('click',function(){more.dataset.open=1;more.hidden=true;apply()});})();</script>'''
-    main = head("news","الأخبار",f"أخبار قطاع العطور والتجميل والأزياء كل يوم، بمصدرها. {len(news)} خبرًا منذ {dt(news[-1]['date'])}.") + f'''
+    main = head("news","الأخبار",f"أخبار يومية عن القطاع ترصد أبرز النتائج والصفقات من مصادرها.") + f'''
 <section class="sec" style="padding-top:0"><div class="wrap">
+<div class="ndate"><label for="nd">ابحث بتاريخ محدد</label><input id="nd" type="date" min="{news[-1]['date']}" max="{news[0]['date']}"><button type="button" id="ndc" hidden>كل الأيام</button></div><p id="ndn" hidden style="margin:10px 0 0">ما فيه أخبار في هذا التاريخ.</p>
 <nav class="dstrip" aria-label="الأيام">{strip}</nav>
 <div class="ntools"><div class="nf" role="group" aria-label="تصفية حسب نوع الخبر">{btns}</div><label class="sr" for="nq">ابحث في الأخبار</label><input id="nq" type="search" placeholder="ابحث باسم دار أو شركة"></div>
 {secs}{'<p style="text-align:center;margin-top:30px"><button id="nmore" class="btn ghost" type="button">أيام أقدم</button></p>' if len(days)>7 else ''}</div></section>{js}'''
@@ -151,7 +153,7 @@ def ing_p():
     main = head("ing","المكوّنات","مقاطع قصيرة، كل مقطع يحكي قصة مكوّن واحد من أرضه: أصله، وأهله، ومكانه في العطر.") + f'''
 <section class="sec" style="padding-top:10px"><div class="wrap">{vids}</div></section>
 <section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">مكتبة المكوّنات</span><h2 class="h2" style="margin-top:14px">بطاقات علمية للمكوّنات</h2><p class="lead">لكل مكوّن اسمه العلمي والجزء اللي يُستخدم منه وموطنه، من مراجع نباتية.</p><div class="ing" style="margin-top:34px">{arts}</div>
-<h2 style="font-weight:700;font-size:20px;margin:60px 0 0">المراجع العلمية</h2><ol class="src-list">{srcl}</ol><p style="font-size:15px;color:var(--m)">صور البطاقات مولّدة بالذكاء الاصطناعي ومراجَعة على وصف هذه المراجع.</p></div></section>'''
+</div></section>'''
     return buildx('ingredients.html', main)
 
 def bull_p():
@@ -294,6 +296,10 @@ FIX = """<style>
 .fC .spon{margin-top:26px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 22px;border-radius:18px;background:rgba(244,237,228,.07)}
 .fC .spon b{font-family:var(--font-latin);font-style:italic;font-size:22px;font-weight:600}
 button,input,select,textarea{font:inherit}
+.day{font-family:var(--font-body)!important;font-weight:700;font-size:24px!important}.day small{font-weight:400}
+.nlead{grid-template-columns:minmax(0,420px) minmax(0,1fr)!important}.nlead img{aspect-ratio:auto!important;object-fit:contain;height:auto;border-radius:18px}
+@media(max-width:900px){.nlead{grid-template-columns:minmax(0,1fr)!important}.nlead img{max-width:520px}}
+.ndate{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:6px 0 18px}.ndate label{font-weight:700}.ndate input{min-height:48px;border-radius:999px;border:1.5px solid var(--o);background:var(--w);color:var(--o);padding:0 16px;font-size:16px}.ndate button{min-height:44px;border-radius:999px;border:1.5px solid var(--o);background:transparent;color:var(--o);padding:0 16px;font-weight:700;cursor:pointer}
 .cover{border:1.5px solid var(--o)}
 html[lang=en] .dnav ul{gap:9px!important}
 .hlead{max-width:720px;margin:18px auto 0;text-align:center}.ipills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:28px auto 0;max-width:900px}.ipill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--o)}.ipill:hover{transform:translateY(-1px)}
