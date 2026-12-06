@@ -135,6 +135,7 @@ header{background:var(--w);border-bottom:1px solid var(--d)}
 .ytl{display:inline-flex;align-items:center;gap:8px;font-weight:700}
 @media (max-width:900px){.feat{grid-template-columns:minmax(0,1fr);gap:20px}.empty{padding:32px 20px}}
 
+.ytl{display:inline-flex;align-items:center;min-height:44px}
 .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
 .gal img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
 .gal.sq img{aspect-ratio:1/1}
@@ -184,7 +185,7 @@ header{background:var(--w);border-bottom:1px solid var(--d)}
 .nrow summary{list-style:none;display:flex;gap:16px;align-items:center;padding:12px 0;cursor:pointer;min-height:44px}
 .nrow summary::-webkit-details-marker{display:none}
 .nrow summary img{width:76px;height:76px;object-fit:cover;border-radius:14px;flex:none}
-.nrow .t{display:grid;gap:4px;justify-items:start}.nrow .t b{font-size:18px;line-height:1.5}
+.nrow .t{display:grid;gap:4px;justify-items:start}.nrow .t b{font-size:18px;line-height:1.5}.nrow .t b.lead1{font-weight:400;font-size:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.nrow details[open] .t b.lead1{-webkit-line-clamp:unset}
 .nrow summary::after{content:"+";margin-inline-start:auto;font-size:24px;color:var(--m)}
 .nrow details[open] summary::after{content:"−"}
 .nrow .nb{padding:0 92px 16px 0}.nrow .nb p{margin:0 0 10px}

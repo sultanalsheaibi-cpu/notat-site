@@ -14,6 +14,7 @@ INIT = [(k,n,s,p,bg,fg,REAL.get(k,img),cnt.get(k,c)) for k,n,s,p,bg,fg,img,c in 
 IK = {k:(n,s,p,bg,fg,img,c) for k,n,s,p,bg,fg,img,c in INIT}
 
 CSS2 += '''
+.ytl{display:inline-flex;align-items:center;min-height:44px}
 .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
 .gal img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
 .gal.sq img{aspect-ratio:1/1}
@@ -63,7 +64,7 @@ CSS2 += '''
 .nrow summary{list-style:none;display:flex;gap:16px;align-items:center;padding:12px 0;cursor:pointer;min-height:44px}
 .nrow summary::-webkit-details-marker{display:none}
 .nrow summary img{width:76px;height:76px;object-fit:cover;border-radius:14px;flex:none}
-.nrow .t{display:grid;gap:4px;justify-items:start}.nrow .t b{font-size:18px;line-height:1.5}
+.nrow .t{display:grid;gap:4px;justify-items:start}.nrow .t b{font-size:18px;line-height:1.5}.nrow .t b.lead1{font-weight:400;font-size:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.nrow details[open] .t b.lead1{-webkit-line-clamp:unset}
 .nrow summary::after{content:"+";margin-inline-start:auto;font-size:24px;color:var(--m)}
 .nrow details[open] summary::after{content:"−"}
 .nrow .nb{padding:0 92px 16px 0}.nrow .nb p{margin:0 0 10px}
@@ -107,9 +108,9 @@ NCATS=["عطور","عطور النيش","مكونات وأنظمة","صفقات 
 def nbody(n):
     return ''.join(f'<p>{esc(p)}</p>' for p in n['body'])+(f'<p class="s">{esc(n["src"])}</p>' if n['src'] else '')+f'<a class="ytl" style="font-size:14px" href="{n["url"]}" target="_blank" rel="noopener">الخبر على إنستغرام</a>'
 def nrow(n):
-    return f'''<article class="nrow" data-cat="{esc(n["cat"])}" data-q="{esc(n["title"]+" "+" ".join(n["body"]))}"><details><summary><img src="{A}ig/{n["id"]}.jpg" alt="" loading="lazy"><span class="t"><span class="c">{esc(n["cat"])}</span><b>{esc(n["title"])}</b></span></summary><div class="nb">{nbody(n)}</div></details></article>'''
+    return f'''<article class="nrow" data-cat="{esc(n["cat"])}" data-q="{esc(n["title"]+" "+" ".join(n["body"]))}"><details><summary><img src="{A}ig/{n["id"]}.jpg" alt="" loading="lazy"><span class="t"><span class="c">{esc(n["cat"])}</span>{f'<b>{esc(n["title"])}</b>' if n["title"] else f'<b class="lead1">{esc(n["body"][0] if n["body"] else "")}</b>'}</span></summary><div class="nb">{nbody(n) if n["title"] else nbody(dict(n,body=n["body"][1:]))}</div></details></article>'''
 def nlead(n):
-    return f'''<article class="nlead" data-cat="{esc(n["cat"])}" data-q="{esc(n["title"]+" "+" ".join(n["body"]))}"><img src="{A}ig/{n["id"]}.jpg" alt="" loading="lazy"><div><span class="c">{esc(n["cat"])}</span><h3>{esc(n["title"])}</h3>{nbody(n)}</div></article>'''
+    return f'''<article class="nlead" data-cat="{esc(n["cat"])}" data-q="{esc(n["title"]+" "+" ".join(n["body"]))}"><img src="{A}ig/{n["id"]}.jpg" alt="" loading="lazy"><div><span class="c">{esc(n["cat"])}</span>{f'<h3>{esc(n["title"])}</h3>' if n["title"] else ''}{nbody(n)}</div></article>'''
 def news_p():
     from collections import Counter, OrderedDict
     cc=Counter(n['cat'] for n in news)

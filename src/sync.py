@@ -67,11 +67,13 @@ def instagram(path):
             src = next((x for x in c.split('\n') if x.startswith(('المصدر','المصادر'))), '')
             src = re.sub(r'\s*·?\s*#.*$', '', src).strip()
             title = ''
-            if ar and '\n' in ar[0] and len(ar[0].split('\n')[0]) < 90:
-                title, rest = ar[0].split('\n', 1); ar[0] = rest.strip(); title = title.rstrip('.')
+            if ar and len(ar[0]) < 90 and not ar[0].endswith('.') and '\n' not in ar[0]:
+                title = ar[0]; ar = ar[1:]
+            elif ar and '\n' in ar[0] and len(ar[0].split('\n')[0]) < 90:
+                title, rest = ar[0].split('\n', 1); ar[0] = rest.strip(); title = title.strip()
             n = dict(id=sc, date=p['timestamp'][:10], title=title, body=ar, src=src, img='', cat='', url=p['url'], review=True)
             new_news.append(n)
-            report['needs_review'].append({'type': 'news', 'id': sc, 'what': 'عنوان قصير (عشر كلمات بالكثير) وتصنيف من: ' + '، '.join(NCATS), 'lead': (ar[0][:200] if ar else '')})
+            report['needs_review'].append({'type': 'news', 'id': sc, 'what': 'تصنيف فقط من: ' + '، '.join(NCATS) + ' (النص والعنوان يبقون بصياغة المنشور كما هو)', 'lead': (ar[0][:200] if ar else '')})
         elif k in ('moment', 'community', 'ingredient', 'bulletin'):
             report['needs_review'].append({'type': k, 'id': sc, 'url': p['url'], 'date': p['timestamp'][:10], 'caption': c[:400]})
     news = sorted(new_news + news, key=lambda n: n['date'], reverse=True)
