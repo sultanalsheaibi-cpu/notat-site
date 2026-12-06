@@ -51,7 +51,8 @@ for r in refs:
     if os.path.exists(s) and (not os.path.exists(d) or os.path.getsize(s) != os.path.getsize(d)):
         os.makedirs(os.path.dirname(d), exist_ok=True); shutil.copy2(s, d); n += 1
 os.makedirs(f'{REPO}/src', exist_ok=True); os.makedirs(f'{REPO}/data', exist_ok=True)
-for f in ['build2.py','build_c.py','build_site.py','build_site2.py','build_en.py','en_dict.json','sync.py','shot_c.py','deploy.py']: shutil.copy2(f'{SRC}/{f}', f'{REPO}/src/{f}')
+for f in ['build2.py','build_c.py','build_site.py','build_site2.py','build_en.py','en_dict.json','sync.py','shot_c.py','deploy.py']:
+    if os.path.exists(f'{SRC}/{f}'): shutil.copy2(f'{SRC}/{f}', f'{REPO}/src/{f}')
 shutil.copy2('/home/claude/redesign/build.py', f'{REPO}/src/redesign_build.py'); shutil.copy2(SRC + '/notat_logo_source.txt', f'{REPO}/src/notat_logo_source.txt')
 if os.path.exists(f'{REPO}/src/notat_logo_source.html'): os.remove(f'{REPO}/src/notat_logo_source.html')
 for f in glob.glob(SRC + '/data/*.json'): shutil.copy2(f, f'{REPO}/data/')
