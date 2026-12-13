@@ -368,7 +368,7 @@ def lex_p():
      '.lxs svg{width:44px;height:44px;padding:9px;border:1.5px solid var(--o);border-radius:50%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}'
      '.lxf{margin:0;display:grid;gap:4px}.lxf dt{font-weight:700;margin-top:8px}.lxf dd{margin:0}.lxf small{display:block;font-size:12.5px;opacity:.75;margin-top:4px}'
      '.lxh{width:100%;margin:6px 0 0;font-weight:700;font-size:14px;opacity:.7}.lxg{scroll-margin-top:96px}.lxg figure{margin:0}.lxg figcaption{font-size:11.5px;opacity:.7;margin-top:6px}.lxg .lxs{margin:16px 0 0}.lxg .lxs svg{width:38px;height:38px;padding:7px}.lxg .lxs li{font-size:12px}.lxep{display:inline-flex;align-items:center;min-height:44px;font-weight:700}'
-     '@media(max-width:700px){.lxs li{font-size:12px}.lxs svg{width:38px;height:38px;padding:7px}.lxc{padding:14px}.lxp img{aspect-ratio:16/9}}</style>')
+     '@media(max-width:700px){.lxg dl{grid-template-columns:minmax(0,1fr);gap:2px}.lxg dd{margin-bottom:8px}.lxs li{font-size:12px}.lxs svg{width:38px;height:38px;padding:7px}.lxc{padding:14px}.lxp img{aspect-ratio:16/9}}</style>')
     lead='<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">نوتات</span><p class="w">معجم نوتات العطري</p><p class="lead">مصطلحات العطر وموادها بلغة بسيطة، وكل تعريف معه مصدره.</p></div></section>'
     return buildx('lexicon.html', css+lead+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}{ings}</div></section>')
 
