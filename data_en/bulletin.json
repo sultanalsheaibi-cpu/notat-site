@@ -1,5 +1,49 @@
 [
  {
+  "no": "04",
+  "date": "2026-12-13",
+  "topic": "Rates rise ahead of Ramadan, jewelry spending drops after White Friday, and Coty shares fall 18.6% in a week",
+  "pdf": "assets/bulletin/notat-04.pdf",
+  "cover": "assets/bulletin/cover-04-en.jpg",
+  "outlook": "After the peak: dearer money, calmer demand",
+  "pages": 16,
+  "en_page": 9,
+  "kpis": [
+   [
+    "POS (29 Nov–5 Dec)",
+    "SAR 15.92bn",
+    "+1.7%"
+   ],
+   [
+    "Apparel & accessories",
+    "−2.4%",
+    "down"
+   ],
+   [
+    "SAMA repo",
+    "4.75%",
+    ""
+   ],
+   [
+    "Jewelry POS (week)",
+    "−33.3%",
+    "down"
+   ]
+  ],
+  "points": [
+   "SAMA lifts the repo rate to 4.75% (+25bp) after the Fed.",
+   "Jewelry POS spending falls 33.3% to SAR 634m.",
+   "Coty shares drop 18.6% after a Goldman Sachs downgrade to Sell."
+  ],
+  "topics": [
+   "العطور والعود",
+   "الأزياء والمجوهرات",
+   "الإنفاق ونقاط البيع",
+   "الاقتصاد الكلي",
+   "بيوت الاستثمار والتوقعات"
+  ]
+ },
+ {
   "no": "03",
   "date": "2026-12-06",
   "topic": "Black Friday lifts spending, non-oil growth slows, and Puig pays €1.2bn for niche fragrance",
