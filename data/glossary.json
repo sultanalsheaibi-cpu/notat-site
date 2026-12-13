@@ -1,0 +1,154 @@
+[
+ {
+  "id": "notes",
+  "t": "النوتات العطرية",
+  "lat": "Notes",
+  "d": "النوتة رائحة واحدة داخل العطر. وتُقسَم النوتات إلى ثلاث طبقات حسب الوقت اللي تنحس فيه بعد رش العطر: النوتات العليا (الرأس)، ونوتات القلب، ونوتات القاعدة. والتقسيم مبني على سرعة تطاير كل مادة؛ رتّب بوشر المواد العطرية بمعامل تبخّر من 1 إلى 100: العليا من 1 إلى 14، والقلب من 15 إلى 60، والقاعدة من 61 إلى 100.",
+  "src": [
+   [
+    "Wikipedia: Note (perfumery)",
+    "https://en.wikipedia.org/wiki/Note_(perfumery)"
+   ]
+  ]
+ },
+ {
+  "id": "pyramid",
+  "t": "الهرم العطري",
+  "lat": "Fragrance pyramid",
+  "d": "رسم من ثلاث طبقات يوضّح كيف تتغيّر رائحة العطر مع الوقت: العليا تنحس أول ما ترش، والقلب يطلع بعد دقائق، والقاعدة تبقى ساعات. ظهرت فكرة الهرم في القرن التاسع عشر، ويُعدّ فرانسوا كوتي، صاحب عطر «شيبر» (1917)، من أوائل من نشروها.",
+  "src": [
+   [
+    "Tendance Parfums: Fragrance Pyramid",
+    "https://www.tendance-parfums.com/en/parfum/glossaire/pyramide-olfactive"
+   ],
+   [
+    "Wikipedia: Base note",
+    "https://en.wikipedia.org/wiki/Base_note"
+   ]
+  ]
+ },
+ {
+  "id": "families",
+  "t": "العائلات العطرية",
+  "lat": "Olfactory families",
+  "d": "تصنيف يجمع العطور في مجموعات حسب الطابع الغالب عليها، لا حسب الجنس أو الموسم. أشهر تصنيف وضعته الجمعية الفرنسية لصنّاع العطور (SFP) عام 1984، وفيه سبع عائلات: الحمضيات، والزهرية، والفوجير، والشيبر، والخشبية، والعنبرية (الشرقية)، والجلدية.",
+  "src": [
+   [
+    "Carrément Belle: The 7 olfactory families",
+    "https://carrementbelle.com/blog/en/2020/09/16/the-7-olfactory-families/"
+   ],
+   [
+    "NST: Classification des Parfums et Terminologie",
+    "https://nstperfume.com/2005/12/01/perfume-books-classification-des-parfums-et-terminologie/"
+   ]
+  ]
+ },
+ {
+  "id": "fougere",
+  "t": "الفوجير",
+  "lat": "Fougère",
+  "d": "كلمة فرنسية معناها «السرخس»، وهي عائلة عطرية عشبية رائحتها ما تشبه نبات السرخس. أخذت اسمها من عطر «فوجير رويال» اللي ركّبه العطّار بول باركيه عام 1882، وقاعدتها عادة اللافندر والكومارين وطحلب البلوط.",
+  "src": [
+   [
+    "Sylvaine Delacourte: The fougère family",
+    "https://www.sylvaine-delacourte.com/en/guide/the-fougere-family"
+   ]
+  ]
+ },
+ {
+  "id": "chypre",
+  "t": "الشيبر",
+  "lat": "Chypre",
+  "d": "عائلة عطرية تقوم على التباين بين انتعاش البرغموت وعمق الطحلب والقاعدة الخشبية. أخذت اسمها من عطر «شيبر» اللي أطلقه فرانسوا كوتي عام 1917.",
+  "src": [
+   [
+    "Sylvaine Delacourte: The chypre family",
+    "https://www.sylvaine-delacourte.com/en/guide/the-chypre-family"
+   ]
+  ]
+ },
+ {
+  "id": "accord",
+  "t": "الأكورد",
+  "lat": "Accord",
+  "d": "مزيج من عدة مواد عطرية يعطي انطباعًا واحدًا جديدًا، مثل الأكورد العنبري اللي يُبنى عادة من اللادن والبنزوين والفانيلا، وهو رائحة متخيّلة ما لها مادة واحدة في الطبيعة.",
+  "src": [
+   [
+    "Perfume Lounge: Amber in perfumery",
+    "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
+   ]
+  ]
+ },
+ {
+  "id": "niche",
+  "t": "عطور النيش",
+  "lat": "Niche perfumery",
+  "d": "عطور تصنعها دور متخصصة في العطر فقط، مو دور أزياء أو تجميل تصنع العطر إلى جانب منتجاتها. تُنتج عادة بكميات أصغر وتُباع في أماكن مختارة. والمصطلح صار أوسع من أول، لأن بعض دور النيش صارت منتشرة مثل العطور التجارية.",
+  "src": [
+   [
+    "NST: What is niche perfume",
+    "https://nstperfume.com/2026/10/07/the-simple-answer-is-that-a-niche-perfume-comes-from-a-company-or-brand-that-only-makes-fragrance/"
+   ],
+   [
+    "Wikipedia: Niche perfume",
+    "https://en.wikipedia.org/wiki/Niche_perfume"
+   ]
+  ]
+ },
+ {
+  "id": "concentration",
+  "t": "تركيز العطر",
+  "lat": "Concentration",
+  "d": "نسبة الزيت العطري في العطر، ومنها تجي التسميات: أو دو كولون، وأو دو تواليت، وأو دو بارفان، والإكستريه (البارفان). ما فيه معيار واحد ملزم للنسب؛ مثلًا تذكر أمواج أن المتوسط في الصناعة للتواليت 3 إلى 10٪، وللأو دو بارفان 5 إلى 15٪، وللإكستريه 20 إلى 30٪، وأن تركيزاتها هي أعلى من ذلك.",
+  "src": [
+   [
+    "Amouage: EDT, EDP and Extrait",
+    "https://intercom.help/amouage/en/articles/5655709-the-difference-between-eau-de-toilette-eau-de-parfum-and-extrait-de-parfum"
+   ]
+  ]
+ },
+ {
+  "id": "oud",
+  "t": "العود",
+  "lat": "Agarwood (oud)",
+  "d": "خشب عطري داكن يتكوّن داخل أشجار الأكويلاريا لما تنجرح الشجرة وتصيبها الفطريات، فتفرز راتنجًا تدافع به عن نفسها. الإصابة الطبيعية نادرة، ولهذا صار العود الطبيعي قليلًا وغاليًا، وكل أنواع الأكويلاريا محمية في اتفاقية سايتس منذ 2002.",
+  "src": [
+   [
+    "PMC: Agarwood, the fragrant molecules of a wounded tree",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9181942/"
+   ],
+   [
+    "Springer: Artificial production of agarwood oil",
+    "https://link.springer.com/article/10.1007/s11101-017-9492-6"
+   ]
+  ]
+ },
+ {
+  "id": "oud-oil",
+  "t": "دهن العود",
+  "lat": "Oud oil",
+  "d": "الزيت المستخرج من خشب العود بالتقطير المائي. رائحته خشبية عميقة فيها دفء حيواني ونفحات بلسمية وجلدية ودخانية.",
+  "src": [
+   [
+    "Givaudan: Agarwood Oil Thailand",
+    "https://www.givaudan.com/print/2738296"
+   ]
+  ]
+ },
+ {
+  "id": "ambergris",
+  "t": "العنبر",
+  "lat": "Ambergris",
+  "d": "مادة شمعية تتكوّن في أمعاء حوت العنبر، وتنوجد طافية في البحر أو على الشواطئ. وهي غير «العنبري» في العطور، لأن العنبري أكورد مركّب من مواد نباتية مثل اللادن والبنزوين والفانيلا.",
+  "src": [
+   [
+    "Wikipedia: Ambergris",
+    "https://en.wikipedia.org/wiki/Ambergris"
+   ],
+   [
+    "Perfume Lounge: Amber in perfumery",
+    "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
+   ]
+  ]
+ }
+]

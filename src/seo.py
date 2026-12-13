@@ -70,7 +70,12 @@ def files():
     for f in sorted(os.listdir(f'{REPO}/en')):
         if f.endswith('.html'): yield f[:-5], 'en', f'{REPO}/en/{f}'
 urls = []
+PREVIEW = {'lexicon'}  # unpublished drafts: reachable by link, not indexed, not in sitemap
 for page, lang, path in files():
+    if page in PREVIEW:
+        h = open(path, encoding='utf-8').read()
+        if 'noindex' not in h: h = h.replace('</head>', '<meta name="robots" content="noindex,nofollow"></head>', 1)
+        open(path, 'w', encoding='utf-8').write(h); continue
     if page not in P: continue
     at, ad, et, ed, im = P[page]
     t, d = (at, ad) if lang == 'ar' else (et, ed)

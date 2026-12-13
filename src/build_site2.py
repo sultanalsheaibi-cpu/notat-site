@@ -318,6 +318,14 @@ def lodore_p():
 <div class="stores">{st}</div><p class="meta" style="margin-top:22px">صور الفروع والتعريف مأخوذة بتصرّف من موقع لودوريه.</p></div></section>"""
     return buildx('lodore.html', main)
 
+def lex_p():
+    G=D('glossary')
+    idx=''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in G)
+    items=''.join(f'<article class="lx rv" id="{g["id"]}"><h2>{g["t"]} {('<span class="ar" lang="ar" dir="rtl">'+g["lat"].replace('نوتات','نو&#1578;ات')+'</span>') if re.search('[\u0600-\u06FF]',g["lat"]) else ('<span class="en" dir="ltr">'+g["lat"]+'</span>')}</h2><p>{g["d"]}</p><p class="meta">المصدر: '+'، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in g["src"])+'</p></article>' for g in G)
+    css='<style>.lxi{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 30px}.lxi a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid var(--o);border-radius:999px;text-decoration:none;color:inherit;font-weight:700}.lx{padding:26px 0;border-top:1px solid var(--line,rgba(0,0,0,.12));scroll-margin-top:96px}.lx h2{font-weight:700;font-size:26px;margin:0 0 8px;line-height:1.5}.lx h2 .ar,.lx h2 .en{font-weight:400;font-size:18px;color:var(--m);margin-inline-start:8px}.lx p{max-width:760px}</style>'
+    lead='<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">نوتات</span><p class="w">معجم نوتات العطري</p><p class="lead">مصطلحات العطر وموادها بلغة بسيطة، وكل تعريف معه مصدره.</p></div></section>'
+    return buildx('lexicon.html', css+lead+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}</div></section>')
+
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
 FIX = """<style>
 .fz{margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
@@ -364,7 +372,7 @@ details.mnav{position:relative}
 </style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
 
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_v(os.environ.get("POD_V","A")),"community.html":comm_p(),"news.html":news_p(),
-         "ingredients.html":ing_p(),"bulletin.html":bull_v(os.environ.get("BULL_V","A")),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p()}
+         "ingredients.html":ing_p(),"bulletin.html":bull_v(os.environ.get("BULL_V","A")),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p(),"lexicon.html":lex_p()}
 for m in moms: pages[m['slug']+'.html'] = mom_page(m)
 for n,h in pages.items():
     h = h.replace('href="c.html"','href="index.html"').replace('href="c-lisan.html"','href="lisan.html"').replace('href="c-about.html"','href="about.html"').replace('href="c-ingredients.html"','href="ingredients.html"')

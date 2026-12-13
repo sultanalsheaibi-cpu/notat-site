@@ -1,0 +1,154 @@
+[
+ {
+  "id": "notes",
+  "t": "Fragrance notes",
+  "lat": "النوتات العطرية",
+  "d": "A note is a single scent within a perfume. Notes fall into three layers by when they are noticed after application: top (head) notes, heart notes and base notes. The split follows how volatile each material is; Poucher ranked fragrance materials on an evaporation coefficient from 1 to 100: top 1–14, heart 15–60, base 61–100.",
+  "src": [
+   [
+    "Wikipedia: Note (perfumery)",
+    "https://en.wikipedia.org/wiki/Note_(perfumery)"
+   ]
+  ]
+ },
+ {
+  "id": "pyramid",
+  "t": "Fragrance pyramid",
+  "lat": "الهرم العطري",
+  "d": "A three-tier picture of how a perfume’s scent changes over time: top notes on application, heart notes after a few minutes, and base notes that last for hours. The idea appeared in the 19th century, and François Coty, creator of Chypre (1917), is considered one of those who popularised it.",
+  "src": [
+   [
+    "Tendance Parfums: Fragrance Pyramid",
+    "https://www.tendance-parfums.com/en/parfum/glossaire/pyramide-olfactive"
+   ],
+   [
+    "Wikipedia: Base note",
+    "https://en.wikipedia.org/wiki/Base_note"
+   ]
+  ]
+ },
+ {
+  "id": "families",
+  "t": "Olfactory families",
+  "lat": "العائلات العطرية",
+  "d": "A classification that groups perfumes by their dominant character, not by gender or season. The best-known was set by the Société Française des Parfumeurs (SFP) in 1984, with seven families: citrus, floral, fougère, chypre, woody, amber (oriental) and leather.",
+  "src": [
+   [
+    "Carrément Belle: The 7 olfactory families",
+    "https://carrementbelle.com/blog/en/2020/09/16/the-7-olfactory-families/"
+   ],
+   [
+    "NST: Classification des Parfums et Terminologie",
+    "https://nstperfume.com/2005/12/01/perfume-books-classification-des-parfums-et-terminologie/"
+   ]
+  ]
+ },
+ {
+  "id": "fougere",
+  "t": "Fougère",
+  "lat": "الفوجير",
+  "d": "French for ‘fern’: an aromatic family that does not smell of the fern plant. It takes its name from Fougère Royale, composed by perfumer Paul Parquet in 1882, and is usually built on lavender, coumarin and oakmoss.",
+  "src": [
+   [
+    "Sylvaine Delacourte: The fougère family",
+    "https://www.sylvaine-delacourte.com/en/guide/the-fougere-family"
+   ]
+  ]
+ },
+ {
+  "id": "chypre",
+  "t": "Chypre",
+  "lat": "الشيبر",
+  "d": "A family built on the contrast between fresh bergamot and a deep mossy, woody base. It takes its name from Chypre, launched by François Coty in 1917.",
+  "src": [
+   [
+    "Sylvaine Delacourte: The chypre family",
+    "https://www.sylvaine-delacourte.com/en/guide/the-chypre-family"
+   ]
+  ]
+ },
+ {
+  "id": "accord",
+  "t": "Accord",
+  "lat": "الأكورد",
+  "d": "A blend of several materials that creates a single new impression, such as the amber accord, usually built from labdanum, benzoin and vanilla: an imagined scent with no single natural source.",
+  "src": [
+   [
+    "Perfume Lounge: Amber in perfumery",
+    "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
+   ]
+  ]
+ },
+ {
+  "id": "niche",
+  "t": "Niche perfumery",
+  "lat": "عطور النيش",
+  "d": "Perfumes made by houses that make only fragrance, rather than fashion or beauty brands that offer fragrance alongside other products. They are usually made in smaller batches and sold in selected places. The term has broadened as some niche lines became as widespread as designer perfume.",
+  "src": [
+   [
+    "NST: What is niche perfume",
+    "https://nstperfume.com/2026/10/07/the-simple-answer-is-that-a-niche-perfume-comes-from-a-company-or-brand-that-only-makes-fragrance/"
+   ],
+   [
+    "Wikipedia: Niche perfume",
+    "https://en.wikipedia.org/wiki/Niche_perfume"
+   ]
+  ]
+ },
+ {
+  "id": "concentration",
+  "t": "Concentration",
+  "lat": "تركيز العطر",
+  "d": "The share of perfume oil in a fragrance, which gives the names eau de cologne, eau de toilette, eau de parfum and extrait (parfum). There is no single binding standard; Amouage, for example, cites industry averages of 3–10% for eau de toilette, 5–15% for eau de parfum and 20–30% for extrait, and says its own concentrations are higher.",
+  "src": [
+   [
+    "Amouage: EDT, EDP and Extrait",
+    "https://intercom.help/amouage/en/articles/5655709-the-difference-between-eau-de-toilette-eau-de-parfum-and-extrait-de-parfum"
+   ]
+  ]
+ },
+ {
+  "id": "oud",
+  "t": "Agarwood (oud)",
+  "lat": "العود",
+  "d": "A dark fragrant wood that forms inside Aquilaria trees when they are wounded and infected by fungi, producing resin as a defence. Natural infection is rare, which has made natural oud scarce and valuable, and all Aquilaria species have been protected under CITES since 2002.",
+  "src": [
+   [
+    "PMC: Agarwood, the fragrant molecules of a wounded tree",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9181942/"
+   ],
+   [
+    "Springer: Artificial production of agarwood oil",
+    "https://link.springer.com/article/10.1007/s11101-017-9492-6"
+   ]
+  ]
+ },
+ {
+  "id": "oud-oil",
+  "t": "Oud oil",
+  "lat": "دهن العود",
+  "d": "The oil extracted from agarwood by hydrodistillation. Its scent is deep and woody, with warm animalic accents and balsamic, leathery and smoky facets.",
+  "src": [
+   [
+    "Givaudan: Agarwood Oil Thailand",
+    "https://www.givaudan.com/print/2738296"
+   ]
+  ]
+ },
+ {
+  "id": "ambergris",
+  "t": "Ambergris",
+  "lat": "العنبر",
+  "d": "A waxy substance formed in the intestines of the sperm whale and found floating at sea or washed ashore. It is not the ‘amber’ of perfumery, which is an accord built from plant materials such as labdanum, benzoin and vanilla.",
+  "src": [
+   [
+    "Wikipedia: Ambergris",
+    "https://en.wikipedia.org/wiki/Ambergris"
+   ],
+   [
+    "Perfume Lounge: Amber in perfumery",
+    "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
+   ]
+  ]
+ }
+]
