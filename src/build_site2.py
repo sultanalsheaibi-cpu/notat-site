@@ -335,28 +335,31 @@ LXI={'tree':'<path d="M12 22v-7M12 15c-4 0-6-3-6-6a6 6 0 0 1 12 0c0 3-2 6-6 6z"/
 'pod':'<path d="M6 20C6 10 14 6 18 4c-1 6-5 14-12 16z"/><path d="M7 19c3-4 6-8 10-13"/>',
 'sun':'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
 'crystal':'<path d="M12 3l6 6-6 12-6-12z"/><path d="M6 9h12"/>'}
-def lex_card(c):
-    ar = not c['price'].isascii()
-    L = (lambda a,e: a if ar else e)
-    ic=lambda k:f'<svg viewBox="0 0 24 24" aria-hidden="true">{LXI.get(k,"")}</svg>'
-    steps=''.join(f'<li>{ic(k)}<span>{t}</span></li>' for k,t in c['steps'])
+def lex_card(g):
+    c=g['card']; ar=('data_en' not in os.environ.get('NOTAT_DATA',''))
+    L=(lambda x,y: x if ar else y)
     import hashlib
+    ic=lambda k:f'<svg viewBox="0 0 24 24" aria-hidden="true">{LXI.get(k,"")}</svg>'
     src_img=c['img']
-    if src_img and not src_img.startswith('http') and os.path.exists(src_img):
-        src_img+='?v='+hashlib.md5(open(src_img,'rb').read()).hexdigest()[:8]
-    fig=(f'<figure class="lxp"><img src="{src_img}" alt="" loading="lazy"><figcaption><a href="{c["crl"]}" target="_blank" rel="noopener">{c["cr"]}</a></figcaption></figure>' if c['img'] else
-         f'<div class="lxp lxnp">{L("صورة المكوّن قيد التجهيز.","Ingredient photo in preparation.")}</div>')
-    src='، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in c['src'])
-    return (f'<div class="lxc">{fig}<div class="lxb"><ol class="lxs" aria-label="{L("رحلة المكوّن","From source to perfume")}">{steps}</ol>'
-            f'<dl class="lxf"><dt>{L("السعر المرجعي (درجة أولى)","Reference price (top grade)")}</dt><dd>{c["price"]}<small>{L("موثوقية الرقم: ","Confidence: ")}{c["conf"]}</small></dd>'
-            f'<dt>{L("أهم الدول المنتجة","Main producing countries")}</dt><dd>{c["countries"]}</dd>'
-            f'<dt>{L("أهم الشركات المنتجة","Main producing companies")}</dt><dd>{c["companies"]}</dd></dl>'
-            f'<p class="meta">{L("مصادر البطاقة: ","Card sources: ")}{src}</p></div></div>')
+    if os.path.exists(src_img): src_img+='?v='+hashlib.md5(open(src_img,'rb').read()).hexdigest()[:8]
+    rows=[(L("الجزء المستخدم","Part used"),c.get('part')),(L("الموطن","Origin"),c.get('origin')),
+          (L("السعر المرجعي (درجة أولى)","Reference price (top grade)"),(c['price']+f'<small>{L("موثوقية الرقم: ","Confidence: ")}{c["conf"]}</small>') if c.get('price') else None),
+          (L("أهم الدول المنتجة","Main producing countries"),c.get('countries')),(L("أهم الشركات المنتجة","Main producing companies"),c.get('companies'))]
+    dl=''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k,v in rows if v)
+    steps=('<ol class="lxs" aria-label="'+L("رحلة المكوّن","From source to perfume")+'">'+''.join(f'<li>{ic(k)}<span>{t}</span></li>' for k,t in c['steps'])+'</ol>') if c.get('steps') else ''
+    srcs=g['src']+[s for s in c.get('src',[]) if s not in g['src']]
+    sl='، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in srcs)
+    ep=f'<p><a class="lxep" href="{c["ep"]}" target="_blank" rel="noopener">{L("شاهد حلقته في مكونات نوتات","Watch its Notat Ingredients episode")}</a></p>' if c.get('ep') else ''
+    return (f'<article class="rv lxg" id="{g["id"]}"><figure><img src="{src_img}" alt="{g["t"]}" loading="lazy"><figcaption>{c["cr"]}</figcaption></figure>'
+            f'<div><h3>{g["t"]}</h3><p class="lat">{c.get("sci","")}</p><dl>{dl}</dl><p style="margin:12px 0 0">{g["d"]}</p>{steps}{ep}'
+            f'<p class="meta">{L("المصادر: ","Sources: ")}{sl}</p></div></article>')
 def lex_p():
     G=D('glossary')
-    idx=''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in G)
+    T=[g for g in G if not g.get('card')]; I=[g for g in G if g.get('card')]
+    idx=('<p class="lxh">مصطلحات</p>'+''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in T)+'<p class="lxh">مكوّنات</p>'+''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in I))
     def nm(g): return ('<span class="ar" lang="ar" dir="rtl">'+g["lat"].replace('نوتات','نو&#1578;ات')+'</span>') if re.search('[؀-ۿ]',g["lat"]) else ('<span class="en" dir="ltr">'+g["lat"]+'</span>')
-    items=''.join(f'<article class="lx rv" id="{g["id"]}"><h2>{g["t"]} {nm(g)}</h2><p>{g["d"]}</p>'+(lex_card(g['card']) if g.get('card') else '')+'<p class="meta">المصدر: '+'، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in g["src"])+'</p></article>' for g in G)
+    items=''.join(f'<article class="lx rv" id="{g["id"]}"><h2>{g["t"]} {nm(g)}</h2><p>{g["d"]}</p><p class="meta">المصدر: '+'، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in g["src"])+'</p></article>' for g in T)
+    ings='<h2 class="h2" id="ingredients" style="margin:56px 0 8px">مكتبة المكوّنات</h2><p class="lead">لكل مكوّن اسمه العلمي والجزء اللي يُستخدم منه وموطنه وسعره المرجعي، من مراجع علمية.</p><div class="ing" style="margin-top:28px">'+''.join(lex_card(g) for g in I)+'</div>'
     css=('<style>.lxi{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 30px}.lxi a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid var(--o);border-radius:999px;text-decoration:none;color:inherit;font-weight:700}'
      '.lx{padding:26px 0;border-top:1px solid var(--line,rgba(0,0,0,.12));scroll-margin-top:96px}.lx h2{font-weight:700;font-size:26px;margin:0 0 8px;line-height:1.5}.lx h2 .ar,.lx h2 .en{font-weight:400;font-size:18px;color:var(--m);margin-inline-start:8px}.lx p{max-width:760px}'
      '.lxc{display:grid;grid-template-columns:1fr;gap:18px;margin:18px 0 6px;padding:18px;border:1.5px solid var(--o);border-radius:18px}'
@@ -364,9 +367,10 @@ def lex_p():
      '.lxs{list-style:none;padding:0;margin:0 0 16px;display:flex;gap:6px}.lxs li{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:13px;line-height:1.5;position:relative}'
      '.lxs svg{width:44px;height:44px;padding:9px;border:1.5px solid var(--o);border-radius:50%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}'
      '.lxf{margin:0;display:grid;gap:4px}.lxf dt{font-weight:700;margin-top:8px}.lxf dd{margin:0}.lxf small{display:block;font-size:12.5px;opacity:.75;margin-top:4px}'
+     '.lxh{width:100%;margin:6px 0 0;font-weight:700;font-size:14px;opacity:.7}.lxg{scroll-margin-top:96px}.lxg figure{margin:0}.lxg figcaption{font-size:11.5px;opacity:.7;margin-top:6px}.lxg .lxs{margin:16px 0 0}.lxg .lxs svg{width:38px;height:38px;padding:7px}.lxg .lxs li{font-size:12px}.lxep{display:inline-flex;align-items:center;min-height:44px;font-weight:700}'
      '@media(max-width:700px){.lxs li{font-size:12px}.lxs svg{width:38px;height:38px;padding:7px}.lxc{padding:14px}.lxp img{aspect-ratio:16/9}}</style>')
     lead='<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">نوتات</span><p class="w">معجم نوتات العطري</p><p class="lead">مصطلحات العطر وموادها بلغة بسيطة، وكل تعريف معه مصدره.</p></div></section>'
-    return buildx('lexicon.html', css+lead+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}</div></section>')
+    return buildx('lexicon.html', css+lead+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}{ings}</div></section>')
 
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
 FIX = """<style>

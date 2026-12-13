@@ -152,8 +152,8 @@
   ],
   "card": {
    "img": "assets/lex/oud.jpg",
-   "cr": "المصدر: مكتبة مكوّنات نوتات",
-   "crl": "ingredients.html",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "tree",
@@ -185,7 +185,10 @@
      "Mongabay (2025), on Thompson et al. agarwood trade study",
      "https://news.mongabay.com/2025/04/global-agarwood-trade-heavily-dependent-on-wild-threatened-trees-study/"
     ]
-   ]
+   ],
+   "sci": "Aquilaria spp.",
+   "part": "خشب القلب المتشبّع بالراتنج",
+   "origin": "جنوب شرق آسيا"
   }
  },
  {
@@ -205,8 +208,8 @@
   ],
   "card": {
    "img": "assets/lex/oud-oil.jpg",
-   "cr": "المصدر: oudattar.co.uk",
-   "crl": "https://oudattar.co.uk/collections/oud-chips-burners/products/pure-oud-oil",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "wood",
@@ -238,7 +241,10 @@
      "CITES: CoP19 Inf. 12, ITTO agarwood review (PDF)",
      "https://cites.org/sites/default/files/documents/E-CoP19-Inf-12.pdf"
     ]
-   ]
+   ],
+   "sci": "Aquilaria spp.",
+   "part": "يُقطّر من خشب العود المتشبّع بالراتنج",
+   "origin": "جنوب شرق آسيا"
   }
  },
  {
@@ -262,8 +268,8 @@
   ],
   "card": {
    "img": "assets/lex/ambergris.jpg",
-   "cr": "المصدر: Natural History Museum, London",
-   "crl": "https://www.nhm.ac.uk/discover/what-is-ambergris.html",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "whale",
@@ -303,7 +309,9 @@
      "PMC: DNA analysis of jetsam ambergris",
      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7058951"
     ]
-   ]
+   ],
+   "sci": "Physeter macrocephalus",
+   "part": "إفراز من أمعاء حوت العنبر"
   }
  },
  {
@@ -323,8 +331,8 @@
   ],
   "card": {
    "img": "assets/lex/labdanum.jpg",
-   "cr": "المصدر: Givaudan",
-   "crl": "https://www.givaudan.com/print/2738536",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "shrub",
@@ -364,7 +372,10 @@
      "Pound Sterling Live: EUR/USD December 2026",
      "https://www.poundsterlinglive.com/data/currencies/eur-pairs/EURUSD-exchange-rate/history/2026"
     ]
-   ]
+   ],
+   "sci": "Cistus ladanifer",
+   "part": "الصمغ الراتنجي على الأغصان والأوراق",
+   "ep": "https://www.youtube.com/watch?v=Lnz6iK3og24"
   }
  },
  {
@@ -380,8 +391,8 @@
   ],
   "card": {
    "img": "assets/lex/benzoin.jpg",
-   "cr": "المصدر: Givaudan",
-   "crl": "https://www.givaudan.com/print/2738326",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "tree",
@@ -417,7 +428,9 @@
      "FAO (2001), Monograph on Benzoin",
      "https://www.fao.org/3/AC776E/ac776e07.htm"
     ]
-   ]
+   ],
+   "sci": "Styrax tonkinensis · Styrax benzoin",
+   "part": "الراتنج اللي يسيل من جرح الجذع"
   }
  },
  {
@@ -433,8 +446,8 @@
   ],
   "card": {
    "img": "assets/lex/vanilla.jpg",
-   "cr": "المصدر: مكتبة مكوّنات نوتات",
-   "crl": "ingredients.html",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "flower",
@@ -478,7 +491,11 @@
      "Robertet: Vanilla Madagascar CO2 Absolute",
      "https://matieres-premieres.robertet.com/vanilla-madagascar-co2-absolute"
     ]
-   ]
+   ],
+   "sci": "Vanilla planifolia",
+   "part": "القرون المعالَجة",
+   "origin": "أصلها المكسيك",
+   "ep": "https://www.instagram.com/p/Df-PBW_AjM9/"
   }
  },
  {
@@ -498,8 +515,8 @@
   ],
   "card": {
    "img": "assets/lex/coumarin.jpg",
-   "cr": "المصدر: Givaudan",
-   "crl": "https://www.givaudan.com/print/2738736",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
    "steps": [
     [
      "pod",
@@ -531,7 +548,144 @@
      "Made-in-China: coumarin listings",
      "https://www.made-in-china.com/manufacturers/coumarin-price.html"
     ]
+   ],
+   "sci": "Dipteryx odorata",
+   "part": "حبوب التونكا (المصدر الطبيعي)",
+   "ep": "https://www.youtube.com/watch?v=Ucz-3ZR1fa0"
+  }
+ },
+ {
+  "id": "rose",
+  "t": "الورد الطائفي",
+  "lat": "Taif rose",
+  "d": "زهرة وردية شبه مزدوجة، بتلاتها متموّجة، ومنها ماء الورد ودهنه.",
+  "src": [
+   [
+    "RHS: Rosa × damascena",
+    "https://www.rhs.org.uk/plants/33926/rosa-x-damascena-(d)/details"
    ]
+  ],
+  "card": {
+   "img": "assets/lex/rose.jpg",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
+   "sci": "Rosa × damascena",
+   "part": "البتلات",
+   "origin": "يُزرع في الطائف",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "luban",
+  "t": "اللبان",
+  "lat": "Frankincense",
+  "d": "يسيل من جرح اللحاء حليبيًا ثم يتصلّب دموعًا صفراء فاتحة.",
+  "src": [
+   [
+    "PMC: Boswellia sacra resin",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005567"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/luban.jpg",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
+   "sci": "Boswellia sacra",
+   "part": "الراتنج الصمغي",
+   "origin": "جنوب الجزيرة العربية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "sandal",
+  "t": "الصندل",
+  "lat": "Sandalwood",
+  "d": "خشب القلب أصفر مائل للبني وقوي الرائحة، والخشب الخارجي أبيض بلا رائحة.",
+  "src": [
+   [
+    "IWST India: Sandalwood properties",
+    "https://iwst.icfre.gov.in/database/SIS/properties.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sandal.jpg",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
+   "sci": "Santalum album",
+   "part": "خشب القلب",
+   "origin": "الهند وإندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "patchouli",
+  "t": "الباتشولي",
+  "lat": "Patchouli",
+  "d": "عشبة من فصيلة النعناع، يُقطّر الدهن من أوراقها بعد تجفيفها.",
+  "src": [
+   [
+    "PMC: Pogostemon cablin",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6272783/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/patchouli.jpg",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
+   "sci": "Pogostemon cablin",
+   "part": "الأوراق المجففة في الظل",
+   "origin": "جنوب شرق آسيا",
+   "steps": [],
+   "src": [],
+   "ep": "https://www.youtube.com/watch?v=3UZmayUULsQ"
+  }
+ },
+ {
+  "id": "neroli",
+  "t": "النارنج والنيرولي",
+  "lat": "Bitter orange and neroli",
+  "d": "زهر أبيض بخمس بتلات وأسدية صفراء، ومنه يُقطّر النيرولي.",
+  "src": [
+   [
+    "JIRCAS: Citrus aurantium",
+    "https://www.jircas.go.jp/en/database/thaivege/029"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/neroli.jpg",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
+   "sci": "Citrus × aurantium",
+   "part": "الزهر الأبيض",
+   "origin": "موطنه جنوب شرق آسيا، ويُزرع في المتوسط",
+   "steps": [],
+   "src": [],
+   "ep": "https://www.instagram.com/p/Dgf_nuKBJcN/"
+  }
+ },
+ {
+  "id": "vetiver",
+  "t": "الفيتيفر",
+  "lat": "Vetiver",
+  "d": "عشبة جذورها ليفية طويلة، رائحتها ترابية خشبية.",
+  "src": [
+   [
+    "NParks Singapore: Chrysopogon zizanioides",
+    "https://nparks.gov.sg/florafaunaweb/flora/3/6/3668"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vetiver.jpg",
+   "cr": "صورة مولّدة · نوتات",
+   "crl": "",
+   "sci": "Chrysopogon zizanioides",
+   "part": "الجذور",
+   "origin": "الهند، ويُزرع في هايتي",
+   "steps": [],
+   "src": []
   }
  }
 ]
