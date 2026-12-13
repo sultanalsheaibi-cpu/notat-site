@@ -1,7 +1,7 @@
 """Copy the built site into the notat-site repo (GitHub Pages for notat.sa)."""
 import re, glob, os, shutil, sys
 SRC = '/home/claude/site2'; REPO = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/notat-site'
-PAGES = ['lexicon', 'index','films','podcast','community','news','ingredients','bulletin','moments','about'] + sorted(os.path.basename(p)[:-5] for p in glob.glob(SRC + '/moment-*.html') if 'template' not in p)
+PAGES = ['lexicon', 'lexicon-draft', 'index','films','podcast','community','news','ingredients','bulletin','moments','about'] + sorted(os.path.basename(p)[:-5] for p in glob.glob(SRC + '/moment-*.html') if 'template' not in p)
 import subprocess
 subprocess.run(['python3', SRC + '/build_en.py'], check=True)
 TCSS = '<style>.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-inline-start:14px;border:1.5px solid currentColor;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;color:inherit;white-space:nowrap}.lang:hover{background:var(--o);color:#fff;border-color:var(--o)}</style>'

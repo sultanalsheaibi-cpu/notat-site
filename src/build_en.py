@@ -22,7 +22,7 @@ def tr(h):
     for a,b in MON.items(): h=h.replace(a,b)
     return h
 left={}
-KEEPN={'lexicon','index','films','podcast','community','news','ingredients','bulletin','moments','about','lisan','lodore'}
+KEEPN={'lexicon','lexicon-draft','index','films','podcast','community','news','ingredients','bulletin','moments','about','lisan','lodore'}
 for f in glob.glob(RAW+'/*.html'):
     if os.path.basename(f)[:-5] not in KEEPN and not os.path.basename(f).startswith('moment-'): continue
     n=os.path.basename(f); h=open(f,encoding='utf-8').read()

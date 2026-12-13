@@ -352,8 +352,8 @@ def lex_card(g):
     return (f'<article class="rv lxg" id="{g["id"]}"><figure><img src="{src_img}" alt="{g["t"]}" loading="lazy"></figure>'
             f'<div><h3>{g["t"]}</h3><p class="lat">{c.get("sci","")}</p><dl>{dl}</dl><p style="margin:12px 0 0">{g["d"]}</p>{steps}{ep}'
             f'<p class="meta">{L("المصادر: ","Sources: ")}{sl}</p></div></article>')
-def lex_p():
-    G=D('glossary')
+def lex_p(draft=False):
+    G=[g for g in D('glossary') if bool(g.get('draft'))==draft or (draft and False)]
     T=[g for g in G if not g.get('card')]; I=[g for g in G if g.get('card')]
     idx=('<p class="lxh">مصطلحات</p>'+''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in T)+'<p class="lxh">مكوّنات</p>'+''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in I))
     def nm(g): return ('<span class="ar" lang="ar" dir="rtl">'+g["lat"].replace('نوتات','نو&#1578;ات')+'</span>') if re.search('[؀-ۿ]',g["lat"]) else ('<span class="en" dir="ltr">'+g["lat"]+'</span>')
@@ -369,7 +369,7 @@ def lex_p():
      '.lxh{width:100%;margin:6px 0 0;font-weight:700;font-size:14px;opacity:.7}.lxg{scroll-margin-top:96px}.lxg figure{margin:0}.lxg figcaption{font-size:11.5px;opacity:.7;margin-top:6px}.lxg .lxs{margin:16px 0 0}.lxg .lxs svg{width:38px;height:38px;padding:7px}.lxg .lxs li{font-size:12px}.lxep{display:inline-flex;align-items:center;min-height:44px;font-weight:700}'
      '@media(max-width:700px){.lxg dl{grid-template-columns:minmax(0,1fr);gap:2px}.lxg dd{margin-bottom:8px}.lxs li{font-size:12px}.lxs svg{width:38px;height:38px;padding:7px}.lxc{padding:14px}.lxp img{aspect-ratio:16/9}}</style>')
     lead='<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">نوتات</span><p class="w">معجم نوتات العطري</p><p class="lead">مصطلحات العطر وموادها بلغة بسيطة، وكل تعريف معه مصدره.</p></div></section>'
-    return buildx('lexicon.html', css+lead+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}{ings}</div></section>')
+    return buildx('lexicon-draft.html' if draft else 'lexicon.html', css+(lead.replace('معجم نوتات العطري','مسودة: مكوّنات الشهر الجديدة') if draft else lead)+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}{ings}</div></section>')
 
 DESC={'film':'أعمال تستكشف ثقافة العطور وموروثها.','pod':'حوارات مع شخصيات وخبراء في عالم العطور.','comm':'لقاءات تجمع المهتمين والمختصين في العطور والعود.','news':'أخبار قطاع العطور كل يوم، بمصدرها.','ing':'مقاطع قصيرة، كل مقطع قصة مكوّن.','bull':'تقرير قطاعي أسبوعي يصدر كل أحد.','mom':'كل ثلاثاء لحظة غيّرت صناعة العطر.','lisan':'الدليل التوليدي لألفاظ اللهجة النجدية المحكية.'}
 FIX = """<style>
@@ -417,7 +417,7 @@ details.mnav{position:relative}
 </style><script>addEventListener('DOMContentLoaded',function(){var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')})</script>"""
 
 pages = {"index.html":home(),"films.html":films_p(),"podcast.html":pod_v(os.environ.get("POD_V","A")),"community.html":comm_p(),"news.html":news_p(),
-         "ingredients.html":ing_p(),"bulletin.html":bull_v(os.environ.get("BULL_V","A")),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p(),"lexicon.html":lex_p()}
+         "ingredients.html":ing_p(),"bulletin.html":bull_v(os.environ.get("BULL_V","A")),"moments.html":mom_p(),"lisan.html":lisan_p(),"about.html":about_p(),"lodore.html":lodore_p(),"lexicon.html":lex_p(),"lexicon-draft.html":lex_p(True)}
 for m in moms: pages[m['slug']+'.html'] = mom_page(m)
 for n,h in pages.items():
     h = h.replace('href="c.html"','href="index.html"').replace('href="c-lisan.html"','href="lisan.html"').replace('href="c-about.html"','href="about.html"').replace('href="c-ingredients.html"','href="ingredients.html"')
