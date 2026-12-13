@@ -341,7 +341,7 @@ def lex_card(c):
     ic=lambda k:f'<svg viewBox="0 0 24 24" aria-hidden="true">{LXI.get(k,"")}</svg>'
     steps=''.join(f'<li>{ic(k)}<span>{t}</span></li>' for k,t in c['steps'])
     fig=(f'<figure class="lxp"><img src="{c["img"]}" alt="" loading="lazy"><figcaption><a href="{c["crl"]}" target="_blank" rel="noopener">{c["cr"]}</a></figcaption></figure>' if c['img'] else
-         f'<div class="lxp lxnp">{L("ما لقينا صورة حقيقية مجانية لهذا المكوّن.","No free real photo was found for this ingredient.")}</div>')
+         f'<div class="lxp lxnp">{L("صورة المكوّن قيد التجهيز.","Ingredient photo in preparation.")}</div>')
     src='، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in c['src'])
     return (f'<div class="lxc">{fig}<div class="lxb"><ol class="lxs" aria-label="{L("رحلة المكوّن","From source to perfume")}">{steps}</ol>'
             f'<dl class="lxf"><dt>{L("السعر المرجعي (درجة أولى)","Reference price (top grade)")}</dt><dd>{c["price"]}<small>{L("موثوقية الرقم: ","Confidence: ")}{c["conf"]}</small></dd>'
