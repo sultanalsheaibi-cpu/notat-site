@@ -340,7 +340,11 @@ def lex_card(c):
     L = (lambda a,e: a if ar else e)
     ic=lambda k:f'<svg viewBox="0 0 24 24" aria-hidden="true">{LXI.get(k,"")}</svg>'
     steps=''.join(f'<li>{ic(k)}<span>{t}</span></li>' for k,t in c['steps'])
-    fig=(f'<figure class="lxp"><img src="{c["img"]}" alt="" loading="lazy"><figcaption><a href="{c["crl"]}" target="_blank" rel="noopener">{c["cr"]}</a></figcaption></figure>' if c['img'] else
+    import hashlib
+    src_img=c['img']
+    if src_img and not src_img.startswith('http') and os.path.exists(src_img):
+        src_img+='?v='+hashlib.md5(open(src_img,'rb').read()).hexdigest()[:8]
+    fig=(f'<figure class="lxp"><img src="{src_img}" alt="" loading="lazy"><figcaption><a href="{c["crl"]}" target="_blank" rel="noopener">{c["cr"]}</a></figcaption></figure>' if c['img'] else
          f'<div class="lxp lxnp">{L("صورة المكوّن قيد التجهيز.","Ingredient photo in preparation.")}</div>')
     src='، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in c['src'])
     return (f'<div class="lxc">{fig}<div class="lxb"><ol class="lxs" aria-label="{L("رحلة المكوّن","From source to perfume")}">{steps}</ol>'
