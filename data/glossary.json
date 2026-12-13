@@ -3,11 +3,11 @@
   "id": "notes",
   "t": "النوتات العطرية",
   "lat": "Notes",
-  "d": "النوتة رائحة واحدة داخل العطر. وتُقسَم النوتات إلى ثلاث طبقات حسب الوقت اللي تنحس فيه بعد رش العطر: النوتات العليا (الرأس)، ونوتات القلب، ونوتات القاعدة. والتقسيم مبني على سرعة تطاير كل مادة؛ رتّب بوشر المواد العطرية بمعامل تبخّر من 1 إلى 100: العليا من 1 إلى 14، والقلب من 15 إلى 60، والقاعدة من 61 إلى 100.",
+  "d": "النوتة رائحة واحدة داخل العطر، وتُقسَم النوتات إلى ثلاث طبقات حسب وقت ظهورها بعد الرش: العليا (الرأس)، والقلب، والقاعدة. وأصل التقسيم في ورقة العطّار الإنجليزي و. أ. بوشر المنشورة عام 1955، اللي رتّب فيها المواد العطرية حسب سرعة تطايرها على معامل من 1 إلى 100: العليا من 1 إلى 14، والقلب من 15 إلى 60، والقاعدة من 61 إلى 100.",
   "src": [
    [
-    "Wikipedia: Note (perfumery)",
-    "https://en.wikipedia.org/wiki/Note_(perfumery)"
+    "Poucher, W. A. (1955), A Classification of Odours and its Uses, Journal of the Society of Cosmetic Chemists 6(2)",
+    "https://library.scconline.org/v006n02/4"
    ]
   ]
  },
@@ -15,15 +15,15 @@
   "id": "pyramid",
   "t": "الهرم العطري",
   "lat": "Fragrance pyramid",
-  "d": "رسم من ثلاث طبقات يوضّح كيف تتغيّر رائحة العطر مع الوقت: العليا تنحس أول ما ترش، والقلب يطلع بعد دقائق، والقاعدة تبقى ساعات. ظهرت فكرة الهرم في القرن التاسع عشر، ويُعدّ فرانسوا كوتي، صاحب عطر «شيبر» (1917)، من أوائل من نشروها.",
+  "d": "رسم من ثلاث طبقات يوضّح كيف تتغيّر رائحة العطر مع الوقت: العليا تنحس أول ما ترش، والقلب يطلع بعد دقائق، والقاعدة تبقى ساعات. والهرم مبني على نفس فكرة بوشر: المواد الأسرع تطايرًا فوق، والأبطأ تحت.",
   "src": [
    [
-    "Tendance Parfums: Fragrance Pyramid",
-    "https://www.tendance-parfums.com/en/parfum/glossaire/pyramide-olfactive"
+    "Poucher (1955), Journal of the Society of Cosmetic Chemists",
+    "https://library.scconline.org/v006n02/4"
    ],
    [
-    "Wikipedia: Base note",
-    "https://en.wikipedia.org/wiki/Base_note"
+    "Sylvaine Delacourte: The olfactive pyramid",
+    "https://www.sylvaine-delacourte.com/en/guide/the-olfactive-pyramid"
    ]
   ]
  },
@@ -31,15 +31,19 @@
   "id": "families",
   "t": "العائلات العطرية",
   "lat": "Olfactory families",
-  "d": "تصنيف يجمع العطور في مجموعات حسب الطابع الغالب عليها، لا حسب الجنس أو الموسم. أشهر تصنيف وضعته الجمعية الفرنسية لصنّاع العطور (SFP) عام 1984، وفيه سبع عائلات: الحمضيات، والزهرية، والفوجير، والشيبر، والخشبية، والعنبرية (الشرقية)، والجلدية.",
+  "d": "تصنيف يجمع العطور في مجموعات حسب الطابع الغالب عليها. أشهر تصنيف وضعته الجمعية الفرنسية للعطّارين (SFP): صدرت أول طبعة منه عام 1984 وكانت للعطور النسائية فقط، وفي طبعتها الصادرة عام 2001 سبع عائلات: الحمضيات، والزهرية، والفوجير، والشيبر، والخشبية، والعنبرية (الشرقية)، والجلدية.",
   "src": [
    [
-    "Carrément Belle: The 7 olfactory families",
-    "https://carrementbelle.com/blog/en/2020/09/16/the-7-olfactory-families/"
+    "NST: Classification des Parfums et Terminologie (SFP, 2001)",
+    "https://nstperfume.com/2005/12/01/perfume-books-classification-des-parfums-et-terminologie/"
    ],
    [
-    "NST: Classification des Parfums et Terminologie",
-    "https://nstperfume.com/2005/12/01/perfume-books-classification-des-parfums-et-terminologie/"
+    "NST: SFP’s seven categories",
+    "https://nstperfume.com/2010/03/09/perfumista-tip-on-fragrance-families/"
+   ],
+   [
+    "Zarzo, M., Universitat Politècnica de València (PDF)",
+    "https://riunet.upv.es/bitstream/10251/160978/1/Zarzo%20-%20Understanding%20the%20perceptual%20spectrum%20of%20commercial%20perfumes%20as%20a%20basis%20for%20a%20standard%20se....pdf"
    ]
   ]
  },
@@ -47,11 +51,19 @@
   "id": "fougere",
   "t": "الفوجير",
   "lat": "Fougère",
-  "d": "كلمة فرنسية معناها «السرخس»، وهي عائلة عطرية عشبية رائحتها ما تشبه نبات السرخس. أخذت اسمها من عطر «فوجير رويال» اللي ركّبه العطّار بول باركيه عام 1882، وقاعدتها عادة اللافندر والكومارين وطحلب البلوط.",
+  "d": "كلمة فرنسية معناها «السرخس»، وهي عائلة عطرية عشبية رائحتها خيالية ما تشبه نبات السرخس نفسه. أخذت اسمها من عطر «فوجير رويال» اللي ركّبه بول باركيه لدار أوبيغان عام 1882، وكان فيه اللافندر وطحلب البلوط والكومارين المصنّع.",
   "src": [
    [
-    "Sylvaine Delacourte: The fougère family",
-    "https://www.sylvaine-delacourte.com/en/guide/the-fougere-family"
+    "Osmothèque list via Bois de Jasmin: Paul Parquet",
+    "https://boisdejasmin.com/2014/02/perfumers-on-perfume-paul-parquet.html"
+   ],
+   [
+    "NST: Fougère Royale ingredients",
+    "https://nstperfume.com/tag/paul-parquet/"
+   ],
+   [
+    "Fons et al., Fougères et parfumerie (HAL, PDF)",
+    "https://hal.umontpellier.fr/hal-02264762/document"
    ]
   ]
  },
@@ -59,11 +71,15 @@
   "id": "chypre",
   "t": "الشيبر",
   "lat": "Chypre",
-  "d": "عائلة عطرية تقوم على التباين بين انتعاش البرغموت وعمق الطحلب والقاعدة الخشبية. أخذت اسمها من عطر «شيبر» اللي أطلقه فرانسوا كوتي عام 1917.",
+  "d": "عائلة عطرية تقوم على أكورد البرغموت واللادن وطحلب البلوط: انتعاش في الأعلى وعمق راتنجي وطحلبي في القاعدة. أخذت اسمها من عطر «شيبر» اللي أطلقه فرانسوا كوتي عام 1917، والعطر محفوظ اليوم في أرشيف الأوسموتيك. وقبل كوتي كانت فيه عطور بنفس الاسم، لكن عطره هو اللي صار المرجع للعائلة.",
   "src": [
    [
-    "Sylvaine Delacourte: The chypre family",
-    "https://www.sylvaine-delacourte.com/en/guide/the-chypre-family"
+    "Wikipedia: Chypre",
+    "https://en.wikipedia.org/wiki/Chypre"
+   ],
+   [
+    "Histoires de Parfums: A story of Chypre",
+    "https://www.histoiresdeparfums.com/blogs/hdp-blog/a-story-of-chypre"
    ]
   ]
  },
@@ -73,6 +89,10 @@
   "lat": "Accord",
   "d": "مزيج من عدة مواد عطرية يعطي انطباعًا واحدًا جديدًا، مثل الأكورد العنبري اللي يُبنى عادة من اللادن والبنزوين والفانيلا، وهو رائحة متخيّلة ما لها مادة واحدة في الطبيعة.",
   "src": [
+   [
+    "Sylvaine Delacourte: The accord",
+    "https://www.sylvaine-delacourte.com/en/guide/the-accord"
+   ],
    [
     "Perfume Lounge: Amber in perfumery",
     "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
@@ -99,8 +119,12 @@
   "id": "concentration",
   "t": "تركيز العطر",
   "lat": "Concentration",
-  "d": "نسبة الزيت العطري في العطر، ومنها تجي التسميات: أو دو كولون، وأو دو تواليت، وأو دو بارفان، والإكستريه (البارفان). ما فيه معيار واحد ملزم للنسب؛ مثلًا تذكر أمواج أن المتوسط في الصناعة للتواليت 3 إلى 10٪، وللأو دو بارفان 5 إلى 15٪، وللإكستريه 20 إلى 30٪، وأن تركيزاتها هي أعلى من ذلك.",
+  "d": "نسبة المواد العطرية في العطر، ومنها تجي التسميات: أو دو كولون، وأو دو تواليت، وأو دو بارفان، والإكستريه (البارفان). وهذه التسميات أعراف تجارية، ما لها معيار دولي ملزم يحدد نسبها، فالنسب تختلف من دار لدار. مثلًا تذكر أمواج أن المتوسط في الصناعة للتواليت 3 إلى 10٪، وللأو دو بارفان 5 إلى 15٪، وللإكستريه 20 إلى 30٪.",
   "src": [
+   [
+    "Gulf News, citing IFRA: no international standard",
+    "https://gulfnews.com/best-buys/why-eau-de-parfum-usually-lasts-longer-than-eau-de-toilette-1.500645424"
+   ],
    [
     "Amouage: EDT, EDP and Extrait",
     "https://intercom.help/amouage/en/articles/5655709-the-difference-between-eau-de-toilette-eau-de-parfum-and-extrait-de-parfum"
@@ -111,15 +135,19 @@
   "id": "oud",
   "t": "العود",
   "lat": "Agarwood (oud)",
-  "d": "خشب عطري داكن يتكوّن داخل أشجار الأكويلاريا لما تنجرح الشجرة وتصيبها الفطريات، فتفرز راتنجًا تدافع به عن نفسها. الإصابة الطبيعية نادرة، ولهذا صار العود الطبيعي قليلًا وغاليًا، وكل أنواع الأكويلاريا محمية في اتفاقية سايتس منذ 2002.",
+  "d": "خشب عطري داكن يتكوّن داخل أشجار الأكويلاريا لما تنجرح الشجرة وتصيبها الفطريات، فتفرز راتنجًا تدافع به عن نفسها. والإصابة الطبيعية قليلة: تقدير منقول في الدراسات أن قرابة 10٪ فقط من الأشجار البرية تنتج العود. ولحماية الأشجار أُدرج نوع Aquilaria malaccensis في الملحق الثاني من اتفاقية سايتس عام 1995، ثم أُدرجت كل أنواع الأكويلاريا والجيرينوبس عام 2004.",
   "src": [
    [
-    "PMC: Agarwood, the fragrant molecules of a wounded tree",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9181942/"
+    "Shivanand et al. (2022), Agarwood: The Fragrant Molecules of a Wounded Tree, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9181942/"
    ],
    [
-    "Springer: Artificial production of agarwood oil",
-    "https://link.springer.com/article/10.1007/s11101-017-9492-6"
+    "CITES: CoP13 Prop. 49 (PDF)",
+    "https://cites.org/sites/default/files/eng/cop/13/prop/E13-P49.pdf"
+   ],
+   [
+    "FAO: CITES listing of agarwood",
+    "https://www.fao.org/4/y5918e/y5918e10.htm"
    ]
   ]
  },
@@ -127,8 +155,12 @@
   "id": "oud-oil",
   "t": "دهن العود",
   "lat": "Oud oil",
-  "d": "الزيت المستخرج من خشب العود بالتقطير المائي. رائحته خشبية عميقة فيها دفء حيواني ونفحات بلسمية وجلدية ودخانية.",
+  "d": "الزيت المستخرج من خشب العود، وأغلب إنتاجه التجاري بالتقطير المائي. رائحته خشبية عميقة فيها دفء حيواني ونفحات بلسمية وجلدية ودخانية.",
   "src": [
+   [
+    "Mah & Looi (2025), Journal of Essential Oil Research (PDF)",
+    "https://expert.taylors.edu.my/file/rems/publication/106074_15162_1.pdf"
+   ],
    [
     "Givaudan: Agarwood Oil Thailand",
     "https://www.givaudan.com/print/2738296"
@@ -139,11 +171,15 @@
   "id": "ambergris",
   "t": "العنبر",
   "lat": "Ambergris",
-  "d": "مادة شمعية تتكوّن في أمعاء حوت العنبر، وتنوجد طافية في البحر أو على الشواطئ. وهي غير «العنبري» في العطور، لأن العنبري أكورد مركّب من مواد نباتية مثل اللادن والبنزوين والفانيلا.",
+  "d": "مادة شمعية تتكوّن في أمعاء حوت العنبر، وتوجد في قرابة حوت واحد من كل 100 حوت، وتنوجد طافية في البحر أو على الشواطئ. وهي غير «العنبري» في العطور، لأن العنبري أكورد مركّب من مواد نباتية مثل اللادن والبنزوين والفانيلا.",
   "src": [
    [
-    "Wikipedia: Ambergris",
-    "https://en.wikipedia.org/wiki/Ambergris"
+    "Clarke, R. (2006), The origin of ambergris, Latin American Journal of Aquatic Mammals",
+    "https://lajamjournal.org/index.php/lajam/article/view/231"
+   ],
+   [
+    "PMC: DNA analysis of jetsam ambergris",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7058951"
    ],
    [
     "Perfume Lounge: Amber in perfumery",
