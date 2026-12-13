@@ -349,7 +349,7 @@ def lex_card(g):
     srcs=g['src']+[s for s in c.get('src',[]) if s not in g['src']]
     sl='، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in srcs)
     ep=f'<p><a class="lxep" href="{c["ep"]}" target="_blank" rel="noopener">{L("شاهد حلقته في مكونات نوتات","Watch its Notat Ingredients episode")}</a></p>' if c.get('ep') else ''
-    return (f'<article class="rv lxg" id="{g["id"]}"><figure><img src="{src_img}" alt="{g["t"]}" loading="lazy"><figcaption>{c["cr"]}</figcaption></figure>'
+    return (f'<article class="rv lxg" id="{g["id"]}"><figure><img src="{src_img}" alt="{g["t"]}" loading="lazy"></figure>'
             f'<div><h3>{g["t"]}</h3><p class="lat">{c.get("sci","")}</p><dl>{dl}</dl><p style="margin:12px 0 0">{g["d"]}</p>{steps}{ep}'
             f'<p class="meta">{L("المصادر: ","Sources: ")}{sl}</p></div></article>')
 def lex_p():
