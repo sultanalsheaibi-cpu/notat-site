@@ -151,9 +151,9 @@
    ]
   ],
   "card": {
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kayu_Gaharu.jpg",
-   "cr": "Ichahahaha · CC BY 4.0 · Wikimedia Commons",
-   "crl": "https://commons.wikimedia.org/wiki/File:Kayu_Gaharu.jpg",
+   "img": "assets/lex/oud.jpg",
+   "cr": "Source: oudwoodvietnam.com",
+   "crl": "https://oudwoodvietnam.com/product-category/oud-wood-agarwood-chips/",
    "steps": [
     [
      "tree",
@@ -204,9 +204,9 @@
    ]
   ],
   "card": {
-   "img": "",
-   "cr": "Ittar Store / Unsplash",
-   "crl": "https://unsplash.com/photos/Ek2ESu2lJDQ",
+   "img": "assets/lex/oud-oil.jpg",
+   "cr": "Source: oudattar.co.uk",
+   "crl": "https://oudattar.co.uk/collections/oud-chips-burners/products/pure-oud-oil",
    "steps": [
     [
      "wood",
@@ -261,9 +261,9 @@
    ]
   ],
   "card": {
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ambergris.jpg",
-   "cr": "Peter Kaminski · CC BY 2.0 · Wikimedia Commons",
-   "crl": "https://commons.wikimedia.org/wiki/File:Ambergris.jpg",
+   "img": "assets/lex/ambergris.jpg",
+   "cr": "Source: ambergris.co.nz",
+   "crl": "https://www.ambergris.co.nz/beachcombing/look-a-like",
    "steps": [
     [
      "whale",
@@ -322,9 +322,9 @@
    ]
   ],
   "card": {
-   "img": "assets/lex/cistus.jpg",
-   "cr": "Henry Oakeley · CC BY 4.0 · Wellcome Collection",
-   "crl": "https://wellcomecollection.org/works/fhnqgfk9",
+   "img": "assets/lex/labdanum.jpg",
+   "cr": "Source: aromaticmedicineschool.com",
+   "crl": "https://aromaticmedicineschool.com/labdanum-cistus-resin/",
    "steps": [
     [
      "shrub",
@@ -379,9 +379,9 @@
    ]
   ],
   "card": {
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kemenyan_110112-11054_tdp.jpg",
-   "cr": "Wikimedia Commons",
-   "crl": "https://commons.wikimedia.org/wiki/File:Kemenyan_110112-11054_tdp.jpg",
+   "img": "assets/lex/benzoin.jpg",
+   "cr": "Source: etsy.com",
+   "crl": "https://www.etsy.com/listing/4622564311/benzoin-resin-o-pure-al-jaoui-white-jwy",
    "steps": [
     [
      "tree",
@@ -432,9 +432,9 @@
    ]
   ],
   "card": {
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Vanilla_6beans.JPG",
-   "cr": "B.navez · CC BY-SA 3.0 · Wikimedia Commons",
-   "crl": "https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG",
+   "img": "assets/lex/vanilla.jpg",
+   "cr": "Source: instagram.com",
+   "crl": "https://www.instagram.com/p/DQLvr4WjVhX/",
    "steps": [
     [
      "flower",
@@ -497,9 +497,9 @@
    ]
   ],
   "card": {
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tonka_Beans.jpg",
-   "cr": "Mecredis / Fred Benenson · CC BY-SA 3.0 · Wikimedia Commons",
-   "crl": "https://commons.wikimedia.org/wiki/File:Tonka_Beans.jpg",
+   "img": "assets/lex/coumarin.jpg",
+   "cr": "Source: kurtscheller.pl",
+   "crl": "http://www.kurtscheller.pl/",
    "steps": [
     [
      "pod",
