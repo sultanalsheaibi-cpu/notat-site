@@ -24,6 +24,7 @@ INIT = [("film","الأفلام الوثائقية","الأفلام","films.html
         ("comm","مجتمع نوتات","المجتمع","community.html","--d","--o","hands_vial.jpg", f"{len(comm)} لقاء" if comm else "قريبًا"),
         ("news","أخبار نوتات","الأخبار","news.html","--w","--o","hero_rose.jpg", "يومية" if news else "قريبًا"),
         ("ing","مكونات نوتات","المكوّنات","ingredients.html","--o","--w","pat_rose.jpg", f"{len(ingv)} حلقات" if ingv else "قريبًا"),
+        ("lex","معجم نوتات العطري","المعجم","lexicon.html","--d","--o","pat_luban.jpg","مرجع"),
         ("bull","النشرة الاقتصادية","النشرة","bulletin.html","--m","--w","pat_oud.jpg", f"العدد {len(bull)}" if bull else "قريبًا"),
         ("mom","لحظات مفصلية","لحظات مفصلية","moments.html","--o","--p","hero_oud.jpg", f"{len(moms)} مقالات" if moms else "قريبًا"),
         ("lisan","لسان معتسال","لسان معتسال","lisan.html","--p","--o","najd_door.jpg","المنتج الأول")]
@@ -38,8 +39,8 @@ def navx(cur=""):
 
 CSS2 = CSS + '''
 .nav ul{gap:18px;font-size:15px}
-.grid6.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g4 .cover .w{font-size:40px}
-@media (max-width:1100px){.grid6.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid6.g4{grid-template-columns:repeat(3,minmax(0,1fr))}.g4 .cover .w{font-size:40px}
+@media (max-width:1100px){.grid6.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid6.g4>:last-child:nth-child(odd){grid-column:1/-1}}
 .art{max-width:760px;margin:0 auto}.art .kicker{font-weight:700;color:var(--m)}.art h1{font-family:R,serif;font-weight:400;font-size:clamp(44px,6vw,80px);line-height:1.3;margin:10px 0}.art .dek{font-size:clamp(20px,2vw,24px);line-height:1.6}.art .by{border-block:1px solid var(--b);padding:12px 0;font-size:15px;display:flex;gap:18px;flex-wrap:wrap}.art figure{margin:34px 0}.art figure img{border-radius:24px;width:100%}.art figcaption{font-size:15px;color:var(--m);margin-top:8px}.art .body p{font-size:19px;line-height:1.9}.art .pull{font-family:R,serif;font-size:clamp(28px,3vw,38px);line-height:1.5;border-inline-start:3px solid var(--p);padding-inline-start:20px;margin:34px 0}.ph{background:var(--d);border-radius:6px;padding:0 6px;color:var(--m)}
 @media (max-width:1499px){.dnav{display:none}.mnav{display:block}.mnav[open]{width:100%}.mnav[open] summary{float:left}}
 .cover.wbg{border:1.5px solid var(--o)}
@@ -97,8 +98,8 @@ def home():
 <h1>خلف كل عطر حكاية، وفي نوتات نلتقي بأصحابها.</h1>
 <p class="lead hlead">نوتات منصة إعلامية معرفية تُعنى بثقافة العطور والعود، وتقدّم قصصها ومعارفها عبر اللقاءات والحوارات والأفلام الوثائقية.</p>
 </div></section>
-<section class="sec" id="initiatives" style="padding-top:10px"><div class="wrap"><span class="cap" style="background:var(--d)">المبادرات</span><h2 class="h2" style="margin-top:14px">مبادرات نوتات، كل وحدة بلونها</h2><p class="lead">أفلام وثائقية، وبودكاست، ولقاءات المجتمع، وأخبار يومية، ومقاطع المكوّنات، ونشرة اقتصادية، ومقالات «لحظات مفصلية»، ولسان معتسال.</p>{legend2()}
-<div class="grid6 g4">{''.join(cover2(k) for k in ["film","pod","comm","news","ing","bull","mom","lisan"])}</div></div></section>
+<section class="sec" id="initiatives" style="padding-top:10px"><div class="wrap"><span class="cap" style="background:var(--d)">المبادرات</span><h2 class="h2" style="margin-top:14px">مبادرات نوتات، كل وحدة بلونها</h2><p class="lead">أفلام وثائقية، وبودكاست، ولقاءات المجتمع، وأخبار يومية، ومقاطع المكوّنات، ومعجمًا عطريًا، ونشرة اقتصادية، ومقالات «لحظات مفصلية»، ولسان معتسال.</p>{legend2()}
+<div class="grid6 g4">{''.join(cover2(k) for k in ["film","pod","comm","news","ing","lex","bull","mom","lisan"])}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="feat rv" style="border-top:2px solid var(--o)">{thumb(latest["yt"], latest["guest"])}<div><p class="meta">أحدث حلقة · {dt(latest["date"])}</p><h2>{latest["guest"]}</h2><p>{latest["topic"]}</p><a class="btn ghost" href="podcast.html">كل الحلقات</a></div></div></div></section>
 <section class="sec" id="lisan" style="background:var(--p)"><div class="wrap split"><div class="rv"><span class="cap" style="background:var(--o);color:var(--w)">منتجنا الأول · قريبًا</span><div style="margin-top:26px">{LISAN_DICT.replace("مدخل من المعجم · مثال توضيحي","نوتات · المنتج الأول")}</div>{stats_html()}<p style="margin-top:30px"><a class="btn" href="lisan.html">صفحة لسان معتسال</a></p></div><img class="rv" src="{A}najd_door.jpg" alt="باب نجدي ملوّن في جدار طين" style="border-radius:28px;aspect-ratio:4/5;object-fit:cover;width:100%"></div></section>
 <section class="sec q"><div class="wrap"><span class="cap" style="background:var(--w)">السؤال الكبير</span><h2 style="margin-top:20px">وش أول ذكرى عطرية في طفولتك؟</h2><form onsubmit="event.preventDefault()"><label class="sr" for="ans">جوابك</label><input id="ans" placeholder="اكتب ذكرتك بكلمتين"><button class="btn" type="submit">شاركها</button></form></div></section>
