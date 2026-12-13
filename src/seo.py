@@ -89,7 +89,7 @@ for page, lang, path in files():
     h = re.sub(r'<meta name="description"[^>]*>', '', h)
     e = lambda s: html.escape(s, quote=True)
     u = url(page, lang)
-    tags = (f'<!--seo--><meta name="description" content="{e(d)}"><link rel="canonical" href="{u}">'
+    tags = (f'<!--seo--><meta name="google-site-verification" content="-yba9xJloX-1cRwaU9yO8TT7yGmUGPwt4bfQi8bwmEU"><meta name="description" content="{e(d)}"><link rel="canonical" href="{u}">'
             f'<meta property="og:type" content="{"article" if page.startswith("moment-") else "website"}"><meta property="og:site_name" content="{"نوتات" if lang == "ar" else "Notat"}">'
             f'<meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:url" content="{u}">'
             f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
