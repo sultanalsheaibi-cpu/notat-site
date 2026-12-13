@@ -379,9 +379,9 @@
    ]
   ],
   "card": {
-   "img": "",
-   "cr": "",
-   "crl": "",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kemenyan_110112-11054_tdp.jpg",
+   "cr": "Wikimedia Commons",
+   "crl": "https://commons.wikimedia.org/wiki/File:Kemenyan_110112-11054_tdp.jpg",
    "steps": [
     [
      "tree",
