@@ -149,7 +149,44 @@
     "FAO: CITES listing of agarwood",
     "https://www.fao.org/4/y5918e/y5918e10.htm"
    ]
-  ]
+  ],
+  "card": {
+   "img": "assets/lex/oud.jpg",
+   "cr": "بخور من العود في وعاء خزفي · Declan Sun / Unsplash",
+   "crl": "https://unsplash.com/photos/ggwjPW1zLGE",
+   "steps": [
+    [
+     "tree",
+     "شجرة أكويلاريا"
+    ],
+    [
+     "cut",
+     "جرح وإصابة فطرية"
+    ],
+    [
+     "drop",
+     "راتنج يتكوّن في الخشب"
+    ],
+    [
+     "wood",
+     "خشب العود"
+    ]
+   ],
+   "price": "العود البري درجة أولى: 7,300 إلى 52,000 دولار للكيلو. عود المزارع درجة أولى: 1,300 إلى 2,500 دولار.",
+   "conf": "ضعيفة: نطاق استرشادي من موقع تسعير متخصص، والسعر يختلف كثيرًا حسب نسبة الراتنج والمنشأ.",
+   "countries": "أكبر المصدّرين: إندونيسيا، تايلند، فيتنام، ماليزيا، بنغلاديش، لاوس. وأكبر المستوردين: السعودية والإمارات وتايوان وسنغافورة.",
+   "companies": "ما لقينا مصدرًا موثوقًا يسمّي أكبر الشركات المنتجة؛ الإنتاج موزّع بين مزارع ومقطّرين كثيرين.",
+   "src": [
+    [
+     "Agarwood.com: indicative price ranges 2026",
+     "https://www.agarwood.com/"
+    ],
+    [
+     "Mongabay (2025), on Thompson et al. agarwood trade study",
+     "https://news.mongabay.com/2025/04/global-agarwood-trade-heavily-dependent-on-wild-threatened-trees-study/"
+    ]
+   ]
+  }
  },
  {
   "id": "oud-oil",
@@ -165,7 +202,44 @@
     "Givaudan: Agarwood Oil Thailand",
     "https://www.givaudan.com/print/2738296"
    ]
-  ]
+  ],
+  "card": {
+   "img": "assets/lex/oud-oil.jpg",
+   "cr": "Ittar Store / Unsplash",
+   "crl": "https://unsplash.com/photos/Ek2ESu2lJDQ",
+   "steps": [
+    [
+     "wood",
+     "خشب العود"
+    ],
+    [
+     "soak",
+     "نقع وطحن"
+    ],
+    [
+     "still",
+     "تقطير مائي"
+    ],
+    [
+     "drop",
+     "دهن العود"
+    ]
+   ],
+   "price": "عادة 5,000 إلى 10,000 دولار للكيلو، والدهن الصافي المقطّر بالطلب يصل 30,000 دولار. ومراجعة لسايتس (2022) تذكر 40,000 إلى 50,000 دولار للتر.",
+   "conf": "ضعيفة إلى متوسطة: أرقام تجارية نقلها TRAFFIC ومراجعة سايتس، وما فيه سعر سوق رسمي.",
+   "countries": "نفس دول العود: إندونيسيا وتايلند وفيتنام وماليزيا وبنغلاديش ولاوس، ومعها الهند وكمبوديا كمناطق نمو للأكويلاريا.",
+   "companies": "ما لقينا مصدرًا موثوقًا يسمّي أكبر المنتجين.",
+   "src": [
+    [
+     "Scento (2026), citing TRAFFIC and a CITES review",
+     "https://www.scento.com/blog/perfume-ingredient-prices-2026"
+    ],
+    [
+     "CITES: CoP19 Inf. 12, ITTO agarwood review (PDF)",
+     "https://cites.org/sites/default/files/documents/E-CoP19-Inf-12.pdf"
+    ]
+   ]
+  }
  },
  {
   "id": "ambergris",
@@ -185,6 +259,279 @@
     "Perfume Lounge: Amber in perfumery",
     "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
    ]
-  ]
+  ],
+  "card": {
+   "img": "",
+   "cr": "",
+   "crl": "",
+   "steps": [
+    [
+     "whale",
+     "حوت العنبر"
+    ],
+    [
+     "mass",
+     "كتلة تتكوّن في الأمعاء"
+    ],
+    [
+     "wave",
+     "تطفو في البحر سنوات"
+    ],
+    [
+     "shore",
+     "تُجمع من الشواطئ"
+    ]
+   ],
+   "price": "ما له سعر سوق رسمي. التجار يعرضون العنبر الأبيض (أعلى درجة) بين 28 و32 دولارًا للغرام، أي قرابة 28,000 إلى 32,000 دولار للكيلو.",
+   "conf": "متوسطة: أسعار معلنة من تجار، وكل قطعة تُسعَّر لوحدها حسب رائحتها.",
+   "countries": "ما له دول منتجة؛ يُعثر عليه على السواحل. ومن العينات اللي حللتها دراسة علمية: نيوزيلندا وسريلانكا وهولندا.",
+   "companies": "ما فيه شركات منتجة؛ يجمعه أفراد ويبيعه تجار.",
+   "src": [
+    [
+     "Passion Parfum: no official price for ambergris",
+     "https://passion-parfum.com/en/blogs/la-parfumerie-dans-tous-ses-styles/what-is-ambergris"
+    ],
+    [
+     "Ambergris Connect: grades and prices",
+     "https://ambergrisconnect.com/buyambergris.html"
+    ],
+    [
+     "Raw Ambergris: prices by grade",
+     "https://rawambergris.com/"
+    ],
+    [
+     "PMC: DNA analysis of jetsam ambergris",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7058951"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "labdanum",
+  "t": "اللادن",
+  "lat": "Labdanum",
+  "d": "راتنج لزج يغطي أوراق شجيرة القستوس (Cistus ladanifer) وسيقانها الصغيرة، وهو من أهم مواد الأكورد العنبري وعائلة الشيبر.",
+  "src": [
+   [
+    "Mediavilla et al. (2021), Molecules (PMC)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073065"
+   ],
+   [
+    "Miguel (2025), Molecules",
+    "https://www.mdpi.com/1420-3049/30/22/4425"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/labdanum.jpg",
+   "cr": "نوتات: سلسلة مكونات عطرية",
+   "crl": "https://www.youtube.com/watch?v=Lnz6iK3og24",
+   "steps": [
+    [
+     "shrub",
+     "شجيرة القستوس"
+    ],
+    [
+     "pot",
+     "غلي الأغصان بماء قلوي"
+    ],
+    [
+     "drop",
+     "صمغ اللادن الخام"
+    ],
+    [
+     "flask",
+     "استخلاص المطلق"
+    ]
+   ],
+   "price": "مطلق اللادن الإسباني عند روبرتيه: 267 يورو للكيلو (قرابة 290 دولارًا)، عند شراء كيلو واحد.",
+   "conf": "عالية: سعر قائمة من شركة منتجة، بتاريخ ديسمبر 2026، والتحويل بسعر صرف قرابة 1.085 دولار لليورو.",
+   "countries": "إسبانيا، والأندلس أكبر منطقة منتجة، مع نشاط قليل في البرتغال وفرنسا والمغرب.",
+   "companies": "روبرتيه (فرنسا)، ولانديما (مصنع في إسبانيا)، وكلاهما يبيع لادن منشؤه إسبانيا.",
+   "src": [
+    [
+     "Robertet: Labdanum Absolute, Spain",
+     "https://www.e-robertet.com/en/labdanum-absolute-spain.html"
+    ],
+    [
+     "Landema: Labdanum absolute",
+     "https://landema.com/en-us/our-extracts/labdanum-absolute"
+    ],
+    [
+     "Mediavilla et al. (2021), Molecules (PMC)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073065"
+    ],
+    [
+     "Pound Sterling Live: EUR/USD December 2026",
+     "https://www.poundsterlinglive.com/data/currencies/eur-pairs/EURUSD-exchange-rate/history/2026"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "benzoin",
+  "t": "البنزوين (الجاوي)",
+  "lat": "Benzoin",
+  "d": "راتنج بلسمي يسيل من لحاء أشجار الستايركس لما يُجرح. نوعان تجاريان: بنزوين سيام من شجرة Styrax tonkinensis، وبنزوين سومطرة من Styrax benzoin وStyrax paralleloneurum. رائحته دافئة فيها حلاوة قريبة من الفانيلا.",
+  "src": [
+   [
+    "FAO (2001), Monograph on Benzoin",
+    "https://www.fao.org/3/AC776E/ac776e07.htm"
+   ]
+  ],
+  "card": {
+   "img": "",
+   "cr": "",
+   "crl": "",
+   "steps": [
+    [
+     "tree",
+     "شجرة الستايركس"
+    ],
+    [
+     "cut",
+     "جرح اللحاء"
+    ],
+    [
+     "drop",
+     "راتنج يتصلّب على الشجرة"
+    ],
+    [
+     "flask",
+     "ريزينويد بالمذيبات"
+    ]
+   ],
+   "price": "ريزينويد بنزوين سيام (لاوس) عند روبرتيه: 227 يورو للكيلو (قرابة 246 دولارًا)، عند شراء كيلو واحد.",
+   "conf": "عالية: سعر قائمة من شركة منتجة، بتاريخ ديسمبر 2026.",
+   "countries": "بنزوين سيام: لاوس (قرابة 50 طنًا في السنة) وكميات أقل من فيتنام. بنزوين سومطرة: إندونيسيا (قرابة 1,000 طن في السنة).",
+   "companies": "روبرتيه ولانديما (فرنسا)، وكلاهما يبيع بنزوين من لاوس.",
+   "src": [
+    [
+     "Robertet: Benzoin Siam resinoid, Laos",
+     "https://www.e-robertet.com/en/benzoin-siam-resinoid-laos.html"
+    ],
+    [
+     "Landema: Benzoin Siam resinoid",
+     "https://landema.com/en-us/our-extracts/benzoin-siam-pure-resinoid"
+    ],
+    [
+     "FAO (2001), Monograph on Benzoin",
+     "https://www.fao.org/3/AC776E/ac776e07.htm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "vanilla",
+  "t": "الفانيلا",
+  "lat": "Vanilla",
+  "d": "قرون نبات أوركيد الفانيلا (Vanilla planifolia) بعد معالجتها وتجفيفها. ويُستخرج منها مطلق الفانيلا للعطور بالاستخلاص بالمذيبات.",
+  "src": [
+   [
+    "Givaudan: Vanilla Absolute Madagascar",
+    "https://www.givaudan.com/print/2738741"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vanilla.jpg",
+   "cr": "Jocelyn Morales / Unsplash",
+   "crl": "https://unsplash.com/photos/TYA9f8hYEX4",
+   "steps": [
+    [
+     "flower",
+     "زهرة أوركيد تُلقّح يدويًا"
+    ],
+    [
+     "pod",
+     "قرون خضراء"
+    ],
+    [
+     "sun",
+     "معالجة وتجفيف"
+    ],
+    [
+     "flask",
+     "مطلق بالمذيبات"
+    ]
+   ],
+   "price": "ما لقينا سعرًا منشورًا لمطلق الفانيلا. المتاح سعر القرون: متوسط سعر تصدير فانيلا مدغشقر 38 دولارًا للكيلو في الربع الأخير من 2025.",
+   "conf": "متوسطة للقرون (رقم البنك المركزي في مدغشقر منقول عبر مصدر ثانوي)، وغير متوفر للمطلق.",
+   "countries": "حسب الفاو (2020): مدغشقر 2,975 طنًا (39٪)، إندونيسيا 2,306 أطنان (30٪)، المكسيك 589، بابوا غينيا الجديدة 495، الصين 433.",
+   "companies": "بيولاند (مصنع في أمبانجا بمدغشقر)، وجيفودان وروبرتيه (مطلقات فانيلا منشؤها مدغشقر).",
+   "src": [
+    [
+     "Scento (2026), citing the Central Bank of Madagascar",
+     "https://www.scento.com/blog/perfume-ingredient-prices-2026"
+    ],
+    [
+     "Pacific Trade Invest, FAOSTAT 2020 table",
+     "https://pacifictradeinvest.com/stories/focus/industry-story-concerns-for-the-worldwide-vanilla-market-1"
+    ],
+    [
+     "Biolandes: Vanilla E200",
+     "https://www.biolandes.com/en/product/vanilla-e200"
+    ],
+    [
+     "Givaudan: Vanilla Absolute Madagascar",
+     "https://www.givaudan.com/print/2738741"
+    ],
+    [
+     "Robertet: Vanilla Madagascar CO2 Absolute",
+     "https://matieres-premieres.robertet.com/vanilla-madagascar-co2-absolute"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "coumarin",
+  "t": "الكومارين",
+  "lat": "Coumarin",
+  "d": "جزيء عطري رائحته قريبة من التبن والفانيلا، يوجد طبيعيًا في حبوب التونكا، وأغلب المستخدم اليوم مصنّع كيميائيًا. وهو أساس عائلة الفوجير.",
+  "src": [
+   [
+    "Wikipedia: Coumarin",
+    "https://en.wikipedia.org/wiki/Coumarin"
+   ],
+   [
+    "Fons et al., Fougères et parfumerie (HAL)",
+    "https://hal.umontpellier.fr/hal-02264762/document"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tonka.jpg",
+   "cr": "نوتات: سلسلة مكونات عطرية",
+   "crl": "https://www.youtube.com/watch?v=Ucz-3ZR1fa0",
+   "steps": [
+    [
+     "pod",
+     "حبوب التونكا (المصدر الطبيعي)"
+    ],
+    [
+     "flask",
+     "تصنيع كيميائي"
+    ],
+    [
+     "crystal",
+     "بلورات الكومارين"
+    ]
+   ],
+   "price": "الكومارين المصنّع: 5 إلى 25 دولارًا للكيلو في عروض موردين صينيين للكميات.",
+   "conf": "ضعيفة: عروض على منصة تجارة إلكترونية، مو أسعار عقود.",
+   "countries": "الصين (قرابة 70٪ من الإنتاج العالمي) والهند (قرابة 21٪).",
+   "companies": "من الهند: Atlas Fine Chemicals وOmkar Speciality Chemicals وN.S. Chemicals. ومن الصين: Yingyang وAnhui Jinpeng وChina Tuhsu.",
+   "src": [
+    [
+     "APO Research summary (MarketResearch.com)",
+     "https://www.marketresearch.com/APO-Research-Inc-v4273/Coumarin-Research-36316222"
+    ],
+    [
+     "Deep Insights Research summary (MarketResearch.com)",
+     "https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Coumarin-Research-Competitive-Technology-41805341"
+    ],
+    [
+     "Made-in-China: coumarin listings",
+     "https://www.made-in-china.com/manufacturers/coumarin-price.html"
+    ]
+   ]
+  }
  }
 ]

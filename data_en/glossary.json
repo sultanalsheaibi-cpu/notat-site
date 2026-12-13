@@ -149,7 +149,44 @@
     "FAO: CITES listing of agarwood",
     "https://www.fao.org/4/y5918e/y5918e10.htm"
    ]
-  ]
+  ],
+  "card": {
+   "img": "assets/lex/oud.jpg",
+   "cr": "Agarwood incense in a porcelain bowl · Declan Sun / Unsplash",
+   "crl": "https://unsplash.com/photos/ggwjPW1zLGE",
+   "steps": [
+    [
+     "tree",
+     "Aquilaria tree"
+    ],
+    [
+     "cut",
+     "Wound and fungal infection"
+    ],
+    [
+     "drop",
+     "Resin forms in the wood"
+    ],
+    [
+     "wood",
+     "Agarwood"
+    ]
+   ],
+   "price": "Wild grade A: USD 7,300–52,000 per kg. Plantation grade A: USD 1,300–2,500.",
+   "conf": "Low: an indicative range from a specialist pricing site; prices vary widely with resin content and origin.",
+   "countries": "Top exporters: Indonesia, Thailand, Vietnam, Malaysia, Bangladesh, Laos. Top importers: Saudi Arabia, the UAE, Taiwan and Singapore.",
+   "companies": "No reliable source names the largest producers; production is spread across many plantations and distillers.",
+   "src": [
+    [
+     "Agarwood.com: indicative price ranges 2026",
+     "https://www.agarwood.com/"
+    ],
+    [
+     "Mongabay (2025), on Thompson et al. agarwood trade study",
+     "https://news.mongabay.com/2025/04/global-agarwood-trade-heavily-dependent-on-wild-threatened-trees-study/"
+    ]
+   ]
+  }
  },
  {
   "id": "oud-oil",
@@ -165,7 +202,44 @@
     "Givaudan: Agarwood Oil Thailand",
     "https://www.givaudan.com/print/2738296"
    ]
-  ]
+  ],
+  "card": {
+   "img": "assets/lex/oud-oil.jpg",
+   "cr": "Ittar Store / Unsplash",
+   "crl": "https://unsplash.com/photos/Ek2ESu2lJDQ",
+   "steps": [
+    [
+     "wood",
+     "Agarwood"
+    ],
+    [
+     "soak",
+     "Soaking and grinding"
+    ],
+    [
+     "still",
+     "Hydrodistillation"
+    ],
+    [
+     "drop",
+     "Oud oil"
+    ]
+   ],
+   "price": "Typically USD 5,000–10,000 per kg, with pure made-to-order oil reaching USD 30,000. A 2022 CITES review cites USD 40,000–50,000 per litre.",
+   "conf": "Low to medium: trade quotes reported by TRAFFIC and a CITES review; there is no official market price.",
+   "countries": "The agarwood countries: Indonesia, Thailand, Vietnam, Malaysia, Bangladesh and Laos, plus India and Cambodia as Aquilaria range states.",
+   "companies": "No reliable source names the largest producers.",
+   "src": [
+    [
+     "Scento (2026), citing TRAFFIC and a CITES review",
+     "https://www.scento.com/blog/perfume-ingredient-prices-2026"
+    ],
+    [
+     "CITES: CoP19 Inf. 12, ITTO agarwood review (PDF)",
+     "https://cites.org/sites/default/files/documents/E-CoP19-Inf-12.pdf"
+    ]
+   ]
+  }
  },
  {
   "id": "ambergris",
@@ -185,6 +259,279 @@
     "Perfume Lounge: Amber in perfumery",
     "https://www.perfumelounge.eu/scent-stories/amber-in-perfumery"
    ]
-  ]
+  ],
+  "card": {
+   "img": "",
+   "cr": "",
+   "crl": "",
+   "steps": [
+    [
+     "whale",
+     "Sperm whale"
+    ],
+    [
+     "mass",
+     "Mass forms in the intestine"
+    ],
+    [
+     "wave",
+     "Floats at sea for years"
+    ],
+    [
+     "shore",
+     "Collected from beaches"
+    ]
+   ],
+   "price": "No official market price. Dealers list white ambergris (the top grade) at USD 28–32 per gram, about USD 28,000–32,000 per kg.",
+   "conf": "Medium: dealers’ listed prices; each piece is priced individually by its smell.",
+   "countries": "There are no producing countries; it is found on coastlines. Samples analysed in one study came from New Zealand, Sri Lanka and the Netherlands.",
+   "companies": "No producing companies; it is collected by individuals and sold by dealers.",
+   "src": [
+    [
+     "Passion Parfum: no official price for ambergris",
+     "https://passion-parfum.com/en/blogs/la-parfumerie-dans-tous-ses-styles/what-is-ambergris"
+    ],
+    [
+     "Ambergris Connect: grades and prices",
+     "https://ambergrisconnect.com/buyambergris.html"
+    ],
+    [
+     "Raw Ambergris: prices by grade",
+     "https://rawambergris.com/"
+    ],
+    [
+     "PMC: DNA analysis of jetsam ambergris",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7058951"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "labdanum",
+  "t": "Labdanum",
+  "lat": "اللادن",
+  "d": "A sticky resin covering the leaves and young stems of the rockrose shrub (Cistus ladanifer), and a key material of the amber accord and the chypre family.",
+  "src": [
+   [
+    "Mediavilla et al. (2021), Molecules (PMC)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073065"
+   ],
+   [
+    "Miguel (2025), Molecules",
+    "https://www.mdpi.com/1420-3049/30/22/4425"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/labdanum.jpg",
+   "cr": "Notat: Fragrance Ingredients series",
+   "crl": "https://www.youtube.com/watch?v=Lnz6iK3og24",
+   "steps": [
+    [
+     "shrub",
+     "Rockrose shrub"
+    ],
+    [
+     "pot",
+     "Branches boiled in alkaline water"
+    ],
+    [
+     "drop",
+     "Raw labdanum gum"
+    ],
+    [
+     "flask",
+     "Absolute extraction"
+    ]
+   ],
+   "price": "Spanish labdanum absolute at Robertet: EUR 267 per kg (about USD 290) for a 1 kg purchase.",
+   "conf": "High: a producer’s list price, December 2026, converted at about USD 1.085 per euro.",
+   "countries": "Spain, with Andalusia the main producing region, and little activity in Portugal, France and Morocco.",
+   "companies": "Robertet (France) and Landema (facility in Spain), both selling Spanish-origin labdanum.",
+   "src": [
+    [
+     "Robertet: Labdanum Absolute, Spain",
+     "https://www.e-robertet.com/en/labdanum-absolute-spain.html"
+    ],
+    [
+     "Landema: Labdanum absolute",
+     "https://landema.com/en-us/our-extracts/labdanum-absolute"
+    ],
+    [
+     "Mediavilla et al. (2021), Molecules (PMC)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073065"
+    ],
+    [
+     "Pound Sterling Live: EUR/USD December 2026",
+     "https://www.poundsterlinglive.com/data/currencies/eur-pairs/EURUSD-exchange-rate/history/2026"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "benzoin",
+  "t": "Benzoin",
+  "lat": "البنزوين (الجاوي)",
+  "d": "A balsamic resin that flows from the bark of Styrax trees when tapped. Two commercial types: Siam benzoin from Styrax tonkinensis, and Sumatra benzoin from Styrax benzoin and Styrax paralleloneurum. Its scent is warm, with a vanilla-like sweetness.",
+  "src": [
+   [
+    "FAO (2001), Monograph on Benzoin",
+    "https://www.fao.org/3/AC776E/ac776e07.htm"
+   ]
+  ],
+  "card": {
+   "img": "",
+   "cr": "",
+   "crl": "",
+   "steps": [
+    [
+     "tree",
+     "Styrax tree"
+    ],
+    [
+     "cut",
+     "Bark tapping"
+    ],
+    [
+     "drop",
+     "Resin hardens on the tree"
+    ],
+    [
+     "flask",
+     "Solvent resinoid"
+    ]
+   ],
+   "price": "Siam benzoin resinoid (Laos) at Robertet: EUR 227 per kg (about USD 246) for a 1 kg purchase.",
+   "conf": "High: a producer’s list price, December 2026.",
+   "countries": "Siam benzoin: Laos (about 50 tonnes a year), with smaller amounts from Vietnam. Sumatra benzoin: Indonesia (about 1,000 tonnes a year).",
+   "companies": "Robertet and Landema (France), both selling benzoin from Laos.",
+   "src": [
+    [
+     "Robertet: Benzoin Siam resinoid, Laos",
+     "https://www.e-robertet.com/en/benzoin-siam-resinoid-laos.html"
+    ],
+    [
+     "Landema: Benzoin Siam resinoid",
+     "https://landema.com/en-us/our-extracts/benzoin-siam-pure-resinoid"
+    ],
+    [
+     "FAO (2001), Monograph on Benzoin",
+     "https://www.fao.org/3/AC776E/ac776e07.htm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "vanilla",
+  "t": "Vanilla",
+  "lat": "الفانيلا",
+  "d": "The cured, dried pods of the vanilla orchid (Vanilla planifolia). Vanilla absolute for perfumery is obtained from them by solvent extraction.",
+  "src": [
+   [
+    "Givaudan: Vanilla Absolute Madagascar",
+    "https://www.givaudan.com/print/2738741"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vanilla.jpg",
+   "cr": "Jocelyn Morales / Unsplash",
+   "crl": "https://unsplash.com/photos/TYA9f8hYEX4",
+   "steps": [
+    [
+     "flower",
+     "Orchid flower, hand-pollinated"
+    ],
+    [
+     "pod",
+     "Green pods"
+    ],
+    [
+     "sun",
+     "Curing and drying"
+    ],
+    [
+     "flask",
+     "Solvent absolute"
+    ]
+   ],
+   "price": "No published price was found for vanilla absolute. For the pods, Madagascar’s average vanilla export price was USD 38 per kg in Q4 2025.",
+   "conf": "Medium for pods (Central Bank of Madagascar figure, relayed by a secondary source); not available for the absolute.",
+   "countries": "FAOSTAT (2020): Madagascar 2,975 t (39%), Indonesia 2,306 t (30%), Mexico 589 t, Papua New Guinea 495 t, China 433 t.",
+   "companies": "Biolandes (factory in Ambanja, Madagascar), Givaudan and Robertet (Madagascar vanilla absolutes).",
+   "src": [
+    [
+     "Scento (2026), citing the Central Bank of Madagascar",
+     "https://www.scento.com/blog/perfume-ingredient-prices-2026"
+    ],
+    [
+     "Pacific Trade Invest, FAOSTAT 2020 table",
+     "https://pacifictradeinvest.com/stories/focus/industry-story-concerns-for-the-worldwide-vanilla-market-1"
+    ],
+    [
+     "Biolandes: Vanilla E200",
+     "https://www.biolandes.com/en/product/vanilla-e200"
+    ],
+    [
+     "Givaudan: Vanilla Absolute Madagascar",
+     "https://www.givaudan.com/print/2738741"
+    ],
+    [
+     "Robertet: Vanilla Madagascar CO2 Absolute",
+     "https://matieres-premieres.robertet.com/vanilla-madagascar-co2-absolute"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "coumarin",
+  "t": "Coumarin",
+  "lat": "الكومارين",
+  "d": "An aroma molecule with a hay- and vanilla-like scent, found naturally in tonka beans; most of what is used today is synthesised. It is the backbone of the fougère family.",
+  "src": [
+   [
+    "Wikipedia: Coumarin",
+    "https://en.wikipedia.org/wiki/Coumarin"
+   ],
+   [
+    "Fons et al., Fougères et parfumerie (HAL)",
+    "https://hal.umontpellier.fr/hal-02264762/document"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tonka.jpg",
+   "cr": "Notat: Fragrance Ingredients series",
+   "crl": "https://www.youtube.com/watch?v=Ucz-3ZR1fa0",
+   "steps": [
+    [
+     "pod",
+     "Tonka beans (natural source)"
+    ],
+    [
+     "flask",
+     "Chemical synthesis"
+    ],
+    [
+     "crystal",
+     "Coumarin crystals"
+    ]
+   ],
+   "price": "Synthetic coumarin: USD 5–25 per kg in Chinese suppliers’ bulk listings.",
+   "conf": "Low: listings on a B2B marketplace, not contract prices.",
+   "countries": "China (about 70% of world output) and India (about 21%).",
+   "companies": "India: Atlas Fine Chemicals, Omkar Speciality Chemicals, N.S. Chemicals. China: Yingyang, Anhui Jinpeng, China Tuhsu.",
+   "src": [
+    [
+     "APO Research summary (MarketResearch.com)",
+     "https://www.marketresearch.com/APO-Research-Inc-v4273/Coumarin-Research-36316222"
+    ],
+    [
+     "Deep Insights Research summary (MarketResearch.com)",
+     "https://www.marketresearch.com/Deep-Insights-Research-Co-DIR-v4285/Global-Coumarin-Research-Competitive-Technology-41805341"
+    ],
+    [
+     "Made-in-China: coumarin listings",
+     "https://www.made-in-china.com/manufacturers/coumarin-price.html"
+    ]
+   ]
+  }
  }
 ]

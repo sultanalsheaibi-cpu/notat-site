@@ -318,11 +318,49 @@ def lodore_p():
 <div class="stores">{st}</div><p class="meta" style="margin-top:22px">صور الفروع والتعريف مأخوذة بتصرّف من موقع لودوريه.</p></div></section>"""
     return buildx('lodore.html', main)
 
+LXI={'tree':'<path d="M12 22v-7M12 15c-4 0-6-3-6-6a6 6 0 0 1 12 0c0 3-2 6-6 6z"/>',
+'cut':'<path d="M4 20 20 4M14 4h6v6"/><path d="M6 12l6 6"/>',
+'drop':'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',
+'wood':'<path d="M4 15l9-9 7 3-9 9z"/><path d="M8 11l5 5"/>',
+'soak':'<path d="M4 10h16l-2 10H6z"/><path d="M8 6c0-2 2-2 2-4M14 6c0-2 2-2 2-4"/>',
+'still':'<path d="M6 21h8a4 4 0 0 0 0-8H6z"/><path d="M10 13V8h8l2 3"/><path d="M20 11v5"/>',
+'whale':'<path d="M3 13c2-4 8-6 13-3l5-3-1 5c-2 5-10 7-15 4"/><circle cx="8" cy="12" r=".6"/>',
+'mass':'<circle cx="12" cy="12" r="6"/><path d="M9 11c1-1 2-1 3 0M12 14c1 1 2 1 3 0"/>',
+'wave':'<path d="M2 12c3-3 5 3 8 0s5 3 8 0 3 0 4 0M2 17c3-3 5 3 8 0s5 3 8 0"/>',
+'shore':'<path d="M2 18h20M4 14c4-3 8-3 12 0"/><circle cx="17" cy="7" r="2.5"/>',
+'shrub':'<path d="M12 21v-5M6 16c-2-3 0-7 3-6 0-3 6-3 6 0 3-1 5 3 3 6z"/>',
+'pot':'<path d="M4 9h16v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/><path d="M9 5c0-1 1-2 1-3M14 5c0-1 1-2 1-3"/>',
+'flask':'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7 15h10"/>',
+'flower':'<circle cx="12" cy="12" r="2"/><path d="M12 10c-2-5 2-7 0-7M14 12c5-2 7 2 7 0M12 14c2 5-2 7 0 7M10 12c-5 2-7-2-7 0"/>',
+'pod':'<path d="M6 20C6 10 14 6 18 4c-1 6-5 14-12 16z"/><path d="M7 19c3-4 6-8 10-13"/>',
+'sun':'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+'crystal':'<path d="M12 3l6 6-6 12-6-12z"/><path d="M6 9h12"/>'}
+def lex_card(c):
+    ar = not c['price'].isascii()
+    L = (lambda a,e: a if ar else e)
+    ic=lambda k:f'<svg viewBox="0 0 24 24" aria-hidden="true">{LXI.get(k,"")}</svg>'
+    steps=''.join(f'<li>{ic(k)}<span>{t}</span></li>' for k,t in c['steps'])
+    fig=(f'<figure class="lxp"><img src="{c["img"]}" alt="" loading="lazy"><figcaption><a href="{c["crl"]}" target="_blank" rel="noopener">{c["cr"]}</a></figcaption></figure>' if c['img'] else
+         f'<div class="lxp lxnp">{L("ما لقينا صورة حقيقية مجانية لهذا المكوّن.","No free real photo was found for this ingredient.")}</div>')
+    src='، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in c['src'])
+    return (f'<div class="lxc">{fig}<div class="lxb"><ol class="lxs" aria-label="{L("رحلة المكوّن","From source to perfume")}">{steps}</ol>'
+            f'<dl class="lxf"><dt>{L("السعر المرجعي (درجة أولى)","Reference price (top grade)")}</dt><dd>{c["price"]}<small>{L("موثوقية الرقم: ","Confidence: ")}{c["conf"]}</small></dd>'
+            f'<dt>{L("أهم الدول المنتجة","Main producing countries")}</dt><dd>{c["countries"]}</dd>'
+            f'<dt>{L("أهم الشركات المنتجة","Main producing companies")}</dt><dd>{c["companies"]}</dd></dl>'
+            f'<p class="meta">{L("مصادر البطاقة: ","Card sources: ")}{src}</p></div></div>')
 def lex_p():
     G=D('glossary')
     idx=''.join(f'<a href="#{g["id"]}">{g["t"]}</a>' for g in G)
-    items=''.join(f'<article class="lx rv" id="{g["id"]}"><h2>{g["t"]} {('<span class="ar" lang="ar" dir="rtl">'+g["lat"].replace('نوتات','نو&#1578;ات')+'</span>') if re.search('[\u0600-\u06FF]',g["lat"]) else ('<span class="en" dir="ltr">'+g["lat"]+'</span>')}</h2><p>{g["d"]}</p><p class="meta">المصدر: '+'، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in g["src"])+'</p></article>' for g in G)
-    css='<style>.lxi{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 30px}.lxi a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid var(--o);border-radius:999px;text-decoration:none;color:inherit;font-weight:700}.lx{padding:26px 0;border-top:1px solid var(--line,rgba(0,0,0,.12));scroll-margin-top:96px}.lx h2{font-weight:700;font-size:26px;margin:0 0 8px;line-height:1.5}.lx h2 .ar,.lx h2 .en{font-weight:400;font-size:18px;color:var(--m);margin-inline-start:8px}.lx p{max-width:760px}</style>'
+    def nm(g): return ('<span class="ar" lang="ar" dir="rtl">'+g["lat"].replace('نوتات','نو&#1578;ات')+'</span>') if re.search('[؀-ۿ]',g["lat"]) else ('<span class="en" dir="ltr">'+g["lat"]+'</span>')
+    items=''.join(f'<article class="lx rv" id="{g["id"]}"><h2>{g["t"]} {nm(g)}</h2><p>{g["d"]}</p>'+(lex_card(g['card']) if g.get('card') else '')+'<p class="meta">المصدر: '+'، '.join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t,u in g["src"])+'</p></article>' for g in G)
+    css=('<style>.lxi{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 30px}.lxi a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid var(--o);border-radius:999px;text-decoration:none;color:inherit;font-weight:700}'
+     '.lx{padding:26px 0;border-top:1px solid var(--line,rgba(0,0,0,.12));scroll-margin-top:96px}.lx h2{font-weight:700;font-size:26px;margin:0 0 8px;line-height:1.5}.lx h2 .ar,.lx h2 .en{font-weight:400;font-size:18px;color:var(--m);margin-inline-start:8px}.lx p{max-width:760px}'
+     '.lxc{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;margin:18px 0 6px;padding:18px;border:1.5px solid var(--o);border-radius:18px}'
+     '.lxp{margin:0}.lxp img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}.lxp figcaption{font-size:12px;margin-top:6px;opacity:.75}.lxnp{min-height:90px;border:1.5px dashed var(--o);border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;opacity:.8}'
+     '.lxs{list-style:none;padding:0;margin:0 0 16px;display:flex;gap:6px}.lxs li{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:13px;line-height:1.5;position:relative}'
+     '.lxs svg{width:44px;height:44px;padding:9px;border:1.5px solid var(--o);border-radius:50%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}'
+     '.lxf{margin:0;display:grid;gap:4px}.lxf dt{font-weight:700;margin-top:8px}.lxf dd{margin:0}.lxf small{display:block;font-size:12.5px;opacity:.75;margin-top:4px}'
+     '@media(max-width:700px){.lxs li{font-size:12px}.lxs svg{width:38px;height:38px;padding:7px}.lxc{grid-template-columns:1fr;padding:14px}.lxp img{aspect-ratio:16/10}}</style>')
     lead='<section class="phead"><div class="wrap"><span class="cap" style="background:var(--d)">نوتات</span><p class="w">معجم نوتات العطري</p><p class="lead">مصطلحات العطر وموادها بلغة بسيطة، وكل تعريف معه مصدره.</p></div></section>'
     return buildx('lexicon.html', css+lead+f'<section class="sec" style="padding-top:10px"><div class="wrap"><nav class="lxi" aria-label="المصطلحات">{idx}</nav>{items}</div></section>')
 
