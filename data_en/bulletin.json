@@ -4,20 +4,12 @@
   "date": "2026-12-13",
   "topic": "Rates rise ahead of Ramadan, jewelry spending drops after White Friday, and Coty shares fall 18.6% in a week",
   "pdf": "assets/bulletin/notat-04.pdf",
-  "cover": "assets/bulletin/cover-04-en.jpg",
   "outlook": "After the peak: dearer money, calmer demand",
-  "pages": 16,
-  "en_page": 9,
   "kpis": [
    [
     "POS (29 Nov–5 Dec)",
     "SAR 15.92bn",
     "+1.7%"
-   ],
-   [
-    "Apparel & accessories",
-    "−2.4%",
-    "down"
    ],
    [
     "SAMA repo",
@@ -28,6 +20,11 @@
     "Jewelry POS (week)",
     "−33.3%",
     "down"
+   ],
+   [
+    "Fragrance stocks up",
+    "3 of 15",
+    ""
    ]
   ],
   "points": [
@@ -35,11 +32,17 @@
    "Jewelry POS spending falls 33.3% to SAR 634m.",
    "Coty shares drop 18.6% after a Goldman Sachs downgrade to Sell."
   ],
+  "new": "Notat Oud Price Index: first change reading.",
+  "cover": "assets/bulletin/cover-04-en.jpg",
+  "pages": 16,
+  "en_page": 9,
   "topics": [
    "العطور والعود",
+   "التجميل والعناية",
    "الأزياء والمجوهرات",
    "الإنفاق ونقاط البيع",
    "الاقتصاد الكلي",
+   "نتائج الشركات",
    "بيوت الاستثمار والتوقعات"
   ]
  },
