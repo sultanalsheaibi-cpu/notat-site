@@ -152,8 +152,8 @@
   ],
   "card": {
    "img": "assets/lex/oud.jpg",
-   "cr": "Source: Givaudan",
-   "crl": "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/agarwood-oil-thailand",
+   "cr": "Source: Notat ingredient library",
+   "crl": "ingredients.html",
    "steps": [
     [
      "tree",
@@ -433,8 +433,8 @@
   ],
   "card": {
    "img": "assets/lex/vanilla.jpg",
-   "cr": "Source: Givaudan",
-   "crl": "https://www.givaudan.com/print/2738741",
+   "cr": "Source: Notat ingredient library",
+   "crl": "ingredients.html",
    "steps": [
     [
      "flower",
