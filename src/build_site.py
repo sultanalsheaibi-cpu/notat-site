@@ -28,7 +28,7 @@ INIT = [("film","الأفلام الوثائقية","الأفلام","films.html
         ("mom","لحظات مفصلية","لحظات مفصلية","moments.html","--o","--p","hero_oud.jpg", f"{len(moms)} مقالات" if moms else "قريبًا"),
         ("lisan","لسان معتسال","لسان معتسال","lisan.html","--p","--o","najd_door.jpg","المنتج الأول")]
 IK = {k:(n,s,p,bg,fg,img,c) for k,n,s,p,bg,fg,img,c in INIT}
-NAV = [("عن نوتات","about.html"),("مجتمع نوتات","community.html"),("الأفلام الوثائقية","films.html"),("البودكاست","podcast.html"),("سلسلة مكونات عطرية","ingredients.html"),("الأخبار","news.html"),("النشرة الاقتصادية","bulletin.html"),("مقالات","moments.html"),("لسان معتسال","lisan.html")]
+NAV = [("عن نوتات","about.html"),("مجتمع نوتات","community.html"),("الأفلام الوثائقية","films.html"),("البودكاست","podcast.html"),("سلسلة مكونات عطرية","ingredients.html"),("معجم نوتات العطري","lexicon.html"),("الأخبار","news.html"),("النشرة الاقتصادية","bulletin.html"),("مقالات","moments.html"),("لسان معتسال","lisan.html")]
 
 def navx(cur=""):
     li = ''.join(f'<li><a href="{h}"{" aria-current=\"page\"" if h==cur else ""}>{t}</a></li>' for t,h in NAV)

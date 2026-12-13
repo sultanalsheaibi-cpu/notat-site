@@ -152,8 +152,7 @@ def ing_p():
     srcl = ''.join(f'<li><a href="{u}">{t}</a></li>' for t,u in SOURCES)
     main = head("ing","المكوّنات","مقاطع قصيرة، كل مقطع يحكي قصة مكوّن واحد من أرضه: أصله، وأهله، ومكانه في العطر.") + f'''
 <section class="sec" style="padding-top:10px"><div class="wrap">{vids}</div></section>
-<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">مكتبة المكوّنات</span><h2 class="h2" style="margin-top:14px">بطاقات علمية للمكوّنات</h2><p class="lead">لكل مكوّن اسمه العلمي والجزء اللي يُستخدم منه وموطنه، من مراجع نباتية.</p><div class="ing" style="margin-top:34px">{arts}</div>
-</div></section>'''
+<section class="sec" style="background:var(--d)"><div class="wrap"><span class="cap" style="background:var(--w)">مكتبة المكوّنات</span><h2 class="h2" style="margin-top:14px">بطاقات المكوّنات صارت في المعجم</h2><p class="lead">لكل مكوّن اسمه العلمي والجزء المستخدم وموطنه وسعره المرجعي، في معجم نوتات العطري.</p><p style="margin-top:24px"><a class="btn" href="lexicon.html#ingredients">افتح مكتبة المكوّنات</a></p></div></section>'''
     return buildx('ingredients.html', main)
 
 def bull_p():
