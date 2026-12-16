@@ -39,11 +39,18 @@ mom = J('data/moments.json'); mom_en = {m['slug']: m for m in J('data_en/moments
 for m in mom:
     e = mom_en.get(m['slug'], m)
     P[m['slug']] = (f'{m["title"]} | لحظات مفصلية', m.get('dek') or m['title'], f'{e["title"]} | Defining Moments', e.get('dek') or e['title'], m.get('img'))
+LP = J('data/lexicon_pages.json') if os.path.exists(f'{REPO}/data/lexicon_pages.json') else {}
+GL = {l: {g['id']: g for g in J(p) if not g.get('draft')} for l, p in (('ar', 'data/glossary.json'), ('en', 'data_en/glossary.json'))}
+for i in LP:
+    a, b = GL['ar'][i], GL['en'][i]
+    cut = lambda t: t if len(t) <= 160 else t[:157].rsplit(' ', 1)[0].rstrip('،,.') + '…'
+    P['lexicon/' + i] = (f'{a["t"]} | معجم نوتات العطري', cut(LP[i]['ar']['short']), f'{b["t"]} | Notat Fragrance Lexicon', cut(LP[i]['en']['short']), a['card']['img'])
 def url(page, lang):
+    if page.startswith('lexicon/'): return f'{B}/' + ('' if lang == 'ar' else 'en/') + page
     if lang == 'ar': return f'{B}/' + ('' if page == 'index' else (page + '/' if page in ('lisan', 'lodore') else page + '.html'))
     return f'{B}/en/' + ('' if page == 'index' else page + '.html')
 ORG = {"@type": "Organization", "@id": B + "/#org", "name": "نوتات", "alternateName": "Notat", "url": B + "/", "logo": B + "/assets/og/index.jpg", "email": "s@notat.sa",
-       "sameAs": ["https://www.instagram.com/notatpodcast", "https://x.com/Notatpodcast", "https://www.youtube.com/@NotatPodcast", "https://www.tiktok.com/@notat_podcast", "https://www.snapchat.com/add/notatpodcast"],
+       "sameAs": ["https://www.instagram.com/notatpodcast", "https://x.com/Notatpodcast", "https://www.youtube.com/@NotatPodcast", "https://www.tiktok.com/@notat_podcast", "https://www.snapchat.com/add/notatpodcast", "https://www.linkedin.com/company/نوتات-notat"],
        "sponsor": {"@type": "Organization", "name": "L’Odore", "url": "https://lodore.com"}}
 def ld(page, lang, title, desc, img):
     g = [ORG]
@@ -57,11 +64,21 @@ def ld(page, lang, title, desc, img):
     if page.startswith('moment-'):
         m = next(x for x in mom if x['slug'] == page)
         g.append({"@type": "Article", "headline": title.split(' | ')[0], "description": desc, "datePublished": m['date'], "inLanguage": lang, "image": img, "author": {"@id": B + "/#org"}, "publisher": {"@id": B + "/#org"}, "mainEntityOfPage": url(page, lang)})
+    SET = {"@type": "DefinedTermSet", "@id": url('lexicon', lang) + '#set', "name": "معجم نوتات العطري" if lang == 'ar' else "The Notat Fragrance Lexicon", "url": url('lexicon', lang), "inLanguage": lang, "publisher": {"@id": B + "/#org"}}
+    term = lambda g: {"@type": "DefinedTerm", "name": g['t'], "alternateName": g['lat'], "description": LP[g['id']][lang]['short'] if g['id'] in LP else g['d'], "url": url('lexicon/' + g['id'], lang) if g['id'] in LP else url('lexicon', lang) + '#' + g['id'], "inDefinedTermSet": {"@id": url('lexicon', lang) + '#set'}}
+    if page == 'lexicon': g.append({**SET, "hasDefinedTerm": [term(x) for x in GL[lang].values()]})
+    if page.startswith('lexicon/'): g += [SET, {**term(GL[lang][page[8:]]), "image": img, "mainEntityOfPage": url(page, lang)}]
+    if page == 'podcast':
+        for e in (pod if lang == 'ar' else pod_en):
+            g.append({"@type": "PodcastEpisode", "name": e['title'], "episodeNumber": int(e['no']), "datePublished": e['date'], "description": e.get('summary', ''), "url": f"https://www.youtube.com/watch?v={e['yt']}", "inLanguage": "ar", "partOfSeries": {"@type": "PodcastSeries", "name": "بودكاست نوتات" if lang == 'ar' else "Notat Podcast", "url": url('podcast', lang)}})
+    if page == 'films':
+        for f in J('data/films.json' if lang == 'ar' else 'data_en/films.json'):
+            g.append({"@type": "Movie", "name": f['title'], "alternateName": f['en'], "description": f['about'][0], "image": f"{B}/assets/{f['poster']}", "genre": "Documentary", "productionCompany": {"@id": B + "/#org"}, **({"sameAs": f"https://www.youtube.com/watch?v={f['yt']}"} if f.get('yt') else {})})
     if page == 'community':
         for c in J('data/community.json' if lang == 'ar' else 'data_en/community.json'):
             if c.get('book_url') and c.get('upcoming', True) and c.get('iso'):
                 g.append({"@type": "Event", "name": c.get('title', ''), "startDate": c['iso'], "url": c['book_url'], "organizer": {"@id": B + "/#org"}})
-    g.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "نوتات" if lang == 'ar' else "Notat", "item": url('index', lang)}] + ([] if page == 'index' else [{"@type": "ListItem", "position": 2, "name": title.split(' | ')[0], "item": url(page, lang)}])})
+    g.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "نوتات" if lang == 'ar' else "Notat", "item": url('index', lang)}] + ([] if page == 'index' else [{"@type": "ListItem", "position": 2, "name": title.split(' | ')[0], "item": url(page, lang)}] if not page.startswith("lexicon/") else [{"@type": "ListItem", "position": 2, "name": "معجم نوتات العطري" if lang == "ar" else "The Notat Fragrance Lexicon", "item": url("lexicon", lang)}, {"@type": "ListItem", "position": 3, "name": title.split(" | ")[0], "item": url(page, lang)}])})
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 def files():
     for f in sorted(os.listdir(REPO)):
@@ -70,7 +87,16 @@ def files():
         if os.path.exists(f'{REPO}/{d}/index.html'): yield d, 'ar', f'{REPO}/{d}/index.html'
     for f in sorted(os.listdir(f'{REPO}/en')):
         if f.endswith('.html'): yield f[:-5], 'en', f'{REPO}/en/{f}'
+    for i in LP:
+        yield 'lexicon/' + i, 'ar', f'{REPO}/lexicon/{i}.html'; yield 'lexicon/' + i, 'en', f'{REPO}/en/lexicon/{i}.html'
 urls = []
+# real lastmod: changes only when the visible content of a page changes
+import hashlib
+LMF = f'{REPO}/data/lastmod.json'; LM = json.load(open(LMF)) if os.path.exists(LMF) else {}
+today = datetime.date.today().isoformat()
+def stamp(key, h):
+    m = re.sub(r'<!--.*?-->|\?v=[0-9a-f]+', '', h[h.find('<main'):h.find('</main>')], flags=re.S); k = hashlib.md5(m.encode()).hexdigest()
+    if LM.get(key, [None])[0] != k: LM[key] = [k, today]
 PREVIEW = {'lexicon-draft'}  # unpublished drafts: reachable by link, not indexed, not in sitemap
 for page, lang, path in files():
     if page in PREVIEW:
@@ -82,7 +108,7 @@ for page, lang, path in files():
     t, d = (at, ad) if lang == 'ar' else (et, ed)
     OPT = {'bulletin': dict(top=True), 'moment-02': dict(top=True), 'moment-01': dict(inset=0.04)}
     NOFACE = {'moment-03'}  # public-figure photo: use the site image instead
-    img = og_img(im, page, **OPT.get(page, {})) if im and page not in NOFACE else None
+    img = og_img(im, page.replace('/', '-'), **OPT.get(page, {})) if im and page not in NOFACE else None
     if not img: img = og_img(P['index'][4], 'index')
     h = open(path, encoding='utf-8').read()
     h = re.sub(r'<!--seo-->.*?<!--/seo-->', '', h, flags=re.S)
@@ -98,13 +124,16 @@ for page, lang, path in files():
             f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@Notatpodcast"><meta name="twitter:title" content="{e(t)}"><meta name="twitter:description" content="{e(d)}"><meta name="twitter:image" content="{img}">'
             f'<meta name="robots" content="index,follow,max-image-preview:large">' + ld(page, lang, t, d, img) + '<!--/seo-->')
     h = h.replace('</head>', tags + '</head>', 1)
-    open(path, 'w', encoding='utf-8').write(h)
+    open(path, 'w', encoding='utf-8').write(h); stamp(f'{page}|{lang}', h)
     if lang == 'ar': urls.append(page)
-today = datetime.date.today().isoformat()
+json.dump(LM, open(LMF, 'w'), indent=0, sort_keys=True)
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 for page in urls:
     for lang in ('ar', 'en'):
-        sm.append(f'<url><loc>{url(page, lang)}</loc><lastmod>{today}</lastmod><xhtml:link rel="alternate" hreflang="ar" href="{url(page, "ar")}"/><xhtml:link rel="alternate" hreflang="en" href="{url(page, "en")}"/><xhtml:link rel="alternate" hreflang="x-default" href="{url(page, "en")}"/></url>')
+        sm.append(f'<url><loc>{url(page, lang)}</loc><lastmod>{LM[f'{page}|{lang}'][1]}</lastmod><xhtml:link rel="alternate" hreflang="ar" href="{url(page, "ar")}"/><xhtml:link rel="alternate" hreflang="en" href="{url(page, "en")}"/><xhtml:link rel="alternate" hreflang="x-default" href="{url(page, "en")}"/></url>')
+for f in sorted(os.listdir(f'{REPO}/bulletin') if os.path.isdir(f'{REPO}/bulletin') else []):
+    iss = next((b for b in J('data/bulletin.json') if b['no'] == f), None)
+    if iss: sm.append(f'<url><loc>{B}/bulletin/{f}/</loc><lastmod>{iss["date"]}</lastmod></url>')
 sm.append('</urlset>')
 open(f'{REPO}/sitemap.xml', 'w').write('\n'.join(sm))
 open(f'{REPO}/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /data/\nDisallow: /data_en/\n\nSitemap: {B}/sitemap.xml\n')
