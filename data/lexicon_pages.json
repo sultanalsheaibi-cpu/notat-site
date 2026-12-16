@@ -1,27 +1,139 @@
 {
+ "_src": {
+  "shiv": [
+   "Shivanand et al. (2022), Agarwood: The Fragrant Molecules of a Wounded Tree, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9181942/"
+  ],
+  "st_oud": [
+   "ScenTree: Agarwood Oil (Cambodi)",
+   "https://www.scentree.co/en/Agarwood_Oil_-_Cambodi.html"
+  ],
+  "giv_oud": [
+   "Givaudan: Agarwood Oil Thailand",
+   "https://www.givaudan.com/print/2738296"
+  ],
+  "mah": [
+   "Mah & Looi (2025), Journal of Essential Oil Research (PDF)",
+   "https://expert.taylors.edu.my/file/rems/publication/106074_15162_1.pdf"
+  ],
+  "fao": [
+   "FAO: CITES listing of agarwood",
+   "https://www.fao.org/4/y5918e/y5918e10.htm"
+  ],
+  "iucn": [
+   "CITES CoP19 Inf. 5 (Rev. 1), IUCN Red List status of Aquilaria (PDF)",
+   "https://cites.org/sites/default/files/documents/E-CoP19-Inf-05-R1.pdf"
+  ],
+  "kew_oud": [
+   "Kew, Plants of the World Online: Aquilaria malaccensis",
+   "https://powo.science.kew.org/taxon/830835-1"
+  ],
+  "mong": [
+   "Mongabay (2025), on Lai et al., Global Ecology and Conservation",
+   "https://news.mongabay.com/2025/04/global-agarwood-trade-heavily-dependent-on-wild-threatened-trees-study/"
+  ],
+  "price": [
+   "Agarwood.com: indicative price ranges 2026",
+   "https://www.agarwood.com/"
+  ],
+  "khalifa": [
+   "Al-Harrasi et al. (2018), Chemical, molecular and structural studies of Boswellia species, PLOS ONE",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005567"
+  ],
+  "st_lub": [
+   "ScenTree: Olibanum oil",
+   "https://www.scentree.co/en/Olibanum_oil.html"
+  ],
+  "kew_lub": [
+   "Kew, Plants of the World Online: Boswellia sacra",
+   "https://powo.science.kew.org/taxon/127065-1"
+  ],
+  "anti": [
+   "Antibiotics (2020), Frankincense oils from the Dhofar region",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7235874"
+  ],
+  "unesco_l": [
+   "UNESCO: Land of Frankincense",
+   "https://whc.unesco.org/en/list/1010"
+  ],
+  "mol08": [
+   "Molecules (2008), Boswellia sacra essential oil (PDF)",
+   "https://www.mdpi.org/molecules/papers/13092181.pdf"
+  ],
+  "unesco_r": [
+   "UNESCO: Cultural practices related to Taif roses",
+   "https://ich.unesco.org/en/RL/cultural-practices-related-to-taif-roses-02089"
+  ],
+  "aramco": [
+   "AramcoWorld (2004), The Roses of Taif",
+   "https://archive.aramcoworld.com/issue/200408/the.roses.of.taif-.compilation.htm"
+  ],
+  "st_rose": [
+   "ScenTree: Rose oil (damascena)",
+   "https://www.scentree.co/en/Rose_oil_(damascena).html"
+  ],
+  "dsm": [
+   "dsm-firmenich: Rose oil",
+   "https://studio.dsm-firmenich.com/product/rose-eo-pe-979692"
+  ],
+  "kurk": [
+   "Kurkcuoglu et al. (2013), The composition of Taif rose oil",
+   "https://doi.org/10.1080/10412905.2013.809322"
+  ],
+  "spa": [
+   "وكالة الأنباء السعودية (2025)، مراحل غسل الكعبة",
+   "https://www.spa.gov.sa/N2355376",
+   "Saudi Press Agency (2025), The stages of washing the Kaaba (Arabic)"
+  ]
+ },
  "oud": {
+  "date": "2026-12-16",
+  "srcs": [
+   "shiv",
+   "st_oud",
+   "giv_oud",
+   "mah",
+   "kew_oud",
+   "iucn",
+   "fao",
+   "mong",
+   "price"
+  ],
+  "origin": [
+   "جنوب آسيا وجنوب شرقها [kew_oud]",
+   "South and Southeast Asia [kew_oud]"
+  ],
+  "price": [
+   "تقدير استرشادي لعام 2026 من موقع Agarwood.com: البري درجة أولى من 7,300 إلى 52,000 دولار للكيلو، والمزروع درجة أولى من 1,300 إلى 2,500 دولار. موثوقية الرقم ضعيفة، لأن مصدره موقع واحد ما يحدد نوع المنتج. [price]",
+   "Indicative 2026 estimate from Agarwood.com: wild grade A, USD 7,300–52,000 per kg; farm grade A, USD 1,300–2,500. Confidence is low: the figures come from a single site that does not specify the product type. [price]"
+  ],
   "ar": {
-   "short": "العود خشب عطري داكن متشبّع بالراتنج، يتكوّن داخل أشجار الأكويلاريا لما تنجرح وتصيبها الفطريات، فتفرز الراتنج دفاعًا عن نفسها. موطنه جنوب شرق آسيا، ويُحرق بخورًا ويُستخرج منه دهن العود. وتكوّنه الطبيعي قليل: قرابة 10٪ فقط من الأشجار البرية، حسب تقدير منقول في الدراسات.",
+   "title": "العود: تكوّنه ورائحته وسعره | معجم نوتات",
+   "desc": "العود خشب عطري يتكوّن داخل أشجار الأكويلاريا بعد الجرح والإصابة الفطرية. تعرّف على رائحته وموطنه وسعره، والفرق بينه وبين دهن العود، مع المصادر.",
+   "alt": "قطع من خشب العود الداكن على قماش",
+   "short": "العود خشب عطري داكن متشبّع بالراتنج، يتكوّن داخل أشجار الأكويلاريا إذا انجرحت وأصابتها الفطريات، فتفرز الراتنج دفاعًا عن نفسها. موطنه جنوب آسيا وجنوب شرقها، ويُحرق بخورًا ويُستخرج منه دهن العود. وهو قليل في الطبيعة: تقدير منقول في الدراسات أن قرابة 10٪ فقط من الأشجار البرية تُصاب وتنتج الراتنج. [shiv]",
+   "scent": "خشبية غنية وعميقة، فيها دفء حيواني ولمسات بلسمية وجلدية ودخانية [giv_oud]",
    "more": [
-    "من جنس الأكويلاريا 21 نوعًا، تسعة منها معروفة بإنتاج العود. ورائحته تجي أساسًا من مركّبات اسمها السيسكويتربينات، ومعها أكثر من 80 نوعًا من الكرومونات في الراتنج.",
-    "ولحماية الأشجار أُدرج نوع Aquilaria malaccensis في الملحق الثاني من اتفاقية سايتس عام 1995، ثم أُدرجت كل أنواع الأكويلاريا والجيرينوبس عام 2004."
+    "الشجرة السليمة ما تعطي عودًا. يبدأ كل شي بجرح تدخله الفطريات، فيتراكم الراتنج في الخشب ويغمّق لونه ويعطيه رائحته، وقد ياخذ هذا عشرات السنين في البرية. أما في المزارع فتكبر الشجرة خمس سنوات على الأقل، ثم تُحقن بالفطر، وتنتظر قرابة خمس سنوات ثانية لين يتكوّن الراتنج. [st_oud]",
+    "وأهم ما يعطي العود رائحته نوعان من المركّبات: السيسكويتربينات والكرومونات. [shiv]",
+    "ولحماية الأشجار أُدرج نوع Aquilaria malaccensis في الملحق الثاني من اتفاقية سايتس عام 1995، وقرر مؤتمر أطرافها في أكتوبر 2004 إدراج بقية أنواع الأكويلاريا والجيرينوبس المنتجة للعود. [fao] والاتفاقية ما تمنع التجارة، لكنها تشترط لها تصاريح. [fao]"
    ],
    "story": [
-    "العود معروف من آلاف السنين في العطور والطقوس الدينية والثقافية، وورد ذكره في النص الأيورفيدي «سوسروتا سمهيتا» وفي «صحيح مسلم». ودهنه مطلوب في الشرق الأوسط، ويرتبط فيه بالوجاهة والثقافة والضيافة.",
-    "وتجارته اليوم تعتمد كثيرًا على الأشجار البرية. دراسة لسجلات 2010 إلى 2020 وجدت أن قرابة 70٪ من التجارة العالمية تقوم على نوعين فقط، وأن 57٪ من النوع الأول Aquilaria malaccensis و97٪ من الثاني Aquilaria filaria جاءت من البر. والسعودية والإمارات من أكبر المستوردين."
+    "يبدأ العود من جرح، وينتهي في المبخرة. تنقّل منذ القرون الميلادية الأولى بين جنوب شرق آسيا والهند والصين والشرق الأوسط، على طرق تشبه طرق البهارات والحرير. وفي الصين واليابان صار له مكان في طقوس البخور، وفي العالم العربي والهند دخل في تركيب العطور. [st_oud]",
+    "وتجارته اليوم تعتمد كثيرًا على الأشجار البرية. وجدت دراسة لسجلات 2010 إلى 2020 أن قرابة 70٪ من التجارة العالمية تقوم على نوعين فقط، وأن 57٪ من Aquilaria malaccensis وقرابة 97٪ من Aquilaria filaria جاءت من أشجار برية. [mong]"
    ],
    "faq": [
     [
      "ليش العود غالي؟",
-     "لأن الراتنج ما يتكوّن طبيعيًا إلا في قليل من الأشجار البرية، وتجارة الأشجار نفسها مقيّدة باتفاقية سايتس. والسعر يختلف كثيرًا حسب نسبة الراتنج والمنشأ، وبين البري والمزروع."
+     "لأن الراتنج ما يتكوّن إلا في قليل من الأشجار البرية، ويحتاج سنوات طويلة. وبعد القطع يُنحت الخشب بعناية لفصل الجزء المتشبّع عن الخشب الفاتح. [giv_oud]"
     ],
     [
      "وش الفرق بين العود ودهن العود؟",
-     "العود هو الخشب المتشبّع بالراتنج، ودهن العود هو الزيت المستخرج منه، وأغلب إنتاجه التجاري بالتقطير المائي."
+     "العود خشب يُحرق، ودهن العود زيت يُستخرج منه، وأغلبه بالتقطير المائي. [mah] ويُقطّر الدهن غالبًا من الخشب اللي ما يصلح للبيع قطعًا، ثم يُترك شهورًا أو سنين لين تنضج رائحته. [st_oud]"
     ],
     [
      "هل شجر العود مهدد بالانقراض؟",
-     "بعض أنواعه نعم. نوع Aquilaria malaccensis مصنّف «مهدد بالانقراض بشدة»، ومثله Aquilaria crassna في البر، مع أن أكثر من 99٪ من المتداول من الأخير يجي من المزارع."
+     "بعض أنواعه نعم. تصنّف القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة نوعي Aquilaria malaccensis وAquilaria crassna مهددين بالانقراض بدرجة حرجة، في تقييم نُشر عام 2018. [iucn] لكن أكثر من 99٪ من المتداول من crassna مصدره المزارع. [mong]"
     ]
    ],
    "rel": [
@@ -36,6 +148,11 @@
      "lexicon.html#oud-oil"
     ],
     [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
      "بودكاست نوتات",
      "تجربة تقطير العود، مع سعيد السلمي",
      "https://www.youtube.com/watch?v=biJE-yjMoHg&t=2430s"
@@ -43,27 +160,32 @@
    ]
   },
   "en": {
-   "short": "Oud, or agarwood, is a dark, resin-saturated fragrant wood that forms inside Aquilaria trees when they are wounded and infected by fungi, producing resin as a defence. Native to Southeast Asia, it is burned as incense and distilled into oud oil. Natural formation is uncommon: about 10% of wild trees, by an estimate cited in the literature.",
+   "title": "What Is Oud (Agarwood)? Scent, Origin and Price | Notat",
+   "desc": "Oud is a fragrant wood that forms inside Aquilaria trees after wounding and fungal infection. Its scent, origin, price and how it differs from oud oil, with sources.",
+   "alt": "Pieces of dark agarwood on cloth",
+   "short": "Oud, or agarwood, is a dark, resin-saturated fragrant wood that forms inside Aquilaria trees when they are wounded and infected by fungi, producing resin as a defence. Native to South and Southeast Asia, it is burned as incense and distilled into oud oil. By one cited estimate, only about 10% of wild trees become infected and produce the resin. [shiv]",
+   "scent": "Rich, deep and woody, with warm animalic accents and balsamic, leathery and smoky facets [giv_oud]",
    "more": [
-    "The genus Aquilaria has 21 species, nine of them known to produce agarwood. Its scent comes mainly from compounds called sesquiterpenoids, alongside more than 80 different chromones in the resin.",
-    "To protect the trees, Aquilaria malaccensis was listed in CITES Appendix II in 1995, and all Aquilaria and Gyrinops species followed in 2004."
+    "A healthy tree gives no oud. It all starts with a wound that lets fungi in: resin then builds up in the wood, darkens it and gives it its scent, which can take decades in the wild. On plantations the tree grows for at least five years before it is inoculated, then needs about five more for the resin to form. [st_oud]",
+    "Two groups of compounds account for most of its scent: sesquiterpenes and chromones. [shiv]",
+    "To protect the trees, Aquilaria malaccensis was listed in CITES Appendix II in 1995, and in October 2004 the parties decided to list the remaining agarwood-producing Aquilaria and Gyrinops species. [fao] The convention does not ban the trade; it requires permits for it. [fao]"
    ],
    "story": [
-    "Oud has been used for thousands of years in perfume and in religious and cultural ceremonies. It is recorded in the Ayurvedic text Susruta Samhita and in Sahih Muslim. Its oil is in demand in the Middle East, where it is tied to standing, culture and hospitality.",
-    "Today’s trade still leans heavily on wild trees. A study of 2010–2020 records found that about 70% of global trade rests on just two species, with 57% of the first, Aquilaria malaccensis, and 97% of the second, Aquilaria filaria, taken from the wild. Saudi Arabia and the UAE are among the largest importers."
+    "Oud begins with a wound and ends in the incense burner. From the first centuries CE it moved between Southeast Asia, India, China and the Middle East along routes comparable to those of spices and silk. In China and Japan it found a place in incense ceremonies; in the Arab world and India it entered perfume compositions. [st_oud]",
+    "Today’s trade still leans heavily on wild trees. A study of 2010–2020 records found that about 70% of global trade rests on just two species, and that 57% of Aquilaria malaccensis and nearly 97% of Aquilaria filaria came from wild trees. [mong]"
    ],
    "faq": [
     [
      "Why is oud expensive?",
-     "Because resin forms naturally in only a small share of wild trees, and trade in the trees is regulated under CITES. Prices vary widely with resin content and origin, and between wild and plantation wood."
+     "Because resin forms in only a small share of wild trees and takes many years. Once a tree is felled, the wood is carved by hand to separate the resinous part from the pale wood. [giv_oud]"
     ],
     [
      "What is the difference between oud and oud oil?",
-     "Oud is the resin-saturated wood. Oud oil is extracted from it, mostly by hydrodistillation in commercial production."
+     "Oud is a wood that is burned; oud oil is extracted from it, mostly by hydrodistillation. [mah] The oil usually comes from wood that cannot be sold as pieces, and it is then rested for months or years until its scent matures. [st_oud]"
     ],
     [
      "Are oud trees endangered?",
-     "Some species are. Aquilaria malaccensis is classed as critically endangered, as is Aquilaria crassna in the wild, although more than 99% of traded A. crassna comes from plantations."
+     "Some species are. The IUCN Red List classes both Aquilaria malaccensis and Aquilaria crassna as Critically Endangered, in assessments published in 2018. [iucn] Yet more than 99% of traded A. crassna comes from plantations. [mong]"
     ]
    ],
    "rel": [
@@ -78,38 +200,62 @@
      "lexicon.html#oud-oil"
     ],
     [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
      "Notat Podcast (Arabic)",
      "Distilling oud, with Saeed Alsulami",
      "https://www.youtube.com/watch?v=biJE-yjMoHg&t=2430s"
     ]
    ]
   },
-  "src": [],
-  "date": "2026-12-16"
+  "trade": [
+   "المصدّرون: إندونيسيا وتايلند وفيتنام وماليزيا وبنغلاديش ولاوس. المستوردون: السعودية والإمارات وتايوان وسنغافورة. [mong]",
+   "Exporters: Indonesia, Thailand, Vietnam, Malaysia, Bangladesh and Laos. Importers: Saudi Arabia, the UAE, Taiwan and Singapore. [mong]"
+  ]
  },
  "luban": {
+  "date": "2026-12-16",
+  "srcs": [
+   "st_lub",
+   "khalifa",
+   "kew_lub",
+   "anti",
+   "mol08",
+   "unesco_l"
+  ],
+  "origin": [
+   "جنوب غرب عُمان وجنوب اليمن وشمال الصومال [kew_lub]",
+   "Southwest Oman, southern Yemen and northern Somalia [kew_lub]"
+  ],
   "ar": {
-   "short": "اللبان راتنج صمغي عطري يسيل حليبيًا من شقوق يعملها الجامعون في لحاء أشجار البوسويليا، ثم يتصلّب دموعًا صفراء فاتحة مع الهواء والحرارة. ومن أشهر أشجاره Boswellia sacra، وموطنها جنوب عُمان واليمن وشمال الصومال. يُحرق بخورًا، ويُقطّر منه زيت عطري.",
+   "title": "اللبان: من وين يجي وأنواعه ورائحته | معجم نوتات",
+   "desc": "اللبان راتنج عطري يُجمع من أشجار البوسويليا. تعرّف على طريقة استخراجه، وأنواع اللبان العُماني والفرق بينها، وتاريخ تجارته في ظفار، مع المصادر.",
+   "alt": "قطع من راتنج اللبان الفاتح",
+   "short": "اللبان راتنج صمغي عطري يُجمع من أشجار البوسويليا. يشقّ الجامعون لحاء الشجرة، فيسيل منه سائل حليبي يتصلّب مع الهواء والحرارة على شكل دموع. ومن أشهر أشجاره Boswellia sacra، وموطنها جنوب غرب عُمان وجنوب اليمن وشمال الصومال. [kew_lub] يُحرق اللبان بخورًا، ويُقطّر منه زيت عطري. [st_lub]",
+   "scent": "رائحة زيته بلسمية، فيها لمسة حارّة خفيفة [mol08]",
    "more": [
-    "الشجرة الواحدة تنجرح من 6 إلى 8 جروح في الموسم، وتختلف الكمية حسب حجمها وعمرها وظروف الموسم. ويحتوي الراتنج على 5 إلى 15٪ من الزيت العطري.",
-    "والمكوّن الغالب في زيت Boswellia sacra هو ألفا-بينين، وبلغ متوسطه 68٪ في إحدى الدراسات."
+    "يُجرح لحاء الشجرة غالبًا في موسم الجفاف، ويُجمع الراتنج بعد أيام أو أسابيع، حسب النوع والمنطقة. [st_lub] ويذكر بحث منشور عام 2018 أن شجرة Boswellia sacra تُجرح من 6 إلى 8 مرات في الموسم. [khalifa]",
+    "ويُستخرج زيته بالتقطير المائي، ويختلف تركيبه كثيرًا بين الأنواع والمناطق. [st_lub] وفي عينات من ظفار كان الألفا-بينين هو المركّب الغالب. [anti]"
    ],
    "story": [
-    "كان اللبان من أهم سلع الترف في تجارة العالم القديم، وازدهرت تجارته في جنوب الجزيرة العربية قرونًا طويلة.",
-    "وفي عام 2000 أدرجت اليونسكو «أرض اللبان» في ظفار بعُمان ضمن التراث العالمي. ويضم الموقع أشجار وادي دوكة، وآثار واحة القوافل في شصر، ومينائي خور روري والبليد. وما زال اللبان يُجمع في وادي دوكة إلى اليوم."
+    "كان اللبان من أهم سلع الترف في تجارة العالم القديم، وازدهرت تجارته في جنوب الجزيرة العربية قرونًا طويلة. [unesco_l]",
+    "وفي عام 2000 أدرجت اليونسكو «أرض اللبان» في ظفار بعُمان ضمن التراث العالمي. ويضم الموقع أشجار وادي دوكة، وآثار واحة القوافل في شصر، ومينائي خور روري والبليد. وما زال اللبان يُجمع في وادي دوكة إلى اليوم. [unesco_l]"
    ],
    "faq": [
     [
-     "كيف يُستخرج اللبان؟",
-     "يجرح الجامع لحاء الشجرة، فيسيل سائل حليبي، ويتركه لين يتصلّب مع الهواء والحرارة ثم يجمعه."
+     "وش الفرق بين أنواع اللبان العُماني؟",
+     "الفرق في منطقة الشجرة ولون الراتنج. الحوجري من شمال جبل سمحان، وقطعه أكبر ولونه أفتح وهو الأغلى. والنجدي من الهضبة خلف جبال ظفار، ولونه أصفر فاتح. والشعبي، ويسمّى السهلي، من الأودية، وهو أغمق وأرخص. [anti]"
     ],
     [
-     "وش أنواع اللبان العُماني؟",
-     "يُصنّف إلى أربع درجات: الحوجري والنجدي والشزري والشعبي."
+     "هل كل اللبان من نوع واحد من الأشجار؟",
+     "لا. تنتجه أنواع مختلفة من البوسويليا، مثل Boswellia sacra في عُمان واليمن وشمال الصومال، [kew_lub] وBoswellia frereana في الصومال، وBoswellia papyrifera في إثيوبيا وإريتريا. [st_lub]"
     ],
     [
-     "وين تنبت شجرة اللبان؟",
-     "النوع Boswellia sacra موطنه الأصلي جنوب غرب عُمان وجنوب اليمن وشمال الصومال. وفيه أنواع ثانية من نفس الجنس تنتج اللبان أيضًا."
+     "وش الفرق بين اللبان وزيت اللبان؟",
+     "اللبان هو الراتنج المتصلّب اللي يُحرق بخورًا. وزيته يُقطّر منه، وكميته قليلة: من 5 إلى 9٪ من وزن المادة المقطّرة. [st_lub]"
     ]
    ],
    "rel": [
@@ -120,33 +266,42 @@
     ],
     [
      "من المعجم",
+     "العود",
+     "lexicon/oud"
+    ],
+    [
+     "من المعجم",
      "البنزوين",
      "lexicon.html#benzoin"
     ]
    ]
   },
   "en": {
-   "short": "Frankincense is a fragrant gum resin that seeps, milky, from cuts harvesters make in the bark of Boswellia trees, then hardens into pale yellow tears in the air and heat. One of its best-known sources is Boswellia sacra, native to southern Oman, Yemen and northern Somalia. It is burned as incense and distilled for its oil.",
+   "title": "What Is Frankincense? Origin, Grades and Scent | Notat",
+   "desc": "Frankincense is a fragrant resin gathered from Boswellia trees. How it is harvested, how Omani grades differ, and the history of its trade in Dhofar, with sources.",
+   "alt": "Pale pieces of frankincense resin",
+   "short": "Frankincense is a fragrant gum resin gathered from Boswellia trees. Harvesters cut the bark, and a milky liquid seeps out and hardens into tears in the air and heat. One of the best-known species is Boswellia sacra, native to southwest Oman, southern Yemen and northern Somalia. [kew_lub] Frankincense is burned as incense and distilled for its oil. [st_lub]",
+   "scent": "The oil is balsamic and slightly spicy [mol08]",
    "more": [
-    "Each tree is cut six to eight times a season, and the yield varies with its size, age and seasonal conditions. The resin holds about 5 to 15% essential oil.",
-    "The dominant compound in Boswellia sacra oil is alpha-pinene, which averaged 68% in one study."
+    "The bark is usually cut in the dry season, and the resin is gathered days or weeks later, depending on species and region. [st_lub] A 2018 study puts it at 6 to 8 cuts per season for Boswellia sacra. [khalifa]",
+    "The oil is obtained by hydrodistillation, and its make-up varies widely between species and regions. [st_lub] In samples from Dhofar, alpha-pinene was the dominant compound. [anti]"
    ],
    "story": [
-    "Frankincense was one of the most important luxury goods in the trade of the ancient world, and that trade flourished in southern Arabia for many centuries.",
-    "In 2000 UNESCO inscribed the Land of Frankincense in Dhofar, Oman, as World Heritage. The site includes the trees of Wadi Dawkah, the remains of the caravan oasis of Shisr, and the ports of Khor Rori and Al-Baleed. Frankincense is still harvested in Wadi Dawkah today."
+    "Frankincense was one of the most important luxury goods in the trade of the ancient world, and that trade flourished in southern Arabia for many centuries. [unesco_l]",
+    "In 2000 UNESCO inscribed the Land of Frankincense in Dhofar, Oman, as World Heritage. The site includes the trees of Wadi Dawkah, the remains of the caravan oasis of Shisr, and the ports of Khor Rori and Al-Baleed. Frankincense is still harvested in Wadi Dawkah today. [unesco_l]"
    ],
    "faq": [
     [
-     "How is frankincense harvested?",
-     "A harvester cuts the bark, a milky liquid seeps out, and it is left to harden in the air and heat before it is collected."
+     "How do the Omani grades differ?",
+     "By where the tree grows and the colour of the resin. Hojari comes from north of Jebel Samhan; its pieces are larger and lighter, and it costs the most. Najdi, from the plateau behind the Dhofar mountains, is pale yellow. Sha’bi, also called Sahli, from the valleys, is darker and cheaper. [anti]"
     ],
     [
-     "What are the grades of Omani frankincense?",
-     "It is sorted into four grades: Hojari, Nejdi, Shazri and Sha’bi."
+     "Does all frankincense come from one kind of tree?",
+     "No. Several Boswellia species yield it, such as B. sacra in Oman, Yemen and northern Somalia, [kew_lub] B. frereana in Somalia, and B. papyrifera in Ethiopia and Eritrea. [st_lub]"
     ],
     [
-     "Where does the frankincense tree grow?",
-     "Boswellia sacra is native to southwest Oman, southern Yemen and northern Somalia. Other species of the genus also yield frankincense."
+     "What is the difference between frankincense and its oil?",
+     "Frankincense is the hardened resin, burned as incense. The oil is distilled from it, and the yield is small: 5 to 9% of the weight of the material distilled. [st_lub]"
     ]
    ],
    "rel": [
@@ -157,128 +312,128 @@
     ],
     [
      "From the lexicon",
+     "Oud",
+     "lexicon/oud"
+    ],
+    [
+     "From the lexicon",
      "Benzoin",
      "lexicon.html#benzoin"
     ]
    ]
-  },
-  "origin": [
-   "جنوب عُمان واليمن، وشمال الصومال",
-   "Southern Oman and Yemen, northern Somalia"
-  ],
-  "src": [
-   [
-    "Kew, Plants of the World Online: Boswellia sacra",
-    "https://powo.science.kew.org/taxon/127065-1"
-   ],
-   [
-    "UNESCO: Land of Frankincense",
-    "https://whc.unesco.org/en/list/1010"
-   ],
-   [
-    "Woolley et al. (2012), B. sacra and B. carterii essential oils",
-    "https://hal.archives-ouvertes.fr/hal-01003940"
-   ],
-   [
-    "Foods (2023), Frankincense oil and smoke",
-    "https://pubmed.ncbi.nlm.nih.gov/37761150/"
-   ]
-  ],
-  "date": "2026-12-16"
+  }
  },
  "rose": {
+  "date": "2026-12-16",
+  "srcs": [
+   "st_rose",
+   "unesco_r",
+   "aramco",
+   "spa",
+   "kurk",
+   "dsm"
+  ],
+  "olabel": [
+   "مكان الزراعة",
+   "Grown in"
+  ],
+  "origin": [
+   "مرتفعات الطائف، مثل الهدا والشفا [aramco]",
+   "The highlands of Taif, such as Al-Hada and Al-Shafa [aramco]"
+  ],
   "ar": {
-   "short": "الورد الطائفي ورد دمشقي وردي اللون قوي الرائحة، يُزرع في مرتفعات الطائف مثل الهدا والشفا، ويُقطّر منه ماء الورد ودهن الورد. يبدأ قطافه في مارس ويستمر من 35 إلى 45 يومًا، ويُقطف في الصباح الباكر. وأدرجت اليونسكو الممارسات المرتبطة به في قائمة التراث الثقافي غير المادي عام 2024.",
+   "title": "الورد الطائفي: موسمه ودهنه وحكايته | معجم نوتات",
+   "desc": "الورد الطائفي ورد دمشقي يُزرع في الهدا والشفا. تعرّف على موسم قطافه، وكم وردة تحتاج تولة الدهن، وعلاقته بمكة وغسل الكعبة، مع المصادر.",
+   "alt": "أزهار وبتلات الورد الطائفي",
+   "short": "الورد الطائفي ورد دمشقي زهري اللون قوي الرائحة، يُزرع في مرتفعات الطائف مثل الهدا والشفا، ويُستخرج منه بالتقطير ماء الورد ودهن الورد. [aramco] يبدأ موسم قطافه في مارس ويستمر من 35 إلى 45 يومًا. [unesco_r] وفي عام 2024 أدرجت اليونسكو الممارسات المرتبطة به في القائمة التمثيلية للتراث الثقافي غير المادي للبشرية. [unesco_r]",
+   "scent": "وردية زهرية، فيها عسل وفاكهة وخضرة ولمسة حارّة خفيفة (وصف دهن الورد الدمشقي عمومًا) [dsm]",
    "more": [
-    "التولة الواحدة من دهن الورد (11.7 غرام) تحتاج من 10,000 إلى 15,000 وردة، حسب المناخ. ويُقطف الورد مع الفجر، لأن الوردة اللي تبقى على الشجرة تفقد قرابة نصف زيتها عند الظهر.",
-    "وأبرز مكوّنات الدهن السترونيلول (23 إلى 28٪) والجيرانيول (14 إلى 20٪)، حسب تحليل عينتين من سوق الرياض."
+    "التولة الواحدة من دهن الورد (11.7 غرام) تحتاج من 10,000 إلى 15,000 وردة، حسب المناخ. [aramco]",
+    "وفي تحليل لعينتين من دهن الورد الطائفي، اشتُريتا من تاجرين في الرياض عام 2011، كان السترونيلول (23 إلى 28٪) والجيرانيول (14 إلى 20٪) أبرز المكوّنات. والعينة صغيرة، فما تمثّل كل دهن الطائف. [kurk]"
    ],
    "story": [
-    "يُزرع الورد في الطائف من العهد العثماني. ويشبه كثيرًا ورد «كازانلك» البلغاري، ويُحتمل أن العثمانيين نقلوه. أما مزارعو الهدا فيتناقلون حكاية تقول إن أصله من الهند.",
-    "وقبل قرابة 200 سنة كانت البتلات تُحمل على الجمال إلى مكة ليقطّرها العطّارون هناك. وارتبط دهنه بمكة، فيُطيّب به الركن اليماني من الكعبة، وكان الحجاج يشترونه تذكارًا من الحج."
+    "الوردة اللي ما تنقطف الصبح يروح قرابة نصف دهنها قبل الظهر. ولهذا يبدأ القطاف مع الفجر وينتهي قرابة السابعة صباحًا. [aramco]",
+    "يُزرع الورد في الطائف من قرون، وتختلف الروايات في أصله. يشبه كثيرًا ورد «كازانلك» البلغاري، ويُحتمل أن العثمانيين نقلوه، ويُقال بين مزارعي الهدا إن أصله من الهند. [aramco]",
+    "وارتبط الورد بمكة. ذكرت مجلة أرامكو وورلد عام 2004 أن بتلاته كانت تُحمل إليها على الجمال وتُقطّر هناك إلى ما قبل نحو قرنين، وأن الحجاج كانوا يشترون دهنه تذكارًا من الحج. [aramco] وفي مراسم غسل الكعبة المشرفة في يوليو 2025، كان ماء الورد الطائفي ودهن الورد الطائفي من المواد المستخدمة، حسب وكالة الأنباء السعودية. [spa]"
    ],
    "faq": [
     [
      "متى موسم الورد الطائفي؟",
-     "يبدأ القطاف في مارس ويستمر من 35 إلى 45 يومًا، حسب ملف اليونسكو. وتختلف الذروة من سنة لسنة، وتذكر مصادر أنها في أبريل."
-    ],
-    [
-     "كم وردة تحتاج تولة دهن الورد؟",
-     "من 10,000 إلى 15,000 وردة تقريبًا، حسب المناخ."
+     "في الربيع. يبدأ القطاف في مارس، ومدته قصيرة، فالمزارع تستعد له من ديسمبر إلى فبراير بالتقليم والتسميد والري. [unesco_r]"
     ],
     [
      "وش الفرق بين ماء الورد ودهن الورد؟",
-     "الاثنان يطلعان من نفس التقطير. يتكثّف البخار، فينفصل الدهن بكمية قليلة عن ماء الورد. وماء الورد الأول اسمه «العروس»، ويُعاد تقطيره ليطلع منه دهن زيادة."
+     "كلاهما يطلع من نفس التقطير. يتكثّف البخار في القارورة، فينفصل الدهن بكمية قليلة عن ماء الورد. وماء الورد الأول اسمه «العروس»، ويُعاد تقطيره فيطلع ماء ورد أغنى اسمه «الثنو». [aramco]"
+    ],
+    [
+     "وش علاقة الورد الطائفي بالورد الدمشقي؟",
+     "الورد الطائفي من الورد الدمشقي Rosa × damascena، نفس النوع اللي يُزرع لدهن الورد في بلغاريا وتركيا والمغرب. [st_rose]"
     ]
    ],
    "rel": [
     [
      "فيلم وثائقي",
      "رجال الورد",
-     "films.html"
+     "films.html#rosemen"
+    ],
+    [
+     "من المعجم",
+     "العود",
+     "lexicon/oud"
     ],
     [
      "بودكاست نوتات",
-     "تحديات زراعة الورد الطائفي، مع الأمير محمد الفيصل",
+     "تحديات زراعة الورد الطائفي، مع الأمير محمد الفيصل آل سعود",
      "https://www.youtube.com/watch?v=NovdxJvfwUQ&t=540s"
     ]
    ]
   },
   "en": {
-   "short": "Taif rose is a pink, intensely scented damask rose grown in the highlands of Taif, such as Al-Hada and Al-Shafa, and distilled into rose water and rose oil. Its harvest begins in March, lasts 35 to 45 days and takes place in the early morning. UNESCO inscribed the practices around it as intangible cultural heritage in 2024.",
+   "title": "What Is Taif Rose? Season, Oil and Story | Notat",
+   "desc": "Taif rose is a damask rose grown in Al-Hada and Al-Shafa. Its harvest season, how many roses make a tola of oil, and its ties to Makkah, with sources.",
+   "alt": "Taif rose blooms and petals",
+   "short": "Taif rose is a pink, intensely scented damask rose grown in the highlands of Taif, such as Al-Hada and Al-Shafa, and distilled into rose water and rose oil. [aramco] Its harvest begins in March and lasts 35 to 45 days. [unesco_r] In 2024 UNESCO inscribed the practices around it on its list of the intangible cultural heritage of humanity. [unesco_r]",
+   "scent": "Rosy and floral, with honey, fruit, green and lightly spicy facets (damask rose oil in general) [dsm]",
    "more": [
-    "One tola of rose oil (11.7 grams) takes 10,000 to 15,000 roses, depending on the climate. Picking starts at dawn, because a bloom left on the bush loses about half its oil by midday.",
-    "The main components of the oil are citronellol (23–28%) and geraniol (14–20%), according to an analysis of two samples bought in Riyadh."
+    "One tola of rose oil (11.7 grams) takes 10,000 to 15,000 roses, depending on the climate. [aramco]",
+    "In an analysis of two samples of Taif rose oil, bought from two dealers in Riyadh in 2011, citronellol (23–28%) and geraniol (14–20%) were the main components. The sample is small and does not represent all Taif oil. [kurk]"
    ],
    "story": [
-    "Roses have been grown in Taif since the Ottoman era. They closely resemble the Bulgarian Kazanlik rose, which the Ottomans may have brought. Growers in Al-Hada pass on a tale that the flower came from India.",
-    "Until about 200 years ago the petals travelled by camel to Makkah to be distilled there. The oil remains tied to the city: it perfumes the Yemeni Corner of the Kaaba, and pilgrims bought it as a keepsake of Hajj."
+    "A rose that is not picked in the morning loses about half its oil by midday. That is why picking starts at dawn and ends at around seven. [aramco]",
+    "Roses have been grown in Taif for centuries, and accounts of their origin differ. They closely resemble the Kazanlik rose of Bulgaria. The Ottomans may have brought them to Taif, while a story told by growers in Al-Hada traces them to India. [aramco]",
+    "The rose is tied to Makkah. AramcoWorld reported in 2004 that its petals travelled there by camel to be distilled until some two centuries ago, and that pilgrims bought the oil as a keepsake of Hajj. [aramco] At the washing of the Kaaba in July 2025, Taif rose water and Taif rose oil were among the materials used, according to the Saudi Press Agency. [spa]"
    ],
    "faq": [
     [
      "When is Taif rose season?",
-     "Picking begins in March and lasts 35 to 45 days, according to the UNESCO file. The peak shifts from year to year, and some sources place it in April."
-    ],
-    [
-     "How many roses make a tola of rose oil?",
-     "Roughly 10,000 to 15,000, depending on the climate."
+     "In spring. Picking begins in March and is brief, so growers prepare for it from December to February by pruning, fertilising and watering. [unesco_r]"
     ],
     [
      "What is the difference between rose water and rose oil?",
-     "Both come from the same distillation. As the steam condenses, a small amount of oil separates from the rose water. The first rose water is called al-arus, “the bride”, and is distilled again to yield more oil."
+     "Both come from the same distillation. The steam condenses in a flask, and a small amount of oil separates from the rose water. The first rose water is called al-arus, “the bride”, and is distilled again to give a richer one, al-thino. [aramco]"
+    ],
+    [
+     "How is Taif rose related to the damask rose?",
+     "Taif rose is a damask rose, Rosa × damascena, the same species grown for rose oil in Bulgaria, Turkey and Morocco. [st_rose]"
     ]
    ],
    "rel": [
     [
      "Documentary",
      "The Rosemen",
-     "films.html"
+     "films.html#rosemen"
+    ],
+    [
+     "From the lexicon",
+     "Oud",
+     "lexicon/oud"
     ],
     [
      "Notat Podcast (Arabic)",
-     "The challenges of growing Taif rose, with Prince Mohammed Al Faisal",
+     "The challenges of growing Taif rose, with Prince Mohammed Al Faisal Al Saud",
      "https://www.youtube.com/watch?v=NovdxJvfwUQ&t=540s"
     ]
    ]
-  },
-  "origin": [
-   "يُزرع في مرتفعات الطائف",
-   "Grown in the highlands of Taif"
-  ],
-  "src": [
-   [
-    "UNESCO: Cultural practices related to Taif roses",
-    "https://ich.unesco.org/en/RL/cultural-practices-related-to-taif-roses-02089"
-   ],
-   [
-    "AramcoWorld (2004), The Roses of Taif",
-    "https://archive.aramcoworld.com/issue/200408/the.roses.of.taif-.compilation.htm"
-   ],
-   [
-    "Kurkcuoglu et al. (2013), The composition of Taif rose oil",
-    "https://doi.org/10.1080/10412905.2013.809322"
-   ]
-  ],
-  "date": "2026-12-16"
+  }
  }
 }

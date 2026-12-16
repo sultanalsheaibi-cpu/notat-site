@@ -41,10 +41,10 @@ for m in mom:
     P[m['slug']] = (f'{m["title"]} | لحظات مفصلية', m.get('dek') or m['title'], f'{e["title"]} | Defining Moments', e.get('dek') or e['title'], m.get('img'))
 LP = J('data/lexicon_pages.json') if os.path.exists(f'{REPO}/data/lexicon_pages.json') else {}
 GL = {l: {g['id']: g for g in J(p) if not g.get('draft')} for l, p in (('ar', 'data/glossary.json'), ('en', 'data_en/glossary.json'))}
+LSRC = LP.pop('_src', {})
 for i in LP:
     a, b = GL['ar'][i], GL['en'][i]
-    cut = lambda t: t if len(t) <= 160 else t[:157].rsplit(' ', 1)[0].rstrip('،,.') + '…'
-    P['lexicon/' + i] = (f'{a["t"]} | معجم نوتات العطري', cut(LP[i]['ar']['short']), f'{b["t"]} | Notat Fragrance Lexicon', cut(LP[i]['en']['short']), a['card']['img'])
+    P['lexicon/' + i] = (LP[i]['ar']['title'], LP[i]['ar']['desc'], LP[i]['en']['title'], LP[i]['en']['desc'], a['card']['img'])
 def url(page, lang):
     if page.startswith('lexicon/'): return f'{B}/' + ('' if lang == 'ar' else 'en/') + page
     if lang == 'ar': return f'{B}/' + ('' if page == 'index' else (page + '/' if page in ('lisan', 'lodore') else page + '.html'))
@@ -65,9 +65,9 @@ def ld(page, lang, title, desc, img):
         m = next(x for x in mom if x['slug'] == page)
         g.append({"@type": "Article", "headline": title.split(' | ')[0], "description": desc, "datePublished": m['date'], "inLanguage": lang, "image": img, "author": {"@id": B + "/#org"}, "publisher": {"@id": B + "/#org"}, "mainEntityOfPage": url(page, lang)})
     SET = {"@type": "DefinedTermSet", "@id": url('lexicon', lang) + '#set', "name": "معجم نوتات العطري" if lang == 'ar' else "The Notat Fragrance Lexicon", "url": url('lexicon', lang), "inLanguage": lang, "publisher": {"@id": B + "/#org"}}
-    term = lambda g: {"@type": "DefinedTerm", "name": g['t'], "alternateName": g['lat'], "description": LP[g['id']][lang]['short'] if g['id'] in LP else g['d'], "url": url('lexicon/' + g['id'], lang) if g['id'] in LP else url('lexicon', lang) + '#' + g['id'], "inDefinedTermSet": {"@id": url('lexicon', lang) + '#set'}}
+    term = lambda g: {"@type": "DefinedTerm", "name": g['t'], "alternateName": g['lat'], "description": re.sub(r'\s*\[[a-z_0-9]+\]', '', LP[g['id']][lang]['short']) if g['id'] in LP else g['d'], "url": url('lexicon/' + g['id'], lang) if g['id'] in LP else url('lexicon', lang) + '#' + g['id'], "inDefinedTermSet": {"@id": url('lexicon', lang) + '#set'}}
     if page == 'lexicon': g.append({**SET, "hasDefinedTerm": [term(x) for x in GL[lang].values()]})
-    if page.startswith('lexicon/'): g += [SET, {**term(GL[lang][page[8:]]), "image": img, "mainEntityOfPage": url(page, lang)}]
+    if page.startswith('lexicon/'): g += [SET, {"@type": "WebPage", "@id": url(page, lang), "url": url(page, lang), "name": title, "inLanguage": lang, "dateModified": LP[page[8:]]['date'], "publisher": {"@id": B + "/#org"}, "citation": [LSRC[k][1] for k in LP[page[8:]]['srcs']], "mainEntity": {**term(GL[lang][page[8:]]), "inLanguage": lang, "image": img}}]
     if page == 'podcast':
         for e in (pod if lang == 'ar' else pod_en):
             g.append({"@type": "PodcastEpisode", "name": e['title'], "episodeNumber": int(e['no']), "datePublished": e['date'], "description": e.get('summary', ''), "url": f"https://www.youtube.com/watch?v={e['yt']}", "inLanguage": "ar", "partOfSeries": {"@type": "PodcastSeries", "name": "بودكاست نوتات" if lang == 'ar' else "Notat Podcast", "url": url('podcast', lang)}})
@@ -78,7 +78,7 @@ def ld(page, lang, title, desc, img):
         for c in J('data/community.json' if lang == 'ar' else 'data_en/community.json'):
             if c.get('book_url') and c.get('upcoming', True) and c.get('iso'):
                 g.append({"@type": "Event", "name": c.get('title', ''), "startDate": c['iso'], "url": c['book_url'], "organizer": {"@id": B + "/#org"}})
-    g.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "نوتات" if lang == 'ar' else "Notat", "item": url('index', lang)}] + ([] if page == 'index' else [{"@type": "ListItem", "position": 2, "name": title.split(' | ')[0], "item": url(page, lang)}] if not page.startswith("lexicon/") else [{"@type": "ListItem", "position": 2, "name": "معجم نوتات العطري" if lang == "ar" else "The Notat Fragrance Lexicon", "item": url("lexicon", lang)}, {"@type": "ListItem", "position": 3, "name": title.split(" | ")[0], "item": url(page, lang)}])})
+    g.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "نوتات" if lang == 'ar' else "Notat", "item": url('index', lang)}] + ([] if page == 'index' else [{"@type": "ListItem", "position": 2, "name": title.split(' | ')[0], "item": url(page, lang)}] if not page.startswith("lexicon/") else [{"@type": "ListItem", "position": 2, "name": "معجم نوتات العطري" if lang == "ar" else "The Notat Fragrance Lexicon", "item": url("lexicon", lang)}, {"@type": "ListItem", "position": 3, "name": GL[lang][page[8:]]["t"], "item": url(page, lang)}])})
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 def files():
     for f in sorted(os.listdir(REPO)):
