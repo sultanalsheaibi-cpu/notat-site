@@ -7,13 +7,45 @@
 "d8a229151cda9461b0eeb9c58c227a7c",
 "2026-12-19"
 ],
+"bulletin/01|ar": [
+"2f74e84e8e10a7c470cbd503a0648973",
+"2026-12-19"
+],
+"bulletin/01|en": [
+"ba5c9645b72614083490e9d6ab45cf97",
+"2026-12-19"
+],
+"bulletin/02|ar": [
+"302554038b5ac3225e9f7f6e5134684a",
+"2026-12-19"
+],
+"bulletin/02|en": [
+"d38b2c68fb6f1fe62b26e7c3c9e4b11b",
+"2026-12-19"
+],
+"bulletin/03|ar": [
+"f462b5dda451feb56bd029d77d9fa994",
+"2026-12-19"
+],
+"bulletin/03|en": [
+"5712557fd6cc0735392e898fa1597843",
+"2026-12-19"
+],
+"bulletin/04|ar": [
+"0f674ab2240137a51e77270239f2eac0",
+"2026-12-19"
+],
+"bulletin/04|en": [
+"ff8799d60aa6922d601eb89561224232",
+"2026-12-19"
+],
 "bulletin|ar": [
-"0ce71cf403654ed23d264b80ee1bd707",
-"2026-12-13"
+"5af579e2bda3059644e3107cce0a515b",
+"2026-12-19"
 ],
 "bulletin|en": [
-"df0df419d77373da374d4f7653672593",
-"2026-12-13"
+"e787ef8843f320de3f2e10a850732918",
+"2026-12-19"
 ],
 "community|ar": [
 "47e5ec2f65841dfdd378b8e89a0370b4",
@@ -31,13 +63,29 @@
 "42d618dff0363b83242d665fd216c55f",
 "2026-12-19"
 ],
+"films/oman|ar": [
+"0e7757038f1da3b2cb1dd915981a8f59",
+"2026-12-19"
+],
+"films/oman|en": [
+"07d3038ba8e54ba76704e3cc264ce135",
+"2026-12-19"
+],
+"films/rosemen|ar": [
+"8fd0137c8df9c11a42bc80684e6a208f",
+"2026-12-19"
+],
+"films/rosemen|en": [
+"cfde01531fd7fbd57819d0a58d7224dd",
+"2026-12-19"
+],
 "films|ar": [
-"1209a8feee6e00bfecd916a3f5c2eab5",
-"2026-12-06"
+"8b46d9942c8ca2eff73e9e5ce42b6e2d",
+"2026-12-19"
 ],
 "films|en": [
-"44449f699b5ae233291b0c51832acbbc",
-"2026-12-06"
+"63381cc1cbcd93264997ac1d9a3d673e",
+"2026-12-19"
 ],
 "index|ar": [
 "f9b573773dcc88e73b2f2ae2e12099f8",
@@ -151,12 +199,52 @@
 "8f9998d1374aa89cb29d5086303053d4",
 "2026-12-19"
 ],
+"podcast/ep-1|ar": [
+"17ec072e1f7913cf773acfb276360685",
+"2026-12-19"
+],
+"podcast/ep-1|en": [
+"2b3f58f4b336eb0407dd7cdaba7027d3",
+"2026-12-19"
+],
+"podcast/ep-2|ar": [
+"580a13ef0cbf85fd0b6105a549be39de",
+"2026-12-19"
+],
+"podcast/ep-2|en": [
+"5d6c8a694671064942fc64552077f1d3",
+"2026-12-19"
+],
+"podcast/ep-3|ar": [
+"79c7570c24f43617da0baed188e05dde",
+"2026-12-19"
+],
+"podcast/ep-3|en": [
+"2b12a056ee8a47e0484053ae2c5d28a3",
+"2026-12-19"
+],
+"podcast/ep-4|ar": [
+"472ed64c882b954b8fc80e0ba2dcbbfa",
+"2026-12-19"
+],
+"podcast/ep-4|en": [
+"8a1e72e41dca0208873d7b3a88881db1",
+"2026-12-19"
+],
+"podcast/ep-5|ar": [
+"df97bde97a1ae8603e9ea992c22533f5",
+"2026-12-19"
+],
+"podcast/ep-5|en": [
+"79b0e9405bf86128c26ab2ec1a54bce1",
+"2026-12-19"
+],
 "podcast|ar": [
-"57201b94f28b012a9c90094d1d07d47a",
-"2026-12-13"
+"5bc0a8fc20fc1d8abb76ac9f5c4e7716",
+"2026-12-19"
 ],
 "podcast|en": [
-"63cab61c7162a0b0ca401febee7cee0c",
-"2026-12-13"
+"a7e88db3dcda809e103796dc157adb1c",
+"2026-12-19"
 ]
 }

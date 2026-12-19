@@ -45,8 +45,29 @@ GL = {l: {g['id']: g for g in J(p) if not g.get('draft')} for l, p in (('ar', 'd
 LSRC = LP.pop('_src', {})
 for i in LP:
     a, b = GL['ar'][i], GL['en'][i]
-    P['lexicon/' + i] = (LP[i]['ar']['title'], LP[i]['ar']['desc'], LP[i]['en']['title'], LP[i]['en']['desc'], a['card']['img'])
+    P['lexicon/' + i] = (LP[i]['ar']['title'], LP[i]['ar']['desc'], LP[i]['en']['title'], LP[i]['en']['desc'], (a.get('card') or {}).get('img') if LP[i].get('kind') != 'concept' else None)
+# episode, film and issue pages (pages_plus.py)
+TX = J('data/episodes_text.json') if os.path.exists(f'{REPO}/data/episodes_text.json') else {'pod': {}, 'film': {}}
+BT = J('data/bulletin_text.json') if os.path.exists(f'{REPO}/data/bulletin_text.json') else {}
+def cut(t, n=160):
+    t = re.sub(r'<[^>]+>', '', t)
+    return t if len(t) <= n else t[:n].rsplit(' ', 1)[0].rstrip('،,.') + '…'
+PLUS = {}
+FI = {l: {f['id']: f for f in J(p)} for l, p in (('ar', 'data/films.json'), ('en', 'data_en/films.json'))}
+BU = {l: {b['no']: b for b in J(p)} for l, p in (('ar', 'data/bulletin.json'), ('en', 'data_en/bulletin.json'))}
+PO = {l: {int(e['no']): e for e in J(p)} for l, p in (('ar', 'data/podcast.json'), ('en', 'data_en/podcast.json'))}
+for n, a in PO['ar'].items():
+    b = PO['en'].get(n, a); t = TX['pod'].get(str(n)); k = f'podcast/ep-{n}'; PLUS[k] = ('ep', n)
+    P[k] = (t['title'][0] if t and t.get('title') else f'{a["title"]} | بودكاست نوتات', cut(t['lead'][0] if t else a['summary']), t['title'][1] if t and t.get('title') else f'{b["title"]} | Notat Podcast', cut(t['lead'][1] if t else b['summary']), f'assets/yt/{a["yt"]}.jpg')
+for i, a in FI['ar'].items():
+    b = FI['en'].get(i, a); t = TX['film'].get(i); k = f'films/{i}'; PLUS[k] = ('film', i)
+    P[k] = (f'{a["title"]} | فيلم وثائقي من نوتات', cut(t['lead'][0] if t else a['about'][0]), f'{b["title"]} | A Notat Documentary', cut(t['lead'][1] if t else b['about'][0]), 'assets/' + a['poster'].replace('assets/', ''))
+for i, a in BU['ar'].items():
+    b = BU['en'].get(i, a); t = BT.get(i); k = f'bulletin/{i}'; PLUS[k] = ('issue', i)
+    im = f'assets/bulletin/og-{i}.jpg' if os.path.exists(f'{REPO}/assets/bulletin/og-{i}.jpg') else a['cover']
+    P[k] = (t['title'][0] if t and t.get('title') else cut(a['topic'], 62) + f' | نشرة نوتات {i}', cut(t['lead'][0] if t else a['topic']), t['title'][1] if t and t.get('title') else cut(b['topic'], 62) + f' | Notat Bulletin {i}', cut(t['lead'][1] if t else b['topic']), im)
 def url(page, lang):
+    if page in PLUS: return f'{B}/' + ('' if lang == 'ar' else 'en/') + page + ('/' if PLUS[page][0] == 'issue' else '')
     if page.startswith('lexicon/'): return f'{B}/' + ('' if lang == 'ar' else 'en/') + page
     if lang == 'ar': return f'{B}/' + ('' if page == 'index' else (page + '/' if page in ('lisan', 'lodore') else page + '.html'))
     return f'{B}/en/' + ('' if page == 'index' else page + '.html')
@@ -69,6 +90,18 @@ def ld(page, lang, title, desc, img):
     term = lambda g: {"@type": "DefinedTerm", "name": g['t'], "alternateName": g['lat'], "description": re.sub(r'\s*\[[a-z_0-9]+\]', '', LP[g['id']][lang]['short']) if g['id'] in LP else g['d'], "url": url('lexicon/' + g['id'], lang) if g['id'] in LP else url('lexicon', lang) + '#' + g['id'], "inDefinedTermSet": {"@id": url('lexicon', lang) + '#set'}}
     if page == 'lexicon': g.append({**SET, "hasDefinedTerm": [term(x) for x in GL[lang].values()]})
     if page.startswith('lexicon/'): g += [SET, {"@type": "WebPage", "@id": url(page, lang), "url": url(page, lang), "name": title, "inLanguage": lang, "dateModified": LP[page[8:]]['date'], "publisher": {"@id": B + "/#org"}, "citation": [LSRC[k][1] for k in LP[page[8:]]['srcs']], "mainEntity": {**term(GL[lang][page[8:]]), "inLanguage": lang, "image": img}}]
+    if page in PLUS:
+        kd, i = PLUS[page]
+        if kd == 'ep':
+            e = PO[lang].get(i) or PO['ar'][i]
+            g.append({"@type": "PodcastEpisode", "name": e['title'], "episodeNumber": i, "datePublished": e['date'], "description": desc, "url": url(page, lang), "inLanguage": "ar", **({"actor": {"@type": "Person", "name": e['guest']}} if i != 1 else {}), "partOfSeries": {"@type": "PodcastSeries", "name": "بودكاست نوتات" if lang == 'ar' else "Notat Podcast", "url": url('podcast', lang)}})
+            g.append({"@type": "VideoObject", "name": e['title'], "description": desc, "thumbnailUrl": f"{B}/assets/yt/{e['yt']}.jpg", "uploadDate": e['date'], "embedUrl": f"https://www.youtube.com/embed/{e['yt']}", "contentUrl": f"https://www.youtube.com/watch?v={e['yt']}", "inLanguage": "ar", "hasPart": [{"@type": "Clip", "name": n, "startOffset": t, "url": f"https://www.youtube.com/watch?v={e['yt']}&t={t}s"} for t, n in e.get('chapters', [])]})
+        if kd == 'film':
+            f = FI[lang].get(i) or FI['ar'][i]
+            g.append({"@type": "Movie", "name": f['title'], "alternateName": f['en'], "description": f['about'][0], "image": f"{B}/assets/{f['poster'].replace('assets/', '')}", "genre": "Documentary", "url": url(page, lang), "productionCompany": {"@id": B + "/#org"}, **({"sameAs": f"https://www.youtube.com/watch?v={f['yt']}"} if f.get('yt') else {})})
+        if kd == 'issue':
+            b = BU[lang].get(i) or BU['ar'][i]
+            g.append({"@type": "Report", "headline": b['topic'], "description": desc, "datePublished": b['date'], "inLanguage": lang, "image": img, "url": url(page, lang), "author": {"@id": B + "/#org"}, "publisher": {"@id": B + "/#org"}, "encoding": {"@type": "MediaObject", "contentUrl": f"{B}/{b['pdf']}", "encodingFormat": "application/pdf"}})
     if page == 'podcast':
         for e in (pod if lang == 'ar' else pod_en):
             g.append({"@type": "PodcastEpisode", "name": e['title'], "episodeNumber": int(e['no']), "datePublished": e['date'], "description": e.get('summary', ''), "url": f"https://www.youtube.com/watch?v={e['yt']}", "inLanguage": "ar", "partOfSeries": {"@type": "PodcastSeries", "name": "بودكاست نوتات" if lang == 'ar' else "Notat Podcast", "url": url('podcast', lang)}})
@@ -79,7 +112,7 @@ def ld(page, lang, title, desc, img):
         for c in J('data/community.json' if lang == 'ar' else 'data_en/community.json'):
             if c.get('book_url') and c.get('upcoming', True) and c.get('iso'):
                 g.append({"@type": "Event", "name": c.get('title', ''), "startDate": c['iso'], "url": c['book_url'], "organizer": {"@id": B + "/#org"}})
-    g.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "نوتات" if lang == 'ar' else "Notat", "item": url('index', lang)}] + ([] if page == 'index' else [{"@type": "ListItem", "position": 2, "name": title.split(' | ')[0], "item": url(page, lang)}] if not page.startswith("lexicon/") else [{"@type": "ListItem", "position": 2, "name": "معجم نوتات العطري" if lang == "ar" else "The Notat Fragrance Lexicon", "item": url("lexicon", lang)}, {"@type": "ListItem", "position": 3, "name": GL[lang][page[8:]]["t"], "item": url(page, lang)}])})
+    g.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "نوتات" if lang == 'ar' else "Notat", "item": url('index', lang)}] + ([] if page == 'index' else [{"@type": "ListItem", "position": 2, "name": title.split(' | ')[0], "item": url(page, lang)}] if not page.startswith("lexicon/") and page not in PLUS else [{"@type": "ListItem", "position": 2, "name": P[page.split("/")[0]][0 if lang == "ar" else 2].split(" | ")[0], "item": url(page.split("/")[0], lang)}, {"@type": "ListItem", "position": 3, "name": title.split(" | ")[0], "item": url(page, lang)}] if page in PLUS else [{"@type": "ListItem", "position": 2, "name": "معجم نوتات العطري" if lang == "ar" else "The Notat Fragrance Lexicon", "item": url("lexicon", lang)}, {"@type": "ListItem", "position": 3, "name": GL[lang][page[8:]]["t"], "item": url(page, lang)}])})
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 def files():
     for f in sorted(os.listdir(REPO)):
@@ -90,6 +123,10 @@ def files():
         if f.endswith('.html'): yield f[:-5], 'en', f'{REPO}/en/{f}'
     for i in LP:
         yield 'lexicon/' + i, 'ar', f'{REPO}/lexicon/{i}.html'; yield 'lexicon/' + i, 'en', f'{REPO}/en/lexicon/{i}.html'
+    for k, (kd, i) in PLUS.items():
+        for l, b in (('ar', ''), ('en', 'en/')):
+            f = f'{REPO}/{b}{k}' + ('/index.html' if kd == 'issue' else '.html')
+            if os.path.exists(f): yield k, l, f
 urls = []
 # real lastmod: changes only when the visible content of a page changes
 import hashlib
@@ -132,7 +169,7 @@ sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitem
 for page in urls:
     for lang in ('ar', 'en'):
         sm.append(f'<url><loc>{url(page, lang)}</loc><lastmod>{LM[f'{page}|{lang}'][1]}</lastmod><xhtml:link rel="alternate" hreflang="ar" href="{url(page, "ar")}"/><xhtml:link rel="alternate" hreflang="en" href="{url(page, "en")}"/><xhtml:link rel="alternate" hreflang="x-default" href="{url(page, "en")}"/></url>')
-for f in sorted(os.listdir(f'{REPO}/bulletin') if os.path.isdir(f'{REPO}/bulletin') else []):
+for f in sorted([] if any(v[0] == 'issue' for v in PLUS.values()) else os.listdir(f'{REPO}/bulletin') if os.path.isdir(f'{REPO}/bulletin') else []):
     iss = next((b for b in J('data/bulletin.json') if b['no'] == f), None)
     if iss: sm.append(f'<url><loc>{B}/bulletin/{f}/</loc><lastmod>{iss["date"]}</lastmod></url>')
 sm.append('</urlset>')
