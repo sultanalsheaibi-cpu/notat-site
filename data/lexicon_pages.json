@@ -32,10 +32,6 @@
    "Mongabay (2025), on Lai et al., Global Ecology and Conservation",
    "https://news.mongabay.com/2025/04/global-agarwood-trade-heavily-dependent-on-wild-threatened-trees-study/"
   ],
-  "price": [
-   "Agarwood.com: indicative price ranges 2026",
-   "https://www.agarwood.com/"
-  ],
   "khalifa": [
    "Al-Harrasi et al. (2018), Chemical, molecular and structural studies of Boswellia species, PLOS ONE",
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005567"
@@ -96,20 +92,15 @@
    "kew_oud",
    "iucn",
    "fao",
-   "mong",
-   "price"
+   "mong"
   ],
   "origin": [
    "جنوب آسيا وجنوب شرقها [kew_oud]",
    "South and Southeast Asia [kew_oud]"
   ],
-  "price": [
-   "تقدير استرشادي لعام 2026 من موقع Agarwood.com: البري درجة أولى من 7,300 إلى 52,000 دولار للكيلو، والمزروع درجة أولى من 1,300 إلى 2,500 دولار. موثوقية الرقم ضعيفة، لأن مصدره موقع واحد ما يحدد نوع المنتج. [price]",
-   "Indicative 2026 estimate from Agarwood.com: wild grade A, USD 7,300–52,000 per kg; farm grade A, USD 1,300–2,500. Confidence is low: the figures come from a single site that does not specify the product type. [price]"
-  ],
   "ar": {
-   "title": "العود: تكوّنه ورائحته وسعره | معجم نوتات",
-   "desc": "العود خشب عطري يتكوّن داخل أشجار الأكويلاريا بعد الجرح والإصابة الفطرية. تعرّف على رائحته وموطنه وسعره، والفرق بينه وبين دهن العود، مع المصادر.",
+   "title": "العود: تكوّنه ورائحته وموطنه | معجم نوتات",
+   "desc": "العود خشب عطري يتكوّن داخل أشجار الأكويلاريا بعد الجرح والإصابة الفطرية. تعرّف على رائحته وموطنه وتاريخه، والفرق بينه وبين دهن العود، مع المصادر.",
    "alt": "قطع من خشب العود الداكن على قماش",
    "short": "العود خشب عطري داكن متشبّع بالراتنج، يتكوّن داخل أشجار الأكويلاريا إذا انجرحت وأصابتها الفطريات، فتفرز الراتنج دفاعًا عن نفسها. موطنه جنوب آسيا وجنوب شرقها، ويُحرق بخورًا ويُستخرج منه دهن العود. وهو قليل في الطبيعة: تقدير منقول في الدراسات أن قرابة 10٪ فقط من الأشجار البرية تُصاب وتنتج الراتنج. [shiv]",
    "scent": "خشبية غنية وعميقة، فيها دفء حيواني ولمسات بلسمية وجلدية ودخانية [giv_oud]",
@@ -160,8 +151,8 @@
    ]
   },
   "en": {
-   "title": "What Is Oud (Agarwood)? Scent, Origin and Price | Notat",
-   "desc": "Oud is a fragrant wood that forms inside Aquilaria trees after wounding and fungal infection. Its scent, origin, price and how it differs from oud oil, with sources.",
+   "title": "What Is Oud (Agarwood)? Scent, Origin and Story | Notat",
+   "desc": "Oud is a fragrant wood that forms inside Aquilaria trees after wounding and fungal infection. Its scent, origin, story and how it differs from oud oil, with sources.",
    "alt": "Pieces of dark agarwood on cloth",
    "short": "Oud, or agarwood, is a dark, resin-saturated fragrant wood that forms inside Aquilaria trees when they are wounded and infected by fungi, producing resin as a defence. Native to South and Southeast Asia, it is burned as incense and distilled into oud oil. By one cited estimate, only about 10% of wild trees become infected and produce the resin. [shiv]",
    "scent": "Rich, deep and woody, with warm animalic accents and balsamic, leathery and smoky facets [giv_oud]",
