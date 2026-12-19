@@ -33,6 +33,7 @@ P = {
  'lisan': ('لسان معتسال | الدليل التوليدي لألفاظ اللهجة النجدية', 'لسان معتسال: مدوّنة ومعجم توليدي يحفظ ألفاظ اللهجة النجدية المحكية بشواهدها ومصادرها، أول منتجات نوتات.', 'Lisan Mutasal | The generative guide to spoken Najdi Arabic', 'Lisan Mutasal: a corpus and generative dictionary preserving spoken Najdi Arabic with attestations and sources, Notat’s first product.', 'assets/najd_door.jpg'),
  'lodore': ('لودوريه | راعي نوتات ووجهة عطور النيش', 'لودوريه وجهة سعودية لعطور النيش وراعي منصة نوتات: نبذة عنها وفروعها الخمسة في الرياض.', 'L’Odore | Notat’s sponsor and niche fragrance destination', 'L’Odore is a Saudi destination for niche fragrance and the sponsor of Notat: about L’Odore and its five stores in Riyadh.', 'assets/lodore/stores/mansard.jpg'),
 }
+P['editorial'] = ('سياسة التحرير | نوتات', 'من المسؤول عن محتوى نوتات، ومن يموّله، وكيف نختار الأخبار ونتحقق منها، وكيف نستخدم الذكاء الاصطناعي، وكيف نصحّح أخطاءنا.', 'Editorial Policy | Notat', 'Who is responsible for Notat’s content, who funds it, how we choose and check news, how we use AI, and how we correct errors.', None)
 pod = J('data/podcast.json'); pod_en = J('data_en/podcast.json')
 P['podcast'] = P['podcast'][:4] + (f'assets/yt/{sorted(pod, key=lambda e: -e.get("no", 0))[0]["yt"]}.jpg',)
 mom = J('data/moments.json'); mom_en = {m['slug']: m for m in J('data_en/moments.json')}
@@ -49,7 +50,7 @@ def url(page, lang):
     if page.startswith('lexicon/'): return f'{B}/' + ('' if lang == 'ar' else 'en/') + page
     if lang == 'ar': return f'{B}/' + ('' if page == 'index' else (page + '/' if page in ('lisan', 'lodore') else page + '.html'))
     return f'{B}/en/' + ('' if page == 'index' else page + '.html')
-ORG = {"@type": "Organization", "@id": B + "/#org", "name": "نوتات", "alternateName": "Notat", "url": B + "/", "logo": B + "/assets/og/index.jpg", "email": "s@notat.sa",
+ORG = {"@type": "Organization", "@id": B + "/#org", "name": "نوتات", "alternateName": "Notat", "url": B + "/", "logo": B + "/assets/og/index.jpg", "email": "s@notat.sa", "publishingPrinciples": B + "/editorial.html", "correctionsPolicy": B + "/editorial.html#fix", "ownershipFundingInfo": B + "/editorial.html#money", "founder": {"@type": "Person", "name": "سلطان الشعيبي", "alternateName": "Sultan Alsheaibi"},
        "sameAs": ["https://www.instagram.com/notatpodcast", "https://x.com/Notatpodcast", "https://www.youtube.com/@NotatPodcast", "https://www.tiktok.com/@notat_podcast", "https://www.snapchat.com/add/notatpodcast", "https://www.linkedin.com/company/نوتات-notat"],
        "sponsor": {"@type": "Organization", "name": "L’Odore", "url": "https://lodore.com"}}
 def ld(page, lang, title, desc, img):
