@@ -1,5 +1,51 @@
 [
  {
+  "no": "05",
+  "date": "2026-12-20",
+  "topic": "Spending cools after White Friday but stays above last year, while wholesale prices outpace consumer prices",
+  "pdf": "assets/bulletin/notat-05.pdf",
+  "outlook": "Demand cools after the peak while costs rise",
+  "kpis": [
+   [
+    "POS (6–12 Dec)",
+    "SAR 13.92bn",
+    "−12.6%"
+   ],
+   [
+    "Wholesale prices (Nov)",
+    "+5.9%",
+    ""
+   ],
+   [
+    "TASI (week)",
+    "−3.1%",
+    "down"
+   ],
+   [
+    "Fragrance stocks up",
+    "2 of 15",
+    ""
+   ]
+  ],
+  "points": [
+   "POS spending falls 12.6% in a week to SAR 13.92bn.",
+   "Wholesale prices rise 5.9% year on year; consumer prices only 1.7%.",
+   "Jamjoom Fashion shares gain 31.7% in the week it reported annual results, mostly in a single session."
+  ],
+  "new": "Oud prices by type and grade, and a Ramadan file.",
+  "cover": "assets/bulletin/cover-05-en.jpg",
+  "pages": 16,
+  "en_page": 9,
+  "topics": [
+   "العطور والعود",
+   "التجميل والعناية",
+   "الأزياء والمجوهرات",
+   "الإنفاق ونقاط البيع",
+   "الاقتصاد الكلي",
+   "نتائج الشركات"
+  ]
+ },
+ {
   "no": "04",
   "date": "2026-12-13",
   "topic": "Rates rise ahead of Ramadan, jewelry spending drops after White Friday, and Coty shares fall 18.6% in a week",
