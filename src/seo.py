@@ -66,6 +66,9 @@ for i, a in BU['ar'].items():
     b = BU['en'].get(i, a); t = BT.get(i); k = f'bulletin/{i}'; PLUS[k] = ('issue', i)
     im = f'assets/bulletin/og-{i}.jpg' if os.path.exists(f'{REPO}/assets/bulletin/og-{i}.jpg') else a['cover']
     P[k] = (t['title'][0] if t and t.get('title') else cut(a['topic'], 62) + f' | نشرة نوتات {i}', cut(t['lead'][0] if t else a['topic']), t['title'][1] if t and t.get('title') else cut(b['topic'], 62) + f' | Notat Bulletin {i}', cut(t['lead'][1] if t else b['topic']), im)
+NW = {s['id']: s for s in J('data/stories.json')} if os.path.exists(f'{REPO}/data/stories.json') else {}
+for i, s in NW.items():
+    k = f'news/{i}'; PLUS[k] = ('story', i); P[k] = (s['title'][0], s['desc'][0], s['title'][1], s['desc'][1], f'assets/ig/{s["card"]}.jpg')
 def url(page, lang):
     if page in PLUS: return f'{B}/' + ('' if lang == 'ar' else 'en/') + page + ('/' if PLUS[page][0] == 'issue' else '')
     if page.startswith('lexicon/'): return f'{B}/' + ('' if lang == 'ar' else 'en/') + page
@@ -99,6 +102,8 @@ def ld(page, lang, title, desc, img):
         if kd == 'film':
             f = FI[lang].get(i) or FI['ar'][i]
             g.append({"@type": "Movie", "name": f['title'], "alternateName": f['en'], "description": f['about'][0], "image": f"{B}/assets/{f['poster'].replace('assets/', '')}", "genre": "Documentary", "url": url(page, lang), "productionCompany": {"@id": B + "/#org"}, **({"sameAs": f"https://www.youtube.com/watch?v={f['yt']}"} if f.get('yt') else {})})
+        if kd == 'story':
+            s = NW[i]; g.append({"@type": "NewsArticle", "headline": title, "description": desc, "datePublished": s['date'], "inLanguage": lang, "image": img, "author": {"@id": B + "/#org"}, "publisher": {"@id": B + "/#org"}, "mainEntityOfPage": url(page, lang), "citation": [x[1] for x in s['src'].values()]})
         if kd == 'issue':
             b = BU[lang].get(i) or BU['ar'][i]
             g.append({"@type": "Report", "headline": b['topic'], "description": desc, "datePublished": b['date'], "inLanguage": lang, "image": img, "url": url(page, lang), "author": {"@id": B + "/#org"}, "publisher": {"@id": B + "/#org"}, "encoding": {"@type": "MediaObject", "contentUrl": f"{B}/{b['pdf']}", "encodingFormat": "application/pdf"}})
