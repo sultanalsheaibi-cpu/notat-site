@@ -14,7 +14,7 @@ if os.path.exists(f'{R}/data/stories.json'):
             def rf(t):
                 def f(m):
                     if m[1] not in K: K.append(m[1])
-                    return f'&#8288;<sup><a href="#s-{m[1]}" aria-label="{L("المصدر","Source")} {K.index(m[1])+1}">{K.index(m[1])+1}</a></sup>'
+                    return ('&rlm;' if ar else '')+f'&#8288;<sup><a href="#s-{m[1]}" aria-label="{L("المصدر","Source")} {K.index(m[1])+1}">{K.index(m[1])+1}</a></sup>'
                 return re.sub(r'\s*\[([a-z_0-9]+)\]',f,t)
             m=(f'<section class="phead"><div class="wrap pph"><p class="crumb"><a href="news.html">{L("أخبار نوتات","Notat News")}</a></p><h1>{s["title"][N]}</h1><p class="meta">{fd(s["date"],ar)}، {L("فريق أبحاث نوتات","")}</p><p class="def">{rf(s["lead"][N])}</p></div></section>'
                '<section class="sec" style="padding-top:30px"><div class="wrap"><div class="lpb">')
