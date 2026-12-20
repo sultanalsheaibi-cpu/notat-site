@@ -1,8 +1,8 @@
 """Protection that lives in the pages: allowed sources, referrer policy, and http -> https. Runs last."""
 import os, re, sys
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
-CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; "
-       "font-src 'self' data:; connect-src 'self' https://docs.google.com https://one.one.one.one; "
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; "
+       "font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://docs.google.com https://one.one.one.one; "
        "frame-src https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self' https://docs.google.com; "
        "base-uri 'self'; object-src 'none'")
 TAG = ('<!--sec--><meta http-equiv="Content-Security-Policy" content="' + CSP + '">'
