@@ -5,7 +5,7 @@ PAGES = ['lexicon', 'lexicon-draft', 'index','films','podcast','community','news
 import subprocess
 subprocess.run(['python3', SRC + '/build_en.py'], check=True)
 TCSS = '<style>.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-inline-start:14px;border:1.5px solid currentColor;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;color:inherit;white-space:nowrap}.lang:hover{background:var(--o);color:#fff;border-color:var(--o)}</style>'
-DETECT_T = "<script>(function(){try{var L='%s',T='%s';if(/bot|crawl|spider|slurp|lighthouse|inspectiontool/i.test(navigator.userAgent))return;var c=localStorage.getItem('notat-lang');if(c){if(c!==L)location.replace(T+location.search+location.hash);return}var A=',SA,AE,KW,QA,BH,OM,YE,IQ,JO,SY,LB,PS,EG,SD,LY,TN,DZ,MA,MR,SO,DJ,KM,';function go(w){if(w!==L)location.replace(T+location.search+location.hash)}var k=sessionStorage.getItem('notat-geo');if(k){go(k);return}var done=0,t=setTimeout(function(){if(done)return;done=1;var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}go(/^Asia\/(Riyadh|Dubai|Kuwait|Qatar|Bahrain|Muscat|Aden|Baghdad|Amman|Damascus|Beirut|Gaza|Hebron)$|^Africa\/(Cairo|Khartoum|Tripoli|Tunis|Algiers|Casablanca|El_Aaiun|Nouakchott|Mogadishu|Djibouti)$|^Indian\/Comoro$/.test(z)?'ar':'en')},2500);fetch('/cdn-cgi/trace').then(function(r){return r.text()}).then(function(x){if(done)return;done=1;clearTimeout(t);var m=x.match(/loc=([A-Z]{2})/);var w=m&&A.indexOf(','+m[1]+',')>-1?'ar':'en';sessionStorage.setItem('notat-geo',w);go(w)}).catch(function(){})}catch(e){}})();</script>"
+DETECT_T = "<script>(function(){try{var L='%s',T='%s';if(/bot|crawl|spider|slurp|lighthouse|inspectiontool/i.test(navigator.userAgent))return;var c=localStorage.getItem('notat-lang');if(c){if(c!==L)location.replace(T+location.search+location.hash);return}var A=',SA,AE,KW,QA,BH,OM,YE,IQ,JO,SY,LB,PS,EG,SD,LY,TN,DZ,MA,MR,SO,DJ,KM,';function go(w){if(w!==L)location.replace(T+location.search+location.hash)}var k=sessionStorage.getItem('notat-geo');if(k){go(k);return}var done=0,t=setTimeout(function(){if(done)return;done=1;var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();go(/(^|,)ar/.test(l)?'ar':'en')},2500);fetch('https://one.one.one.one/cdn-cgi/trace').then(function(r){return r.text()}).then(function(x){if(done)return;done=1;clearTimeout(t);var m=x.match(/loc=([A-Z]{2})/);var w=m&&A.indexOf(','+m[1]+',')>-1?'ar':'en';sessionStorage.setItem('notat-geo',w);go(w)}).catch(function(){})}catch(e){}})();</script>"
 def toggle(h, page, lang):
     ar_url = 'https://notat.sa/' + (page + '/' if page in ('lisan','lodore') else ('' if page == 'index' else page + '.html'))
     en_url = 'https://notat.sa/en/' + ('' if page == 'index' else page + '.html')
@@ -51,7 +51,7 @@ for r in refs:
     if os.path.exists(s) and (not os.path.exists(d) or os.path.getsize(s) != os.path.getsize(d)):
         os.makedirs(os.path.dirname(d), exist_ok=True); shutil.copy2(s, d); n += 1
 os.makedirs(f'{REPO}/src', exist_ok=True); os.makedirs(f'{REPO}/data', exist_ok=True)
-for f in ['build2.py','build_c.py','build_site.py','build_site2.py','build_en.py','en_dict.json','sync.py','shot_c.py','deploy.py','seo.py','lex_pages.py','lex_check.py','editorial.py','pages_plus.py','links.py','stories.py','forms.py','speed.py','play.py','secure.py']:
+for f in ['build2.py','build_c.py','build_site.py','build_site2.py','build_en.py','en_dict.json','sync.py','shot_c.py','deploy.py','seo.py','lex_pages.py','lex_check.py','editorial.py','pages_plus.py','links.py','stories.py','forms.py','speed.py','play.py','tidy.py','secure.py']:
     if os.path.exists(f'{SRC}/{f}'): shutil.copy2(f'{SRC}/{f}', f'{REPO}/src/{f}')
 shutil.copy2('/home/claude/redesign/build.py', f'{REPO}/src/redesign_build.py'); shutil.copy2(SRC + '/notat_logo_source.txt', f'{REPO}/src/notat_logo_source.txt')
 if os.path.exists(f'{REPO}/src/notat_logo_source.html'): os.remove(f'{REPO}/src/notat_logo_source.html')
@@ -71,4 +71,5 @@ subprocess.run(['python3', SRC + '/forms.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/seo.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/speed.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/play.py', REPO], check=True)
+subprocess.run(['python3', SRC + '/tidy.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/secure.py', REPO], check=True)

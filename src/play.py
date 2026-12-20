@@ -13,8 +13,8 @@ MASK = 'url("data:image/svg+xml,' + quote(mark(2, 2, 'm', True)) + '")'
 CSS = ('<style>/*nplay*/.npb,.nps{fill:currentColor;display:block;flex:none}.npb{height:25px;width:auto}.nps{height:18px;width:auto}'
  'button.lyt .pb.pb{left:8px;top:auto;bottom:8px;transform:none;width:46px;height:46px;border-radius:14px;background:var(--w);color:var(--o);box-shadow:none;padding-left:4px}'
  'button.lyt:focus-visible{outline:3px solid var(--o);outline-offset:3px}a.tm{gap:9px}'
- 'a .play.play::before{border:0;transform:none;width:17px;height:18px;background:currentColor;-webkit-mask:M center/contain no-repeat;mask:M center/contain no-repeat}'
- '@media(min-width:900px){button.lyt .pb.pb{left:14px;bottom:14px;width:60px;height:60px;border-radius:17px}.npb{height:33px}}</style>').replace('M center', MASK + ' center')
+ 'a .play.play::before{border:0;transform:none;width:17px;height:18px;background:currentColor;-webkit-mask-image:M;mask-image:M;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}'
+ '@media(min-width:900px){button.lyt .pb.pb{left:14px;bottom:14px;width:60px;height:60px;border-radius:17px}.npb{height:33px}}</style>').replace('image:M', 'image:' + MASK)
 n = 0
 for d, ds, fs in os.walk(R):
     ds[:] = [x for x in ds if x not in ('.git', 'src', 'data', 'data_en', 'assets')]

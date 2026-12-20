@@ -21,7 +21,7 @@ def font(src):
         f = TTFont(f'{R}/{src}'); f.flavor = 'woff2'; f.save(f'{R}/{d}')
     return d
 for page, up in (('index.html', ''), ('en/index.html', '../')):
-    h = open(f'{R}/{page}', encoding='utf-8').read(); n = [0]
+    h = open(f'{R}/{page}', encoding='utf-8').read(); n = [1 if 'fetchpriority="high"' in h else 0]
     def img(m):
         tag = m.group(0); s = re.search(r'src="((?:\.\./|\./|/)?)(assets/[^"]+\.(?:jpg|jpeg|png))"', tag)
         if not s or '/fast/' in tag or 'lodore' in tag or not os.path.exists(f'{R}/{s[2]}'): return tag
