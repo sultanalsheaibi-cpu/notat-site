@@ -15,31 +15,35 @@ main sup{font-size:12px;line-height:0}main sup a{text-decoration:none;padding:6p
 .lpb a:focus-visible,.lp a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:3px}
 html[lang=en] .lp h1,html[lang=en] .lpb h2{font-family:var(--font-latin);font-style:italic;font-weight:600;line-height:1.15}html[lang=en] .lp .lat{font-family:var(--font-display);font-style:normal;font-weight:400;font-size:30px}html[lang=en] .lpb h2{margin-bottom:18px}html[lang=en] .lp h1{font-size:clamp(48px,6vw,76px)}
 @media(max-width:800px){.lp{grid-template-columns:minmax(0,1fr);gap:28px}.lp figure{order:2}.lp img{aspect-ratio:4/3}.lpf{grid-template-columns:minmax(0,1fr)}.lpf dd{border:0;padding-top:0}.lpf dt{padding-bottom:2px}}</style>'''
+# extra rules, only on deep pages (with sections)
+CSS2='<style>.tl{grid-template-columns:minmax(0,130px) minmax(0,1fr)}.tl dt{color:var(--o);font-size:20px}.lpb dl+p{margin-top:20px}html[lang=ar] .lpb h2{padding-inline-start:10px}.lpc{grid-template-columns:minmax(0,1fr)}@media(max-width:800px){.tl{grid-template-columns:minmax(0,1fr)}}</style>'
 JS='''<script>document.getElementById('cb').addEventListener('click',function(){var t=this.dataset.c,s=document.getElementById('cs'),ok=this.dataset.ok,no=this.dataset.no;function f(){s.textContent=no+' '+t}try{navigator.clipboard.writeText(t).then(function(){s.textContent=ok},f)}catch(e){f()}})</script>'''
 AM='يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split()
 EM='January February March April May June July August September October November December'.split()
 def fd(d,ar): y,m,k=map(int,d.split('-')); return f'{k} {(AM if ar else EM)[m-1]} {y}'
 def page(i,lang):
     ar=lang=='ar'; L=lambda a,b:a if ar else b; base='' if ar else 'en/'
-    g=next(x for x in J('data/glossary.json' if ar else 'data_en/glossary.json') if x['id']==i); c=g['card']; x=X[i][lang]; d=X[i]['date']
+    g=next(x for x in J('data/glossary.json' if ar else 'data_en/glossary.json') if x['id']==i); c=g.get('card') or {}; kind=X[i].get('kind','natural'); x=X[i][lang]; d=X[i]['date']; deep=bool(x.get('secs')) or kind!='natural'
     h=rd(base+'lexicon.html'); h=re.sub(r'<!--seo-->.*?<!--/seo-->','',h,flags=re.S)
     a=h.index('<main>'); z=h.index('</main>')+7
     e=lambda s: html.escape(s,quote=True)
     u=f'{B}/{base}lexicon/{i}'
     K=X[i]['srcs']; N=0 if ar else 1
-    def rf(t): return re.sub(r'\s*\[([a-z_0-9]+)\]',lambda m:f'<sup><a href="#s-{m[1]}" aria-label="{L("المصدر","Source")} {K.index(m[1])+1}">{K.index(m[1])+1}</a></sup>',t)
-    org=X[i]['origin'][N]; ol=X[i].get('olabel',['الموطن','Origin'])[N]
-    rows=[(L('الاسم العلمي','Scientific name'),f'<i lang="la" dir="ltr">{c["sci"]}</i>'),(L('الجزء المستخدم','Part used'),c['part']),(ol,rf(org)),
+    def rf(t): return re.sub(r'\s*\[([a-z_0-9]+)\]',lambda m:(((chr(0x200f) if ar else '')+chr(0x2060)) if deep else '')+f'<sup><a href="#s-{m[1]}" aria-label="{L("المصدر","Source")} {K.index(m[1])+1}">{K.index(m[1])+1}</a></sup>',t)
+    org=(X[i].get('origin') or ['',''])[N]; ol=X[i].get('olabel',['الموطن','Origin'])[N]
+    rows=[] if kind=='concept' else [(w[N],rf(w[2+N])) for w in X[i]['rows']]+[(L('الرائحة','Scent'),rf(x['scent']))] if kind=='molecule' else [(L('الاسم العلمي','Scientific name'),f'<i lang="la" dir="ltr">{c["sci"]}</i>'),(L('الجزء المستخدم','Part used'),c['part']),(ol,rf(org)),
       (L('الرائحة','Scent'),rf(x['scent'])),(L('السعر المرجعي','Reference price'),rf(X[i]['price'][N]) if X[i].get('price') else None),(L('أكبر المصدّرين والمستوردين','Main exporters and importers'),rf(X[i]['trade'][N]) if X[i].get('trade') else None)]
     S=[(k,SRC[k][0] if ar or len(SRC[k])<3 else SRC[k][2],SRC[k][1]) for k in K]
     cite=re.sub(r'\s*\[[a-z_0-9]+\]','',x['short'])+'\n\n'+L(f'«{g["t"]}»، معجم نوتات العطري، نوتات، {fd(d,1)}، {u}',f'“{g["t"]}”, The Notat Fragrance Lexicon, Notat, {fd(d,0)}, {u}')
     ext=lambda q:' target="_blank" rel="noopener"' if q.startswith('http') else ''
     H=lambda t:f'<h2>{t}</h2>'; P=lambda ps:''.join(f'<p>{rf(p)}</p>' for p in ps)
-    m=(f'<main>{CSS}<section class="phead"><div class="wrap"><p class="crumb"><a href="lexicon.html">{L("معجم نوتات العطري","The Notat Fragrance Lexicon")}</a></p><div class="lp"><div><h1>{g["t"]}</h1><p class="lat">{g["lat"]}</p><p class="def">{rf(x["short"])}</p>'
+    DL=lambda kd,r:f'<dl class="lpf{" tl" if kd=="tl" else ""}">'+''.join(f'<dt>{a}</dt><dd>{rf(b)}</dd>' for a,b in r)+'</dl>'
+    SEC=lambda q:H(q[0])+P(q[1])+(DL(*q[2]) if len(q)>2 else '')
+    m=(f'<main>{CSS}{CSS2 if deep else ""}<section class="phead"><div class="wrap"><p class="crumb"><a href="lexicon.html">{L("معجم نوتات العطري","The Notat Fragrance Lexicon")}</a></p><div class="lp{" lpc" if kind=="concept" else ""}"><div><h1>{g["t"]}</h1><p class="lat">{g["lat"]}</p><p class="def">{rf(x["short"])}</p>'
       f'<div class="cite"><button class="btn" id="cb" type="button" data-c="{e(cite)}" data-ok="{L("انتسخ التعريف والمصدر","Definition and source copied")}" data-no="{L("انسخه من هنا:","Copy it here:")}">{L("نسخ التعريف مع المصدر","Copy definition and source")}</button><span id="cs" role="status"></span></div></div>'
-      f'<figure style="margin:0"><img src="{"" if ar else "../"}{c["img"]}" alt="{e(x["alt"])}"></figure></div></div></section>'
-      f'<section class="sec" style="padding-top:30px"><div class="wrap"><div class="lpb">{H(L("بطاقة المكوّن","At a glance"))}<dl class="lpf">'+''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k,v in rows if v)+'</dl>'
-      +H(L('عن المكوّن','About the ingredient'))+P(x['more'])+H(L('القصة والتاريخ','Story and history'))+P(x['story'])+H(L('أسئلة شائعة','Common questions'))+''.join(f'<h3>{q}</h3><p>{rf(w)}</p>' for q,w in x['faq'])
+      +(f'<figure style="margin:0"><img src="{"" if ar else "../"}{c["img"]}" alt="{e(x["alt"])}"></figure>' if kind!='concept' else '')+'</div></div></section>'
+      f'<section class="sec" style="padding-top:30px"><div class="wrap"><div class="lpb">'+(''.join(SEC(q) for q in x['secs']) if kind=='concept' else H(L("بطاقة المكوّن","At a glance"))+'<dl class="lpf">'+''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k,v in rows if v)+'</dl>'
+      +(''.join(SEC(q) for q in x['secs']) if x.get('secs') else H(L('عن المكوّن','About the ingredient'))+P(x['more'])+H(L('القصة والتاريخ','Story and history'))+P(x['story'])))+(f'<p style="background:var(--d);border-radius:18px;padding:16px 20px">{X[i]["disc"][N]}</p>' if X[i].get('disc') else '')+H(L('أسئلة شائعة','Common questions'))+''.join(f'<h3>{q}</h3><p>{rf(w)}</p>' for q,w in x['faq'])
       +H(L('من نوتات','From Notat'))+'<ul class="rel">'+''.join(f'<li><a href="{q}"{ext(q)}><span>{k}</span><b>{t}</b></a></li>' for k,t,q in x['rel'])+'</ul>'
       +H(L('المصادر','Sources'))+'<ol class="srcs">'+''.join(f'<li id="s-{k}"><a href="{q}" target="_blank" rel="noopener" dir="auto">{t}</a></li>' for k,t,q in S)+f'</ol><p style="margin-top:20px">{L("آخر تحديث","Last updated")}: <time datetime="{d}">{fd(d,ar)}</time></p></div></div></section>{JS}</main>')
     h=h[:a]+m+h[z:]
@@ -55,7 +59,7 @@ json.dump({'_src':SRC,**X},open(f'{R}/data/lexicon_pages.json','w',encoding='utf
 for lang,p in (('ar','lexicon.html'),('en','en/lexicon.html')):
     h=re.sub(r'<!--lp-->.*?<!--/lp-->','',rd(p),flags=re.S)
     for i in X:
-        k=h.index(f'class="rv lxg" id="{i}"'); k=h.index('<p class="meta">',k)
+        k=re.search(rf'class="(?:rv lxg|lx rv)" id="{i}"',h).start(); k=h.index('<p class="meta">',k)
         h=h[:k]+f'<!--lp--><p><a class="lxep" href="lexicon/{i}">{"الصفحة الكاملة" if lang=="ar" else "Full page"}</a></p><!--/lp-->'+h[k:]
     wr(p,h)
 ACC=[('إنستغرام','Instagram','@notatpodcast','https://www.instagram.com/notatpodcast'),('X','X','@Notatpodcast','https://x.com/Notatpodcast'),('يوتيوب','YouTube','@NotatPodcast','https://www.youtube.com/@NotatPodcast'),('تيك توك','TikTok','@notat_podcast','https://www.tiktok.com/@notat_podcast'),('سناب شات','Snapchat','notatpodcast','https://www.snapchat.com/add/notatpodcast'),('لينكدإن','LinkedIn','نوتات Notat','https://www.linkedin.com/company/نوتات-notat')]

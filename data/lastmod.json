@@ -103,6 +103,14 @@
 "7a4a6571efb70ac994881e78f11b39dd",
 "2026-12-13"
 ],
+"lexicon/ambergris|ar": [
+"70dbbb91906f1a94405809f3aefca92f",
+"2026-12-20"
+],
+"lexicon/ambergris|en": [
+"d65b521af5af557f718ea84284e1e57a",
+"2026-12-20"
+],
 "lexicon/luban|ar": [
 "a88a2653e1dc48fb88705867761ac5ca",
 "2026-12-16"
@@ -119,6 +127,14 @@
 "7f44d2f525ebae5920467d0b39f5f4c1",
 "2026-12-19"
 ],
+"lexicon/patchouli|ar": [
+"81a88f410d3fc092899ac9a0a827d1ad",
+"2026-12-20"
+],
+"lexicon/patchouli|en": [
+"3b6ab4fa2d4d4413e172e665b2681cd9",
+"2026-12-20"
+],
 "lexicon/rose|ar": [
 "73c24f374ad650bc0a3ecf3b83d46b0c",
 "2026-12-16"
@@ -127,13 +143,29 @@
 "9c9cbd8a49f7a3d8b472f8068ac29fb9",
 "2026-12-16"
 ],
+"lexicon/sandal|ar": [
+"3471fd9172a21fc75f8afb8722f11e48",
+"2026-12-20"
+],
+"lexicon/sandal|en": [
+"bc3517bc6e5cc5891bdfd5208f40a816",
+"2026-12-20"
+],
+"lexicon/vanilla|ar": [
+"3c43743cfa0055e016aeb48b7237c9e8",
+"2026-12-20"
+],
+"lexicon/vanilla|en": [
+"9b2f0116205ab0a75fa6b58f936f7320",
+"2026-12-20"
+],
 "lexicon|ar": [
-"3c8de2cf8f35730df54aa6b7c7a55aa7",
-"2026-12-19"
+"d072bff01bd14c41a102f03df2901b55",
+"2026-12-20"
 ],
 "lexicon|en": [
-"d0cdbd89a23ce4169253986a10a24889",
-"2026-12-19"
+"5e93a8403232e7078b2e73b36991c21f",
+"2026-12-20"
 ],
 "lisan|ar": [
 "080fc80e07c0b4ff44f024ba63d7e558",
