@@ -24,6 +24,9 @@ S=[
  'نستخدم أدوات الذكاء الاصطناعي في رصد الأخبار، والبحث، وكتابة المسودات ومراجعتها، والترجمة إلى الإنجليزية، وإعداد بعض الصور التوضيحية.',
  'يعتمد سلطان الشعيبي أخبار اليوم وصفحات المعجم الكاملة قبل نشرها، وبعدها ينقل الموقع الأخبار من حسابات نوتات آليًا كل ليلة. أما مقالات «لحظات مفصلية» فتنزل آليًا بعد مراجعة بأدوات الذكاء الاصطناعي، بدون مراجعة بشرية لكل مقال.','المسؤولية على نوتات في كل الأحوال، ونصحح الخطأ بنفس الطريقة أيًا كان سببه.',
  'ممنوع عندنا نستخدم هذي الأدوات في اختلاق تصريح أو مصدر أو شخص. وإذا اكتشفنا شيئًا من هذا، نسحب المادة ونكتب السبب.']),
+('privacy','خصوصيتك','الخصوصية',[
+ 'إذا اشتركت في القائمة البريدية، نحفظ بريدك ولغة الصفحة والصفحة اللي اشتركت منها، في حساب نوتات عند Google. نستخدم البريد لإرسال جديد نوتات فقط، وما نبيعه ولا نعطيه لأحد.',
+ 'تبي نحذف بريدك؟ أرسل إلى <a href="mailto:s@notat.sa">s@notat.sa</a> ونحذفه.']),
 ('fix','كيف نصحّح أخطاءنا','التصحيح',[
  'إذا لقيت خطأ، أرسل رابط الصفحة والمعلومة الصحيحة ومصدرها إلى <a href="mailto:s@notat.sa">s@notat.sa</a>. نراجع البريد كل يوم، ونهدف نرد عليك خلال ثلاثة أيام عمل.',
  ['الخطأ الإملائي نصححه مباشرة.','الخطأ في المعلومة نصححه، ونسجّل وش تغيّر ومتى في السجل تحت.','إذا سحبنا مادة بسبب خطأ فيها، نكتب السبب في السجل.'],
@@ -35,6 +38,9 @@ EN=[
 ('news','How we choose news','News',['We follow fragrance, oud, beauty and fashion sources every day and choose stories with four questions:',['Does it matter to readers in Saudi Arabia and the Gulf?','Does it have a real effect on the sector?','Is it new?','Does it add knowledge more than it promotes a product?'],'We name the source of every story in its text or beneath it. When the source is the company itself, we say so. Company photographs carry a credit.','News reports what happened, without opinion. Sultan Alsheaibi publishes his commentary on the news on his personal accounts, under his own name.','The economic bulletin is for information and is not investment advice.']),
 ('facts','How we check facts','Checking',['We look for the original source first: the study, the official body or the company. If we cannot reach it, we rely on a recognised news outlet and name it.',['Every paragraph in our full lexicon pages carries a source number that opens the reference.','When reliable sources disagree on a figure, we say so or leave the figure out.','Traditional stories are told as stories, not presented as fact.','We do not publish treatment advice.']]),
 ('ai','How we use AI','AI',['We use AI tools to monitor news, research, draft and review text, translate into English and prepare some illustrative images.','Sultan Alsheaibi approves each day’s news and the full lexicon pages before they are published; the site then copies the news from Notat’s accounts automatically every night. “Defining Moments” articles are published automatically after review by AI tools, without human review of each article.','Notat is responsible in every case, and we correct an error the same way whatever caused it.','Using these tools to invent a quote, a source or a person is forbidden. If we find that this has happened, we withdraw the piece and state the reason.']),
+('privacy','Your privacy','Privacy',[
+ 'If you join the mailing list, we keep your email, the page language and the page you joined from, in Notat’s Google account. We use the email only to send you Notat’s news. We do not sell it or give it to anyone.',
+ 'To have your email deleted, write to <a href="mailto:s@notat.sa">s@notat.sa</a> and we will delete it.']),
 ('fix','How we correct errors','Corrections',['If you find an error, send the page link, the correct information and its source to <a href="mailto:s@notat.sa">s@notat.sa</a>. We check this inbox daily and aim to reply within three working days.',['Spelling mistakes are fixed straight away.','Factual errors are fixed, and the log below records what changed and when.','If we withdraw a piece because of an error, the log states why.'],'@LOG']),
 ]
 def body(b):
