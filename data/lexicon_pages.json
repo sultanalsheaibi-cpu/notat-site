@@ -216,6 +216,89 @@
   "sni": [
    "Universitas Gadjah Mada: patchouli oil and the SNI standard (PDF)",
    "https://jurnal.ugm.ac.id/jpkm/article/download/54296/31363"
+  ],
+  "st_cou": [
+   "ScenTree: Coumarin",
+   "https://www.scentree.co/en/Coumarin.html"
+  ],
+  "srep": [
+   "Scientific Reports (2017), coumarin in Melilotus",
+   "https://www.nature.com/articles/s41598-017-04111-y"
+  ],
+  "ieri": [
+   "Ieri et al. (2012), Food Chemistry: Prunus mahaleb kernels (PDF)",
+   "https://flore.unifi.it/bitstream/2158/775163/1/1-s2.0-S0308814612011971-main.pdf"
+  ],
+  "perk": [
+   "Perkin (1868), On the artificial production of coumarin, Journal of the Chemical Society",
+   "https://pubs.rsc.org/en/content/articlelanding/1868/js/js8682100053"
+  ],
+  "osm": [
+   "Osmothèque: Tonka bean and coumarine, from the bean to crystals",
+   "https://www.osmotheque.fr/en/517/"
+  ],
+  "bdj_fou": [
+   "Bois de Jasmin: Fougère",
+   "https://boisdejasmin.com/note/fougere"
+  ],
+  "bdj_jic": [
+   "Bois de Jasmin: Guerlain Jicky",
+   "https://boisdejasmin.com/2005/05/guerlain-jicky-vintage-modern-perfume-review.html"
+  ],
+  "pp_cou": [
+   "Première Peau: Coumarin, quoting Guibourt (1820) and Perkin (1868)",
+   "https://premierepeau.com/blogs/news/coumarin-the-banned-molecule-that-invented-modern-perfumery"
+  ],
+  "unl66": [
+   "University of Nebraska (1966), coumarin formation in sweetclover",
+   "https://digitalcommons.unl.edu/agronomyfacpub/208"
+  ],
+  "altm": [
+   "Altmeyers Encyclopedia: Melilotoside",
+   "https://cdn.enzyklopaedie-dermatologie.de/en/naturopathy/meliolotoside-144311"
+  ],
+  "unl73": [
+   "University of Nebraska (1973), Crop Science, drying sweetclover",
+   "https://digitalcommons.unl.edu/agronomyfacpub/226"
+  ],
+  "lisan": [
+   "لسان العرب، ابن منظور، ج1، ص334، مادة حلب (عن Arabic Lexicon)",
+   "https://arabiclexicon.hawramani.com/%D8%AD%D9%8E%D9%84%D9%8E%D8%A8%D9%8E/",
+   "Ibn Manzur, Lisan al-Arab, vol. 1, p. 334 (Arabic)"
+  ],
+  "baytar": [
+   "الجامع لمفردات الأدوية والأغذية، ابن البيطار، حرف الميم",
+   "http://hawaj.khayma.com/books/baytar/meem.htm",
+   "Ibn al-Baytar, Compendium of Simple Medicines and Foods, letter M (Arabic)"
+  ],
+  "peerj": [
+   "Mostafa and Farag (2023), PeerJ: mahlab seeds",
+   "https://peerj.com/articles/15908"
+  ],
+  "bayan": [
+   "البيان الإماراتية (2013): العطور.. تراث يفوح",
+   "https://www.albayan.ae/supplements/ramadan/tradition-essence/2013-07-21-1.1926550",
+   "Al Bayan, UAE (2013): Perfumes, a fragrant heritage (Arabic)"
+  ],
+  "pmc_cou": [
+   "Review of coumarin in food and European rules (2020)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7278589"
+  ],
+  "pf_cou": [
+   "Perfumer & Flavorist: Coumarin (PDF)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9545.pdf"
+  ],
+  "polar": [
+   "Fundación Empresas Polar, Diccionario de Historia de Venezuela: Sarrapia",
+   "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/s/sarrapia/"
+  ],
+  "embr": [
+   "Embrapa, Plantas para o Futuro: Cumaru (PDF)",
+   "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144574/1/Plantas-para-o-Futuro-Norte-616-628.pdf"
+  ],
+  "jstor": [
+   "JSTOR Daily: Tonka bean, the tale of a contested commodity",
+   "https://daily.jstor.org/tonka-bean-the-tale-of-a-contested-commodity/"
   ]
  },
  "oud": {
@@ -997,6 +1080,11 @@
    "rel": [
     [
      "من المعجم",
+     "الكومارين",
+     "lexicon/coumarin"
+    ],
+    [
+     "من المعجم",
      "العنبر",
      "lexicon/ambergris"
     ],
@@ -1085,6 +1173,11 @@
     ]
    ],
    "rel": [
+    [
+     "From the lexicon",
+     "Coumarin",
+     "lexicon/coumarin"
+    ],
     [
      "From the lexicon",
      "Ambergris",
@@ -1304,6 +1397,348 @@
      "Try it yourself",
      [
       "Smell patchouli oil on a paper strip and look for four layers: wood, damp earth, cool camphor and a touch of moss. [dsm_pat]"
+     ]
+    ]
+   ]
+  }
+ },
+ "coumarin": {
+  "date": "2026-12-20",
+  "srcs": [
+   "st_cou",
+   "srep",
+   "ieri",
+   "perk",
+   "osm",
+   "bdj_fou",
+   "bdj_jic",
+   "pp_cou",
+   "unl66",
+   "altm",
+   "unl73",
+   "lisan",
+   "baytar",
+   "peerj",
+   "bayan",
+   "pmc_cou",
+   "pf_cou",
+   "polar",
+   "embr",
+   "jstor"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₉H₆O₂</bdi> [st_cou]",
+    "C₉H₆O₂ [st_cou]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">91-64-5</bdi> [st_cou]",
+    "91-64-5 [st_cou]"
+   ],
+   [
+    "المصدر الطبيعي",
+    "Natural source",
+    "حبوب التونكا، والحندقوق، والمحلب [st_cou][srep][ieri]",
+    "Tonka beans, sweetclover and mahlab [st_cou][srep][ieri]"
+   ],
+   [
+    "كيف يُصنع اليوم",
+    "How it is made today",
+    "من الساليسيل ألدهيد بتفاعل بيركن [st_cou]",
+    "From salicylaldehyde, by the Perkin reaction [st_cou]"
+   ]
+  ],
+  "ar": {
+   "title": "الكومارين: سر ريحة العشب الناشف والمحلب | معجم نوتات",
+   "desc": "الكومارين جزيء وراء ريحة العشب الناشف والتونكا، وموجود في المحلب. قصته من غابات فنزويلا إلى مختبر بيركن وأول عطور الفوجير.",
+   "alt": "بلورات الكومارين وحبوب التونكا",
+   "short": "ريحة العشب الناشف، والمحلب اللي في بيوتنا، وكثير من عطور الرجال، كلها يجمعها جزيء واحد: الكومارين. ريحته دافئة وفيها فانيلا ولوز، وأشهر مصادره حبوب التونكا. تصنّع في المختبر عام 1868، وبعدها دخل عطورًا غيّرت صناعة العطر، وقامت عليه عائلة الفوجير. [st_cou][ieri][perk][osm][bdj_fou]",
+   "scent": "بلسمية عنبرية دافئة، فيها جانب فانيلي حلو [st_cou]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "وش الفرق بين الكومارين والتونكا؟",
+     "التونكا بذرة فيها روائح كثيرة: لوز وكراميل وتبغ. والكومارين جزيء واحد داخلها، وهو أبرز ما في ريحتها. [osm]"
+    ],
+    [
+     "وش الفرق بينه وبين الفانيلين؟",
+     "الفانيلين ريحة الفانيلا نفسها، والكومارين أنشف منه وأقرب للعشب. واجتمعوا من عام 1889 في «جيكي». [bdj_jic][st_cou]"
+    ],
+    [
+     "هل الكومارين في عطري طبيعي؟",
+     "في الغالب مصنّع. والجزيء نفسه واحد، سواء جاء من البذرة أو من المختبر. [osm][pp_cou]"
+    ]
+   ],
+   "rel": [
+    [
+     "فيلم من نوتات",
+     "حبوب التونكا: بذرة ما أحد يقطفها",
+     "https://www.youtube.com/watch?v=Ucz-3ZR1fa0"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ]
+   ],
+   "secs": [
+    [
+     "ليش تحلى ريحة العشب إذا انقطع ونشف؟",
+     [
+      "في نبات الحندقوق، وهو من أعشاب العلف، ما يكون الكومارين جاهزًا. يكون مربوطًا بسكّر، والمربوط ما له ريحة الكومارين. ولما ينقطع العشب أو يتكسّر، يفك إنزيم في النبتة هذا الرباط، فيتكوّن الكومارين وتطلع الريحة. [unl66][altm]",
+      "وجرّبت جامعة نبراسكا تنشيف أوراقه: عند 30 درجة مئوية طلعت كمية قليلة، وعند 40 درجة وصل المتحرر حتى 90٪ أو أكثر. [unl73]"
+     ]
+    ],
+    [
+     "المحلب: كومارين في بيوتنا",
+     [
+      "المحلب نواة كرز بري. وقاس باحثون من جامعة فلورنسا الكومارين في نوى من إيطاليا فطلع 0.87 ملغ في كل غرام، وكان الكومارين أبرز مجموعة مركّبات لقوها في النواة. والمحلب اللي في السوق ممكن تختلف نسبته. [ieri]",
+      "وفي «لسان العرب» أن المحلب «شجر له حب يُجعل في الطيب»، وأن هذا الطيب اسمه «المحلبية». [lisan]",
+      "ونقل ابن البيطار عن إسحاق بن عمران أن أجود المحلب أبيضه وأنقاه وأذكاه ريحة. واللافت أن دراسة عام 2023 لقت الكومارين أوضح في الأصناف البيضاء من الحمراء. [baytar][peerj]",
+      "ويُستخدم المحلب المطحون في السعودية والسودان في تجهيز العرايس وفي زيت الشعر. [peerj] وفي الإمارات كان من الخلطات العطرية اللي تنصب على الراس قبل تسريحة «العجفة». [bayan]"
+     ]
+    ],
+    [
+     "وين تلقاه بعد؟",
+     [
+      "موجود في القرفة، خصوصًا نوع الكاسيا، وفي مطلق التبن واللافندين اللي يدخلون في العطور. [pmc_cou][st_cou]",
+      "وفي ألمانيا عادة ربيعية قديمة: مشروب ينكّهونه بعشبة اسمها «فالدمايستر»، والكومارين هو اللي يعطيها طابعها. [pf_cou]"
+     ]
+    ],
+    [
+     "من الغابة إلى البلورة",
+     [
+      "التونكا بذرة شجرة يوصل طولها إلى 25 مترًا، واسمها في فنزويلا «سارابيا» وفي البرازيل «كومارو». والثمر ما ينقطف: ينتظرونه لين يسقط، ويجمعونه من الأرض. والكيلو الواحد يحتاج من 350 إلى 400 ثمرة. [osm][polar][embr]",
+      "تتكسر القشرة وتطلع البذرة، وتنشف في الظل، وبعدها ينقعونها نص يوم في كحول تركيزه 65٪. ثم تنشف خمسة أو ستة أيام، وفيها تطلع على سطحها بلورات بيضاء مثل الثلج. هذي البلورات هي الكومارين. [osm]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1820",
+        "الصيدلي الفرنسي غيبور يصف بلورات التونكا ويقول إنها مادة جديدة، بعد ما ظنها فوغل حمض البنزويك (حمض الجاوي). ولاحظ أن ريحتها قريبة من الحندقوق. [pp_cou]"
+       ],
+       [
+        "1847",
+        "أول تصدير مسجّل للسارابيا من فنزويلا. [polar]"
+       ],
+       [
+        "1868",
+        "الكيميائي ويليام بيركن ينشر طريقة تصنيعه. قارن بلوراته ببلورات التونكا في درجة الانصهار ودرجة الغليان والريحة، وطلعت متطابقة. [perk][pp_cou]"
+       ],
+       [
+        "1882 أو 1884",
+        "بول باركيه يحطه في «فوجير رويال» لدار أوبيغان. وفوجير بالفرنسي يعني سرخس، وصار اسم عائلة تقوم على البرغموت واللافندر وإبرة الراعي والكومارين وطحلب البلوط. والمصادر تختلف في السنة: الأوسموتيك تذكر 1884، وغيرها 1882. [osm][bdj_fou]"
+       ],
+       [
+        "1889",
+        "إيميه غيرلان يجمع الكومارين والفانيلين المصنّعين في «جيكي». [bdj_jic]"
+       ],
+       [
+        "1942",
+        "ذروة السارابيا الفنزويلية: 784 طنًا في سنة. [polar]"
+       ],
+       [
+        "1954",
+        "هيئة الغذاء والدواء الأمريكية تمنع إضافته للأكل، بعد تجارب على فئران وكلاب أظهرت ضررًا على الكبد. والمنع عن الأكل، مو عن العطر. [jstor][pp_cou][pmc_cou]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "المختبر أخذ مكان الغابة",
+     [
+      "اشترت شركة سجاير أمريكية السارابيا سنين طويلة عشان تعطّر «لاكي سترايك». [polar] وبعد الحرب العالمية الثانية نزلت تجارتها بالتدريج [polar]، والكومارين المصنّع كان أرخص. [jstor]",
+      "والتجارة ما انتهت، بس صغرت: في سانتاريم وألينكير في شمال البرازيل يتباع قرابة 5.7 طن في السنة، وكانت ولاية بارا تصدّر لحالها 42 طنًا عام 1913. [embr]"
+     ]
+    ],
+    [
+     "كم فيه كومارين؟",
+     [],
+     [
+      "tab",
+      [
+       [
+        "مطلق التونكا (خلاصتها المركّزة)",
+        "من 50 إلى 70٪ [st_cou]"
+       ],
+       [
+        "الحندقوق الناشف",
+        "من 0.08 إلى 1.39٪ حسب النوع [srep]"
+       ],
+       [
+        "نواة المحلب (عينة إيطالية)",
+        "0.087٪، يعني 0.87 ملغ في الغرام [ieri]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "كيف يستخدمه العطّار",
+     [
+      "يقول العطّار فرانسيس كوركدجيان إن الكومارين أرخص بكثير من التونكا، وإن التونكا تدخل في العطر بجرعة صغيرة نسبيًا، بين 2 و3٪. [osm]",
+      "ويقول العطّار فرانسوا روبير إن الكومارين إذا زاد صارت ريحته مثل الدواء، والتونكا توازنه وتخليه أدفأ وأنعم. [osm]"
+     ]
+    ],
+    [
+     "جرّبها بنفسك",
+     [
+      "اطحن حبة محلب وشمها، وبعدها شم عطر فوجير مثل «كول ووتر» بعد ساعة من رشه. دوّر على الدفء الحلو الناشف في الاثنين. [bdj_fou]"
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "title": "Coumarin: The Scent of Dry Hay, Tonka and Mahlab | Notat",
+   "desc": "Coumarin is the molecule behind the smell of dry hay and tonka, and it is found in mahlab. From Venezuelan forests to Perkin’s laboratory and the first fougère.",
+   "alt": "Coumarin crystals and tonka beans",
+   "short": "Dry hay, the mahlab in Arab kitchens and many men’s perfumes share one molecule: coumarin. It smells warm, with vanilla and almond, and its best-known source is the tonka bean. Made in a laboratory in 1868, it went on to change perfumery and became the base of the fougère family. [st_cou][ieri][perk][osm][bdj_fou]",
+   "scent": "Balsamic, ambery and warm, with a sweet vanilla facet [st_cou]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "What is the difference between coumarin and tonka?",
+     "Tonka is a seed with many facets: almond, caramel, tobacco. Coumarin is one molecule inside it, and the main one behind its scent. [osm]"
+    ],
+    [
+     "How does it differ from vanillin?",
+     "Vanillin is the smell of vanilla itself; coumarin is drier and closer to hay. The two have met since 1889, in Jicky. [bdj_jic][st_cou]"
+    ],
+    [
+     "Is the coumarin in my perfume natural?",
+     "Most often it is synthetic. The molecule is the same whether it comes from the bean or the laboratory. [osm][pp_cou]"
+    ]
+   ],
+   "rel": [
+    [
+     "A Notat film",
+     "Tonka beans: the seed no one picks (Arabic)",
+     "https://www.youtube.com/watch?v=Ucz-3ZR1fa0"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
+    ]
+   ],
+   "secs": [
+    [
+     "Why does cut grass smell sweeter as it dries?",
+     [
+      "In sweetclover, a fodder plant, coumarin is not there ready-made. Its precursor is bound to a sugar, and in that form it does not give the scent of coumarin. When the plant is cut or crushed, an enzyme breaks the bond, coumarin forms and the scent appears. [unl66][altm]",
+      "The University of Nebraska tested this by drying the leaves. At 30°C only a little was released; at 40°C, as much as 90% or more was released. [unl73]"
+     ]
+    ],
+    [
+     "Mahlab: coumarin in Arab homes",
+     [
+      "Mahlab is the kernel of a wild cherry. Researchers at the University of Florence measured 0.87 mg of coumarin per gram in kernels from Italy, where coumarins were the main group of compounds they found. The mahlab sold in shops may differ. [ieri]",
+      "The classical dictionary Lisan al-Arab describes mahlab as a tree whose seeds go into perfume, and says that perfume was called mahlabiyya. [lisan]",
+      "Ibn al-Baytar quotes Ishaq ibn Imran, who held that the best mahlab is the whitest, the purest and the most fragrant. Strikingly, a 2023 study found coumarin more prominent in white varieties than in red ones. [baytar][peerj]",
+      "Ground mahlab is used in Saudi Arabia and Sudan in bridal preparations and in hair oil. [peerj] In the Emirates it was one of the scented blends poured over the hair before the braided style called ajfa. [bayan]"
+     ]
+    ],
+    [
+     "Where else is it found?",
+     [
+      "It is found in cinnamon, especially cassia, and in the hay and lavandin absolutes used in perfumery. [pmc_cou][st_cou]",
+      "Germany has an old spring custom of flavouring a drink with woodruff, or Waldmeister, and coumarin is the key ingredient in that herb. [pf_cou]"
+     ]
+    ],
+    [
+     "From the forest to the crystal",
+     [
+      "Tonka is the seed of a tree that grows up to 25 metres, known as sarrapia in Venezuela and cumaru in Brazil. The fruit is never picked: harvesters wait for it to fall and gather it from the ground. One kilo takes 350 to 400 fruits. [osm][polar][embr]",
+      "The shell is broken to free the seed, which dries in the shade and then soaks for half a day in 65% alcohol. Over the next five or six days of drying, white crystals like frost appear on its surface. Those crystals are coumarin. [osm]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1820",
+        "The French pharmacist Guibourt describes the tonka crystals as a new substance, after Vogel had taken them for benzoic acid. He notes that they smell much like melilot. [pp_cou]"
+       ],
+       [
+        "1847",
+        "First recorded export of sarrapia from Venezuela. [polar]"
+       ],
+       [
+        "1868",
+        "The chemist William Perkin publishes a way to make it. He compares his crystals with those from tonka for melting point, boiling point and smell, and all three match. [perk][pp_cou]"
+       ],
+       [
+        "1882 or 1884",
+        "Paul Parquet uses it in Houbigant’s Fougère Royale. Fougère is French for fern, and became the name of a family built on bergamot, lavender, geranium, coumarin and oakmoss. Sources differ on the year: the Osmothèque gives 1884, others 1882. [osm][bdj_fou]"
+       ],
+       [
+        "1889",
+        "Aimé Guerlain joins synthetic coumarin and vanillin in Jicky. [bdj_jic]"
+       ],
+       [
+        "1942",
+        "The peak of Venezuelan sarrapia: 784 tonnes in one year. [polar]"
+       ],
+       [
+        "1954",
+        "The US Food and Drug Administration bars it as a food additive, after studies in rats and dogs showed liver damage. The ban covers food, not perfume. [jstor][pp_cou][pmc_cou]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "The laboratory takes the forest’s place",
+     [
+      "For many years the American Tobacco Company bought sarrapia to scent Lucky Strike cigarettes. [polar] After the Second World War the trade gradually declined [polar], outpaced by cheaper synthetic coumarin. [jstor]",
+      "The trade shrank but did not end. Santarém and Alenquer in northern Brazil sell about 5.7 tonnes a year; in 1913 the state of Pará alone exported 42 tonnes. [embr]"
+     ]
+    ],
+    [
+     "How much coumarin is in it?",
+     [],
+     [
+      "tab",
+      [
+       [
+        "Tonka absolute (concentrated extract)",
+        "50 to 70% [st_cou]"
+       ],
+       [
+        "Dried sweetclover",
+        "0.08 to 1.39%, depending on species [srep]"
+       ],
+       [
+        "Mahlab kernel (Italian sample)",
+        "0.087%, or 0.87 mg per gram [ieri]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "How perfumers use it",
+     [
+      "The perfumer Francis Kurkdjian says coumarin costs far less than tonka, and that tonka goes into a perfume at a relatively small dose, between 2 and 3%. [osm]",
+      "The perfumer François Robert says too much coumarin turns medicinal, and that tonka balances it and makes it warmer and smoother. [osm]"
+     ]
+    ],
+    [
+     "Try it yourself",
+     [
+      "Grind a mahlab kernel and smell it, then smell a fougère such as Cool Water an hour after spraying. Look for the dry, sweet warmth in both. [bdj_fou]"
      ]
     ]
    ]
