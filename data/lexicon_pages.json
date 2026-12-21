@@ -2021,7 +2021,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "ثلاث شرائط شم ورقية، وقدام كل وحدة مادتها: قشر ليمون ووردة وقطعة خشب"
   },
   "en": {
    "title": "Perfume Notes: Why Scent Borrowed a Word from Music | Notat",
@@ -2087,8 +2088,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "Three paper smelling strips, each with its material: lemon peel, a rose and a piece of wood"
+  },
+  "img": "assets/lex/notes.jpg"
  },
  "pyramid": {
   "date": "2026-12-20",
@@ -2186,7 +2189,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "مواد مرتبة على شكل هرم: برغموت فوق، ووردتان في الوسط، وطحلب البلوط وجذور الفيتيفر والخشب تحت"
   },
   "en": {
    "title": "The Olfactory Pyramid: How Jean Carles Put Perfume in Three Layers | Notat",
@@ -2275,8 +2279,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "Materials arranged as a pyramid: bergamot on top, two roses in the middle, oakmoss, vetiver roots and wood below"
+  },
+  "img": "assets/lex/pyramid.jpg"
  },
  "families": {
   "date": "2026-12-20",
@@ -2375,7 +2381,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "سبعة صحون صغيرة فيها قشر حمضيات وورد ولافندر وطحلب بلوط ونشارة خشب وراتنج وجلد"
   },
   "en": {
    "title": "Fragrance Families: From Ibn Masawayh to the Fragrance Wheel | Notat",
@@ -2462,8 +2469,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "Seven small dishes holding citrus peel, rose, lavender, oakmoss, wood shavings, resin and leather"
+  },
+  "img": "assets/lex/families.jpg"
  },
  "fougere": {
   "date": "2026-12-20",
@@ -2542,7 +2551,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "حزمة لافندر مجفف، وطحلب البلوط، وحبوب التونكا، وفرشاة حلاقة خشبية"
   },
   "en": {
    "title": "Fougère: A Perfume Named After a Plant It Does Not Smell Like | Notat",
@@ -2608,8 +2618,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "A bundle of dried lavender, oakmoss, tonka beans and a wooden shaving brush"
+  },
+  "img": "assets/lex/fougere.jpg"
  },
  "chypre": {
   "date": "2026-12-20",
@@ -2680,7 +2692,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "برغموت مقطوع نصفين، وطحلب البلوط على غصن، وقطع لادن، وورق باتشولي مجفف"
   },
   "en": {
    "title": "Chypre: From the Scented Birds of Cyprus to Coty | Notat",
@@ -2741,8 +2754,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "A halved bergamot, oakmoss on a twig, pieces of labdanum and dried patchouli leaves"
+  },
+  "img": "assets/lex/chypre.jpg"
  },
  "accord": {
   "date": "2026-12-20",
@@ -2832,7 +2847,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "صحن فيه عجينة عطرية غامقة، وقطعة عنبر رمادي، وحبيبات غامقة، وقارورة زيت صافية"
   },
   "en": {
    "title": "Accord: When Many Smells Become One, from Ghaliyah to Today | Notat",
@@ -2911,8 +2927,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "A dish of dark perfume paste, a piece of ambergris, dark grains and a small bottle of clear oil"
+  },
+  "img": "assets/lex/accord.jpg"
  },
  "niche": {
   "date": "2026-12-20",
@@ -3006,7 +3024,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "طاولة عطّار: قوارير صغيرة بدون ملصقات، وميزان، ودفتر مفتوح، وشرائط شم"
   },
   "en": {
    "title": "Niche Perfumery: A Marketing Word That Became a Big Market | Notat",
@@ -3089,8 +3108,10 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "A perfumer’s table: small unlabelled bottles, a scale, an open notebook and smelling strips"
+  },
+  "img": "assets/lex/niche.jpg"
  },
  "concentration": {
   "date": "2026-12-20",
@@ -3188,7 +3209,8 @@
     ]
    ],
    "more": [],
-   "story": []
+   "story": [],
+   "alt": "أربع قوارير متطابقة فيها سوائل بدرجات لون مختلفة، واللون هنا للتوضيح وليس مقياسًا للتركيز"
   },
   "en": {
    "title": "Perfume Concentration: Why the Numbers Differ from House to House | Notat",
@@ -3275,7 +3297,9 @@
     ]
    ],
    "more": [],
-   "story": []
-  }
+   "story": [],
+   "alt": "Four identical bottles holding liquids of different colours; the colour is illustrative, not a measure of concentration"
+  },
+  "img": "assets/lex/concentration.jpg"
  }
 }

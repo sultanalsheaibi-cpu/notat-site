@@ -45,7 +45,7 @@ GL = {l: {g['id']: g for g in J(p) if not g.get('draft')} for l, p in (('ar', 'd
 LSRC = LP.pop('_src', {})
 for i in LP:
     a, b = GL['ar'][i], GL['en'][i]
-    P['lexicon/' + i] = (LP[i]['ar']['title'], LP[i]['ar']['desc'], LP[i]['en']['title'], LP[i]['en']['desc'], (a.get('card') or {}).get('img') if LP[i].get('kind') != 'concept' else None)
+    P['lexicon/' + i] = (LP[i]['ar']['title'], LP[i]['ar']['desc'], LP[i]['en']['title'], LP[i]['en']['desc'], (a.get('card') or {}).get('img') if LP[i].get('kind') != 'concept' else LP[i].get('img'))
 # episode, film and issue pages (pages_plus.py)
 TX = J('data/episodes_text.json') if os.path.exists(f'{REPO}/data/episodes_text.json') else {'pod': {}, 'film': {}}
 BT = J('data/bulletin_text.json') if os.path.exists(f'{REPO}/data/bulletin_text.json') else {}
