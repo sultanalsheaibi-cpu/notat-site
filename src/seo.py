@@ -154,7 +154,7 @@ for page, lang, path in files():
     at, ad, et, ed, im = P[page]
     t, d = (at, ad) if lang == 'ar' else (et, ed)
     OPT = {'bulletin': dict(top=True), 'moment-02': dict(top=True), 'moment-01': dict(inset=0.04)}
-    NOFACE = {'moment-03'}  # public-figure photo: use the site image instead
+    NOFACE = {'moment-03', 'moment-05'}  # public-figure photo: use the site image instead
     img = og_img(im, page.replace('/', '-'), **OPT.get(page, {})) if im and page not in NOFACE else None
     if not img: img = og_img(P['index'][4], 'index')
     h = open(path, encoding='utf-8').read()
