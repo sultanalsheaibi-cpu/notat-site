@@ -2,11 +2,13 @@
 Runs last, after icon.py: python3 src/localize.py <repo>
 A sentence that has no translation stops the build of /fr/ and /es/ (the pages already there stay), and is listed in src/i18n/missing.json.
 Add its translation to src/i18n/fr.json and es.json, then run again. Names that stay as they are go in keep.json.
+Second reviewer: a new or changed translation is not built into the pages until a second reviewer has read it (exit 4, list in src/i18n/to_review.json).
+After the review and its corrections: python3 src/localize.py <repo> --reviewed
 It also adds the four-language menu, hreflang and language choice to the Arabic and English pages. Safe to run again."""
 import os, re, sys, json, html, glob, hashlib, datetime, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_seg import walk, norm, L
-R = sys.argv[1] if len(sys.argv) > 1 else '.'; B = 'https://notat.sa'
+R = next((a for a in sys.argv[1:] if not a.startswith('--')), '.'); B = 'https://notat.sa'
 rd = lambda p: open(f'{R}/{p}', encoding='utf-8').read()
 def wr(p, s): os.makedirs(os.path.dirname(f'{R}/{p}') or '.', exist_ok=True); open(f'{R}/{p}', 'w', encoding='utf-8').write(s)
 TM = {l: json.loads(rd(f'src/i18n/{l}.json')) for l in ('fr', 'es')}; KEEP = set(json.loads(rd('src/i18n/keep.json')))
@@ -153,6 +155,18 @@ if miss:
     json.dump(miss, open(f'{R}/src/i18n/missing.json', 'w'), ensure_ascii=False, indent=0)
     print('UNTRANSLATED fr/es', len(miss)); print('\n'.join(f'{w} | {k}' for k, w in list(miss.items())[:200])); sys.exit(3)
 if os.path.exists(f'{R}/src/i18n/missing.json'): os.remove(f'{R}/src/i18n/missing.json')
+# second reviewer: every pair of translations is approved by its fingerprint; a changed one is reviewed again
+sig = lambda k: hashlib.md5('\n'.join([k] + [TM[l].get(k, '') for l in ('fr', 'es')]).encode()).hexdigest()[:12]
+RV, TR = f'{R}/src/i18n/reviewed.json', f'{R}/src/i18n/to_review.json'; seen = set(json.load(open(RV))) if os.path.exists(RV) else set()
+todo = [k for k in TM['fr'] if sig(k) not in seen]
+if todo and '--reviewed' in sys.argv:
+    asked = {x['id'] for x in json.load(open(TR))} if os.path.exists(TR) else set()
+    fresh = [k for k in todo if hashlib.md5(k.encode()).hexdigest()[:12] not in asked]  # never shown to the reviewer
+    if not fresh: json.dump(sorted(sig(k) for k in TM['fr']), open(RV, 'w'), indent=0); todo = []
+if todo:
+    json.dump([{'id': hashlib.md5(k.encode()).hexdigest()[:12], 'en': k, 'fr': TM['fr'][k], 'es': TM['es'].get(k, '')} for k in todo], open(TR, 'w'), ensure_ascii=False, indent=1)
+    print('WAITING FOR THE SECOND REVIEWER', len(todo), 'see src/i18n/to_review.json'); sys.exit(4)
+if os.path.exists(TR): os.remove(TR)
 for p, h in out.items(): wr(p, h)
 for l in ('fr', 'es'):  # a page removed from English goes from the mirrors too
     for p in glob.glob(f'{R}/{l}/**/*.html', recursive=True):
