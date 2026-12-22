@@ -152,7 +152,7 @@
   ],
   "card": {
    "img": "assets/lex/oud.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -204,7 +204,7 @@
   ],
   "card": {
    "img": "assets/lex/oud-oil.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -264,7 +264,7 @@
   ],
   "card": {
    "img": "assets/lex/ambergris.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -311,6 +311,37 @@
   }
  },
  {
+  "id": "musk",
+  "t": "المسك",
+  "lat": "Musk",
+  "d": "ريحة أصلها إفراز من غدة ذكر أيل المسك، حيوان محمي في جبال آسيا، واللي في عطور اليوم كلها تقريبًا مصنّع.",
+  "src": [
+   [
+    "WWF & TRAFFIC (2007), Moschustier (Moschus spp.), background paper",
+    "https://www.wwf.at/wp-content/cms_documents/moschustier.pdf"
+   ],
+   [
+    "CITES: Annexes I, II et III, valid from 5 March 2026 (French edition)",
+    "https://cites.org/sites/default/files/fra/app/2026/F-Appendices-2026-03-05.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/musk.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Moschus spp.",
+   "part": "غدة في بطن الذكر",
+   "origin": "جبال آسيا، من سيبيريا إلى الهيمالايا",
+   "steps": [],
+   "src": [
+    [
+     "WWF & TRAFFIC (2007), Moschustier (Moschus spp.), background paper",
+     "https://www.wwf.at/wp-content/cms_documents/moschustier.pdf"
+    ]
+   ]
+  }
+ },
+ {
   "id": "labdanum",
   "t": "اللادن",
   "lat": "Labdanum",
@@ -327,7 +358,7 @@
   ],
   "card": {
    "img": "assets/lex/labdanum.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -387,7 +418,7 @@
   ],
   "card": {
    "img": "assets/lex/benzoin.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -442,7 +473,7 @@
   ],
   "card": {
    "img": "assets/lex/vanilla.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -511,7 +542,7 @@
   ],
   "card": {
    "img": "assets/lex/coumarin.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -551,6 +582,45 @@
   }
  },
  {
+  "id": "saffron",
+  "t": "الزعفران",
+  "lat": "Saffron",
+  "d": "مياسم مجففة من زهرة Crocus sativus، ريحتها حلوة وبهارية وتطلع بعد التجفيف. وأغلب «الزعفران» في العطور الغربية سافرانال مصنّع.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Crocus sativus",
+    "https://powo.science.kew.org/taxon/436688-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Saffron",
+    "https://www.arctanderonline.com/material/ARC-0441"
+   ],
+   [
+    "Boix Camps (2008), Saffron in Perfumery and Flavors, Perfumer & Flavorist 33",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2007/12/pf.PF_33_01_026_09.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/saffron.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Crocus sativus",
+   "part": "مياسم الزهرة",
+   "origin": "اليونان، وأكثره يُزرع اليوم في إيران",
+   "steps": [],
+   "src": [
+    [
+     "Kew, Plants of the World Online: Crocus sativus",
+     "https://powo.science.kew.org/taxon/436688-1"
+    ],
+    [
+     "Kazemi-Shahandashti et al. (2022), Ancient Artworks and Crocus Genetics Both Support Saffron's Origin in Early Greece, Frontiers in Plant Science",
+     "https://frontiersin.org/articles/10.3389/fpls.2022.834416/full"
+    ]
+   ]
+  }
+ },
+ {
   "id": "rose",
   "t": "الورد الطائفي",
   "lat": "Taif rose",
@@ -563,11 +633,37 @@
   ],
   "card": {
    "img": "assets/lex/rose.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "sci": "Rosa × damascena",
    "part": "البتلات",
    "origin": "يُزرع في الطائف",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "jasmine",
+  "t": "الياسمين",
+  "lat": "Jasmine",
+  "d": "زهر أبيض يُقطف باليد قبل الفجر، ويُستخلص منه المطلق. والفل نوع ثاني من نفس الجنس.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Jasminum grandiflorum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328130-2"
+   ],
+   [
+    "AFP via Arab News (2025): Egyptian farmers behind world's perfumes",
+    "https://www.arabnews.com/node/2612908/middle-east"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/jasmine.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Jasminum grandiflorum",
+   "part": "الزهر",
+   "origin": "من شرق أفريقيا والجزيرة العربية إلى الهند والصين، ويُزرع في مصر",
    "steps": [],
    "src": []
   }
@@ -585,7 +681,7 @@
   ],
   "card": {
    "img": "assets/lex/luban.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "sci": "Boswellia sacra",
    "part": "الراتنج الصمغي",
@@ -607,7 +703,7 @@
   ],
   "card": {
    "img": "assets/lex/sandal.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "sci": "Santalum album",
    "part": "خشب القلب",
@@ -629,7 +725,7 @@
   ],
   "card": {
    "img": "assets/lex/patchouli.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "sci": "Pogostemon cablin",
    "part": "الأوراق والأغصان المجففة",
@@ -652,14 +748,40 @@
   ],
   "card": {
    "img": "assets/lex/neroli.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "sci": "Citrus × aurantium",
    "part": "الزهر الأبيض",
-   "origin": "موطنه جنوب شرق آسيا، ويُزرع في المتوسط",
+   "origin": "نشأ في جنوب الصين، ويُزرع في المتوسط",
    "steps": [],
    "src": [],
    "ep": "https://www.instagram.com/p/Dgf_nuKBJcN/"
+  }
+ },
+ {
+  "id": "bergamot",
+  "t": "البرغموت",
+  "lat": "Bergamot",
+  "d": "ثمرة حمضية من كالابريا في إيطاليا، يُعصر زيتها من القشر على البارد.",
+  "src": [
+   [
+    "Valussi et al. (2021), Bergamot Oil: Botany, Production, Pharmacology, Encyclopedia",
+    "https://encyclopedia.pub/entry/6963"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bergamot Oil",
+    "https://arctanderonline.com/material/ARC-0046"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bergamot.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus bergamia",
+   "part": "قشر الثمرة",
+   "origin": "كالابريا في جنوب إيطاليا، وأصله الأول مختلف فيه",
+   "steps": [],
+   "src": []
   }
  },
  {
@@ -675,11 +797,11 @@
   ],
   "card": {
    "img": "assets/lex/vetiver.jpg",
-   "cr": "صورة مولّدة · نوتات",
+   "cr": "",
    "crl": "",
    "sci": "Chrysopogon zizanioides",
    "part": "الجذور",
-   "origin": "الهند، ويُزرع في هايتي",
+   "origin": "من شمال شرق الهند إلى الهند الصينية، ويُزرع في هايتي",
    "steps": [],
    "src": []
   }

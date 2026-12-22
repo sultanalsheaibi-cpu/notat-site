@@ -1,0 +1,131 @@
+{
+ "id": "rose",
+ "src": [
+  [
+   "Take One Thing Off: Attar Guide, Al Ta'if Rose Nakhb Al Arous",
+   "https://takeonethingoff.com/the-attar-guide-floral-reviews-0-a/"
+  ],
+  [
+   "Attar Perfume: Taif rose",
+   "https://attarperfume.com/blogs/our-story/taif-rose-the-most-expensive-rose"
+  ],
+  [
+   "ScenTree: Rose oil (damascena)",
+   "https://www.scentree.co/en/Rose_oil_(damascena).html"
+  ],
+  [
+   "Kurkcuoglu et al. (2013), The composition of Taif rose oil (abstract)",
+   "https://avesis.anadolu.edu.tr/yayin/90fc24a3-b3c9-45ef-86c4-71db278cae53/the-composition-of-taif-rose-oil"
+  ],
+  [
+   "Bulgarian Chemical Communications (2020): Taif rose oils, sensory evaluation (abstract)",
+   "https://avesis.anadolu.edu.tr/yayin/a16a9a21-c7a8-4f07-a195-be7dfa24b786/chemical-composition-sensory-evaluation-and-antimicrobial-activity-of-taif-rose-rosa-damascena-mill-essential-oils"
+  ],
+  [
+   "University of Bristol, Molecule of the Month: Damascenone",
+   "https://www.chm.bris.ac.uk/motm/damascenone/damascenoneh.htm"
+  ],
+  [
+   "Plant Signaling & Behavior (2007): volatile compounds in petal cells (abstract)",
+   "https://www.pubmed.gov/19704548/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 2023/1545, fragrance allergens",
+   "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيدة في منتجات التجميل (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=10"
+  ]
+ ],
+ "form": [
+  "زيت الزهور المقطّر",
+  "Distilled flower oil"
+ ],
+ "layers": {
+  "top": [
+   "ليمون حاد وخضرة قوية ولمسة بهار، وما تشبه الورد في أول دقايق، حسب مراجعة مستقلة. [1] ومتجر عطور يصفها بتلات طازجة وعسل وقشر ليمون. [2]",
+   "Piercing lemon, strong green and some spice, not yet like a rose in the first minutes, says an independent reviewer. [1] A perfume shop describes fresh petals, honey and lemon zest. [2]"
+  ],
+  "heart": [
+   "بعد 40 دقيقة تقريبًا يبان الورد، ومعه عسل وليمون وجيرانيوم وقرفة. [1]",
+   "After about 40 minutes the rose appears, with honey, lemon, geranium and cinnamon. [1]"
+  ],
+  "base": [
+   "المتجر يصف خشب ومسك وحلاوة باقية بعد 4 ساعات، وما وضّح هل الوصف لزيت صافي أو مخلوط. [2]",
+   "The shop describes wood, musk and a lingering sweetness after 4 hours, without making clear whether it means pure oil or a blend. [2]"
+  ]
+ },
+ "lasting": [
+  "المصدران يختلفان: المراجعة المستقلة تقول راحت الريحة خلال ساعة، [1] والمتجر يقول 8 ساعات وأكثر على البشرة، وأرقامه تتغيّر داخل الصفحة نفسها. [2]",
+  "The two sources disagree: the independent reviewer says it was gone within the hour; [1] the shop says 8 hours or more on skin, and its figures change within the same page. [2]"
+ ],
+ "part": {
+  "t": [
+   "سطح البتلات",
+   "The petal surface"
+  ],
+  "d": [
+   "الزيت يجي من الزهرة. [3] وفي دراسة على ورد هجين، مو الطائفي نفسه، الطبقة الخارجية على وجهي البتلة هي اللي تصنع الريحة وتطلقها. [7]",
+   "The oil comes from the flower. [3] In a study of hybrid roses, not Taif rose itself, the outer cell layer on both faces of the petal makes and releases the scent. [7]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "السيترونيلول",
+    "Citronellol"
+   ],
+   "f": "C10H20O",
+   "smiles": "CC(CCC=C(C)C)CCO",
+   "d": [
+    "من 23 إلى 28٪ في عينتين من زيت الورد الطائفي. [4] ودراسة عام 2020 على زيوت طائفية عدّته من المسؤولين عن ريحتها. [5]",
+    "23 to 28% in two samples of Taif rose oil. [4] A 2020 study of Taif oils names it among the constituents responsible for their odour. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,26.8 L 237.7,57.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 237.7,57.5 L 192.0,39.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 192.0,39.6 L 153.7,70.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 153.7,70.3 L 108.0,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 108.0,52.4 L 69.7,83.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 109.3,60.8 L 77.6,86.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 69.7,83.1 L 24.0,65.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 69.7,83.1 L 77.1,131.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-1 atom-8' d='M 237.7,57.5 L 245.1,106.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.1,106.0 L 206.8,136.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 206.8,136.6 L 212.8,176.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.3,40.5 L 192.0,39.6 L 190.1,41.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.6,68.7 L 153.7,70.3 L 151.4,69.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.3,53.3 L 108.0,52.4 L 106.1,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.7,103.6 L 245.1,106.0 L 243.2,107.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 208.7,135.1 L 206.8,136.6 L 207.1,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 207.8 185.2\nQ 207.8 181.8, 209.4 180.0\nQ 211.1 178.1, 214.2 178.1\nQ 217.2 178.1, 218.9 180.0\nQ 220.5 181.8, 220.5 185.2\nQ 220.5 188.5, 218.9 190.5\nQ 217.2 192.4, 214.2 192.4\nQ 211.1 192.4, 209.4 190.5\nQ 207.8 188.6, 207.8 185.2\nM 214.2 190.8\nQ 216.3 190.8, 217.4 189.4\nQ 218.6 187.9, 218.6 185.2\nQ 218.6 182.4, 217.4 181.1\nQ 216.3 179.7, 214.2 179.7\nQ 212.0 179.7, 210.9 181.0\nQ 209.7 182.4, 209.7 185.2\nQ 209.7 188.0, 210.9 189.4\nQ 212.0 190.8, 214.2 190.8\n' fill='currentColor'/>\n<path class='atom-10' d='M 222.7 178.3\nL 224.6 178.3\nL 224.6 184.2\nL 231.7 184.2\nL 231.7 178.3\nL 233.6 178.3\nL 233.6 192.1\nL 231.7 192.1\nL 231.7 185.7\nL 224.6 185.7\nL 224.6 192.1\nL 222.7 192.1\nL 222.7 178.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الجيرانيول",
+    "Geraniol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCC/C(=C/CO)/C)C",
+   "d": [
+    "من 14 إلى 20٪ في العينتين. [4] ودراسة 2020 عدّته مع السيترونيلول والنيرول من المسؤولين عن الريحة. [5]",
+    "14 to 20% in the same two samples. [4] The 2020 study groups it with citronellol and nerol as responsible for the odour. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,138.2 L 53.2,119.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.2,119.9 L 83.6,136.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.2,116.7 L 83.4,130.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 83.6,136.0 L 112.8,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 112.8,117.7 L 143.2,133.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 143.2,133.8 L 172.4,115.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 172.4,115.5 L 202.8,131.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 177.4,112.3 L 202.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 202.8,131.6 L 231.9,113.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 231.9,113.3 L 256.8,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 172.4,115.5 L 171.1,81.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 53.2,119.9 L 51.9,85.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 82.1,135.1 L 83.6,136.0 L 85.1,135.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 111.3,118.6 L 112.8,117.7 L 114.3,118.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.7,133.0 L 143.2,133.8 L 144.6,132.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 201.3,130.8 L 202.8,131.6 L 204.2,130.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.5,114.2 L 231.9,113.3 L 233.2,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 257.9 129.4\nQ 257.9 127.0, 259.1 125.7\nQ 260.2 124.4, 262.4 124.4\nQ 264.5 124.4, 265.7 125.7\nQ 266.9 127.0, 266.9 129.4\nQ 266.9 131.8, 265.7 133.1\nQ 264.5 134.4, 262.4 134.4\nQ 260.2 134.4, 259.1 133.1\nQ 257.9 131.8, 257.9 129.4\nM 262.4 133.3\nQ 263.9 133.3, 264.7 132.3\nQ 265.5 131.3, 265.5 129.4\nQ 265.5 127.5, 264.7 126.5\nQ 263.9 125.5, 262.4 125.5\nQ 260.9 125.5, 260.1 126.5\nQ 259.3 127.5, 259.3 129.4\nQ 259.3 131.4, 260.1 132.3\nQ 260.9 133.3, 262.4 133.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 268.4 124.5\nL 269.7 124.5\nL 269.7 128.7\nL 274.7 128.7\nL 274.7 124.5\nL 276.0 124.5\nL 276.0 134.3\nL 274.7 134.3\nL 274.7 129.8\nL 269.7 129.8\nL 269.7 134.3\nL 268.4 134.3\nL 268.4 124.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "بيتا داماسكينون",
+    "β-Damascenone"
+   ],
+   "f": "C13H18O",
+   "smiles": "C/C=C/C(=O)C1=C(C)C=CCC1(C)C",
+   "d": [
+    "كميته 0.14٪ فقط في زيت الورد البلغاري، ومع قلّته، الحساب يقول إنه مسؤول عن قرابة 70٪ من قوة الريحة. [6]",
+    "Only 0.14% of Bulgarian rose oil, yet a calculation of odour strength gives it 70% of the total. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,86.2 L 60.0,117.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 60.0,117.4 L 105.0,101.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.5,109.3 L 102.7,95.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.0,101.9 L 141.0,133.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.8,130.4 L 130.0,170.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.9,131.7 L 137.1,172.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 141.0,133.1 L 186.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 186.0,117.5 L 222.0,148.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 193.8,114.8 L 223.5,140.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 222.0,148.7 L 212.9,195.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 222.0,148.7 L 267.0,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 267.0,133.2 L 276.0,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 260.7,127.8 L 268.2,89.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 276.0,86.4 L 240.0,55.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 240.0,55.2 L 195.0,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 195.0,70.8 L 147.4,70.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 195.0,70.8 L 187.5,23.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-11 atom-5' d='M 195.0,70.8 L 186.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 58.2,115.9 L 60.0,117.4 L 62.2,116.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 102.7,102.6 L 105.0,101.9 L 106.8,103.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.2,131.5 L 141.0,133.1 L 143.2,132.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 264.7,133.9 L 267.0,133.2 L 267.4,130.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.5,88.7 L 276.0,86.4 L 274.2,84.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 241.8,56.8 L 240.0,55.2 L 237.8,56.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-4' d='M 125.7 179.9\nQ 125.7 176.6, 127.3 174.8\nQ 128.9 173.0, 131.9 173.0\nQ 134.9 173.0, 136.5 174.8\nQ 138.1 176.6, 138.1 179.9\nQ 138.1 183.1, 136.5 185.0\nQ 134.9 186.9, 131.9 186.9\nQ 129.0 186.9, 127.3 185.0\nQ 125.7 183.2, 125.7 179.9\nM 131.9 185.3\nQ 134.0 185.3, 135.1 184.0\nQ 136.2 182.6, 136.2 179.9\nQ 136.2 177.2, 135.1 175.9\nQ 134.0 174.5, 131.9 174.5\nQ 129.9 174.5, 128.7 175.9\nQ 127.6 177.2, 127.6 179.9\nQ 127.6 182.6, 128.7 184.0\nQ 129.9 185.3, 131.9 185.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "رقم الداماسكينون محسوب من حد الشم وعلى ورد بلغاري. ما لقينا قياسه في الورد الطائفي.",
+  "The damascenone figure is calculated from smell thresholds, and for Bulgarian rose. We found no measurement of it in Taif rose."
+ ],
+ "price": null,
+ "safety": [
+  "ScenTree ما لقت معيار من IFRA للزيت نفسه، [3] لكن IFRA تقيّد مكوّنات فيه، مثل السيترونيلول والجيرانيول. [8] والاتحاد الأوروبي يحط زيت الورد الدمشقي في قائمة مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nوفي زيت الورد مادة اسمها الميثيل يوجينول، وحدّها في العطر 0.011٪ من المنتج عند IFRA، [8] و0.01٪ في الاتحاد الأوروبي [10] وفي قائمة هيئة الغذاء والدواء السعودية. [11]\nوالداماسكينون من مجموعة الروز كيتونات، ومجموعها حدّه 0.043٪ في العطر عند IFRA، [8] و0.02٪ في الاتحاد الأوروبي. [10]",
+  "ScenTree finds no IFRA standard for the oil itself, [3] but IFRA restricts components of it, such as citronellol and geraniol. [8] The EU lists Rosa damascena flower oil as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nRose oil contains methyl eugenol. Its limit in perfume is 0.011% of the product under IFRA, [8] and 0.01% in the EU [10] and on the Saudi Food and Drug Authority list. [11]\nDamascenone belongs to the rose ketones, whose total is capped at 0.043% in perfume by IFRA [8] and at 0.02% in the EU. [10]"
+ ]
+}

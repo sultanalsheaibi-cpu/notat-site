@@ -1,0 +1,108 @@
+{
+ "id": "coumarin",
+ "src": [
+  [
+   "ScenTree: Coumarin",
+   "https://www.scentree.co/en/Coumarin.html"
+  ],
+  [
+   "PerfumersWorld: Coumarin",
+   "https://www.perfumersworld.com/view.php?pro_id=1VD00129"
+  ],
+  [
+   "IARC / NCBI Bookshelf: Coumarin",
+   "https://www.ncbi.nlm.nih.gov/books/NBK390898/"
+  ],
+  [
+   "Vigon: Coumarin",
+   "https://www.vigon.com/product/Coumarin/"
+  ],
+  [
+   "Vigon: Coumarin Natural",
+   "https://www.vigon.com/product/coumarin-natural/"
+  ],
+  [
+   "DirectPCW: Coumarin",
+   "https://directpcw.com/en/products/co-2"
+  ],
+  [
+   "DirectPCW: Natural Coumarin",
+   "https://directpcw.com/en/products/conat-1"
+  ],
+  [
+   "Evocative Perfumes: Coumarin",
+   "https://evocativeperfumes.com/coumarin"
+  ],
+  [
+   "Osmothèque: Tonka Bean and coumarine, from the bean to crystals",
+   "https://www.osmotheque.fr/en/517/"
+  ],
+  [
+   "EU Regulation 2023/1545, fragrance allergens",
+   "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ]
+ ],
+ "form": [
+  "بلورات من جزيء واحد",
+  "Crystals of a single molecule"
+ ],
+ "layers": null,
+ "lasting": [
+  "البائعين يختلفون في ثباته على شريط الشم: PerfumersWorld يقول 85 ساعة، [2] وEvocative Perfumes يقول 364. [8]",
+  "Sellers disagree on how long it lasts on a blotter: PerfumersWorld says 85 hours, [2] Evocative Perfumes says 364. [8]"
+ ],
+ "part": {
+  "t": [
+   "حبوب التونكا",
+   "Tonka beans"
+  ],
+  "d": [
+   "موجود طبيعيًا في حبوب التونكا، ونسبته في مطلقها من 50 إلى 70٪. [1] وأغلب المستخدم اليوم يُصنع في المختبر. [3] وبعد نقع الحبوب في الكحول وتجفيفها تطلع على سطحها بلورات كومارين بيضاء، ولوّناها في الرسمة بالمشمشي عشان تبان. [9]",
+   "It occurs naturally in tonka beans and makes up 50 to 70% of their absolute. [1] Most of what is used today is made in a laboratory. [3] After the beans are soaked in alcohol and dried, white coumarin crystals form on them; the drawing tints them apricot so they stand out. [9]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكومارين",
+    "Coumarin"
+   ],
+   "f": "C9H6O2",
+   "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "d": [
+    "هو المكوّن كله، جزيء واحد. ريحته عند Evocative Perfumes حلوة ودافية وعشبية، مثل التبن الجديد مع لمحة تبغ. [8]",
+    "It is the whole ingredient: one molecule. Evocative Perfumes finds it sweet, warm and herbal, like fresh hay with a hint of tobacco. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.3,121.1 L 260.4,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 260.1,118.0 L 253.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 260.4,70.8 L 212.9,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 212.9,52.4 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.2,61.1 L 181.4,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 173.2,84.4 L 181.0,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 181.0,134.8 L 228.6,153.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.9,129.2 L 227.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 181.0,134.8 L 141.4,166.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 141.4,166.8 L 93.8,148.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 140.0,158.1 L 100.6,142.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 93.8,148.4 L 85.9,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 89.3,95.3 L 48.0,79.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 86.6,102.4 L 45.2,86.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 85.9,98.1 L 117.3,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-0' d='M 228.6,153.2 L 268.3,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-3' d='M 133.9,69.2 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 267.9,118.6 L 268.3,121.1 L 266.3,122.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.8,73.3 L 260.4,70.8 L 258.1,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.2,53.3 L 212.9,52.4 L 210.9,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.2,152.2 L 228.6,153.2 L 230.6,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.3,165.2 L 141.4,166.8 L 139.0,165.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.2,149.4 L 93.8,148.4 L 93.4,145.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 86.3,100.6 L 85.9,98.1 L 87.5,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 31.7 79.7\nQ 31.7 76.3, 33.4 74.3\nQ 35.1 72.4, 38.3 72.4\nQ 41.5 72.4, 43.2 74.3\nQ 44.9 76.3, 44.9 79.7\nQ 44.9 83.2, 43.2 85.2\nQ 41.5 87.2, 38.3 87.2\nQ 35.1 87.2, 33.4 85.2\nQ 31.7 83.3, 31.7 79.7\nM 38.3 85.6\nQ 40.5 85.6, 41.7 84.1\nQ 42.9 82.6, 42.9 79.7\nQ 42.9 76.9, 41.7 75.5\nQ 40.5 74.0, 38.3 74.0\nQ 36.1 74.0, 34.9 75.5\nQ 33.7 76.9, 33.7 79.7\nQ 33.7 82.7, 34.9 84.1\nQ 36.1 85.6, 38.3 85.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 119.0 66.1\nQ 119.0 62.6, 120.7 60.7\nQ 122.4 58.7, 125.6 58.7\nQ 128.8 58.7, 130.5 60.7\nQ 132.2 62.6, 132.2 66.1\nQ 132.2 69.6, 130.5 71.6\nQ 128.7 73.6, 125.6 73.6\nQ 122.4 73.6, 120.7 71.6\nQ 119.0 69.6, 119.0 66.1\nM 125.6 71.9\nQ 127.8 71.9, 129.0 70.5\nQ 130.2 69.0, 130.2 66.1\nQ 130.2 63.2, 129.0 61.8\nQ 127.8 60.4, 125.6 60.4\nQ 123.4 60.4, 122.2 61.8\nQ 121.0 63.2, 121.0 66.1\nQ 121.0 69.0, 122.2 70.5\nQ 123.4 71.9, 125.6 71.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": null,
+ "price": {
+  "fig": "€48 / $271",
+  "unit": [
+   "للكيلو، المصنّع، سعر التجزئة",
+   "per kilo, synthetic, retail"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو واحد من المصنّع عند بائعين: DirectPCW بـ48 يورو، [6] وVigon بـ271 دولار. [4]",
+   "List price of a 1 kg pack of the synthetic form from two sellers: DirectPCW, €48; [6] Vigon, $271. [4]"
+  ],
+  "trade": [
+   "هذا سعر الطبيعي بالتجزئة، مو سعر جملة: 314 يورو للكيلو عند DirectPCW، [7] و1,200 دولار عند Vigon. [5]",
+   "This is the retail price of the natural form, not a trade price: €314 per kilo at DirectPCW, [7] $1,200 at Vigon. [5]"
+  ],
+  "date": "2026-12-22",
+  "by": [
+   "DirectPCW",
+   "Vigon"
+  ]
+ },
+ "safety": [
+  "عليه حد استخدام من IFRA في العطور، لأنه ممكن يسبب حساسية للجلد، وبسبب سمّيته بكميات عالية. [1] وحدّه في العطر 1.5٪ من المنتج. [11]\nوالاتحاد الأوروبي يعدّه من مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10]",
+  "IFRA limits its use in perfume because it may cause skin allergy and is toxic in large amounts. [1] The limit in perfume is 1.5% of the product. [11]\nThe EU also lists it as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [10]"
+ ]
+}

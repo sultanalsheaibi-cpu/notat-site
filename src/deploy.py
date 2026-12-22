@@ -69,6 +69,7 @@ subprocess.run(['python3', SRC + '/links.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/stories.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/forms.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/seo.py', REPO], check=True)
+subprocess.run(['python3', REPO + '/src/lexui.py', REPO], check=True)  # lexicon garden, games, profiles, site search
 subprocess.run(['python3', SRC + '/speed.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/play.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/tidy.py', REPO], check=True)

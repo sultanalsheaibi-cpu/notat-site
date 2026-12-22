@@ -210,7 +210,7 @@
    "https://www.cnrtl.fr/definition/patchouli/nom"
   ],
   "brmp": [
-   "Indonesian Ministry of Agriculture, BRMP (2023): patchouli oil (Indonesian)",
+   "Indonesian Ministry of Agriculture, BRMP: patchouli oil (Indonesian)",
    "https://pengelolahasil.brmp.pertanian.go.id/berita/minyak-nilam-aroma-khas-yang-berpotensi-memikat-pasar-global"
   ],
   "sni": [
@@ -442,10 +442,452 @@
    "هيئة التقييس الخليجية: المواصفة GSO 1046:2021 للعطور الكحولية",
    "https://www.gso.org.sa/store/standards/GSO:795952/GSO%201046:2021?lang=en",
    "GCC Standardization Organization: GSO 1046:2021, ethanol-based perfumery products"
+  ],
+  "oo_itto": [
+   "ITTO Technical Series 51 (2022), review of Aquilaria and Gyrinops, CITES CoP19 Inf. 12 (PDF)",
+   "https://cites.org/sites/default/files/documents/E-CoP19-Inf-12.pdf"
+  ],
+  "oo_giv": [
+   "Givaudan: Agarwood Oil Thailand",
+   "https://www.givaudan.com/print/2738296"
+  ],
+  "oo_assam": [
+   "Ahmed & Bhagabati (2021), Agarwood practice in Naharani, Assam, Indian Journal of Traditional Knowledge (PDF)",
+   "https://core.ac.uk/download/429632341.pdf"
+  ],
+  "oo_ain": [
+   "Abu'l-Fazl, Ain-i Akbari, vol. 1, trans. Blochmann, on chuwa (Internet Archive)",
+   "https://archive.org/details/in.ernet.dli.2015.108204"
+  ],
+  "oo_lop": [
+   "López-Sampson & Page (2018), History of Use and Trade of Agarwood, Economic Botany",
+   "https://link.springer.com/article/10.1007/s12231-018-9408-4"
+  ],
+  "oo_kindi": [
+   "Inoue (2017), Al-Kindī's Attack on Alchemy and His Perfume Making, Orient 52",
+   "https://www.jstage.jst.go.jp/article/orient/52/0/52_72/_article"
+  ],
+  "oo_micro": [
+   "Agarwood oil yield after microbial supernatant incubation, Indian Journal of Microbiology (2018)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5891480"
+  ],
+  "oo_enb": [
+   "Earth Negotiations Bulletin: summary of CITES CoP20 (2025, PDF)",
+   "https://enb.iisd.org/sites/default/files/2025-12/enb21124e.pdf"
+  ],
+  "lab_kew": [
+   "Kew, Plants of the World Online: Cistus ladanifer",
+   "https://powo.science.kew.org/taxon/168325-1"
+  ],
+  "lab_med": [
+   "Mediavilla et al. (2021), Cistus ladanifer bales and essential oil, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073065"
+  ],
+  "lab_gago": [
+   "Gago et al. (2025), Cistus ladanifer review, Molecules",
+   "https://www.mdpi.com/1420-3049/30/22/4425"
+  ],
+  "lab_giv": [
+   "Givaudan: Labdanum Resinoid Spain",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/labdanum-resinoid-spain"
+  ],
+  "lab_uebt": [
+   "Union for Ethical BioTrade: Cistus",
+   "https://uebt.org/ingredient-stories/cistus"
+  ],
+  "lab_jstor": [
+   "JSTOR Daily, Dumbarton Oaks Plant Humanities (2022): Cretan Rockrose",
+   "https://daily.jstor.org/plant-of-the-month-cretan-rockrose"
+  ],
+  "lab_page": [
+   "The Cistus & Halimium Website: Perfumery",
+   "https://cistuspage.org.uk/commercial-uses/perfumery"
+  ],
+  "lab_hdt": [
+   "Herodotus, Histories 3.112, trans. Macaulay",
+   "https://lexundria.com/hdt/3.112/mcly"
+  ],
+  "lab_sina": [
+   "القانون في الطب، ابن سينا، الكتاب الثاني، مادة لاذن (جامعة فورتسبورغ)",
+   "https://www.arabic-latin-corpus.philosophie.uni-wuerzburg.de/text/Avic_Canon_ar_2.xhtml",
+   "Ibn Sina, Canon of Medicine, book 2, entry ladhan (Arabic, University of Würzburg)"
+  ],
+  "lab_mut": [
+   "المعتمد في الأدوية المفردة، الملك الأشرف عمر الرسولي، مادة لاذن (OpenITI)",
+   "https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0696AshrafIbnYusufTurkumani/0696AshrafIbnYusufTurkumani.Muctamid/0696AshrafIbnYusufTurkumani.Muctamid.ShamAY0035929-ara1",
+   "Al-Ashraf Umar the Rasulid, al-Mu'tamad on simple drugs, entry ladhan (Arabic, OpenITI)"
+  ],
+  "lab_ain": [
+   "Abu'l-Fazl, Ain-i Akbari, vol. 1, trans. Blochmann, on ladan (Internet Archive)",
+   "https://archive.org/details/in.ernet.dli.2015.108204"
+  ],
+  "lab_esj": [
+   "EU CAP Network: ESJARA rockrose project (2023-2025)",
+   "https://eu-cap-network.ec.europa.eu/projects/esjara-rockrose-essential-oil-development-bioeconomy-rural-areas_en"
+  ],
+  "ben_fao1": [
+   "FAO (2001), Monograph on Benzoin, ch. 1",
+   "https://www.fao.org/3/AC776E/ac776e07.htm"
+  ],
+  "ben_fao2": [
+   "FAO (2001), Monograph on Benzoin, ch. 2: Description",
+   "https://www.fao.org/4/AC776E/ac776e08.htm"
+  ],
+  "ben_fao4": [
+   "FAO (2001), Monograph on Benzoin, ch. 4: Silviculture",
+   "https://www.fao.org/4/AC776E/ac776e0a.htm"
+  ],
+  "ben_fao5": [
+   "FAO (2001), Monograph on Benzoin, ch. 5: Tapping",
+   "https://www.fao.org/4/AC776E/ac776e0b.htm"
+  ],
+  "ben_fao6": [
+   "FAO (2001), Monograph on Benzoin, ch. 6: Uses",
+   "https://www.fao.org/4/AC776E/ac776e0c.htm"
+  ],
+  "ben_fao7": [
+   "FAO (2001), Monograph on Benzoin, ch. 7: International trade",
+   "https://www.fao.org/4/AC776E/ac776e0d.htm"
+  ],
+  "ben_kew": [
+   "Kew, Plants of the World Online: Styrax tonkinensis",
+   "https://powo.science.kew.org/taxon/826959-1"
+  ],
+  "ben_st": [
+   "ScenTree: Siam benzoin resinoid",
+   "https://www.scentree.co/en/Siam_benzoin_resinoid.html"
+  ],
+  "ben_mw": [
+   "Merriam-Webster: benzoin",
+   "https://www.merriam-webster.com/dictionary/benzoin"
+  ],
+  "ben_yule": [
+   "Yule, Cathay and the Way Thither, vol. 4: Ibn Battuta on incense, pp. 97-99 (Internet Archive)",
+   "https://archive.org/details/cathaywaythither04yule"
+  ],
+  "ben_ain": [
+   "Abu'l-Fazl, Ain-i Akbari, vol. 1, trans. Blochmann, on luban (Internet Archive)",
+   "https://archive.org/details/in.ernet.dli.2015.108204"
+  ],
+  "ben_dry": [
+   "Dryander (1787), Botanical Description of the Benjamin Tree of Sumatra, Philosophical Transactions",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5545235/"
+  ],
+  "ben_nafri": [
+   "Vongkhamho et al. (2019), Benzoin Tree in the Landscapes of Lao PDR, NAFRI brief (PDF)",
+   "https://ckan.ali-sea.org/dataset/72b48d24-f828-4873-894f-868419ae3dd1/resource/87eb50ed-3c26-4d5c-8c74-8f72953c70be/download/1688440102_benzoin-at-the-forest-fallow-interface_research-brief_eng_final_tabi.pdf"
+  ],
+  "ben_gar": [
+   "García-Fernández et al. (2003), Benzoin gardens in North Sumatra, Conservation Biology (abstract)",
+   "https://cgspace.cgiar.org/items/dd930577-438f-4f09-96df-fa03de94f00d"
+  ],
+  "ben_pul": [
+   "Kompas and Pulitzer Center (2023), on the benzoin of the Batak land (Indonesian)",
+   "https://pulitzercenter.org/node/31434"
+  ],
+  "ner_powo": [
+   "Kew, Plants of the World Online: Citrus × aurantium",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59600-2"
+  ],
+  "ner_wu": [
+   "Wu et al. (2018), Genomics of the origin and evolution of Citrus, Nature",
+   "https://link.springer.com/10.1038/nature25447"
+  ],
+  "ner_pf": [
+   "Anonis (1985), Neroli in Perfumery, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8502.pdf"
+  ],
+  "ner_shun": [
+   "ShunScent: Neroli",
+   "https://shunscent.com/notes/neroli"
+  ],
+  "ner_umari": [
+   "العمري، مسالك الأبصار، ج 20 ص 218، المكتبة الشاملة",
+   "https://shamela.ws/book/30188/207"
+  ],
+  "ner_newman": [
+   "Daniel Newman (Durham University), Sour orange (nāranj), Eat Like a Sultan",
+   "https://eatlikeasultan.com/sour-orange-naranj-%D9%86%D8%A7%D8%B1%D9%8E%D9%86%D9%92%D8%AC/"
+  ],
+  "ner_ain": [
+   "Abu'l-Fazl, Ain-i Akbari, tr. Blochmann, Internet Archive",
+   "https://archive.org/stream/ainiakbari00jarrgoog/ainiakbari00jarrgoog_djvu.txt"
+  ],
+  "ner_iran": [
+   "Encyclopaedia Iranica: Citrus fruits",
+   "https://www.iranicaonline.org/articles/citrus-fruits-"
+  ],
+  "ner_jaz": [
+   "الجزيرة نت (2019): نابل التونسية تتربع على بحر من ذهب النارنج الأبيض",
+   "https://www.aljazeera.net/news/miscellaneous/2019/5/7/%D9%86%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A8%D8%B9-%D8%B9%D9%84%D9%89-%D8%A8%D8%AD%D8%B1-%D9%85%D9%86-%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%86%D8%AC-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6"
+  ],
+  "ner_lp1": [
+   "La Presse (25 March 2026): De la cueillette à la distillation des fleurs de bigaradier",
+   "https://fr.allafrica.com/stories/202603260553.html"
+  ],
+  "ner_lp2": [
+   "La Presse (1 April 2026): Nabeul, 1,4 tonne d'huile de néroli",
+   "https://fr.allafrica.com/stories/202604010581.html"
+  ],
+  "vet_kew": [
+   "Kew, Plants of the World Online: Chrysopogon zizanioides",
+   "https://powo.science.kew.org/taxon/396213-1"
+  ],
+  "vet_dna": [
+   "Adams & Dafforn, DNA fingerprints of vetiver reveal a single clone, The Vetiver Network",
+   "https://vetiver.org/USA_dna.htm"
+  ],
+  "vet_nrc": [
+   "National Research Council (1993), Vetiver Grass: A Thin Green Line Against Erosion",
+   "https://www.nationalacademies.org/read/2077/chapter/2"
+  ],
+  "vet_unep": [
+   "Freeman (2011), Vetiver in Southwest Haiti, UNEP report",
+   "https://www.vetiver.org/HAI_Freeman_UNEP_Vetiver_Report_2011_0.pdf"
+  ],
+  "vet_avsf": [
+   "AVSF (2019), Etude des systèmes de production de vétiver, Haïti",
+   "https://www.avsf.org/app/uploads/2023/12/etude-systeme-production-vetiver-2019-avsf.pdf"
+  ],
+  "vet_dhin": [
+   "Dhingra, The Perfume Project (excerpt), Down To Earth, 2024",
+   "https://www.downtoearth.org.in/wildlife-biodiversity/book-excerpt-india-s-love-affair-with-vetiver-96344"
+  ],
+  "vet_per": [
+   "Pereira (1854), The Elements of Materia Medica: Andropogon muricatus",
+   "https://henriettes-herb.com/eclectic/pereira/vetiveria.html"
+  ],
+  "vet_ap": [
+   "Associated Press (2019), Haiti fights to save oil used in fine perfumes",
+   "https://www.yahoo.com/news/amid-crisis-haiti-fights-save-153614057.html"
+  ],
+  "ner_ency": [
+   "Encyclopedia.com: Marie-Anne de la Trémouille (c. 1642–1722)",
+   "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-anne-de-la-tremouille-c-1642-1722"
+  ],
+  "mus_wwf": [
+   "WWF & TRAFFIC (2007), Moschustier (Moschus spp.), background paper",
+   "https://www.wwf.at/wp-content/cms_documents/moschustier.pdf"
+  ],
+  "mus_br": [
+   "Cotton (2011), Muscone, Molecule of the Month, University of Bristol",
+   "https://www.chm.bris.ac.uk/motm/muscone/musconeh.htm"
+  ],
+  "mus_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Musk",
+   "https://www.arctanderonline.com/material/ARC-0330"
+  ],
+  "mus_sato": [
+   "Sato-Akuhara et al. (2016), Journal of Neuroscience 36, 4482",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601836"
+  ],
+  "mus_cites": [
+   "CITES: Annexes I, II et III, valid from 5 March 2026 (French edition)",
+   "https://cites.org/sites/default/files/fra/app/2026/F-Appendices-2026-03-05.pdf"
+  ],
+  "mus_ntk": [
+   "TRAFFIC (2004), No Licence to Kill: musk deer in the Russian Federation and Mongolia",
+   "https://www.traffic.org/site/assets/files/4068/no_license_to_kill.pdf"
+  ],
+  "mus_suy": [
+   "Al-Suyuti (d. 911 AH), Maqamat: al-Maqama al-Miskiyya, OpenITI text",
+   "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.Maqamat/0911Suyuti.Maqamat.Shamela0028112-ara1"
+  ],
+  "mus_sari": [
+   "Al-Sari al-Raffa', Al-Muhibb wa al-Mahbub, chapter on the names of musk",
+   "https://shamela.ws/book/731/92"
+  ],
+  "mus_wat": [
+   "Al-Watwat, Mabahij al-Fikar: the musk gazelle",
+   "https://shamela.ws/book/771/46"
+  ],
+  "mus_shz": [
+   "Al-Shayzari (d. 590 AH), Nihayat al-Rutba fi Talab al-Hisba, ch. 18 (musk)",
+   "https://usul.ai/t/nihayat-rutba/60"
+  ],
+  "mus_shz2": [
+   "Al-Shayzari (d. 590 AH), Nihayat al-Rutba fi Talab al-Hisba, ch. 18 (testing musk)",
+   "https://usul.ai/t/nihayat-rutba/62"
+  ],
+  "mus_nob": [
+   "Nobel Prize: Leopold Ruzicka, biographical",
+   "https://www.nobelprize.org/prizes/chemistry/1939/ruzicka/biographical/"
+  ],
+  "mus_ifra": [
+   "IFRA Standards, 51st Amendment",
+   "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf"
+  ],
+  "saf_kew": [
+   "Kew, Plants of the World Online: Crocus sativus",
+   "https://powo.science.kew.org/taxon/436688-1"
+  ],
+  "saf_gen": [
+   "Kazemi-Shahandashti et al. (2022), Ancient Artworks and Crocus Genetics Both Support Saffron's Origin in Early Greece, Frontiers in Plant Science",
+   "https://frontiersin.org/articles/10.3389/fpls.2022.834416/full"
+  ],
+  "saf_uri": [
+   "Gheshm & Brown (2018), Saffron Harvesting and Processing, University of Rhode Island",
+   "https://www.uvm.edu/~saffron/Old/Workshops/Saffron%20Workshop%202018/Saffron%20Harvesting%20and%20Processing%20-%20Gheshm.pdf"
+  ],
+  "saf_geo": [
+   "Geographical (2024), Climate change dries up Iran's saffron harvest",
+   "https://geographical.co.uk/news/climate-change-dries-up-irans-saffron-harvest"
+  ],
+  "saf_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Saffron",
+   "https://www.arctanderonline.com/material/ARC-0441"
+  ],
+  "saf_boix": [
+   "Boix Camps (2008), Saffron in Perfumery and Flavors, Perfumer & Flavorist 33",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2007/12/pf.PF_33_01_026_09.pdf"
+  ],
+  "saf_sct": [
+   "ScenTree: Safranal",
+   "https://www.scentree.co/fr/Safranal.html"
+  ],
+  "saf_ppl": [
+   "Premiere Peau: Safraleine",
+   "https://premierepeau.com/pages/glossary-terms/safraleine"
+  ],
+  "saf_suy": [
+   "Al-Suyuti (d. 911 AH), Maqamat: al-Maqama al-Miskiyya, OpenITI text",
+   "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0911Suyuti/0911Suyuti.Maqamat/0911Suyuti.Maqamat.Shamela0028112-ara1"
+  ],
+  "saf_sari": [
+   "Al-Sari al-Raffa', Al-Muhibb wa al-Mahbub, on saffron and its picker",
+   "https://shamela.ws/book/731/96"
+  ],
+  "saf_shz": [
+   "Al-Shayzari (d. 590 AH), Nihayat al-Rutba fi Talab al-Hisba, ch. 18 (saffron)",
+   "https://usul.ai/t/nihayat-rutba/64"
+  ],
+  "saf_fao": [
+   "FAO GIAHS: Qanat-based Saffron Farming System in Gonabad",
+   "https://www.fao.org/giahs/around-the-world/detail/iran-saffron-system/en"
+  ],
+  "saf_kl": [
+   "Kashmir Life (vol. 18, issue 2), Kashmir's Saffron Squeeze",
+   "https://kashmirlife.net/kashmirs-saffron-squeeze-vol-18-issue-02-430605/"
+  ],
+  "jas_kew": [
+   "Kew, Plants of the World Online: Jasminum grandiflorum",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328130-2"
+  ],
+  "jas_kews": [
+   "Kew, Plants of the World Online: Jasminum sambac",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609755-1"
+  ],
+  "jas_boix": [
+   "Boix Camps (2009), Atypical Jasmines in Perfumery, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/08/pf.PF_34_09_020_05.pdf"
+  ],
+  "jas_saudi": [
+   "سعوديبيديا: زراعة الفل في السعودية",
+   "https://saudipedia.com/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+  ],
+  "jas_conc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Jasmin Concrète",
+   "https://arctanderonline.com/material/ARC-0238"
+  ],
+  "jas_abs": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Jasmin Absolute from Concrète",
+   "https://arctanderonline.com/material/ARC-0236"
+  ],
+  "jas_pom": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Jasmin Absolute from Pommade",
+   "https://arctanderonline.com/material/ARC-0237"
+  ],
+  "jas_afp": [
+   "AFP via Arab News (2025): Egyptian farmers behind world's perfumes",
+   "https://www.arabnews.com/node/2612908/middle-east"
+  ],
+  "jas_ent": [
+   "EnterpriseAM (December 2026): Egypt's jasmine export trade",
+   "https://enterpriseam.com/egypt/2026/12/08/inside-the-esg-overhaul-of-egypts-jasmine-export-trade/"
+  ],
+  "jas_mut": [
+   "المعتمد في الأدوية المفردة، نسخة الشاملة عبر OpenITI",
+   "https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0696AshrafIbnYusufTurkumani/0696AshrafIbnYusufTurkumani.Muctamid/0696AshrafIbnYusufTurkumani.Muctamid.ShamAY0035929-ara1"
+  ],
+  "jas_qdl": [
+   "Qatar Digital Library: Kitāb al-mu‘tamad fī al-adwīyah al-mufradah",
+   "https://www.qdl.qa/archive/81055/vdc_100061762550.0x000001"
+  ],
+  "jas_npr": [
+   "NPR (2021): Grasse, perfume capital",
+   "https://www.npr.org/2021/09/25/1039336681/grasse-perfume-france"
+  ],
+  "jas_egst": [
+   "Egyptian Streets (2025): Shubra Beloula",
+   "https://egyptianstreets.com/2025/09/29/shubra-beloula-the-tiny-egyptian-village-behind-the-worlds-perfumes/"
+  ],
+  "jas_spa": [
+   "Arab News (2024): Jazani jasmine oil",
+   "https://arabnews.com/node/2577113"
+  ],
+  "jas_scc": [
+   "Kanlayavattanakul et al. (2013), Aroma profiles of Jasminum sambac, Journal of Cosmetic Science",
+   "https://library.scconline.org/v064n06/73"
+  ],
+  "ber_enc": [
+   "Valussi et al. (2021), Bergamot Oil: Botany, Production, Pharmacology, Encyclopedia",
+   "https://encyclopedia.pub/entry/6963"
+  ],
+  "ber_curk": [
+   "Curk et al. (2016), Phylogenetic origin of limes and lemons, Annals of Botany",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817432"
+  ],
+  "ber_kew": [
+   "Kew, Plants of the World Online: Citrus × bergamia",
+   "https://powo.science.kew.org/taxon/771860-1"
+  ],
+  "ber_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bergamot Oil",
+   "https://arctanderonline.com/material/ARC-0046"
+  ],
+  "ber_it": [
+   "Italia.it: Calabrian bergamot, from table to perfume",
+   "https://www.italia.it/en/calabria/things-to-do/calabrian-bergamot-from-table-to-perfume"
+  ],
+  "ber_dpma": [
+   "German Patent and Trade Mark Office: Farina, the oldest perfume manufacturer",
+   "https://www.dpma.de/en/explore/milestones/brands-with-history/worlds-oldest-perfume-manufacturer"
+  ],
+  "ber_www": [
+   "World Wide Words: Earl Grey",
+   "https://worldwidewords.org/ar-ear1.html"
+  ],
+  "ber_eu": [
+   "Commission Regulation (EC) No 509/2001, Official Journal L 76",
+   "https://boe.es/doue/2001/076/L00007-00008.pdf"
+  ],
+  "ber_cbc": [
+   "CBC News (2024): Bergamot's fragile revival in southern Italy",
+   "https://amp.cbc.ca/news/world/bergamot-calabria-italy-1.7412568"
+  ],
+  "ber_csqa": [
+   "CSQA (2025): Reggio Calabria Bergamot PGI",
+   "https://www.csqa.it/en-us/press/bergamotto-di-reggio-calabria-con-l%E2%80%99igp-entra-nella-dop-economy-europea"
+  ],
+  "ber_post": [
+   "Il Post (2024): marchio IGP e DOP del bergamotto",
+   "https://www.ilpost.it/2024/03/13/marchio-igp-dop-bergamotto/"
+  ],
+  "ber_eden": [
+   "Eden Botanicals: Bergamot FCF",
+   "https://edenbotanicals.com/bergamot-fcf.html"
+  ],
+  "ber_law": [
+   "Lawrence (2013), Progress in Essential Oils: Bergamot Oil, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2013/08/pf.PF_38_09_042_10.pdf"
+  ],
+  "oud_rsc": [
+   "Agarwood grading study, RSC Advances (2026)",
+   "https://pubs.rsc.org/en/content/articlepdf/2026/ra/d5ra08081a"
   ]
  },
  "oud": {
-  "date": "2026-12-16",
+  "date": "2026-12-22",
   "srcs": [
    "shiv",
    "st_oud",
@@ -454,7 +896,8 @@
    "kew_oud",
    "iucn",
    "fao",
-   "mong"
+   "mong",
+   "oud_rsc"
   ],
   "origin": [
    "جنوب آسيا وجنوب شرقها [kew_oud]",
@@ -467,7 +910,7 @@
    "short": "العود خشب عطري داكن متشبّع بالراتنج، يتكوّن داخل أشجار الأكويلاريا إذا انجرحت وأصابتها الفطريات، فتفرز الراتنج دفاعًا عن نفسها. موطنه جنوب آسيا وجنوب شرقها، ويُحرق بخورًا ويُستخرج منه دهن العود. وهو قليل في الطبيعة: تقدير منقول في الدراسات أن قرابة 10٪ فقط من الأشجار البرية تُصاب وتنتج الراتنج. [shiv]",
    "scent": "خشبية غنية وعميقة، فيها دفء حيواني ولمسات بلسمية وجلدية ودخانية [giv_oud]",
    "more": [
-    "الشجرة السليمة ما تعطي عودًا. يبدأ كل شي بجرح تدخله الفطريات، فيتراكم الراتنج في الخشب ويغمّق لونه ويعطيه رائحته، وقد ياخذ هذا عشرات السنين في البرية. أما في المزارع فتكبر الشجرة خمس سنوات على الأقل، ثم تُحقن بالفطر، وتنتظر قرابة خمس سنوات ثانية لين يتكوّن الراتنج. [st_oud]",
+    "الشجرة السليمة ما تعطي عودًا. يبدأ كل شي بجرح تدخله الفطريات، فيتراكم الراتنج في الخشب ويغمّق لونه ويعطيه رائحته، وممكن ياخذ هذا عشرات السنين في البرية. أما في المزارع فتكبر الشجرة خمس سنوات على الأقل، ثم تُحقن بالفطر، وتنتظر قرابة خمس سنوات ثانية لين يتكوّن الراتنج. [st_oud]",
     "وأهم ما يعطي العود رائحته نوعان من المركّبات: السيسكويتربينات والكرومونات. [shiv]",
     "ولحماية الأشجار أُدرج نوع Aquilaria malaccensis في الملحق الثاني من اتفاقية سايتس عام 1995، وقرر مؤتمر أطرافها في أكتوبر 2004 إدراج بقية أنواع الأكويلاريا والجيرينوبس المنتجة للعود. [fao] والاتفاقية ما تمنع التجارة، لكنها تشترط لها تصاريح. [fao]"
    ],
@@ -487,6 +930,10 @@
     [
      "هل شجر العود مهدد بالانقراض؟",
      "بعض أنواعه نعم. تصنّف القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة نوعي Aquilaria malaccensis وAquilaria crassna مهددين بالانقراض بدرجة حرجة، في تقييم نُشر عام 2018. [iucn] لكن أكثر من 99٪ من المتداول من crassna مصدره المزارع. [mong]"
+    ],
+    [
+     "كيف أعرف العود الأصلي؟",
+     "ما لقينا طريقة منزلية موثوقة تثبت أصالته. لكن دراسة عام 2026 على 24 عينة لقت إن العود الغامق اللي يغرق في الماي أغنى بمركّبات الكرومون. [oud_rsc] بس هذا مو دليل إن قطعتك أصلية."
     ]
    ],
    "rel": [
@@ -539,6 +986,10 @@
     [
      "Are oud trees endangered?",
      "Some species are. The IUCN Red List classes both Aquilaria malaccensis and Aquilaria crassna as Critically Endangered, in assessments published in 2018. [iucn] Yet more than 99% of traded A. crassna comes from plantations. [mong]"
+    ],
+    [
+     "How can I tell real oud?",
+     "We found no reliable home test that proves it is genuine. A 2026 study of 24 samples did find that dark wood which sinks in water is richer in chromone compounds. [oud_rsc] That does not prove your piece is genuine."
     ]
    ],
    "rel": [
@@ -570,7 +1021,7 @@
   ]
  },
  "luban": {
-  "date": "2026-12-16",
+  "date": "2026-12-22",
   "srcs": [
    "st_lub",
    "khalifa",
@@ -608,7 +1059,7 @@
     ],
     [
      "وش الفرق بين اللبان وزيت اللبان؟",
-     "اللبان هو الراتنج المتصلّب اللي يُحرق بخورًا. وزيته يُقطّر منه، وكميته قليلة: من 5 إلى 9٪ من وزن المادة المقطّرة. [st_lub]"
+     "اللبان هو الراتنج المتصلّب اللي يُحرق بخورًا. وزيته يُقطّر منه، وكميته قليلة: كل 100 غرام راتنج تعطي من 5 إلى 9 غرام زيت. [st_lub]"
     ]
    ],
    "rel": [
@@ -654,7 +1105,7 @@
     ],
     [
      "What is the difference between frankincense and its oil?",
-     "Frankincense is the hardened resin, burned as incense. The oil is distilled from it, and the yield is small: 5 to 9% of the weight of the material distilled. [st_lub]"
+     "Frankincense is the hardened resin, burned as incense. The oil is distilled from it, and the yield is small: 100 grams of resin give 5 to 9 grams of oil. [st_lub]"
     ]
    ],
    "rel": [
@@ -677,7 +1128,7 @@
   }
  },
  "rose": {
-  "date": "2026-12-16",
+  "date": "2026-12-22",
   "srcs": [
    "st_rose",
    "unesco_r",
@@ -702,7 +1153,7 @@
    "scent": "وردية زهرية، فيها عسل وفاكهة وخضرة ولمسة حارّة خفيفة (وصف دهن الورد الدمشقي عمومًا) [dsm]",
    "more": [
     "التولة الواحدة من دهن الورد (11.7 غرام) تحتاج من 10,000 إلى 15,000 وردة، حسب المناخ. [aramco]",
-    "وفي تحليل لعينتين من دهن الورد الطائفي، اشتُريتا من تاجرين في الرياض عام 2011، كان السترونيلول (23 إلى 28٪) والجيرانيول (14 إلى 20٪) أبرز المكوّنات. والعينة صغيرة، فما تمثّل كل دهن الطائف. [kurk]"
+    "وفي تحليل لعينتين من دهن الورد الطائفي، اشتُريتا من تاجرين في الرياض عام 2011، كان السيترونيلول (23 إلى 28٪) والجيرانيول (14 إلى 20٪) أبرز المكوّنات. والعينة صغيرة، فما تمثّل كل دهن الطائف. [kurk]"
    ],
    "story": [
     "الوردة اللي ما تنقطف الصبح يروح قرابة نصف دهنها قبل الظهر. ولهذا يبدأ القطاف مع الفجر وينتهي قرابة السابعة صباحًا. [aramco]",
@@ -728,6 +1179,11 @@
      "فيلم وثائقي",
      "رجال الورد",
      "films.html#rosemen"
+    ],
+    [
+     "من المعجم",
+     "الياسمين",
+     "lexicon/jasmine"
     ],
     [
      "من المعجم",
@@ -778,6 +1234,11 @@
     ],
     [
      "From the lexicon",
+     "Jasmine",
+     "lexicon/jasmine"
+    ],
+    [
+     "From the lexicon",
      "Oud",
      "lexicon/oud"
     ],
@@ -790,7 +1251,7 @@
   }
  },
  "ambergris": {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "srcs": [
    "dna",
    "clarke",
@@ -993,7 +1454,7 @@
   }
  },
  "sandal": {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "srcs": [
    "fao_s",
    "iwst",
@@ -1191,7 +1652,7 @@
   }
  },
  "vanilla": {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "srcs": [
    "linn",
    "pf_van",
@@ -1410,7 +1871,7 @@
   }
  },
  "patchouli": {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "srcs": [
    "prosea_pat",
    "giv_pat2",
@@ -1486,7 +1947,7 @@
     [
      "أغلبه من إندونيسيا",
      [
-      "حسب وزارة الزراعة الإندونيسية عام 2023، تصدّر البلد بين 1,200 و1,500 طن من دهن الباتشولي في السنة، وتصل حصتها إلى 90٪ من إمداد العالم. [brmp]",
+      "حسب وزارة الزراعة الإندونيسية، تصدّر البلد بين 1,200 و1,500 طن من دهن الباتشولي في السنة، وتصل حصتها إلى 90٪ من إمداد العالم. [brmp]",
       "والمواصفة الإندونيسية تطلب ألا يقل كحول الباتشولي عن 30٪ من الدهن. [sni]"
      ]
     ],
@@ -1566,7 +2027,7 @@
     [
      "Most of it comes from Indonesia",
      [
-      "According to the Indonesian Ministry of Agriculture in 2023, the country exports 1,200 to 1,500 tonnes of patchouli oil a year, up to 90% of world supply. [brmp]",
+      "According to the Indonesian Ministry of Agriculture, the country exports 1,200 to 1,500 tonnes of patchouli oil a year, up to 90% of world supply. [brmp]",
       "The Indonesian standard asks for at least 30% patchouli alcohol in the oil. [sni]"
      ]
     ],
@@ -1586,7 +2047,7 @@
   }
  },
  "coumarin": {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "srcs": [
    "st_cou",
    "srep",
@@ -3132,7 +3593,7 @@
     [
      "نفس الاسم، ونطاقات مختلفة",
      [
-      "قارنّا نطاقات «إيفرا»، منظمة صناعة العطور، كما ينقلها موقع «بريميير بو»، بنطاقات نشرتها مجلة متخصصة عام 2001. [pp_edp] [donia]"
+      "قارنّا نطاقات «إيفرا»، منظمة صناعة العطور، كما تنقلها دار العطور «بريميير بو»، بنطاقات نشرتها مجلة متخصصة عام 2001. [pp_edp] [donia]"
      ],
      [
       "",
@@ -3220,7 +3681,7 @@
     [
      "Same name, different ranges",
      [
-      "We set the ranges of IFRA, the fragrance industry body, as quoted by Première Peau, against those printed by a trade journal in 2001. [pp_edp] [donia]"
+      "We set the ranges of IFRA, the fragrance industry body, as quoted by the perfume house Première Peau, against those printed by a trade journal in 2001. [pp_edp] [donia]"
      ],
      [
       "",
@@ -3301,5 +3762,1931 @@
    "alt": "Four identical bottles holding liquids of different colours; the colour is illustrative, not a measure of concentration"
   },
   "img": "assets/lex/concentration.jpg"
+ },
+ "oud-oil": {
+  "srcs": [
+   "oo_itto",
+   "oo_giv",
+   "oo_assam",
+   "oo_ain",
+   "oo_lop",
+   "oo_kindi",
+   "oo_micro",
+   "oo_enb"
+  ],
+  "origin": [
+   "الهند وجنوب شرق آسيا [oo_itto]",
+   "India and Southeast Asia [oo_itto]"
+  ],
+  "ar": {
+   "title": "دهن العود: من نقع الخشب إلى القارورة | معجم نوتات",
+   "desc": "كيف يطلع دهن العود من الخشب؟ نقع أيام أو أسابيع، ثم تقطير طويل. قصته من كتاب الكندي إلى بلاط السلطان أكبر ومقطّري آسام، مع المصادر.",
+   "alt": "قارورة دهن عود وبجانبها قطع خشب",
+   "short": "دهن العود زيت عطري يُقطّر من خشب شجر الأكويلاريا بعد ما يتكوّن فيه الراتنج. [oo_giv] وأقدم طرقه التقطير المائي: ينقعون الخشب، ثم يغلونه في الماء، ثم يجمعون الدهن من على وجه الماء. [oo_itto] ويدخل في العطور غالبًا في القاعدة، لأنه بطيء التبخّر وريحته تطوّل. [oo_lop]",
+   "scent": "خشبية، فيها دفء حيواني ولمسات بلسمية وجلدية ودخانية [oo_giv]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "ليش الدهن الناتج قليل؟",
+     "لأن نسبته في الخشب صغيرة. في التقطير المائي ممكن تنزل إلى 0.1٪. واللتر الواحد يحتاج قرابة 144 كيلو من رقائق الأشجار البرية، وفي كمبوديا يحتاج 1,000 كيلو من خشب المزارع الصغير السن. [oo_itto]"
+    ],
+    [
+     "وش هو «العود الحيوي» (bio-oud)؟",
+     "بديل تنتجه شركات تقنية حيوية، وسعره قرابة عُشر الطبيعي. وأغلب المراجعات تقول إن ريحته تختلف عن الطبيعي في العمق والتعقيد. [oo_itto]"
+    ],
+    [
+     "هل دهن العود يتغيّر مع الوقت؟",
+     "القدماء قالوا نعم. مؤلف «آيين أكبري» قال قبل أكثر من 400 سنة إن الدهن كل ما قدم وتكرر غسله تحسنت ريحته. [oo_ain]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "العود",
+     "lexicon/oud"
+    ],
+    [
+     "من المعجم",
+     "الصندل",
+     "lexicon/sandal"
+    ],
+    [
+     "من المعجم",
+     "العنبر",
+     "lexicon/ambergris"
+    ]
+   ],
+   "secs": [
+    [
+     "من الخشب إلى الدهن",
+     [
+      "في قرى ناهاراني بولاية آسام الهندية ينقعون الرقائق الصغيرة في الماء من 15 إلى 30 يومًا. بعدها تدخل في قدر اسمه «ديغ»، ومعها ضعف وزنها ماء، ويستمر التقطير من 15 إلى 20 يومًا بدون توقف. [oo_assam]",
+      "والقدر من الستيل، وغطاؤه مسدود بالطين. ومنه ماسورة توصل للمكثّف، ثم لوعاء يتجمع فيه الدهن. ينتظرون خمسة أيام قبل ما ياخذونه، ثم يحفظونه في قوارير زجاج. [oo_assam]"
+     ]
+    ],
+    [
+     "ثلاث طرق للاستخلاص",
+     [
+      "غير التقطير المائي فيه التقطير بالبخار المضغوط. هو أسرع، لكنه ممكن يحرق الخشب ويطلع مواد تنقص جودة الدهن. والطريقة الثالثة ثاني أكسيد الكربون تحت ضغط عالي، واستخدامها قليل. [oo_itto]",
+      "وفيه من جرّب يغيّر النقع نفسه. في تجربة على خشب تايلندي نقعوه في سائل من بكتيريا حمض اللاكتيك بدل الماء، فارتفع الناتج من 0.22٪ إلى 0.45٪. [oo_micro]"
+     ]
+    ],
+    [
+     "الدهن في الكتب القديمة",
+     [
+      "كتاب الكندي «كيمياء العطر والتصعيدات» يشرح التقطير بطريقتين: على حمام ماء، وعلى نار فحم هادية. والعود من المواد اللي تدخل في وصفاته المقطّرة. [oo_kindi]",
+      "وأوضح وصف لقيناه للدهن نفسه في «آيين أكبري» من الهند المغولية، واسمه هناك «تشووا». يبلّون الخشب أسبوعًا، ثم يعبّونه في قارورة صغيرة مطلية بالطين، ويقلبونها على كوب ماء، وفوقها نار هادية من روث البقر. ينزل الدهن على وجه الماء، ثم يغسلونه بالماء وماء الورد لين تروح ريحة الدخان. [oo_ain]",
+      "والغش قديم بعد. يذكر الكتاب تجارًا يخلطون معه الصندل أو اللوز. [oo_ain] ومن 12 وصفة عطر ملكية فيه، 11 يدخل فيها العود أو دهنه. [oo_lop]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "قرابة 1590",
+        "«آيين أكبري» يسجل أن السير الواحد من الخشب، وهو وزن هندي، يعطي من 2 إلى 15 تولة دهن. [oo_ain]"
+       ],
+       [
+        "1972",
+        "تأسيس جمعية تعاونية للعود والعطر في ناهاراني بآسام. [oo_assam]"
+       ],
+       [
+        "2022",
+        "لاوس ترفع حصة الدهن لهالسنة إلى 1,910 لتر. [oo_itto]"
+       ],
+       [
+        "2025",
+        "مؤتمر سايتس العشرون يعدّل قراره الخاص بأشجار العود، ويضيف مصطلح «الإنتاج بمساعدة» للي ما هو بري ولا مزروع بالكامل. [oo_enb]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وش يتغيّر اليوم؟",
+     [
+      "مراجعة المنظمة الدولية للأخشاب الاستوائية عام 2022 ترتّب أكبر مصدّري الدهن كذا: الإمارات، ثم تايلند، ثم ماليزيا، ثم الهند. والشرق الأوسط هو سوقه الرئيسي. [oo_itto]",
+      "وحصة الهند من 2022 إلى 2024 هي 25,000 كيلو، منها 1,500 كيلو دهن. [oo_itto] وفي ناهاراني كل البيوت اللي شملتها الدراسة تزرع شجر العود عندها. [oo_assam]"
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "title": "Oud Oil: From Soaked Wood to the Bottle | Notat",
+   "desc": "How does wood become oud oil? Days or weeks of soaking, then a long distillation. Its story from al-Kindi to Akbar's court and the distillers of Assam.",
+   "alt": "A bottle of oud oil beside pieces of wood",
+   "short": "Oud oil is an aromatic oil distilled from the wood of Aquilaria trees once resin has formed inside it. [oo_giv] The oldest method is water distillation: the wood is soaked, then boiled, and the oil is lifted off the water. [oo_itto] Perfumers mostly use it in the base, because it evaporates slowly and lingers. [oo_lop]",
+   "scent": "Woody and warmly animalic, with balsamic, leathery and smoky facets [oo_giv]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "Why is so little oil obtained?",
+     "Because the wood holds only a small share of it. In water distillation the yield can be as low as 0.1%. A single litre takes about 144 kg of chips from wild trees, and in Cambodia 1,000 kg of young plantation wood. [oo_itto]"
+    ],
+    [
+     "What is bio-oud?",
+     "A substitute made by biotechnology companies and sold at about a tenth of the natural price. Most reviews say its smell differs from the natural oil in depth and complexity. [oo_itto]"
+    ],
+    [
+     "Does oud oil change with time?",
+     "The idea is an old one. More than 400 years ago the author of the Ain-i Akbari said that age and repeated washing improve its scent. [oo_ain]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Oud",
+     "lexicon/oud"
+    ],
+    [
+     "From the lexicon",
+     "Sandalwood",
+     "lexicon/sandal"
+    ],
+    [
+     "From the lexicon",
+     "Ambergris",
+     "lexicon/ambergris"
+    ]
+   ],
+   "secs": [
+    [
+     "From wood to oil",
+     [
+      "In the villages of Naharani, in the Indian state of Assam, small chips are soaked in water for 15 to 30 days. They then go into a vessel called a deg with twice their weight of water, and distillation runs without a break for 15 to 20 days. [oo_assam]",
+      "The vessel is steel, its lid sealed with clay. A pipe leads to the condenser and on to a pot where the oil gathers. The distillers wait five days before drawing it off, then keep it in glass bottles. [oo_assam]"
+     ]
+    ],
+    [
+     "Three ways to extract it",
+     [
+      "Besides water distillation there is pressurised steam. It is faster, but it can scorch the wood and create substances that lower the quality of the oil. The third way, high-pressure carbon dioxide, is seldom used. [oo_itto]",
+      "Some have tried changing the soak itself. In one trial, Thai wood was steeped in a liquid from lactic acid bacteria instead of water, and the yield rose from 0.22% to 0.45%. [oo_micro]"
+     ]
+    ],
+    [
+     "The oil in old books",
+     [
+      "Al-Kindi's book on the chemistry of perfume and distillations explains two ways to distil: over a water bath, and over a gentle charcoal fire. Oud is among the materials in its distilled recipes. [oo_kindi]",
+      "The clearest account we found of the oil itself is in the Ain-i Akbari of Mughal India, where it is called chuwa. The wood is kept wet for a week, packed into a small clay-coated bottle and turned upside down over a cup of water, with a gentle cow-dung fire above. The oil drips on to the water and is washed with water and rose water until the smoke smell goes. [oo_ain]",
+      "Cheating is old too. The book mentions dealers who mix in sandalwood or almonds. [oo_ain] Of its 12 royal perfume recipes, 11 contain oud or its oil. [oo_lop]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "About 1590",
+        "The Ain-i Akbari records that one ser of wood, an Indian weight, gives 2 to 15 tolas of oil. [oo_ain]"
+       ],
+       [
+        "1972",
+        "A co-operative society for agarwood and attar is founded in Naharani, Assam. [oo_assam]"
+       ],
+       [
+        "2022",
+        "Laos raises that year's oil quota to 1,910 litres. [oo_itto]"
+       ],
+       [
+        "2025",
+        "The twentieth CITES conference amends its resolution on agarwood trees, adding the term “assisted production” for what is neither wild nor fully cultivated. [oo_enb]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "What is changing today?",
+     [
+      "A 2022 review for the International Tropical Timber Organization ranks the largest oil exporters as the United Arab Emirates, then Thailand, Malaysia and India. The Middle East is the main market. [oo_itto]",
+      "India's quota for 2022 to 2024 is 25,000 kg, of which 1,500 kg is oil. [oo_itto] In Naharani, every household in the study grows agarwood trees at home. [oo_assam]"
+     ]
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "labdanum": {
+  "srcs": [
+   "lab_kew",
+   "lab_med",
+   "lab_gago",
+   "lab_giv",
+   "lab_uebt",
+   "lab_jstor",
+   "lab_page",
+   "lab_hdt",
+   "lab_sina",
+   "lab_mut",
+   "lab_ain",
+   "lab_esj"
+  ],
+  "origin": [
+   "غرب المتوسط [lab_kew]",
+   "Western Mediterranean [lab_kew]"
+  ],
+  "ar": {
+   "title": "اللادن: راتنج كان ينجمع من لحى المعز | معجم نوتات",
+   "desc": "اللادن راتنج لزج من شجيرة القستوس، كانوا يجمعونه من شعر المعز. قصته من هيرودوت وابن سينا إلى مصانع الأندلس اليوم، مع المصادر.",
+   "alt": "أغصان القستوس وعليها راتنج لامع",
+   "short": "اللادن راتنج لزج عطري تفرزه أوراق شجيرات القستوس وأغصانها الصغيرة. قديمًا كان ينجمع من نوع Cistus creticus في كريت وقبرص، واليوم تاخذه صناعة العطور من نوع ثاني اسمه Cistus ladanifer. [lab_page] هذا النوع موطنه غرب المتوسط [lab_kew]، وراتنجه يعطي تركيبات الشيبر والتركيبات الشرقية امتلاءً ونعومة. [lab_giv]",
+   "scent": "عنبرية دافئة، فيها خشب وجلد ولمسة دخان وتبغ [lab_giv]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "هل اللادن هو العنبر؟",
+     "لا. اللادن من نبات، والعنبر من حوت، لكن الاسمين اختلطوا من زمان. مؤلف «آيين أكبري» في الهند كتب قرابة عام 1590 إن اللادن كثير يسمونه «عنبر». [lab_ain] واليوم العطّارون يصنّفون ريحته «عنبرية». [lab_page]"
+    ],
+    [
+     "وش الفرق بين labdanum وlaudanum؟",
+     "الاسمين متشابهين في الكتابة بس. الأول راتنج القستوس، والثاني مستحضر من الأفيون، وما بينهم علاقة. [lab_jstor]"
+    ],
+    [
+     "متى موسم جمعه؟",
+     "في الصيف. اتحاد التجارة الحيوية الأخلاقية يقول من يونيو إلى سبتمبر في الأندلس. [lab_uebt] وجيفودان تقول إن القص يبدأ في يوليو، وما ياخذون إلا أغصان السنة نفسها. [lab_giv]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الشيبر",
+     "lexicon/chypre"
+    ],
+    [
+     "من المعجم",
+     "العنبر",
+     "lexicon/ambergris"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ]
+   ],
+   "secs": [
+    [
+     "من الشجيرة إلى الراتنج",
+     [
+      "Cistus ladanifer شجيرة طولها غالبًا بين متر ومترين، تنبت في الشمس والتربة الحمضية، وتنتشر في الغابات المحروقة والمزارع المهجورة. وفي إسبانيا موجودة في أكثر من مليوني هكتار. [lab_med]",
+      "في الحصاد يقصون الأغصان ويربطونها حزمًا، كل حزمة 25 كيلو. ثم ينقعونها في محلول قلوي ويشطفونها ويصفّونها، وبعدها يفصلون الراتنج عن الماء. [lab_giv]",
+      "وفي سمورة وليون وسلمنقة شمال غرب إسبانيا يستخدمون الماء المغلي، ويعطي راتنجًا أقل من طريقة الأندلس. [lab_gago]",
+      "والموسم حساس للجو: المطر الكثير يغسل الراتنج عن الأغصان، والجفاف يقلله. [lab_giv]"
+     ]
+    ],
+    [
+     "لحى المعز وحبال الجلد",
+     [
+      "المؤرخ اليوناني هيرودوت استغرب أن ريحة بهالحلاوة تطلع من لحى التيوس، وقال إن العرب يسمونه «لادنون» ويتبخرون به أكثر من أي شي ثاني. [lab_hdt] وهالكلام عمره قرابة 2,500 سنة. [lab_jstor]",
+      "وفي كريت كان فيه طريقة ثانية: أداة لها سيور جلد اسمها «لادانيستيريون»، يمررونها على الشجيرات في عز الحر، ثم يكشطون الراتنج عنها. [lab_page] وفي حدائق كيو البريطانية عيّنة من شعر معز وعليها لادن. [lab_jstor]"
+     ]
+    ],
+    [
+     "اللاذن في كتب العرب",
+     [
+      "ابن سينا يكتبه «لاذن»، ويقول إن أجوده القبرسي الدسم الثقيل الطيب الريحة، اللي لونه يميل للصفرة وما فيه رمل. والنقي عنده ما تعلّق بلحى المعز، والرديء ما داسته بأظلافها مع التراب. [lab_sina]",
+      "وفي «المعتمد» من اليمن الرسولي، ومؤلفه توفي عام 1296، ناس يجرّون الحبال على الشجر، ثم يجمعون ما لزق فيها ويسوونه أقراصًا. [lab_mut]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "بين 50 و70 ميلادي تقريبًا",
+        "ديسقوريدوس يذكر اللادن في كتابه عن المواد الطبية. [lab_jstor]"
+       ],
+       [
+        "1548",
+        "عالم الطبيعة بيير بيلون يزور كريت ويصف جمع الراتنج تحت الشمس الحارة. [lab_jstor]"
+       ],
+       [
+        "1700",
+        "عالم النبات تورنفور يحاول يشوف الجمع في كريت، فتتهمه السلطات العثمانية بالتجسس. [lab_jstor]"
+       ],
+       [
+        "1988",
+        "شركة بيولاند (Biolandes) تبدأ شغلها في منطقة أنديفالو بالأندلس. [lab_uebt]"
+       ],
+       [
+        "2023 إلى 2025",
+        "مشروع أوروبي في إسبانيا يدرس الحصاد بالآلات بدل المنجل. [lab_esj]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وش يتغيّر اليوم؟",
+     [
+      "التقدير المنشور لإنتاج الراتنج الخام بين 200 و600 طن في السنة، والأندلس هي المنتج الأول. [lab_med] ومع هذا، المستغل فعلًا 4.3٪ بس من المساحة اللي ينبت فيها. [lab_esj]",
+      "لكن مزارع الطاقة الشمسية وبساتين البرتقال تاخذ من أراضيه البرية، وتغيّر المناخ خلّى الإزهار والراتنج أصعب في التوقع. [lab_uebt] أما الجمع القديم في كريت فما بقى إلا في قرية أو قريتين. [lab_jstor]"
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "title": "Labdanum: The Resin Once Combed from Goats | Notat",
+   "desc": "Labdanum is a sticky resin from the rockrose, once gathered from the hair of goats. Its story, from Herodotus and Ibn Sina to Andalusia today.",
+   "alt": "Rockrose branches shining with resin",
+   "short": "Labdanum is a sticky, scented resin given out by the leaves and young stems of rockrose shrubs. In antiquity it was gathered from Cistus creticus in Crete and Cyprus; the perfume industry now takes it from another species, Cistus ladanifer. [lab_page] That species is native to the western Mediterranean [lab_kew], and its resin rounds out chypre and oriental blends. [lab_giv]",
+   "scent": "Warm and ambery, with wood, leather and a touch of smoke and tobacco [lab_giv]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "Is labdanum the same as ambergris?",
+     "No. Labdanum comes from a plant and ambergris from a whale, but the names have long been mixed up. In India, around 1590, the author of the Ain-i Akbari wrote that labdanum was often called ambar. [lab_ain] Perfumers today still class its smell as “amber”. [lab_page]"
+    ],
+    [
+     "What is the difference between labdanum and laudanum?",
+     "Only the spelling is close. The first is rockrose resin, the second an opiate, and the two are unrelated. [lab_jstor]"
+    ],
+    [
+     "When is it harvested?",
+     "In summer. The Union for Ethical BioTrade gives June to September in Andalusia. [lab_uebt] Givaudan says cutting starts in July and takes only that year's shoots. [lab_giv]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Chypre",
+     "lexicon/chypre"
+    ],
+    [
+     "From the lexicon",
+     "Ambergris",
+     "lexicon/ambergris"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
+    ]
+   ],
+   "secs": [
+    [
+     "From shrub to resin",
+     [
+      "Cistus ladanifer is a shrub usually one to two metres tall. It grows in sun and acid soil, and spreads over burnt woodland and abandoned farmland. In Spain it is present on more than 2 million hectares. [lab_med]",
+      "At harvest the branches are cut and tied in bundles of 25 kg. They are soaked in an alkaline solution, rinsed and filtered, and the resin is then separated from the water. [lab_giv]",
+      "In Zamora, León and Salamanca, in north-western Spain, boiling water is used instead, and it yields less resin than the Andalusian method. [lab_gago]",
+      "The season depends on the weather: heavy rain washes the resin off the branches, and drought reduces it. [lab_giv]"
+     ]
+    ],
+    [
+     "Goats' beards and leather thongs",
+     [
+      "The Greek historian Herodotus marvelled that so sweet a scent should come from the beards of he-goats. He said the Arabs called it ladanon and burned it more than anything else. [lab_hdt] He was writing some 2,500 years ago. [lab_jstor]",
+      "Crete had another way: a tool with leather thongs, the ladanisterion, was drawn over the shrubs in the worst of the heat and the resin scraped off it. [lab_page] Kew Gardens in Britain keeps a sample of goat hair with labdanum on it. [lab_jstor]"
+     ]
+    ],
+    [
+     "Ladhan in Arabic books",
+     [
+      "Ibn Sina spells it ladhan. The best, he says, is from Cyprus: rich, heavy, sweet-smelling, yellowish and free of sand. For him the pure kind is what clings to the goats' beards, and the poor kind what their hooves have trodden with the soil. [lab_sina]",
+      "In al-Mu'tamad, from Rasulid Yemen, whose author died in 1296, people drag ropes over the shrubs, then collect what sticks to them and shape it into discs. [lab_mut]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "About 50 to 70 CE",
+        "Dioscorides describes labdanum in his book on medicinal materials. [lab_jstor]"
+       ],
+       [
+        "1548",
+        "The naturalist Pierre Belon visits Crete and describes the gathering of the resin under a hot sun. [lab_jstor]"
+       ],
+       [
+        "1700",
+        "The botanist Tournefort tries to watch the harvest in Crete and is accused of spying by the Ottoman authorities. [lab_jstor]"
+       ],
+       [
+        "1988",
+        "The company Biolandes starts work in the Andévalo area of Andalusia. [lab_uebt]"
+       ],
+       [
+        "2023 to 2025",
+        "A European project in Spain studies harvesting by machine rather than sickle. [lab_esj]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "What is changing today?",
+     [
+      "Published estimates put raw gum output at 200 to 600 tonnes a year, with Andalusia the leading producer. [lab_med] Even so, only 4.3% of the area where the shrub grows is actually worked. [lab_esj]",
+      "Solar farms and orange groves are taking over some of its wild land, and climate change makes flowering and resin harder to predict. [lab_uebt] The old harvest in Crete survives in only one or two villages. [lab_jstor]"
+     ]
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "benzoin": {
+  "srcs": [
+   "ben_fao1",
+   "ben_fao2",
+   "ben_fao4",
+   "ben_fao5",
+   "ben_fao6",
+   "ben_fao7",
+   "ben_kew",
+   "ben_st",
+   "ben_mw",
+   "ben_yule",
+   "ben_ain",
+   "ben_dry",
+   "ben_nafri",
+   "ben_gar",
+   "ben_pul"
+  ],
+  "origin": [
+   "لاوس وسومطرة [ben_fao1]",
+   "Laos and Sumatra [ben_fao1]"
+  ],
+  "ar": {
+   "title": "الجاوي (البنزوين): اللبان اللي جاء من جاوة | معجم نوتات",
+   "desc": "الجاوي راتنج شجر الستايركس، واسمه الإنجليزي benzoin أصله عربي: لبان جاوي. كيف يُجمع في لاوس وسومطرة، وقصته مع ابن بطوطة والسعودية.",
+   "alt": "قطع من راتنج الجاوي",
+   "short": "الجاوي، أو البنزوين، راتنج عطري يطلع من شجر الستايركس لما ينجرح لحاه، وهو نوعان في التجارة. [ben_fao5] نوع سيام من شجرة Styrax tonkinensis، وأغلبه من لاوس. ونوع سومطرة من شجرتين في إندونيسيا، وكميته أكبر بكثير. [ben_fao1] سومطرة يروح أكثره للبخور، وسيام الأغلى يروح غالبًا للعطور الراقية. [ben_fao6]",
+   "scent": "بلسمية فانيلية دافئة (نوع سيام) [ben_st]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "وش الفرق بين الجاوي واللبان؟",
+     "شجرتين مختلفتين. الجاوي من الستايركس في آسيا، واللبان من Boswellia في جزيرة العرب وأفريقيا. والخلط قديم: سجلات التجارة الإندونيسية تسمي الجاوي «frankincense»، يعني لبان. [ben_fao2]"
+    ],
+    [
+     "وش الفرق بين جاوي سيام وجاوي سومطرة؟",
+     "فاو تصف سيام بأنه أنعم وألطف، وسومطرة فيه مرارة وحدّة. ومع هذا سومطرة مو مجرد بديل أرخص، وفيه عطّارون يختارونه لطابعه. [ben_fao6]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ],
+    [
+     "من المعجم",
+     "اللادن",
+     "lexicon/labdanum"
+    ]
+   ],
+   "secs": [
+    [
+     "كيف يُجمع: أرز سنة وجاوي سنين",
+     [
+      "شجرة سيام موطنها من جنوب الصين إلى الهند الصينية. [ben_kew] وفي لاوس يجرحون لحاها أول مرة وعمرها 6 أو 7 سنوات، بين سبتمبر ونوفمبر. ينزل الراتنج، ويجف ويقسى في برد الشتاء، وبعدها يجمعونه. [ben_fao5]",
+      "وفي شمال سومطرة تنبت الأشجار في غابات ارتفاعها بين 1,000 و1,400 متر، والمزارع الواحد يخدم من 5 إلى 7 شجرات في اليوم. [ben_pul]",
+      "وفي لاوس الجاوي جزء من دورة زراعة. يحرقون الغابة ويزرعون الأرز موسمًا واحدًا، وبذور الستايركس اللي نزلت وقت القطع تنبت معه. ثم يتركون الأرض، ويبدأ جمع الراتنج في السنة السادسة أو السابعة ويستمر 3 إلى 4 سنوات. [ben_fao4]"
+     ]
+    ],
+    [
+     "اسم عربي في قاموس إنجليزي",
+     [
+      "كلمة benzoin أصلها «لبان جاوي»، انتقلت من العربية إلى الكتالونية ثم الفرنسية ثم الإنجليزية. [ben_mw]",
+      "وابن بطوطة وصف شجرة اللبان وهو يتكلم عن بضايع بلاد جاوة، وقال إنها صغيرة ما تتعدى طول الرجال. ومحقق رحلته هنري يول يرى أن المقصود هنا الجاوي، مو لبان العرب. [ben_yule]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1558",
+        "أول استخدام معروف لكلمة benzoin في الإنجليزية، حسب قاموس ميريام وبستر. [ben_mw]"
+       ],
+       [
+        "قرابة 1590",
+        "«آيين أكبري» في الهند يعرّف اللبان بأنه صمغ عطري من شجرة في جاوة. [ben_ain]"
+       ],
+       [
+        "1787",
+        "عالم النبات يوناس درياندر ينشر وصفه لشجرة الجاوي في سومطرة في مجلة الجمعية الملكية بلندن. [ben_dry]"
+       ],
+       [
+        "1996",
+        "سنغافورة وحدها تسجّل تصدير 869 طنًا إلى السعودية. [ben_fao7]"
+       ],
+       [
+        "2021",
+        "بيانات شمال سومطرة تسجل 8,845 طنًا من 23,172 هكتارًا. [ben_pul]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "لما كانت السعودية سوق كبير للجاوي",
+     [
+      "لما درست فاو السوق في التسعينات كانت السعودية أكبر سوق للجاوي اللي تعيد سنغافورة تصديره، وأغلب استخدامه في الشرق الأوسط والهند وشمال أفريقيا بخور. [ben_fao7] وكثير من المتداول «جاوي بلوك»، يعني قطع من راتنج ثاني اسمه دامار ممسوكة بجاوي رخيص. [ben_fao2]"
+     ]
+    ],
+    [
+     "وش يتغيّر اليوم؟",
+     [
+      "في لاوس قصرت فترة راحة الأرض، ودخلت محاصيل مثل الذرة والكسافا والمطاط. كانوا ينتظرون الشجرة لين عمر 8 سنوات، واليوم كثير منها يُجرح في سنته الخامسة. [ben_nafri]",
+      "وفي سومطرة درس باحثون 45 بستان جاوي، ولقوا أن هالطريقة التقليدية خفيفة على الغابة، وتخلي أشجارها تبقى متنوعة، مع أن الأنواع المستوطنة أقل من الغابة الأصلية. [ben_gar]"
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "title": "Benzoin: The Frankincense That Came from Java | Notat",
+   "desc": "Benzoin is the resin of styrax trees, and its name comes from the Arabic luban jawi. How it is gathered in Laos and Sumatra, and its Saudi story.",
+   "alt": "Pieces of benzoin resin",
+   "short": "Benzoin is a scented resin from the cut bark of styrax trees, sold as two types. [ben_fao5] Siam benzoin comes from Styrax tonkinensis, mostly in Laos. Sumatra benzoin comes from two species in Indonesia, in much larger amounts. [ben_fao1] Most of the Sumatra type goes into incense, while the dearer Siam type mainly goes into fine perfume. [ben_fao6]",
+   "scent": "Balsamic, vanillic and warm (Siam type) [ben_st]",
+   "more": [],
+   "story": [],
+   "faq": [
+    [
+     "What is the difference between benzoin and frankincense?",
+     "They come from different trees. Benzoin is from Asian styrax, frankincense from Boswellia in Arabia and Africa. The confusion is old: Indonesian trade records list benzoin as “frankincense”. [ben_fao2]"
+    ],
+    [
+     "How do Siam and Sumatra benzoin differ?",
+     "The FAO describes Siam as rounder and softer, and Sumatra as somewhat bitter and harsh. Even so, Sumatra is not just a cheaper stand-in, and some perfumers choose it for its own character. [ben_fao6]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
+    ],
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
+    ]
+   ],
+   "secs": [
+    [
+     "How it is gathered: a year of rice, years of benzoin",
+     [
+      "The Siam tree is native from southern China to Indochina. [ben_kew] In Laos its bark is first cut at 6 or 7 years of age, between September and November. Resin runs out, dries and hardens in the cool of winter, and is then collected. [ben_fao5]",
+      "In North Sumatra the trees grow in forest at 1,000 to 1,400 metres, and one farmer can tend 5 to 7 trees a day. [ben_pul]",
+      "In Laos benzoin is part of a farming cycle. Forest is burned and rice is grown for one season, while styrax seed shed during the felling sprouts alongside it. The land is then left, and tapping starts in the sixth or seventh year and goes on for 3 to 4 years. [ben_fao4]"
+     ]
+    ],
+    [
+     "An Arabic name in an English dictionary",
+     [
+      "The word benzoin goes back to the Arabic luban jawi, “frankincense of Java”, which passed through Catalan and French into English. [ben_mw]",
+      "Ibn Battuta described the incense tree while writing about the goods of the Java lands, and said it was small, no taller than a man. Henry Yule, who edited his travels, held that he meant benzoin here, not Arabian frankincense. [ben_yule]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1558",
+        "First known use of the word benzoin in English, according to Merriam-Webster. [ben_mw]"
+       ],
+       [
+        "About 1590",
+        "In India, the Ain-i Akbari defines luban as the scented gum of a tree found in Java. [ben_ain]"
+       ],
+       [
+        "1787",
+        "The botanist Jonas Dryander describes the benzoin tree of Sumatra in the Royal Society's Philosophical Transactions. [ben_dry]"
+       ],
+       [
+        "1996",
+        "Singapore alone records 869 tonnes of exports to Saudi Arabia. [ben_fao7]"
+       ],
+       [
+        "2021",
+        "North Sumatra records 8,845 tonnes from 23,172 hectares. [ben_pul]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "When Saudi Arabia was a leading market",
+     [
+      "When the FAO studied the trade in the nineties, Saudi Arabia was the largest market for benzoin re-exported from Singapore, and in the Middle East, India and North Africa benzoin was mostly burned as incense. [ben_fao7] Much of what is traded is block benzoin: pieces of another resin, damar, held together with low-grade benzoin. [ben_fao2]"
+     ]
+    ],
+    [
+     "What is changing today?",
+     [
+      "In Laos the land now rests for shorter periods, and crops such as maize, cassava and rubber have moved in. Trees were once left until the age of 8; many are now cut in their fifth year. [ben_nafri]",
+      "In Sumatra, researchers who surveyed 45 benzoin gardens found that this traditional way of working is light on the forest and lets a variety of trees remain, though with fewer endemic species than untouched forest. [ben_gar]"
+     ]
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "neroli": {
+  "srcs": [
+   "ner_powo",
+   "ner_wu",
+   "ner_pf",
+   "ner_shun",
+   "ner_umari",
+   "ner_newman",
+   "ner_ain",
+   "ner_iran",
+   "ner_jaz",
+   "ner_lp1",
+   "ner_lp2",
+   "ner_ency"
+  ],
+  "origin": [
+   "هجين من جنوب الصين، ويُزرع في المتوسط [ner_powo] [ner_pf]",
+   "A hybrid from southern China, grown around the Mediterranean [ner_powo] [ner_pf]"
+  ],
+  "ar": {
+   "title": "النيرولي: زهر النارنج في قطرة | معجم نوتات",
+   "desc": "النيرولي زيت يُقطّر من زهر النارنج. قصته من كتب العرب وبلاط الهند المغولي إلى بيوت نابل في تونس، وليش اسمه على أميرة نيرولا.",
+   "alt": "زهر النارنج الأبيض",
+   "short": "النيرولي زيت عطري يُقطّر من زهر النارنج، يعني شجرة البرتقال المرّ. [ner_pf] والنارنج نفسه هجين بين البوملي واليوسفي، اسمه العلمي Citrus × aurantium. [ner_powo] ومن نفس التقطير يطلع ماء الزهر اللي نعرفه في المطبخ. [ner_jaz] أما مطلق زهر البرتقال فيُستخرج بالمذيبات، وريحته تختلف عن النيرولي. [ner_pf] [ner_shun]",
+   "scent": "زهرية خضراء منعشة، فيها حلاوة عسل ومرارة خفيفة [ner_shun]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "شجرة من أبوين",
+     [
+      "النارنج ما بدأ نوعًا بريًا مستقلًا. تصنفه حدائق كيو نباتًا نشأ مع الزراعة، من جنوب الصين. [ner_powo] ودراسة الجينات المنشورة في «نيتشر» عام 2018 تذكر أنه هجين بين البوملي واليوسفي. [ner_wu]",
+      "ويطلع من الشجرة أكثر من مادة للعطور: الزهر يعطي النيرولي، والورق وأعناقه تعطي زيتًا ثانيًا اسمه البيتي غران. [ner_pf]"
+     ]
+    ],
+    [
+     "من الشجرة إلى القطّار",
+     [
+      "في نابل بتونس يبدأ الزهر من شهر مارس، ويقطفونه من فوق السلالم، وتحت الشجر حصر من السمار. [ner_lp1] والبيوت تقطّره في قطّار، ويمر البخار في أنبوب وسط ماء بارد لين يصير قطرات. [ner_jaz]",
+      "وفي التقطير بالبخار، كيلو الزهر يعطي قرابة لتر من ماء الزهر، وما يطلع معه من الزيت إلا قرابة غرام واحد. [ner_pf]",
+      "والصنعة تنتقل من الأم لبنتها. لكن جريدة لابراس تقول إنها تخف مع الوقت، لأن بيوتًا أكثر صارت تعطي زهرها لحرفيات يقطّرنه بأجر. [ner_lp1]"
+     ]
+    ],
+    [
+     "«ورد أبيض طيب الرائحة»",
+     [
+      "كلمة نارنج دخلت العربية من الفارسية، وأصلها من السنسكريتية. [ner_newman] وفي القرن الرابع عشر جمع العمري في «مسالك الأبصار» كلام اللي قبله عن الشجرة، ونقل عن ابن البيطار أن لها وردًا أبيض طيب الرائحة يُتخذ منه دهن. [ner_umari] [ner_newman]",
+      "وفي الهند، يسجل كتاب «آيين أكبري» خلطات العطور في بلاط السلطان المغولي أكبر. «بهار نارنج» داخل في اثنتين منها، مع العود والصندل واللادن والمسك وماء الورد. [ner_ain] و«بهار نارنج» هو الاسم الفارسي لزهر النارنج، وفي إيران يُقطّر إلى اليوم ويُشرب شرابًا باردًا. [ner_iran]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "القرنان 10 و11",
+        "العرب ينقلون النارنج إلى بلدان المتوسط، ومنها الشام ومصر وشمال أفريقيا، حسب مجلة Perfumer & Flavorist. [ner_pf] وجريدة لابراس التونسية ترجعه إلى القرن التاسع. [ner_lp1]"
+       ],
+       [
+        "القرن 17",
+        "يُقال إن آن ماري دو لا تريموي، زوجة الدوق فلافيو أورسيني وأميرة نيرولا، هي اللي شهرت الزيت فأخذ اسم لقبها. [ner_pf] [ner_lp1] [ner_ency]"
+       ],
+       [
+        "بداية القرن 20",
+        "المذيبات تدخل على الخط، ويطلع منها مطلق زهر البرتقال. [ner_pf]"
+       ],
+       [
+        "1930",
+        "نابل تقيم أول معرض لماء الزهر. [ner_jaz]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وش يتغير اليوم",
+     [
+      "محافظة نابل فيها 83٪ من مساحة هالزراعة في تونس. وتكتب لابراس في 2026 عن قلة العمال، وتنقل عن مزارع أن الحر في السنين الأخيرة قدّم الزهر إلى النصف الثاني من مارس. [ner_lp1]",
+      "أما الكمية فأرقامها ما تتفق. في 25 مارس 2026 نقلت لابراس عن رئيس اتحاد الفلاحين توقعًا بين 11,000 و14,000 طن من الزهر. [ner_lp1] وبعدها بأسبوع نقلت عنه أن المحصول قرابة 2,500 طن، وأن زيت النيرولي المخصص للتصدير قرابة 1.4 طن. [ner_lp2] والجزيرة نت كتبت عام 2019 أن إنتاج السنة بين 1,000 و1,200 طن. [ner_jaz]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين النيرولي ومطلق زهر البرتقال؟",
+     "الفرق في الطريقة. النيرولي يطلع بالتقطير، والمطلق بالمذيبات. [ner_pf] ويصف موقع ShunScent النيرولي بأنه أخف وأنظف، والمطلق بأنه أغنى وأثقل. [ner_shun]"
+    ],
+    [
+     "هل ماء الزهر هو نفسه النيرولي؟",
+     "لا، لكنهم من نفس القِدر. الزيت هو النيرولي، والماء اللي يطلع معه هو ماء الزهر. ومكوناتهم متقاربة بس النسب تختلف. [ner_pf]"
+    ],
+    [
+     "هل فيه نيرولي من البرتقال الحلو؟",
+     "إيه، واسمه في التجارة نيرولي البرتغال، وفيه واحد من زهر الليمون بعد. لكن الأهم هو نيرولي النارنج، ويسمونه بيغاراد. [ner_pf]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الورد الطائفي",
+     "lexicon/rose"
+    ],
+    [
+     "من المعجم",
+     "تركيز العطر",
+     "lexicon/concentration"
+    ],
+    [
+     "من المعجم",
+     "الأكورد",
+     "lexicon/accord"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Neroli: Bitter Orange Blossom in a Drop | Notat",
+   "desc": "Neroli is the oil distilled from bitter orange blossom. Its story, from Arabic books and Mughal perfumes to the homes of Nabeul, and the princess in its name.",
+   "alt": "White bitter orange blossom",
+   "short": "Neroli is a fragrant oil distilled from the blossom of the bitter orange tree. [ner_pf] The tree is itself a hybrid of pummelo and mandarin, named Citrus × aurantium. [ner_powo] The same distillation gives the orange flower water used in kitchens. [ner_jaz] Orange blossom absolute is made with solvents instead, and smells different. [ner_pf] [ner_shun]",
+   "scent": "Floral, green and fresh, with honey and a slight bitterness [ner_shun]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A tree with two parents",
+     [
+      "Bitter orange did not begin as a separate wild species. Kew lists it as a plant that arose in cultivation, from southern China. [ner_powo] A genome study published in Nature in 2018 describes it as a hybrid of pummelo and mandarin. [ner_wu]",
+      "The tree gives perfumers more than one material: the blossom yields neroli, while the leaves and their stalks yield another oil, petitgrain. [ner_pf]"
+     ]
+    ],
+    [
+     "From the tree to the still",
+     [
+      "In Nabeul, Tunisia, the trees start to flower in March. Pickers work from ladders, with rush mats spread below. [ner_lp1] Families distil the blossom in a still called a qattar, where the steam runs through a pipe set in cold water until it turns to drops. [ner_jaz]",
+      "With steam distillation, a kilo of blossom gives about a litre of orange flower water, and only about one gram of oil comes with it. [ner_pf]",
+      "The craft passes from mother to daughter. La Presse reports that it is fading, as more households pay craftswomen to distil their blossom for them. [ner_lp1]"
+     ]
+    ],
+    [
+     "A white, sweet-smelling flower",
+     [
+      "The word naranj came into Arabic from Persian, and goes back to Sanskrit. [ner_newman] In the fourteenth century al-Umari gathered earlier writing on the tree in his Masalik al-Absar. He cites Ibn al-Baytar, who says it has a white, pleasant-smelling flower from which an oil is made. [ner_umari] [ner_newman]",
+      "In India, the Ain-i Akbari records perfume recipes from the court of the Mughal emperor Akbar. Two of them call for bahar-i naranj, along with oud, sandalwood, labdanum, musk and rose water. [ner_ain] That is the Persian name for bitter orange blossom, which is still distilled in Iran and made into a cool drink. [ner_iran]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "10th and 11th centuries",
+        "Arabs bring the bitter orange to Mediterranean lands, including Syria, Egypt and North Africa, according to Perfumer & Flavorist. [ner_pf] The Tunisian daily La Presse puts it in the ninth century. [ner_lp1]"
+       ],
+       [
+        "17th century",
+        "Anne-Marie de La Trémoille, wife of Duke Flavio Orsini and Princess of Nerola, is said to have made the oil fashionable, and it took her title. [ner_pf] [ner_lp1] [ner_ency]"
+       ],
+       [
+        "Early 20th century",
+        "Solvents come into use, and orange blossom absolute is made with them. [ner_pf]"
+       ],
+       [
+        "1930",
+        "Nabeul holds its first orange flower water fair. [ner_jaz]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "What is changing today",
+     [
+      "Nabeul governorate holds 83% of the land under this crop in Tunisia. Writing in 2026, La Presse reports a shortage of workers, and quotes a farmer who says warming in recent years has moved flowering to the second half of March. [ner_lp1]",
+      "Figures for the harvest do not agree. On 25 March 2026 La Presse quoted the head of the farmers' union as expecting 11,000 to 14,000 tonnes of blossom. [ner_lp1] A week later it quoted him as saying the crop was about 2,500 tonnes, with about 1.4 tonnes of neroli oil for export. [ner_lp2] Al Jazeera wrote in 2019 that a year's output was 1,000 to 1,200 tonnes. [ner_jaz]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is the difference between neroli and orange blossom absolute?",
+     "The method. Neroli is distilled, while the absolute is taken out with solvents. [ner_pf] ShunScent describes neroli as lighter and cleaner, and the absolute as richer and heavier. [ner_shun]"
+    ],
+    [
+     "Is orange flower water the same as neroli?",
+     "No, but they come from the same pot. The oil is neroli, and the water that comes over with it is orange flower water. They share similar components in different proportions. [ner_pf]"
+    ],
+    [
+     "Is there neroli from sweet oranges?",
+     "Yes, the trade calls it neroli Portugal, and there is one from lemon blossom too. The most important is the bitter orange kind, known as bigarade. [ner_pf]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Taif rose",
+     "lexicon/rose"
+    ],
+    [
+     "From the lexicon",
+     "Concentration",
+     "lexicon/concentration"
+    ],
+    [
+     "From the lexicon",
+     "Accord",
+     "lexicon/accord"
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "vetiver": {
+  "srcs": [
+   "vet_kew",
+   "vet_dna",
+   "vet_nrc",
+   "vet_unep",
+   "vet_avsf",
+   "vet_dhin",
+   "vet_per",
+   "vet_ap"
+  ],
+  "origin": [
+   "من شمال شرق الهند إلى الهند الصينية [vet_kew]",
+   "From north-east India to Indochina [vet_kew]"
+  ],
+  "ar": {
+   "title": "الفيتيفر: عشبة ريحتها تحت الأرض | معجم نوتات",
+   "desc": "الفيتيفر عشبة عطرها في جذورها. قصتها من ستائر الهند المبلولة في الصيف إلى جبال هايتي، وليش نفس النبتة تمسك التربة وتتعبها.",
+   "alt": "جذور الفيتيفر",
+   "short": "الفيتيفر عشبة معمّرة اسمها العلمي Chrysopogon zizanioides، موطنها من شمال شرق الهند إلى الهند الصينية. [vet_kew] تُزرع من زمان عشان جذورها العطرية اللي يطلع منها الزيت. [vet_dna] وفي الهند اسمها «خُس»، [vet_nrc] وهناك تُنسج جذورها ستائر، وإذا انبلّت بالماء بردت الهواء وعطّرته في الصيف. [vet_dhin]",
+   "scent": "ترابية، فيها دفا وحلاوة تشبه التبن [vet_dhin]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "عشبة تكبر لتحت",
+     [
+      "الفيتيفر من فصيلة الذرة وقصب السكر. [vet_ap] وجذوره تنزل في الأرض شبه مستقيمة. في نيودلهي زرعه باحث في صندوق واجهته زجاج، فوصلت الجذور إلى متر بعد شهرين، وتعدّت مترين بعد ثلاثة شهور. [vet_nrc]",
+      "والنوع اللي يُزرع للزيت ما يعطي بذرًا ينبت، فيكثّرونه بتقسيم النبتة وغرس القطع. [vet_dna]"
+     ]
+    ],
+    [
+     "من الحفر إلى القِدر",
+     [
+      "في هايتي تبقى النبتة في الأرض سنة تقريبًا. يقصون العشب، ويحفرون بالمعول عن الجذور، ويضربونها لين ينزل عنها التراب والحصى، ثم ينشفونها في الشمس ويربطونها. [vet_avsf]",
+      "وفي المعمل تنرصّ الجذور في قدور طولها قرابة 6 أمتار، ويمر فيها البخار فيشيل الزيت، ثم يبرد وينفصل الزيت عن الماء. المدة تختلف من 8 ساعات إلى 30 ساعة، وكل معمل يخبي طريقته. [vet_unep]"
+     ]
+    ],
+    [
+     "هواء الصيف في الهند",
+     [
+      "كتب السنسكريت تسميه «أُشيرا». وفي مسرحية «شاكونتالا» لكاليداسا، من القرن الرابع تقريبًا، يجي ذكر دهان منه. ومعجم «أماراكوشا»، من القرن السادس تقريبًا، يذكر العطريات. وما كان الفيتيفر محسوبًا من موادها الغالية، لأنه محلي ورخيص. [vet_dhin]",
+      "وفي زمن المغول صارت حصائر الجذور تتعلق على الفتحات وتنرش بالماء، فيدخل الهواء باردًا ومعطرًا. [vet_dhin] ووصفها جوناثان بيريرا في كتابه عن مواد الأدوية عام 1854، وذكر أن الجذور تُشحن من بومباي، وأن الإنجليز يستوردونها للعطور ويحطونها بين الملابس. [vet_per]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1809",
+        "الكيميائي فوكلان يحلل الجذر. [vet_per]"
+       ],
+       [
+        "بين 1930 والأربعينات",
+        "زراعته للزيت تبدأ في هايتي. المنتجون هناك يقولون قرابة 1930، [vet_unep] ودراسة منظمة AVSF تقول أربعينات القرن 20. [vet_avsf]"
+       ],
+       [
+        "1956",
+        "جون غرينفيلد يجرب صفوف الفيتيفر في فيجي عشان يزرع قصب السكر على المنحدرات بدون ما تنجرف التربة. [vet_nrc]"
+       ],
+       [
+        "1986",
+        "يسقط حكم دوفالييه في هايتي، وينتهي معه احتكار الدولة لبيع الزيت. [vet_unep]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "نبتة وحدة حول العالم",
+     [
+      "فحص باحثان الحمض النووي لعينات من 29 بلدًا برّا جنوب آسيا. من 60 عينة طلعت 53 نسخة من نبتة وحدة، سموها «سنشاين». ونبّهوا إن هالتشابه خطر، لأن حشرة أو مرض واحد يقدر يضربها كلها. [vet_dna]"
+     ]
+    ],
+    [
+     "هايتي: تمسك التربة وتتعبها",
+     [
+      "تقول وكالة أسوشيتد برس عام 2019 إن هايتي تنتج أكثر من نصف زيت الفيتيفر في العالم، فوق 70 طنًا في السنة. [vet_ap] وتقرير أقدم لبرنامج الأمم المتحدة للبيئة ينقل رقمًا ثانيًا: 100 طن من أصل 250. [vet_unep]",
+      "إذا بقيت الجذور في الأرض ثبّتت التربة. لكن الزيت يحتاج قلعها كل سنة، وكثير من الحقول على منحدرات، وهذا يسرّع الانجراف. في مسح شمل 196 مزارعًا، قرابة 80٪ يشوفون الانجراف حولهم، و63٪ ياخذون خطوات ضده. [vet_avsf]",
+      "وفيه مزارعون يقلعون الجذور قبل ما تكمل سنتها لأنهم محتاجين الفلوس، وهذا ممكن يأثر على جودة الزيت. [vet_ap]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الفيتيفر خشب؟",
+     "لا، هو عشبة، والزيت من جذورها. [vet_dna] وهي قريبة الذرة وقصب السكر. [vet_ap]"
+    ],
+    [
+     "وش الفرق بين الخُس والفيتيفر؟",
+     "النبتة نفسها، بس التجارة تفرّق بين زيتين. زيت الخُس من نباتات برية تتكاثر بالبذور في سهل الغانج شمال الهند، وزيت الفيتيفر من النوع المزروع بالتقسيم. وتركيبهم الكيميائي مختلف. [vet_dna]"
+    ],
+    [
+     "كم ياخذ لين ينقطف؟",
+     "سنة على الأقل عشان توصل الجذور للطول المناسب. [vet_ap]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ],
+    [
+     "من المعجم",
+     "الصندل",
+     "lexicon/sandal"
+    ],
+    [
+     "من المعجم",
+     "الشيبر",
+     "lexicon/chypre"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Vetiver: A Grass With Its Scent Underground | Notat",
+   "desc": "Vetiver is a grass whose scent is in its roots. Its story, from India's wet summer screens to the hills of Haiti, and how one plant both holds and wears soil.",
+   "alt": "Vetiver roots",
+   "short": "Vetiver is a perennial grass, Chrysopogon zizanioides, native from north-east India to Indochina. [vet_kew] It has long been grown for its fragrant roots, which hold the oil. [vet_dna] In India it is called khus. [vet_nrc] The roots are woven there into screens which, when wetted, cool and scent the summer air. [vet_dhin]",
+   "scent": "Earthy, with a warm sweetness like hay [vet_dhin]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A grass that grows downwards",
+     [
+      "Vetiver belongs to the same family as maize and sugar cane. [vet_ap] Its roots go down almost vertically. In New Delhi a researcher planted it in a box with a glass front: the roots reached one metre after two months and passed two metres after three. [vet_nrc]",
+      "The kind grown for oil sets no seed that will sprout, so growers multiply it by dividing the plant and setting the pieces. [vet_dna]"
+     ]
+    ],
+    [
+     "From digging to the still",
+     [
+      "In Haiti the plant stays in the ground for about a year. Workers cut the grass, dig out the roots with a pick, beat off the soil and stones, then dry them in the sun and bale them. [vet_avsf]",
+      "At the factory the roots are packed into stills about 6 metres tall. Steam passes through and carries off the oil, then cools, and the oil separates from the water. Times range from 8 hours to 30, and each factory keeps its method secret. [vet_unep]"
+     ]
+    ],
+    [
+     "Summer air in India",
+     [
+      "Sanskrit texts call it usira. Kalidasa's play Shakuntala, from about the fourth century, mentions an ointment made with it. The Amarakosha, a lexicon from about the sixth century, lists aromatics. Vetiver was not counted among the costly ones, being local and cheap. [vet_dhin]",
+      "Under the Mughals, mats of the roots were hung over openings and sprinkled with water, so the breeze came in cool and scented. [vet_dhin] Jonathan Pereira described them in his book on drug materials in 1854. He noted that the roots were shipped from Bombay, and that the English imported them for perfumery and laid them among clothes. [vet_per]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1809",
+        "The chemist Vauquelin analyses the root. [vet_per]"
+       ],
+       [
+        "Between 1930 and the 1940s",
+        "Growing for oil begins in Haiti. Producers there say about 1930; [vet_unep] a study by the organisation AVSF says the forties of the 20th century. [vet_avsf]"
+       ],
+       [
+        "1956",
+        "John Greenfield tries rows of vetiver in Fiji, so that sugar cane can be grown on slopes without losing the soil. [vet_nrc]"
+       ],
+       [
+        "1986",
+        "Duvalier rule falls in Haiti, and the state monopoly on selling the oil ends with it. [vet_unep]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "One plant around the world",
+     [
+      "Two researchers tested the DNA of samples from 29 countries outside South Asia. Of 60 samples, 53 were copies of a single plant, which they named Sunshine. They warned that such sameness is a danger, since one insect or disease could strike them all. [vet_dna]"
+     ]
+    ],
+    [
+     "Haiti: holding the soil and wearing it out",
+     [
+      "The Associated Press said in 2019 that Haiti makes more than half of the world's vetiver oil, over 70 tons a year. [vet_ap] An older report for the UN Environment Programme cites another figure: 100 tonnes out of 250. [vet_unep]",
+      "Left in the ground, the roots hold soil in place. Oil, though, means pulling them up every year, often on slopes, and that speeds erosion. In a survey of 196 growers, almost 80% saw erosion around them, and 63% were taking steps against it. [vet_avsf]",
+      "Some farmers pull the roots before the year is up because they need the money, which may affect the quality of the oil. [vet_ap]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is vetiver a wood?",
+     "No, it is a grass, and the oil comes from its roots. [vet_dna] Maize and sugar cane are its relatives. [vet_ap]"
+    ],
+    [
+     "What is the difference between khus and vetiver?",
+     "The plant is the same, but the trade separates two oils. Khus oil comes from wild plants that spread by seed in the Ganges plain of north India; vetiver oil comes from the cultivated kind grown by division. Their chemistry differs. [vet_dna]"
+    ],
+    [
+     "How long before it can be harvested?",
+     "At least a year, for the roots to reach the right length. [vet_ap]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ],
+    [
+     "From the lexicon",
+     "Sandalwood",
+     "lexicon/sandal"
+    ],
+    [
+     "From the lexicon",
+     "Chypre",
+     "lexicon/chypre"
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "musk": {
+  "srcs": [
+   "mus_wwf",
+   "mus_br",
+   "mus_arc",
+   "mus_sato",
+   "mus_cites",
+   "mus_ntk",
+   "mus_suy",
+   "mus_sari",
+   "mus_wat",
+   "mus_shz",
+   "mus_shz2",
+   "mus_nob",
+   "mus_ifra"
+  ],
+  "origin": [
+   "جبال آسيا، من سيبيريا إلى الهيمالايا [mus_wwf]",
+   "The mountains of Asia, from Siberia to the Himalaya [mus_wwf]"
+  ],
+  "ar": {
+   "title": "المسك: من أيل الجبال إلى المختبر | معجم نوتات",
+   "desc": "المسك الطبيعي من غدة أيل جبلي محمي، ومسك عطور اليوم من المختبر. قصته في كتب العرب، وكيف بدأ المصنّع بالصدفة عام 1888، ووش تقول اتفاقية CITES.",
+   "alt": "المسك",
+   "short": "المسك في الأصل إفراز من غدة عند ذكر أيل المسك، حيوان صغير يعيش في جبال آسيا. [mus_wwf] ومن أواخر القرن 19 بدأ الكيميائيون يصنعون روائح تشبهه، [mus_br] واليوم المسك في كل العطور تقريبًا مصنّع. [mus_wwf] وتجارة الطبيعي بين الدول مقيّدة باتفاقية CITES، وممنوعة لأيائل ست دول. [mus_cites]",
+   "scent": "حيوانية حلوة وثابتة جدًا في الطبيعي [mus_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "أيل بأنياب وبدون قرون",
+     [
+      "أيل المسك مو غزال، وله فصيلة خاصة فيه. ما له قرون، لكن الذكر له نابان يطلعان تحت الشفة، طولهما من 7 إلى 10 سم. ويعيش لحاله، ويعلّم منطقته بريحته. [mus_wwf]",
+      "الكيس يُجفف كامل، والحبيبات اللي داخله هي المادة الثمينة. يصنعون منها صبغة كحولية لونها من البني الفاتح إلى العنبري الغامق، وما يبان فيها طابع المسك إلا بعد التعتيق. [mus_arc]"
+     ]
+    ],
+    [
+     "المسك في كتب العرب",
+     [
+      "للمسك أسماء كثيرة عند العرب جمعها السري الرفاء، منها الأناب والصوار واللطيمة، والنافجة هي وعاؤه. ونقل أبياتًا تنسبه إلى دارين. [mus_sari] والوطواط وصف غزال المسك في التبت والهند بنابين يشبهان ناب الفيل، وقال إن المسك دم يتجمع في سرّته كل سنة. [mus_wat]",
+      "والسيوطي كتب مقامة عن المسك والعنبر والزعفران والزباد، وقدّم المسك لأن القرآن ذكره: «خِتَامُهُ مِسْكٌ» [المطففين: 26]، ونقل الحديث اللي يصفه بأطيب الطيب (صحيح مسلم 2252). [mus_suy]",
+      "وكان الغش معروفًا. الشيزري، المتوفى قرابة 590هـ، كتب للمحتسب كيف تُحشى النوافج بخلطات خُمسها مسك بس، [mus_shz] وكيف يختبره على قميص أبيض: إذا انتفض وما صبغ فهو سليم. [mus_shz2]"
+     ]
+    ],
+    [
+     "المختبر: مسك ثاني بالكامل",
+     [
+      "الكيميائي ألبرت باور كان يدوّر متفجرات أقوى، فطلعت له مادة ضعيفة الانفجار وريحتها مسك قوي. من هنا بدأت أنواع المسك المصنّع. [mus_br] وهي مو مادة وحدة، بل عائلات أشكالها الكيميائية مختلفة، وكلها نشمها مسك. [mus_sato]",
+      "مسكّات النيترو استُخدمت كثيرًا لين قرابة 1980، ثم خرجت بسبب مخاوف على البيئة والسلامة. بعدها جت العديدة الحلقات مثل الجالاكسولايد، ثم انتشرت الكبيرة الحلقة لأنها تتحلل في الطبيعة أسهل. [mus_br]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1888",
+        "باور يصنع أول مسك من عائلة النيترو. [mus_br]"
+       ],
+       [
+        "1906",
+        "الموسكون يُنشر كأهم رائحة في إفراز أيل المسك. [mus_sato]"
+       ],
+       [
+        "العشرينات",
+        "روزيتشكا يكشف تركيب الموسكون، حلقة كبيرة كان الكيميائيون يظنونها مستحيلة. [mus_nob] [mus_br]"
+       ],
+       [
+        "1965",
+        "ظهور الجالاكسولايد. [mus_br]"
+       ],
+       [
+        "2009",
+        "IFRA تمنع مسك الزايلين في العطور. [mus_ifra]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "الصيد والحماية",
+     [
+      "ممكن ينشال المسك والأيل حي، لكن الصيادين عادة يقتلونه. [mus_br] والفخاخ ما تفرّق، فممكن يموت من ثلاثة إلى خمسة أيائل عشان ذكر واحد غدته كبيرة. [mus_ntk]",
+      "دخلت كل أنواع أيل المسك اتفاقية CITES عام 1979، وانتقلت ست دول إلى الملحق الأول عام 1983: أفغانستان وبوتان والهند وميانمار ونيبال وباكستان. [mus_ntk] وهذا الترتيب باقٍ في ملاحق مارس 2026. [mus_cites]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل المسك في عطري من حيوان؟",
+     "الغالب لا. WWF تقول إن كل العطور تقريبًا فيها مسك مصنّع، وغلاء الطبيعي وحده يكفي دليل. [mus_wwf]"
+    ],
+    [
+     "وش هو المسك الأبيض؟",
+     "اسم لريحة مسك نظيفة، مو لنوع من مسك الأيل. ارتبط الاسم بالجالاكسولايد المصنّع اللي انتشر في المنظفات ومنعمات الملابس. [mus_br]"
+    ],
+    [
+     "هل تجارة المسك الطبيعي ممنوعة؟",
+     "التجارة الدولية ممنوعة لأيائل الدول الست في الملحق الأول، وغيرها يحتاج تصريحًا رسميًا. وبعض الدول عندها قوانين أشد داخلها. [mus_wwf]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "العنبر",
+     "lexicon/ambergris"
+    ],
+    [
+     "من المعجم",
+     "الزعفران",
+     "lexicon/saffron"
+    ],
+    [
+     "من المعجم",
+     "العود",
+     "lexicon/oud"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Musk: From Mountain Deer to the Laboratory | Notat",
+   "desc": "Natural musk comes from the gland of a protected mountain deer; today's perfume musk comes from the laboratory. Its Arabic story, and what CITES says.",
+   "alt": "Musk",
+   "short": "The word musk first meant a secretion from a gland of the male musk deer, a small animal of Asia's mountains. [mus_wwf] From the late 19th century chemists began to make smells resembling it, [mus_br] and today nearly every perfume uses synthetic musk. [mus_wwf] CITES restricts international trade in natural musk, and bars it for deer of six countries. [mus_cites]",
+   "scent": "Animal, sweet and very persistent in the natural kind [mus_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A deer with tusks and no antlers",
+     [
+      "The musk deer is not a gazelle; it has a family of its own. It carries no antlers, but the male has two tusks showing below the lip, 7 to 10 cm long. It lives alone and marks its ground with scent. [mus_wwf]",
+      "The pouch is dried whole, and the grains inside are the valuable part. They are made into an alcohol tincture, pale brown to dark amber, which shows its musk character only after ageing. [mus_arc]"
+     ]
+    ],
+    [
+     "Musk in Arabic books",
+     [
+      "Arabic has many names for musk. Al-Sari al-Raffa' gathered them, among them anab, siwar and latima, with nafija for its pod, and he quotes verses that link it to Darin. [mus_sari] Al-Watwat described the musk gazelle of Tibet and India, with two tusks like an elephant's, and said that musk was blood gathering in its navel each year. [mus_wat]",
+      "Al-Suyuti wrote a maqama on musk, ambergris, saffron and civet. He put musk first because the Quran names it, “its seal is musk” (83:26), and he quotes the hadith that calls it the best of perfumes (Sahih Muslim 2252). [mus_suy]",
+      "Fraud was well known. Al-Shayzari, who died about 590 AH, told the market inspector how pods were stuffed with mixtures only one fifth musk, [mus_shz] and how to test it on a white shirt: if it shakes off and leaves no stain, it is sound. [mus_shz2]"
+     ]
+    ],
+    [
+     "The laboratory: another musk entirely",
+     [
+      "The chemist Albert Baur was looking for stronger explosives. What he got exploded weakly and smelled strongly of musk, and synthetic musks began there. [mus_br] They are not one substance but families of different chemical shapes, all of which smell musky to us. [mus_sato]",
+      "Nitro musks were widely used until about 1980, then dropped over environmental and safety concerns. Polycyclic musks such as Galaxolide followed, and then macrocyclic ones spread because they break down more easily in nature. [mus_br]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1888",
+        "Baur makes the first nitro musk. [mus_br]"
+       ],
+       [
+        "1906",
+        "Muscone is reported as the main odorant of musk deer secretion. [mus_sato]"
+       ],
+       [
+        "1920s",
+        "Ruzicka works out the structure of muscone, a large ring that chemists had thought impossible. [mus_nob] [mus_br]"
+       ],
+       [
+        "1965",
+        "Galaxolide appears. [mus_br]"
+       ],
+       [
+        "2009",
+        "IFRA prohibits musk xylene in fragrance. [mus_ifra]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Hunting and protection",
+     [
+      "Musk can be taken from a living deer, but hunters usually kill it. [mus_br] Snares do not choose, so three to five deer may die for one male with a large enough gland. [mus_ntk]",
+      "All musk deer came under CITES in 1979, and six countries moved to Appendix I in 1983: Afghanistan, Bhutan, India, Myanmar, Nepal and Pakistan. [mus_ntk] That arrangement still stands in the appendices of March 2026. [mus_cites]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does the musk in my perfume come from an animal?",
+     "Most likely not. According to WWF, almost all perfumes use synthetic musk; the high price of the natural kind is reason enough. [mus_wwf]"
+    ],
+    [
+     "What is white musk?",
+     "It names a clean musk smell, not a kind of deer musk. The name became tied to the synthetic Galaxolide, which spread through detergents and fabric softeners. [mus_br]"
+    ],
+    [
+     "Is trade in natural musk banned?",
+     "International trade is banned for deer of the six Appendix I countries, and other deer need an official permit. Some countries have stricter laws at home. [mus_wwf]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Ambergris",
+     "lexicon/ambergris"
+    ],
+    [
+     "From the lexicon",
+     "Saffron",
+     "lexicon/saffron"
+    ],
+    [
+     "From the lexicon",
+     "Oud",
+     "lexicon/oud"
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "saffron": {
+  "srcs": [
+   "saf_kew",
+   "saf_gen",
+   "saf_uri",
+   "saf_geo",
+   "saf_arc",
+   "saf_boix",
+   "saf_sct",
+   "saf_ppl",
+   "saf_suy",
+   "saf_sari",
+   "saf_shz",
+   "saf_fao",
+   "saf_kl"
+  ],
+  "origin": [
+   "اليونان، وأكثره يُزرع اليوم في إيران [saf_gen]",
+   "Greece; most is grown in Iran today [saf_gen]"
+  ],
+  "ar": {
+   "title": "الزعفران: خيوط ريحتها تجي مع التجفيف | معجم نوتات",
+   "desc": "الزعفران مياسم زهرة ما تتكاثر إلا بيد الإنسان. قصته من جداريات اليونان إلى كتب العرب، والفرق بينه وبين السافرانال والسافرالين المصنّعين.",
+   "alt": "خيوط الزعفران",
+   "short": "الزعفران هو المياسم المجففة لزهرة Crocus sativus، وهي نبتة ما تنعرف إلا بالزراعة، وموطنها اليونان. [saf_kew] الخيوط الطازجة تكون شبه بدون ريحة، وما تطلع ريحتها إلا بعد التجفيف. [saf_arc] وفي العطور الغربية يحل محلها غالبًا السافرانال المصنّع، [saf_boix] وفيه جزيء مصنّع ثاني يقلّد طابعها اسمه السافرالين. [saf_ppl]",
+   "scent": "حلوة وبهارية، تحتها لمسة عشبية [saf_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "زهرة ما تعيش بدون ناس",
+     [
+      "زهرة الزعفران عقيمة، وما تكثر إلا إذا قسّم الإنسان كورماتها وزرعها. الدراسات الوراثية ترجعها إلى نوع بري واحد اسمه Crocus cartwrightianus، وتشير إلى منطقة أتيكا في اليونان. وأقدم رسوم للزعفران جداريات من كريت وسانتوريني، عمرها بين 1700 و1500 قبل الميلاد، ويرجّح الباحثون إنها تصوّر نبتة مزروعة. [saf_gen]"
+     ]
+    ],
+    [
+     "من الفجر إلى الخيط الناشف",
+     [
+      "القطف باليد، يبدأ قبل الشروق ويخلص خلال 4 إلى 5 ساعات، لأن الزهور في إيران تبدأ تذبل قرابة 9 الصبح. بعدها تنفصل المياسم عن الزهرة وتتجفف. [saf_uri] والكيلو الواحد ممكن يحتاج لين 170,000 زهرة. [saf_geo]",
+      "والريحة ما تكون جاهزة في الزهرة. فيها مادة بدون ريحة، ولما تتفكك يطلع منها السافرانال. [saf_arc]"
+     ]
+    ],
+    [
+     "الطبيعي والمصنّع في العطر",
+     [
+      "Arctander كتب عام 1960 إن زيت الزعفران ما ينباع تجاريًا وإنه سريع التلف، وإن المستخدم عادة يحضّر صبغة بنفسه. [saf_arc] وفي الهند عطر تقليدي يتقطر فيه الزعفران مع الصندل. [saf_boix]",
+      "أما في الغرب فيقول العطار أركادي بويش كامبس إن الشغل على السافرانال المصنّع، مو على الزعفران نفسه. [saf_boix] والسافرانال موجود في الزعفران، لكن الطبيعي منه ما ينتجونه لصناعة العطور. [saf_sct]",
+      "والسافرالين شي ثاني: جزيء مصنّع تركيبه مختلف، ريحته جلد دافي وتبغ مع طابع زعفراني. [saf_ppl]"
+     ]
+    ],
+    [
+     "الزعفران في كتب العرب",
+     [
+      "السيوطي، المتوفى 911هـ (1505م)، حطه ثالث الطيب بعد المسك والعنبر. ونقل حديث النبي ﷺ: «طيب الرجال ما ظهر ريحه وخفي لونه، وطيب النساء ما ظهر لونه وخفي ريحه» (الترمذي 2787، وقال: حديث حسن)، ومثّل السيوطي لطيب النساء بالزعفران. [saf_suy] والسري الرفاء ذكر إن اللي تجني الزعفران اسمها «القابية»، لأنها تضم أصابعها وهي تقطف. [saf_sari]",
+      "والشيزري حذّر المحتسب من غشه: صدور دجاج ولحم بقر مسلوقة تتقطع خيوطًا وتنصبغ به. والاختبار إنك تنقعه في الخل، فإذا تقلّص أو تغيّر لونه فهو مغشوش. [saf_shz]"
+     ]
+    ],
+    [
+     "الزعفران اليوم",
+     [
+      "إيران تنتج قرابة 90٪ من زعفران العالم. [saf_gen]",
+      "وفي كشمير الصورة مختلف عليها: المزارعون يقولون إن محصول خريف 2025 انهار، والحكومة تقول إن الإنتاج ما نقص بشكل مستمر في السنوات الأخيرة. [saf_kl]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "2018",
+        "الفاو تسجل زراعة الزعفران على القنوات في غناباد بإيران نظامًا من تراث الزراعة العالمي. [saf_fao]"
+       ],
+       [
+        "2020",
+        "زعفران كشمير ياخذ مؤشرًا جغرافيًا يحمي اسمه. [saf_kl]"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل عطر الزعفران فيه زعفران حقيقي؟",
+     "مو شرط. كثير من العطور الغربية تستخدم السافرانال المصنّع، لأن مستخلص الزعفران نفسه غالي جدًا على الإنتاج. [saf_boix]"
+    ],
+    [
+     "وش الفرق بين السافرانال والسافرالين؟",
+     "السافرانال موجود في الزعفران نفسه، ويتصنّع للعطور. [saf_sct] والسافرالين جزيء مصنّع ثاني، يميل للجلد والتبغ. [saf_ppl]"
+    ],
+    [
+     "ليش الزعفران غالي؟",
+     "لأن الكيلو ممكن يحتاج لين 170,000 زهرة، [saf_geo] وقطفها أغلبه باليد. [saf_uri]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "المسك",
+     "lexicon/musk"
+    ],
+    [
+     "من المعجم",
+     "الصندل",
+     "lexicon/sandal"
+    ],
+    [
+     "من المعجم",
+     "العود",
+     "lexicon/oud"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Saffron: Threads That Gain Their Scent in Drying | Notat",
+   "desc": "Saffron is the stigma of a flower that needs people to multiply. Its story from Greek frescoes to Arabic books, and how safranal and Safraleine differ.",
+   "alt": "Saffron threads",
+   "short": "Saffron is the dried stigmas of Crocus sativus, a flower known only in cultivation and native to Greece. [saf_kew] The fresh threads have almost no smell; it comes with drying. [saf_arc] Western perfumery mostly replaces them with synthetic safranal, [saf_boix] and another synthetic molecule, Safraleine, imitates their character. [saf_ppl]",
+   "scent": "Sweet and spicy, with a herbal undertone [saf_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A flower that cannot live without people",
+     [
+      "The saffron crocus is sterile, and spreads only when people divide its corms and plant them. Genetic studies trace it to a single wild species, Crocus cartwrightianus, and point to Attica in Greece. The oldest pictures of saffron are frescoes from Crete and Santorini, made between 1700 and 1500 BC, and the researchers think they probably show a cultivated crop. [saf_gen]"
+     ]
+    ],
+    [
+     "From dawn to a dry thread",
+     [
+      "Picking is by hand. It starts before sunrise and ends within 4 to 5 hours, because flowers in Iran begin to fade at about 9 in the morning. The stigmas are then taken out of the flower and dried. [saf_uri] One kilo can need up to 170,000 flowers. [saf_geo]",
+      "The smell is not ready in the flower. It holds an odourless substance, and safranal appears when that breaks down. [saf_arc]"
+     ]
+    ],
+    [
+     "Natural and synthetic in perfume",
+     [
+      "Arctander wrote in 1960 that saffron oil was not sold commercially and spoiled easily, and that users normally made their own tincture. [saf_arc] India has a traditional attar in which saffron is distilled together with sandalwood. [saf_boix]",
+      "In the West, says the perfumer Arcadi Boix Camps, the work is done with synthetic safranal, not with saffron itself. [saf_boix] Safranal does occur in saffron, but the natural kind is not produced for the perfume industry. [saf_sct]",
+      "Safraleine is something else: a synthetic molecule of a different structure, smelling of warm leather and tobacco with a saffron character. [saf_ppl]"
+     ]
+    ],
+    [
+     "Saffron in Arabic books",
+     [
+      "Al-Suyuti, who died in 911 AH (1505 CE), ranked it third among perfumes, after musk and ambergris. He quotes the hadith that men's perfume is that whose smell shows and whose colour is hidden, and women's perfume that whose colour shows and whose smell is hidden (al-Tirmidhi 2787, who graded it hasan, sound), and gives saffron as the example for women. [saf_suy] Al-Sari al-Raffa' notes that the woman who picks saffron is called al-qabiya, because she draws her fingers together as she picks. [saf_sari]",
+      "Al-Shayzari warned the market inspector about fakes: boiled chicken breast and beef, cut into threads and dyed with it. The test is to soak it in vinegar; if it shrinks or changes colour, it is adulterated. [saf_shz]"
+     ]
+    ],
+    [
+     "Saffron today",
+     [
+      "Iran grows about 90% of the world's saffron. [saf_gen]",
+      "In Kashmir the picture is disputed: farmers say the harvest of autumn 2025 collapsed, while the government says there has been no sustained fall in recent years. [saf_kl]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "2018",
+        "The FAO lists saffron farming on qanats in Gonabad, Iran, as a system of world agricultural heritage. [saf_fao]"
+       ],
+       [
+        "2020",
+        "Kashmiri saffron gains a geographical indication that protects its name. [saf_kl]"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does saffron perfume contain real saffron?",
+     "Not necessarily. Many Western perfumes use synthetic safranal, because an extract of saffron itself is very costly to make. [saf_boix]"
+    ],
+    [
+     "What is the difference between safranal and Safraleine?",
+     "Safranal occurs in saffron itself and is synthesised for perfumery. [saf_sct] Safraleine is another synthetic molecule that leans towards leather and tobacco. [saf_ppl]"
+    ],
+    [
+     "Why is saffron expensive?",
+     "Because one kilo can need up to 170,000 flowers, [saf_geo] and most are picked by hand. [saf_uri]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Musk",
+     "lexicon/musk"
+    ],
+    [
+     "From the lexicon",
+     "Sandalwood",
+     "lexicon/sandal"
+    ],
+    [
+     "From the lexicon",
+     "Oud",
+     "lexicon/oud"
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "jasmine": {
+  "srcs": [
+   "jas_kew",
+   "jas_kews",
+   "jas_boix",
+   "jas_saudi",
+   "jas_conc",
+   "jas_abs",
+   "jas_pom",
+   "jas_afp",
+   "jas_ent",
+   "jas_mut",
+   "jas_qdl",
+   "jas_npr",
+   "jas_egst",
+   "jas_spa",
+   "jas_scc"
+  ],
+  "origin": [
+   "من شرق أفريقيا والجزيرة العربية إلى الهند والصين، ويُزرع في مصر [jas_kew] [jas_afp]",
+   "East Africa and Arabia to India and China, grown in Egypt [jas_kew] [jas_afp]"
+  ],
+  "ar": {
+   "title": "الياسمين: زهر يُقطف قبل الفجر | معجم نوتات",
+   "desc": "الياسمين زهر أبيض يُقطف بالليل ويُستخلص منه المطلق. وش الفرق بينه وبين الفل، ووش قالت عنه كتب العرب، ووش يصير اليوم في دلتا النيل.",
+   "alt": "زهر الياسمين الأبيض",
+   "short": "الياسمين زهر أبيض عطري، والنوع الأشهر في صناعة العطور اسمه Jasminum grandiflorum. [jas_boix] يُستخلص منه المطلق على مرحلتين، بالمذيب ثم بالكحول. [jas_conc] [jas_abs] أما الفل فنوع ثاني من نفس الجنس، اسمه Jasminum sambac، ويُعرف عندنا بالياسمين العربي بعد. [jas_saudi] والاثنين يدخلون في العطور، لكن تركيبة كل واحد وريحته تختلف. [jas_boix]",
+   "scent": "زهرية قوية ودافية، وتحتها شمع وشاي [jas_abs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ياسمين وفل: نوعان مو واحد",
+     [
+      "النوعان من جنس Jasminum، من فصيلة الزيتون. [jas_boix] وحسب حدائق كيو، الياسمين grandiflorum ينبت طبيعيًا من شرق أفريقيا والجزيرة العربية إلى الهند والصين، والسعودية وعُمان من بلدانه. [jas_kew] والفل أصله من الهملايا والهند. [jas_kews]",
+      "والفرق يبان في الريحة. مطلق الفل أخضر، وطابع الإندول واضح فيه، وتركيبته بعيدة عن الثاني. [jas_boix] وفي جازان يلبسونه عقود في الأعراس واستقبال الضيوف، وفيه أنواع محلية مثل العزان والعريشي والبلدي. [jas_saudi]"
+     ]
+    ],
+    [
+     "من الحقل إلى المطلق",
+     [
+      "في دلتا النيل يبدأ الموسم من يونيو، ويقطفون الزهر باليد بين نص الليل والفجر. [jas_afp] وكيلو الزهر فيه من 4,000 إلى 6,000 زهرة. [jas_ent]",
+      "الزهر يُغسل بمذيب مثل الإيثر البترولي، ويطلع منه شمع لونه برتقالي أو بني اسمه الكونكريت. [jas_conc] وبعدها يسحب الكحول الجزء العطري من الشمع، وهذا هو المطلق. [jas_abs] وطن الزهر يعطي 2.7 كيلو كونكريت، وكيلو واحد من المطلق. [jas_ent]",
+      "وقبل المذيبات كانت طريقة الدهن البارد: يحطون الزهر على صواني دهن تشرب ريحته. وفي عام 1960 كتب Arctander أن أقل من 10٪ من محصول العالم صار يمر بها. [jas_pom]"
+     ]
+    ],
+    [
+     "«أبيض وأصفر» في كتاب من اليمن",
+     [
+      "كتاب «المعتمد في الأدوية المفردة» يقسم الياسمين إلى أبيض وأصفر، ويقول إن الأبيض أطيب ريحة، وينقل هذا عن ابن البيطار. ويذكر له اسمًا ثانيًا: السجلاط. [jas_mut] والكتاب من زمن الدولة الرسولية في القرن الثالث عشر. بعض النسخ تنسبه للسلطان الأشرف عمر، وبعضها لأبوه المظفر يوسف. [jas_qdl]",
+      "وفيه وصف لدهن اسمه «الزنبق»، واليوم نعرف الزنبق زهرة ثانية. يخلطون السمسم بنوّار الياسمين الأبيض لين ياخذ ريحته، ثم يعصرونه. [jas_mut]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "القرن 16",
+        "صنّاع القفازات في غراس بفرنسا ينقعون الزهور في دهن حيواني، ويعطّرون به القفازات. [jas_npr]"
+       ],
+       [
+        "الخمسينات",
+        "قرية شبرا بلولة في دلتا مصر تبدأ زراعة الياسمين. [jas_egst]"
+       ],
+       [
+        "1960",
+        "Arctander يكتب أن المغرب وإيطاليا في المقدمة، [jas_conc] وأن العالم كله ينتج قرابة 4 أطنان من المطلق في السنة. [jas_abs]"
+       ],
+       [
+        "2018",
+        "اليونسكو تسجّل مهارات العطور في غراس ضمن التراث غير المادي. [jas_npr]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وش يتغير اليوم",
+     [
+      "تقول شركة A Fakhry المصرية إن بلدها ينتج قرابة نصف كونكريت الياسمين في العالم. لكن الكمية في مصر نزلت من 11 طن في السبعينات إلى 6.5 طن. وقطّافون حكوا لوكالة الأنباء الفرنسية في 2025 أن الحر قلّل الزهر. [jas_afp]",
+      "والقطف بالليل كان يشغّل عائلات كاملة ومعهم أطفال. وفي 2026 طلع قرار مصري يمنع شغل الأطفال في الزراعة من 7 المسا إلى 7 الصبح، ومعه مراقبين يمرون على الحقول بالليل. [jas_ent]",
+      "وعندنا، استخلص مركز الأبحاث الزراعية في جازان زيت من الفل المحلي، مع جمعية الفل وجامعة جازان. [jas_spa] وتقديرات الزراعة هناك تختلف: سعوديبيديا تذكر 227,350 شجرة و280 طن في السنة، [jas_saudi] وعرب نيوز تذكر قرابة 500,000 شجرة و600 طن. [jas_spa]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الفل يدخل في العطور؟",
+     "إيه، وله مطلق خاص فيه. دخوله على العطور الغربية جديد نسبيًا، لكن الهند تستعمله من قرون، مطلق أو عطر تقليدي مقطّر. [jas_boix]"
+    ],
+    [
+     "ليش ما نلقى زيت ياسمين مقطّر مثل الورد؟",
+     "لأن مواد ريحته ما تتحمل الحرارة، فما يصلح له التقطير. [jas_scc] ولهذا يستخلصونه بالمذيبات. [jas_conc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "النيرولي",
+     "lexicon/neroli"
+    ],
+    [
+     "من المعجم",
+     "الورد الطائفي",
+     "lexicon/rose"
+    ],
+    [
+     "من المعجم",
+     "الصندل",
+     "lexicon/sandal"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Jasmine: A Flower Picked Before Dawn | Notat",
+   "desc": "Jasmine is a white flower picked at night and made into an absolute. How it differs from sambac, what Arabic books say, and what is changing in the Nile Delta.",
+   "alt": "White jasmine flowers",
+   "short": "Jasmine is a fragrant white flower. The kind perfumers use most is Jasminum grandiflorum. [jas_boix] Its absolute is made in two stages, with a solvent and then alcohol. [jas_conc] [jas_abs] Sambac, called full in Arabia, is another species, Jasminum sambac, also known as Arabian jasmine. [jas_saudi] Both go into perfume, but differ in make-up and smell. [jas_boix]",
+   "scent": "Strong, warm floral over wax and tea [jas_abs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Jasmine and full: two species, not one",
+     [
+      "Both belong to the genus Jasminum, in the olive family. [jas_boix] Kew gives grandiflorum a wild range from East Africa and the Arabian Peninsula to India and China, with Saudi Arabia and Oman on the list. [jas_kew] Sambac comes from the Himalaya and India. [jas_kews]",
+      "The difference shows in the smell. Sambac absolute is green, with a clear indole side, and its make-up is far from the other's. [jas_boix] In Jazan people wear it as garlands at weddings and when receiving guests, and there are local kinds such as Azzan, Arishi and Baladi. [jas_saudi]"
+     ]
+    ],
+    [
+     "From the field to the absolute",
+     [
+      "In the Nile Delta the season opens in June, and the flowers are picked by hand between midnight and dawn. [jas_afp] A kilo of flowers holds 4,000 to 6,000 blossoms. [jas_ent]",
+      "The flowers are washed with a solvent such as petroleum ether, which leaves an orange or brownish wax called concrete. [jas_conc] Alcohol then draws the scented part out of the wax, and that is the absolute. [jas_abs] A tonne of flowers gives 2.7 kilos of concrete and one kilo of absolute. [jas_ent]",
+      "Before solvents there was cold fat: flowers were laid on trays of fat that soaked up their scent. In 1960 Arctander wrote that less than 10% of the world crop still went that way. [jas_pom]"
+     ]
+    ],
+    [
+     "White and yellow, in a book from Yemen",
+     [
+      "Al-Mu'tamad, a book on simple drugs, divides jasmine into white and yellow and says the white smells better, citing Ibn al-Baytar. It records another name for it: sijillat. [jas_mut] The book dates from Rasulid times, in the thirteenth century. Some copies credit Sultan al-Ashraf Umar, others his father al-Muzaffar Yusuf. [jas_qdl]",
+      "It also describes an oil called zanbaq, a word that today means the lily. Sesame was mixed with white jasmine blossom until it took on the scent, then pressed. [jas_mut]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "16th century",
+        "Glove makers in Grasse, France, steep flowers in animal fat and scent gloves with it. [jas_npr]"
+       ],
+       [
+        "1950s",
+        "The village of Shubra Beloula in the Egyptian delta takes up jasmine growing. [jas_egst]"
+       ],
+       [
+        "1960",
+        "Arctander writes that Morocco and Italy lead, [jas_conc] and that the whole world makes about 4 tonnes of absolute a year. [jas_abs]"
+       ],
+       [
+        "2018",
+        "UNESCO lists the perfume skills of Grasse as intangible heritage. [jas_npr]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "What is changing today",
+     [
+      "The Egyptian company A Fakhry says its country makes nearly half the world's jasmine concrete. But the amount has fallen from 11 tonnes in the 1970s to 6.5 tonnes. Pickers told AFP in 2025 that heat has cut the flowering. [jas_afp]",
+      "Night picking used to employ whole families, children included. In 2026 an Egyptian decree barred children from farm work between 7 pm and 7 am, and monitors now visit the fields at night. [jas_ent]",
+      "In Saudi Arabia, the Jazan Agricultural Research Center has extracted oil from local sambac, with the jasmine growers' association and Jazan University. [jas_spa] Estimates of the crop there differ: Saudipedia gives 227,350 trees and 280 tonnes a year, [jas_saudi] while Arab News gives about 500,000 trees and 600 tonnes. [jas_spa]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is sambac used in perfume?",
+     "Yes, and it has an absolute of its own. It came to Western perfumery fairly recently, but India has used it for centuries, as an absolute or as a traditional distilled attar. [jas_boix]"
+    ],
+    [
+     "Why is there no distilled jasmine oil, as there is for rose?",
+     "Because its scent compounds do not stand up to heat, so distillation does not suit it. [jas_scc] That is why solvents are used. [jas_conc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Neroli",
+     "lexicon/neroli"
+    ],
+    [
+     "From the lexicon",
+     "Taif rose",
+     "lexicon/rose"
+    ],
+    [
+     "From the lexicon",
+     "Sandalwood",
+     "lexicon/sandal"
+    ]
+   ]
+  },
+  "date": "2026-12-22"
+ },
+ "bergamot": {
+  "srcs": [
+   "ber_enc",
+   "ber_curk",
+   "ber_kew",
+   "ber_arc",
+   "ber_it",
+   "ber_dpma",
+   "ber_www",
+   "ber_eu",
+   "ber_cbc",
+   "ber_csqa",
+   "ber_post",
+   "ber_eden",
+   "ber_law"
+  ],
+  "origin": [
+   "كالابريا في جنوب إيطاليا، وأصله الأول مختلف فيه [ber_enc]",
+   "Calabria, southern Italy; its first origin is debated [ber_enc]"
+  ],
+  "ar": {
+   "title": "البرغموت: حمضية كالابريا | معجم نوتات",
+   "desc": "البرغموت ثمرة حمضية يُعصر زيتها من القشر. من وين جات، وكيف وصلت ماء الكولونيا وشاي إيرل غراي، وليش أغلب زيتها من طرف واحد في إيطاليا.",
+   "alt": "ثمرة برغموت على غصنها",
+   "short": "البرغموت ثمرة حمضية بحجم البرتقالة الكبيرة، وشكلها قريب من الليمونة. [ber_arc] زيتها العطري يطلع من القشر بالعصر على البارد، بدون تقطير. [ber_enc] وأغلب زيت العالم يجي من شريط ساحلي ضيق في كالابريا، جنوب إيطاليا. [ber_arc] [ber_enc] ودخل في ماء الكولونيا من بداياته، [ber_dpma] وهو اللي يعطي شاي إيرل غراي نكهته. [ber_www]",
+   "scent": "حلوة وفاكهية من أولها، ثم عشبية [ber_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "هجين أصله ما انحسم",
+     [
+      "البرغموت هجين بين حمضيات ثانية. [ber_enc] ودراسة جينية عام 2016 قارنت الاحتمالات، ولقت أقربها ليمون مع نارنج. [ber_curk] وعلماء النبات ما اتفقوا على اسمه، [ber_enc] وحدائق كيو تحطه تحت اسم الليمون Citrus × limon. [ber_kew]",
+      "ومن وين طلع أول مرة؟ بعضهم يقول كالابريا نفسها أو جنوب إيطاليا، وبعضهم يقول جزر الأنتيل أو اليونان أو جزر الكناري. وأقوى تفسير للاسم عبارة تركية معناها «كمثرى الأمير». [ber_enc]"
+     ]
+    ],
+    [
+     "العصر على البارد",
+     [
+      "القطف من نوفمبر إلى مارس، وكله باليد. وكان العصر زمان بالإسفنج، واليوم بمكاين تقشر على البارد. [ber_it] والسبب أن تجاويف الزيت قريبة من سطح القشرة، فما تحتاج حرارة. [ber_enc]",
+      "والزيت أخضر أو زيتوني، ولونه يبهت مع الوقت، خصوصًا إذا وصله ضوء النهار. وشجره مطعّم على أصول النارنج. [ber_arc]"
+     ]
+    ],
+    [
+     "من مقهى باريس إلى كولونيا",
+     [
+      "المؤلفون القدامى ما عرفوا البرغموت، لأنه ظهر متأخر بين الحمضيات. [ber_enc] وشهرته بدت في باريس عام 1686، يوم قدّم مقهى بروكوب مثلجات وشراب بنكهة ماء البرغموت. [ber_it]",
+      "وفي كولونيا بألمانيا، ركّب يوهان ماريا فارينا عطر من البرغموت والليمون والبرتقال، وشبّهه بصباح ربيعي في إيطاليا بعد المطر. وسمّاه على المدينة: ماء كولونيا. وكانت طبقة النبلاء وقتها على عطور المسك الثقيلة. [ber_dpma] هذي رواية مكتب البراءات الألماني، ومراجعة عام 2021 تنسب ماء كولونيا إلى باولو فيمينيس، وتقول إن فارينا هو اللي باعه. [ber_enc]"
+     ]
+    ],
+    [
+     "القصة في تواريخ",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1646",
+        "أول ذكر رسمي للشجرة، في كتاب فيراري عن الحمضيات. [ber_enc]"
+       ],
+       [
+        "1750",
+        "نيكولا باريسي يزرع أول بستان برغموت في ريدجو كالابريا. [ber_enc]"
+       ],
+       [
+        "1840",
+        "نيكولا باريلا، من ريدجو كالابريا، يخترع مكينة لاستخراج الزيت. [ber_it]"
+       ],
+       [
+        "نهاية الستينات",
+        "الزيت الصناعي ينزّل قيمة الطبيعي، وأصحاب أراضي يقطعون شجرهم. [ber_cbc]"
+       ],
+       [
+        "2001",
+        "الاتحاد الأوروبي يسجّل زيت برغموت ريدجو كالابريا تسمية منشأ محمية. [ber_eu]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وش يتغير اليوم",
+     [
+      "كالابريا ما زالت في المقدمة، والتقدير يختلف: مراجعة علمية عام 2021 تقول قرابة 90٪ من زيت العالم، وبعدها ساحل العاج بـ8 إلى 10٪. [ber_enc] ورئيس اتحاد المنتجين هناك يقول 80٪ من برغموت العالم. [ber_cbc]",
+      "والجفاف وصلهم. رئيس الاتحاد قال لشبكة CBC في 2024 إنهم سقوا الشجر في ديسمبر، والعادة يوقفون في سبتمبر. [ber_cbc] وفي أكتوبر 2025 نشرت الجريدة الرسمية الإيطالية شروط علامة جغرافية ثانية، [ber_csqa] هدفها حماية الثمرة نفسها ومو الزيت بس. [ber_post]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش علاقة البرغموت بشاي إيرل غراي؟",
+     "هو اللي يعطيه نكهته. أما قصة أن اللورد غراي هو صاحب الخلطة فما لها دليل من زمنه. وأقدم إعلان معروف باسم «خلطة إيرل غراي» من عام 1884. وقبلها، في 1824، ذكرت جريدة استخدام زيت البرغموت لتحسين الشاي الرخيص. [ber_www]"
+    ],
+    [
+     "وش معنى FCF على علبة البرغموت؟",
+     "اختصار إنجليزي معناه خالي من الفوروكومارين، وهي مواد في الزيت المعصور تتفاعل مع الشمس. [ber_eden] والمستهدف أساسًا مادة اسمها البرغابتن، يشيلونها بمحلول قلوي أو بالتقطير، والمحلول القلوي يترك فوروكومارينات ثانية في الزيت. [ber_law]"
+    ],
+    [
+     "هل تنأكل ثمرة البرغموت؟",
+     "طعمها مرّ، لكنها تدخل في المربى والعصير وبعض الطبخ. [ber_post] ولين قبل سنوات قريبة كان لبّها ينرمى أو يروح علف. [ber_cbc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "النيرولي",
+     "lexicon/neroli"
+    ],
+    [
+     "من المعجم",
+     "الشيبر",
+     "lexicon/chypre"
+    ],
+    [
+     "من المعجم",
+     "الفوجير",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Bergamot: The Citrus of Calabria | Notat",
+   "desc": "Bergamot is a citrus fruit whose oil is pressed from the peel. Where it came from, how it reached cologne and Earl Grey tea, and why one coast leads.",
+   "alt": "A bergamot fruit on its branch",
+   "short": "Bergamot is a citrus fruit the size of a large orange, shaped rather like a lemon. [ber_arc] Its fragrant oil is cold-pressed from the peel, not distilled. [ber_enc] Most of the world's oil comes from a narrow coastal strip in Calabria, southern Italy. [ber_arc] [ber_enc] It was in eau de Cologne from the start [ber_dpma] and flavours Earl Grey tea. [ber_www]",
+   "scent": "Sweet and fruity at first, then herbal [ber_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A hybrid of unsettled origin",
+     [
+      "Bergamot is a cross between other citrus fruits. [ber_enc] A genetic study in 2016 compared the possible parents and found lemon with bitter orange the best fit. [ber_curk] Botanists have not agreed on its name, [ber_enc] and Kew files it under the lemon, Citrus × limon. [ber_kew]",
+      "Where did it first appear? Some say Calabria itself or southern Italy; others say the Antilles, Greece or the Canary Islands. The strongest explanation of the name is a Turkish phrase meaning the prince's pear. [ber_enc]"
+     ]
+    ],
+    [
+     "Pressed cold",
+     [
+      "Picking runs from November to March, all by hand. Pressing was once done with sponges; today machines peel the fruit cold. [ber_it] It works because the oil cavities lie close to the surface of the peel, so no heat is needed. [ber_enc]",
+      "The oil is green or olive, and its colour fades with time, above all in daylight. The trees are grafted on bitter orange stock. [ber_arc]"
+     ]
+    ],
+    [
+     "From a Paris café to Cologne",
+     [
+      "Ancient authors did not know bergamot, as it appeared late among the citrus fruits. [ber_enc] Its fame began in Paris in 1686, when the café Procope served ices and syrups flavoured with bergamot water. [ber_it]",
+      "In Cologne, Germany, Johann Maria Farina composed a scent of bergamot, lemon and orange, and likened it to a spring morning in Italy after rain. He named it after the city: eau de Cologne. The nobility of the time wore heavy musks. [ber_dpma] That is the German patent office's account; a 2021 review credits the water to Paolo Feminis and says Farina sold it. [ber_enc]"
+     ]
+    ],
+    [
+     "The story in dates",
+     [],
+     [
+      "tl",
+      [
+       [
+        "1646",
+        "The first official mention of the tree, in Ferrari's book on citrus. [ber_enc]"
+       ],
+       [
+        "1750",
+        "Nicola Parisi plants the first bergamot orchard in Reggio Calabria. [ber_enc]"
+       ],
+       [
+        "1840",
+        "Nicola Barillà, of Reggio Calabria, invents a machine to extract the oil. [ber_it]"
+       ],
+       [
+        "Late 1960s",
+        "Synthetic oil brings down the value of the natural one, and landowners fell their trees. [ber_cbc]"
+       ],
+       [
+        "2001",
+        "The European Union registers Reggio Calabria bergamot oil as a protected designation of origin. [ber_eu]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "What is changing today",
+     [
+      "Calabria still leads, though estimates differ: a 2021 scientific review says about 90% of the world's oil, followed by Ivory Coast with 8 to 10%. [ber_enc] The head of the growers' consortium there says 80% of the world's bergamot. [ber_cbc]",
+      "Drought has reached them. The consortium's head told CBC in 2024 that they were watering trees in December, when they usually stop in September. [ber_cbc] In October 2025 Italy's official gazette published the rules for a second geographical label, [ber_csqa] meant to protect the fruit itself and not only the oil. [ber_post]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What does bergamot have to do with Earl Grey tea?",
+     "It gives the tea its flavour. The tale that Lord Grey was behind the blend has no evidence from his own time. The oldest known advertisement for Earl Grey's mixture is from 1884. Before that, in 1824, a newspaper described using bergamot oil to improve cheap tea. [ber_www]"
+    ],
+    [
+     "What does FCF mean on a bottle of bergamot?",
+     "It stands for furanocoumarin-free: these are compounds in the pressed oil that react with sunlight. [ber_eden] Producers mainly target bergapten, with an alkaline solution or by distillation; the alkaline method leaves other furocoumarins in the oil. [ber_law]"
+    ],
+    [
+     "Can you eat the fruit?",
+     "It tastes bitter, but goes into jam, juice and some cooking. [ber_post] Until fairly recently the flesh was thrown away or fed to animals. [ber_cbc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Neroli",
+     "lexicon/neroli"
+    ],
+    [
+     "From the lexicon",
+     "Chypre",
+     "lexicon/chypre"
+    ],
+    [
+     "From the lexicon",
+     "Fougère",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "date": "2026-12-22"
  }
 }

@@ -78,10 +78,11 @@ def path(l, k):  # k = English path without /en/, e.g. index.html, news/x.html, 
     if l == 'ar': return {'index.html': '/', 'lisan.html': '/lisan/', 'lodore.html': '/lodore/'}.get(k, '/' + clean(k))
     return f'/{l}/' + ('' if k == 'index.html' else clean(k))
 def clean(k): return re.sub(r'index\.html$', '', k) if '/' in k and k.endswith('index.html') else (k[:-5] if '/' in k else k)
+def has(x, k): return x in ('ar', 'en') or f'{x}/{k}' in LIVE  # a page not translated yet is not offered in the menu or hreflang
 def menu(l, k):
-    it = ''.join(f'<li><a href="{path(x, k)}" hreflang="{x}" lang="{x}"{" dir=" + chr(34) + "rtl" + chr(34) if x == "ar" else ""}{" aria-current=" + chr(34) + "true" + chr(34) if x == l else ""} onclick="try{{localStorage.setItem(\'notat-lang\',\'{x}\')}}catch(e){{}}">{n}</a></li>' for x, n in NAME.items())
+    it = ''.join(f'<li><a href="{path(x, k)}" hreflang="{x}" lang="{x}"{" dir=" + chr(34) + "rtl" + chr(34) if x == "ar" else ""}{" aria-current=" + chr(34) + "true" + chr(34) if x == l else ""} onclick="try{{localStorage.setItem(\'notat-lang\',\'{x}\')}}catch(e){{}}">{n}</a></li>' for x, n in NAME.items() if has(x, k))
     return f'<details class="lm"><summary class="lang" aria-label="{LAB[l]}: {NAME[l]}">{GLOBE}{NAME[l]}</summary><ul>{it}</ul></details>'
-def alts(k): return ''.join(f'<link rel="alternate" hreflang="{x}" href="{B}{path(x, k)}">' for x in NAME) + f'<link rel="alternate" hreflang="x-default" href="{B}{path("en", k)}">'
+def alts(k): return ''.join(f'<link rel="alternate" hreflang="{x}" href="{B}{path(x, k)}">' for x in NAME if has(x, k)) + f'<link rel="alternate" hreflang="x-default" href="{B}{path("en", k)}">'
 DET = ("<script>/*lang4*/(function(){try{var L='%s',U=%s;if(/bot|crawl|spider|slurp|lighthouse|inspectiontool/i.test(navigator.userAgent))return;function to(w){if(w!==L&&U[w])location.replace(U[w]+location.search+location.hash)}"
  "var c=localStorage.getItem('notat-lang');if(c){to(c);return}var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase(),p=l.slice(0,2);if(L==='ar'&&/(^|,)ar/.test(l))return;"
  "var A=',SA,AE,KW,QA,BH,OM,YE,IQ,JO,SY,LB,PS,EG,SD,LY,TN,DZ,MA,MR,SO,DJ,KM,';function go(w){to(w==='ar'?'ar':(p==='fr'||p==='es')?p:'en')}var k=sessionStorage.getItem('notat-geo');if(k){go(k);return}"
@@ -91,8 +92,8 @@ def frame(h, l, k):
     h = re.sub(r'<style>/\*lm\*/.*?</style>', '', h, flags=re.S)
     h = re.sub(r'<details class="lm">.*?</details>|<a class="lang"[^>]*>.*?</a>', lambda m: menu(l, k), h, count=1, flags=re.S)
     h = re.sub(r'(<link rel="alternate" hreflang="[^>]*>\s*)+', lambda m: alts(k), h, count=1)
-    h = re.sub(r'<script>(?:(?!</script>).)*notat-geo(?:(?!</script>).)*</script>', lambda m: DET % (l, json.dumps({x: path(x, k) for x in NAME})) if l in ('ar', 'en') else '', h, count=1, flags=re.S)
-    h = re.sub(r'(<meta property="og:locale" content=")[^"]*(">)(<meta property="og:locale:alternate"[^>]*>)*', lambda m: m[1] + OGL[l] + m[2] + ''.join(f'<meta property="og:locale:alternate" content="{OGL[x]}">' for x in NAME if x != l), h, count=1)
+    h = re.sub(r'<script>(?:(?!</script>).)*notat-geo(?:(?!</script>).)*</script>', lambda m: DET % (l, json.dumps({x: path(x, k) for x in NAME if has(x, k)})) if l in ('ar', 'en') else '', h, count=1, flags=re.S)
+    h = re.sub(r'(<meta property="og:locale" content=")[^"]*(">)(<meta property="og:locale:alternate"[^>]*>)*', lambda m: m[1] + OGL[l] + m[2] + ''.join(f'<meta property="og:locale:alternate" content="{OGL[x]}">' for x in NAME if x != l and has(x, k)), h, count=1)
     return h.replace('</head>', CSS + '</head>', 1)
 def ld(l, h, w):
     def go(o, p=''):
@@ -146,13 +147,36 @@ EN_NAV = lambda h: re.sub(r'<nav class="dnav".*?</nav>', lambda m: m[0].replace(
 def raw(h):  # English page as it was before the language menu was added
     h = re.sub(r'<style>/\*lm\*/.*?</style>', '', h, flags=re.S)
     return re.sub(r'<details class="lm">.*?</details>', '<a class="lang" href="#"></a>', h, count=1, flags=re.S).replace('>Lexicon</a></li>', '>The Notat Fragrance Lexicon</a></li>')
+LIVE = {os.path.relpath(p, R) for l in ('fr', 'es') for p in glob.glob(f'{R}/{l}/**/*.html', recursive=True)}
+arab = lambda k: {'lisan.html': 'lisan/index.html', 'lodore.html': 'lodore/index.html'}.get(k, k)
+def frames():  # menu, hreflang and language choice on the Arabic and English pages; runs also when a translation is missing
+    for k in pages:
+        for l, p in (('en', 'en/' + k), ('ar', arab(k))):
+            if os.path.exists(f'{R}/{p}'): h = rd(p); g = frame(EN_NAV(h) if l == 'en' else h, l, k); g != h and wr(p, g)
+def llms():
+    if os.path.exists(f'{R}/llms.txt'):
+        t = rd('llms.txt'); line = f'- [English]({B}/en/): English edition\n'
+        if '/fr/)' not in t: wr('llms.txt', t.replace(line, line + f'- [Français]({B}/fr/): Édition française\n- [Español]({B}/es/): Edición en español\n'))
+def smap():  # sitemap: every language that has the page, real change dates
+    LM = json.loads(rd('data/lastmod.json')); today = datetime.date.today().isoformat(); sm = rd('sitemap.xml'); sm = re.sub(r'<url><loc>https://notat\.sa/(fr|es)/.*?</url>\n?', '', sm); new = []
+    X = lambda k: ''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{B}{path(x, k)}"/>' for x in NAME if has(x, k)) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{B}{path("en", k)}"/>'
+    for k in pages:
+        for l in ('ar', 'en'): sm = re.sub(r'(<url><loc>' + re.escape(B + path(l, k)) + r'</loc><lastmod>[^<]*</lastmod>)(<xhtml:link[^>]*/>)*', lambda m: m[1] + X(k), sm)
+        if f'<loc>{B}{path("en", k)}</loc>' not in sm: continue
+        for l in ('fr', 'es'):
+            if not has(l, k): continue
+            h = rd(f'{l}/{k}'); c = hashlib.md5(re.sub(r'<!--.*?-->|\?v=[0-9a-f]+', '', h[h.find('<main'):h.find('</main>')], flags=re.S).encode()).hexdigest(); q = f'{(clean(k) if "/" in k else k[:-5]).rstrip("/")}|{l}'
+            if LM.get(q, [0])[0] != c: LM[q] = [c, today]
+            new.append(f'<url><loc>{B}{path(l, k)}</loc><lastmod>{LM[q][1]}</lastmod>{X(k)}</url>')
+    wr('sitemap.xml', sm.replace('</urlset>', '\n'.join(new) + '\n</urlset>')); json.dump(LM, open(f'{R}/data/lastmod.json', 'w'), indent=0, sort_keys=True)
+    return len(new)
 for k in pages:
     h = rd('en/' + k); f = h.replace('عجل Allام', 'عجل الكلام')  # a word of the Lisan verse broken by the English dictionary
     if f != h: h = f; wr('en/' + k, h)
     h = raw(h)
     for l in ('fr', 'es'): out[f'{l}/{k}'] = page(l, k, h)
 if miss:
-    json.dump(miss, open(f'{R}/src/i18n/missing.json', 'w'), ensure_ascii=False, indent=0)
+    frames(); smap(); llms(); json.dump(miss, open(f'{R}/src/i18n/missing.json', 'w'), ensure_ascii=False, indent=0)
     print('UNTRANSLATED fr/es', len(miss)); print('\n'.join(f'{w} | {k}' for k, w in list(miss.items())[:200])); sys.exit(3)
 if os.path.exists(f'{R}/src/i18n/missing.json'): os.remove(f'{R}/src/i18n/missing.json')
 # second reviewer: every pair of translations is approved by its fingerprint; a changed one is reviewed again
@@ -164,29 +188,13 @@ if todo and '--reviewed' in sys.argv:
     fresh = [k for k in todo if hashlib.md5(k.encode()).hexdigest()[:12] not in asked]  # never shown to the reviewer
     if not fresh: json.dump(sorted(sig(k) for k in TM['fr']), open(RV, 'w'), indent=0); todo = []
 if todo:
-    json.dump([{'id': hashlib.md5(k.encode()).hexdigest()[:12], 'en': k, 'fr': TM['fr'][k], 'es': TM['es'].get(k, '')} for k in todo], open(TR, 'w'), ensure_ascii=False, indent=1)
+    frames(); smap(); llms(); json.dump([{'id': hashlib.md5(k.encode()).hexdigest()[:12], 'en': k, 'fr': TM['fr'][k], 'es': TM['es'].get(k, '')} for k in todo], open(TR, 'w'), ensure_ascii=False, indent=1)
     print('WAITING FOR THE SECOND REVIEWER', len(todo), 'see src/i18n/to_review.json'); sys.exit(4)
 if os.path.exists(TR): os.remove(TR)
 for p, h in out.items(): wr(p, h)
 for l in ('fr', 'es'):  # a page removed from English goes from the mirrors too
     for p in glob.glob(f'{R}/{l}/**/*.html', recursive=True):
         if os.path.relpath(p, R) not in out: os.remove(p)
-arab = lambda k: {'lisan.html': 'lisan/index.html', 'lodore.html': 'lodore/index.html'}.get(k, k)
-for k in pages:
-    for l, p in (('en', 'en/' + k), ('ar', arab(k))):
-        if os.path.exists(f'{R}/{p}'): h = rd(p); g = frame(EN_NAV(h) if l == 'en' else h, l, k); g != h and wr(p, g)
-# sitemap: four languages, real change dates
-LM = json.loads(rd('data/lastmod.json')); today = datetime.date.today().isoformat(); sm = rd('sitemap.xml'); sm = re.sub(r'<url><loc>https://notat\.sa/(fr|es)/.*?</url>\n?', '', sm); new = []
-X = lambda k: ''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{B}{path(x, k)}"/>' for x in NAME) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{B}{path("en", k)}"/>'
-for k in pages:
-    for l in ('ar', 'en'): sm = re.sub(r'(<url><loc>' + re.escape(B + path(l, k)) + r'</loc><lastmod>[^<]*</lastmod>)(<xhtml:link[^>]*/>)*', lambda m: m[1] + X(k), sm)
-    if f'<loc>{B}{path("en", k)}</loc>' not in sm: continue
-    for l in ('fr', 'es'):
-        h = out[f'{l}/{k}']; c = hashlib.md5(re.sub(r'<!--.*?-->|\?v=[0-9a-f]+', '', h[h.find('<main'):h.find('</main>')], flags=re.S).encode()).hexdigest(); q = f'{(clean(k) if "/" in k else k[:-5]).rstrip("/")}|{l}'
-        if LM.get(q, [0])[0] != c: LM[q] = [c, today]
-        new.append(f'<url><loc>{B}{path(l, k)}</loc><lastmod>{LM[q][1]}</lastmod>{X(k)}</url>')
-wr('sitemap.xml', sm.replace('</urlset>', '\n'.join(new) + '\n</urlset>')); json.dump(LM, open(f'{R}/data/lastmod.json', 'w'), indent=0, sort_keys=True)
-if os.path.exists(f'{R}/llms.txt'):
-    t = rd('llms.txt'); line = f'- [English]({B}/en/): English edition\n'
-    if '/fr/)' not in t: wr('llms.txt', t.replace(line, line + f'- [Français]({B}/fr/): Édition française\n- [Español]({B}/es/): Edición en español\n'))
-print('localized', len(pages), 'pages x fr, es; sitemap', len(new), 'new urls')
+LIVE = set(out); frames()
+n_new = smap(); llms()
+print('localized', len(pages), 'pages x fr, es; sitemap', n_new, 'urls')

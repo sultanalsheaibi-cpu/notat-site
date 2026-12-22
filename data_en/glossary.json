@@ -152,7 +152,7 @@
   ],
   "card": {
    "img": "assets/lex/oud.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -204,7 +204,7 @@
   ],
   "card": {
    "img": "assets/lex/oud-oil.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -264,7 +264,7 @@
   ],
   "card": {
    "img": "assets/lex/ambergris.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -311,6 +311,37 @@
   }
  },
  {
+  "id": "musk",
+  "t": "Musk",
+  "lat": "المسك",
+  "d": "A scent first taken from a gland of the male musk deer, a protected animal of Asia's mountains; almost all musk in today's perfumes is synthetic.",
+  "src": [
+   [
+    "WWF & TRAFFIC (2007), Moschustier (Moschus spp.), background paper",
+    "https://www.wwf.at/wp-content/cms_documents/moschustier.pdf"
+   ],
+   [
+    "CITES: Annexes I, II et III, valid from 5 March 2026 (French edition)",
+    "https://cites.org/sites/default/files/fra/app/2026/F-Appendices-2026-03-05.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/musk.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Moschus spp.",
+   "part": "A gland on the male's belly",
+   "origin": "The mountains of Asia, from Siberia to the Himalaya",
+   "steps": [],
+   "src": [
+    [
+     "WWF & TRAFFIC (2007), Moschustier (Moschus spp.), background paper",
+     "https://www.wwf.at/wp-content/cms_documents/moschustier.pdf"
+    ]
+   ]
+  }
+ },
+ {
   "id": "labdanum",
   "t": "Labdanum",
   "lat": "اللادن",
@@ -327,7 +358,7 @@
   ],
   "card": {
    "img": "assets/lex/labdanum.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -387,7 +418,7 @@
   ],
   "card": {
    "img": "assets/lex/benzoin.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -442,7 +473,7 @@
   ],
   "card": {
    "img": "assets/lex/vanilla.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -511,7 +542,7 @@
   ],
   "card": {
    "img": "assets/lex/coumarin.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "steps": [
     [
@@ -551,6 +582,45 @@
   }
  },
  {
+  "id": "saffron",
+  "t": "Saffron",
+  "lat": "الزعفران",
+  "d": "The dried stigmas of Crocus sativus, sweet and spicy, with a scent that comes in drying. Most “saffron” in Western perfumes is synthetic safranal.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Crocus sativus",
+    "https://powo.science.kew.org/taxon/436688-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Saffron",
+    "https://www.arctanderonline.com/material/ARC-0441"
+   ],
+   [
+    "Boix Camps (2008), Saffron in Perfumery and Flavors, Perfumer & Flavorist 33",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2007/12/pf.PF_33_01_026_09.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/saffron.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Crocus sativus",
+   "part": "The flower's stigmas",
+   "origin": "Greece; most is grown in Iran today",
+   "steps": [],
+   "src": [
+    [
+     "Kew, Plants of the World Online: Crocus sativus",
+     "https://powo.science.kew.org/taxon/436688-1"
+    ],
+    [
+     "Kazemi-Shahandashti et al. (2022), Ancient Artworks and Crocus Genetics Both Support Saffron's Origin in Early Greece, Frontiers in Plant Science",
+     "https://frontiersin.org/articles/10.3389/fpls.2022.834416/full"
+    ]
+   ]
+  }
+ },
+ {
   "id": "rose",
   "t": "Taif rose",
   "lat": "الورد الطائفي",
@@ -563,11 +633,37 @@
   ],
   "card": {
    "img": "assets/lex/rose.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "sci": "Rosa × damascena",
    "part": "Petals",
    "origin": "Grown in Taif",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "jasmine",
+  "t": "Jasmine",
+  "lat": "الياسمين",
+  "d": "A white flower picked by hand before dawn and made into an absolute. Sambac, or full, is another species of the genus.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Jasminum grandiflorum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328130-2"
+   ],
+   [
+    "AFP via Arab News (2025): Egyptian farmers behind world's perfumes",
+    "https://www.arabnews.com/node/2612908/middle-east"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/jasmine.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Jasminum grandiflorum",
+   "part": "Flowers",
+   "origin": "East Africa and Arabia to India and China, grown in Egypt",
    "steps": [],
    "src": []
   }
@@ -585,7 +681,7 @@
   ],
   "card": {
    "img": "assets/lex/luban.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "sci": "Boswellia sacra",
    "part": "Gum resin",
@@ -607,7 +703,7 @@
   ],
   "card": {
    "img": "assets/lex/sandal.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "sci": "Santalum album",
    "part": "Heartwood",
@@ -629,7 +725,7 @@
   ],
   "card": {
    "img": "assets/lex/patchouli.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "sci": "Pogostemon cablin",
    "part": "Dried leaves and twigs",
@@ -652,14 +748,40 @@
   ],
   "card": {
    "img": "assets/lex/neroli.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "sci": "Citrus × aurantium",
    "part": "White blossom",
-   "origin": "Native to Southeast Asia, grown in the Mediterranean",
+   "origin": "Arose in southern China, grown in the Mediterranean",
    "steps": [],
    "src": [],
    "ep": "https://www.instagram.com/p/Dgf_nuKBJcN/"
+  }
+ },
+ {
+  "id": "bergamot",
+  "t": "Bergamot",
+  "lat": "البرغموت",
+  "d": "A citrus fruit from Calabria in Italy, whose oil is cold-pressed from the peel.",
+  "src": [
+   [
+    "Valussi et al. (2021), Bergamot Oil: Botany, Production, Pharmacology, Encyclopedia",
+    "https://encyclopedia.pub/entry/6963"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bergamot Oil",
+    "https://arctanderonline.com/material/ARC-0046"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bergamot.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus bergamia",
+   "part": "Fruit peel",
+   "origin": "Calabria, southern Italy; its first origin is debated",
+   "steps": [],
+   "src": []
   }
  },
  {
@@ -675,11 +797,11 @@
   ],
   "card": {
    "img": "assets/lex/vetiver.jpg",
-   "cr": "Generated image · Notat",
+   "cr": "",
    "crl": "",
    "sci": "Chrysopogon zizanioides",
    "part": "Roots",
-   "origin": "India, grown in Haiti",
+   "origin": "North-east India to Indochina, grown in Haiti",
    "steps": [],
    "src": []
   }

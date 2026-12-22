@@ -1,0 +1,549 @@
+{
+ "families": {
+  "citrus": [
+   "حمضي",
+   "Citrus"
+  ],
+  "fruit": [
+   "فاكهي",
+   "Fruity"
+  ],
+  "floral": [
+   "زهري",
+   "Floral"
+  ],
+  "green": [
+   "أخضر",
+   "Green"
+  ],
+  "herbal": [
+   "عشبي",
+   "Herbal"
+  ],
+  "spice": [
+   "بهاري",
+   "Spicy"
+  ],
+  "woody": [
+   "خشبي",
+   "Woody"
+  ],
+  "earthy": [
+   "ترابي",
+   "Earthy"
+  ],
+  "balsamic": [
+   "بلسمي وراتنجي",
+   "Balsamic, resinous"
+  ],
+  "gourmand": [
+   "حلو",
+   "Sweet"
+  ],
+  "smoky": [
+   "دخاني",
+   "Smoky"
+  ],
+  "animal": [
+   "حيواني",
+   "Animalic"
+  ],
+  "marine": [
+   "بحري",
+   "Marine"
+  ],
+  "musk": [
+   "مسكي",
+   "Musky"
+  ]
+ },
+ "roles": {
+  "top": [
+   "افتتاحية",
+   "Top note"
+  ],
+  "heart": [
+   "قلب",
+   "Heart note"
+  ],
+  "base": [
+   "قاعدة",
+   "Base note"
+  ]
+ },
+ "extraction": {
+  "distil": [
+   "تقطير",
+   "Distillation"
+  ],
+  "solvent": [
+   "مذيبات",
+   "Solvent extraction"
+  ],
+  "tincture": [
+   "نقع بالكحول",
+   "Tincture"
+  ],
+  "synth": [
+   "تصنيع",
+   "Synthesis"
+  ],
+  "raw": [
+   "خام",
+   "Raw"
+  ],
+  "press": [
+   "عصر على البارد",
+   "Cold pressing"
+  ]
+ },
+ "regions": {
+  "arabia": [
+   "الجزيرة العربية",
+   "Arabian Peninsula"
+  ],
+  "sasia": [
+   "جنوب آسيا",
+   "South Asia"
+  ],
+  "seasia": [
+   "جنوب شرق آسيا",
+   "Southeast Asia"
+  ],
+  "easia": [
+   "شرق آسيا",
+   "East Asia"
+  ],
+  "med": [
+   "المتوسط",
+   "Mediterranean"
+  ],
+  "africa": [
+   "أفريقيا",
+   "Africa"
+  ],
+  "americas": [
+   "الأمريكتان",
+   "The Americas"
+  ],
+  "sea": [
+   "البحر",
+   "The sea"
+  ]
+ },
+ "items": {
+  "oud": {
+   "fam": [
+    "woody"
+   ],
+   "role": [],
+   "ext": [
+    "raw"
+   ],
+   "reg": [
+    "seasia",
+    "sasia"
+   ],
+   "land": [
+    "الهند وجنوب شرق آسيا",
+    "India and Southeast Asia"
+   ],
+   "kind": "natural",
+   "alt": "agarwood aloeswood oud oudh عود الند خشب العود اغاروود بخور كسر كيارا كينام kyara kynam bakhoor bukhoor",
+   "film": []
+  },
+  "oud-oil": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "seasia",
+    "sasia"
+   ],
+   "land": [
+    "الهند وجنوب شرق آسيا",
+    "India and Southeast Asia"
+   ],
+   "kind": "natural",
+   "alt": "oud oil dehn al oudh دهن عود تولة توله",
+   "film": []
+  },
+  "ambergris": {
+   "fam": [
+    "animal"
+   ],
+   "role": [],
+   "ext": [
+    "tincture"
+   ],
+   "reg": [
+    "sea"
+   ],
+   "land": [
+    "سواحل البحار",
+    "Sea coasts"
+   ],
+   "kind": "natural",
+   "alt": "ambergris امبر عمبر ambre gris عنبر رمادي ambregris ambergres",
+   "film": []
+  },
+  "labdanum": {
+   "fam": [
+    "balsamic"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "إسبانيا",
+    "Spain"
+   ],
+   "kind": "natural",
+   "alt": "labdanum cistus لابدانوم لابدنوم لادن قستوس",
+   "film": [
+    [
+     "Lnz6iK3og24",
+     "اللابدنوم"
+    ]
+   ]
+  },
+  "benzoin": {
+   "fam": [
+    "balsamic"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "seasia"
+   ],
+   "land": [
+    "لاوس وإندونيسيا",
+    "Laos and Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "benzoin جاوي بنزوين لبان جاوي",
+   "film": []
+  },
+  "vanilla": {
+   "fam": [
+    "gourmand",
+    "balsamic"
+   ],
+   "role": [],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "americas",
+    "africa"
+   ],
+   "land": [
+    "المكسيك، وأكثره من مدغشقر",
+    "Mexico; mostly grown in Madagascar"
+   ],
+   "kind": "natural",
+   "alt": "vanilla فانيليا ونيلا",
+   "film": [
+    [
+     "2nkbWpSv2iA",
+     "الفانيلا، الجزء الأول"
+    ],
+    [
+     "ol4pmbw4Xes",
+     "الفانيلا، الجزء الثاني"
+    ]
+   ]
+  },
+  "coumarin": {
+   "fam": [
+    "balsamic",
+    "herbal"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "coumarin tonka bean تونكا بين حبوب التونكا 91-64-5 كومارينا synthetic tobacco",
+   "film": [
+    [
+     "Ucz-3ZR1fa0",
+     "حبوب التونكا"
+    ]
+   ]
+  },
+  "rose": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "arabia"
+   ],
+   "land": [
+    "الطائف",
+    "Taif"
+   ],
+   "kind": "natural",
+   "alt": "rose taif ورد طايفي ورد",
+   "film": []
+  },
+  "luban": {
+   "fam": [
+    "balsamic",
+    "woody"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "arabia",
+    "africa"
+   ],
+   "land": [
+    "عُمان واليمن والصومال",
+    "Oman, Yemen and Somalia"
+   ],
+   "kind": "natural",
+   "alt": "luban frankincense olibanum لبان ذكر بخور كندر frankinsence frankinsense",
+   "film": []
+  },
+  "sandal": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "seasia"
+   ],
+   "land": [
+    "الهند وإندونيسيا",
+    "India and Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "sandalwood sandlewood صندل sandel",
+   "film": []
+  },
+  "patchouli": {
+   "fam": [
+    "woody",
+    "earthy"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "seasia"
+   ],
+   "land": [
+    "جنوب شرق آسيا",
+    "Southeast Asia"
+   ],
+   "kind": "natural",
+   "alt": "patchouli باتشولي باشولي بتشول باتشول",
+   "film": [
+    [
+     "XI8pLcsvrz0",
+     "الباتشولي"
+    ]
+   ]
+  },
+  "neroli": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "المغرب وتونس",
+    "Morocco and Tunisia"
+   ],
+   "kind": "natural",
+   "alt": "neroli orange blossom نيرولي نارنج زهر البرتقال حمضيات برتقال lemon citrus",
+   "film": [
+    [
+     "Dgf_nuKBJcN",
+     "النارنج"
+    ]
+   ]
+  },
+  "vetiver": {
+   "fam": [
+    "woody",
+    "earthy"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "americas"
+   ],
+   "land": [
+    "الهند وهايتي",
+    "India and Haiti"
+   ],
+   "kind": "natural",
+   "alt": "vetiver khus فيتيفر خسخس خس نجيل هندي",
+   "film": []
+  },
+  "concentration": {
+   "alt": "edp edt parfum بارفان تواليت كولونيا"
+  },
+  "niche": {
+   "alt": "niche نيش"
+  },
+  "oud-fake": {
+   "alt": "مغشوش مقلد اصلي fake"
+  },
+  "oud-types": {
+   "alt": "هندي كمبودي فيتنامي اندونيسي ماليزي لاوسي"
+  },
+  "oud-forms": {
+   "alt": "بخور معمول محسن دخون"
+  },
+  "musk": {
+   "fam": [
+    "musk",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "tincture",
+    "synth"
+   ],
+   "reg": [
+    "easia",
+    "sasia"
+   ],
+   "land": [
+    "جبال آسيا",
+    "Mountains of Asia"
+   ],
+   "kind": "natural",
+   "alt": "musk misk musc white musk deer musk muscone مسك مسج المسك مسك ابيض مسك أبيض دهن مسك غزال المسك مسك اسود",
+   "film": []
+  },
+  "saffron": {
+   "fam": [
+    "spice",
+    "herbal"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "tincture",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "sasia"
+   ],
+   "land": [
+    "إيران واليونان وكشمير",
+    "Iran, Greece and Kashmir"
+   ],
+   "kind": "natural",
+   "alt": "saffron safran zafran zaafaran za'faran kesar crocus safranal safraleine زعفران الزعفران زعفرن سافرانال سافرالين",
+   "film": []
+  },
+  "jasmine": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "sasia"
+   ],
+   "land": [
+    "مصر والهند",
+    "Egypt and India"
+   ],
+   "kind": "natural",
+   "alt": "jasmine jasmin grandiflorum sambac arabian jasmine full ful mogra chameli ياسمين ياسمين عربي فل الفل فل جازاني سمبك",
+   "film": []
+  },
+  "bergamot": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "press"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "كالابريا في إيطاليا",
+    "Calabria, Italy"
+   ],
+   "kind": "natural",
+   "alt": "bergamot bergamote bergamotto citrus bergamia برغموت برجموت برقموت بيرغموت بيرجموت حمضيات ليمون lemon citrus اترنج",
+   "film": []
+  }
+ }
+}

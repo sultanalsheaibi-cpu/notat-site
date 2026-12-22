@@ -1,0 +1,58 @@
+{
+ "citrus": [
+  "ليمون حمضي حمضيات برتقال يوسفي برغموت قريب فروت منعش انتعاش لومي",
+  "lemon citrus orange mandarin bergamot grapefruit fresh zesty lime summer"
+ ],
+ "fruit": [
+  "فاكهي فواكه فاكهه خوخ تفاح توت رمان مانجو فراوله كمثرى",
+  "fruity fruit peach apple berry berries pomegranate mango strawberry pear"
+ ],
+ "floral": [
+  "زهري زهور ورد وردي ياسمين فل زهر نيرولي بنفسج توليب كادي",
+  "floral flower flowers rose jasmine neroli violet tulip blossom tuberose lily"
+ ],
+ "green": [
+  "اخضر عشب شجر طازج مطر ندى شاي شاهي",
+  "green grass leafy leaves rain dew crisp tea"
+ ],
+ "herbal": [
+  "عشبي ريحان لافندر خزامى نعناع اعشاب شيح مريميه تبن",
+  "herbal basil lavender mint herbs sage hay aromatic"
+ ],
+ "spice": [
+  "بهاري بهارات هيل قرفه قرنفل زعفران فلفل زنجبيل",
+  "spicy spice spices cardamom cinnamon clove saffron pepper ginger safron cinamon"
+ ],
+ "woody": [
+  "خشبي خشب عود صندل ارز ارزيه غابه خشبيه",
+  "woody wood oud agarwood sandalwood cedar forest sandlewood oudh"
+ ],
+ "earthy": [
+  "ترابي تراب باتشولي فيتيفر جذور طحلب رمل",
+  "earthy earth soil patchouli vetiver roots moss"
+ ],
+ "balsamic": [
+  "بلسمي لبان راتنج عنبري لادن جاوي دافي دافيه شرقي عنبر ",
+  "balsamic frankincense resin resinous amber labdanum benzoin warm"
+ ],
+ "gourmand": [
+  "حلو حلاوه سكر فانيلا فانيليا كراميل عسل شوكولاته شوكولاتة قهوه لوز حليب تونكا حلوه حلوين",
+  "sweet sugar vanilla caramel honey chocolate coffee almond milk tonka gourmand"
+ ],
+ "smoky": [
+  "دخاني دخان بخور محروق تبغ حطب",
+  "smoky smoke incense burnt tobacco campfire bakhoor bukhoor"
+ ],
+ "animal": [
+  "حيواني جلد جلدي جلود",
+  "animalic leather suede"
+ ],
+ "marine": [
+  "بحري بحر ملح موج شاطي ماي",
+  "marine sea ocean salt salty beach aquatic water"
+ ],
+ "musk": [
+  "مسك مسكي نظيف نظافه صابون بودره بودري ناعم قطن غسيل",
+  "musk musky clean soap soapy powder powdery soft cotton laundry"
+ ]
+}

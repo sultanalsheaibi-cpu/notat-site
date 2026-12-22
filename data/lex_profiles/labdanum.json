@@ -1,0 +1,83 @@
+{
+ "id": "labdanum",
+ "src": [
+  [
+   "Osmetheca: Labdanum",
+   "https://osmetheca.be/en/encyclopedia/labdanum.html"
+  ],
+  [
+   "Givaudan: Labdanum Resinoid Spain",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/labdanum-resinoid-spain"
+  ],
+  [
+   "Gago et al. (2025), Molecules 30, 4425",
+   "https://www.mdpi.com/1420-3049/30/22/4425"
+  ],
+  [
+   "DirectPCW: Labdanum Absolute",
+   "https://directpcw.com/en/products/labdanum-absolue"
+  ],
+  [
+   "Eden Botanicals: Labdanum Absolute, Clear",
+   "https://edenbotanicals.com/labdanum-absolute-clear.html"
+  ],
+  [
+   "ScenTree: Labdanum absolute",
+   "https://www.scentree.co/en/Labdanum_absolute.html"
+  ]
+ ],
+ "form": [
+  "مطلق أو ريزينويد من صمغ النبتة",
+  "Absolute or resinoid from the plant's gum"
+ ],
+ "layers": {
+  "top": [
+   "راتنج وبلسم، مثل غابة صنوبر دافية بعد المطر. [1] وفي المطلق لمسة عشبية خفيفة، عند Eden Botanicals. [5]",
+   "Resin and balsam, like a warm pine wood after rain. [1] Eden Botanicals finds a slight herbal touch in the absolute. [5]"
+  ],
+  "heart": [
+   "عنبر وجلد، ومعهم دخان وعسل ولمسة حيوانية خفيفة. [1] وGivaudan تقول إن الريزينويد فيه دخان وتبغ أكثر من المطلق. [2]",
+   "Amber and leather with smoke, honey and a slight animal touch. [1] Givaudan says the resinoid is smokier, with more tobacco, than the absolute. [2]"
+  ],
+  "base": [
+   "دافية وبودرية وتطوّل. [1]",
+   "Warm, powdery and slow to fade. [1]"
+  ]
+ },
+ "lasting": [
+  "موسوعة Osmetheca تقول 12 ساعة وأكثر على البشرة، وفي موضع ثاني من 10 إلى 14 ساعة للريزينويد. [1]",
+  "The online encyclopedia Osmetheca says 12 hours or more on skin, and elsewhere on the page 10 to 14 hours for the resinoid. [1]"
+ ],
+ "part": {
+  "t": [
+   "شعيرات الورقة",
+   "The leaf hairs"
+  ],
+  "d": [
+   "شعيرات على وجهي الورقة، وأكثرها في الأوراق الصغيرة، تفرز الصمغ، ويزيد في الصيف. [3] وموسوعة Osmetheca تذكر الأغصان الصغيرة بعد. [1] والمشمشي في الرسمة رؤوس الشعيرات اللي تفرزه.",
+   "Hairs on both faces of the leaf, mostly on young leaves, give out the gum, with a summer peak. [3] Osmetheca adds the young twigs. [1] The apricot in the drawing marks the hair tips that release it."
+  ]
+ },
+ "mols": null,
+ "molnote": [
+  "ما لقينا دراسة شم تحدد أي جزيء يعطي اللابدانوم ريحته. موسوعة Osmetheca تعدّد مكوّناته، مثل ألفا باينين والفيريديفلورول، بدون ترتيب حسب قوة الريحة. [1]",
+  "We found no smell study that says which molecule gives labdanum its scent. Osmetheca lists constituents such as alpha-pinene and viridiflorol, without ranking them by smell. [1]"
+ ],
+ "price": {
+  "fig": "€355",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو واحد من المطلق عند بائع واحد، شامل الضريبة: DirectPCW بـ355 يورو. [4]",
+   "List price of a 1 kg pack of the absolute from one seller, tax included: DirectPCW, €355. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-22"
+ },
+ "safety": [
+  "ScenTree تقول ما عليه معيار من IFRA في التعديل 51، وتذكر من مكوّناته مواد مسببة للحساسية: ألفا بينين واليوجينول وأسيتات الليناليل. [6]",
+  "ScenTree finds no IFRA standard for it in the 51st Amendment, and lists allergens among its components: alpha-pinene, eugenol and linalyl acetate. [6]"
+ ]
+}

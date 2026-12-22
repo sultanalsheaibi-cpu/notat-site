@@ -1,0 +1,135 @@
+{
+ "id": "luban",
+ "src": [
+  [
+   "Hermitage Oils: Frankincense Green Sacra",
+   "https://hermitageoils.com/product/frankincense-green-sacra-essential-oil"
+  ],
+  [
+   "A Scent a Day: Royal Green Hojari",
+   "https://ascentaday.wordpress.com/tag/royal-green-hojari/"
+  ],
+  [
+   "Niebler and Büttner (2015), Phytochemistry 109 (abstract)",
+   "https://cris.fau.de/publications/117716984"
+  ],
+  [
+   "PMC6245470: Boswellia sacra oil from Dhofar",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245470/"
+  ],
+  [
+   "Cerutti-Delasalle et al. (2016), Angewandte Chemie: olibanic acids",
+   "https://iris.unito.it/retrieve/e27ce42c-a0b5-2581-e053-d805fe0acbaa/Olibanic_OA.pdf"
+  ],
+  [
+   "PMC7541518: resin ducts in Boswellia sacra bark",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7541518"
+  ],
+  [
+   "Nature In Bottle: Frankincense Sacra",
+   "https://www.natureinbottle.com/product/frankincense_sacra_essential_oil"
+  ],
+  [
+   "Bulk Naturals: Sacred Frankincense Oil, safety data sheet (2023)",
+   "https://cdn.shopify.com/s/files/1/0555/5421/2003/files/SDS_-_Sacred_Frankincense_Essential_Oil_181cf118-0795-4105-ba95-795eafb83eba.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ]
+ ],
+ "form": [
+  "زيت الراتنج المقطّر",
+  "Distilled resin oil"
+ ],
+ "layers": {
+  "top": [
+   "ليمون أخضر محلّى وعسل، عند Hermitage. [1] ومراجعة مستقلة لزيت ثاني تصفه كافوري مثل الأوكالبتوس، مع حمضيات وصنوبر. [2]",
+   "Candied green lemon and honey, says Hermitage. [1] An independent review of another oil finds it camphor-like, close to eucalyptus, with citrus and pine. [2]"
+  ],
+  "heart": [
+   "راتنج دافي فيه لمسة زهور وخشب، وبعدها بهار خفيف. [1]",
+   "Warm resin with floral and woody touches, then a trace of spice. [1]"
+  ],
+  "base": [
+   "بعد 8 ساعات تهدأ الريحة: صنوبر ودخان وراتنج ناعم، وحمضيات خفيفة. [2]",
+   "By 8 hours it is softer: pine, smoke, gentle resin and a little citrus. [2]"
+  ]
+ },
+ "lasting": [
+  "Hermitage تقول من 4 إلى 5 ساعات على البشرة، وأكثر من 24 ساعة على شريط الشم. [1] والمراجعة المستقلة لقت أثر الزيت الثاني باقي بعد 8 ساعات. [2]",
+  "Hermitage says 4 to 5 hours on skin and over 24 hours on a blotter. [1] The independent reviewer could still smell the other oil at 8 hours. [2]"
+ ],
+ "part": {
+  "t": [
+   "قنوات الراتنج في اللحاء",
+   "The resin ducts in the bark"
+  ],
+  "d": [
+   "الراتنج يطلع من جروح اللحاء، وأغلب قنواته في الجزء الداخلي من لحاء الشجرة. [6]",
+   "The resin comes out where the bark is cut, and most of its ducts lie in the inner bark. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "من المركّبات الأساسية في ريحة الراتنج، باختبار شم على عينات من عُمان والصومال. [3] ونسبته 5.3٪ في زيت من ظفار. [4]",
+    "One of the key odorants of the resin, by smelling tests on samples from Oman and Somalia. [3] It made up 5.3% of an oil from Dhofar. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "بيتا ميرسين",
+    "β-Myrcene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC(=CCCC(=C)C=C)C",
+   "d": [
+    "من المركّبات الأساسية في الدراسة نفسها. [3] ونسبته 6.9٪ في زيت ظفار. [4]",
+    "Another key odorant in the same study. [3] It made up 6.9% of the Dhofar oil. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,93.7 L 66.5,111.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 66.5,111.7 L 103.3,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 73.8,114.9 L 104.3,91.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 103.3,84.0 L 145.8,102.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 145.8,102.0 L 182.7,74.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 182.7,74.2 L 225.2,92.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 225.7,96.2 L 264.1,67.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 221.5,90.6 L 259.9,61.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 225.2,92.2 L 230.8,138.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 230.8,138.0 L 273.3,156.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 237.2,133.2 L 276.0,149.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-1 atom-9' d='M 66.5,111.7 L 72.1,157.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 101.5,85.3 L 103.3,84.0 L 105.5,84.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.7,101.1 L 145.8,102.0 L 147.7,100.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 180.8,75.6 L 182.7,74.2 L 184.8,75.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 223.0,91.3 L 225.2,92.2 L 225.4,94.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.5,135.7 L 230.8,138.0 L 232.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "حمض الأوليبانيك (ترانس)",
+    "trans-Olibanic acid"
+   ],
+   "f": "C12H22O2",
+   "smiles": "CCCCCCCC[C@H]1C[C@@H]1C(=O)O",
+   "d": [
+    "كميته قليلة جدًا، بس هو وشبيهه «سيس» يعطون القاعدة اللي تذكّر ببخور الكنايس القديمة. ثبت بالشم وبالتصنيع، على زيت Boswellia carterii. [5]",
+    "Present only in traces, yet with its cis form it gives the base note that recalls old churches. Shown by smelling and by synthesis, on Boswellia carterii oil. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,95.0 L 44.3,114.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 44.3,114.2 L 71.1,106.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 71.1,106.2 L 91.4,125.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 91.4,125.4 L 118.2,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 118.2,117.5 L 138.5,136.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.5,136.7 L 165.3,128.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 165.3,128.7 L 185.6,147.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 209.0,140.7 L 209.2,141.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 205.6,141.4 L 205.9,142.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 202.1,142.1 L 202.6,143.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 198.7,142.8 L 199.4,145.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 195.3,143.5 L 196.1,146.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 191.8,144.2 L 192.8,147.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-8 atom-7' d='M 188.4,144.9 L 189.6,149.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 212.4,140.0 L 239.6,146.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 239.6,146.5 L 231.6,119.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 231.6,119.7 L 235.9,93.1 L 240.6,91.8 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-11 atom-11 atom-12' d='M 240.5,91.8 L 223.8,76.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 237.6,94.8 L 220.9,79.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 238.1,92.5 L 260.4,85.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-10 atom-8' d='M 231.6,119.7 L 212.4,140.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 43.3,113.2 L 44.3,114.2 L 45.6,113.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 69.8,106.6 L 71.1,106.2 L 72.1,107.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 90.4,124.5 L 91.4,125.4 L 92.7,125.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 116.9,117.9 L 118.2,117.5 L 119.2,118.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.5,135.7 L 138.5,136.7 L 139.9,136.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 164.0,129.1 L 165.3,128.7 L 166.3,129.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.8,140.3 L 212.4,140.0 L 213.4,139.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.3,146.1 L 239.6,146.5 L 239.2,145.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 232.0,121.0 L 231.6,119.7 L 230.7,120.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 214.2 73.3\nQ 214.2 71.4, 215.1 70.3\nQ 216.1 69.2, 217.8 69.2\nQ 219.6 69.2, 220.5 70.3\nQ 221.5 71.4, 221.5 73.3\nQ 221.5 75.2, 220.5 76.3\nQ 219.6 77.4, 217.8 77.4\nQ 216.1 77.4, 215.1 76.3\nQ 214.2 75.2, 214.2 73.3\nM 217.8 76.5\nQ 219.0 76.5, 219.7 75.7\nQ 220.3 74.9, 220.3 73.3\nQ 220.3 71.7, 219.7 70.9\nQ 219.0 70.1, 217.8 70.1\nQ 216.6 70.1, 216.0 70.9\nQ 215.3 71.7, 215.3 73.3\nQ 215.3 74.9, 216.0 75.7\nQ 216.6 76.5, 217.8 76.5\n' fill='currentColor'/>\n<path class='atom-13' d='M 261.3 84.5\nQ 261.3 82.6, 262.2 81.6\nQ 263.2 80.5, 264.9 80.5\nQ 266.7 80.5, 267.6 81.6\nQ 268.6 82.6, 268.6 84.5\nQ 268.6 86.4, 267.6 87.5\nQ 266.7 88.6, 264.9 88.6\nQ 263.2 88.6, 262.2 87.5\nQ 261.3 86.5, 261.3 84.5\nM 264.9 87.7\nQ 266.1 87.7, 266.8 86.9\nQ 267.5 86.1, 267.5 84.5\nQ 267.5 83.0, 266.8 82.2\nQ 266.1 81.4, 264.9 81.4\nQ 263.7 81.4, 263.1 82.2\nQ 262.4 83.0, 262.4 84.5\nQ 262.4 86.1, 263.1 86.9\nQ 263.7 87.7, 264.9 87.7\n' fill='currentColor'/>\n<path class='atom-13' d='M 269.8 80.6\nL 270.9 80.6\nL 270.9 84.0\nL 274.9 84.0\nL 274.9 80.6\nL 276.0 80.6\nL 276.0 88.5\nL 274.9 88.5\nL 274.9 84.8\nL 270.9 84.8\nL 270.9 88.5\nL 269.8 88.5\nL 269.8 80.6\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "أكثر مركّب في زيت ظفار هو الليمونين، 33.5٪، [4] وما هو من المركّبات الأساسية اللي سمّتها دراسة الشم. [3]",
+  "The most abundant compound in the Dhofar oil is limonene, 33.5%, [4] but the smelling study does not name it as a key odorant. [3]"
+ ],
+ "price": {
+  "fig": "€1,900",
+  "unit": [
+   "للكيلو، سعر معلن بدون ضريبة",
+   "per kilo, list price before VAT"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو واحد من الزيت العُماني الأخضر عند Hermitage، وتسميه سعر جملة. [1] وفيه أرخص بكثير: زيت عُماني من نفس النوع عند Nature In Bottle بـ126.87 دولار للكيلو بعد خصم، وما نعرف هل الجودة وحدة. [7]",
+   "List price of a 1 kg pack of green Omani oil at Hermitage, which calls it a wholesale price. [1] Far cheaper oil exists: Omani oil of the same species at Nature In Bottle, $126.87 a kilo on sale; we cannot tell whether the quality is equal. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-22"
+ },
+ "safety": [
+  "زيت Boswellia sacra المركّز يهيّج الجلد، وممكن يسبب حساسية، حسب نشرة السلامة عند Bulk Naturals. [8]\nوالاتحاد الأوروبي يعدّ البينين، وهو من مكوّناته، من مسببات حساسية العطور. لازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]",
+  "Undiluted Boswellia sacra oil irritates skin and may cause an allergic reaction, according to the Bulk Naturals safety data sheet. [8]\nThe EU lists pinene, one of its components, as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9]"
+ ]
+}

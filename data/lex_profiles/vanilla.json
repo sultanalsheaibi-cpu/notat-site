@@ -1,0 +1,102 @@
+{
+ "id": "vanilla",
+ "src": [
+  [
+   "The Perfumer's World: Vanilla Absolute",
+   "https://www.perfumersworld.com/view.php?pro_id=8VW08619"
+  ],
+  [
+   "Enfleurage: Vanilla Absolute",
+   "https://enfleurage.com/vanilla-absolute/"
+  ],
+  [
+   "Tran et al. (2024), J. Agric. Food Chem.",
+   "https://pubmed.ncbi.nlm.nih.gov/39141612/"
+  ],
+  [
+   "Pérez Silva et al. (2006), Food Chemistry",
+   "https://agritrop.cirad.fr/533732/"
+  ],
+  [
+   "EU Regulation 2023/1545, fragrance allergens",
+   "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+  ],
+  [
+   "Odoux et al. (2003), Localization of β-D-Glucosidase Activity and Glucovanillin in Vanilla Bean, Annals of Botany",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4257512/"
+  ],
+  [
+   "Species+: Vanilla (CITES listing)",
+   "https://speciesplus.net/api/v1/taxon_concepts/13242"
+  ]
+ ],
+ "form": [
+  "أبسلوت القرون، مستخلص بالمذيب",
+  "Pod absolute, solvent extracted"
+ ],
+ "layers": {
+  "top": [
+   "فانيلا ظاهرة من البداية، ومعها طرف دخاني فيه شي من القطران. [1]",
+   "Vanilla from the start, with a smoky edge that has a little tar in it. [1]"
+  ],
+  "heart": [
+   "خشب مع لمسة زهرة الأوركيد. [1]",
+   "Wood with a touch of orchid flower. [1]"
+  ],
+  "base": [
+   "حلاوة غنية فيها خشب وتبغ ولمسة حيوانية. وطابعها ما يتغير كثير وهي تتبخر ببطء. [2]",
+   "Rich sweetness with wood, tobacco and an animal touch. Its character changes little as it slowly evaporates. [2]"
+  ]
+ },
+ "lasting": [
+  "400 ساعة على شريط الشم حسب البائع The Perfumer's World، وبدون شرح لطريقة القياس. [1] ما لقينا رقم موثّق على البشرة.",
+  "400 hours on a blotter according to the seller, The Perfumer's World, with no method given. [1] We found no documented figure for skin."
+ ],
+ "part": {
+  "t": [
+   "القرون بعد المعالجة",
+   "The cured pods"
+  ],
+  "d": [
+   "دراسة عام 2006 استخلصت مواد الريحة من قرون فانيلا معالجة. [4] والمشمشي في الرسمة صفيحة داخل القرن حول البذور: فيها تتجمع المادة اللي يطلع منها الفانيلين. [6]",
+   "A 2006 study drew the odour compounds out of cured vanilla pods. [4] The apricot in the drawing is the placental tissue around the seeds, where the substance that turns into vanillin gathers. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الفانيلين",
+    "Vanillin"
+   ],
+   "f": "C8H8O3",
+   "smiles": "COC1=C(C=CC(=C1)C=O)O",
+   "d": [
+    "دراسة عام 2024 جمعت الشم مع القياس، وطلع أهم مركّب في ريحة القرون، خصوصًا في نوع V. planifolia. [3]",
+    "A 2024 study that paired smelling with measurement found it the most important odorant in the pods, above all in V. planifolia. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 254.1,189.7 L 253.6,148.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 245.2,134.1 L 209.0,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 209.0,113.8 L 208.4,62.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 201.3,109.5 L 200.8,67.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 208.4,62.8 L 163.9,37.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 163.9,37.9 L 120.0,63.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.0,46.7 L 127.8,68.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 120.0,63.9 L 120.7,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 120.7,114.9 L 165.2,139.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 128.3,110.4 L 165.1,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 120.7,114.9 L 76.8,141.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 76.8,141.0 L 40.7,120.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 76.7,132.1 L 44.4,114.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-3 atom-10' d='M 208.4,62.8 L 243.9,41.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-2' d='M 165.2,139.9 L 209.0,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 166.1,39.1 L 163.9,37.9 L 161.7,39.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.2,62.6 L 120.0,63.9 L 120.1,66.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 162.9,138.6 L 165.2,139.9 L 167.4,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 79.0,139.7 L 76.8,141.0 L 75.0,140.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 246.9 138.8\nQ 246.9 135.3, 248.6 133.4\nQ 250.3 131.4, 253.5 131.4\nQ 256.7 131.4, 258.4 133.4\nQ 260.1 135.3, 260.1 138.8\nQ 260.1 142.3, 258.4 144.3\nQ 256.7 146.3, 253.5 146.3\nQ 250.3 146.3, 248.6 144.3\nQ 246.9 142.3, 246.9 138.8\nM 253.5 144.6\nQ 255.7 144.6, 256.9 143.2\nQ 258.1 141.7, 258.1 138.8\nQ 258.1 136.0, 256.9 134.5\nQ 255.7 133.1, 253.5 133.1\nQ 251.3 133.1, 250.1 134.5\nQ 248.9 135.9, 248.9 138.8\nQ 248.9 141.7, 250.1 143.2\nQ 251.3 144.6, 253.5 144.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 27.6 112.7\nQ 27.6 109.3, 29.3 107.3\nQ 31.0 105.4, 34.2 105.4\nQ 37.4 105.4, 39.1 107.3\nQ 40.9 109.3, 40.9 112.7\nQ 40.9 116.2, 39.1 118.2\nQ 37.4 120.2, 34.2 120.2\nQ 31.0 120.2, 29.3 118.2\nQ 27.6 116.3, 27.6 112.7\nM 34.2 118.6\nQ 36.4 118.6, 37.6 117.1\nQ 38.8 115.6, 38.8 112.7\nQ 38.8 109.9, 37.6 108.5\nQ 36.4 107.0, 34.2 107.0\nQ 32.0 107.0, 30.8 108.4\nQ 29.6 109.9, 29.6 112.7\nQ 29.6 115.6, 30.8 117.1\nQ 32.0 118.6, 34.2 118.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 245.6 36.8\nQ 245.6 33.3, 247.3 31.4\nQ 249.0 29.5, 252.2 29.5\nQ 255.4 29.5, 257.1 31.4\nQ 258.8 33.3, 258.8 36.8\nQ 258.8 40.3, 257.1 42.3\nQ 255.4 44.3, 252.2 44.3\nQ 249.0 44.3, 247.3 42.3\nQ 245.6 40.3, 245.6 36.8\nM 252.2 42.7\nQ 254.4 42.7, 255.6 41.2\nQ 256.8 39.7, 256.8 36.8\nQ 256.8 34.0, 255.6 32.5\nQ 254.4 31.1, 252.2 31.1\nQ 250.0 31.1, 248.8 32.5\nQ 247.6 33.9, 247.6 36.8\nQ 247.6 39.7, 248.8 41.2\nQ 250.0 42.7, 252.2 42.7\n' fill='currentColor'/>\n<path class='atom-10' d='M 261.1 29.6\nL 263.1 29.6\nL 263.1 35.8\nL 270.4 35.8\nL 270.4 29.6\nL 272.4 29.6\nL 272.4 44.1\nL 270.4 44.1\nL 270.4 37.4\nL 263.1 37.4\nL 263.1 44.1\nL 261.1 44.1\nL 261.1 29.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الغواياكول",
+    "Guaiacol"
+   ],
+   "f": "C7H8O2",
+   "smiles": "COC1=CC=CC=C1O",
+   "d": [
+    "كميته أقل بكثير من الفانيلين، لكن دراسة بالشم عام 2006 لقت قوته قريبة منه. [4]",
+    "There is far less of it than vanillin, yet a 2006 smelling study found it about as strong. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 58.9,125.7 L 90.6,150.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 107.2,154.0 L 146.3,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 146.3,138.5 L 186.3,170.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 154.5,135.2 L 187.6,161.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 186.3,170.1 L 233.7,151.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 233.7,151.3 L 241.1,100.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.8,145.8 L 232.9,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 241.1,100.8 L 201.1,69.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 201.1,69.2 L 153.7,88.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 199.8,77.9 L 160.6,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 153.7,88.0 L 122.0,63.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-2' d='M 153.7,88.0 L 146.3,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 184.3,168.5 L 186.3,170.1 L 188.7,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 231.3,152.2 L 233.7,151.3 L 234.1,148.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.7,103.3 L 241.1,100.8 L 239.1,99.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.1,70.8 L 201.1,69.2 L 198.7,70.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 92.3 157.4\nQ 92.3 153.9, 94.0 152.0\nQ 95.7 150.0, 98.9 150.0\nQ 102.1 150.0, 103.8 152.0\nQ 105.6 153.9, 105.6 157.4\nQ 105.6 160.9, 103.8 162.9\nQ 102.1 164.9, 98.9 164.9\nQ 95.7 164.9, 94.0 162.9\nQ 92.3 160.9, 92.3 157.4\nM 98.9 163.2\nQ 101.1 163.2, 102.3 161.8\nQ 103.5 160.3, 103.5 157.4\nQ 103.5 154.5, 102.3 153.1\nQ 101.1 151.7, 98.9 151.7\nQ 96.7 151.7, 95.5 153.1\nQ 94.3 154.5, 94.3 157.4\nQ 94.3 160.3, 95.5 161.8\nQ 96.7 163.2, 98.9 163.2\n' fill='currentColor'/>\n<path class='atom-8' d='M 92.8 49.3\nL 94.7 49.3\nL 94.7 55.4\nL 102.1 55.4\nL 102.1 49.3\nL 104.1 49.3\nL 104.1 63.7\nL 102.1 63.7\nL 102.1 57.0\nL 94.7 57.0\nL 94.7 63.7\nL 92.8 63.7\nL 92.8 49.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 107.0 56.4\nQ 107.0 53.0, 108.8 51.0\nQ 110.5 49.1, 113.7 49.1\nQ 116.9 49.1, 118.6 51.0\nQ 120.3 53.0, 120.3 56.4\nQ 120.3 60.0, 118.6 62.0\nQ 116.8 63.9, 113.7 63.9\nQ 110.5 63.9, 108.8 62.0\nQ 107.0 60.0, 107.0 56.4\nM 113.7 62.3\nQ 115.9 62.3, 117.1 60.8\nQ 118.3 59.3, 118.3 56.4\nQ 118.3 53.6, 117.1 52.2\nQ 115.9 50.7, 113.7 50.7\nQ 111.5 50.7, 110.3 52.2\nQ 109.1 53.6, 109.1 56.4\nQ 109.1 59.4, 110.3 60.8\nQ 111.5 62.3, 113.7 62.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الدراستان على القرون، مو على الأبسلوت. ودراسة 2006 لقت 26 مركّب له ريحة، فالفانيلين ما هو كل القصة. [4]",
+  "Both studies tested pods, not the absolute. The 2006 one found 26 compounds with a smell, so vanillin is not the whole story. [4]"
+ ],
+ "price": null,
+ "safety": [
+  "الاتحاد الأوروبي يحط الفانيلين في قائمة مسببات حساسية العطور. لازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [5]\nونبتة الفانيلا مدرجة في الملحق الثاني من CITES، وثمار المزروع منها مستثناة. [7]",
+  "The EU lists vanillin as a fragrance allergen. It must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [5]\nVanilla plants are listed in CITES Appendix II; the fruits of cultivated plants are exempt. [7]"
+ ]
+}

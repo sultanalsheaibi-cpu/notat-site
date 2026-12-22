@@ -1,0 +1,118 @@
+{
+ "id": "musk",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Musk",
+   "https://www.arctanderonline.com/material/ARC-0330"
+  ],
+  [
+   "Premiere Peau: Muscone",
+   "https://premierepeau.com/pages/glossary-terms/muscone"
+  ],
+  [
+   "Sato-Akuhara et al. (2016), Journal of Neuroscience 36, 4482",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601836"
+  ],
+  [
+   "Cotton (2011), Muscone, Molecule of the Month, University of Bristol",
+   "https://www.chm.bris.ac.uk/motm/muscone/musconeh.htm"
+  ],
+  [
+   "Premiere Peau: Galaxolide",
+   "https://premierepeau.com/pages/glossary-terms/galaxolide"
+  ],
+  [
+   "WWF & TRAFFIC (2007), Moschustier (Moschus spp.), background paper",
+   "https://www.wwf.at/wp-content/cms_documents/moschustier.pdf"
+  ],
+  [
+   "CITES: Annexes I, II et III, valid from 5 March 2026 (French edition)",
+   "https://cites.org/sites/default/files/fra/app/2026/F-Appendices-2026-03-05.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 2023/1545, fragrance allergens",
+   "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+  ],
+  [
+   "SFDA (May 2022): دليل تنظيم منتجات المسك والعنبر (guide to musk and ambergris products, in Arabic)",
+   "https://beta.sfda.gov.sa/sites/default/files/2022-05/%D8%AF%D9%84%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D9%83-%D9%88-%D8%A7%D9%84%D8%B9%D9%86%D8%A8%D8%B1.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ]
+ ],
+ "form": [
+  "الموسكون، جزيء المسك الأساسي",
+  "muscone, the main musk molecule"
+ ],
+ "layers": {
+  "top": [
+   "الموسكون، ناعم وحلو وفيه بودرة، عند دار العطور Premiere Peau. [2]",
+   "Muscone is soft, sweet and powdery, says the perfume house Premiere Peau. [2]"
+  ],
+  "heart": [
+   "بعد كم ساعة يبان المسك أكثر، ومعه لمسة دهنية طبيعية. [2]",
+   "After a few hours the musk comes forward, with a natural, fatty touch. [2]"
+  ],
+  "base": [
+   "بعد أيام يبقى الطابع الحيواني. [2] وArctander يصف المسك الطبيعي نفسه عمومًا: حيواني وحلو، وفيه لمسة تشبه الأمينات. [1]",
+   "Days later the animal side remains. [2] Arctander describes natural musk itself, overall, as animal and sweet, with a slight amine-like touch. [1]"
+  ]
+ },
+ "lasting": [
+  "Arctander يقول إن ريحة المسك الطبيعي ثابتة جدًا، وما ذكر رقم. [1]",
+  "Arctander calls the smell of natural musk very persistent, without a figure. [1]"
+ ],
+ "part": {
+  "t": [
+   "كيس في بطن الذكر",
+   "A pouch on the male's belly"
+  ],
+  "d": [
+   "الغدة عند الذكور بس، في كيس بين السرّة والأعضاء التناسلية، وفيه ينضج المسك ويصير حبيبات بنية محمرّة. [6] والمشمشي في الرسمة يبيّن الحبيبات داخل الكيس.",
+   "Only males have the gland. It sits in a pouch between the navel and the genitals, where musk ripens into reddish-brown grains. [6] The apricot in the drawing marks the grains inside the pouch."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الموسكون",
+    "Muscone"
+   ],
+   "f": "C16H30O",
+   "smiles": "C[C@@H]1CCCCCCCCCCCCC(=O)C1",
+   "d": [
+    "الطبيعي والمصنّع: أهم رائحة في إفراز أيل المسك، ومعروف بهذا من عام 1906. [3] ويُصنع كذلك في المختبر. [4]",
+    "Natural and synthetic: the main odorant of musk deer secretion, reported as such in 1906. [3] It is also made in the laboratory. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-1 atom-0' d='M 82.6,147.2 L 48.6,165.5 L 46.3,160.2 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-1 atom-1 atom-2' d='M 82.6,147.2 L 105.2,178.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.2,178.3 L 138.5,197.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.5,197.6 L 176.8,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 176.8,201.6 L 213.3,189.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 213.3,189.7 L 241.9,164.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 241.9,164.0 L 257.6,128.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 257.6,128.8 L 257.6,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 257.6,90.4 L 241.9,55.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 241.9,55.2 L 213.3,29.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 213.3,29.5 L 176.8,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 176.8,17.6 L 138.5,21.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 138.5,21.6 L 105.2,40.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 105.2,40.9 L 82.6,72.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 84.3,69.6 L 54.9,56.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 82.0,74.9 L 52.5,61.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-14 atom-16' d='M 82.6,72.0 L 74.6,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-1' d='M 74.6,109.6 L 82.6,147.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 83.7,148.8 L 82.6,147.2 L 82.2,145.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 104.1,176.8 L 105.2,178.3 L 106.8,179.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.8,196.6 L 138.5,197.6 L 140.4,197.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 174.8,201.4 L 176.8,201.6 L 178.6,201.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 211.5,190.3 L 213.3,189.7 L 214.8,188.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.5,165.3 L 241.9,164.0 L 242.7,162.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 256.8,130.6 L 257.6,128.8 L 257.6,126.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 257.6,92.3 L 257.6,90.4 L 256.8,88.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.7,57.0 L 241.9,55.2 L 240.5,53.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.8,30.8 L 213.3,29.5 L 211.5,28.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.6,18.2 L 176.8,17.6 L 174.8,17.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 140.4,21.4 L 138.5,21.6 L 136.8,22.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.8,39.9 L 105.2,40.9 L 104.1,42.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 83.7,70.4 L 82.6,72.0 L 82.2,73.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 75.0,107.7 L 74.6,109.6 L 75.0,111.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 42.4 56.4\nQ 42.4 53.7, 43.7 52.3\nQ 45.0 50.8, 47.4 50.8\nQ 49.8 50.8, 51.1 52.3\nQ 52.4 53.7, 52.4 56.4\nQ 52.4 59.0, 51.1 60.5\nQ 49.8 62.0, 47.4 62.0\nQ 45.0 62.0, 43.7 60.5\nQ 42.4 59.0, 42.4 56.4\nM 47.4 60.8\nQ 49.1 60.8, 50.0 59.7\nQ 50.9 58.5, 50.9 56.4\nQ 50.9 54.2, 50.0 53.1\nQ 49.1 52.1, 47.4 52.1\nQ 45.8 52.1, 44.9 53.1\nQ 44.0 54.2, 44.0 56.4\nQ 44.0 58.6, 44.9 59.7\nQ 45.8 60.8, 47.4 60.8\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الجالاكسولايد (مصنّع)",
+    "Galaxolide (synthetic)"
+   ],
+   "f": "C18H26O",
+   "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+   "d": [
+    "مصنّع بالكامل، ومن عائلة كيميائية ثانية. ريحته نظيفة وحلوة، فيها زهر وخشب. [5] وريحته النظيفة صارت هي صورة «المسك الأبيض» عند الناس. [4]",
+    "Fully synthetic, and from another chemical family. It smells clean and sweet, floral and woody. [5] Its clean smell came to stand for “white musk”. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 244.3,180.3 L 240.5,138.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 240.5,138.9 L 274.4,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 274.4,114.9 L 271.3,81.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 263.8,70.4 L 232.8,56.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 232.8,56.1 L 198.9,80.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 198.9,80.2 L 161.1,62.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 193.0,84.3 L 161.8,70.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 161.1,62.8 L 127.2,86.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 127.2,86.8 L 131.0,128.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 133.7,89.8 L 136.9,124.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 131.0,128.2 L 168.8,145.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 168.8,145.6 L 202.7,121.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 168.1,138.4 L 196.2,118.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-11' d='M 131.0,128.2 L 92.8,144.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 92.8,144.7 L 65.4,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 65.4,113.4 L 86.6,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 86.6,77.7 L 100.0,38.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 86.6,77.7 L 48.9,60.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-12 atom-16' d='M 65.4,113.4 L 24.0,117.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-17' d='M 92.8,144.7 L 58.9,168.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-11 atom-18' d='M 92.8,144.7 L 113.2,180.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-10 atom-1' d='M 202.7,121.6 L 240.5,138.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-19 atom-10 atom-5' d='M 202.7,121.6 L 198.9,80.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-20 atom-13 atom-7' d='M 86.6,77.7 L 127.2,86.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 272.7,116.1 L 274.4,114.9 L 274.3,113.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 234.4,56.8 L 232.8,56.1 L 231.1,57.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.0,63.7 L 161.1,62.8 L 159.4,64.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 166.9,144.7 L 168.8,145.6 L 170.5,144.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 265.2 73.5\nQ 265.2 70.7, 266.6 69.1\nQ 268.0 67.5, 270.6 67.5\nQ 273.2 67.5, 274.6 69.1\nQ 276.0 70.7, 276.0 73.5\nQ 276.0 76.4, 274.6 78.0\nQ 273.2 79.6, 270.6 79.6\nQ 268.0 79.6, 266.6 78.0\nQ 265.2 76.4, 265.2 73.5\nM 270.6 78.3\nQ 272.4 78.3, 273.4 77.1\nQ 274.3 75.9, 274.3 73.5\nQ 274.3 71.2, 273.4 70.1\nQ 272.4 68.9, 270.6 68.9\nQ 268.8 68.9, 267.8 70.0\nQ 266.9 71.2, 266.9 73.5\nQ 266.9 75.9, 267.8 77.1\nQ 268.8 78.3, 270.6 78.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "«المسك» اسم ريحة قبل ما يكون اسم مادة: جزيئات أشكالها مختلفة نشمها كلها مسك. [3]",
+  "“Musk” names a smell more than one substance: molecules of very different shapes all smell musky to us. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "المسك الطبيعي: أيل المسك كله تحت اتفاقية CITES. جماعات أفغانستان وبوتان والهند وميانمار ونيبال وباكستان في الملحق الأول، والباقي في الملحق الثاني. [7] والملحق الأول يعني منع التجارة الدولية التجارية، والثاني يسمح بها بتصريح رسمي بس. [6]\nالمسك المصنّع: IFRA تمنع مسك الزايلين والأمبريت والموسكين والتيبيتين. [8]\nوالاتحاد الأوروبي يلزم بكتابة الجالاكسولايد والهكساديكانولاكتون على الملصق إذا زاد الواحد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nفي السعودية، دليل هيئة الغذاء والدواء (مايو 2022) يمنع مسك الأمبريت والتيبيتين، ويقيّد مسك الكيتون والزايلين، ويمنع الادعاءات الطبية على العطور اللي فيها مسك. [10]\nواللائحة الأوروبية تمنع الأمبريت والتيبيتين والموسكين، وتحدّ في العطر مسك الزايلين بـ1.0٪ والكيتون بـ1.4٪. [11]",
+  "Natural musk: every musk deer is covered by CITES. The populations of Afghanistan, Bhutan, India, Myanmar, Nepal and Pakistan are in Appendix I, all others in Appendix II. [7] Appendix I bars international commercial trade; Appendix II allows it only with an official permit. [6]\nSynthetic musks: IFRA prohibits musk xylene, ambrette, moskene and tibetene. [8]\nThe EU requires Galaxolide (hexamethylindanopyran) and hexadecanolactone to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nIn Saudi Arabia, the Food and Drug Authority guide (May 2022) prohibits musk ambrette and tibetene, restricts musk ketone and xylene, and bars medical claims for perfumes that contain musk. [10]\nThe EU regulation bans musk ambrette, tibetene and moskene, and caps musk xylene at 1.0% and musk ketone at 1.4% in fine fragrance. [11]"
+ ]
+}

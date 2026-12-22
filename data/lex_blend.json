@@ -1,0 +1,176 @@
+[
+ {
+  "id": "bergamot",
+  "layer": "top",
+  "c": "https://www.scentree.co/en/Bergamot_oil_(expressed).html",
+  "d": [
+   "حمضي منعش",
+   "Fresh and citrusy"
+  ]
+ },
+ {
+  "id": "mandarin",
+  "layer": "top",
+  "c": "https://www.scentree.co/en/Mandarin_oil_(yellow).html",
+  "d": [
+   "حمضي",
+   "Citrusy"
+  ],
+  "t": [
+   "اليوسفي",
+   "Mandarin"
+  ],
+  "fam": [
+   "citrus"
+  ]
+ },
+ {
+  "id": "cardamom",
+  "layer": "top",
+  "c": "https://www.scentree.co/en/Cardamom_seed_oil.html",
+  "d": [
+   "بهاري بارد فيه كافور",
+   "A cool, camphor-like spice"
+  ],
+  "t": [
+   "الهيل",
+   "Cardamom"
+  ],
+  "fam": [
+   "spice"
+  ]
+ },
+ {
+  "id": "basil",
+  "layer": "top",
+  "c": "https://www.scentree.co/en/Basil_oil_(linalool_type).html",
+  "d": [
+   "عشبي أخضر فيه لمسة قرنفل",
+   "Herbal and green with a clove-like touch"
+  ],
+  "t": [
+   "الريحان",
+   "Basil"
+  ],
+  "fam": [
+   "herbal"
+  ]
+ },
+ {
+  "id": "neroli",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "زهر أبيض بخمس بتلات، يتقطّر في المغرب وتونس",
+   "White five-petalled flowers, distilled in Morocco and Tunisia"
+  ]
+ },
+ {
+  "id": "jasmine",
+  "layer": "heart",
+  "c": "https://www.scentree.co/en/Jasmine_Grandiflorum_absolute.html",
+  "d": [
+   "زهري",
+   "Floral"
+  ]
+ },
+ {
+  "id": "rose",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "يُقطف في الطايف بالربيع، قبل ما تحمى الشمس",
+   "Picked in Taif in spring, before the sun grows hot"
+  ]
+ },
+ {
+  "id": "luban",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "دموع راتنج من عُمان واليمن والصومال",
+   "Resin tears from Oman, Yemen and Somalia"
+  ]
+ },
+ {
+  "id": "saffron",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "حلو وبهاري، وآخره تبن ناشف",
+   "Sweet and spicy, ending on dry hay"
+  ]
+ },
+ {
+  "id": "coumarin",
+  "layer": "heart",
+  "c": "https://www.scentree.co/en/Coumarin.html",
+  "d": [
+   "ريحة العشب الناشف، وتلقاها في المحلب",
+   "The smell of dried grass, also found in mahlab"
+  ]
+ },
+ {
+  "id": "oud-oil",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشبي عميق فيه دفء",
+   "Deep, warm and woody"
+  ]
+ },
+ {
+  "id": "sandal",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشب قلبه أصفر مائل للبني، والخارجي أبيض",
+   "A wood with a yellow-brown heart and pale outer wood"
+  ]
+ },
+ {
+  "id": "patchouli",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ترابي مثل أرض غابة مبلّلة، وآخره فيه لمسة شوكولاتة",
+   "Earthy like damp forest floor, with a touch of chocolate at the end"
+  ]
+ },
+ {
+  "id": "vetiver",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "عشبة، وريحتها في جذورها",
+   "A grass that keeps its scent in its roots"
+  ]
+ },
+ {
+  "id": "labdanum",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "صمغ لزج تفرزه شجيرة على أوراقها",
+   "A sticky gum that a shrub sheds on its leaves"
+  ]
+ },
+ {
+  "id": "benzoin",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "راتنج يسيل من لحاء الشجر، وريحته قريبة من الفانيلا",
+   "A resin that flows from tree bark and smells close to vanilla"
+  ]
+ },
+ {
+  "id": "musk",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ناعم وحلو، وآخره حيواني",
+   "Soft and sweet, with an animal end"
+  ]
+ }
+]
