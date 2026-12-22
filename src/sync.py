@@ -22,6 +22,8 @@ def youtube():
     r = ET.fromstring(xmls)
     pod, films, ing = load('podcast'), load('films'), load('ingredients')
     known = {p['yt'] for p in pod} | {f.get('yt') for f in films} | {i.get('yt') for i in ing}
+    try: known |= set(load('yt_placed'))  # videos placed elsewhere on the site (e.g. about.html)
+    except FileNotFoundError: pass
     for e in r.findall('a:entry', ns):
         vid = e.find('yt:videoId', ns).text
         if vid in known: continue
