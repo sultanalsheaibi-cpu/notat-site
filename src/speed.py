@@ -1,4 +1,4 @@
-"""Home page speed: lighter WebP copies, WOFF2 fonts, lazy loading. Originals stay untouched."""
+"""Page speed (home and the heaviest pages): lighter WebP copies, WOFF2 fonts, lazy loading. Originals stay untouched."""
 import re, os, sys, hashlib
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
 OUT = 'assets/fast'; os.makedirs(f'{R}/{OUT}', exist_ok=True)
@@ -20,17 +20,19 @@ def font(src):
         except ImportError: print('speed: no fonttools, original kept', src); return src
         f = TTFont(f'{R}/{src}'); f.flavor = 'woff2'; f.save(f'{R}/{d}')
     return d
-for page, up in (('index.html', ''), ('en/index.html', '../')):
+PAGES = ['index.html', 'films.html', 'about.html', 'ingredients.html', 'moments.html', 'podcast.html', 'moment-04.html', 'lodore/index.html', 'podcast/ep-1.html']
+for page in [p for b in PAGES for p in (b, 'en/' + b.replace('/index.html', '.html').replace('lodore.html', 'lodore.html'))] :
+    if not os.path.exists(f'{R}/{page}'): continue
     h = open(f'{R}/{page}', encoding='utf-8').read(); n = [1 if 'fetchpriority="high"' in h else 0]
     def img(m):
-        tag = m.group(0); s = re.search(r'src="((?:\.\./|\./|/)?)(assets/[^"]+\.(?:jpg|jpeg|png))"', tag)
+        tag = m.group(0); s = re.search(r'src="((?:\.\./)*|\./|/)(assets/[^"]+\.(?:jpg|jpeg|png))"', tag)
         if not s or '/fast/' in tag or 'lodore' in tag or not os.path.exists(f'{R}/{s[2]}'): return tag
         n[0] += 1; big = n[0] == 1
         tag = tag.replace(s[0], f'src="{s[1]}{webp(s[2], 1400 if big else 800, 80)}"')
         if big: return tag.replace('<img', '<img fetchpriority="high"', 1)
         return tag if 'loading=' in tag else tag.replace('<img', '<img loading="lazy" decoding="async"', 1)
     h = re.sub(r'<img[^>]*>', img, h)
-    h = re.sub(r'url\((["\']?)((?:\.\./|\./)?)(assets/texture\.png)\1\)', lambda m: f'url({m[2]}{webp(m[3], 600, 70)})', h)
+    h = re.sub(r'url\((["\']?)((?:\.\./)*|\./)(assets/texture\.png)\1\)', lambda m: f'url({m[2]}{webp(m[3], 600, 70)})', h)
     def f(m): n2 = font(m[2]); return m[0] if n2 == m[2] else m[0].replace(m[2], n2).replace('truetype', 'woff2')
-    h = re.sub(r'url\(["\']?((?:\.\./|\./)?)(assets/fonts/[^)"\']+\.ttf)["\']?\)(\s*format\([^)]*\))?', f, h)
+    h = re.sub(r'url\(["\']?((?:\.\./)*|\./)(assets/fonts/[^)"\']+\.ttf)["\']?\)(\s*format\([^)]*\))?', f, h)
     open(f'{R}/{page}', 'w', encoding='utf-8').write(h); print(page, n[0], 'images')
