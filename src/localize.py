@@ -30,6 +30,9 @@ for l in TM:
         if a and len(a) == len(b) and all(re.fullmatch(ED, x) or re.sub(r'\D', '', x) == re.sub(r'\D', '', y) for x, y in zip(a, b)):
             MASK.setdefault((l, re.sub(ED + '|(?<!<)(?<!/)' + NUM + '(?!>)', '#', k)), re.sub(LD + '|(?<!<)(?<!/)' + NUM + '(?!>)', '#', v))
 miss = {}
+NOMIRROR = {'blend.html', 'taste.html'}  # Arabic and English only: they read the visitor's own words, which the script knows in these two languages
+JS = ['No results', 'Try a shorter word, or the ingredient name alone.', 'Search could not load. Check your connection and try again.', 'Search Notat', 'Search: oud, film, podcast…', 'Close', 'Show ', 'Try a shorter word, or clear the filters.',
+      'Remove filter ', 'You got: ', '. What is it?', 'Right! ', 'It is ', 'Read about it', 'Another one', 'Notat pages', 'result', 'results', 'entries', 'No lexicon page yet. Find it in <a href="blend.html">Compose your perfume</a>: ']  # texts written by assets/search.js
 def look(l, k, where, soft=False):
     T = TM[l]
     if k in T: return T[k]
@@ -73,7 +76,7 @@ GLOBE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="cur
 CSS = ('<style>/*lm*/.lm{position:relative;flex:none}.lm>summary{list-style:none;cursor:pointer;gap:7px}.lm>summary::-webkit-details-marker{display:none}.lm>summary svg{width:18px!important;height:18px!important;flex:none}'
  '.lm[open]>summary{background:var(--o);color:#fff;border-color:var(--o)}.lm ul{position:absolute;inset-inline-start:0;top:calc(100% + 8px);z-index:60;margin:0;padding:8px;list-style:none;display:block!important;min-width:170px;background:var(--w);color:var(--o);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.18)}'
  '.lm li{margin:0;padding:0}.lm li a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;text-decoration:none;color:inherit;font-weight:700;font-size:16px}.lm li a:hover,.lm li a[aria-current]{background:rgba(0,0,0,.07)}'
- 'html[lang=fr] .dnav ul,html[lang=es] .dnav ul{gap:9px!important}@media(max-width:600px){.lm ul{min-width:150px}}</style>')
+ 'html[lang=fr] .dnav ul,html[lang=es] .dnav ul{gap:9px!important}@media(max-width:600px){.lm ul{min-width:150px}}@media(max-width:430px){header .lm>summary.lang{font-size:0!important;gap:0;width:44px;padding:0!important;justify-content:center;margin-inline-start:6px}header .mnav>summary{padding-inline:13px;gap:7px}}@media(max-width:345px){header .wrap.nav{padding-inline:14px;gap:4px}}</style>')
 def path(l, k):  # k = English path without /en/, e.g. index.html, news/x.html, bulletin/01/index.html
     if l == 'ar': return {'index.html': '/', 'lisan.html': '/lisan/', 'lodore.html': '/lodore/'}.get(k, '/' + clean(k))
     return f'/{l}/' + ('' if k == 'index.html' else clean(k))
@@ -136,7 +139,21 @@ def page(l, k, h):
     def form(m):
         T = json.loads(m[1]); return ',T=' + json.dumps({a: look(l, b, k + ' (form)') or b for a, b in T.items()}, ensure_ascii=False) + ';'
     h = re.sub(r',T=(\{"bad":.*?\});', form, h)
-    if 'data-q=' in h:  # search: any case, with or without accents
+    h = re.sub(r'href="(?:\.\./)*(blend|taste)\.html', r'href="/en/\1.html', h)
+    h = re.sub(r'(\sdata-l=")([^"]*)"', lambda m: m[1] + esc(look(l, norm(m[2]), k) or m[2]) + '"', h)
+    def game(m):
+        G = json.loads(m[2]); [x.__setitem__(i, look(l, x[i], k + ' (game)') or x[i]) for x in G for i in (1, 3)]; return m[1] + json.dumps(G, ensure_ascii=False) + m[3]
+    h = re.sub(r'(id="gdata">)(.*?)(</script>)', game, h, flags=re.S)
+    def card(m):  # lexicon finder: the translated name and definition are searchable, with the English and Arabic names kept
+        txt = norm(re.sub(r'<[^>]+>', ' ', m[0])); nm = norm(re.sub(r'<[^>]+>', '', re.search(r'<h2>(.*?)</h2>', m[0], re.S)[1]))
+        x = re.sub(r'(data-n=")([^"]*)(" data-a=")', lambda a: a[1] + esc(nm) + a[3] + a[2] + ' ', m[0], count=1); return re.sub(r'(data-q=")', lambda a: a[1] + esc(txt) + ' ', x, count=1)
+    h = re.sub(r'<li class="ldc.*?</li>', card, h, flags=re.S)
+    if 'data-search' in h:
+        ns = {}
+        for x in JS:
+            v = look(l, norm(x), 'assets/search.js') or x.strip(); ns[x] = (v.replace('href="blend.html"', 'href="/en/blend.html"') + (' ' if x.endswith(' ') else ''))
+        h = h.replace('<script defer src="/assets/search.js', '<script type="application/json" id="nsi">' + json.dumps(ns, ensure_ascii=False).replace('</', '<\\/') + '</script><script defer src="/assets/search.js', 1)
+    if 'data-q=' in h and 'ldc' not in h:  # search: any case, with or without accents
         def row(m): return m[1] + esc(' ' + fold(norm(re.sub(r'<[^>]+>', ' ', m[3])))) + m[2] + m[3]
         h = re.sub(r'(<article [^>]*data-q=")[^"]*("[^>]*>)(.*?)(?=</article>)', row, h, flags=re.S)
         h = h.replace('q=inp.value.trim();', "q=inp.value.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');")
@@ -174,7 +191,8 @@ for k in pages:
     h = rd('en/' + k); f = h.replace('عجل Allام', 'عجل الكلام')  # a word of the Lisan verse broken by the English dictionary
     if f != h: h = f; wr('en/' + k, h)
     h = raw(h)
-    for l in ('fr', 'es'): out[f'{l}/{k}'] = page(l, k, h)
+    for l in ('fr', 'es'):
+        if k not in NOMIRROR: out[f'{l}/{k}'] = page(l, k, h)
 if miss:
     frames(); smap(); llms(); json.dump(miss, open(f'{R}/src/i18n/missing.json', 'w'), ensure_ascii=False, indent=0)
     print('UNTRANSLATED fr/es', len(miss)); print('\n'.join(f'{w} | {k}' for k, w in list(miss.items())[:200])); sys.exit(3)
@@ -196,5 +214,15 @@ for l in ('fr', 'es'):  # a page removed from English goes from the mirrors too
     for p in glob.glob(f'{R}/{l}/**/*.html', recursive=True):
         if os.path.relpath(p, R) not in out: os.remove(p)
 LIVE = set(out); frames()
+ENI = json.loads(rd('search-en.json')) if os.path.exists(f'{R}/search-en.json') else []
+for l in ('fr', 'es'):  # site search index in the same order as the English one
+    I = []
+    for o in ENI:
+        f = {path('en', k): k for k in pages}.get(o['u']) or {clean(path('en', k)).rstrip('/'): k for k in pages}.get(clean(o['u']).rstrip('/'))
+        if not f or f'{l}/{f}' not in out: I.append(o); continue
+        h = out[f'{l}/{f}']; b = re.search(r'<main.*?</main>', h, re.S); b = re.sub(r'<(script|style|svg|ol class="srcs")\b.*?</(script|style|svg|ol)>', ' ', b[0] if b else '', flags=re.S)
+        t = html.unescape(re.split(r'\s+\|\s+', re.search(r'<title>(.*?)</title>', h, re.S)[1])[0]); de = html.unescape((re.search(r'name="description" content="([^"]*)"', h) or ['', ''])[1])
+        I.append({**o, 't': (look(l, o['t'], f, True) or t) if 'a' in o else t, 'u': path(l, f), 'k': look(l, o['k'], 'search', True) or o['k'], 'd': de, 'a': o.get('a', '') + ' ' + o['t'], 'x': ' '.join(dict.fromkeys(norm(re.sub(r'<[^>]+>', ' ', b)).split()))[:9000]})
+    wr(f'search-{l}.json', json.dumps(I, ensure_ascii=False, separators=(',', ':')))
 n_new = smap(); llms()
 print('localized', len(pages), 'pages x fr, es; sitemap', n_new, 'urls')

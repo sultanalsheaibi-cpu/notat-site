@@ -59,7 +59,9 @@ json.dump({'_src':SRC,**X},open(f'{R}/data/lexicon_pages.json','w',encoding='utf
 for lang,p in (('ar','lexicon.html'),('en','en/lexicon.html')):
     h=re.sub(r'<!--lp-->.*?<!--/lp-->','',rd(p),flags=re.S)
     for i in X:
-        k=re.search(rf'class="(?:rv lxg|lx rv)" id="{i}"',h).start(); k=h.index('<p class="meta">',k)
+        k=re.search(rf'class="(?:rv lxg|lx rv)" id="{i}"',h)
+        if not k: continue  # the page is already the finished garden page (lexui.py), which links every entry itself
+        k=k.start(); k=h.index('<p class="meta">',k)
         h=h[:k]+f'<!--lp--><p><a class="lxep" href="lexicon/{i}">{"الصفحة الكاملة" if lang=="ar" else "Full page"}</a></p><!--/lp-->'+h[k:]
     wr(p,h)
 ACC=[('إنستغرام','Instagram','@notatpodcast','https://www.instagram.com/notatpodcast'),('X','X','@Notatpodcast','https://x.com/Notatpodcast'),('يوتيوب','YouTube','@NotatPodcast','https://www.youtube.com/@NotatPodcast'),('تيك توك','TikTok','@notat_podcast','https://www.tiktok.com/@notat_podcast'),('سناب شات','Snapchat','notatpodcast','https://www.snapchat.com/add/notatpodcast'),('لينكدإن','LinkedIn','نوتات Notat','https://www.linkedin.com/company/نوتات-notat')]

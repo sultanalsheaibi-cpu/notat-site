@@ -1,6 +1,6 @@
 /* Notat search: Arabic-aware matching, used by the site search and by the lexicon. */
 (function(){'use strict';
-var D=document,AR=D.documentElement.lang==='ar',L=function(a,b){return AR?a:b};
+var D=document,AR=D.documentElement.lang==='ar',TR=(function(){var e=D.getElementById('nsi');return e?JSON.parse(e.textContent):null})(),L=function(a,b){if(AR)return a;if(!TR)return b;var m=/^(\d+) (results?|entries)$/.exec(b);return m?m[1]+' '+(TR[m[2]]||m[2]):TR[b]||b};
 var STOP={'و':1,'او':1,'في':1,'من':1,'عن':1,'على':1,'the':1,'of':1,'and':1,'a':1,'in':1};
 function nz(s){return String(s||'').replace(/[٠-٩]/g,function(c){return c.charCodeAt(0)-1632}).toLowerCase().normalize('NFD').replace(/[\u064B-\u065F\u0670\u0640\u0300-\u036f]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[گڨ]/g,'ق').replace(/ڤ/g,'ف').replace(/پ/g,'ب').replace(/[^\u0621-\u064Aa-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).map(function(w){return w.length>4?w.replace(/^(وال|بال|لل|ال)/,''):w.length>2?w.replace(/^ال(?=[^و])/,''):w})}
 function near(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=0,e=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++e>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}return e+(a.length-i)+(b.length-j)<=1}
@@ -14,7 +14,7 @@ function word(o,t){ /* o:{t:title words,a:other names,d:description,x:text} */
  if(l>2&&o.d.some(pre))return 1.2;if(l>2&&o.x.some(pre))return 1;return 0}
 function terms(q){var w=nz(q);var k=w.filter(function(x){return !STOP[x]});return k.length?k:w}
 function rank(list,q){var T=terms(q);if(!T.length)return [];var r=[],all=true;
- list.forEach(function(o,i){var s=0,n=0;T.forEach(function(t){var v=word(o,t);if(v){s+=v;n++}});if(n===T.length)r.push([s,i,o])});
+ list.forEach(function(o,i){var s=0,n=0;T.forEach(function(t){var v=word(o,t);if(v){s+=v;n++}});if(n===T.length)r.push([s+(T.length===1&&s>=9&&o.o&&/\/lexicon\//.test(o.o.u||'')?3:0),i,o])});
  if(!r.length&&T.length>1){all=false;list.forEach(function(o,i){var s=0;T.forEach(function(t){s=Math.max(s,word(o,t))});if(s>=6)r.push([s,i,o])})}
  r.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});var b=r.length?r[0][0]:0;if(b>=6&&all)r=r.filter(function(x){return x[0]>=2*T.length||x[0]>=6});
  return r.map(function(x){return x[2]})}
@@ -23,7 +23,7 @@ window.NotatSearch={nz:nz,rank:rank,prep:prep};
 /* ---- site search ---- */
 var btn=D.querySelectorAll('[data-search]'),box,inp,out,st,IDX,busy;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function load(){if(IDX||busy)return busy;busy=fetch(L('/search-ar.json','/search-en.json')).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){IDX=j.map(prep)});return busy}
+function load(){if(IDX||busy)return busy;busy=fetch(TR?'/search-'+D.documentElement.lang+'.json':L('/search-ar.json','/search-en.json')).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){IDX=j.map(prep)});return busy}
 function draw(){var q=inp.value.trim();if(!q){out.innerHTML='';st.textContent='';return}
  load().then(function(){if(inp.value.trim()!==q)return;var r=rank(IDX,q),n=r.length,G={},O=[];
   r.slice(0,24).forEach(function(p){var o=p.o;if(!G[o.k]){G[o.k]=[];O.push(o.k)}G[o.k].push(o)});
@@ -38,7 +38,7 @@ function make(){box=D.createElement('dialog');box.className='nsd';box.setAttribu
 function open(e){if(e)e.preventDefault();if(!box)make();box.showModal();inp.focus();load().catch(function(){})}
 [].forEach.call(btn,function(b){b.addEventListener('click',open)});
 D.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test((D.activeElement||{}).tagName||'')&&!(box&&box.open)&&btn.length)open(e)});
-var lg=D.querySelector('a.lang');if(lg&&(D.getElementById('lexf')||D.getElementById('bdata')))lg.addEventListener('click',function(){lg.href=lg.href.split('#')[0]+location.hash});
+if(D.getElementById('lexf')||D.getElementById('bdata'))[].forEach.call(D.querySelectorAll('.lm li a'),function(lg){lg.addEventListener('click',function(){lg.href=lg.href.split('#')[0]+location.hash})});
 /* ---- lexicon finder ---- */
 var S=D.getElementById('lexf');if(S){var E=[].slice.call(S.querySelectorAll('.ldc')),P=E.map(function(e,i){var d=e.dataset,o=prep({t:d.n,a:d.a,d:d.q,x:''});o.e=e;o.i=i;return o}),on={},q=S.querySelector('input'),ul=S.querySelector('.ldcs'),ap=S.querySelector('.lxap'),cnt=S.querySelector('.lxn'),no=S.querySelector('.lxno'),rs=S.querySelector('.lxrs');
  var CN=function(n){return n?L(n===1?'نتيجة وحدة':n===2?'نتيجتين':n<11?n+' نتائج':n+' نتيجة',n+(n===1?' result':' results')):L('ما فيه نتائج','No results')},go=S.querySelector('.lxgo'),lst=S.querySelector('.lxst');go.firstChild.onclick=function(){lst.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
