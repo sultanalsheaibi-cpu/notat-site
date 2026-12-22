@@ -1,0 +1,136 @@
+{
+ "id": "basil",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Basil Oil",
+   "https://arctanderonline.com/material/ARC-0039"
+  ],
+  [
+   "ScenTree (perfumery database): Basil oil (linalool type)",
+   "https://www.scentree.co/en/Basil_oil_(linalool_type).html"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Basil Abs Grand Vert",
+   "https://www.iff.com/scent/lmr-compendium/basil-abs-grand-vert/"
+  ],
+  [
+   "Robertet (perfume house): Basil type linalool oil",
+   "https://matieres-premieres.robertet.com/basil-type-linalool-oil"
+  ],
+  [
+   "Eden Botanicals (seller): Basil, Sweet ct Linalool, Organic",
+   "https://www.edenbotanicals.com/basil-sweet-linalool-organic.html"
+  ],
+  [
+   "Gang et al. (2001), Storage and Biosynthesis of Phenylpropenes in Sweet Basil, Plant Physiology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC64856"
+  ],
+  [
+   "Sonmezdag et al. (2018), The most aroma-active compounds in basil from Iran and Turkey, Industrial Crops and Products",
+   "https://www.sciencedirect.com/science/article/abs/pii/S0926669018307520"
+  ],
+  [
+   "Essential Oils Direct (seller): Basil Linalool, 1 kilo",
+   "https://www.essentialoilsdirect.co.uk/products/basil-essential-oil-ocimum-basilicum-1-kilo"
+  ],
+  [
+   "Lawrence (2014), Progress in Essential Oils: Basil Oil, Part 2a, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2014/06/pf.PF_39_06_058_15.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الريحان الحلو المقطّر، ونوضّح إذا المقصود المطلق",
+  "Distilled sweet basil oil; we say so where the absolute is meant"
+ ],
+ "layers": {
+  "top": [
+   "ScenTree تحط زيته بين الافتتاحية والقلب. [2] وIFF، وهي دار عطور، تصف افتتاحية المطلق بأنها منعشة وخضراء. [3]",
+   "ScenTree places the oil between top and heart. [2] IFF, a perfume house, describes the opening of the absolute as fresh and green. [3]"
+  ],
+  "heart": [
+   "المطلق عند IFF فيه جوانب بهار ويانسون، وبعدها حلاوة. [3] ودار Robertet تشم في الزيت بهار وأعشاب ويانسون، وتقول إنه قريب جدًا من ريحان مقطوف الحين. [4]",
+   "IFF's absolute has facets of spice and aniseed, then a sweetness. [3] In the oil, the house Robertet finds spice, herbs and aniseed, and calls it very close to basil just picked. [4]"
+  ],
+  "base": [
+   "Arctander ما قسّم وصفه على طبقات، لكنه ذكر خلفية خفيفة بين البلسم والخشب، وحلاوة تطوّل. [1]",
+   "Arctander does not split his description into layers, but he notes a faint background of balsam and wood, and a sweetness that lingers. [1]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم بالساعات. البائع Eden Botanicals يصف زيته بأنه ثابت جدًا. [5]",
+  "We found no figure in hours. The seller Eden Botanicals calls its oil very tenacious. [5]"
+ ],
+ "part": {
+  "t": [
+   "غدد على سطح الورقة",
+   "Glands on the leaf surface"
+  ],
+  "d": [
+   "على ورق الريحان غدد دقيقة اسمها الغدد الدرعية، تصنع مواد ريحة مثل الإستراغول واليوجينول وتخزنها. [6]",
+   "Basil leaves carry tiny glands, called peltate glands, which make and store scent compounds such as estragole and eugenol. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "الأقوى في اختبار شم بالأجهزة على ريحان مجفف من إيران وتركيا: انشمّ حتى بعد تخفيف المستخلص 2048 مرة. [7] ونسبته في الزيت المستخدم في العطور من 42 إلى 50٪. [2]",
+    "The strongest in a GC-olfactometry test of dried basil from Iran and Turkey: it could still be smelled after the extract was diluted 2048 times. [7] It makes up 42 to 50% of the oil used in perfumery. [2]"
+   ]
+  },
+  {
+   "n": [
+    "الإستراغول (ميثيل شافيكول)",
+    "Estragole (methyl chavicol)"
+   ],
+   "f": "C10H12O",
+   "smiles": "COc1ccc(CC=C)cc1",
+   "d": [
+    "الثاني في نفس الاختبار: انشمّ بعد تخفيف 1024 مرة. [7] ريحته حلوة مثل اليانسون. وArctander يقول إنها قوية في نوع اسمه الريونيون، بس مو هي اللي تميّز الريحان الحلو. [1] ونسبته في زيت الريحان من نوع اللينالول من 15 إلى 25٪. [2]",
+    "Second in the same test: smelled after 1024-fold dilution. [7] It smells sweetly of aniseed. Arctander finds this strong in Réunion oil, but says it is not what marks sweet basil. [1] It makes up 15 to 25% of the linalool-type oil. [2]"
+   ]
+  }
+ ],
+ "molnote": [
+  "اختبار الشم كان على أجزاء النبتة اللي فوق الأرض بعد تجفيفها في الظل. وكان الإستراغول من موادها الرئيسية حسب الدراسة، يعني مو نفس زيت العطور. [7]",
+  "The olfactometry test used the plant's shade-dried aerial parts. The study reports estragole as a main compound in them, so this is not the same material as the perfumery oil. [7]"
+ ],
+ "price": {
+  "fig": "$591.50 / £139.50",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (عضوي / organic)",
+   "Essential Oils Direct (نوع اللينالول / linalool type)"
+  ],
+  "basis": [
+   "سعر الزيت، مو النبات: سعرين معلنين لعبوة كيلو من زيت مصري من نوع اللينالول، والفرق بينهم كبير. Eden Botanicals بالدولار، والزيت عضوي، والصفحة ما تذكر الضريبة. [5] وEssential Oils Direct بالجنيه الإسترليني، وما توضح إذا الضريبة داخلة في السعر. [8]",
+   "The price of the oil, not the herb: two list prices for a 1 kg pack of Egyptian linalool-type oil, far apart. Eden Botanicals, in US dollars, is organic and its page does not mention tax. [5] Essential Oils Direct, in pounds sterling, does not say whether VAT is included. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو ريحان الأكل.\nزيت الريحان ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن فيه مواد لها حد في العطر الجاهز (الفئة 4). والحد من العطر كله، مو من الزيت. [10]\nالإستراغول: حده 0.014٪ من العطر، [10] ونسبته في زيت الريحان من نوع اللينالول من 15 إلى 25٪. [2]\nالميثيل يوجينول: حده 0.011٪ من العطر. [10] ونسبته في الزيت من 1.2 إلى 1.9٪ في دراسة على صنف Genovese مزروع في مصر، ووصلت 18.3٪ في عينة من دراسة ثانية. [9]\nاليوجينول: حده 2.5٪ من العطر. [10]\nاللينالول، والزيوت الطبيعية الغنية فيه: ما لها حد كمية، لكن لها شرط نقاوة. قيمة البيروكسيد، وهي مقياس الأكسدة، لازم تكون أقل من 20 مليمول في اللتر. [10]\nالاتحاد الأوروبي يحدد الميثيل يوجينول حسب المنتج: 0.01٪ في العطر المركّز، و0.004٪ في ماء التواليت، و0.002٪ في الكريم المعطّر، و0.0002٪ في باقي المنتجات اللي تبقى على البشرة، و0.001٪ في اللي تنغسل. [11]\nواللينالول واليوجينول لازم ينكتبون على الملصق إذا زادوا عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والإستراغول ما لقيناه في ملاحق اللائحة الأوروبية، نسخة 1 مايو 2026. [11]\nواللينالول واليوجينول والميثيل يوجينول في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12]",
+  "These lines concern perfume and cosmetics, not the basil you eat.\nWe did not find basil oil by name in the IFRA Standards, 51st Amendment. But it contains compounds that are limited in the finished fine fragrance (category 4). The limit is a share of the whole perfume, not of the oil. [10]\nEstragole: limited to 0.014% of the perfume; [10] it is 15 to 25% of the linalool-type oil. [2]\nMethyl eugenol: limited to 0.011% of the perfume. [10] It was 1.2 to 1.9% of the oil in a study of the Genovese variety grown in Egypt, and reached 18.3% in one sample from another study. [9]\nEugenol: limited to 2.5% of the perfume. [10]\nLinalool, and natural oils rich in it: no quantity limit, but a purity condition. The peroxide value, a measure of oxidation, must be below 20 millimoles per litre. [10]\nThe EU limits methyl eugenol by product: 0.01% in fine fragrance, 0.004% in eau de toilette, 0.002% in fragrance cream, 0.0002% in other leave-on products and 0.001% in rinse-off ones. [11]\nLinalool and eugenol must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. We did not find estragole in the annexes of the EU Regulation, version of 1 May 2026. [11]\nLinalool, eugenol and methyl eugenol are on the Saudi Food and Drug Authority's list of restricted substances. [12]"
+ ]
+}

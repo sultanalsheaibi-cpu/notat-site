@@ -132,6 +132,70 @@
   ]
  },
  {
+  "id": "mukhammaria",
+  "t": "المخمرية",
+  "lat": "Mukhammaria",
+  "d": "خلطة عطرية خليجية كثيفة أساسها الزعفران والمسك ودهن العود، تتخمّر مدة قبل الاستعمال، وتتطيّب بها النساء في الشعر والجسم.",
+  "src": [
+   [
+    "Springer Nature Research Communities: Clothing and Jewellery of the Inhabitants of Abu Dhabi",
+    "https://communities.springernature.com/posts/clothing-and-jewellery-of-the-inhabitants-of-abu-dhabi"
+   ],
+   [
+    "Suheyla Takesh, NYU Abu Dhabi (2014): Objects, Designed, Used, Studied",
+    "https://artsandculture.google.com/story/objects-designed-used-studied-nyu-abu-dhabi/LgVRwCYhqAgA8A?hl=en"
+   ]
+  ]
+ },
+ {
+  "id": "mukhallat",
+  "t": "المخلط",
+  "lat": "Mukhallat",
+  "d": "عطر زيتي بدون كحول، ينبني من خلط عدة مواد عطرية، وغالبًا يكون دهن العود أساسه في الخليج.",
+  "src": [
+   [
+    "Osmetheca (FAQ): What is a mukhallat?",
+    "https://osmetheca.be/en/faq/concentrations-formats/what-is-a-mukhallat.html"
+   ],
+   [
+    "Al-Jawhari (d. 1003), al-Sihah, entry kh-l-t",
+    "https://arabiclexicon.hawramani.com/%D8%AE%D9%84%D8%B7/"
+   ]
+  ]
+ },
+ {
+  "id": "aging",
+  "t": "التعتيق",
+  "lat": "Ageing",
+  "d": "ترك العطر مدة بعد خلطه، تتفاعل فيها مواده مع بعضها ومع الكحول والهوا، فتتغير ريحته.",
+  "src": [
+   [
+    "Blakeway et al. (1987), Chemical reactions in perfume ageing, International Journal of Cosmetic Science",
+    "https://europepmc.org/article/MED/19456979"
+   ],
+   [
+    "Al-Khalil ibn Ahmad (d. 786), Kitab al-Ayn, entry ʿ-t-q",
+    "https://arabiclexicon.hawramani.com/%D8%B9%D8%AA%D9%82/"
+   ]
+  ]
+ },
+ {
+  "id": "sillage",
+  "t": "الفوحان",
+  "lat": "Sillage",
+  "d": "انتشار ريحة العطر في الهوا حول اللي لابسه، ويشمل الأثر اللي يتركه وراه إذا مشى، واسمه بالفرنسي سياج.",
+  "src": [
+   [
+    "Rodrigues et al. (2021), Perfume and Flavor Engineering, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8196857/"
+   ],
+   [
+    "Osmetheca (FAQ): What is projection in perfumery?",
+    "https://osmetheca.be/en/faq/olfactive-basics/what-is-projection-in-perfumery.html"
+   ]
+  ]
+ },
+ {
   "id": "oud",
   "t": "العود",
   "lat": "Agarwood (oud)",
@@ -780,6 +844,58 @@
    "sci": "Citrus bergamia",
    "part": "قشر الثمرة",
    "origin": "كالابريا في جنوب إيطاليا، وأصله الأول مختلف فيه",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cardamom",
+  "t": "الهيل",
+  "lat": "Cardamom",
+  "d": "بذور نبات من عائلة الزنجبيل موطنه جنوب غرب الهند، يتقطر منها زيت بهاري.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Elettaria cardamomum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796556-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cardamom Oil",
+    "https://arctanderonline.com/material/ARC-0080"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cardamom.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Elettaria cardamomum",
+   "part": "البذور",
+   "origin": "جنوب غرب الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "basil",
+  "t": "الريحان",
+  "lat": "Basil",
+  "d": "عشبة من عائلة النعناع، يتقطر من قممها المزهرة زيت حلو بهاري فيه خضرة خفيفة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ocimum basilicum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452874-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Basil Oil",
+    "https://arctanderonline.com/material/ARC-0039"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/basil.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ocimum basilicum",
+   "part": "القمم المزهرة والأوراق",
+   "origin": "آسيا المدارية وشبه المدارية لين شمال أستراليا",
    "steps": [],
    "src": []
   }

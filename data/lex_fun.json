@@ -1,0 +1,72 @@
+{
+ "cardamom": {
+  "hook": [
+   "قشرة الهيل شبه بدون ريحة. كل اللي تشمه جاي من الحب الصغير اللي داخلها.",
+   "The cardamom husk has almost no smell. All you smell comes from the small seeds inside it.",
+   "car_arc"
+  ],
+  "near": [
+   "قبل ما تنزل الحبة في الدلة، افتحها وشم الحب لحاله ثم القشرة لحالها.",
+   "Before the pod goes into the coffee pot, open it and smell the seeds, then the husk, on their own.",
+   "car_arc"
+  ],
+  "myth": [
+   "تحسب زيته من القشرة الخضراء؟ لا، من الحب اللي داخلها.",
+   "Think the oil comes from the green husk? No, it comes from the seeds inside.",
+   "car_arc"
+  ],
+  "clues": [
+   [
+    "أبدأ باردة مثل الكافور، وأنتهي قريبة من الزهور",
+    "I open cool like camphor and end close to flowers",
+    "car_arc"
+   ],
+   [
+    "قشرتي شبه بدون ريحة، والسر داخلها",
+    "My husk has almost no smell; the secret is inside",
+    "car_arc"
+   ],
+   [
+    "أنا والبن أساس القهوة السعودية",
+    "Coffee beans and I are the base of Saudi coffee",
+    "car_saud"
+   ]
+  ],
+  "pair": null
+ },
+ "basil": {
+  "hook": [
+   "في جنوب المملكة الريحان ينلبس: داخل العصابة العسيرية مع الكادي والشيح.",
+   "In the south of Saudi Arabia basil is worn, in the Asiri headband beside kadi and shih.",
+   "bas_saud"
+  ],
+  "near": [
+   "ادعك ورقة ريحان وشم اصبعك: دوّر على البهار الحلو واللمسة الخضراء.",
+   "Rub a basil leaf and smell your finger: look for the sweet spice and the green touch.",
+   "bas_arc"
+  ],
+  "myth": [
+   "تحسب الحبق والريحان شي واحد؟ مو دايم. الحبق في الكتب القديمة اسم يشمل أعشاب ثانية مثل النعناع والزعتر.",
+   "Think habaq and basil are one thing? Not always. In old books habaq also covers other herbs such as mint and thyme.",
+   "bas_ira"
+  ],
+  "clues": [
+   [
+    "اسمي عند الفرس «العشبة الملكية»",
+    "The Persians called me the royal herb",
+    "bas_ira"
+   ],
+   [
+    "نفس نبتتي، لكن ريحتي في مصر غير الهند",
+    "The same plant, yet I smell one way in Egypt and another in India",
+    "bas_giv"
+   ],
+   [
+    "تلقاني في العصابة العسيرية فوق راس صاحبها",
+    "You will find me in the Asiri headband",
+    "bas_saud"
+   ]
+  ],
+  "pair": null
+ }
+}

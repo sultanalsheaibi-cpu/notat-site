@@ -25,38 +25,6 @@
   ]
  },
  {
-  "id": "cardamom",
-  "layer": "top",
-  "c": "https://www.scentree.co/en/Cardamom_seed_oil.html",
-  "d": [
-   "بهاري بارد فيه كافور",
-   "A cool, camphor-like spice"
-  ],
-  "t": [
-   "الهيل",
-   "Cardamom"
-  ],
-  "fam": [
-   "spice"
-  ]
- },
- {
-  "id": "basil",
-  "layer": "top",
-  "c": "https://www.scentree.co/en/Basil_oil_(linalool_type).html",
-  "d": [
-   "عشبي أخضر فيه لمسة قرنفل",
-   "Herbal and green with a clove-like touch"
-  ],
-  "t": [
-   "الريحان",
-   "Basil"
-  ],
-  "fam": [
-   "herbal"
-  ]
- },
- {
   "id": "neroli",
   "layer": "top",
   "c": "",
@@ -171,6 +139,24 @@
   "d": [
    "ناعم وحلو، وآخره حيواني",
    "Soft and sweet, with an animal end"
+  ]
+ },
+ {
+  "id": "cardamom",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أبدأ باردة مثل الكافور، وأنتهي قريبة من الزهور",
+   "Opens cool like camphor, ends close to flowers"
+  ]
+ },
+ {
+  "id": "basil",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "عشبة خضراء، واسمها عند اليونانيين معناه ملكي",
+   "A green herb whose Greek name means royal"
   ]
  }
 ]

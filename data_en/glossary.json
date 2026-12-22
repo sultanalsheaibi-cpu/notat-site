@@ -132,6 +132,70 @@
   ]
  },
  {
+  "id": "mukhammaria",
+  "t": "Mukhammaria",
+  "lat": "المخمرية",
+  "d": "A thick Gulf perfume blend based on saffron, musk and agarwood oil, left to ferment before use and worn by women on hair and body.",
+  "src": [
+   [
+    "Springer Nature Research Communities: Clothing and Jewellery of the Inhabitants of Abu Dhabi",
+    "https://communities.springernature.com/posts/clothing-and-jewellery-of-the-inhabitants-of-abu-dhabi"
+   ],
+   [
+    "Suheyla Takesh, NYU Abu Dhabi (2014): Objects, Designed, Used, Studied",
+    "https://artsandculture.google.com/story/objects-designed-used-studied-nyu-abu-dhabi/LgVRwCYhqAgA8A?hl=en"
+   ]
+  ]
+ },
+ {
+  "id": "mukhallat",
+  "t": "Mukhallat",
+  "lat": "المخلط",
+  "d": "An alcohol-free perfume oil made by blending several aromatic materials, usually built on agarwood oil in the Gulf.",
+  "src": [
+   [
+    "Osmetheca (FAQ): What is a mukhallat?",
+    "https://osmetheca.be/en/faq/concentrations-formats/what-is-a-mukhallat.html"
+   ],
+   [
+    "Al-Jawhari (d. 1003), al-Sihah, entry kh-l-t",
+    "https://arabiclexicon.hawramani.com/%D8%AE%D9%84%D8%B7/"
+   ]
+  ]
+ },
+ {
+  "id": "aging",
+  "t": "Ageing",
+  "lat": "التعتيق",
+  "d": "Leaving a perfume for a time after blending, while its materials react with one another, with alcohol and with air, and its smell changes.",
+  "src": [
+   [
+    "Blakeway et al. (1987), Chemical reactions in perfume ageing, International Journal of Cosmetic Science",
+    "https://europepmc.org/article/MED/19456979"
+   ],
+   [
+    "Al-Khalil ibn Ahmad (d. 786), Kitab al-Ayn, entry ʿ-t-q",
+    "https://arabiclexicon.hawramani.com/%D8%B9%D8%AA%D9%82/"
+   ]
+  ]
+ },
+ {
+  "id": "sillage",
+  "t": "Sillage",
+  "lat": "الفوحان",
+  "d": "How a perfume spreads in the air around its wearer, including the trail left behind in movement, known by the French word sillage.",
+  "src": [
+   [
+    "Rodrigues et al. (2021), Perfume and Flavor Engineering, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8196857/"
+   ],
+   [
+    "Osmetheca (FAQ): What is projection in perfumery?",
+    "https://osmetheca.be/en/faq/olfactive-basics/what-is-projection-in-perfumery.html"
+   ]
+  ]
+ },
+ {
   "id": "oud",
   "t": "Agarwood (oud)",
   "lat": "العود",
@@ -780,6 +844,58 @@
    "sci": "Citrus bergamia",
    "part": "Fruit peel",
    "origin": "Calabria, southern Italy; its first origin is debated",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cardamom",
+  "t": "Cardamom",
+  "lat": "الهيل",
+  "d": "Seeds of a ginger-family plant native to south-west India, distilled into a spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Elettaria cardamomum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796556-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cardamom Oil",
+    "https://arctanderonline.com/material/ARC-0080"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cardamom.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Elettaria cardamomum",
+   "part": "Seeds",
+   "origin": "South-western India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "basil",
+  "t": "Basil",
+  "lat": "الريحان",
+  "d": "A herb of the mint family whose flowering tops give a sweet, spicy, slightly green oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ocimum basilicum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452874-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Basil Oil",
+    "https://arctanderonline.com/material/ARC-0039"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/basil.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ocimum basilicum",
+   "part": "Flowering tops and leaves",
+   "origin": "Tropical and subtropical Asia to northern Australia",
    "steps": [],
    "src": []
   }

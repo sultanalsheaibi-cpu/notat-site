@@ -14,6 +14,7 @@ def thumb(p,w):
         im.thumbnail((w,w*2)); im.save(f'{R}/{q}',quality=78,method=6)
     return q
 FC=J('data/lex_facets.json'); IT=FC['items']; X=J('data/lexicon_pages.json'); X.pop('_src',None)
+FN=json.load(open(f'{R}/data/lex_fun.json',encoding='utf8')) if os.path.exists(f'{R}/data/lex_fun.json') else {}
 PR={os.path.basename(f)[:-5]:json.load(open(f,encoding='utf8')) for f in glob.glob(f'{R}/data/lex_profiles/*.json')}
 e=lambda s: html.escape(str(s),quote=True); clean=lambda s: re.sub(r'\s*\[[a-z_0-9]+\]','',s or '')
 V=lambda f: __import__('hashlib').md5(open(f'{R}/{f}','rb').read()).hexdigest()[:8]
@@ -88,7 +89,7 @@ def hub(lang):
     if keep: h=h.replace('<!--/lexf-->',f'<!--/lexf--><section class="lxsd"><h2 class="h2">{L("تعريفات مختصرة","Short definitions")}</h2>{"".join(keep)}</section>',1)
     h=re.sub(r'<h2 class="h2" id="ingredients".*?<div class="ing"[^>]*></div>','',h,flags=re.S).replace('<div class="lxst"','<div class="lxst" id="ingredients"',1)
     wr(p,h)
-PCSS='<style>'+ICSS+'''.pf .q{margin-top:56px}.pfj{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.pfj a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;background:#DDE0B8;color:inherit;text-decoration:none;font-weight:700;font-size:16px}.pfj a:focus-visible{outline:3px solid var(--o);outline-offset:3px}[id^=pf-]{scroll-margin-top:96px}.pfp strong small{font:700 18px var(--font-body)}.pfn{font-size:16px;margin:14px 0 0}sup a{padding:12px 7px!important;margin:-12px -4px}.pfl{list-style:none;margin:0;padding:0}.pfl{display:grid;gap:8px}.pfl li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;align-items:center;border-radius:24px;padding:18px 20px;background:#F4DCE2}.pfl li:nth-child(2){background:#FAD9C4}.pfl li:nth-child(3){background:#E2D9C9}.pfl .i{width:84px;height:84px}.pfl h3{margin:0;font-size:20px}.pfl p{margin:2px 0 0}
+PCSS='<style>'+ICSS+'''.pf .q{margin-top:56px}.pfk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:32px}.pfk>*,.pfg{border-radius:24px;padding:22px 24px}.pfk h2,.pfg h2{font:400 clamp(30px,4vw,38px)/1.4 var(--font-display)!important;margin:0 0 6px!important}html[lang=en] .pfk h2,html[lang=en] .pfg h2,html[lang=fr] .pfk h2,html[lang=fr] .pfg h2,html[lang=es] .pfk h2,html[lang=es] .pfg h2{font-family:var(--font-latin)!important;font-style:italic;font-weight:600!important}.pfk p,.pfg p{margin:0;font-size:20px;line-height:1.7}.pfk1{background:#FAD9C4}.pfk2{background:#DDE0B8}.pfk3{background:#F4DCE2;grid-column:1/-1}.pfk summary,.pfg summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;list-style:none}.pfk summary::-webkit-details-marker,.pfg summary::-webkit-details-marker{display:none}.pfk summary{font-size:20px;justify-content:space-between;gap:14px}.pfk summary::after{content:"+";font:600 30px/1 var(--font-latin);flex:none}.pfk details[open]>summary::after{content:"\\2212"}.pfg{background:#DDE0B8;margin-top:56px}.pfg summary{width:max-content;padding:0 18px;border-radius:999px;background:var(--w);margin-top:14px}.pfg details[open]>summary{display:none}.pfg details>p{margin-top:12px}.pfg a{display:flex;align-items:center;gap:16px;color:inherit}.pfg img{width:88px;height:110px;object-fit:cover;border-radius:16px}.pfg b{font-size:24px}.pfk summary:focus-visible,.pfg summary:focus-visible{outline:3px solid var(--o);outline-offset:3px}.pfj{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.pfj a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;background:#DDE0B8;color:inherit;text-decoration:none;font-weight:700;font-size:16px}.pfj a:focus-visible{outline:3px solid var(--o);outline-offset:3px}[id^=pf-]{scroll-margin-top:96px}.pfp strong small{font:700 18px var(--font-body)}.pfn{font-size:16px;margin:14px 0 0}sup a{padding:12px 7px!important;margin:-12px -4px}.pfl{list-style:none;margin:0;padding:0}.pfl{display:grid;gap:8px}.pfl li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;align-items:center;border-radius:24px;padding:18px 20px;background:#F4DCE2}.pfl li:nth-child(2){background:#FAD9C4}.pfl li:nth-child(3){background:#E2D9C9}.pfl .i{width:84px;height:84px}.pfl h3{margin:0;font-size:20px}.pfl p{margin:2px 0 0}
 .pfs{margin:0}.pfs img{width:100%;height:auto;display:block;border-radius:24px}.pfs figcaption,.pfm figcaption{font-size:18px;line-height:1.75}.pfs b,.pfm b{display:block;font-size:20px}.pfm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.pfm figure{margin:0;background:#DDE0B8;border-radius:24px;padding:22px}.pfm svg{width:100%;height:190px;display:block;margin-bottom:10px}.pfm i{font-family:var(--font-latin);font-weight:600}
 .pfp{background:#FAD9C4;border-radius:24px;padding:26px}.pfp strong{display:block;font-size:clamp(32px,6vw,50px);line-height:1.25;direction:ltr;unicode-bidi:isolate}html[lang=ar] .pfp strong{text-align:right}.pfp dl{margin:18px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px}.pfp dt{font-weight:700}.pfp dd{margin:0}.pfw{border-inline-start:4px solid var(--p);padding-inline-start:16px}
 .pf>h2{margin-top:56px!important}.pf>h2:first-child{margin-top:40px!important}.pff a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center;border-top:1px solid var(--b);padding:14px 0;color:inherit;text-decoration:none}.pff img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}.pff b{display:block;font-size:20px}.pff a:hover b{text-decoration:underline}.pft{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:700}.pft li{display:flex;align-items:center;gap:9px}.pft .i{width:32px;height:32px}
@@ -138,6 +139,20 @@ def profile(i,lang):
         for y,t in f['film']:
             ig=y.startswith('Dg'); s+=f'<a href="{"https://www.instagram.com/p/"+y+"/" if ig else "https://www.youtube.com/watch?v="+y}" target="_blank" rel="noopener"><img src="{up}assets/{"ig" if ig else "yt"}/{y}.jpg" alt="" loading="lazy" width="480" height="600"><span><b>{t if ar else nm}</b>{L("شوف الفيلم","Watch the film")}</span></a>'
         s+='</div>'
+    # visitor block: a surprise, a thing to try, a common mistake; then three clues to another ingredient
+    u=FN.get(i); riddle=''
+    def fs(r):
+        k=ids.index('s-'+r[2])+1; return r[N]+(chr(0x200f) if ar else '')+chr(0x2060)+f'<sup><a href="#s-{r[2]}" aria-label="{L("المصدر","Source")} {k}">{k}</a></sup>'
+    if u:
+        fun=f'<div class="pfk1"><h2>{L("تدري؟","Did you know?")}</h2><p>{fs(u["hook"])}</p></div>'
+        if u.get('near'): fun+=f'<div class="pfk2"><h2>{L("جرّبها بنفسك","Try it yourself")}</h2><p>{fs(u["near"])}</p></div>'
+        if u.get('myth'):
+            qm=L('؟','?'); a,c=fs(u['myth']).split(qm,1); fun+=f'<details class="pfk3"><summary>{a}{qm}</summary><p>{c.strip()}</p></details>'
+        s=f'<section class="pfk">{fun}</section>'+s
+        K=[x for x in FN if x in IT and os.path.exists(f'{R}/{b}lexicon/{x}.html')]
+        if len(K)>1:
+            x=K[(K.index(i)+1)%len(K)]; nx=re.search(r'<h1>(.*?)</h1>',rd(f'{b}lexicon/{x}.html')).group(1); c=[q[N] for q in FN[x]['clues']]
+            riddle=f'<section class="pfg"><h2>{L("خمّن وش أنا","Guess who I am")}</h2><p>{c[0]}</p><details><summary>{L("تلميح ثاني","Second clue")}</summary><p>{c[1]}</p><details><summary>{L("آخر تلميح","Last clue")}</summary><p>{c[2]}</p><details><summary>{L("وش الجواب؟","What is the answer?")}</summary><p><a href="{x}.html"><img src="{up}assets/lex/{x}.jpg" alt="" loading="lazy" width="480" height="600"><b>{nx}</b></a></p></details></details></details></section>'
     if T: h=h.replace('<div class="cite">','<ul class="pft">'+''.join(f'<li>{a}{t}</li>' for a,t in T)+'</ul><div class="cite">',1)
     if NV:
         h=h.replace('<h2>المصادر' if ar else '<h2>Sources','<h2 id="pf-src">'+('المصادر' if ar else 'Sources'),1)
@@ -146,6 +161,8 @@ def profile(i,lang):
     h=h.replace('</head>',PCSS+'</head>',1)
     if s:
         k=h.index('</dl>',h.index('<dl class="lpf">'))+5; h=h[:k]+'<!--pf--><div class="pf">'+s+'</div>'+h[k:]
+        if riddle:
+            k=h.rindex('<h2',0,h.index('<ol class="srcs">')); h=h[:k]+riddle+h[k:]
         if new: k=h.index('</ol>',h.index('<ol class="srcs">')); h=h[:k]+''.join(f'<li id="s-p{n}"><a href="{u}" target="_blank" rel="noopener" dir="auto">{e(t)}</a></li>' for n,t,u in new)+h[k:]
     wr(p,h)
 for l in ('ar','en'):

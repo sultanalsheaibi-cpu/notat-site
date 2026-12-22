@@ -544,6 +544,55 @@
    "kind": "natural",
    "alt": "bergamot bergamote bergamotto citrus bergamia برغموت برجموت برقموت بيرغموت بيرجموت حمضيات ليمون lemon citrus اترنج",
    "film": []
+  },
+  "cardamom": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "americas"
+   ],
+   "land": [
+    "الهند وغواتيمالا",
+    "India and Guatemala"
+   ],
+   "kind": "natural",
+   "alt": "cardamom cardamon cardomom cardamum cardamome elettaria cardamomum هيل الهيل هال حب هال حبهان هيل أخضر",
+   "film": []
+  },
+  "basil": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "sasia",
+    "seasia"
+   ],
+   "land": [
+    "مصر والهند وفيتنام",
+    "Egypt, India and Vietnam"
+   ],
+   "kind": "natural",
+   "alt": "basil basilic basilico basilicum bazil sweet basil grand vert ocimum basilicum rayhan reyhan rihan habaq ريحان الريحان ريحان حلو حبق الحبق باسيل بازيل باسل",
+   "film": []
   }
  }
 }

@@ -1,0 +1,112 @@
+{
+ "id": "cardamom",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cardamom Oil",
+   "https://arctanderonline.com/material/ARC-0080"
+  ],
+  [
+   "British Pharmaceutical Codex (1911): Elettaria, at Henriette's Herbal",
+   "https://henriettes-herb.com/eclectic/bpc1911/elettaria.html"
+  ],
+  [
+   "Blažeković et al. (2025), essential oil from cardamom, Croatica Chemica Acta",
+   "https://hrcak.srce.hr/file/484385"
+  ],
+  [
+   "Hermitage Oils (seller): Cardamom Essential Oil, Guatemala",
+   "https://hermitageoils.com/product/cardamom-essential-oil/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت البذور المقطّر من الهيل الأخضر",
+  "Distilled seed oil of green cardamom"
+ ],
+ "layers": {
+  "top": [
+   "نفّاذ في أوله، قريب من الكافور واليوكالبتوس، وفيه شي يشبه ريحة الدوا، عند Arctander. [1]",
+   "Arctander finds the opening sharp, close to camphor and eucalyptus, with something of the medicine chest. [1]"
+  ],
+  "heart": [
+   "بعدها يهدا ويصير خشبي وبلسمي، يعني فيه حلاوة ثقيلة، ومعه دفا البهار. [1]",
+   "It then settles into wood and balsam, a heavy sweetness, with a warm spice running through it. [1]"
+  ],
+  "base": [
+   "كل ما جف زادت حلاوته، لين يقرب من ريحة الزهور. [1]",
+   "The drier it gets the sweeter it turns, until it is close to floral. [1]"
+  ]
+ },
+ "lasting": [
+  "Arctander يوصف ثباته بأنه قوي جدًا، بدون رقم بالساعات. [1]",
+  "Arctander rates its staying power as very high, without a figure in hours. [1]"
+ ],
+ "part": {
+  "t": [
+   "البذور",
+   "The seeds"
+  ],
+  "d": [
+   "الزيت في طبقة وحدة متصلة من خلايا كبيرة، تحت قشرة البذرة الخارجية بشوي. [2]",
+   "The oil sits in a single continuous layer of large cells, a little below the outer skin of the seed. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "أسيتات ألفا تربينيل",
+    "alpha-Terpinyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC1=CCC(CC1)C(C)(C)OC(=O)C",
+   "d": [
+    "أكثر مادة في الزيت، في دراسة على 8 عينات: من 35.99٪ لين 62.28٪. [3] الرقم يقيس الكمية، مو قوة الريحة.",
+    "The most abundant compound in a study of 8 samples: 35.99% to 62.28%. [3] The figure measures quantity, not smell strength."
+   ]
+  },
+  {
+   "n": [
+    "1,8-سينيول (اليوكالبتول)",
+    "1,8-Cineole (eucalyptol)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "المادة اللي تعطي اليوكالبتوس ريحته الباردة. في الحبات الكاملة كان من 26.67٪ لين 30.62٪، وفي عينة مطحونة نزل تحت 1٪. [3]",
+    "The compound that gives eucalyptus its cool smell. In whole pods it made up 26.67% to 30.62%; in one ground sample it fell below 1%. [3]"
+   ]
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة للهيل، فاخترنا الأكثر كمية في الزيت.",
+  "We found no GC-olfactometry study of cardamom, so these are the most abundant in the oil."
+ ],
+ "price": {
+  "fig": "€1,100",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو الحب. معلن لعبوة كيلو عند Hermitage Oils، من غواتيمالا، بدون الضريبة. [4]",
+   "The price of the oil, not the pods. List price of a 1 kg pack at Hermitage Oils, from Guatemala, VAT excluded. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-22"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو الهيل اللي في القهوة.\nزيت الهيل ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن فيه سيترال، لين 1.07٪ من الزيت في دراسة على 8 عينات. [3] والسيترال له حد في العطر الجاهز: 0.60٪ من العطر كله، وسيترال الهيل محسوب منه. [5]\nوالاتحاد الأوروبي يعدّ من مسببات حساسية العطور مواد لقوها في الزيت، [3] منها السيترال والليمونين واللينالول وأسيتات الليناليل والتربينيول. ولازم تنكتب على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [6]\nوالسيترال والليمونين واللينالول وأسيتات الليناليل والتربينيول في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [7]",
+  "These lines concern perfume and cosmetics, not the cardamom in your coffee.\nWe did not find cardamom oil by name in the IFRA Standards, 51st Amendment. It does contain citral, up to 1.07% of the oil in a study of 8 samples. [3] That counts towards the citral limit in the finished fragrance, which is 0.60% of the whole perfume. [5]\nThe EU counts several compounds found in the oil [3] as fragrance allergens, among them citral, limonene, linalool, linalyl acetate and terpineol. They must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [6]\nCitral, limonene, linalool, linalyl acetate and terpineol are on the Saudi Food and Drug Authority's list of restricted substances. [7]"
+ ]
+}
