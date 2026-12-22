@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-20",
+ "issue": "05",
+ "shops_sa": 58,
+ "shops_gulf": 26,
+ "items": 753,
+ "lead_wood": "موروكي سوبر",
+ "lead_oil": "كمبودي",
+ "wood": [
+  {
+   "ar": "موروكي سوبر",
+   "en": "Moroki Super",
+   "mid": 335,
+   "lo": 194,
+   "hi": 462,
+   "items": 15,
+   "shops": 12
+  },
+  {
+   "ar": "هندي سوبر",
+   "en": "Indian Super",
+   "mid": 324,
+   "lo": 219,
+   "hi": 486,
+   "items": 12,
+   "shops": 9
+  },
+  {
+   "ar": "هندي دبل سوبر",
+   "en": "Indian Double Super",
+   "mid": 490,
+   "lo": 457,
+   "hi": 750,
+   "items": 11,
+   "shops": 10
+  },
+  {
+   "ar": "فيتنامي، كل الدرجات",
+   "en": "Vietnamese, all grades",
+   "mid": 223,
+   "lo": 70,
+   "hi": 296,
+   "items": 20,
+   "shops": 12
+  },
+  {
+   "ar": "لاوسي، كل الدرجات",
+   "en": "Laotian, all grades",
+   "mid": 126,
+   "lo": 100,
+   "hi": 161,
+   "items": 10,
+   "shops": 8
+  },
+  {
+   "ar": "موروكي محسّن",
+   "en": "Moroki, enhanced",
+   "mid": 85,
+   "lo": 55,
+   "hi": 121,
+   "items": 23,
+   "shops": 11
+  },
+  {
+   "ar": "موروكي دبل سوبر",
+   "en": "Moroki Double Super",
+   "mid": 700,
+   "lo": 405,
+   "hi": 1159,
+   "items": 9,
+   "shops": 9
+  },
+  {
+   "ar": "موروكي تربل سوبر",
+   "en": "Moroki Triple Super",
+   "mid": 980,
+   "lo": 757,
+   "hi": 1240,
+   "items": 3,
+   "shops": 3
+  },
+  {
+   "ar": "هندي تربل سوبر",
+   "en": "Indian Triple Super",
+   "mid": 222,
+   "lo": 169,
+   "hi": 402,
+   "items": 4,
+   "shops": 3
+  },
+  {
+   "ar": "كلمنتان سوبر",
+   "en": "Kalimantan Super",
+   "mid": 392,
+   "lo": 280,
+   "hi": 476,
+   "items": 5,
+   "shops": 4
+  },
+  {
+   "ar": "كلمنتان دبل سوبر",
+   "en": "Kalimantan Double Super",
+   "mid": 130,
+   "lo": 94,
+   "hi": 612,
+   "items": 4,
+   "shops": 4
+  },
+  {
+   "ar": "ماليزي دبل سوبر",
+   "en": "Malaysian Double Super",
+   "mid": 560,
+   "lo": 525,
+   "hi": 1100,
+   "items": 5,
+   "shops": 4
+  },
+  {
+   "ar": "كينام دبل سوبر",
+   "en": "Kynam Double Super",
+   "mid": 100,
+   "lo": 59,
+   "hi": 115,
+   "items": 5,
+   "shops": 4
+  },
+  {
+   "ar": "كمبودي، كل الدرجات",
+   "en": "Cambodian, all grades",
+   "mid": 932,
+   "lo": 252,
+   "hi": 1547,
+   "items": 7,
+   "shops": 7
+  }
+ ],
+ "oil": [
+  {
+   "ar": "كمبودي",
+   "en": "Cambodian",
+   "mid": 800,
+   "lo": 600,
+   "hi": 1200,
+   "items": 35,
+   "shops": 22
+  },
+  {
+   "ar": "هندي",
+   "en": "Indian",
+   "mid": 1040,
+   "lo": 600,
+   "hi": 1450,
+   "items": 27,
+   "shops": 16
+  },
+  {
+   "ar": "ترات",
+   "en": "Trat",
+   "mid": 600,
+   "lo": 560,
+   "hi": 918,
+   "items": 15,
+   "shops": 12
+  },
+  {
+   "ar": "كلمنتان",
+   "en": "Kalimantan",
+   "mid": 1000,
+   "lo": 940,
+   "hi": 2783,
+   "items": 7,
+   "shops": 7
+  },
+  {
+   "ar": "لاوسي",
+   "en": "Laotian",
+   "mid": 1100,
+   "lo": 538,
+   "hi": 1425,
+   "items": 6,
+   "shops": 5
+  },
+  {
+   "ar": "ماليزي",
+   "en": "Malaysian",
+   "mid": 1400,
+   "lo": 1400,
+   "hi": 3600,
+   "items": 5,
+   "shops": 5
+  }
+ ],
+ "findings": [
+  {
+   "ar": [
+    "الاسم نفسه ما يعني السعر نفسه.",
+    "«موروكي سوبر» معروض من 25 إلى 750 ريالًا للأوقية."
+   ],
+   "en": [
+    "The same name does not mean the same price.",
+    "“Moroki Super” is listed from SAR 25 to 750 an ounce."
+   ]
+  },
+  {
+   "ar": [
+    "والدرجة ما تضمن الترتيب.",
+    "«هندي تربل سوبر» سعره الأوسط 222 ريالًا، أقل من «هندي دبل سوبر» عند 490، لكن عينته أربعة أصناف فقط. قارن القطعة، لا الاسم."
+   ],
+   "en": [
+    "A grade name does not guarantee the ranking.",
+    "“Indian Triple Super” has a median of SAR 222, below “Indian Double Super” at 490, though the sample is only four items. Compare the piece, not the name."
+   ]
+  }
+ ],
+ "small_note": {
+  "ar": "ما يُباع باسم «كينام» في هذه المتاجر قد يكون صينيًا.",
+  "en": "What these shops sell as “Kynam” may be Chinese."
+ },
+ "readings": [
+  {
+   "date": "2026-12-20",
+   "issue": "05",
+   "ar": [
+    "753 صنفًا، 84 متجرًا (الأسعار المعروضة هنا من السعودية)",
+    "أساس جديد حسب النوع والدرجة"
+   ],
+   "en": [
+    "753 items, 84 shops (prices shown here are from Saudi Arabia)",
+    "New baseline by type and grade"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "issue": "04",
+   "ar": [
+    "46 صنفًا",
+    "43 صنفًا ما تغيّر سعرها"
+   ],
+   "en": [
+    "46 items",
+    "43 items kept the same price"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "issue": "03",
+   "ar": [
+    "155 صنفًا، 44 متجرًا",
+    "أول قراءة: خشب العود الطبيعي 9.82 ريال للغرام، والدهن الطبيعي 83.33 ريال للمل"
+   ],
+   "en": [
+    "155 items, 44 shops",
+    "First reading: natural oud wood SAR 9.82 a gram, natural oud oil SAR 83.33 a millilitre"
+   ]
+  }
+ ],
+ "readings_note": {
+  "ar": "قراءة 20 ديسمبر أساس جديد بعينة أوسع وتصنيف أدق، فلا تُقارن بالقراءتين قبلها.",
+  "en": "The 20 December reading is a new baseline with a wider sample and finer grading, so it should not be compared with the two before it."
+ }
+}

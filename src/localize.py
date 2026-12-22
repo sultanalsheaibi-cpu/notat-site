@@ -49,7 +49,7 @@ def look(l, k, where, soft=False):
     if mk:  # same sentence with other numbers or dates
         it = iter([x[0] for x in ref.finditer(k)])
         def put(_):
-            x = next(it); d = re.fullmatch(ED, x); return date(l, d) if d else x
+            x = next(it); d = re.fullmatch(ED, x); return date(l, d) if d else re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '\u00a0' if l == 'fr' else '.', x)
         return re.sub('#', put, mk)
     s = join(l, k)
     if s: return s
@@ -116,8 +116,8 @@ def page(l, k, h):
     t0 = norm(re.search(r'<title>(.*?)</title>', h, re.S)[1]); t = look(l, t0, k + ' (title)') or t0
     h = ld(l, h, k)
     def cite(m):  # text of the "copy definition and source" button
-        s = html.unescape(m[2]); g = re.fullmatch(r'(.*) “([^“”]+)”, The Notat Fragrance Lexicon, Notat, (.+?), (https://\S+)', s, re.S)
-        if not g: return m[0]
+        s = html.unescape(m[2]); g = re.fullmatch(r'(.*?)\s+“([^“”]+)”, The Notat Fragrance Lexicon, Notat, (.+?), (https://\S+)', s, re.S)
+        if not g: return m[1] + esc('\n'.join((look(l, norm(x), k + ' (citation)') or x) if x.strip() else x for x in s.split('\n'))) + '"'
         a = look(l, norm(g[1]), k + ' (citation)') or g[1]; n = look(l, g[2], k) or g[2]; q = ('«\u00a0%s\u00a0»' if l == 'fr' else '«%s»') % n
         return m[1] + esc(f'{a} {q}, {TM[l]["The Notat Fragrance Lexicon"]}, Notat, {look(l, g[3], k)}, {g[4].replace("/en/", f"/{l}/")}') + '"'
     h = re.sub(r'(\sdata-c=")([^"]*)"', cite, h)
