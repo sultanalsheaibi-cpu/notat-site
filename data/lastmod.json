@@ -7,6 +7,14 @@
 "2ef4882ca25e386a3926daed7500add9",
 "2026-12-22"
 ],
+"about|es": [
+"40c2748daf30724e53c5f84609cb314b",
+"2026-12-22"
+],
+"about|fr": [
+"fb6d9ccc0aabf88cd387efe178fd39c6",
+"2026-12-22"
+],
 "bulletin/01|ar": [
 "c430bb657051ed95e0b47cda3b0bfe2d",
 "2026-12-20"
@@ -14,6 +22,14 @@
 "bulletin/01|en": [
 "ba5c9645b72614083490e9d6ab45cf97",
 "2026-12-19"
+],
+"bulletin/01|es": [
+"1c66db617926235fae7c3b61f8af6fc3",
+"2026-12-22"
+],
+"bulletin/01|fr": [
+"81b745ff4df478a92c1339666cb3c043",
+"2026-12-22"
 ],
 "bulletin/02|ar": [
 "319fd2c92c635010ee872c3405f868d8",
@@ -23,6 +39,14 @@
 "d38b2c68fb6f1fe62b26e7c3c9e4b11b",
 "2026-12-19"
 ],
+"bulletin/02|es": [
+"c944f81d94e7ce46f65059cd01d7c6fe",
+"2026-12-22"
+],
+"bulletin/02|fr": [
+"77e38eca810a2567acee17121c395ac1",
+"2026-12-22"
+],
 "bulletin/03|ar": [
 "6be847ee2229737b00ab00e463aa36b8",
 "2026-12-20"
@@ -30,6 +54,14 @@
 "bulletin/03|en": [
 "5712557fd6cc0735392e898fa1597843",
 "2026-12-19"
+],
+"bulletin/03|es": [
+"42544b8bd9aed764e9250c1173ade185",
+"2026-12-22"
+],
+"bulletin/03|fr": [
+"5e4facb9bb307c54c9b7b334202e0057",
+"2026-12-22"
 ],
 "bulletin/04|ar": [
 "5eee2fe03002a5da5b4a4409aa032f12",
@@ -39,6 +71,14 @@
 "ff8799d60aa6922d601eb89561224232",
 "2026-12-19"
 ],
+"bulletin/04|es": [
+"7b157d7eeac126572801de1a1d426a46",
+"2026-12-22"
+],
+"bulletin/04|fr": [
+"1b51128bc02608a969e1a57539eeabb9",
+"2026-12-22"
+],
 "bulletin/05|ar": [
 "e8d625dcc9b083f8f2d0b5bde4132189",
 "2026-12-20"
@@ -46,6 +86,14 @@
 "bulletin/05|en": [
 "662c0826f6b1ca02ee0c1a9ff37c43f4",
 "2026-12-20"
+],
+"bulletin/05|es": [
+"8e204c5e4991ea9fad39e537e0616b5d",
+"2026-12-22"
+],
+"bulletin/05|fr": [
+"469c020c23b9778b59b160afa4595eb5",
+"2026-12-22"
 ],
 "bulletin|ar": [
 "a0257eaba06714657dc6a7ced4468e1d",
@@ -55,6 +103,14 @@
 "44979ec6264c59af88f3dbb7630eec78",
 "2026-12-21"
 ],
+"bulletin|es": [
+"0c83f5b6c5ed462d8ef29fed86a1c051",
+"2026-12-22"
+],
+"bulletin|fr": [
+"4a3ba6332d5330847097e5adb185fd3c",
+"2026-12-22"
+],
 "community|ar": [
 "47e5ec2f65841dfdd378b8e89a0370b4",
 "2026-12-11"
@@ -62,6 +118,14 @@
 "community|en": [
 "7e1bdf915eecfc91d809b7baa0b48546",
 "2026-12-11"
+],
+"community|es": [
+"942dd58572955535d57e079573ebf5d3",
+"2026-12-22"
+],
+"community|fr": [
+"0ad0aca37ad079c1499ac4c94577df4d",
+"2026-12-22"
 ],
 "editorial|ar": [
 "ae4624536669f3c8843cb102fed7980f",
@@ -71,6 +135,14 @@
 "c8b0c2267aef547a5cde1e46dbe769c4",
 "2026-12-20"
 ],
+"editorial|es": [
+"ae626690c0ea0604f87d75140f46431d",
+"2026-12-22"
+],
+"editorial|fr": [
+"14d1c1cc56e5b40e8ee77b7f49716432",
+"2026-12-22"
+],
 "films/oman|ar": [
 "0e7757038f1da3b2cb1dd915981a8f59",
 "2026-12-19"
@@ -78,6 +150,14 @@
 "films/oman|en": [
 "07d3038ba8e54ba76704e3cc264ce135",
 "2026-12-19"
+],
+"films/oman|es": [
+"e59f43a1f64e1bffdade45dcb36e5beb",
+"2026-12-22"
+],
+"films/oman|fr": [
+"1587fcfeffe9c13e888dd2584357c90d",
+"2026-12-22"
 ],
 "films/rosemen|ar": [
 "8fd0137c8df9c11a42bc80684e6a208f",
@@ -87,6 +167,14 @@
 "cfde01531fd7fbd57819d0a58d7224dd",
 "2026-12-19"
 ],
+"films/rosemen|es": [
+"6ba04b388fa88a31123c992d42f271d3",
+"2026-12-22"
+],
+"films/rosemen|fr": [
+"5a93c3f64f6d3ebc4f7c41f76627aa03",
+"2026-12-22"
+],
 "films|ar": [
 "8b46d9942c8ca2eff73e9e5ce42b6e2d",
 "2026-12-19"
@@ -94,6 +182,14 @@
 "films|en": [
 "63381cc1cbcd93264997ac1d9a3d673e",
 "2026-12-19"
+],
+"films|es": [
+"bdb75925f48b87d03c03151332d3f002",
+"2026-12-22"
+],
+"films|fr": [
+"92861c1d37f2d55cf21420548d66926a",
+"2026-12-22"
 ],
 "index|ar": [
 "32e79b8d6d859578932ec9191c2ec67f",
@@ -103,6 +199,14 @@
 "b6b5a7f6fca2cd7483ca3dbc0527a00b",
 "2026-12-21"
 ],
+"index|es": [
+"4337da0178bfa1864a5a1c2acd1800a4",
+"2026-12-22"
+],
+"index|fr": [
+"8deba95d92679af7c158ae79b0d6bab6",
+"2026-12-22"
+],
 "ingredients|ar": [
 "80eff5ca5171a642375689f37dc20b4d",
 "2026-12-20"
@@ -110,6 +214,14 @@
 "ingredients|en": [
 "e9a8f27676186c108218670436f7de2d",
 "2026-12-20"
+],
+"ingredients|es": [
+"c4fc9bc43899574aa5bb5502d0a43785",
+"2026-12-22"
+],
+"ingredients|fr": [
+"607531f7935c72c0e297f77bfa750cfd",
+"2026-12-22"
 ],
 "lexicon/accord|ar": [
 "79a4c76d7f2f6cc864127cfd636e8d51",
@@ -119,6 +231,14 @@
 "808c2344fa5e62f6002c9915bb939c79",
 "2026-12-21"
 ],
+"lexicon/accord|es": [
+"fcb7bcfee0eac2db1bc145e10ebefe65",
+"2026-12-22"
+],
+"lexicon/accord|fr": [
+"723555e0657402227f38ed6fe1cfcdc9",
+"2026-12-22"
+],
 "lexicon/ambergris|ar": [
 "3aff0510e4761845d9df3a50da53a1f5",
 "2026-12-20"
@@ -126,6 +246,14 @@
 "lexicon/ambergris|en": [
 "e549b829249e6b590ea69bfbcf5aa837",
 "2026-12-20"
+],
+"lexicon/ambergris|es": [
+"02808a948c3cfaa9cf766e40e5802bd6",
+"2026-12-22"
+],
+"lexicon/ambergris|fr": [
+"033a4858c2b4f668adc48efc2abc8bf9",
+"2026-12-22"
 ],
 "lexicon/chypre|ar": [
 "9086a547ec15983d7fe7960d0f93d8a1",
@@ -135,6 +263,14 @@
 "8f53108933ee3e590f44af28876c7dfa",
 "2026-12-21"
 ],
+"lexicon/chypre|es": [
+"7aebfb495ffcd7ccbc999fc544dea63b",
+"2026-12-22"
+],
+"lexicon/chypre|fr": [
+"db397d6f9548c463dc7187a6efca516c",
+"2026-12-22"
+],
 "lexicon/concentration|ar": [
 "86728679c3c381ea408588f0586ab32f",
 "2026-12-21"
@@ -142,6 +278,14 @@
 "lexicon/concentration|en": [
 "e0cb7d84f2a686bd3e186df01dbeba5d",
 "2026-12-21"
+],
+"lexicon/concentration|es": [
+"2ce3b9e65aa4c31e6a017aaef9e773c4",
+"2026-12-22"
+],
+"lexicon/concentration|fr": [
+"970d7838dc363070e9baab8380de1de3",
+"2026-12-22"
 ],
 "lexicon/coumarin|ar": [
 "d7d0588f4e63196365dbb75a90f0a851",
@@ -151,6 +295,14 @@
 "aaf113873d5bc1e08ec2b2ce55772a66",
 "2026-12-20"
 ],
+"lexicon/coumarin|es": [
+"b7153c9d5b97bfacd139372cc809372f",
+"2026-12-22"
+],
+"lexicon/coumarin|fr": [
+"5f5d4e76076420fdce48d47a9b1132fc",
+"2026-12-22"
+],
 "lexicon/families|ar": [
 "5b7baa98d8f4b73ec3574ec189047e99",
 "2026-12-21"
@@ -158,6 +310,14 @@
 "lexicon/families|en": [
 "5e11d98fc7d18cc8e59d513e4a6000d2",
 "2026-12-21"
+],
+"lexicon/families|es": [
+"10ba93d3f0375f25d3c1cfd8d9b245d9",
+"2026-12-22"
+],
+"lexicon/families|fr": [
+"afed9fa3e2d9ceb2c2b87f14cd2850b6",
+"2026-12-22"
 ],
 "lexicon/fougere|ar": [
 "f6c7d83e00319494ff36aa76c9b420b1",
@@ -167,6 +327,14 @@
 "b411720e39c7b2fd6ba85b7582d2d637",
 "2026-12-21"
 ],
+"lexicon/fougere|es": [
+"00380a77ab00d371536c74ba5fa9ef94",
+"2026-12-22"
+],
+"lexicon/fougere|fr": [
+"88988784eef7b52fc13df4a4e35bcea0",
+"2026-12-22"
+],
 "lexicon/luban|ar": [
 "a88a2653e1dc48fb88705867761ac5ca",
 "2026-12-16"
@@ -174,6 +342,14 @@
 "lexicon/luban|en": [
 "5ef3cff3f8b1912bfe06dcae6adb9afe",
 "2026-12-16"
+],
+"lexicon/luban|es": [
+"2442df907742efcab711aeaf6630c9fe",
+"2026-12-22"
+],
+"lexicon/luban|fr": [
+"edbe80b37d896a5ce31c0c11cd773dec",
+"2026-12-22"
 ],
 "lexicon/niche|ar": [
 "a6f3dd2f7f1f19d566f3ec5cf4479ec7",
@@ -183,6 +359,14 @@
 "3802ab3a3810c2f153ee0f17d81afb87",
 "2026-12-21"
 ],
+"lexicon/niche|es": [
+"d0896a624c699fc06fb321733e3f52e5",
+"2026-12-22"
+],
+"lexicon/niche|fr": [
+"f09baa5e867bbcd6fd781cccd9441386",
+"2026-12-22"
+],
 "lexicon/notes|ar": [
 "a0521e509eadc3ffa019f73e1ecb6135",
 "2026-12-21"
@@ -190,6 +374,14 @@
 "lexicon/notes|en": [
 "8a8716339049f20deb68ddce12708fc4",
 "2026-12-21"
+],
+"lexicon/notes|es": [
+"1a7afde9d7acc5755036d94646237e95",
+"2026-12-22"
+],
+"lexicon/notes|fr": [
+"9fed51cb94be234f2ec90cbed3d96015",
+"2026-12-22"
 ],
 "lexicon/oud|ar": [
 "367726e15cfd3c1b9822924abdbe30c7",
@@ -199,6 +391,14 @@
 "7f44d2f525ebae5920467d0b39f5f4c1",
 "2026-12-19"
 ],
+"lexicon/oud|es": [
+"58b20c750cb01c3b41dbdc4f9c0d3cec",
+"2026-12-22"
+],
+"lexicon/oud|fr": [
+"c286e019d88af6f4c97b37ded0aecf1c",
+"2026-12-22"
+],
 "lexicon/patchouli|ar": [
 "e78c82671aada71309034bd4112a6d72",
 "2026-12-20"
@@ -206,6 +406,14 @@
 "lexicon/patchouli|en": [
 "326c1b00ef7ade530bd04b80ee48c8ce",
 "2026-12-20"
+],
+"lexicon/patchouli|es": [
+"eaf05632bee045f30dffd7cbb057d0dd",
+"2026-12-22"
+],
+"lexicon/patchouli|fr": [
+"226cf99aa413ceee50393f1903bc4082",
+"2026-12-22"
 ],
 "lexicon/pyramid|ar": [
 "ca7c96a666e0a8ea036f34392ad67fa5",
@@ -215,6 +423,14 @@
 "0e621470593e65f46b535cceb0591c15",
 "2026-12-21"
 ],
+"lexicon/pyramid|es": [
+"cf0b91944da26ea37b7fb5c72b7c210c",
+"2026-12-22"
+],
+"lexicon/pyramid|fr": [
+"f1ff6b197f49e7c7b1a886cc64db578e",
+"2026-12-22"
+],
 "lexicon/rose|ar": [
 "73c24f374ad650bc0a3ecf3b83d46b0c",
 "2026-12-16"
@@ -222,6 +438,14 @@
 "lexicon/rose|en": [
 "9c9cbd8a49f7a3d8b472f8068ac29fb9",
 "2026-12-16"
+],
+"lexicon/rose|es": [
+"2e5eeec76a0ecf101fc3892a92edefde",
+"2026-12-22"
+],
+"lexicon/rose|fr": [
+"bee6c543a27b43bf2f5f0f8164586c97",
+"2026-12-22"
 ],
 "lexicon/sandal|ar": [
 "3471fd9172a21fc75f8afb8722f11e48",
@@ -231,6 +455,14 @@
 "bc3517bc6e5cc5891bdfd5208f40a816",
 "2026-12-20"
 ],
+"lexicon/sandal|es": [
+"57ab5fe15a5ee292627c33ede79d410a",
+"2026-12-22"
+],
+"lexicon/sandal|fr": [
+"05735129849a77cdf59c7632009e65b8",
+"2026-12-22"
+],
 "lexicon/vanilla|ar": [
 "e802012954c20d301f90cbf94d309912",
 "2026-12-20"
@@ -238,6 +470,14 @@
 "lexicon/vanilla|en": [
 "5aedf593347b062f07fe8a5cb16e2a58",
 "2026-12-20"
+],
+"lexicon/vanilla|es": [
+"5575cf07a57b447fc9e841900562cb0a",
+"2026-12-22"
+],
+"lexicon/vanilla|fr": [
+"3e92e98d4bc60b7102dce1dd99aa2b9d",
+"2026-12-22"
 ],
 "lexicon|ar": [
 "2f79777de1655e136f522051c59478c6",
@@ -247,6 +487,14 @@
 "fa49c47a4a72db6bffa1a18e6b8d5bb4",
 "2026-12-21"
 ],
+"lexicon|es": [
+"8a8aac1fe3caba856a36a49aa8d1e4f0",
+"2026-12-22"
+],
+"lexicon|fr": [
+"5d725d107ca40a9626a7f16c12767f8e",
+"2026-12-22"
+],
 "lisan|ar": [
 "080fc80e07c0b4ff44f024ba63d7e558",
 "2026-12-06"
@@ -254,6 +502,14 @@
 "lisan|en": [
 "ca4142be7b3bd24a29e7fda127ebceee",
 "2026-12-06"
+],
+"lisan|es": [
+"ff421e9a1cec85333c3b7db80f6ea3b2",
+"2026-12-22"
+],
+"lisan|fr": [
+"8f54d5dd6b6da9d2a98455575318ba84",
+"2026-12-22"
 ],
 "lodore|ar": [
 "cac8f0f66ab1ad3d0b05bd4fd73e6777",
@@ -263,6 +519,14 @@
 "6158331599a8c354994abec071d6a151",
 "2026-12-21"
 ],
+"lodore|es": [
+"1c041defdf5d5cbfb9786147c29ed22c",
+"2026-12-22"
+],
+"lodore|fr": [
+"20fffd351f9db4257a40306551bb955e",
+"2026-12-22"
+],
 "moment-01|ar": [
 "f83d65648235af011af8633b2713f5bb",
 "2026-12-06"
@@ -270,6 +534,14 @@
 "moment-01|en": [
 "175b69846455de29ba2924a60cb2615d",
 "2026-12-06"
+],
+"moment-01|es": [
+"3c8cc53888e1a3288dacd564b9fa43fd",
+"2026-12-22"
+],
+"moment-01|fr": [
+"58519781950a0a94e5c1a3d4f8e7b6af",
+"2026-12-22"
 ],
 "moment-02|ar": [
 "de869ac28ee721ed569e75fd4d817114",
@@ -279,6 +551,14 @@
 "1afc29064287e024ae15951cd63cecc5",
 "2026-12-06"
 ],
+"moment-02|es": [
+"71776619f0c4a581960a3d47f5733970",
+"2026-12-22"
+],
+"moment-02|fr": [
+"33efeeddc36c6b1e38c174525547dcc5",
+"2026-12-22"
+],
 "moment-03|ar": [
 "75d44197e0372a578534789e6f1d833b",
 "2026-12-11"
@@ -286,6 +566,14 @@
 "moment-03|en": [
 "3ad172e1ccd87997315b9addd86d2ef7",
 "2026-12-11"
+],
+"moment-03|es": [
+"d13dde1d51bab119aa557644d7d08446",
+"2026-12-22"
+],
+"moment-03|fr": [
+"d9a3c4252ea8f099a4b33cc1d8f6f5b2",
+"2026-12-22"
 ],
 "moment-04|ar": [
 "8fa07c5b734d18e61bf4a630e6f3c335",
@@ -295,6 +583,14 @@
 "95badcfbdb7ae9e423c36a1c4d5bf1a9",
 "2026-12-15"
 ],
+"moment-04|es": [
+"04f030048017dc908ef12fdedb4aa5e9",
+"2026-12-22"
+],
+"moment-04|fr": [
+"3793251b5b49cb28ee2f9c8302a14688",
+"2026-12-22"
+],
 "moments|ar": [
 "b5c7ef4e35d3b0325ab108eb6ca80da3",
 "2026-12-15"
@@ -302,6 +598,14 @@
 "moments|en": [
 "e0760f6cc80eb3d39f5a0de4b40b2ded",
 "2026-12-15"
+],
+"moments|es": [
+"6ae276194bcd85b927f8e1278249dea8",
+"2026-12-22"
+],
+"moments|fr": [
+"37cfd4f191aedca6f3f26964930fce2b",
+"2026-12-22"
 ],
 "news/assam-oud|ar": [
 "8ea4c7e6fb392f559493fd49c993b530",
@@ -311,6 +615,14 @@
 "6e74d3ce0aad3cc3a156ad55ded645c2",
 "2026-12-20"
 ],
+"news/assam-oud|es": [
+"903a8adc8cc9fe0966487912c0e37c71",
+"2026-12-22"
+],
+"news/assam-oud|fr": [
+"4f5b58c520c26a641fd1511f1679d297",
+"2026-12-22"
+],
 "news/fragrance-cartel|ar": [
 "020b67f900e17b35645a02ffcf3211a7",
 "2026-12-20"
@@ -318,6 +630,14 @@
 "news/fragrance-cartel|en": [
 "11f2d325b6b010a31144256f6ce2f2ed",
 "2026-12-20"
+],
+"news/fragrance-cartel|es": [
+"d19f5b042055b08a785a33ff17b6b4ef",
+"2026-12-22"
+],
+"news/fragrance-cartel|fr": [
+"7ef2aa8c4858e9e695845c70167c86a2",
+"2026-12-22"
 ],
 "news/ifra-52|ar": [
 "5be03a7879075bc64c84f8ef2b91a29a",
@@ -327,6 +647,14 @@
 "b20d4d1748ebcb7aa691cc0d43394695",
 "2026-12-20"
 ],
+"news/ifra-52|es": [
+"f9868d5e61878fced684a4ba33a6dded",
+"2026-12-22"
+],
+"news/ifra-52|fr": [
+"1ac0b73402e04a332a6161361dbed6f5",
+"2026-12-22"
+],
 "news/sfda-syringe|ar": [
 "2229226fe49dd319cc4439996558925e",
 "2026-12-20"
@@ -334,6 +662,14 @@
 "news/sfda-syringe|en": [
 "13933546d35a7c8a3a87bbbb5a3a1909",
 "2026-12-20"
+],
+"news/sfda-syringe|es": [
+"7c3df4994b32a5e02365406e8f951c4d",
+"2026-12-22"
+],
+"news/sfda-syringe|fr": [
+"f6fef04885ece6e2b30710c866ff5851",
+"2026-12-22"
 ],
 "news/susinum|ar": [
 "20febd6869321eeb600337684f65502d",
@@ -343,6 +679,14 @@
 "31660b03f12d85b16a64e5b473881e1d",
 "2026-12-20"
 ],
+"news/susinum|es": [
+"a52e0edc96d80d46a1802b2283f2a0ce",
+"2026-12-22"
+],
+"news/susinum|fr": [
+"3a8da2116746dee703768b86f633142f",
+"2026-12-22"
+],
 "news|ar": [
 "c4108be97422657d8a877cc82b0d4c89",
 "2026-12-21"
@@ -350,6 +694,14 @@
 "news|en": [
 "e0334c48e2ab3896628f17172eee9d63",
 "2026-12-21"
+],
+"news|es": [
+"c75609146cb29d7d2a8cb095ae234cbf",
+"2026-12-22"
+],
+"news|fr": [
+"ea23deb014effd852a8660464209d8fd",
+"2026-12-22"
 ],
 "podcast/ep-1|ar": [
 "4dabc1b9a8ea783c9fba85cd9e1fa108",
@@ -359,6 +711,14 @@
 "5eea9090bd6866eb87a2974c98bdcdbc",
 "2026-12-20"
 ],
+"podcast/ep-1|es": [
+"81f5c0d9d512e16f066f694831bddb25",
+"2026-12-22"
+],
+"podcast/ep-1|fr": [
+"52b042b2c6ab052cfb34e4351cb03deb",
+"2026-12-22"
+],
 "podcast/ep-2|ar": [
 "3020c2292a626c3f927fd604b0db02ca",
 "2026-12-20"
@@ -366,6 +726,14 @@
 "podcast/ep-2|en": [
 "60d1e48f689be18f1ca84a2fa24e622e",
 "2026-12-20"
+],
+"podcast/ep-2|es": [
+"cf971c93707ed8dd18b14a4e6a2a7346",
+"2026-12-22"
+],
+"podcast/ep-2|fr": [
+"aa7eef6a9a8d38313845f3c578648809",
+"2026-12-22"
 ],
 "podcast/ep-3|ar": [
 "b06a65fb699d82d2dd4196d62dfd4c54",
@@ -375,6 +743,14 @@
 "64107075dde4c6504389f33f5d94c435",
 "2026-12-20"
 ],
+"podcast/ep-3|es": [
+"8109a58ee7d7cbb0314f17f2bab2e0b8",
+"2026-12-22"
+],
+"podcast/ep-3|fr": [
+"e6a7ec82991ee0d656665bcd5480dfac",
+"2026-12-22"
+],
 "podcast/ep-4|ar": [
 "422661d4b1f48e3e3801dbdf3f56880a",
 "2026-12-20"
@@ -382,6 +758,14 @@
 "podcast/ep-4|en": [
 "43753416861bcef0428c9cc22b246255",
 "2026-12-20"
+],
+"podcast/ep-4|es": [
+"14c6f567b71c495fe8ba4f7dc1f0f7d9",
+"2026-12-22"
+],
+"podcast/ep-4|fr": [
+"21c53234ba6e5ede9b9eb46d9096e315",
+"2026-12-22"
 ],
 "podcast/ep-5|ar": [
 "e2b0ed7a97ca2ba3902db2a90eb043d5",
@@ -391,6 +775,14 @@
 "29f847a721b8dad80a4bb7d2240fbecb",
 "2026-12-20"
 ],
+"podcast/ep-5|es": [
+"9f6c83a36e74b26180d4e9f6fee3c388",
+"2026-12-22"
+],
+"podcast/ep-5|fr": [
+"6c98ccc1d3a9f6d755ddf4b9b1d603ca",
+"2026-12-22"
+],
 "podcast|ar": [
 "5bc0a8fc20fc1d8abb76ac9f5c4e7716",
 "2026-12-21"
@@ -398,5 +790,13 @@
 "podcast|en": [
 "a7e88db3dcda809e103796dc157adb1c",
 "2026-12-21"
+],
+"podcast|es": [
+"f4ff5fb018b4b98edc426ab360d22a30",
+"2026-12-22"
+],
+"podcast|fr": [
+"9fefb1c17869954a6d179882fbdeafb1",
+"2026-12-22"
 ]
 }
