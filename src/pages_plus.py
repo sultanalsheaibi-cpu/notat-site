@@ -11,6 +11,7 @@ html[lang=en] .pph h1{font-family:var(--font-latin);font-style:italic;font-weigh
 .note{background:var(--d);border-radius:18px;padding:16px 20px;font-size:17px;line-height:1.75;max-width:68ch;margin:0 0 8px}.tm{display:inline-flex;align-items:center;min-height:44px;font-weight:700;direction:ltr}
 .lpb ul.pl{margin:0 0 16px;padding-inline-start:22px;max-width:68ch}.lpb ul.pl li{font-size:18px;line-height:1.75;margin:0 0 8px}.ppg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 8px}.ppg img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
 .ppk{margin:0 0 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.ppk div{border-top:1px solid var(--b);padding:14px 0}.ppk dt{font-size:16px}.ppk dd{margin:2px 0 0;font-weight:700;font-size:24px}.ppb{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}.pphead2{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:44px;align-items:start}.pphead2 img{width:100%;border-radius:14px;display:block}
+/*clips*/.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;margin:0 0 8px}.clips .lyt{aspect-ratio:9/16}.clips h3{margin:12px 0 4px}.clips p{margin:0}
 @media(max-width:800px){.ppg{grid-template-columns:repeat(2,minmax(0,1fr))}.pphead2{grid-template-columns:minmax(0,1fr)}.pphead2 img{max-width:200px}.pph h1{max-width:none}}@media(max-width:420px){.ppk{grid-template-columns:minmax(0,1fr)}}</style>''')
 AM='يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split()
 EM='January February March April May June July August September October November December'.split()
@@ -46,6 +47,8 @@ for N,lang in enumerate(('ar','en')):
            f'<section class="sec" style="padding-top:30px"><div class="wrap"><div class="lpb">')
         if t and t.get('note'): m+=f'<p class="note">{t["note"][N]}</p>'
         if t: m+=f'<h2>{L("أهم ثلاث أفكار","Three ideas to take away")}</h2><ul class="pl">'+''.join(f'<li>{x}</li>' for x in t['take'][N])+'</ul>'
+        if p.get('clips'):  # shorts cut from this episode
+            m+=f'<h2>{L("مقاطع من الحلقة","Clips from the episode")}</h2><div class="clips">'+''.join(f'<div><button class="lyt" type="button" data-id="{c["yt"]}" aria-label="{e(L("تشغيل المقطع","Play the clip")+": "+c["title"])}"><img src="{A(ar)}assets/yt/{c["yt"]}.jpg" alt="" loading="lazy"><span class="pb" aria-hidden="true">▶</span></button><h3>{c["title"]}</h3><p>{c["hook"]}</p>'+(f'<p><a class="tm" href="{yt}&amp;t={c["t"]}s" target="_blank" rel="noopener" aria-label="{L("شاهد من الدقيقة","Watch from")} {mmss(c["t"])}">▶ {mmss(c["t"])}</a></p>' if c.get('t') else '')+'</div>' for c in p['clips'])+'</div>'
         m+=f'<h2>{L("ملخص الحلقة","What the episode covers") if t else L("فصول الحلقة","Chapters")}</h2>'+(f'<p>{L("هذا ملخص كتبه فريق نوتات، مو نصًا حرفيًا. الآراء لأصحابها، والوقت عند كل فصل يفتح لك الحلقة من مكانه.","This is a summary written by the Notat team, not a word-for-word transcript. Opinions belong to the speakers, and each time opens the episode at that point. The conversation is in Arabic.")}</p>' if t else '')
         S={c[0]:c[N+1] for c in t['ch']} if t else {}
         if set(S)-{c[0] for c in p.get('chapters',[])}: print('WARNING chapter times changed, text not shown: ep',n,sorted(set(S)-{c[0] for c in p.get('chapters',[])}))

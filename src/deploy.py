@@ -45,6 +45,8 @@ for p in PAGES:
     h = toggle(h, p, 'ar')
     refs |= set(re.findall(r'(?:src|href)="(assets/[^"#?]+)"', h)) | set(re.findall(r"url\(\./(assets/[^)]+)\)", h))
     open(f'{REPO}/{p}.html', 'w', encoding='utf-8').write(h)
+import json
+refs |= {f'assets/yt/{c["yt"]}.jpg' for p in json.load(open(f'{SRC}/data/podcast.json', encoding='utf-8')) for c in p.get('clips', [])}  # covers of episode clips
 n = 0
 for r in refs:
     s, d = f'{SRC}/{r}', f'{REPO}/{r}'

@@ -21,7 +21,7 @@ def youtube():
     ns = {'a':'http://www.w3.org/2005/Atom','yt':'http://www.youtube.com/xml/schemas/2015','m':'http://search.yahoo.com/mrss/'}
     r = ET.fromstring(xmls)
     pod, films, ing = load('podcast'), load('films'), load('ingredients')
-    known = {p['yt'] for p in pod} | {f.get('yt') for f in films} | {i.get('yt') for i in ing}
+    known = {p['yt'] for p in pod} | {c['yt'] for p in pod for c in p.get('clips', [])} | {f.get('yt') for f in films} | {i.get('yt') for i in ing}
     try: known |= set(load('yt_placed'))  # videos placed elsewhere on the site (e.g. about.html)
     except FileNotFoundError: pass
     for e in r.findall('a:entry', ns):
@@ -31,8 +31,19 @@ def youtube():
         desc = e.find('m:group/m:description', ns).text or ''
         get(f'https://i.ytimg.com/vi/{vid}/maxresdefault.jpg', f'{ROOT}/assets/yt/{vid}.jpg') or get(f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg', f'{ROOT}/assets/yt/{vid}.jpg')
         ar = [p.strip() for p in desc.split('\n\n') if re.search('[؀-ۿ]', p[:20]) and 'اشتركوا' not in p and 'حقوق' not in p and not p.strip().startswith('#')]
-        kind = 'ingredients' if ('مكونات نوتات' in desc or 'مكونات نوتات' in title) else ('films' if ('وثائقي' in desc or 'فيلم' in title) else 'podcast')
+        flat = (title + ' ' + desc).replace('_', ' ')
+        short = '/shorts/' in e.find('a:link', ns).get('href', '')
+        kind = 'ingredients' if 'مكونات نوتات' in flat else 'clip' if short else ('films' if ('وثائقي' in desc or 'فيلم' in title) else 'podcast')
         item = dict(yt=vid, date=date, title=title, desc=ar[:3])
+        if kind == 'clip':  # a short cut from an episode goes on that episode's page (Sultan, 22 Dec 2026), never as an episode of its own
+            ep = next((p for p in pod if p['yt'] in desc), None)
+            if not ep:
+                report['needs_review'].append({'type': 'clip', 'yt': vid, 'title': title, 'desc': desc, 'what': 'مقطع قصير بدون رابط حلقته: اعرف الحلقة من الوصف وأضفه في clips داخلها في data/podcast.json، وإلا data/pending.json'}); continue
+            m = re.search(re.escape(ep['yt']) + r'\S*?[?&]t=(\d+)', desc)
+            c = dict(yt=vid, date=date, title=title, hook=(ar[0] if ar else ''), t=int(m[1]) if m else None)
+            get(f'https://i.ytimg.com/vi/{vid}/oardefault.jpg', f'{ROOT}/assets/yt/{vid}.jpg')  # upright cover
+            ep.setdefault('clips', []).insert(0, c)
+            report['added'].append({'type': 'clip', 'episode': ep.get('no'), **c}); report['needs_review'].append({'type': 'clip', 'yt': vid, 'what': 'أضف المقطع بنفس الحقول مترجمًا في clips لنفس الحلقة في data_en/podcast.json'}); continue
         if kind == 'podcast':
             pod.insert(0, dict(yt=vid, date=date, guest=title, bio='', topic=(ar[0] if ar else title), review=True))
         elif kind == 'films':
