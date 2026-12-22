@@ -34,6 +34,7 @@ P = {
  'lodore': ('لودوريه | راعي نوتات ووجهة عطور النيش', 'لودوريه وجهة سعودية لعطور النيش وراعي منصة نوتات: نبذة عنها وفروعها الخمسة في الرياض.', 'L’Odore | Notat’s sponsor and niche fragrance destination', 'L’Odore is a Saudi destination for niche fragrance and the sponsor of Notat: about L’Odore and its five stores in Riyadh.', 'assets/lodore/stores/mansard.jpg'),
 }
 P['editorial'] = ('سياسة التحرير | نوتات', 'من المسؤول عن محتوى نوتات، ومن يموّله، وكيف نختار الأخبار ونتحقق منها، وكيف نستخدم الذكاء الاصطناعي، وكيف نصحّح أخطاءنا.', 'Editorial Policy | Notat', 'Who is responsible for Notat’s content, who funds it, how we choose and check news, how we use AI, and how we correct errors.', None)
+P['oud-index'] = ('مؤشر أسعار العود في السعودية: الخشب بالدرجة والدهن بالمنشأ | نوتات', 'كم سعر العود في السعودية؟ السعر الأوسط لأوقية خشب العود حسب النوع والدرجة، ولتولة دهن العود حسب المنشأ، من رصد نوتات لأسعار المتاجر الإلكترونية، مع طريقة الحساب.', 'Oud prices in Saudi Arabia: wood by grade, oil by origin | Notat', 'How much does oud cost in Saudi Arabia? Median prices per ounce of oud wood by type and grade and per tola of oud oil by origin, from Notat’s survey of online shops.', 'assets/lex/oud.jpg')
 pod = J('data/podcast.json'); pod_en = J('data_en/podcast.json')
 P['podcast'] = P['podcast'][:4] + (f'assets/yt/{sorted(pod, key=lambda e: -e.get("no", 0))[0]["yt"]}.jpg',)
 mom = J('data/moments.json'); mom_en = {m['slug']: m for m in J('data_en/moments.json')}
@@ -93,6 +94,9 @@ def ld(page, lang, title, desc, img):
     term = lambda g: {"@type": "DefinedTerm", "name": g['t'], "alternateName": g['lat'], "description": re.sub(r'\s*\[[a-z_0-9]+\]', '', LP[g['id']][lang]['short']) if g['id'] in LP else g['d'], "url": url('lexicon/' + g['id'], lang) if g['id'] in LP else url('lexicon', lang) + '#' + g['id'], "inDefinedTermSet": {"@id": url('lexicon', lang) + '#set'}}
     if page == 'lexicon': g.append({**SET, "hasDefinedTerm": [term(x) for x in GL[lang].values()]})
     if page.startswith('lexicon/'): g += [SET, {"@type": "WebPage", "@id": url(page, lang), "url": url(page, lang), "name": title, "inLanguage": lang, "dateModified": LP[page[8:]]['date'], "publisher": {"@id": B + "/#org"}, "citation": [LSRC[k][1] for k in LP[page[8:]]['srcs']], "mainEntity": {**term(GL[lang][page[8:]]), "inLanguage": lang, "image": img}}]
+    if page == 'oud-index':
+        ox = J('data/oud_index.json')
+        g.append({"@type": "Dataset", "@id": url(page, lang) + '#data', "name": "مؤشر نوتات لأسعار العود" if lang == 'ar' else "Notat Oud Price Index", "description": desc, "url": url(page, lang), "inLanguage": lang, "creator": {"@id": B + "/#org"}, "publisher": {"@id": B + "/#org"}, "datePublished": ox['date'], "dateModified": ox['date'], "temporalCoverage": ox['date'], "spatialCoverage": "Saudi Arabia", "isAccessibleForFree": True, "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{B}/assets/data/notat-oud-index-{ox['date']}.csv"}})
     if page in PLUS:
         kd, i = PLUS[page]
         if kd == 'ep':
