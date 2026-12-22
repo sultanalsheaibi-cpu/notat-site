@@ -85,7 +85,7 @@ def films_p():
     out=''
     for f in films:
         if f['status']=='upcoming':
-            act = f'<p class="badge">قريبًا</p>'
+            act = f'<p class="badge">عُرض في ديسمبر 2026، وقريبًا على يوتيوب</p>'
             btn = ''
         else:
             act = ''
