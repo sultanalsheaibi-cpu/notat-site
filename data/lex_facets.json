@@ -1669,6 +1669,123 @@
    "kind": "molecule",
    "alt": "linalool linalol linalul linalool lynalool licareol coriandrol linalyl alcohol linalool synthetic 78-70-6 3,7-dimethylocta-1,6-dien-3-ol لينالول اللينالول لينالوول لينلول لينالوأول الينالول ليناليل كورياندرول ليكاريول",
    "film": []
+  },
+  "tarragon": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا والمجر",
+    "France and Hungary"
+   ],
+   "kind": "natural",
+   "alt": "tarragon taragon tarragan estragon estragone artemisia dracunculus french tarragon russian tarragon dragon herb tarkhun tarkhoun tarhun طرخون الطرخون طرخوون ترخون الترخون تراجون تاراغون استراغون إستراغون استراجون حوذان 8016-88-4",
+   "film": []
+  },
+  "galbanum": {
+   "fam": [
+    "green",
+    "balsamic"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "إيران",
+    "Iran"
+   ],
+   "kind": "natural",
+   "alt": "galbanum galbanon galbano galban galbanum resin galbanum resinoid ferula gummosa ferula galbaniflua barije barijeh qinna qinnah قنة القنة قنه القنه جالبانوم الجالبانوم جلبانوم غالبانوم كلبانوم بارزد بيرزد باريجة باريجه",
+   "film": []
+  },
+  "violet-leaf": {
+   "fam": [
+    "green",
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "med"
+   ],
+   "land": [
+    "مصر وفرنسا",
+    "Egypt and France"
+   ],
+   "kind": "natural",
+   "alt": "violet leaf violet leaves voilet leaf violette feuille feuille de violette viola odorata sweet violet violet leaf absolute folione ورق البنفسج اوراق البنفسج أوراق البنفسج ورق بنفسج ورقة البنفسج بنفسج البنفسج بنفسج عطري بنفسك فايوليت فيوليت ليف",
+   "film": []
+  },
+  "cinnamon": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "africa"
+   ],
+   "land": [
+    "سريلانكا ومدغشقر",
+    "Sri Lanka and Madagascar"
+   ],
+   "kind": "natural",
+   "alt": "cinnamon cinamon cinnamom cinammon cannelle canela ceylon cinnamon cinnamomum verum zeylanicum قرفة القرفة قرفه القرفه قرفة سيلانية قرفة سيلاني دارسين الدارسين دارصيني دار صيني",
+   "film": []
+  },
+  "clove": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "seasia",
+    "africa",
+    "sasia"
+   ],
+   "land": [
+    "إندونيسيا ومدغشقر وزنجبار",
+    "Indonesia, Madagascar and Zanzibar"
+   ],
+   "kind": "natural",
+   "alt": "clove cloves clove bud syzygium aromaticum eugenia caryophyllata caryophyllus girofle clou de girofle laung cengkeh قرنفل القرنفل قرنفول كرنفل مسمار مسمار قرنفل مسامير القرنفل كبش قرنفل عويدي بهار القرنفل",
+   "film": []
   }
  }
 }

@@ -1765,6 +1765,58 @@
   }
  },
  {
+  "id": "cinnamon",
+  "t": "Cinnamon",
+  "lat": "القرفة",
+  "d": "The inner bark of a tree of the laurel family, distilled into a sweet, warm, spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cinnamomum verum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463752-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ceylon Cinnamon Bark Oil",
+    "https://arctanderonline.com/material/ARC-0113"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cinnamon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cinnamomum verum",
+   "part": "Inner bark",
+   "origin": "Sri Lanka",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "clove",
+  "t": "Clove",
+  "lat": "القرنفل",
+  "d": "Dried flower buds of a tree native to Indonesia's Maluku Islands, distilled into a sweet, spicy oil.",
+  "src": [
+   [
+    "Ouadi et al. (2022), The clove genome, Communications Biology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271057/"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Clove Bud Oil",
+    "https://arctanderonline.com/material/ARC-0123"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/clove.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Syzygium aromaticum",
+   "part": "Flower bud",
+   "origin": "Maluku Islands, eastern Indonesia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coffee",
   "t": "Coffee",
   "lat": "القهوة",
@@ -1838,6 +1890,32 @@
    "sci": "Ocimum basilicum",
    "part": "Flowering tops and leaves",
    "origin": "Tropical and subtropical Asia to northern Australia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tarragon",
+  "t": "Tarragon",
+  "lat": "الطرخون",
+  "d": "A herb of the wormwood genus whose sweet oil recalls aniseed, green leaves and a touch of celery.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia dracunculus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307848-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Estragon Oil",
+    "https://arctanderonline.com/material/ARC-0160"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tarragon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia dracunculus",
+   "part": "Leaves and stems",
+   "origin": "Temperate Northern Hemisphere to the mountains of the tropics",
    "steps": [],
    "src": []
   }
@@ -1968,6 +2046,36 @@
    "sci": "Salvia rosmarinus",
    "part": "Leafy stems",
    "origin": "The Mediterranean",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "galbanum",
+  "t": "Galbanum",
+  "lat": "القنة",
+  "d": "A fragrant gum from a wild plant of Iran, distilled into an oil that smells green, bitter and earthy.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ferula gummosa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842298-1"
+   ],
+   [
+    "Robertet (perfume house): Galbanum oil",
+    "https://matieres-premieres.robertet.com/galbanum-oil"
+   ],
+   [
+    "ScenTree (perfumery database): Galbanum oil",
+    "https://www.scentree.co/en/Galbanum_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/galbanum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ferula gummosa",
+   "part": "The gum inside the stem and root",
+   "origin": "Turkmenistan to northern and central Iran",
    "steps": [],
    "src": []
   }
@@ -2158,6 +2266,32 @@
    "sci": "Helichrysum italicum",
    "part": "Flowering tops",
    "origin": "Countries around the Mediterranean",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "violet-leaf",
+  "t": "Violet leaf",
+  "lat": "ورق البنفسج",
+  "d": "The leaf of the sweet violet, which gives a green, watery extract that smells of cucumber.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Viola odorata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868828-1"
+   ],
+   [
+    "ScenTree (perfumery database): Violet leaf absolute",
+    "https://www.scentree.co/en/Violet_leaf_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/violet-leaf.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Viola odorata",
+   "part": "Leaves",
+   "origin": "Europe to Iran and north-west Africa",
    "steps": [],
    "src": []
   }
