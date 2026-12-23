@@ -1,0 +1,114 @@
+{
+ "id": "blackcurrant-bud",
+ "src": [
+  [
+   "Sylvaine Delacourte (former Guerlain creation director): Blackcurrant Bud in Perfumery",
+   "https://blog.delacourte.com/en/blackcurrant-in-perfumery/"
+  ],
+  [
+   "ScenTree (perfumery database): Cassis bud absolute",
+   "https://www.scentree.co/en/Cassis_bud_absolute.html"
+  ],
+  [
+   "Eden Botanicals (seller): Black Currant Bud Absolute",
+   "https://www.edenbotanicals.com/black-currant-bud-absolute.html"
+  ],
+  [
+   "Orav, Kailas and Müürisepp (2002), blackcurrant leaves, buds and berries, Proc. Estonian Acad. Sci. Chem.",
+   "https://kirj.ee/wp-content/plugins/kirj/pub/chem-4-2002-225-234_20211021161603.pdf"
+  ],
+  [
+   "INRA (1987), European patent application EP 0217719 A2: a butanethiol from blackcurrant bud aroma",
+   "https://data.epo.org/publication-server/rest/v1.2/patents/EP0217719NWA2/document.pdf"
+  ],
+  [
+   "Kerslake and Menary (1985), Aroma Constituents of Blackcurrant Buds, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8505.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مطلق البراعم، يعني خلاصة تطلع بالمذيبات",
+  "Bud absolute, an extract made with solvents"
+ ],
+ "layers": {
+  "top": [
+   "يطلع بقوة من أول لحظة، بين الخضرة وريحة الفواكه الحمراء، على كلام Sylvaine Delacourte، مديرة الإبداع سابقًا في Guerlain. [1]",
+   "It comes out strongly from the first moment, between greenery and red fruit, says Sylvaine Delacourte, former creation director at Guerlain. [1]"
+  ],
+  "heart": [
+   "موقع ScenTree يصنّفه نوتة قلب، ويوصف ريحة المطلق كاملة بأنها كبريتية ونعناعية وقوية. [2]",
+   "ScenTree classes it as a heart note, and describes the whole absolute as sulphurous, minty and powerful. [2]"
+  ],
+  "base": [
+   "متجر Eden Botanicals يصنّفه قلب وقاعدة، ويذكر في ريحته كلها عمق دافي وترابي. [3]",
+   "The seller Eden Botanicals classes it as middle and base, and finds a deep, warm, earthy side in the smell as a whole. [3]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم موثّق بالساعات. وScenTree يقول إنه يثبّت النوتات الفاكهية والخضراء في العطر. [2]",
+  "We found no documented figure in hours. ScenTree says it gives hold to the fruity and green notes in a perfume. [2]"
+ ],
+ "part": {
+  "t": [
+   "البراعم",
+   "The buds"
+  ],
+  "d": [
+   "البرعم أغنى جزء بالزيت. في تجربة على شجيرة وحدة في إستونيا طلع من البراعم 0.21٪ زيت، ومن الورق 0.04٪، ومن الثمر 0.003٪ بالكثير. [4]",
+   "The bud is the part richest in oil. In a test on a single bush in Estonia, buds gave 0.21% oil, leaves 0.04%, and berries 0.003% at most. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ميثوكسي ميثيل بيوتان ثيول",
+    "4-Methoxy-2-methyl-2-butanethiol"
+   ],
+   "f": "C6H14OS",
+   "smiles": "CC(C)(CCOC)S",
+   "d": [
+    "المادة الكبريتية اللي وراها نفحة القط في البرعم. والباحثين اللي عزلوها عدّوها أهم مادة في ريحته، مع إن كميتها ضئيلة. [5]",
+    "The sulphur compound behind the catty side of the bud. The researchers who isolated it judged it the key compound of the aroma, though there is very little of it. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 229.3,64.0 L 206.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.4,109.6 L 183.5,155.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 206.4,109.6 L 160.9,86.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 160.9,86.7 L 118.3,114.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 118.3,114.7 L 81.0,96.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 64.4,97.3 L 30.1,119.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-1 atom-7' d='M 206.4,109.6 L 245.7,129.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 163.1,87.8 L 160.9,86.7 L 158.7,88.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 120.4,113.3 L 118.3,114.7 L 116.4,113.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 66.1 91.9\nQ 66.1 88.4, 67.8 86.5\nQ 69.5 84.5, 72.7 84.5\nQ 75.9 84.5, 77.6 86.5\nQ 79.3 88.4, 79.3 91.9\nQ 79.3 95.4, 77.6 97.4\nQ 75.8 99.4, 72.7 99.4\nQ 69.5 99.4, 67.8 97.4\nQ 66.1 95.4, 66.1 91.9\nM 72.7 97.7\nQ 74.9 97.7, 76.1 96.2\nQ 77.3 94.8, 77.3 91.9\nQ 77.3 89.0, 76.1 87.6\nQ 74.9 86.2, 72.7 86.2\nQ 70.5 86.2, 69.3 87.6\nQ 68.1 89.0, 68.1 91.9\nQ 68.1 94.8, 69.3 96.2\nQ 70.5 97.7, 72.7 97.7\n' fill='currentColor'/>\n<path class='atom-7' d='M 247.9 137.5\nQ 248.1 137.5, 248.8 137.8\nQ 249.4 138.1, 250.2 138.3\nQ 250.9 138.5, 251.7 138.5\nQ 253.0 138.5, 253.8 137.8\nQ 254.6 137.1, 254.6 136.0\nQ 254.6 135.2, 254.2 134.7\nQ 253.8 134.2, 253.2 133.9\nQ 252.6 133.7, 251.6 133.4\nQ 250.3 133.0, 249.5 132.6\nQ 248.8 132.2, 248.2 131.5\nQ 247.7 130.7, 247.7 129.4\nQ 247.7 127.6, 248.9 126.4\nQ 250.2 125.3, 252.6 125.3\nQ 254.3 125.3, 256.2 126.1\nL 255.7 127.7\nQ 254.0 127.0, 252.7 127.0\nQ 251.3 127.0, 250.5 127.6\nQ 249.7 128.1, 249.7 129.1\nQ 249.7 129.9, 250.1 130.4\nQ 250.5 130.8, 251.1 131.1\nQ 251.7 131.4, 252.7 131.7\nQ 254.0 132.1, 254.7 132.5\nQ 255.5 132.9, 256.1 133.7\nQ 256.6 134.6, 256.6 136.0\nQ 256.6 138.0, 255.3 139.0\nQ 254.0 140.1, 251.7 140.1\nQ 250.5 140.1, 249.5 139.8\nQ 248.5 139.6, 247.4 139.1\nL 247.9 137.5\n' fill='currentColor'/>\n<path class='atom-7' d='M 258.6 125.3\nL 260.6 125.3\nL 260.6 131.4\nL 268.0 131.4\nL 268.0 125.3\nL 269.9 125.3\nL 269.9 139.7\nL 268.0 139.7\nL 268.0 133.0\nL 260.6 133.0\nL 260.6 139.7\nL 258.6 139.7\nL 258.6 125.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "دلتا-3-كارين",
+    "Delta-3-carene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CC[C@@H]2[C@H](C1)C2(C)C",
+   "d": [
+    "الأكثر كمية في زيت براعم من إستونيا: 20.2٪. [4] وهو من عائلة المواد اللي تعطي البرعم جانبه الراتنجي، يعني القريب من صمغ الشجر. [5]",
+    "The most abundant compound in a bud oil from Estonia, at 20.2%. [4] It belongs to the family of compounds that give the bud its resinous side, close to tree gum. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 260.7,135.5 L 212.9,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 212.9,117.5 L 204.6,67.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 205.1,114.6 L 198.1,72.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 204.6,67.2 L 156.9,49.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 156.9,49.3 L 117.5,81.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 117.5,81.7 L 125.8,132.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 125.8,132.0 L 173.5,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 125.8,132.0 L 78.0,114.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 78.0,114.0 L 39.3,80.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 78.0,114.0 L 52.1,157.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 173.5,149.9 L 212.9,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 78.0,114.0 L 117.5,81.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-4 atom-10' d='M 117.5,81.7 L 101.6,68.1 L 107.2,63.5 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-12 atom-5 atom-11' d='M 125.8,132.0 L 121.1,154.7 L 114.4,152.1 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 205.0,69.7 L 204.6,67.2 L 202.2,66.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 159.2,50.2 L 156.9,49.3 L 154.9,50.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 171.1,149.0 L 173.5,149.9 L 175.5,148.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 90.2 48.2\nL 92.2 48.2\nL 92.2 54.3\nL 99.6 54.3\nL 99.6 48.2\nL 101.5 48.2\nL 101.5 62.6\nL 99.6 62.6\nL 99.6 55.9\nL 92.2 55.9\nL 92.2 62.6\nL 90.2 62.6\nL 90.2 48.2\n' fill='currentColor'/>\n<path class='atom-11' d='M 108.2 156.6\nL 110.1 156.6\nL 110.1 162.7\nL 117.5 162.7\nL 117.5 156.6\nL 119.5 156.6\nL 119.5 171.0\nL 117.5 171.0\nL 117.5 164.4\nL 110.1 164.4\nL 110.1 171.0\nL 108.2 171.0\nL 108.2 156.6\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المواد الأكثر كمية تختلف من صنف لصنف. [6]",
+  "The most abundant compounds change from one variety to another. [6]"
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. المطلق الصافي، يعني قبل ما ينخلط في عطر، ممكن يسبب حساسية للجلد ويضر لو انبلع، حسب تصنيف الخطورة في ScenTree. [2]\nاسم البرعم نفسه ما لقيناه في معايير IFRA (التعديل 51)، [7] ولا في ملاحق اللائحة الأوروبية، [8] ولا في قوائم هيئة الغذاء والدواء السعودية اللي قريناها يوم 22 ديسمبر 2026 (صفحتين من قائمة المحظور ما انفتحت). [9]\nلكن فيه مواد عليها شروط، جمعناها من ScenTree [2] ومن دراستين على زيت البراعم. [4] [6] IFRA تحد في العطر الجاهز كحول الكمون بـ2.5٪، والبيريل ألدهيد بـ0.30٪، والكارفون بـ0.59٪، وأسيتات السترونيليل بـ2.7٪، وتشترط نقاوة الليمونين واللينالول. [7]\nوالاتحاد الأوروبي يحد البيريل ألدهيد بـ0.1٪ في غير منتجات الفم. وتنذكر على الملصق مواد الكاريوفيلين والتيربينولين وألفا-تيربينين والليمونين واللينالول والبينين والكارفون والتيربينيول وأسيتات الجيرانيل، إذا زادت الوحدة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والمنتجات اللي نزلت السوق قبل 31 يوليو 2026 بدون هالشرط مسموح تنباع لين 31 يوليو 2028، إلا الليمونين واللينالول فشرطهم أقدم. [8]\nودلتا-3-كارين والبينين والتيربينولين وألفا-تيربينين وغاما-تيربينين لازم يكون رقم البيروكسيد فيها، يعني مقياس تأكسدها، أقل من 10، والليمونين أقل من 20. [8]\nوكل المواد اللي ذكرناها، ما عدا كحول الكمون وأسيتات السترونيليل، موجودة في قائمة المواد المقيّدة السعودية. [10]",
+  "These lines concern perfume and cosmetics. The neat absolute, before it is blended into a perfume, may cause a skin allergy and is harmful if swallowed, by the hazard classes on ScenTree. [2]\nWe did not find the bud itself in the IFRA Standards (51st Amendment), [7] nor in the annexes of the EU regulation, [8] nor in the Saudi SFDA lists as we read them on 22 December 2026 (two pages of the prohibited list did not open). [9]\nSome of its components do carry conditions; we gathered them from ScenTree [2] and from two studies of the bud oil. [4] [6] IFRA limits cumin alcohol to 2.5% of the finished perfume, perillaldehyde to 0.30%, carvone to 0.59% and citronellyl acetate to 2.7%, and sets a purity condition for limonene and linalool. [7]\nThe EU limits perillaldehyde to 0.1% in products other than oral ones. Caryophyllene, terpinolene, alpha-terpinene, limonene, linalool, pinene, carvone, terpineol and geranyl acetate must be named on the label when any one of them passes 0.001% in leave-on products, or 0.01% in rinse-off products. Products placed on the market by 31 July 2026 without meeting this rule may be sold until 31 July 2028, except for limonene and linalool, whose rule is older. [8]\nDelta-3-carene, pinene, terpinolene, alpha-terpinene and gamma-terpinene must have a peroxide value, a measure of oxidation, below 10, and limonene below 20. [8]\nAll the substances named here, except cumin alcohol and citronellyl acetate, are on the Saudi list of restricted substances. [10]"
+ ]
+}

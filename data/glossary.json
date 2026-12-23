@@ -435,6 +435,36 @@
   }
  },
  {
+  "id": "aldehyde-c12-mna",
+  "t": "الألدهيد C-12 MNA",
+  "lat": "Aldehyde C-12 MNA",
+  "d": "مادة مصنّعة ريحتها نظيفة ومنعشة بقوة، فيها حمضيات وتحتها عنبر وبخور، واشتهرت مع عطر Quelques Fleurs عام 1912.",
+  "src": [
+   [
+    "dsm-firmenich (a maker): Aldehyde MNA",
+    "https://studio.dsm-firmenich.com/product/aldehyde-mna-pe-907771"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-12 MNA",
+    "https://www.scentree.co/en/Aldehyde_C-12_MNA.html"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, 2nd edition, Wiley-VCH, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c12-mna.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-methylundecanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "musk",
   "t": "المسك",
   "lat": "Musk",
@@ -1203,6 +1233,36 @@
   }
  },
  {
+  "id": "methyl-ionone",
+  "t": "الميثيل أيونون",
+  "lat": "Methyl ionone",
+  "d": "مادة مصنّعة ريحتها بودرة وبنفسج وإيريس، وتلقى اسم واحد من أشكالها على علب العطور: Alpha-Isomethyl Ionone.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Isoraldeine 95",
+    "https://www.scentree.co/en/Isoraldeine_95%C2%AE.html"
+   ],
+   [
+    "Givaudan (the maker): Isoraldeine 95",
+    "https://www.givaudan.com/fragrance-beauty/eindex/isoraldeinetm-95"
+   ],
+   [
+    "dsm-firmenich (perfume house): Iralia",
+    "https://studio.dsm-firmenich.com/product/iraliar-pe-949828"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-ionone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Methyl ionone (mixed isomers)",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "sambac",
   "t": "الفل",
   "lat": "Sambac jasmine",
@@ -1380,6 +1440,32 @@
    "sci": "Vachellia farnesiana",
    "part": "الزهر",
    "origin": "أمريكا الاستوائية وشبه الاستوائية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "blackcurrant-bud",
+  "t": "براعم الكشمش الأسود",
+  "lat": "Blackcurrant bud",
+  "d": "براعم شجيرة أوروبية وآسيوية، يستخلصون منها مطلق ريحته فاكهية خضراء وفيها كبريت.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ribes nigrum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792873-1"
+   ],
+   [
+    "ScenTree (perfumery database): Cassis bud absolute",
+    "https://www.scentree.co/en/Cassis_bud_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/blackcurrant-bud.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ribes nigrum",
+   "part": "البراعم",
+   "origin": "من أوروبا إلى أقصى شرق روسيا ووسط آسيا",
    "steps": [],
    "src": []
   }
@@ -1765,6 +1851,58 @@
   }
  },
  {
+  "id": "pink-pepper",
+  "t": "الفلفل الوردي",
+  "lat": "Pink pepper",
+  "d": "حب وردي من شجر من عايلة الكاجو والفستق، ريحته بهار خفيف ولمعة حمضية فوق صنوبر وراتنج.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Schinus terebinthifolia",
+    "https://powo.science.kew.org/taxon/71069-1"
+   ],
+   [
+    "Givaudan (perfume house): Pink Peppercorn Oil Peru",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/pink-peppercorn-oil-peru"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/pink-pepper.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Schinus terebinthifolia, Schinus molle",
+   "part": "الثمر (الحب)",
+   "origin": "أمريكا الجنوبية: البرازيل وبيرو",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ginger",
+  "t": "الزنجبيل",
+  "lat": "Ginger",
+  "d": "ساق نبات تنمو تحت الأرض، يتقطر منها زيت ليموني بهاري.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Zingiber officinale",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798372-1"
+   ],
+   [
+    "ScenTree (perfumery database): Ginger oil",
+    "https://www.scentree.co/en/Ginger_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ginger.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Zingiber officinale",
+   "part": "الجذمور",
+   "origin": "شرق الهملايا إلى جنوب وسط الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cinnamon",
   "t": "القرفة",
   "lat": "Cinnamon",
@@ -1791,6 +1929,58 @@
   }
  },
  {
+  "id": "coriander",
+  "t": "الكزبرة",
+  "lat": "Coriander",
+  "d": "نبتة من عايلة الكمون واليانسون، يتقطر من حبوبها الناشفة زيت حلو، زهري وبهاري.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Coriandrum sativum",
+    "https://powo.science.kew.org/taxon/840760-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Coriander Oil",
+    "https://arctanderonline.com/material/ARC-0132"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/coriander.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Coriandrum sativum",
+   "part": "الحبوب الناضجة الناشفة",
+   "origin": "من شرق المتوسط إلى غرب باكستان، ومنها السعودية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cumin",
+  "t": "الكمون",
+  "lat": "Cumin",
+  "d": "ثمرة ناشفة لنبتة من عايلة البقدونس، موطنها من العراق لين أفغانستان، يتقطر منها زيت بهاري قوي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cuminum cyminum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840882-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cumin Oil",
+    "https://arctanderonline.com/material/ARC-0139"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cumin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cuminum cyminum",
+   "part": "الثمرة الناشفة",
+   "origin": "من العراق لين أفغانستان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "clove",
   "t": "القرنفل",
   "lat": "Clove",
@@ -1812,6 +2002,32 @@
    "sci": "Syzygium aromaticum",
    "part": "برعم الزهرة",
    "origin": "جزر الملوك، شرق إندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nutmeg",
+  "t": "جوزة الطيب",
+  "lat": "Nutmeg",
+  "d": "بذرة شجرة من جزر باندا في إندونيسيا، يتقطر منها زيت بهاري دافي وحلو.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Myristica fragrans",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586076-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Nutmeg Oil",
+    "https://arctanderonline.com/material/ARC-0347"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nutmeg.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myristica fragrans",
+   "part": "البذرة",
+   "origin": "جزر باندا، إندونيسيا",
    "steps": [],
    "src": []
   }

@@ -435,6 +435,36 @@
   }
  },
  {
+  "id": "aldehyde-c12-mna",
+  "t": "Aldehyde C-12 MNA",
+  "lat": "الألدهيد C-12 MNA",
+  "d": "A synthetic material with a powerful clean, fresh smell, citrus on top and amber and incense beneath, made famous by Quelques Fleurs in 1912.",
+  "src": [
+   [
+    "dsm-firmenich (a maker): Aldehyde MNA",
+    "https://studio.dsm-firmenich.com/product/aldehyde-mna-pe-907771"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-12 MNA",
+    "https://www.scentree.co/en/Aldehyde_C-12_MNA.html"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, 2nd edition, Wiley-VCH, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c12-mna.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-methylundecanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "musk",
   "t": "Musk",
   "lat": "المسك",
@@ -1203,6 +1233,36 @@
   }
  },
  {
+  "id": "methyl-ionone",
+  "t": "Methyl ionone",
+  "lat": "الميثيل أيونون",
+  "d": "A man-made material that smells of powder, violet and orris; one of its forms appears on perfume labels as Alpha-Isomethyl Ionone.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Isoraldeine 95",
+    "https://www.scentree.co/en/Isoraldeine_95%C2%AE.html"
+   ],
+   [
+    "Givaudan (the maker): Isoraldeine 95",
+    "https://www.givaudan.com/fragrance-beauty/eindex/isoraldeinetm-95"
+   ],
+   [
+    "dsm-firmenich (perfume house): Iralia",
+    "https://studio.dsm-firmenich.com/product/iraliar-pe-949828"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-ionone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Methyl ionone (mixed isomers)",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "sambac",
   "t": "Sambac Jasmine",
   "lat": "الفل",
@@ -1380,6 +1440,32 @@
    "sci": "Vachellia farnesiana",
    "part": "Flowers",
    "origin": "Tropical and subtropical America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "blackcurrant-bud",
+  "t": "Blackcurrant bud",
+  "lat": "براعم الكشمش الأسود",
+  "d": "Buds of a shrub of Europe and Asia, giving an absolute that smells fruity and green with a touch of sulphur.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ribes nigrum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792873-1"
+   ],
+   [
+    "ScenTree (perfumery database): Cassis bud absolute",
+    "https://www.scentree.co/en/Cassis_bud_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/blackcurrant-bud.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ribes nigrum",
+   "part": "Buds",
+   "origin": "Europe to the Russian Far East and Central Asia",
    "steps": [],
    "src": []
   }
@@ -1765,6 +1851,58 @@
   }
  },
  {
+  "id": "pink-pepper",
+  "t": "Pink pepper",
+  "lat": "الفلفل الوردي",
+  "d": "Pink berries from trees of the cashew and pistachio family, smelling of light spice and citrus over pine and resin.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Schinus terebinthifolia",
+    "https://powo.science.kew.org/taxon/71069-1"
+   ],
+   [
+    "Givaudan (perfume house): Pink Peppercorn Oil Peru",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/pink-peppercorn-oil-peru"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/pink-pepper.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Schinus terebinthifolia, Schinus molle",
+   "part": "Fruit (berries)",
+   "origin": "South America: Brazil and Peru",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ginger",
+  "t": "Ginger",
+  "lat": "الزنجبيل",
+  "d": "The underground stem of a plant, distilled into a lemony, spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Zingiber officinale",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798372-1"
+   ],
+   [
+    "ScenTree (perfumery database): Ginger oil",
+    "https://www.scentree.co/en/Ginger_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ginger.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Zingiber officinale",
+   "part": "Rhizome",
+   "origin": "Eastern Himalaya to south-central China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cinnamon",
   "t": "Cinnamon",
   "lat": "القرفة",
@@ -1791,6 +1929,58 @@
   }
  },
  {
+  "id": "coriander",
+  "t": "Coriander",
+  "lat": "الكزبرة",
+  "d": "A plant of the cumin and anise family whose dried seeds give a sweet oil, floral and spicy.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Coriandrum sativum",
+    "https://powo.science.kew.org/taxon/840760-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Coriander Oil",
+    "https://arctanderonline.com/material/ARC-0132"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/coriander.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Coriandrum sativum",
+   "part": "Ripe, dried seeds",
+   "origin": "Eastern Mediterranean to western Pakistan, including Saudi Arabia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cumin",
+  "t": "Cumin",
+  "lat": "الكمون",
+  "d": "Dried fruit of a parsley-family plant native from Iraq to Afghanistan, distilled into a powerful spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cuminum cyminum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840882-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cumin Oil",
+    "https://arctanderonline.com/material/ARC-0139"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cumin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cuminum cyminum",
+   "part": "Dried fruit",
+   "origin": "Iraq to Afghanistan",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "clove",
   "t": "Clove",
   "lat": "القرنفل",
@@ -1812,6 +2002,32 @@
    "sci": "Syzygium aromaticum",
    "part": "Flower bud",
    "origin": "Maluku Islands, eastern Indonesia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nutmeg",
+  "t": "Nutmeg",
+  "lat": "جوزة الطيب",
+  "d": "Seed of a tree from Indonesia's Banda Islands, distilled into a warm, sweet, spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Myristica fragrans",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586076-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Nutmeg Oil",
+    "https://arctanderonline.com/material/ARC-0347"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nutmeg.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myristica fragrans",
+   "part": "Seed",
+   "origin": "Banda Islands, Indonesia",
    "steps": [],
    "src": []
   }

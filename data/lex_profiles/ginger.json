@@ -1,0 +1,151 @@
+{
+ "id": "ginger",
+ "src": [
+  [
+   "Première Peau (perfume house): Ginger",
+   "https://premierepeau.com/en-na/pages/glossary-terms/ginger"
+  ],
+  [
+   "IFF (perfumery house): Ginger Oil Fresh Madagascar",
+   "https://www.iff.com/?p=8844"
+  ],
+  [
+   "The Good Scents Company: ginger root oil, China",
+   "https://www.thegoodscentscompany.com/data/es1101231.html"
+  ],
+  [
+   "LCGC International (17 December 2026): which layer of ginger holds the aroma",
+   "https://www.chromatographyonline.com/view/hs-spme-gc-ms-maps-ginger-s-aroma-to-one-layer"
+  ],
+  [
+   "Li et al. (2026), smell of fresh and hot-air-dried ginger, Foods 15, 2377",
+   "https://mdpi-res.com/d_attachment/foods/foods-15-02377/article_deploy/foods-15-02377.pdf"
+  ],
+  [
+   "Nishimura (1995), key odorants of fresh ginger, J. Agric. Food Chem. 43 (abstract, FAO AGRIS)",
+   "https://agris.fao.org/search/en/records/65dfc2cf4c5aef494fe527db"
+  ],
+  [
+   "ScenTree (perfumery database): Ginger oil",
+   "https://www.scentree.co/en/Ginger_oil.html"
+  ],
+  [
+   "Eden Botanicals (seller): price list, 19 November 2026",
+   "https://edenbotanicals.com/media/essential-oil-catalog.pdf"
+  ],
+  [
+   "New Directions Australia (seller): 1kg Ginger Essential Oil",
+   "https://www.newdirections.com.au/1-kg-Ginger-Essential-Oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الزنجبيل، ومعه كلام IFF عن المقطّر من الطري",
+  "Ginger oil, with IFF's words on the oil distilled from fresh ginger"
+ ],
+ "layers": {
+  "top": [
+   "ليموني وبهاري، وفيه برودة خفيفة مثل الكافور، حسب دار العطور Première Peau. [1] والزيت المقطّر من الطري توصفه IFF، وهي شركة تصنع مواد العطور، بأنه منعش وفوّار، وفيه ريحة قشر الحمضيات. [2]",
+   "Lemony and spicy, with a light coolness like camphor, says the perfume house Première Peau. [1] IFF, a maker of perfume materials, describes the oil distilled from fresh ginger as fresh, sparkling and full of citrus zest. [2]"
+  ],
+  "heart": [
+   "بعد ساعات يحلى، وتطلع ريحة الزنجبيل اللي تعرفها. [1]",
+   "After a few hours it turns sweet, and the ginger you know comes through. [1]"
+  ],
+  "base": [
+   "بعد أيام يبقى خشب وتراب، ومعه ريحة خفيفة كأنها مو نظيفة. [1]",
+   "After a few days what is left is wood and earth, with a faint smell that is not quite clean. [1]"
+  ]
+ },
+ "lasting": [
+  "292 ساعة للزيت الصيني الصافي، يعني قرابة 12 يوم، حسب موقع The Good Scents Company. وما ذكروا كيف قاسوها. [3]",
+  "292 hours for undiluted Chinese oil, about 12 days, says the website The Good Scents Company. They do not say how it was measured. [3]"
+ ],
+ "part": {
+  "t": [
+   "الطبقة اللي تحت القشرة",
+   "The layer under the skin"
+  ],
+  "d": [
+   "هي الطبقة الوسطى، بين القشرة واللب، وأغنى طبقة بمواد الريحة، وفيها خلايا زيت أكثر من غيرها. [4]",
+   "This is the middle layer, between skin and core, and the richest in aroma compounds, with more oil cells than the others. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الجيرانيول",
+    "Geraniol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCC/C(=C/CO)/C)C",
+   "d": [
+    "من أقوى الروائح في الزنجبيل الطري، في دراستين استخدموا الأجهزة والخشم مع بعض، من 1995 و2026. [5] [6] واللي شمّوها في دراسة 2026 قالوا إنها حلوة وزهرية وفيها حمضية. [5]",
+    "Among the strongest smells of fresh ginger in two instrument-and-nose studies, from 1995 and 2026. [5] [6] The 2026 panel called it sweet and floral with some citrus. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,138.2 L 53.2,119.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.2,119.9 L 83.6,136.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.2,116.7 L 83.4,130.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 83.6,136.0 L 112.8,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 112.8,117.7 L 143.2,133.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 143.2,133.8 L 172.4,115.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 172.4,115.5 L 202.8,131.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 177.4,112.3 L 202.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 202.8,131.6 L 231.9,113.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 231.9,113.3 L 256.8,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 172.4,115.5 L 171.1,81.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 53.2,119.9 L 51.9,85.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 82.1,135.1 L 83.6,136.0 L 85.1,135.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 111.3,118.6 L 112.8,117.7 L 114.3,118.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.7,133.0 L 143.2,133.8 L 144.6,132.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 201.3,130.8 L 202.8,131.6 L 204.2,130.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.5,114.2 L 231.9,113.3 L 233.2,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 257.9 129.4\nQ 257.9 127.0, 259.1 125.7\nQ 260.2 124.4, 262.4 124.4\nQ 264.5 124.4, 265.7 125.7\nQ 266.9 127.0, 266.9 129.4\nQ 266.9 131.8, 265.7 133.1\nQ 264.5 134.4, 262.4 134.4\nQ 260.2 134.4, 259.1 133.1\nQ 257.9 131.8, 257.9 129.4\nM 262.4 133.3\nQ 263.9 133.3, 264.7 132.3\nQ 265.5 131.3, 265.5 129.4\nQ 265.5 127.5, 264.7 126.5\nQ 263.9 125.5, 262.4 125.5\nQ 260.9 125.5, 260.1 126.5\nQ 259.3 127.5, 259.3 129.4\nQ 259.3 131.4, 260.1 132.3\nQ 260.9 133.3, 262.4 133.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 268.4 124.5\nL 269.7 124.5\nL 269.7 128.7\nL 274.7 128.7\nL 274.7 124.5\nL 276.0 124.5\nL 276.0 134.3\nL 274.7 134.3\nL 274.7 129.8\nL 269.7 129.8\nL 269.7 134.3\nL 268.4 134.3\nL 268.4 124.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "من الروائح القوية في الدراستين. [5] [6] ريحته حمضية وزهرية، وفيها خضرة. [5]",
+    "Strong in both studies. [5] [6] It smells citrusy and floral, with a green side. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الزنجبرين",
+    "Zingiberene"
+   ],
+   "f": "C15H24",
+   "smiles": "CC1=CC[C@@H](C=C1)[C@@H](C)CCC=C(C)C",
+   "d": [
+    "أكثر مادة في الزيت عادةً: من 23 إلى 45٪ حسب بلده، على جدول ScenTree، وهي قاعدة بيانات لمواد العطور. [7] وفي دراسة 2026 طلعت من أقوى الروائح في الطري، وريحتها بهارية ومنعشة. [5]",
+    "Usually the most abundant compound in the oil: 23 to 45% depending on origin, in the table of ScenTree, a database of perfume materials. [7] In the 2026 study it was among the strongest smells of fresh ginger, spicy and fresh. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,137.6 L 245.6,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 245.6,128.3 L 238.4,97.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 240.3,126.7 L 234.4,101.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 238.4,97.4 L 205.5,87.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-4 atom-3' d='M 184.8,109.9 L 205.5,87.4 L 210.7,89.0 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-4 atom-4 atom-5' d='M 184.8,109.9 L 192.0,140.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 192.0,140.8 L 222.4,150.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 196.0,137.1 L 221.2,144.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 184.8,109.9 L 154.4,100.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 153.3,97.3 L 153.8,97.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 152.3,93.9 L 153.3,93.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 151.2,90.5 L 152.8,90.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 150.1,87.1 L 152.2,86.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 149.1,83.8 L 151.7,83.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 148.0,80.4 L 151.1,79.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 147.0,77.0 L 150.6,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 145.9,73.6 L 150.0,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 144.9,70.2 L 149.5,69.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 154.4,100.6 L 131.2,122.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 131.2,122.4 L 100.8,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 100.8,113.1 L 77.6,134.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 77.6,134.9 L 47.2,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 76.3,129.5 L 51.2,121.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 47.2,125.6 L 24.0,147.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 47.2,125.6 L 40.0,94.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-6 atom-1' d='M 222.4,150.0 L 245.6,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 238.7,98.9 L 238.4,97.4 L 236.7,96.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.1,111.4 L 184.8,109.9 L 183.3,109.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 191.6,139.3 L 192.0,140.8 L 193.5,141.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 220.9,149.6 L 222.4,150.0 L 223.6,149.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.9,101.1 L 154.4,100.6 L 153.2,101.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 132.4,121.3 L 131.2,122.4 L 129.7,121.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 102.3,113.6 L 100.8,113.1 L 99.6,114.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 78.8,133.8 L 77.6,134.9 L 76.1,134.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الباحثين في الدراستين شمّوا خلاصة الزنجبيل نفسه، مو الزيت المقطّر.",
+  "The researchers in both studies smelled an extract of the ginger itself, not the distilled oil."
+ ],
+ "price": {
+  "fig": "$1,206 / AU$253",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو الزنجبيل، وهم زيتين مختلفين. Eden Botanicals الأمريكية: عضوي، مقطّر من الطري، من إندونيسيا، وما ذكروا الضريبة. [8] وNew Directions الأسترالية: من الصين، بالدولار الأسترالي ومع الضريبة، وما ذكروا هو من طري ولا من ناشف. [9]",
+   "The price of the oil, not of ginger, and these are two different oils. Eden Botanicals, USA: organic, distilled from fresh ginger, from Indonesia; tax is not mentioned. [8] New Directions, Australia: from China, in Australian dollars with tax included; fresh or dried is not stated. [9]"
+  ],
+  "trade": null,
+  "date": "2026-12-23",
+  "by": [
+   "Eden Botanicals (من الطري، عضوي / fresh, organic)",
+   "New Directions (الصين / China)"
+  ]
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو الزنجبيل اللي في القهوة. والزيت الصافي خطير لو انبلع، وممكن يهيّج الجلد أو يسبب له حساسية، حسب ScenTree. [7]\nعبارات الخطر للزيت المركّز عند ScenTree: H304 (ممكن يقتل لو انبلع ودخل مجرى التنفس)، وH315 وH317 للجلد، وH411 للحياة في الموية. [7]\nما لقينا زيت الزنجبيل باسمه ولا برقمه 8007-08-7 في معايير IFRA، التعديل 51. لكن فيه السيترال (الجيرانيال والنيرال)، والجيرانيول. [7] وحد السيترال 0.60٪ من العطر الجاهز، وحد الجيرانيول 4.7٪، وينحسب منهم اللي يجي من زيت الزنجبيل. [10]\nوالسيترال والجيرانيول والبينين، وكلهم في الزيت عند ScenTree، [7] لازم تنكتب أسماؤهم على العبوة في الاتحاد الأوروبي إذا زادوا عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وعلى البينين شرط نقاوة ثاني: رقم البيروكسيد أقل من 10. والمنتجات اللي نزلت السوق الأوروبي قبل 31 يوليو 2026 مسموح تنباع بدون اسم البينين لين 31 يوليو 2028. [11]\nوالثلاثة في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12]\nوفي دراسة 2026 على الزنجبيل نفسه طلعت مواد ثانية، منها الليمونين واللينالول والتربينيول والسيترونيلول والسيترونيلال. [5] وكلها ما عدا السيترونيلال لها نفس شرط العبوة الأوروبي، [11] وهي في القائمة السعودية. [12] ولليمونين واللينالول مواصفة نقاوة عند IFRA، وحد السيترونيلول 12٪ والسيترونيلال 0.49٪ من العطر الجاهز. [10] وتحليل الدفعة نفسها هو اللي يحدد النسب.",
+  "These lines concern perfume and cosmetics, not the ginger in your coffee. The undiluted oil is dangerous if swallowed and may irritate the skin or cause an allergy, according to ScenTree. [7]\nHazard statements for the concentrated oil on ScenTree: H304 (may be fatal if swallowed and enters the airways), H315 and H317 for skin, and H411 for life in water. [7]\nWe did not find ginger oil by name or by its number 8007-08-7 in the IFRA Standards, 51st Amendment. It does contain citral (geranial and neral) and geraniol. [7] The citral limit is 0.60% of the finished perfume and the geraniol limit 4.7%, and what ginger oil brings counts towards both. [10]\nCitral, geraniol and pinene, all in the oil according to ScenTree, [7] must be named on the label in the EU above 0.001% in leave-on products or 0.01% in rinse-off products. Pinene also has a purity condition: a peroxide value below 10. Products placed on the EU market before 31 July 2026 may be sold without naming pinene until 31 July 2028. [11]\nAll three are on the Saudi Food and Drug Authority's list of restricted substances. [12]\nThe 2026 study of ginger itself also found other compounds, among them limonene, linalool, terpineol, citronellol and citronellal. [5] All but citronellal have the same EU label rule [11] and are on the Saudi list. [12] Limonene and linalool have a purity specification at IFRA, and the limits are 12% for citronellol and 0.49% for citronellal, as shares of the finished perfume. [10] The analysis of the batch itself settles the amounts."
+ ]
+}

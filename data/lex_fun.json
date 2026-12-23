@@ -2328,5 +2328,381 @@
     "key": "clo_arc"
    }
   ]
+ },
+ "blackcurrant-bud": {
+  "hook": [
+   "برعم يستخدمونه في العطور، وفيه مادة ريحتها مثل بول القط الذكر.",
+   "A bud used in perfume holds a compound that smells like tomcat urine.",
+   "bcb_pat"
+  ],
+  "near": [
+   "مرّيت على زاوية فيها أثر قط؟ طرف صغير من ريحة البرعم قريب منها، ومعه فاكهة وخضرة.",
+   "Ever passed a corner a cat has marked? One small edge of the bud smells close to that, along with fruit and greenery.",
+   "bcb_pat"
+  ],
+  "myth": [
+   "تحسب الكشمش هنا هو الزبيب؟ لا. الزبيب من العنب، وهذا برعم شجيرة ثانية اسمها كاسيس.",
+   "Think this kishmish is the raisin? No. Raisins come from grapes; this is the bud of another shrub, cassis.",
+   "bcb_wik"
+  ],
+  "clues": [
+   [
+    "يقطفوني في الشتا وأنا لسه مقفّل",
+    "They pick me in winter, still shut tight",
+    "bcb_agr"
+   ],
+   [
+    "اختفت مني ريحة غريبة لما حطوا علي نحاس",
+    "A strange smell left me when they added copper",
+    "bcb_pat"
+   ],
+   [
+    "ريحتي فاكهة وخضرة، وفيها طرف قط",
+    "I smell of fruit and greenery, with a hint of cat",
+    "bcb_pat"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "Diptyque جمعت البراعم والورد في عطر واحد عام 1983.",
+     "Diptyque put the buds and rose together in one perfume in 1983."
+    ],
+    "key": "bcb_dip"
+   }
+  ]
+ },
+ "nutmeg": {
+  "hook": [
+   "ابن بطوطة كتب إن جوزة الطيب ثمر شجر القرنفل، وقال إنه شاف هالشي بعينه!",
+   "Ibn Battuta wrote that nutmeg is the fruit of the clove tree, and said he saw it himself!",
+   "nut_bat"
+  ],
+  "near": [
+   "افرك ورقة بردقوش بين أصابعك. Arctander يقول إن بين زيته وزيت جوزة الطيب شبه.",
+   "Rub a marjoram leaf between your fingers. Arctander finds some likeness between its oil and nutmeg's.",
+   "nut_arc"
+  ],
+  "myth": [
+   "تحسب البسباسة زهرة؟ لا، هي الغلاف القرمزي اللي يلف بذرة جوزة الطيب.",
+   "Think mace is a flower? No, it is the crimson wrapping around the nutmeg seed.",
+   "nut_pha"
+  ],
+  "clues": [
+   [
+    "زيتي الجديد فيه ريحة مطاط، وتروح بعد كم شهر",
+    "My new oil smells of rubber, and it goes after a few months",
+    "nut_arc"
+   ],
+   [
+    "الدود ياكل دهني ويترك عطري",
+    "Worms eat my fat and leave my scent",
+    "nut_arc"
+   ],
+   [
+    "يلفّني غلاف قرمزي، وهو بهار لحاله",
+    "I wear a crimson wrapping that is a spice of its own",
+    "nut_pha"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "أول شي يذكره Arctander مع مستخلص جوزة الطيب في العطور الشرقية القديمة هو الصندل",
+     "Arctander names sandalwood first among the materials that nutmeg extract works well with in old-style Oriental perfumes"
+    ],
+    "key": "nut_arx"
+   }
+  ]
+ },
+ "pink-pepper": {
+  "hook": [
+   "الحب الوردي اللي ما يصلح للبيع كبهار ما يضيع: ممكن يصير مستخلص للعطور.",
+   "Pink berries that miss the food grade are not wasted: they can become a perfume extract.",
+   "pin_dsm"
+  ],
+  "near": [
+   "اهرس حبة وردية من خلطة الفلفل الملوّن وشمها: راتنج وحمضيات وصنوبر.",
+   "Crush a pink berry from a mixed pepper blend and smell it: resin, citrus and pine.",
+   "pin_rev"
+  ],
+  "myth": [
+   "تحسب الفلفل الوردي نوع من الفلفل الأسود؟ هو من عايلة الكاجو والفستق.",
+   "Think pink pepper is a kind of black pepper? It belongs to the cashew and pistachio family.",
+   "pin_sg"
+  ],
+  "clues": [
+   [
+    "منعت أمريكا استيرادي عام 1982، وبعدين رجعت سمحت لي",
+    "America banned my import in 1982, then let me back in",
+    "pin_atl"
+   ],
+   [
+    "اهرسني تشم راتنج وحمضيات وصنوبر",
+    "Crush me and you smell resin, citrus and pine",
+    "pin_rev"
+   ],
+   [
+    "اسمي فلفل، وعايلتي عايلة الكاجو",
+    "I am called pepper, but I belong to the cashew family",
+    "pin_sg"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "Givaudan تقول إن زيت الفلفل الوردي يجي اليوم غالبًا مع الورد والبنفسج والخشب.",
+     "Givaudan says its oil is most often used today with rose, violet and woods."
+    ],
+    "key": "pin_giv"
+   }
+  ]
+ },
+ "ginger": {
+  "hook": [
+   "زيت الزنجبيل المقطّر له ريحة الزنجبيل نفسها، لكن بدون لسعة طعمه.",
+   "Distilled ginger oil has ginger's own smell, but not its stinging taste.",
+   "gin_pharm"
+  ],
+  "near": [
+   "في القهوة السعودية بالجنوب ممكن تلقى الزنجبيل المطحون. شمّه قبل ما تشرب، وبعدها انتبه للسعة.",
+   "Saudi coffee in the south may hold ground ginger. Smell it before you sip, then wait for the sting.",
+   "gin_saud"
+  ],
+  "myth": [
+   "تحسب الزنجبيل جذر؟ هو ساق تنمو تحت الأرض.",
+   "Think ginger is a root? It is a stem that grows underground.",
+   "gin_lcgc"
+  ],
+  "clues": [
+   [
+    "ريحتي تطلع مع البخار، ولسعتي تبقى",
+    "My smell leaves with the steam; my sting stays behind",
+    "gin_pharm"
+   ],
+   [
+    "زرعني بحّارة الصين في أحواض خشب فوق السفن",
+    "Chinese sailors grew me in wooden tanks aboard ships",
+    "gin_batt"
+   ],
+   [
+    "قشّرني خفيف، أغنى طبقة بريحتي تحت القشرة",
+    "Peel me thinly: my richest layer is just under the skin",
+    "gin_lcgc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "tuberose",
+    "why": [
+     "دار Hermès جمعت الزنجبيل والتوبيروز والصندل في عطرها Twilly.",
+     "Hermès put ginger, tuberose and sandalwood together in its perfume Twilly."
+    ],
+    "key": "gin_herm"
+   }
+  ]
+ },
+ "cumin": {
+  "hook": [
+   "في إنجلترا، في القرن الثالث عشر، ناس كثير كانوا يدفعون الإيجار كمون، على كلام عالم آثار.",
+   "In 13th-century England rents were often paid in cumin, an archaeologist says.",
+   "cum_npr"
+  ],
+  "near": [
+   "افتح علبة الكاري وشمها. الكمون من أهم مكوّناتها.",
+   "Open a tin of curry powder and smell it. Cumin is one of its key ingredients.",
+   "cum_ver"
+  ],
+  "myth": [
+   "تحسب حبة الكمون بذرة؟ لا، هي ثمرة كاملة ناشفة، والبذرة داخلها.",
+   "Think a cumin seed is a seed? It is a whole dried fruit, with the seed inside.",
+   "cum_sc"
+  ],
+  "clues": [
+   [
+    "ريحتي خضراء وقوية حيل، ومع ذلك ناعمة",
+    "My smell is green and very strong, and yet soft",
+    "cum_arc"
+   ],
+   [
+    "بعض الناس يشمون فيني عرق",
+    "Some people smell sweat in me",
+    "cum_nst"
+   ],
+   [
+    "قالوا لي «غدًا تشرب الماء»، وما سقوني",
+    "They told me \"tomorrow you will drink\", and never watered me",
+    "cum_tay"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rosemary",
+    "why": [
+     "Arctander يذكره من الزيوت اللي تنسجم مع زيت الكمون",
+     "Arctander lists it among the oils that blend well with cumin oil"
+    ],
+    "key": "cum_arc"
+   }
+  ]
+ },
+ "coriander": {
+  "hook": [
+   "قبل أكثر من 3000 سنة، استلم صانع عطر يوناني مواد شغله، وأولها ست وحدات كزبرة.",
+   "Over 3000 years ago, a Greek perfume maker received his materials, and first came six units of coriander.",
+   "cor_doc"
+  ],
+  "near": [
+   "اهرس حبة كزبرة ناشفة قبل ما تدخل بهار الكبسة وشمّها: فيها ريحة زهور ما تتوقعها.",
+   "Crush a dried coriander seed before it joins the kabsa spices and smell it: there are flowers you would not expect.",
+   "cor_jjs"
+  ],
+  "myth": [
+   "تحسب الحبة والورقة نفس الريحة؟ لا. أهم مواد الورق ما تكاد تلقاها في الحبة.",
+   "Think seed and leaf smell the same? No. The leaf's main compounds are barely found in the seed.",
+   "cor_jjs"
+  ],
+  "clues": [
+   [
+    "وأنا خضراء ريحتي مزعجة، وإذا نضجت صرت حلوة",
+    "Green, I smell unpleasant; ripe, I turn sweet",
+    "cor_ph"
+   ],
+   [
+    "دار عطور قالت عني: بهار، بس بارد",
+    "A perfume house said of me: a spice, but cool",
+    "cor_dsd"
+   ],
+   [
+    "ناس تحبني خضراء، وناس تقول عني صابون",
+    "Some love me green, others say I am soap",
+    "cor_eri"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "Arctander يقول إن دفا الكزبرة وحلاوتها يركبون مع البرغموت في الكولونيا",
+     "Arctander says its warmth and sweetness blend well with it in colognes"
+    ],
+    "key": "cor_arc"
+   },
+   {
+    "id": "luban",
+    "why": [
+     "Arctander يقول إنها مع اللبان والقرفة ممكن تعطي نتيجة لافتة في العطور الشرقية",
+     "Arctander says that with frankincense and cinnamon it may give striking results in oriental perfumes"
+    ],
+    "key": "cor_arc"
+   }
+  ]
+ },
+ "aldehyde-c12-mna": {
+  "hook": [
+   "الكيميائي اللي اخترع هالريحة النظيفة درس الطب، وبنى نماذج سيارات سباق.",
+   "The chemist who invented this clean smell studied medicine and built prototype racing cars.",
+   "al_kr"
+  ],
+  "near": [
+   "يمكن في شامبوك أو منعّم ملابسك: شركة تصنعه جرّبته في الاثنين.",
+   "Perhaps in your shampoo or fabric softener: a company that makes it has tested it in both.",
+   "al_ka"
+  ],
+  "myth": [
+   "تحسب إنه أكيد في شانيل رقم 5؟ كتاب Scent and Chemistry يذكر فيه ثلاثة ألدهيدات غيره.",
+   "Sure it is in Chanel No. 5? The book Scent and Chemistry lists three other aldehydes there.",
+   "al_kr"
+  ],
+  "clues": [
+   [
+    "وأنا مركّز ريحتي معدنية وحادة، وإذا خففتني طلعت فيني لمسة زهر",
+    "Undiluted I smell harsh and metallic; dilute me and a floral touch appears",
+    "al_fw"
+   ],
+   [
+    "في عطور العنبر، صعب يستغنون عني",
+    "In amber perfumes they can hardly do without me",
+    "al_gs"
+   ],
+   [
+    "مصنّع، وريحتي نظيفة ومنعشة وتحتها عنبر وبخور",
+    "I am synthetic, clean and fresh, with amber and incense beneath",
+    "al_ds"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "يركبون مع بعض في ريحة التبغ",
+     "They work together in a tobacco smell"
+    ],
+    "key": "al_gs"
+   },
+   {
+    "id": "clary-sage",
+    "why": [
+     "أركتاندر يقول إن خلطه معها يعطي نتيجة تلفت الانتباه",
+     "Arctander says the two give interesting effects together"
+    ],
+    "key": "al_gs"
+   }
+  ]
+ },
+ "methyl-ionone": {
+  "hook": [
+   "كوكو شانيل نافست عطرها رقم 5 بعطر من عندها في 1946، وربع تركيبته ميثيل أيونون.",
+   "In 1946 Coco Chanel took on her own No. 5 with a rival perfume, a quarter of it methyl ionone.",
+   "mio_kr"
+  ],
+  "near": [
+   "اقرا ظهر علبة عطرك أو عطر ما بعد الحلاقة، ودوّر اسم Alpha-Isomethyl Ionone.",
+   "Read the back of your perfume or aftershave and look for Alpha-Isomethyl Ionone.",
+   "mio_co"
+  ],
+  "myth": [
+   "تحسب ريحة الإيريس في العطر الفاخر لازم تكون من جذره؟ في عطر شانيل حق 1946 جت من الميثيل أيونون بدل زبدة الإيريس.",
+   "Think the orris in a luxury perfume must come from the root? In Chanel's 1946 perfume it came from methyl ionone instead of orris butter.",
+   "mio_kr"
+  ],
+  "clues": [
+   [
+    "ينادوني غاما، وأنا في الحقيقة ألفا",
+    "They call me gamma, but I am really an alpha",
+    "mio_fe"
+   ],
+   [
+    "أول مادة تدخل في صنعي ريحتها ليمون",
+    "The first thing that goes into making me smells of lemon",
+    "mio_ci"
+   ],
+   [
+    "ريحتي بودرة ناعمة، بين البنفسج والإيريس",
+    "I smell of soft powder, between violet and orris",
+    "mio_ds"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "ScenTree تقول إنه يليق مع نوتات الورد",
+     "ScenTree pairs it with rosy notes"
+    ],
+    "key": "mio_st"
+   },
+   {
+    "id": "sandal",
+    "why": [
+     "ScenTree تقول إنه يليق مع نوتات الصندل",
+     "ScenTree pairs it with sandalwood notes"
+    ],
+    "key": "mio_st"
+   }
+  ]
  }
 }

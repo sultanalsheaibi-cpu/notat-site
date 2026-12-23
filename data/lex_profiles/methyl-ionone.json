@@ -1,0 +1,123 @@
+{
+ "id": "methyl-ionone",
+ "src": [
+  [
+   "ScenTree (perfumery database): Isoraldeine 95",
+   "https://www.scentree.co/en/Isoraldeine_95%C2%AE.html"
+  ],
+  [
+   "Kraft, Ledard & Goutell (2007), Perfumer & Flavorist 32: From Rallet Nº1 to Chanel Nº5 versus Mademoiselle Chanel Nº1",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2007/09/pf.PF_32_10_036_11.pdf"
+  ],
+  [
+   "Givaudan (the maker): Isoraldeine 95",
+   "https://www.givaudan.com/fragrance-beauty/eindex/isoraldeinetm-95"
+  ],
+  [
+   "The Good Scents Company: alpha-isomethyl ionone",
+   "https://www.thegoodscentscompany.com/data/rw1594721.html"
+  ],
+  [
+   "dsm-firmenich (perfume house): Iralia",
+   "https://studio.dsm-firmenich.com/product/iraliar-pe-949828"
+  ],
+  [
+   "Première Peau (perfume house): Methylionone",
+   "https://premierepeau.com/pages/glossary-terms/methylionone"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Methyl Ionone Gamma (Coeur) (IFF)",
+   "https://shop.perfumersapprentice.com/p-9178-methyl-ionone-gamma-coeur-iff.aspx"
+  ],
+  [
+   "Vigon (seller): Methyl Ionone Gamma 83% (Isoraldeine 95)",
+   "https://www.vigon.com/product/methyl-ionone-gamma-83-isoraldeine-95/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "NIST Chemistry WebBook: α-Isomethyl ionone",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C127515&Mask=4"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل شفاف، وهو خليط أشكال متقاربة من نفس الجزيء",
+  "The synthetic material itself: a clear liquid, a mixture of closely related forms of one molecule"
+ ],
+ "layers": null,
+ "lasting": [
+  "6 أيام على ورقة الشم، حسب Givaudan اللي تصنع نوع منه. [3] وموقع Good Scents يكتب 124 ساعة للمادة الصافية، يعني فوق 5 أيام. [4] وعلى الجلد ما لقينا رقم.",
+  "6 days on a smelling strip, says Givaudan, which makes one grade of it. [3] The Good Scents Company gives 124 hours for the undiluted material, just over 5 days. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "ألفا-آيزوميثيل أيونون",
+    "alpha-Isomethyl ionone"
+   ],
+   "f": "C14H22O",
+   "smiles": "CC1=CCCC(C)(C)C1/C=C(C)/C(C)=O",
+   "d": [
+    "الشكل اللي ينباع اليوم أكثر من غيره، لأن ريحته أقوى بكثير من إخوانه. [2] موقع Good Scents يقول إن ريحته إيريس وخشب وزهر، ومعها بنفسج ومربى وبودرة. [4] ورسمة الجزيء طابقناها مع قاعدة NIST. [13] وتقول dsm-firmenich إن في نوعها لمسة فاكهة ناعمة. [5]",
+    "The form sold most today, because it smells far more intense than its siblings. [2] The Good Scents Company describes orris, wood and flowers, with violet, jam and powder. [4] We checked the drawing against the NIST database. [13] dsm-firmenich finds a delicate fruity hint in its blend. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 210.1,195.8 L 220.3,149.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 220.3,149.3 L 265.7,134.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 222.1,141.2 L 259.6,129.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 265.7,134.9 L 276.0,88.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 276.0,88.4 L 240.8,56.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 240.8,56.2 L 195.4,70.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 195.4,70.6 L 147.8,68.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 195.4,70.6 L 189.2,23.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 195.4,70.6 L 185.2,117.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 185.2,117.1 L 139.7,131.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 139.7,131.5 L 104.6,99.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 141.5,123.5 L 112.4,96.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 104.6,99.4 L 114.8,52.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 104.6,99.4 L 59.2,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 59.2,113.7 L 24.0,81.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 56.1,111.0 L 47.3,151.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 63.1,112.5 L 54.2,152.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-8 atom-1' d='M 185.2,117.1 L 220.3,149.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 263.5,135.6 L 265.7,134.9 L 266.3,132.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.5,90.7 L 276.0,88.4 L 274.2,86.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.6,57.8 L 240.8,56.2 L 238.6,57.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 142.0,130.8 L 139.7,131.5 L 138.0,129.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 61.4,113.0 L 59.2,113.7 L 57.4,112.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-14' d='M 42.7 160.3\nQ 42.7 157.1, 44.3 155.3\nQ 45.9 153.4, 48.9 153.4\nQ 51.9 153.4, 53.5 155.3\nQ 55.1 157.1, 55.1 160.3\nQ 55.1 163.6, 53.5 165.4\nQ 51.9 167.3, 48.9 167.3\nQ 45.9 167.3, 44.3 165.4\nQ 42.7 163.6, 42.7 160.3\nM 48.9 165.8\nQ 51.0 165.8, 52.1 164.4\nQ 53.2 163.0, 53.2 160.3\nQ 53.2 157.7, 52.1 156.3\nQ 51.0 155.0, 48.9 155.0\nQ 46.8 155.0, 45.7 156.3\nQ 44.6 157.6, 44.6 160.3\nQ 44.6 163.0, 45.7 164.4\nQ 46.8 165.8, 48.9 165.8\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا-n-ميثيل أيونون",
+    "alpha-n-Methyl ionone"
+   ],
+   "f": "C14H22O",
+   "smiles": "CCC(=O)/C=C/C1C(C)=CCCC1(C)C",
+   "d": [
+    "أخوه الأخف ريحة: إيريس فيه فاكهة وخشب، ولمسات زهرية. [2] وهو اللي طلع في عطر شانيل حق 1946، وقصته في الصفحة. [2] ورسمته طابقناها مع بيانات Première Peau. [6]",
+    "The less intense sibling: orris with fruit and wood, and floral touches. [2] It is the one found in Chanel's 1946 perfume, whose story is on this page. [2] We checked its drawing against Première Peau's data. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,96.6 L 62.6,84.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 62.6,84.8 L 92.1,112.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 89.6,109.8 L 81.8,143.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 95.5,111.2 L 87.7,145.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 92.1,112.2 L 130.7,100.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 130.7,100.3 L 160.3,127.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 129.2,107.1 L 156.2,132.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 160.3,127.8 L 198.9,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 198.9,115.9 L 228.4,143.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 228.4,143.4 L 219.5,182.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 228.4,143.4 L 267.0,131.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 230.0,136.5 L 261.9,126.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 267.0,131.5 L 276.0,92.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 276.0,92.1 L 246.4,64.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 246.4,64.7 L 207.9,76.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 207.9,76.5 L 167.5,74.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 207.9,76.5 L 202.8,36.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-12 atom-6' d='M 207.9,76.5 L 198.9,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 60.6,85.4 L 62.6,84.8 L 64.0,86.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 90.7,110.8 L 92.1,112.2 L 94.1,111.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 128.8,100.9 L 130.7,100.3 L 132.2,101.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.8,126.4 L 160.3,127.8 L 162.2,127.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 265.1,132.1 L 267.0,131.5 L 267.5,129.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.6,94.1 L 276.0,92.1 L 274.5,90.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 247.9,66.0 L 246.4,64.7 L 244.5,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 77.9 151.6\nQ 77.9 148.8, 79.3 147.3\nQ 80.6 145.8, 83.2 145.8\nQ 85.7 145.8, 87.0 147.3\nQ 88.4 148.8, 88.4 151.6\nQ 88.4 154.4, 87.0 155.9\nQ 85.7 157.5, 83.2 157.5\nQ 80.6 157.5, 79.3 155.9\nQ 77.9 154.4, 77.9 151.6\nM 83.2 156.2\nQ 84.9 156.2, 85.8 155.1\nQ 86.8 153.9, 86.8 151.6\nQ 86.8 149.3, 85.8 148.2\nQ 84.9 147.1, 83.2 147.1\nQ 81.4 147.1, 80.5 148.2\nQ 79.5 149.3, 79.5 151.6\nQ 79.5 153.9, 80.5 155.1\nQ 81.4 156.2, 83.2 156.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الاثنين لهم نفس الذرات بالضبط، والفرق في مكان ذرة كربون وحدة قريبة من ذرة الأكسجين (حرف O في الرسمة). [13][6]",
+  "Both have exactly the same atoms; the difference is where one carbon sits, near the oxygen atom (the letter O in the drawing). [13][6]"
+ ],
+ "price": {
+  "fig": "$145.50 / $311",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Perfumer's Apprentice (من IFF / from IFF)",
+   "Vigon (Isoraldeine 95)"
+  ],
+  "basis": [
+   "سعر عبوة كيلو بالدولار من محلين. Perfumer's Apprentice يبيع نوع Coeur من شركة IFF، [7] وVigon يبيع Isoraldeine 95 وما يضمن توفره. [8] والاثنين ما يذكرون الضريبة.",
+   "In US dollars, for a 1 kg pack, from two shops. Perfumer's Apprentice sells the Coeur grade from IFF, [7] Vigon sells Isoraldeine 95 and does not guarantee availability. [8] Neither mentions tax."
+  ],
+  "trade": [
+   "السعر ينزل كثير مع الكمية: 79 دولار للكيلو عند Vigon في عبوة 25 كيلو. [8]",
+   "The price drops sharply with quantity: $79 per kilo at Vigon in a 25 kg pack. [8]"
+  ],
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. المادة ممكن تسبب حساسية جلد لبعض الناس، [9] عشان كذا أوروبا تلزم الشركات تكتب اسم واحد من أشكالها على العبوة. [10]\nمنظمة IFRA تحط لها حد 30٪ من العطر الجاهز (الفئة 4 عندهم)، والحد لكل أشكالها مجموعة. [9]\nفي الاتحاد الأوروبي ينكتب Alpha-Isomethyl Ionone إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10] وهو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [11]\nوبقايا التصنيع اللي اسمها سودو ميثيل أيونون ممنوعة كمادة عطرية في أوروبا [10] والسعودية، [12] وIFRA تقبل منها بقايا لين 2٪. [9]\nوهذا عن المادة الصافية قبل ما تنخلط، مو عن عطرك الجاهز: تهيّج العين بقوة، [1] وتهيّج الجلد حسب بائعها Vigon، [8] وسامة للأحياء المائية وضررها طويل المدى. [1]",
+  "These lines concern perfume and cosmetics. The material can cause a skin allergy in some people, [9] so Europe makes companies print the name of one of its forms on the pack. [10]\nIFRA limits it to 30% of the finished perfume (its category 4), and the limit covers all its forms together. [9]\nIn the EU, Alpha-Isomethyl Ionone must be named above 0.001% in leave-on products or 0.01% in rinse-off products. [10] It is on the Saudi Food and Drug Authority's list of restricted substances. [11]\nManufacturing leftovers called pseudo methyl ionones are banned as fragrance ingredients in Europe [10] and Saudi Arabia; [12] IFRA accepts up to 2% as an impurity. [9]\nThis one is about the undiluted material, not your finished perfume: it seriously irritates the eyes, [1] irritates the skin, says the seller Vigon, [8] and is toxic to aquatic life with lasting effects. [1]"
+ ]
+}
