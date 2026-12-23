@@ -1158,6 +1158,30 @@
    "kind": "molecule",
    "alt": "hedione hedion hédione methyl dihydrojasmonate methyl dihydro jasmonate MDJ 24851-98-7 kharismal cepionate claigeon hedione hc jasmine molecule هيديون الهيديون هديون هيدون هيديونه هيدايون ميثيل ديهيدروجاسمونات ميثيل داي هيدرو جاسمونات ياسمين صناعي",
    "film": []
+  },
+  "tea": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "easia",
+    "sasia"
+   ],
+   "land": [
+    "الصين والهند وسريلانكا",
+    "China, India and Sri Lanka"
+   ],
+   "kind": "natural",
+   "alt": "tea black tea green tea red tea oolong the thé vert the noir chai shay shai shahi camellia sinensis thea sinensis keemun darjeeling assam ceylon شاي الشاي شاهي الشاهي شاي أخضر شاي احمر شاهي احمر شاي أسود شاي اسود أولونج كرك جاي تشاي",
+   "film": []
   }
  }
 }

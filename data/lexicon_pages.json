@@ -2736,6 +2736,86 @@
   "hed_pcl": [
    "PubChemLite: methyl dihydrojasmonate",
    "https://pubchemlite.lcsb.uni.lu/e/compound/102861"
+  ],
+  "tea_kew": [
+   "Kew, Plants of the World Online: Camellia sinensis",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828548-1"
+  ],
+  "tea_ift": [
+   "McHugh (2018), How Tea Is Processed, Food Technology Magazine (IFT)",
+   "https://www.ift.org/news-and-publications/food-technology-magazine/issues/2018/january/columns/processing-how-tea-is-processed"
+  ],
+  "tea_slh": [
+   "Science Learning Hub, New Zealand (2013): The science of tea",
+   "https://www.sciencelearn.org.nz/resources/1661-the-science-of-tea"
+  ],
+  "tea_sc": [
+   "ScenTree (perfumery database): Tea leaf absolute",
+   "https://www.scentree.co/en/Tea_leaf_absolute.html"
+  ],
+  "tea_epc": [
+   "Emmanuelle Moeglin, perfumer (2026), Experimental Perfume Club blog: How to create the smell of tea in perfume",
+   "https://experimentalperfumeclub.com/blogs/journal/how-to-create-the-smell-of-tea-in-perfume"
+  ],
+  "tea_sau": [
+   "Saudipedia (Saudi Ministry of Media): Madinah mint",
+   "https://saudipedia.com/نعناع-المدينة-المنورة"
+  ],
+  "tea_zhe": [
+   "Zheng et al. (2016), Recent Advances in Volatiles of Teas, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273888"
+  ],
+  "tea_cho": [
+   "Cho et al. (2007), Taiwan oolong Oriental Beauty, Biosci. Biotechnol. Biochem.",
+   "https://www.jstage.jst.go.jp/article/bbb/71/6/71_60708/_article"
+  ],
+  "tea_jin": [
+   "EurekAlert (July 2026): leafhopper-pierced tea, on a paper in Beverage Plant Research",
+   "https://www.eurekalert.org/news-releases/1136992"
+  ],
+  "tea_tao": [
+   "Tao et al. (2022), fresh and one-year-old Keemun black tea, Foods",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909151"
+  ],
+  "tea_schu": [
+   "Schuh & Schieberle (2006), Darjeeling black tea, J. Agric. Food Chem. (abstract)",
+   "https://portal.fis.leibniz-lsb.tum.de/en/publications/characterization-of-the-key-aroma-compounds-in-the-beverage-prepa-3/"
+  ],
+  "tea_boi": [
+   "Bois de Jasmin (perfume blog, 2024): Bulgari Eau Parfumée au Thé Vert",
+   "https://boisdejasmin.com/2024/07/cult-classic-bulgari-eau-parfumee-au-the-vert.html"
+  ],
+  "tea_bul": [
+   "Bulgari (the house itself): Eau Parfumée",
+   "https://www.bulgari.com/en-gb/42026.html"
+  ],
+  "tea_sir": [
+   "Akhbar al-Sin wa-l-Hind (237 AH / 851 CE), Arabic text, OpenITI, p. 41",
+   "https://raw.githubusercontent.com/OpenITI/0350AH/master/data/0330AbuZaydSirafi/0330AbuZaydSirafi.Rihla/0330AbuZaydSirafi.Rihla.Rafed0002274-ara1"
+  ],
+  "tea_fer": [
+   "Ferrand (1922), Voyage du marchand arabe Sulaymân, p. 58, Project Gutenberg",
+   "https://www.gutenberg.org/cache/epub/66430/pg66430-images.html"
+  ],
+  "tea_had": [
+   "Hassan (2019), Tea and its equipment in Hadhramaut, Hadhramaut Cultural Magazine",
+   "https://hadramout.center/articles/3269"
+  ],
+  "tea_mat": [
+   "Kew, Plants of the World Online: Ilex paraguariensis (maté)",
+   "https://powo.science.kew.org/taxon/315555-2"
+  ],
+  "tea_xue": [
+   "Xue et al. (2026), five varieties made into green, white and black tea, Food Chemistry: X",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914429/"
+  ],
+  "tea_wal": [
+   "Dahl, Tea, World Atlas of Language Structures, chapter 138",
+   "https://wals.info/chapter/138"
+  ],
+  "tea_pp": [
+   "Premiere Peau (perfume house), glossary: Tea",
+   "https://premierepeau.com/pages/glossary-terms/tea"
   ]
  },
  "oud": {
@@ -13130,6 +13210,179 @@
      "From the lexicon",
      "Bergamot",
      "lexicon/bergamot"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "tea": {
+  "srcs": [
+   "tea_kew",
+   "tea_ift",
+   "tea_slh",
+   "tea_sc",
+   "tea_epc",
+   "tea_sau",
+   "tea_zhe",
+   "tea_cho",
+   "tea_jin",
+   "tea_tao",
+   "tea_schu",
+   "tea_boi",
+   "tea_bul",
+   "tea_sir",
+   "tea_fer",
+   "tea_had",
+   "tea_mat",
+   "tea_xue",
+   "tea_wal",
+   "tea_pp"
+  ],
+  "origin": [
+   "من شرق الهملايا لين جنوب الصين وشمال الهند الصينية [tea_kew]",
+   "Eastern Himalaya to southern China and northern Indo-China [tea_kew]"
+  ],
+  "ar": {
+   "title": "الشاي: ريحته تولد بعد القطف | معجم نوتات",
+   "desc": "الشاهي الأحمر والأخضر من نبتة وحدة، وريحة الشاي في العطور غالبًا بدون شاي. كيف تطلع ريحته، ووش الفرق بين شاهي جديد وشاهي عمره سنة.",
+   "alt": "غصن شاي طري فيه برعم وورقتين، وجنبه كومة شاي أحمر ناشف",
+   "short": "الشاي ورق شجيرة اسمها العلمي Camellia sinensis، وموطنها من شرق الهملايا لين جنوب الصين وشمال الهند الصينية، يعني جهة فيتنام ولاوس. [tea_kew] كل أنواعه من هالنبتة، والفرق في طريقة تجهيز الورق. [tea_ift] وله خلاصة عطرية مركّزة اسمها «المطلق»، تطلع من الورق الناشف. [tea_sc] بس نوتة الشاي في العطور غالبًا تركيبة من مواد ثانية. [tea_epc]",
+   "scent": "عشبي دافي وحلاوته خفيفة، وآخره جلد مدبوغ وقش ناشف [tea_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "الأحمر والأخضر من نفس الشجيرة",
+     [
+      "الشاهي الأحمر اللي في برّادك هو اللي يسمونه بالإنجليزي «الأسود»، وهو والأخضر من نفس النبتة. الأخضر يسخّنون ورقه بعد القطف على طول، فيوقف تغيّره. والأحمر يقطعون ورقه ويهرسونه، ويخلّون الهوا يشتغل عليه لين يغمق. [tea_slh] وبينهم الأولونج، يوقفونه في نص الطريق. [tea_ift]",
+      "وفي دراسة طلعت في 2026، سوّوا من 5 أصناف شاي أخضر وأبيض وأحمر، ولجنة شمّتها. في واحد من الأصناف، الأخضر ريحته كستنا وزهر وفاكهة، والأحمر ريحته بطاطا حلوة مشوية. وفي أصناف غيره، الزهر والفاكهة طلعوا في الاثنين. [tea_xue]",
+      "وفي المدينة المنورة يعطّرون الشاهي بنعناعها، ويحطونه مع الأحمر بس. [tea_sau]"
+     ]
+    ],
+    [
+     "ريحة مقفولة داخل الورقة",
+     [
+      "كثير من مواد الريحة في الورقة الطرية تكون مقيّدة، بعضها مربوط بسكر، وما تطير لأنفك. وإذا جهّزوا الورق، تفكّها الإنزيمات وتطلع الريحة. [tea_zhe]",
+      "وأحيانًا حشرة تزيد الريحة. في تايوان شاي اسمه «الجمال الشرقي»، ورقه تهاجمه حشرة خضرا صغيرة، فتدافع النبتة عن نفسها. وطريقة صنعه تستغل هالدفاع عشان تزيد الريحة. [tea_cho] وفي 2026 طلعت دراسة على صنف اسمه «جينشوان»: الورق اللي قرصته الحشرة صار شاهيه أقوى في ريحة الزهر والعسل. [tea_jin]",
+      "والموية تكمّل الشغل. الجيرانيول مادة ريحتها ورد، [tea_zhe] وفي دراسة على شاهي دارجيلنغ الهندي كانت في الكوب أكثر من الورق. [tea_schu]"
+     ]
+    ],
+    [
+     "شاهي جديد وشاهي عمره سنة",
+     [
+      "باحثين قارنوا دفعتين من نفس نوع الشاهي الأحمر، من كيمون في الصين: وحدة إنتاج 2020 والثانية إنتاج 2019. الجيرانيول في كوب الأقدم أقل من نص كميته في كوب الأجدد، واللينالول، وريحته زهرية، نفس الشي. [tea_tao]",
+      "ولما شمّوهم، الأجدد كان حلو وزهري، والأقدم حلو وخشبي. [tea_tao] فإذا تحب ريحة الزهر في شاهيك، اشترِ على قد حاجتك."
+     ]
+    ],
+    [
+     "عطر الشاي، وين الشاي؟",
+     [
+      "صانع العطور جان كلود إيلينا قعد ساعات في محل الشاي Mariage Frères يشم الأنواع. وبعدها ركّب ريحة شاي أخضر من مادتين: الأيونون وريحته بنفسج، والهيديون وريحته ياسمين. هذي رواية مدونة العطور Bois de Jasmin. [tea_boi]",
+      "والعطر اللي طلع من هالفكرة نزل عند بولغاري عام 1992 باسم Eau Parfumée au Thé Vert. وفي 2026 كمّلت الدار مشوارها مع الشاي بعطر Thé Impérial، وتقول إن فيه خلاصة شاي أسود طبيعية. [tea_bul]",
+      "وفيه مطلق من الشاي الأخضر: ينقعون ورقه الناشف في مذيب حار، ثم يشيلون الشمع بالكحول. بس موقع ScenTree يقول إن مطلق المتة يستخدمونه أكثر من مطلق الشاي. [tea_sc] والمتة نبتة ثانية من أمريكا الجنوبية. [tea_mat]"
+     ]
+    ],
+    [
+     "الشاي عند العرب",
+     [
+      "«أخبار الصين والهند» كتاب عربي من سنة 237 هـ. فيه إن فلوس الملح في الصين تروح للملك، ومعها فلوس عشبة يشربونها بالموية الحارة وتنباع في كل مدينة. واسمها عندهم «الساخ». [tea_sir]",
+      "ويوصفها الكتاب: ورقها أكثر من ورق البرسيم، وأطيب منه شوي، وفيها مرارة. [tea_sir] والمترجم الفرنسي Ferrand فهم «أطيب» إنها الريحة، وكتب جنب العشبة: شاي. [tea_fer]",
+      "وبعده بقرون وصل الشاهي لحضرموت من الحجاز. السيد حامد الجنيد جابه في القرن الرابع عشر الهجري، حسب مجلة حضرموت الثقافية. [tea_had]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل عطور الشاي فيها شاي طبيعي؟",
+     "نادرًا. صانعة العطور Emmanuelle Moeglin تقول في مدونتها إن نوتة الشاي تركيبة في أغلب الأحيان. الأخضر ممكن تسويه من الهيديون وشوي من مطلق المتة، وإيرل غراي برغموت فوق تركيبة ريحتها شاي أحمر. [tea_epc]"
+    ],
+    [
+     "ليش نقول شاي والإنجليز يقولون tea؟",
+     "الكلمتين من الصين. الهولنديين أخذوا «te» من ميناء شيامن ونشروها في أوروبا. واللغات اللي وصلها الشاي بالبر تميل لكلمة قريبة من «chai»، [tea_wal] و«شاي» عندنا أقرب لها."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "البرغموت",
+     "lexicon/bergamot"
+    ],
+    [
+     "من المعجم",
+     "التوباكو",
+     "lexicon/tobacco"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Tea: A Scent Born After Picking | Notat",
+   "desc": "Black and green tea come from one plant, and most tea perfumes hold no tea. How the scent appears, and how new tea differs from year-old tea.",
+   "alt": "A fresh tea shoot with a bud and two leaves beside a heap of dry black tea",
+   "short": "Tea is the leaf of a shrub, Camellia sinensis, native from the eastern Himalaya to southern China and northern Indo-China, towards Vietnam and Laos. [tea_kew] Every type comes from this plant; only the handling differs. [tea_ift] Its concentrated extract, the absolute, comes from dry leaves. [tea_sc] But perfume's tea note is mostly a blend of other materials. [tea_epc]",
+   "scent": "Warm, herbal and lightly sweet, ending in leather and hay [tea_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Black and green, one shrub",
+     [
+      "What Arabic calls red tea is what English calls black, and it comes from the same plant as green. Green tea leaves are heated soon after picking, which halts the change. Black tea leaves are cut and bruised, and air is left to work on them until they darken. [tea_slh] Oolong sits between, stopped partway. [tea_ift]",
+      "A study published in 2026 made green, white and black tea from 5 varieties, and a panel smelled them. In one variety the green smelled of chestnut, flowers and fruit, and the black of roasted sweet potato. In others, flowers and fruit turned up in both green and black. [tea_xue]",
+      "In Madinah people scent tea with the city's own mint, and only the black kind. [tea_sau]"
+     ]
+    ],
+    [
+     "A scent locked in the leaf",
+     [
+      "In a fresh leaf, many of the scent compounds are held captive, some of them tied to sugar, and cannot rise to your nose. As the leaf is processed, enzymes cut them loose and the smell comes out. [tea_zhe]",
+      "Sometimes an insect adds to the scent. Taiwan has a tea called Oriental Beauty whose leaves are attacked by a tiny green leafhopper. The plant defends itself, and the way the tea is made uses that defence to raise the aroma. [tea_cho] In 2026 a study of a variety called Jinxuan found that leaves pierced by the insect made tea with a stronger smell of flowers and honey. [tea_jin]",
+      "Water finishes the job. Geraniol smells of rose, [tea_zhe] and in a study of Darjeeling, an Indian tea, there was more of it in the cup than in the leaf. [tea_schu]"
+     ]
+    ],
+    [
+     "New tea and year-old tea",
+     [
+      "Researchers compared two black teas of one type from one area, Keemun in China: one made in 2020, the other in 2019. The older cup held less than half as much geraniol as the newer one, and floral-smelling linalool went the same way. [tea_tao]",
+      "When they were smelled, the newer was sweet and floral, the older sweet and woody. [tea_tao] So if you like flowers in your tea, buy only what you need."
+     ]
+    ],
+    [
+     "A tea perfume, but where is the tea?",
+     [
+      "The perfumer Jean-Claude Ellena spent hours in the tea shop Mariage Frères, smelling its teas. He then built the smell of green tea from two materials: ionones, which smell of violet, and hedione, which smells of jasmine. That is the account of the perfume blog Bois de Jasmin. [tea_boi]",
+      "The perfume that grew from the idea was launched by Bulgari in 1992 as Eau Parfumée au Thé Vert. In 2026 the house added another tea scent, Thé Impérial, which it says contains natural black tea extract. [tea_bul]",
+      "There is also an absolute from green tea: the dry leaves are steeped in a hot solvent, then the wax is removed with alcohol. But ScenTree says maté absolute is used more than tea absolute. [tea_sc] Maté is a different plant, from South America. [tea_mat]"
+     ]
+    ],
+    [
+     "Tea among the Arabs",
+     [
+      "Akhbar al-Sin wa-l-Hind, Accounts of China and India, is an Arabic book of 237 AH. It says that in China the income from salt went to the king, along with that from a herb drunk with hot water and sold in every city. Its name there was al-sakh. [tea_sir]",
+      "The book describes it: more leaves than clover, a little more atyab, an Arabic word for finer or sweeter-smelling, and somewhat bitter. [tea_sir] The French translator Ferrand took atyab to mean its smell, and wrote beside the herb: tea. [tea_fer]",
+      "Centuries later tea reached Hadhramaut from the Hejaz. Hamid al-Junayd brought it in the fourteenth century AH, according to Hadhramaut Cultural Magazine. [tea_had]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Do tea perfumes contain real tea?",
+     "Rarely. The perfumer Emmanuelle Moeglin says on her blog that a tea note is almost always a blend. Green tea can be suggested with hedione and a little maté absolute, and Earl Grey with bergamot over a blend that smells of black tea. [tea_epc]"
+    ],
+    [
+     "Why do Arabs say shay and the English tea?",
+     "Both words come from China. The Dutch picked up te at the port of Xiamen and spread it through Europe. Languages that received tea overland lean to a word close to chai, [tea_wal] and Arabic shay sounds nearer to that one."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Bergamot",
+     "lexicon/bergamot"
+    ],
+    [
+     "From the lexicon",
+     "Tobacco",
+     "lexicon/tobacco"
     ]
    ]
   },

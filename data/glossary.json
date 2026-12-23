@@ -1515,6 +1515,32 @@
   }
  },
  {
+  "id": "tea",
+  "t": "الشاي",
+  "lat": "Tea",
+  "d": "ورق شجيرة من شرق آسيا، تطلع ريحته وقت التجهيز، ونوتته في العطور غالبًا تركيبة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Camellia sinensis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828548-1"
+   ],
+   [
+    "Emmanuelle Moeglin, perfumer (2026), Experimental Perfume Club blog: How to create the smell of tea in perfume",
+    "https://experimentalperfumeclub.com/blogs/journal/how-to-create-the-smell-of-tea-in-perfume"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tea.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Camellia sinensis",
+   "part": "الورق",
+   "origin": "من شرق الهملايا لين جنوب الصين وشمال الهند الصينية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "basil",
   "t": "الريحان",
   "lat": "Basil",

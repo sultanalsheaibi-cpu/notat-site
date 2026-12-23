@@ -1515,6 +1515,32 @@
   }
  },
  {
+  "id": "tea",
+  "t": "Tea",
+  "lat": "الشاي",
+  "d": "The leaf of an East Asian shrub whose scent appears in processing; in perfume the note is mostly a blend.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Camellia sinensis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828548-1"
+   ],
+   [
+    "Emmanuelle Moeglin, perfumer (2026), Experimental Perfume Club blog: How to create the smell of tea in perfume",
+    "https://experimentalperfumeclub.com/blogs/journal/how-to-create-the-smell-of-tea-in-perfume"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tea.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Camellia sinensis",
+   "part": "Leaves",
+   "origin": "Eastern Himalaya to southern China and northern Indo-China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "basil",
   "t": "Basil",
   "lat": "الريحان",

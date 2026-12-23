@@ -1163,5 +1163,40 @@
     "key": "hed_sc"
    }
   ]
+ },
+ "tea": {
+  "hook": [
+   "أغلب عطور الشاي ما فيها شاي. ريحته يركّبونها من مواد ثانية.",
+   "Most tea perfumes hold no tea. The smell is built from other materials.",
+   "tea_epc"
+  ],
+  "near": [
+   "شم الشاهي الناشف، ثم صب عليه الموية وشمه مرة ثانية. شوف هل تلقى فيه ريحة ورد.",
+   "Smell the dry tea, pour on the water and smell again. See whether you find a touch of rose.",
+   "tea_schu"
+  ],
+  "myth": [
+   "تحسب الشاهي الأخضر والأحمر من نبتتين؟ لا، نبتة وحدة والفرق في التجهيز.",
+   "Think green and black tea come from two plants? No, it is one plant, handled differently.",
+   "tea_slh"
+  ],
+  "clues": [
+   [
+    "كتاب عربي قديم سمّاني «الساخ»",
+    "An old Arabic book called me al-sakh",
+    "tea_sir"
+   ],
+   [
+    "حشرة صغيرة تقرصني، فتصير ريحتي أقرب للعسل",
+    "A tiny insect bites me and my scent leans to honey",
+    "tea_jin"
+   ],
+   [
+    "أهل المدينة المنورة يعطّروني بنعناعهم",
+    "The people of Madinah scent me with their mint",
+    "tea_sau"
+   ]
+  ],
+  "pair": null
  }
 }
