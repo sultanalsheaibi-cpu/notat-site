@@ -1,0 +1,4 @@
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
+https://:version.:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
