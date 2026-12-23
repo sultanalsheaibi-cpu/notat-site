@@ -521,7 +521,7 @@
     "Egypt and India"
    ],
    "kind": "natural",
-   "alt": "jasmine jasmin grandiflorum sambac arabian jasmine full ful mogra chameli ياسمين ياسمين عربي فل الفل فل جازاني سمبك",
+   "alt": "jasmine jasmin jasminum grandiflorum chameli ياسمين الياسمين زهر الياسمين ياسمين مصري",
    "film": []
   },
   "bergamot": {
@@ -592,6 +592,124 @@
    ],
    "kind": "natural",
    "alt": "basil basilic basilico basilicum bazil sweet basil grand vert ocimum basilicum rayhan reyhan rihan habaq ريحان الريحان ريحان حلو حبق الحبق باسيل بازيل باسل",
+   "film": []
+  },
+  "mandarin": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "press"
+   ],
+   "reg": [
+    "med",
+    "easia",
+    "americas"
+   ],
+   "land": [
+    "إيطاليا",
+    "Italy"
+   ],
+   "kind": "natural",
+   "alt": "mandarin mandarine mandarino mandrin mandarin orange citrus reticulata tangerine tangerin يوسفي اليوسفي يوسفى يوسف افندي يوسف أفندي افندي مندرين ماندرين مندرينا مندلينا تانجرين تنجرين حمضيات",
+   "film": []
+  },
+  "tobacco": {
+   "fam": [
+    "woody",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "med"
+   ],
+   "land": [
+    "بلغاريا وغرب أفريقيا",
+    "Bulgaria and West Africa"
+   ],
+   "kind": "natural",
+   "alt": "tobacco tobaco tobbaco tabac tabacco tabaco nicotiana tabacum tobacco leaf tobacco absolute توباكو التوباكو تباكو توباكوا تبغ التبغ ورق التبغ تنباك تمباك تتن",
+   "film": []
+  },
+  "lavender": {
+   "fam": [
+    "herbal",
+    "floral"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا وبلغاريا",
+    "France and Bulgaria"
+   ],
+   "kind": "natural",
+   "alt": "lavender lavander lavendar levander lavande lavanda lavandula angustifolia lavandula officinalis true lavender fine lavender khuzama khozama لافندر اللافندر لافندار لفندر لاڤندر لاوندة لافاندا خزامى الخزامى خزامي خزامه",
+   "film": []
+  },
+  "lemon": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "press"
+   ],
+   "reg": [
+    "med",
+    "americas",
+    "arabia"
+   ],
+   "land": [
+    "صقلية وإسبانيا",
+    "Sicily and Spain"
+   ],
+   "kind": "natural",
+   "alt": "lemon lemmon limon limone citron citrus limon zitrone ليمون الليمون لمون ليمونة لومي اللومي لومي حساوي ليمون حساوي بنزهير بن زهير اضاليا أضاليا قشر ليمون ليمون اصفر حمضيات loomi citral سترال 8008-56-8",
+   "film": []
+  },
+  "sambac": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "sasia",
+    "easia",
+    "arabia"
+   ],
+   "land": [
+    "الهند والصين وجازان",
+    "India, China and Jazan"
+   ],
+   "kind": "natural",
+   "alt": "sambac jasmine sambac jasmin sambac jasminum sambac arabian jasmine ful full foll fell mogra motia mallige sampaguita pikake melati فل الفل الفُل فل جازاني فل جيزاني فل عريشي فل بلدي عزان رديمة الرديمة ياسمين عربي الياسمين العربي رازقي سامباك سمباك سمبك",
    "film": []
   }
  }

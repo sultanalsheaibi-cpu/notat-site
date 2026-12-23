@@ -1,0 +1,140 @@
+{
+ "id": "sambac",
+ "src": [
+  [
+   "ScenTree (perfumery database): Jasmine Sambac absolute",
+   "https://www.scentree.co/en/Jasmine_Sambac_absolute.html"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Jasmin Absolute Sambac",
+   "https://www.iff.com/scent/lmr-compendium/jasmin-absolute-sambac/"
+  ],
+  [
+   "dsm-firmenich (perfume house): Jasmine Sambac Abs",
+   "https://studio.dsm-firmenich.com/product/jasmine-sambac-abs-pe-952605"
+  ],
+  [
+   "Eden Botanicals (seller): Jasmine Sambac Absolute",
+   "https://edenbotanicals.com/jasmine-sambac-absolute.html"
+  ],
+  [
+   "Isac et al. (2015), Cytological and Histological Studies of Jasmine Flower Petals, International Journal of Tropical Agriculture",
+   "https://serialsjournals.com/abstract/52815_220.pdf"
+  ],
+  [
+   "Identification of potent odorants in Chinese jasmine green tea scented with flowers of Jasminum sambac (2002), J. Agric. Food Chem.",
+   "https://pesquisa.bvsalud.org/sms/resource/pt/mdl-12166975"
+  ],
+  [
+   "Boix Camps (2009), Atypical Jasmines in Perfumery, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/08/pf.PF_34_09_020_05.pdf"
+  ],
+  [
+   "New Directions Australia (seller): Jasmine Sambac Absolute",
+   "https://www.newdirections.com.au/Essential-Other-Oils/Absolutes/Jasmine-Sambac-Absolutes"
+  ],
+  [
+   "IFRA Standards, 51st Amendment: jasmine absolute (sambac)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مطلق الزهر، المستخلص بالمذيبات",
+  "Flower absolute, made by solvent extraction"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه خضرة وفاكهة قوية، عند دار العطور IFF. [2] ودار dsm-firmenich تلقى فيه شي يشبه زهر البرتقال. [3]",
+   "The house IFF finds a powerful green and fruity opening. [2] The house dsm-firmenich notes an orange-blossom effect at the top. [3]"
+  ],
+  "heart": [
+   "ScenTree تصنّفه نوتة قلب. [1] وIFF تشم زهر دافي يفوح بقوة، وفيه لمسة بهار وأثر واضح للإندول، وهي مادة من مواد الفل الرئيسية. [2]",
+   "ScenTree classes it as a heart note. [1] IFF describes a warm, diffusive floral with a touch of spice and a clear trace of indole, one of the main compounds in sambac. [2]"
+  ],
+  "base": [
+   "البائع Eden Botanicals يقول إن تحت الزهر عسل وشاي، وإن الريحة تحلى أكثر إذا جفّت. [4]",
+   "The seller Eden Botanicals finds honey and tea beneath the flower, and says it turns sweeter as it dries down. [4]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم بالساعات. البائع Eden Botanicals يقول إنه ممكن يكون أثبت شوي من ياسمين grandiflorum. [4]",
+  "We found no figure in hours. The seller Eden Botanicals says it is perhaps somewhat more tenacious than grandiflorum jasmine. [4]"
+ ],
+ "part": {
+  "t": [
+   "بتلات الزهر",
+   "The petals"
+  ],
+  "d": [
+   "دراسة هندية فحصت بتلات صنف Gundumalli تحت المجهر، ولقت إن الزهر اللي توه فتح هو بس اللي طلعت له ريحة. [5]",
+   "An Indian study examined petals of the Gundumalli variety under the microscope and found that only freshly opened flowers gave off a smell. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "ريحته زهرية. في اختبار شم على شاي معطّر بالفل، عدّه الباحثين واحد من أهم مادتين في الريحة. [6]",
+    "It smells floral. In a smelling test of tea scented with sambac, the researchers counted it among the two key compounds of the aroma. [6]"
+   ]
+  },
+  {
+   "n": [
+    "أنثرانيلات الميثيل",
+    "Methyl anthranilate"
+   ],
+   "f": "C8H9NO2",
+   "smiles": "COC(=O)c1ccccc1N",
+   "d": [
+    "المادة الثانية في نفس الاختبار، وريحتها مثل العنب. ولما شالوها من الخلطة تغيّرت الريحة كثير. [6] وdsm-firmenich تقول إنها تعطي أثر زهر البرتقال. [3]",
+    "The second in the same test, with a grape-like smell. Leaving it out changed the odour greatly. [6] dsm-firmenich says it gives the orange-blossom effect. [3]"
+   ]
+  },
+  {
+   "n": [
+    "الإندول",
+    "Indole"
+   ],
+   "f": "C8H7N",
+   "smiles": "c1ccc2[nH]ccc2c1",
+   "d": [
+    "من المواد الرئيسية اللي تذكرها IFF. [2] نسبته في مطلق الفل غالبًا مثل ياسمين grandiflorum، وفي بعض العينات توصل 13 إلى 16٪. [7] لكن dsm-firmenich تلقى طابعه في الفل أخف. [3] وScenTree تربطه بالطابع الحيواني في زهر الخريف. [1]",
+    "One of the main components IFF names. [2] Sambac absolute usually holds about as much as grandiflorum, but some samples reach 13 to 16%. [7] dsm-firmenich, though, finds sambac less indolic. [3] ScenTree links it to the animalic side of autumn flowers. [1]"
+   ]
+  }
+ ],
+ "molnote": [
+  "اختبار الشم كان على شاي معطّر بزهر الفل، مو على المطلق نفسه. [6]",
+  "The smelling test was done on tea scented with the flowers, not on the absolute itself. [6]"
+ ],
+ "price": {
+  "fig": "AU$12,100",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر المطلق، مو الزهر: سعر معلن لعبوة كيلو عند New Directions Australia بالدولار الأسترالي. الصفحة ما تذكر بلد المنشأ، وما لقينا فيها إذا الضريبة داخلة. [8]",
+   "The price of the absolute, not the flowers: the list price of a 1 kg pack at New Directions Australia, in Australian dollars. The page does not give the origin, and we found no wording on tax. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص المطلق المركّز في العطور ومستحضرات التجميل، مو عقد الفل. ومنظمة IFRA، اللي تصدر معايير السلامة لصناعة العطور، تحط له حد في العطر عشان حساسية الجلد. [9]\nحد مطلق الفل في التعديل 51 من IFRA: 3.8٪ من العطر الجاهز كله (الفئة 4 عندهم). ومن المواد اللي داخله، لها حدود لحالها في نفس الفئة: كحول البنزيل 2.5٪، وبنزوات البنزيل 4.8٪، واليوجينول 2.5٪. واللينالول ما له حد كمية، لكن له شرط نقاوة: قيمة البيروكسيد، وهي مقياس الأكسدة، أقل من 20 مليمول في اللتر. [9]\nوفي الاتحاد الأوروبي، الياسمين المذكور في قائمة الملصق هو grandiflorum وofficinale، والفل ما لقيناه باسمه في نسخة 1 مايو 2026. لكن اللينالول وكحول البنزيل وبنزوات البنزيل واليوجينول ينكتبون على الملصق إذا زاد الواحد منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10]\nوهالأربعة في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والفل ما لقيناه فيها باسمه. [11]",
+  "These lines concern the concentrated absolute in perfume and cosmetics, not a garland. IFRA, which issues the fragrance industry's safety standards, limits it in perfume because of skin allergy. [9]\nThe limit for sambac absolute in IFRA's 51st Amendment is 3.8% of the whole finished perfume (its category 4). Some of the compounds inside it have limits of their own in that category: benzyl alcohol 2.5%, benzyl benzoate 4.8% and eugenol 2.5%. Linalool has no quantity limit but a purity condition: a peroxide value, a measure of oxidation, below 20 millimoles per litre. [9]\nIn the EU, the jasmine on the labelling list is grandiflorum and officinale; we did not find sambac by name in the version of 1 May 2026. But linalool, benzyl alcohol, benzyl benzoate and eugenol must each be named on the label above 0.001% in leave-on products or 0.01% in rinse-off ones. [10]\nThose four are on the Saudi Food and Drug Authority's list of restricted substances, where we did not find sambac by name. [11]"
+ ]
+}

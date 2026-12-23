@@ -52,7 +52,7 @@ def look(l, k, where, soft=False):
     if mk:  # same sentence with other numbers or dates
         it = iter([x[0] for x in ref.finditer(k)])
         def put(_):
-            x = next(it); d = re.fullmatch(ED, x); return date(l, d) if d else re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '\u00a0' if l == 'fr' else '.', x)
+            x = next(it); d = re.fullmatch(ED, x); x = re.sub(r'(?<=\d)\.(?=\d{1,2}$)', '\x00', x) if not d else x; return date(l, d) if d else re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '\u00a0' if l == 'fr' else '.', x).replace('\x00', ',')  # 1,696.25 -> 1.696,25
         return re.sub('#', put, mk)
     s = join(l, k)
     if s: return s

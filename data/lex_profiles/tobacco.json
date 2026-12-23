@@ -1,0 +1,116 @@
+{
+ "id": "tobacco",
+ "src": [
+  [
+   "ScenTree (perfumery database): Tobacco absolute",
+   "https://www.scentree.co/en/Tobacco_absolute.html"
+  ],
+  [
+   "Première Peau (perfume house): Tobacco Absolute",
+   "https://premierepeau.com/pages/glossary-terms/tobacco-absolute"
+  ],
+  [
+   "Wagner, Wang and Shepherd (2004), the plant trichome, Annals of Botany",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4242265"
+  ],
+  [
+   "Key aroma components of three cigar tobacco leaves (2025), Frontiers in Chemistry",
+   "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2025.1633850/pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Tobacco Absolute",
+   "https://edenbotanicals.com/tobacco-absolute.html"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ]
+ ],
+ "form": [
+  "مطلق الورق المجفف، مستخرج بالمذيبات",
+  "Absolute of the cured leaf, extracted with solvents"
+ ],
+ "layers": {
+  "top": [
+   "دار العطور Première Peau تشم في أوله تبن حلو وفواكه مجففة ودبس. [2]",
+   "The perfume house Première Peau smells sweet hay, dried fruit and molasses at the start. [2]"
+  ],
+  "heart": [
+   "بعد كم ساعة يصير تبغ وجلد ناعم، على خشب دافي، عند الدار نفسها. [2]",
+   "After a few hours the same house finds tobacco and smooth leather on warm wood. [2]"
+  ],
+  "base": [
+   "ScenTree تصنّفه نوتة قاعدة، وتوصفه بالجلد المحروق والتبغ والعسل ولمسة حيوانية. [1]",
+   "ScenTree classes it as a base note and describes burnt leather, tobacco, honey and an animal touch. [1]"
+  ]
+ },
+ "lasting": [
+  "400 ساعة على شريط الورق اللي يجربون عليه، بدون تخفيف، حسب Première Peau. وما لقينا طريقة القياس. [2]",
+  "400 hours on a smelling strip, undiluted, according to Première Peau. We did not find how it was measured. [2]"
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "الريحة من الورق المجفف. [2] وعلى سطحه وهو أخضر شعر دقيق يفرز مادة دبقة. [3]",
+   "The smell comes from the cured leaf. [2] While green, its surface carries fine hairs that secrete a sticky substance. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "سولانون",
+    "Solanone"
+   ],
+   "f": "C13H22O",
+   "smiles": "CC(C)C(CCC(C)=O)\\C=C\\C(C)=C",
+   "d": [
+    "ريحتها جزر وشاهي. في أقوى عينة من ورق السيجار كميتها 32 ضعف أقل كمية يلقطها الأنف. [4]",
+    "It smells of carrot and tea. In the strongest cigar-leaf sample there was 32 times the smallest amount the nose can pick up. [4]"
+   ]
+  },
+  {
+   "n": [
+    "حمض الأسيتيك",
+    "Acetic acid"
+   ],
+   "f": "C2H4O2",
+   "smiles": "CC(=O)O",
+   "d": [
+    "هو حمض الخل، ومنه تجي حموضة الورق. كميته 83 ضعف أقل كمية يلقطها الأنف. [4]",
+    "This is the acid of vinegar, and it gives the leaf its sourness. There was 83 times the smallest amount the nose can pick up. [4]"
+   ]
+  }
+ ],
+ "molnote": [
+  "الدراسة على ورق سيجار ما انحرق، مو على المطلق. وفيها مادة ثالثة أقوى منهم بالحساب نفسه، اسمها الأسيتاميد، ووصفوا ريحتها بأنها حيوانية.",
+  "The study was on unburnt cigar leaf, not on the absolute. By the same measure a third compound was stronger: acetamide, which they describe as animal-like."
+ ],
+ "price": {
+  "fig": "$1,696.25",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر المطلق، مو الورق. معلن لعبوة كيلو عند Eden Botanicals، من بلغاريا. يقول البائع إن المصنّع يعدّه بدون نيكوتين، بس ممكن تبقى فيه آثار. الضريبة ما انذكرت. [5]",
+   "The price of the absolute, not the leaf. List price of a 1 kg pack at Eden Botanicals, from Bulgaria. The seller says the manufacturer considers it nicotine-free, though traces may remain. Tax is not stated. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو التدخين. النيكوتين كمكوّن ممنوع فيها في السعودية [7] والاتحاد الأوروبي، [6] وScenTree تحط على مطلق التبغ المركّز رموز خطر تدل على السمّية. [1]\nالنيكوتين وأملاحه في قائمة المحظورات عند هيئة الغذاء والدواء السعودية، [7] وفي الملحق الثاني من اللائحة الأوروبية، رقم 246. [6] وScenTree تعدّه من مكوّنات مطلق التبغ. [1]\nومن رموز الخطر على المادة الخام المركّزة عند ScenTree: H301 وH310، يعني سامة إذا انبلعت، وقاتلة إذا لامست الجلد. [1]\nمطلق التبغ نفسه ما لقيناه باسمه ولا برقمه في معايير IFRA، التعديل 51، [8] ولا في اللائحة الأوروبية، [6] ولا في الصفحات اللي انفتحت لنا من قائمة المحظورات السعودية. [7] وهذا مو دليل إنه مسموح.",
+  "These lines concern perfume and cosmetics, not smoking. Nicotine as an ingredient in them is banned in Saudi Arabia [7] and the European Union, [6] and ScenTree gives concentrated tobacco absolute hazard codes for toxicity. [1]\nNicotine and its salts are on the Saudi Food and Drug Authority's list of prohibited ingredients, [7] and in Annex II of the EU regulation, entry 246. [6] ScenTree lists nicotine among the components of tobacco absolute. [1]\nAmong the hazard codes ScenTree gives the concentrated raw material are H301 and H310, meaning toxic if swallowed and fatal in contact with skin. [1]\nTobacco absolute itself we did not find by name or number in the IFRA Standards, 51st Amendment, [8] in the EU regulation, [6] or in the pages of the Saudi prohibited list that opened for us. [7] That is not proof that it is permitted."
+ ]
+}

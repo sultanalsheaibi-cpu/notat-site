@@ -9,22 +9,6 @@
   ]
  },
  {
-  "id": "mandarin",
-  "layer": "top",
-  "c": "https://www.scentree.co/en/Mandarin_oil_(yellow).html",
-  "d": [
-   "حمضي",
-   "Citrusy"
-  ],
-  "t": [
-   "اليوسفي",
-   "Mandarin"
-  ],
-  "fam": [
-   "citrus"
-  ]
- },
- {
   "id": "neroli",
   "layer": "top",
   "c": "",
@@ -157,6 +141,51 @@
   "d": [
    "عشبة خضراء، واسمها عند اليونانيين معناه ملكي",
    "A green herb whose Greek name means royal"
+  ]
+ },
+ {
+  "id": "mandarin",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "في زيتي لمعة مزرقّة إذا خففوه بالكحول",
+   "Thinned in alcohol, my oil shines bluish"
+  ]
+ },
+ {
+  "id": "tobacco",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "فيني مادة ريحتها جزر وشاهي",
+   "Part of me smells of carrot and tea"
+  ]
+ },
+ {
+  "id": "lavender",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أبدأ بلمحة ليمون، وبعد أيام أقرب للكافور",
+   "I open with lemon and end near camphor"
+  ]
+ },
+ {
+  "id": "lemon",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "إذا قدم زيتي، ممكن تطلع فيه لمسة نعناع",
+   "When old, my oil may turn minty"
+  ]
+ },
+ {
+  "id": "sambac",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهر أبيض يفتح بالليل وتلبسه عروس جازان",
+   "A white night flower worn by Jazan brides"
   ]
  }
 ]

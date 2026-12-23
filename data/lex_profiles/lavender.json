@@ -1,0 +1,140 @@
+{
+ "id": "lavender",
+ "src": [
+  [
+   "Première Peau (perfume house): Lavender",
+   "https://premierepeau.com/ar/pages/glossary-terms/lavender"
+  ],
+  [
+   "IFF (perfume house): Lavender Oil France LMR",
+   "https://www.iff.com/?p=8867"
+  ],
+  [
+   "ScenTree (perfumery database): Lavender oil",
+   "https://www.scentree.co/en/Lavender_oil.html"
+  ],
+  [
+   "Zhang et al. (2023), glandular trichomes in lavender, BMC Plant Biology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10249152"
+  ],
+  [
+   "Plants (2023), Figure 1: glandular trichomes in the calyx grooves of lavender",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9861439/figure/plants-12-00357-f001"
+  ],
+  [
+   "Guo and Wang (2020), aroma of lavender extract and oil, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728310/"
+  ],
+  [
+   "Eden Botanicals (seller): Lavender, Bulgaria, Organic",
+   "https://www.edenbotanicals.com/lavender-bulgaria-organic.html"
+  ],
+  [
+   "New Directions Australia (seller): 1kg Lavender French Essential Oil",
+   "https://www.newdirections.com.au/1-kg-Lavender-French-Essential-Oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "ScenTree (perfumery database): Linalyl acetate",
+   "https://www.scentree.co/en/Linalyl_acetate.html"
+  ],
+  [
+   "ScenTree (perfumery database): Linalool",
+   "https://www.scentree.co/en/Linalool.html"
+  ]
+ ],
+ "form": [
+  "زيت اللافندر المقطّر من السيقان المزهرة",
+  "Lavender oil distilled from the flowering stems"
+ ],
+ "layers": {
+  "top": [
+   "دار العطور Première Peau تصف أوله بأنه منعش وزهري، وفيه حلاوة ولمحة ليمون. [1] وشركة IFF تقول إن زيتها الفرنسي فيه فاكهة مثل التفاح والكمثرى، ومعها ريحة خضرة. [2]",
+   "The perfume house Première Peau describes a fresh, floral opening, sweet with a hint of lemon. [1] In its French oil the company IFF finds fruit, like apple and pear, with a green touch. [2]"
+  ],
+  "heart": [
+   "بعد ساعات يصير أقرب لريحة الزهرة على عودها، وحلاوته باقية، حسب Première Peau. [1]",
+   "After a few hours it comes closer to the flower on its stem, still sweet, according to Première Peau. [1]"
+  ],
+  "base": [
+   "بعد أيام تبقى ريحة تشبه الكافور، ومعها لمحة خفيفة من الفطر، حسب Première Peau. [1]",
+   "After some days a camphor-like smell remains, with a faint trace of mushroom, according to Première Peau. [1]"
+  ]
+ },
+ "lasting": [
+  "يثبت قرابة 12 ساعة على شريط الشم، يعني ورقة الاختبار، بتركيز 100٪، حسب دار العطور Première Peau. [1] وما قالت كيف قاسته، مع إنها تصف ريحته بعد أيام.",
+  "It lasts about 12 hours on a smelling strip at 100% concentration, according to the perfume house Première Peau. [1] It does not say how this was measured, though it also describes the smell after some days."
+ ],
+ "part": {
+  "t": [
+   "غدد على كأس الزهرة",
+   "Glands on the flower's calyx"
+  ],
+  "d": [
+   "الكأس هو الغلاف الصغير اللي يمسك كل زهرة. عليه غدد دقيقة تصنع الزيت وتخزنه في جيب فوقها، [4] ومكانها في الخطوط الغايرة على الكأس. [5]",
+   "The calyx is the small sleeve that holds each flower. Tiny glands on it make the oil and store it in a pocket above them; [4] they sit in the grooves of the calyx. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "أسيتات الليناليل",
+    "Linalyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "d": [
+    "ريحته حمضية قريبة من البرغموت، وفيها لافندر، حسب ScenTree. [12] ونسبته في الزيت من 42 إلى 52٪ عندها، [3] و27.33٪ في دراسة على زيت مقطّر في الصين. [6]",
+    "ScenTree files its smell under citrus and bergamot, with a lavender side. [12] It gives 42 to 52% of the oil; [3] a study of an oil distilled in China found 27.33%. [6]"
+   ]
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "ريحته زهور طازجة، حسب ScenTree. [13] ونسبته في الزيت من 32 إلى 40٪ عندها، [3] و29.01٪ في نفس الدراسة الصينية. [6]",
+    "ScenTree files its smell under fresh flowers. [13] It gives 32 to 40% of the oil; [3] the same Chinese study found 29.01%. [6]"
+   ]
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة على زيت اللافندر، فاخترنا المادتين الأكثر كمية فيه.",
+  "We found no GC-olfactometry study of lavender oil, so we chose the two most abundant compounds in it."
+ ],
+ "price": {
+  "fig": "$309.75 / AU$401.50",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (بلغاري عضوي / Bulgarian, organic)",
+   "New Directions (فرنسي / French)"
+  ],
+  "basis": [
+   "سعر الزيت، مو الزهر. سعرين معلنين لعبوة كيلو من بائعين. Eden Botanicals بالدولار الأمريكي، وصفحته ما تذكر الضريبة. [7] وNew Directions بالدولار الأسترالي، والضريبة الأسترالية داخلة. [8]",
+   "The price of the oil, not the flowers. Two list prices for a 1 kg pack from two sellers. Eden Botanicals, in US dollars, does not mention tax on its page. [7] New Directions, in Australian dollars, includes Australian GST. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. الاتحاد الأوروبي يعدّ زيت اللافندر من المواد اللي تسبب حساسية في العطور، ويلزم الشركات تكتبه على العلبة باسم Lavandula. [10]\nزيت اللافندر ما لقيناه باسمه في معايير IFRA، التعديل 51. [9]\nاللينالول، والزيوت الطبيعية الغنية فيه: ما لها حد كمية، لكن لها شرط نقاوة عند IFRA. قيمة البيروكسيد، وهي مقياس الأكسدة، لازم تكون أقل من 20 مليمول في اللتر. [9]\nفي الاتحاد الأوروبي لازم ينكتب اسم زيت اللافندر واللافندين على الملصق إذا زادوا عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وزيت اللافندر شرطه جديد، فالمنتجات القديمة ممكن تنباع هناك بدونه لين 31 يوليو 2028. واللينالول وأسيتات الليناليل ينكتبون بنفس النسب. [10]\nزيت اللافندر واللينالول وأسيتات الليناليل في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [11] والنسخة اللي قريناها ما تبيّن أي حد.",
+  "These lines concern perfume and cosmetics. The EU counts lavender oil as a fragrance allergen and has companies name it on the pack, as Lavandula. [10]\nWe did not find lavender oil by name in the IFRA Standards, 51st Amendment. [9]\nLinalool, and natural oils rich in it: no quantity limit, but IFRA sets a purity condition. The peroxide value, a measure of oxidation, must be below 20 millimoles per litre. [9]\nIn the EU, lavender and lavandin oils must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. For lavender oil the rule is new, so older products without it may still be sold there until 31 July 2028. Linalool and linalyl acetate are named above the same shares. [10]\nLavender oil, linalool and linalyl acetate are on the Saudi Food and Drug Authority's list of restricted substances. [11] The copy we read shows no limit."
+ ]
+}

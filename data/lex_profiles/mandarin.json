@@ -1,0 +1,142 @@
+{
+ "id": "mandarin",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Mandarin Peel Oil",
+   "https://arctanderonline.com/material/ARC-0304"
+  ],
+  [
+   "ScenTree (perfumery database): Mandarin oil (yellow)",
+   "https://www.scentree.co/en/Mandarin_oil_(yellow).html"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Mandarin Oil Green Italy Org",
+   "https://www.iff.com/scent/lmr-compendium/mandarin-oil-green-italy-org/"
+  ],
+  [
+   "Eden Botanicals (seller): Mandarin, Red",
+   "https://edenbotanicals.com/mandarin-red.html"
+  ],
+  [
+   "Eden Botanicals (seller): Mandarin, Green",
+   "https://www.edenbotanicals.com/mandarin-green.html"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Mandarin Cold Pressed Essential Oil",
+   "https://newdirections.com.au/1-kg-Mandarin-Cold-Pressed-Essential-Oil"
+  ],
+  [
+   "Voo, Grimes and Lange (2012), Biosynthetic Capabilities of Secretory Glands in Citrus Peel, Plant Physiology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375987"
+  ],
+  [
+   "Huang et al. (2017), major aroma-active compounds in the peel oil of a mandarin hybrid, Chemosensory Perception",
+   "https://agris.fao.org/search/en/records/65df3bfb4c5aef494fe12bd1"
+  ],
+  [
+   "Lawrence (2001), Progress in Essential Oils: Mandarin Oil, Perfumer & Flavorist 26",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_26_01_036_15.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Kovach (2019), organoleptic character of citrus essential oil, PhD dissertation, Temple University",
+   "https://scholarshare.temple.edu/server/api/core/bitstreams/3c648770-bffb-4a21-8b1f-ce1804308504/content"
+  ],
+  [
+   "US Food and Drug Administration (FDA): Aromatherapy",
+   "https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy"
+  ]
+ ],
+ "form": [
+  "زيت القشر المعصور على البارد، ونذكر لونه إذا المصدر حدده",
+  "Cold-pressed peel oil; we name the colour grade where the source does"
+ ],
+ "layers": {
+  "top": [
+   "حلو مرة، وما هو منعش كثير، وأحيانًا يبدأ بلمحة تشبه ريحة السمك، عند Arctander. [1] ودار IFF تصف زيتها الأخضر الإيطالي بأنه زهري وفاكهي جدًا، وفيه حلاوة ولذعة قشر. [3] والبائع Eden Botanicals يحط اللونين في الافتتاحية. يوصف الأخضر بأنه أخضر وحامض مع حلاوة، [5] والأحمر بأنه ناعم بين الحلو والحامض. [4]",
+   "Intensely sweet and not very fresh, now and then opening with a fishy note, says Arctander. [1] The perfume house IFF calls its green Italian oil very floral and fruity, sweet and zesty. [3] The seller Eden Botanicals classes both colours as top notes. It describes the green as green, tart yet sweet, [5] and the red as smooth and sweet-tart. [4]"
+  ],
+  "heart": [
+   "ScenTree تحط زيته الأصفر بين الافتتاحية والقلب. [2] وArctander، وهو خبير مواد عطرية من القرن الماضي، ما حدد وش يطلع أول ووش يطلع بعد، لكنه غالبًا يشم ورا الحلاوة زهر غني يشبه النيرولي. [1]",
+   "ScenTree places the yellow oil between top and heart. [2] Arctander, an authority on perfume materials from the last century, does not split his description into layers, but he usually finds a rich floral tone like neroli beneath the sweetness. [1]"
+  ],
+  "base": null
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "الطبقة الملوّنة من القشر",
+   "The coloured layer of the peel"
+  ],
+  "d": [
+   "في قشر الحمضيات، الطبقة الملوّنة فيها غدد زيت كثيرة، وكل غدة تجويف صغير. الدراسة اللي رجعنا لها كانت على القريب فروت. [7] وزيت اليوسفي ينعصر من قشره. [1]",
+   "In citrus peel the coloured layer holds many oil glands, each a small cavity. The study we read worked on grapefruit. [7] Mandarin oil is pressed from the peel. [1]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ن-ميثيل أنثرانيلات الميثيل",
+    "Methyl N-methylanthranilate"
+   ],
+   "f": "C9H11NO2",
+   "smiles": "CNC1=CC=CC=C1C(=O)OC",
+   "d": [
+    "كميتها قليلة، بس لها دور كبير في ريحته: رسالة دكتوراه من جامعة Temple تعدّها من أهم المواد اللي تعطي اليوسفي لمسة العنب. [14] وArctander قدّرها بحوالي 1٪، ويقول ممكن تكون سبب لمحة السمك. [1] وفي زيوت إيطالية أصلية كانت من 0.26 إلى 0.74٪. [9]",
+    "There is little of it, but it matters to the smell: a Temple University dissertation names it as a major source of mandarin's grape-like character. [14] Arctander put it at about 1% and says it may cause the fishy note. [1] In authentic Italian oils it was 0.26 to 0.74%. [9]"
+   ]
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "الأكثر كمية: قرابة 70٪ من الزيت الإيطالي. [9] وكان من أقوى خمس مواد في اختبار شم بالأجهزة على زيت قشر يوسفي هجين. [8]",
+    "The most abundant: about 70% of the Italian oil. [9] It was also among the five strongest compounds in a GC-olfactometry test on the peel oil of a mandarin hybrid. [8]"
+   ]
+  }
+ ],
+ "molnote": [
+  "الخمس الأقوى في اختبار الشم: ألفا-بينين، والليمونين، والميرسين، واللينالول، وبيتا-كاريوفيلين. لكن العينة صنف هجين، وقرينا ملخص الدراسة بس. [8]",
+  "The five strongest in the olfactometry test were alpha-pinene, limonene, myrcene, linalool and beta-caryophyllene. The sample was a hybrid, though, and we read only the study's abstract. [8]"
+ ],
+ "price": {
+  "fig": "US$485.75 / A$99",
+  "by": [
+   "Eden Botanicals (أحمر إيطالي / Italian red)",
+   "New Directions Australia (أسترالي / Australian)"
+  ],
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت مو سعر الفاكهة. هذا سعر عبوة الكيلو عند بائعين: Eden Botanicals بالدولار الأمريكي للأحمر الإيطالي، [4] وعنده الأخضر بـ468.50 دولار، [5] والصفحتين ما ذكرت الضريبة. وNew Directions بالدولار الأسترالي، والسعر شامل ضريبة المبيعات الأسترالية (GST)، وما تنحسب على الطلبات الدولية. وNew Directions ما يحدد لون الزيت، والليمونين في مواصفته 90٪ أو أكثر، [6] وهذا أعلى من الزيوت الإيطالية اللي انفحصت، قرابة 70٪. [9]",
+   "This is the price of the oil, not of the fruit. Two list prices for a 1 kg pack: Eden Botanicals, in US dollars, for the Italian red, [4] with its green at $468.50; [5] neither page mentions tax. New Directions is in Australian dollars and includes the Australian sales tax (GST), which is not charged on international orders. New Directions names no colour grade. Its specification gives limonene as 90% or more, [6] higher than in the Italian oils that were analysed, at about 70%. [9]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "باختصار: في الزيت مادة ممكن تضر الجلد إذا تعرّض للشمس، عشان كذا لها حدود في العطور ومستحضرات التجميل. وهذا الكلام ما يخص أكل اليوسفي. وتقول هيئة الغذاء والدواء الأمريكية (FDA) إن فيه زيوت حمضيات آمنة في الأكل، لكنها ممكن تضر في مستحضرات التجميل، خصوصًا على بشرة تتعرض للشمس. [15]\nوالتفاصيل للي يصنع العطر أو يحب الأرقام: المادة اسمها ن-ميثيل أنثرانيلات الميثيل. [1] منظمة IFRA، في التعديل 51، ما تسمح بأكثر من 0.10٪ منها في العطر الجاهز كله (الفئة 4 عندهم)، مو في الزيت لحاله. [10] وفي الاتحاد الأوروبي حدها 0.1٪ في اللي يبقى على البشرة، و0.2٪ في اللي ينغسل. وممنوعة بعد في واقي الشمس وفي المنتجات المخصصة للتعرض للشمس، من ضمن اللي يبقى على البشرة. [11]\nزيت قشر اليوسفي نفسه ما لقيناه باسمه في معايير IFRA. لكن معيار زيوت الحمضيات يذكر قرايبه: زيت التانجرين المعصور وزيت ورق اليوسفي. يقول إن فيها شوي من الفوروكومارينات، وهي مواد تتفاعل مع الشمس، وما تحتاج قيد خاص إذا استخدمت لحالها. أما إذا اجتمعت مع مواد عطرية ثانية فيها فوروكومارينات، فلازم مجموع البيرغابتين، وهو واحد منها، ما يزيد عن 0.0015٪ من المنتج الجاهز. وهالحد للمنتجات اللي تنحط على بشرة تتعرض للشمس، مو للي ينغسل. [10] وفي واقي الشمس ومنتجات التسمير، لازم تكون الفوروكومارينات أقل من 1 ملغم في الكيلو، في الاتحاد الأوروبي [11] وعند هيئة الغذاء والدواء السعودية. [13]\nوالليمونين، أكثر مادة في الزيت، [9] له عند IFRA حد للأكسدة: قيمة البيروكسيد أقل من 20 مليمول في اللتر. [10] وفي الاتحاد الأوروبي ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [11]\nوالليمونين ون-ميثيل أنثرانيلات الميثيل في قائمة المواد المقيّدة عند الهيئة السعودية. [12]",
+  "In short: the oil contains a compound that can harm skin exposed to sunlight, so perfume and cosmetics have limits for it. None of this concerns eating mandarins. The US Food and Drug Administration (FDA) says that certain citrus oils used safely in food can be harmful in cosmetics, above all on skin exposed to the sun. [15]\nDetails, for makers and anyone who likes the numbers: the compound is methyl N-methylanthranilate. [1] The 51st Amendment of IFRA allows no more than 0.10% of it in the whole finished perfume (its category 4), not in the oil alone. [10] In the EU the limit is 0.1% in products left on the skin and 0.2% in those rinsed off. Among leave-on products it is barred from sunscreens and from those meant for sun exposure. [11]\nWe did not find mandarin peel oil itself by name in the IFRA Standards. The citrus oil standard does name its relatives: cold-pressed tangerine oil and mandarin leaf oil. It says they hold a little of the furocoumarins, compounds that react with sunlight, and need no special restriction when used alone. Combined with other perfume materials that contain furocoumarins, the total of one of them, bergapten, must not exceed 0.0015% of the finished product. That limit is for products used on skin exposed to sunlight, not for rinse-off ones. [10] In sunscreens and tanning products furocoumarins must be below 1 mg per kilo, both in the EU [11] and under the Saudi Food and Drug Authority. [13]\nLimonene, the oil's main compound, [9] has an oxidation limit from IFRA: a peroxide value below 20 millimoles per litre. [10] In the EU it must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off ones. [11]\nLimonene and methyl N-methylanthranilate are both on the Saudi authority's list of restricted substances. [12]"
+ ]
+}

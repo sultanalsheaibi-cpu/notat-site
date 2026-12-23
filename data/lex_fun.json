@@ -68,5 +68,198 @@
    ]
   ],
   "pair": null
+ },
+ "mandarin": {
+  "hook": [
+   "يقولون إن اليوسفي اسمه على رجل: يوسف أفندي، اللي قدّمه لباشا مصر.",
+   "As the story goes, mandarin's Arabic name, yusufi, comes from a man: Yusuf Effendi, who offered it to Egypt's Pasha.",
+   "man_ahr"
+  ],
+  "near": [
+   "قشّر حبة وقرّب القشر من أنفك. غدد الزيت في طبقته الملوّنة.",
+   "Peel one and bring the skin to your nose. The oil glands are in its coloured layer.",
+   "man_voo"
+  ],
+  "myth": [
+   "تحسب القشر الأخضر يعني ما استوى؟ فيه أصناف مبكرة يكتمل طعمها وقشرها أخضر.",
+   "Think green skin means unripe? In some early varieties the flavour is ready while the peel is green.",
+   "man_eur"
+  ],
+  "clues": [
+   [
+    "في زيتي لمعة مزرقّة تطلع إذا خففوه في الكحول",
+    "My oil shows a bluish sheen when thinned in alcohol",
+    "man_arc"
+   ],
+   [
+    "من ثمرتي ثلاثة زيوت: أخضر وأصفر وأحمر",
+    "My fruit gives three oils: green, yellow and red",
+    "man_sc"
+   ],
+   [
+    "سألوا اللي جابني عن اسمه، فصار اسمي",
+    "They asked the man who brought me his name, and it became mine",
+    "man_ahr"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "neroli",
+    "why": [
+     "Arctander، خبير المواد العطرية، ذكره مع خلطات النيرولي.",
+     "Arctander, an authority on perfume materials, lists it for use with neroli bases."
+    ],
+    "key": "man_arc"
+   }
+  ]
+ },
+ "tobacco": {
+  "hook": [
+   "كلمة «توباكو» ممكن يكون أصلها عربي: «الطُبّاق»، نبتة معروفة في قواميسنا القديمة.",
+   "The word “tobacco” may have an Arabic root: ṭubbāq, a plant well known in our old dictionaries.",
+   "tob_dec"
+  ],
+  "near": [
+   "ريحة التبن. هي من أوضح الروائح اللي لقاها باحثين في ورق سيجار قبل لا يولّع.",
+   "The smell of hay. It is among the clearest smells researchers found in cigar leaf before it is lit.",
+   "tob_cig"
+  ],
+  "myth": [
+   "تحسب التوباكو في العطر من الدخان؟ لا، المادة الطبيعية تُستخرج من الورق بدون حرق.",
+   "Think tobacco in perfume comes from smoke? No, the natural material is extracted from the leaf without burning.",
+   "tob_sc"
+  ],
+  "clues": [
+   [
+    "فيني مادة ريحتها جزر وشاهي",
+    "One of my molecules smells of carrot and tea",
+    "tob_cig"
+   ],
+   [
+    "ورقتي وهي على النبتة تلزّق، من شعر دقيق عليها",
+    "On the plant my leaf is sticky, from fine hairs on it",
+    "tob_wag"
+   ],
+   [
+    "يحسبوني دخان، وأنا في العطر ورقة ما احترقت",
+    "They take me for smoke; in perfume I am an unburnt leaf",
+    "tob_sc"
+   ]
+  ],
+  "pair": null
+ },
+ "lavender": {
+  "hook": [
+   "خزامى برّنا من عائلة الملفوف، واللافندر من عائلة النعناع. اسم واحد لنبتتين.",
+   "Saudi desert khuzama is of the cabbage family, lavender of the mint family. One name, two plants.",
+   "lav_hor"
+  ],
+  "near": [
+   "ريحة النظافة في منتجات الغسيل ومستحضرات الرجال؟ اللافندر من الأشياء اللي تسويها.",
+   "That clean smell in laundry products and men's toiletries? Lavender is one of the materials behind it.",
+   "lav_sc"
+  ],
+  "myth": [
+   "تحسب كل زيت مكتوب عليه لافندر من نفس النبتة؟ اقرأ الاسم اللاتيني: intermedia يعني لافندين.",
+   "Think every lavender oil comes from one plant? Read the Latin name: intermedia means lavandin.",
+   "lav_pre"
+  ],
+  "clues": [
+   [
+    "قصّوني، ثم خلّوني أذبل قرابة 3 أيام قبل التقطير",
+    "They cut me, then let me wilt about 3 days before distilling",
+    "lav_cul"
+   ],
+   [
+    "أبدأ بلمحة ليمون، وبعد أيام أصير أقرب للكافور",
+    "I open with a hint of lemon and days later turn camphor-like",
+    "lav_pre"
+   ],
+   [
+    "ينادوني باسم زهرة بنفسجية في البر، وأنا مو هي",
+    "In Arabic I share a name with a purple desert flower, but I am not that plant",
+    "lav_an"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "coumarin",
+    "why": [
+     "يجتمعون في عطور الفوجير، ومعهم طحلب البلوط وإبرة الراعي.",
+     "They meet in fougère perfumes, with oakmoss and geranium."
+    ],
+    "key": "lav_sc"
+   }
+  ]
+ },
+ "lemon": {
+  "hook": [
+   "أكثر مادة في زيت الليمون اسمها الليمونين، وهي نفسها أكثر مادة في زيت البرتقال.",
+   "The main compound in lemon oil is called limonene, and it is the main compound in orange oil too.",
+   "lem_kvi"
+  ],
+  "near": [
+   "افرك قشر ليمونة بظفرك وشم إصبعك. غدد الزيت في الطبقة الملوّنة.",
+   "Scratch a lemon's skin with your nail and smell your finger. The oil glands are in the coloured layer.",
+   "lem_voo"
+  ],
+  "myth": [
+   "تحسب كل ليمون أخضر باقي ما استوى؟ اللومي الحساوي لونه كذا، أخضر.",
+   "Think every green lemon is unripe? The Hasawi loomi is simply green.",
+   "lem_mewa"
+  ],
+  "clues": [
+   [
+    "إذا قدم زيتي، ممكن تطلع فيه لمسة نعناع",
+    "When my oil gets old, a touch of mint may appear",
+    "lem_sc"
+   ],
+   [
+    "زمان كانوا يضغطون قشري على إسفنجة عشان ياخذون ريحتي",
+    "They once pressed my peel against a sponge to take my scent",
+    "lem_mis"
+   ],
+   [
+    "أكثر مادة فيني على اسمي، وريحتها أقرب للبرتقال",
+    "My main compound carries my name, yet smells closer to orange",
+    "lem_lim"
+   ]
+  ],
+  "pair": null
+ },
+ "sambac": {
+  "hook": [
+   "شاي الياسمين الصيني؟ في دراسة على طريقته، الزهر اللي عطّره هو الفل.",
+   "Chinese jasmine tea? In a study of how it is made, the flower that scented it was sambac.",
+   "sam_tea"
+  ],
+  "near": [
+   "شم عقد فل وقت المسا: زهره يفتح مع الغروب، وريحته تطلع بالليل.",
+   "Smell a sambac garland in the evening: the flowers open at sunset and give their scent at night.",
+   "sam_ajel"
+  ],
+  "myth": [
+   "تحسب «الياسمين العربي» موطنه عندنا؟ حدائق كيو البريطانية تقول إن موطنه من الهملايا إلى الهند.",
+   "Think Arabian jasmine is native to Arabia? Kew, the British botanic garden, places its home from the Himalaya to India.",
+   "sam_kew"
+  ],
+  "clues": [
+   [
+    "في هاواي أعطوني اسم الطاووس",
+    "In Hawaii they gave me the peacock's name",
+    "sam_haw"
+   ],
+   [
+    "أنقطف وأنا مقفل، وأفتح بالليل بعيد عن شجرتي",
+    "I am picked shut, and open at night far from my plant",
+    "sam_tea"
+   ],
+   [
+    "أكون عقد أبيض في أعراس جازان",
+    "I am a white garland at Jazan weddings",
+    "sam_sp"
+   ]
+  ],
+  "pair": null
  }
 }

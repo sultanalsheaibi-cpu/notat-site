@@ -646,6 +646,32 @@
   }
  },
  {
+  "id": "tobacco",
+  "t": "Tobacco",
+  "lat": "التوباكو",
+  "d": "The leaf of a nightshade-family plant native to Bolivia, extracted into a dark brown absolute used in the base of perfumes.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Nicotiana tabacum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817077-1"
+   ],
+   [
+    "ScenTree (perfumery database): Tobacco absolute",
+    "https://www.scentree.co/en/Tobacco_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tobacco.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nicotiana tabacum",
+   "part": "Leaves",
+   "origin": "Bolivia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "saffron",
   "t": "Saffron",
   "lat": "الزعفران",
@@ -728,6 +754,32 @@
    "sci": "Jasminum grandiflorum",
    "part": "Flowers",
    "origin": "East Africa and Arabia to India and China, grown in Egypt",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "sambac",
+  "t": "Sambac Jasmine",
+  "lat": "الفل",
+  "d": "A white night-opening flower worn by brides in Jazan; its absolute is floral with a green side.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Jasminum sambac",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609755-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Jasmin Absolute Sambac",
+    "https://www.iff.com/scent/lmr-compendium/jasmin-absolute-sambac/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sambac.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Jasminum sambac",
+   "part": "Flowers",
+   "origin": "Himalaya to India",
    "steps": [],
    "src": []
   }
@@ -849,6 +901,58 @@
   }
  },
  {
+  "id": "lemon",
+  "t": "Lemon",
+  "lat": "الليمون",
+  "d": "A hybrid citrus fruit whose peel is pressed for a fresh oil that opens a perfume.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × limon",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60454758-2"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Lemon Oil CP Spain Org",
+    "https://www.iff.com/?p=8871"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lemon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × limon",
+   "part": "Peel",
+   "origin": "A cultivated hybrid",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "mandarin",
+  "t": "Mandarin",
+  "lat": "اليوسفي",
+  "d": "A citrus fruit native to south-eastern China, whose peel is pressed for a sweet-smelling oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus reticulata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772038-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Mandarin Peel Oil",
+    "https://arctanderonline.com/material/ARC-0304"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mandarin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus reticulata",
+   "part": "Fruit peel",
+   "origin": "South-eastern China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cardamom",
   "t": "Cardamom",
   "lat": "الهيل",
@@ -896,6 +1000,32 @@
    "sci": "Ocimum basilicum",
    "part": "Flowering tops and leaves",
    "origin": "Tropical and subtropical Asia to northern Australia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lavender",
+  "t": "Lavender",
+  "lat": "اللافندر (الخزامى)",
+  "d": "A shrub of the mint family whose flowering stems give a fresh floral oil. It is not the khuzama of the Saudi desert.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lavandula angustifolia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449008-1"
+   ],
+   [
+    "Première Peau (perfume house): Lavender",
+    "https://premierepeau.com/ar/pages/glossary-terms/lavender"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lavender.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula angustifolia",
+   "part": "Flowering stems",
+   "origin": "France, Italy and Spain",
    "steps": [],
    "src": []
   }

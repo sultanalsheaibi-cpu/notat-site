@@ -1,0 +1,152 @@
+{
+ "id": "lemon",
+ "src": [
+  [
+   "IFF, LMR Compendium (perfume house): Lemon Oil CP Spain Org",
+   "https://www.iff.com/?p=8871"
+  ],
+  [
+   "Première Peau (perfume house): Lemon",
+   "https://premierepeau.com/pages/glossary-terms/lemon"
+  ],
+  [
+   "ScenTree (perfumery database): Lemon oil (steam distilled)",
+   "https://www.scentree.co/en/Lemon_oil_(steam_distilled)_.html"
+  ],
+  [
+   "Voo, Grimes and Lange (2012), Secretory Glands in Citrus Peel, Plant Physiology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375987"
+  ],
+  [
+   "Schieberle and Grosch (1988), flavour compounds in a lemon oil emulsion, J. Agric. Food Chem. 36",
+   "https://portal.fis.tum.de/en/publications/identification-of-potent-flavor-compounds-formed-in-an-aqueous-le/"
+  ],
+  [
+   "Kvittingen, Sjursnes and Schmid (2021), Limonene in Citrus, Journal of Chemical Education",
+   "https://diverdi.colostate.edu/C442/references/other/acs.jchemed.1c00363.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Lemon, Organic",
+   "https://edenbotanicals.com/lemon-organic.html"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Lemon Premium Cold Pressed Oil",
+   "https://www.newdirections.com.au/1-kg-Lemon-Premium-Cold-Pressed-Oil"
+  ],
+  [
+   "US Food and Drug Administration (FDA): Aromatherapy",
+   "https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "زيت القشر المعصور على البارد",
+  "Cold-pressed peel oil"
+ ],
+ "layers": {
+  "top": [
+   "دار IFF تصف زيتها الإسباني بأنه حلو ومنعش وعصيري، وفي أوله حموضة. وهو معصور ثم معالج لتقليل المواد اللي تتفاعل مع الشمس. [1] ودار Première Peau تصف أول لحظة بأنها حادة ومنعشة وعصيرية وحامضة، ومعها قشر الليمون. [2]",
+   "IFF describes its Spanish oil as sweet, zesty and juicy, with a tart start. It is pressed, then treated to reduce the compounds that react with sunlight. [1] Première Peau finds the first moment sharp, fresh, juicy and tart, with lemon peel. [2]"
+  ],
+  "heart": [
+   "بعد ساعات تبقى حمضية حلوة ومعها لمحة خضراء، عند Première Peau. [2]",
+   "After a few hours it is a sweet citrus with a green note, says Première Peau. [2]"
+  ],
+  "base": [
+   "بعد أيام تبقى ريحة ليمون وحمضيات، عند Première Peau. [2]",
+   "After a few days only lemon and citrus remain, says Première Peau. [2]"
+  ]
+ },
+ "lasting": [
+  "Première Peau تكتب 264 ساعة للزيت الصافي بدون تخفيف، وما تقول كيف انقاست. [2] وما لقينا رقم لثباته داخل عطر جاهز. وتقول ScenTree إن الحمضيات تضعف في العطور مع مرور الوقت. [3]",
+  "Première Peau gives 264 hours for the pure, undiluted oil, without saying how it was measured. [2] We found no figure for how long it lasts in a finished perfume. ScenTree says citrus notes tend to fade in perfumes as time passes. [3]"
+ ],
+ "part": {
+  "t": [
+   "الطبقة الملوّنة من القشر",
+   "The coloured layer of the peel"
+  ],
+  "d": [
+   "في قشر الحمضيات، الطبقة الملوّنة فيها غدد زيت كثيرة، وكل غدة تجويف صغير. الدراسة اللي رجعنا لها كانت على القريب فروت. [4] وزيت الليمون ينعصر من قشره. [1]",
+   "In citrus peel the coloured layer holds many oil glands, each a small cavity. The study we read was on grapefruit. [4] Lemon oil is pressed from the peel. [1]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الجيرانيال",
+    "Geranial"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC(C)=CCC/C(C)=C/C=O",
+   "d": [
+    "هو وتوأمه النيرال اسمهما مع بعض السترال، وهما من المواد اللي تعطي الليمون ريحته. [6] وفي اختبار شم بالأجهزة على زيت ليمون طازج، طلعوا مع اللينالول أقوى ثلاث مواد. [5]",
+    "With its twin, neral, it is known as citral, which contributes to the smell of lemon. [6] In a GC-olfactometry test of fresh lemon oil, these two and linalool were the three strongest compounds. [5]"
+   ]
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "من أقوى ثلاث مواد في نفس اختبار الشم. [5]",
+    "Among the three strongest compounds in the same test. [5]"
+   ]
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "الأكثر كمية: قرابة 68٪ من زيت الليمون في تحليل من عام 2021. [6] لكنه طلع أضعف من السترال واللينالول في اختبار الشم. [5]",
+    "The most abundant: about 68% of the lemon oil in a 2021 analysis. [6] It still came out weaker than citral and linalool in the olfactometry test. [5]"
+   ]
+  }
+ ],
+ "molnote": [
+  "في دراسة خزّنوا خلطة من زيت الليمون وحمض الستريك 30 يوم على 37 درجة، وبعدها ما عاد للسترال أثر في الريحة. [5]",
+  "After a mix of lemon oil and citric acid was stored for 30 days at 37 °C, citral no longer contributed to the smell. [5]"
+ ],
+ "price": {
+  "fig": "US$192.75 / A$99",
+  "by": [
+   "Eden Botanicals (إيطالي عضوي / Italian, organic)",
+   "New Directions Australia (أسترالي / Australian)"
+  ],
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت مو سعر الفاكهة. هذا سعر عبوة الكيلو من المعصور على البارد عند بائعين: Eden Botanicals بالدولار الأمريكي، والصفحة ما تذكر الضريبة. [7] وNew Directions بالدولار الأسترالي، والسعر شامل ضريبة المبيعات الأسترالية (GST)، وما تنضاف على الطلبات من برا أستراليا. [8]",
+   "This is the price of the oil, not of the fruit. Two list prices for a 1 kg pack of cold-pressed oil: Eden Botanicals, in US dollars, with no mention of tax. [7] New Directions, in Australian dollars, including the Australian sales tax (GST), which is not charged on international orders. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام يخص العطور ومستحضرات التجميل، مو أكل الليمون. وتقول هيئة الغذاء والدواء الأمريكية (FDA) إن بعض زيوت الحمضيات الآمنة في الأكل ممكن تضر في مستحضرات التجميل، خصوصًا على بشرة تتعرض للشمس. [9]\nمنظمة IFRA، في التعديل 51، تحدد زيت الليمون المعصور على البارد بـ2.0٪ من العطر الجاهز كله (الفئة 4 عندهم)، بسبب تفاعله مع الضوء على الجلد. وإذا اجتمع مع زيوت ثانية تتفاعل مع الشمس، مثل البرغموت، تنزل النسب: كل زيت ينحسب كنسبة من حده، والمجموع ما يزيد عن 100٪. وتحدد السترال، من المواد اللي تعطيه ريحته، بـ0.60٪ من العطر الجاهز. والليمونين له حد للأكسدة: قيمة البيروكسيد أقل من 20 مليمول في اللتر. [10]\nوفي الاتحاد الأوروبي، زيت الليمون والسترال والليمونين ينكتبون على الملصق إذا زاد الواحد منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [11]\nوالثلاثة في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12] والفوروكومارينات، وهي مواد تتفاعل مع الشمس، محظورة في مستحضرات التجميل إلا الموجود منها طبيعيًا في الزيوت، في الاتحاد الأوروبي [11] وفي السعودية. [13] وفي واقي الشمس ومنتجات التسمير لازم تكون أقل من 1 ملغم في الكيلو عند الجهتين. [11] [13]",
+  "This concerns perfume and cosmetics, not eating lemons. The US Food and Drug Administration (FDA) says that certain citrus oils used safely in food can be harmful in cosmetics, above all on skin exposed to the sun. [9]\nThe 51st Amendment of IFRA limits cold-pressed lemon oil to 2.0% of the whole finished perfume (its category 4), because it reacts with light on skin. Combined with other oils that react with sunlight, such as bergamot, levels must come down: each oil counts as a share of its own limit, and the shares must not add up to more than 100%. IFRA limits citral, one of the compounds behind the smell, to 0.60% of the finished perfume. Limonene has an oxidation limit: a peroxide value below 20 millimoles per litre. [10]\nIn the EU, lemon oil, citral and limonene must each be named on the label above 0.001% in leave-on products or 0.01% in rinse-off ones. [11]\nAll three are on the Saudi Food and Drug Authority's list of restricted substances. [12] Furocoumarins, compounds that react with sunlight, are banned in cosmetics except for what natural oils normally contain, in the EU [11] and in Saudi Arabia. [13] In sunscreens and tanning products both require them to be below 1 mg per kilo. [11] [13]"
+ ]
+}

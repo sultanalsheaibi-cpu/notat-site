@@ -646,6 +646,32 @@
   }
  },
  {
+  "id": "tobacco",
+  "t": "التوباكو",
+  "lat": "Tobacco",
+  "d": "ورق نبتة التبغ، من العائلة الباذنجانية وموطنها بوليفيا، يُستخرج منه مطلق بني غامق لقاعدة العطر.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Nicotiana tabacum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817077-1"
+   ],
+   [
+    "ScenTree (perfumery database): Tobacco absolute",
+    "https://www.scentree.co/en/Tobacco_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tobacco.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nicotiana tabacum",
+   "part": "الورق",
+   "origin": "بوليفيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "saffron",
   "t": "الزعفران",
   "lat": "Saffron",
@@ -728,6 +754,32 @@
    "sci": "Jasminum grandiflorum",
    "part": "الزهر",
    "origin": "من شرق أفريقيا والجزيرة العربية إلى الهند والصين، ويُزرع في مصر",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "sambac",
+  "t": "الفل",
+  "lat": "Sambac jasmine",
+  "d": "زهر أبيض يفتح بالليل، وتلبسه العروس في جازان، ويُستخلص منه مطلق زهري فيه خضرة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Jasminum sambac",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609755-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Jasmin Absolute Sambac",
+    "https://www.iff.com/scent/lmr-compendium/jasmin-absolute-sambac/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sambac.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Jasminum sambac",
+   "part": "الزهر",
+   "origin": "من الهملايا إلى الهند",
    "steps": [],
    "src": []
   }
@@ -849,6 +901,58 @@
   }
  },
  {
+  "id": "lemon",
+  "t": "الليمون",
+  "lat": "Lemon",
+  "d": "ثمرة حمضية هجينة، يعصرون من قشرها زيت منعش يفتتح العطر.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × limon",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60454758-2"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Lemon Oil CP Spain Org",
+    "https://www.iff.com/?p=8871"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lemon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × limon",
+   "part": "القشر",
+   "origin": "هجين طلع من الزراعة",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "mandarin",
+  "t": "اليوسفي",
+  "lat": "Mandarin",
+  "d": "ثمرة حمضية موطنها جنوب شرق الصين، ينعصر من قشرها زيت حلو الريحة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus reticulata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772038-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Mandarin Peel Oil",
+    "https://arctanderonline.com/material/ARC-0304"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mandarin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus reticulata",
+   "part": "قشر الثمرة",
+   "origin": "جنوب شرق الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cardamom",
   "t": "الهيل",
   "lat": "Cardamom",
@@ -896,6 +1000,32 @@
    "sci": "Ocimum basilicum",
    "part": "القمم المزهرة والأوراق",
    "origin": "آسيا المدارية وشبه المدارية لين شمال أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lavender",
+  "t": "اللافندر",
+  "lat": "Lavender",
+  "d": "شجيرة من عائلة النعناع، يتقطر من سيقانها المزهرة زيت زهري منعش. وهي غير خزامى البر.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lavandula angustifolia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449008-1"
+   ],
+   [
+    "Première Peau (perfume house): Lavender",
+    "https://premierepeau.com/ar/pages/glossary-terms/lavender"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lavender.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula angustifolia",
+   "part": "السيقان المزهرة",
+   "origin": "فرنسا وإيطاليا وإسبانيا",
    "steps": [],
    "src": []
   }
