@@ -959,6 +959,32 @@
   }
  },
  {
+  "id": "tolu-balsam",
+  "t": "بلسم التولو",
+  "lat": "Tolu balsam",
+  "d": "راتنج عطري من شجرة في كولومبيا، ريحته حلوة فيها قرفة وفانيلا.",
+  "src": [
+   [
+    "Greenish, A Text Book of Materia Medica: Balsam of Tolu",
+    "https://chestofbooks.com/health/materia-medica-drugs/Textbook-Materia-Medica/Balsam-Of-Tolu-Balsamum-Tolutanum.html"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tolu Balsam, pp. 444-446",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tolu-balsam.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myroxylon balsamum",
+   "part": "عصارة الجذع (البلسم)",
+   "origin": "من المكسيك إلى أمريكا الجنوبية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "styrax",
   "t": "الميعة (الستيراكس)",
   "lat": "Styrax",

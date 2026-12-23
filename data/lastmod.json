@@ -208,19 +208,19 @@
 "2026-12-23"
 ],
 "ingredients|ar": [
-"7c1edb488c686266ddd4570620ef487d",
+"4f9edef1ff3578dad22b1a6e0cb4b778",
 "2026-12-23"
 ],
 "ingredients|en": [
-"93725611c60b898d502d6882afef4d7b",
+"7e3dc37126a969780166d8d104f88013",
 "2026-12-23"
 ],
 "ingredients|es": [
-"4fa6c41555c4596d976973602f440469",
+"992da71cd432e5b777bd1690f1ae1323",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"6d4b5f75c8aac62685ee2d216977d6ea",
+"e196763929fc81b5168139e7c5d296c4",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -856,11 +856,11 @@
 "2026-12-23"
 ],
 "lexicon/ethylene-brassylate|es": [
-"b88de33491df738745da7b85c8e924c1",
+"dc73f7f1f0cb62e90a051315f39aba34",
 "2026-12-23"
 ],
 "lexicon/ethylene-brassylate|fr": [
-"9f0f31db00b13b91b3dac0db4a35bbb4",
+"534bc138d95f6a3362f80e66a918c905",
 "2026-12-23"
 ],
 "lexicon/eucalyptus|ar": [
@@ -2047,6 +2047,22 @@
 "f3a7b3203cea4adac0057670958db0ba",
 "2026-12-23"
 ],
+"lexicon/tolu-balsam|ar": [
+"930604cbd33ea80a47dd389271ec8513",
+"2026-12-23"
+],
+"lexicon/tolu-balsam|en": [
+"01428956ac5c7d26fe0beccc1c79852d",
+"2026-12-23"
+],
+"lexicon/tolu-balsam|es": [
+"06a300cab779109125b4f9b234032fe6",
+"2026-12-23"
+],
+"lexicon/tolu-balsam|fr": [
+"82a5188eb9ae069b624a47eafa4427a9",
+"2026-12-23"
+],
 "lexicon/tuberose|ar": [
 "93e788e4f946a7b5fcd4340c2252d66d",
 "2026-12-23"
@@ -2160,19 +2176,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"b8b4da0e5ccb7416e2344593007ececc",
+"ba19a27ffce432cc27b1b1662f6b246c",
 "2026-12-23"
 ],
 "lexicon|en": [
-"e6a4bfd1e2c498aabc17f25412626d7f",
+"7462b79861cd90e429fafaa51e1b5dd0",
 "2026-12-23"
 ],
 "lexicon|es": [
-"e7c04ef7e4f3caef35ee4b4d1492c936",
+"a6022aff7b5dfbde83d1434d0dcc3e6b",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"75059308dfbb16f81ef17cb5aa54c6ae",
+"293e037023fd56c45ccfb86bfb303a44",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -2384,19 +2400,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"74a49d63266d8befa958ee110b45eeaf",
+"bc640a9ad0c92ce48271a9a2cbb7107e",
 "2026-12-23"
 ],
 "news|en": [
-"a434479bdf45aa360b30b28b658acfbb",
+"915d0e7d7d353f49b1b49dcd40e18082",
 "2026-12-23"
 ],
 "news|es": [
-"9beaeffb0a94c8983f6cbcced6ed738c",
+"eea79423707b8ae41391b8a04fec77ef",
 "2026-12-23"
 ],
 "news|fr": [
-"9e6e68b1b9d4f61feec6faed85f87d0e",
+"9c5e87bbebbdd490fccfe957e39d3066",
 "2026-12-23"
 ],
 "oud-index|ar": [
