@@ -1408,5 +1408,260 @@
     "key": "amb_di"
    }
   ]
+ },
+ "narcissus": {
+  "hook": [
+   "في جنوب شرق فرنسا، اللي كانوا يقطفون النرجس ما يحطونه في غرف النوم. كانوا يشوفون ريحته مؤذية.",
+   "In south-eastern France, the people who picked narcissus kept it out of their bedrooms. They held it to be harmful.",
+   "nar_har"
+  ],
+  "near": [
+   "في الشتا، من يناير لين مارس، يزهر النرجس البلدي وريحته تملا الغرفة، حسب موقع نباتاتي.",
+   "In winter, from January to March, the common narcissus flowers and its scent fills the room, says the site Nabataty.",
+   "nar_nab"
+  ],
+  "myth": [
+   "تحسب الزهرة أكيد تسمّت على الشاب اللي عشق صورته؟ مو أكيد. ويمكن اليونان كانوا يقصدون زهرة ثانية.",
+   "Think the flower was surely named after the youth who loved his reflection? Not certain. The Greeks may have meant another flower.",
+   "nar_ety"
+  ],
+  "clues": [
+   [
+    "اللي كانوا يقطفوني ما يحطوني بغرفة النوم",
+    "My pickers never kept me in the bedroom",
+    "nar_har"
+   ],
+   [
+    "شاعر شاف فيني جفن كافور وعين زعفران",
+    "A poet saw in me a lid of camphor and an eye of saffron",
+    "nar_san"
+   ],
+   [
+    "شاب أعجبته صورته في الموية، وطلعت أنا مكانه",
+    "A youth loved his reflection in the water, and I came up in his place",
+    "nar_yom"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "مقال في مجلة Perfumer & Flavorist يعدّ الياسمين من الزهور اللي تركب معه.",
+     "An article in Perfumer & Flavorist lists jasmine among the florals it blends with."
+    ],
+    "key": "nar_har"
+   }
+  ]
+ },
+ "henna": {
+  "hook": [
+   "زهرة الحناء اسمها الفاغية، وابن الأعرابي، من علماء اللغة القدامى، قال إنها أطيب الرياحين ريحة.",
+   "The henna flower is called faghiya in Arabic. The early scholar Ibn al-A'rabi called it the best-smelling of scented plants.",
+   "hen_fgw"
+  ],
+  "near": [
+   "شم اليد المحنّاة: كاتبة عطور في مقال عن الهند تقول ريحتها كنها جلود مدبوغة وياسمين ذبلان وقشر ليمون ناشف.",
+   "Smell a hennaed hand: writing about India, one perfume writer found leather, wilted jasmine and dried lemon peel in it.",
+   "hen_bdj"
+  ],
+  "myth": [
+   "تحسب مصر موطن الحناء الأصلي؟ حدائق كيو تقول إنها وصلت لها من برا، والسعودية من مواطنها الأصلية.",
+   "Think henna is native to Egypt? Kew says it was brought there, and counts Saudi Arabia among its native lands.",
+   "hen_kew"
+  ],
+  "clues": [
+   [
+    "زهرتي عرضها سانتي واحد، وبتلاتها مجعّدة في البرعم",
+    "My flower is one centimetre wide, its petals crumpled in the bud",
+    "hen_wac"
+   ],
+   [
+    "كان الشباب الكاشخين يغرسون زهرتي في عمايمهم",
+    "Dandies tucked my flower into their turbans",
+    "hen_wat"
+   ],
+   [
+    "فيه ليلة قبل العرس تتسمى باسمي",
+    "A night before the wedding carries my name",
+    "hen_saud"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "في الهند يقطرون الزهور ويحبسون بخارها في زيت الصندل غالبًا، ومنها الحناء",
+     "In India flowers are distilled and their vapour mostly caught in sandalwood oil, henna included"
+    ],
+    "key": "hen_kap"
+   }
+  ]
+ },
+ "immortelle": {
+  "hook": [
+   "زهرة ريحتها كاري، ومواد زيتها ما تشبه مواد خلطات الكاري.",
+   "A flower that smells of curry, though its oil does not match the compounds of curry mixtures.",
+   "imm_hort"
+  ],
+  "near": [
+   "افتح علبة الكاري في مطبخكم وشمّها شمّة خفيفة: ريحة الإيمورتيل قريبة منها.",
+   "Open the curry tin in your kitchen and take a light sniff: immortelle smells close to that.",
+   "imm_hort"
+  ],
+  "myth": [
+   "تحسب الزيت في الزهرة بس؟ لا، تقرير حكومي فرنسي يقول إن الساق فيها زيت قد اللي في الزهرة.",
+   "Think the oil is only in the flower? No, a French government report says the stem holds as much as the flower.",
+   "imm_fam"
+  ],
+  "clues": [
+   [
+    "قبل ما أصير أبسولوت، أنشف شهر كامل",
+    "Before I become an absolute, I dry for a whole month",
+    "imm_pf"
+   ],
+   [
+    "ريحتي عسل ثقيل وتوباكو، وما تروح مني لو نشفت",
+    "I smell of heavy honey and tobacco, and keep my scent even when dry",
+    "imm_pf"
+   ],
+   [
+    "زهرتي صفراء، وريحتي تذكّرك بالكاري",
+    "My flower is yellow, and my smell reminds you of curry",
+    "imm_fur"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "chypre",
+    "why": [
+     "كاتب من شركة Charabot يقول إن الإيمورتيل يركب من زمان مع عايلة عطور اسمها الشيبر، وشرحها عندنا في المعجم.",
+     "A writer from the house Charabot says immortelle has long gone well with a perfume family called chypre, explained in our lexicon."
+    ],
+    "key": "imm_pf"
+   }
+  ]
+ },
+ "mint": {
+  "hook": [
+   "الدوش اللي ينحسب من نعناع المدينة طلع في دراسة بردقوش، مو نعناع.",
+   "Doosh, counted among Madinah's mints, is marjoram in one study, not mint.",
+   "min_far"
+  ],
+  "near": [
+   "ريحة نعناع في العلك أو معجون الأسنان؟ ممكن تكون من النعناع السنبلي، واحد من أصول الفلفلي.",
+   "A minty smell in chewing gum or toothpaste? It may be spearmint, one of the parents of peppermint.",
+   "min_scs"
+  ],
+  "myth": [
+   "تحسب النعناع الحساوي من الأحساء؟ اسمه من وادي الحسا في المدينة المنورة.",
+   "Think Hasawi mint is from Al-Ahsa? Its name comes from Wadi al-Hasa in Madinah.",
+   "min_sau"
+  ],
+  "clues": [
+   [
+    "أنا نبتة عقيمة: ما أطلع من بذرة، أطلع من قطعة من نبتة قبلي.",
+    "I am sterile: I never come from a seed, only from a piece of an earlier plant.",
+    "min_all1"
+   ],
+   [
+    "أشغّل عندك إحساس البرد، وأنا مو بارد.",
+    "I switch on your sense of cold, and I am not cold.",
+    "min_mck"
+   ],
+   [
+    "ترجع بي هدية من المدينة، وتحطني في الشاهي الأحمر.",
+    "You bring me home from Madinah as a gift, and put me in red tea.",
+    "min_sau"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "musk",
+    "why": [
+     "Givaudan تقول إنه مطلوب في كولونيات مسكية كثيرة",
+     "Givaudan calls it the choice in many musky colognes"
+    ],
+    "key": "min_giv"
+   }
+  ]
+ },
+ "rosemary": {
+  "hook": [
+   "الروزماري والمرمية من جنس نباتي واحد. واسم إكليل الجبل العلمي اليوم يبدأ بـSalvia، مثل المرمية.",
+   "Rosemary and sage belong to one plant genus. Rosemary's botanical name now starts with Salvia, just as sage's does.",
+   "ros_gi"
+  ],
+  "near": [
+   "إذا مريت جنب شجيرة إكليل جبل في حديقة، افرك ورقة وشم أصابعك: بتشم شي قريب من الصنوبر.",
+   "If you pass a rosemary bush in a garden, rub a leaf and smell your fingers: something close to pine.",
+   "ros_nab"
+  ],
+  "myth": [
+   "تحسب ملك بولندا خطب ملكة المجر بسبب عطر إكليل الجبل؟ ملك بولندا وقتها كان ولدها.",
+   "Think the King of Poland proposed to Hungary's queen over a rosemary scent? Poland's king in those years was her son.",
+   "ros_pp"
+  ],
+  "clues": [
+   [
+    "الصيادين كانوا يحطوني في جوف الصيد عشان ما ينتن بسرعة",
+    "Hunters put me inside their game so it would not rot quickly",
+    "ros_mas2"
+   ],
+   [
+    "تفرك ورقتي وتشم صنوبر، وأنا مو صنوبر",
+    "Rub my leaf and you smell pine, yet I am no pine",
+    "ros_nab"
+   ],
+   [
+    "اسمي الإنجليزي يوهمك إن فيه وردة ومريم",
+    "My English name fools you into seeing a rose and a Mary",
+    "ros_ety"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "الاثنين من مكوّنات كولونيا Farina حسب موسوعة Odeuropa",
+     "Both were in Farina's cologne, says the Odeuropa encyclopedia"
+    ],
+    "key": "ros_ode"
+   }
+  ]
+ },
+ "galaxolide": {
+  "hook": [
+   "ريحة «المسك الأبيض» النظيفة اشتهرت في منعّم الملابس قبل ما تدخل العطور الفاخرة.",
+   "The clean smell of “white musk” made its name in fabric softener before it entered fine perfume.",
+   "gal_bj"
+  ],
+  "near": [
+   "في منظفات الغسيل ومعطرات الجو.",
+   "In laundry detergents and air fresheners.",
+   "gal_ep"
+  ],
+  "myth": [
+   "تحسب المسك الأبيض يجي من غزال أبيض؟ الاسم لريحة نظيفة، ومادتها المشهورة مصنّعة في المختبر.",
+   "Think white musk comes from a white deer? The name is for a clean smell, and its famous material is made in a laboratory.",
+   "gal_br"
+  ],
+  "clues": [
+   [
+    "ممكن تحطني قدام أنفك وما تشم شي، وغيرك يمدحني",
+    "You may hold me to your nose and smell nothing while someone else praises me",
+    "gal_kn"
+   ],
+   [
+    "أكره الموية، وعشان كذا أمسك في ثوبك وقت الغسيل",
+    "I dislike water, so I cling to your clothes in the wash",
+    "gal_ch"
+   ],
+   [
+    "مسك مصنّع، وبسبب ريحتي النظيفة اشتهر اسم «المسك الأبيض»",
+    "A synthetic musk whose clean smell came to stand for “white musk”",
+    "gal_br"
+   ]
+  ],
+  "pair": null
  }
 }

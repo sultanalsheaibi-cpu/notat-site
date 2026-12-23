@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"2058474b6c9944e36458ea40488d852b",
+"03ebd70a04d988569aa9e04b2682919e",
 "2026-12-23"
 ],
 "index|en": [
-"06cf8fcb63d455df5fed2f7f77a37bcb",
+"483c63e97581ad3c82204cc9c479863b",
 "2026-12-23"
 ],
 "index|es": [
-"deb35f4bd00b89b8872bfefd4a08a9c5",
+"36272de0f1fb85843a216e7cc8aec98a",
 "2026-12-23"
 ],
 "index|fr": [
-"0a34f64b3131cf77138e1f3a46cd11c7",
+"4f7cbf5e69608cc9abedfa05002f2758",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"c6bd0234bd74cf7712879f74c8191beb",
+"d70ad4260722c569b6521ede3cf8351b",
 "2026-12-23"
 ],
 "ingredients|en": [
-"5acd189b53b84bee4add5bc76bb28d50",
+"f42bf402951f6cd65edfefdaf0fca34a",
 "2026-12-23"
 ],
 "ingredients|es": [
-"cd8c4f4534767c646155c55ede1e5ffc",
+"3efd9eec0e771603044c4289beb1779d",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"7d1df4111381dc12a9ca8cb2516fb960",
+"b9a1cc9b0d84ed741f9c7c13429c788f",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -280,11 +280,11 @@
 "2026-12-23"
 ],
 "lexicon/ambroxan|es": [
-"806e19c39792b4b84add7370e23971d9",
+"7c2e8cbe76b97922c829346ee276aa9a",
 "2026-12-23"
 ],
 "lexicon/ambroxan|fr": [
-"244aca9c6399e2077f0f5cee77b55d7e",
+"04331a1382dde6a1b7b22f9971b0ae8f",
 "2026-12-23"
 ],
 "lexicon/basil|ar": [
@@ -527,6 +527,22 @@
 "54c0e10dc038f3e80718a305b3ae7596",
 "2026-12-23"
 ],
+"lexicon/galaxolide|ar": [
+"85fdd88c133955bc15154b2c4dcd864e",
+"2026-12-23"
+],
+"lexicon/galaxolide|en": [
+"9083efd7f72d5c28bdf8a73c7581dbe2",
+"2026-12-23"
+],
+"lexicon/galaxolide|es": [
+"c9a0bce7997dd5ab122bff92c97ffe73",
+"2026-12-23"
+],
+"lexicon/galaxolide|fr": [
+"dcfc7488e60581f6daa32940fe5f2f8e",
+"2026-12-23"
+],
 "lexicon/geranium|ar": [
 "a6ed5752bf89c1ac3d06931ce3b8d1f5",
 "2026-12-23"
@@ -575,6 +591,22 @@
 "33c6c98f68b04ba8b4a98e9c4104d355",
 "2026-12-23"
 ],
+"lexicon/henna|ar": [
+"9724b96e2149421f5968ae41ab511349",
+"2026-12-23"
+],
+"lexicon/henna|en": [
+"25c4f873df48af817ccadf1c2328a21a",
+"2026-12-23"
+],
+"lexicon/henna|es": [
+"33c464669e02e4bbe17c3c54a18c217b",
+"2026-12-23"
+],
+"lexicon/henna|fr": [
+"e48333ce647999c51e0445940f303404",
+"2026-12-23"
+],
 "lexicon/honey|ar": [
 "a2019972e1662fb4f4ba49c11a49a2c4",
 "2026-12-23"
@@ -589,6 +621,22 @@
 ],
 "lexicon/honey|fr": [
 "f0194f0f0fbbc816aa00d60d1fc438d8",
+"2026-12-23"
+],
+"lexicon/immortelle|ar": [
+"9dfbf44daa2e2a53993567b1e6731a07",
+"2026-12-23"
+],
+"lexicon/immortelle|en": [
+"b8e4a4b05c1970009be9d9d46eaee7fd",
+"2026-12-23"
+],
+"lexicon/immortelle|es": [
+"74e3016c10e48cdc53f897ac6f034908",
+"2026-12-23"
+],
+"lexicon/immortelle|fr": [
+"bc611a705f683e518a8209c71aef272c",
 "2026-12-23"
 ],
 "lexicon/iris|ar": [
@@ -767,6 +815,22 @@
 "6052d447bdada1a000f9a65ee82f0b77",
 "2026-12-23"
 ],
+"lexicon/mint|ar": [
+"1a110cfccce6771ac8671ccf80bba41b",
+"2026-12-23"
+],
+"lexicon/mint|en": [
+"67807c0a2e82b86dcc6fa42a58467677",
+"2026-12-23"
+],
+"lexicon/mint|es": [
+"8da044f601fff441a8ae17865641d0c6",
+"2026-12-23"
+],
+"lexicon/mint|fr": [
+"02b5c6e5f73fac2f2c80bde70deefde3",
+"2026-12-23"
+],
 "lexicon/mukhallat|ar": [
 "5bfe34aaa1c92f9444deb4eee1141747",
 "2026-12-23"
@@ -813,6 +877,22 @@
 ],
 "lexicon/musk|fr": [
 "1cf6ecfd9f2feeaea65e7d45384f5db8",
+"2026-12-23"
+],
+"lexicon/narcissus|ar": [
+"845841a4fcf0aa2603393a4ab9407666",
+"2026-12-23"
+],
+"lexicon/narcissus|en": [
+"5648bfdd5caed283888fb9e2e594e546",
+"2026-12-23"
+],
+"lexicon/narcissus|es": [
+"fdac594ce197c371fa9ce51c68e6b406",
+"2026-12-23"
+],
+"lexicon/narcissus|fr": [
+"a24ba837ea0acfe2210aca60d8372827",
 "2026-12-23"
 ],
 "lexicon/neroli|ar": [
@@ -992,19 +1072,35 @@
 "2026-12-22"
 ],
 "lexicon/rose-damask|ar": [
-"a2e1b0be18d89647a98bfa63eeabc66b",
+"b0e879c78a82302cf9595cd76da83f24",
 "2026-12-23"
 ],
 "lexicon/rose-damask|en": [
-"ad29a74493ae7c63dc42abb0783be1f6",
+"c023484da098aee2c6ee49cf0a0ff920",
 "2026-12-23"
 ],
 "lexicon/rose-damask|es": [
-"412f1be2f0cbb6172b87e7776e94134f",
+"76a6ec688f72e7b6a2cf8b9261f4d44d",
 "2026-12-23"
 ],
 "lexicon/rose-damask|fr": [
-"aa4ae7cc651528e7d3c35cd8ce71f95c",
+"89461a6c01161495769966737fb72abc",
+"2026-12-23"
+],
+"lexicon/rosemary|ar": [
+"291d2061476e5491e20b2363d7deda6d",
+"2026-12-23"
+],
+"lexicon/rosemary|en": [
+"3d7463cc4428f4aaa2095e3b3149ed98",
+"2026-12-23"
+],
+"lexicon/rosemary|es": [
+"16930a39f7cdc79f08e71a63ac881fd1",
+"2026-12-23"
+],
+"lexicon/rosemary|fr": [
+"a2dad4efb04e0032be4afaa104e50558",
 "2026-12-23"
 ],
 "lexicon/rose|ar": [
@@ -1216,19 +1312,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"38f9a23d11b4fbe9763bd760a6cc896f",
+"68d62c87ce097e4b25a527fb3c028bd9",
 "2026-12-23"
 ],
 "lexicon|en": [
-"8b9ee4e1e0dc87f1d16bf9ee1a0a0ca8",
+"4056cbc2bb0f25c4be19ecbb4821f8d9",
 "2026-12-23"
 ],
 "lexicon|es": [
-"5f6064bfa153a39f188c42dabb50b683",
+"035fe2c8ddc943c76d7795e1fe3de9c8",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"572f59d5e81432dbcc4032c5de66638c",
+"6042b754622146b698eaf921c94d719c",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1440,19 +1536,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"3f31e6b0bb4ed8f21657d449705f6a8f",
+"d7bc40ad8e6e7729ced55429b8052065",
 "2026-12-23"
 ],
 "news|en": [
-"931bf04c949df3ddc35d0fce7f048419",
+"8d97b4503434d525aed24236cc7d7bef",
 "2026-12-23"
 ],
 "news|es": [
-"ab2cd1627848e9cc08115a1797840034",
+"5ff4ba9f6d9d446ae6f28d07b51b2300",
 "2026-12-23"
 ],
 "news|fr": [
-"885a8e6c262572d2696741a415bd67f5",
+"753b70ea491455bd732246047bd6cfdc",
 "2026-12-23"
 ],
 "oud-index|ar": [

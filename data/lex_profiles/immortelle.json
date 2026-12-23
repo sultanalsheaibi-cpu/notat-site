@@ -1,0 +1,159 @@
+{
+ "id": "immortelle",
+ "src": [
+  [
+   "ScenTree (perfumery database): Helichrysum flower oil",
+   "https://www.scentree.co/en/Helichrysum_flower_oil.html"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Immortelle Absolute Balkans",
+   "https://www.iff.com/scent/lmr-compendium/immortelle-absolute-balkans/"
+  ],
+  [
+   "Hellivan (Charabot, perfume materials house), Immortelle's Sustainable Resurgence, Perfumer & Flavorist (2009)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/04/pf.PF_34_05_034_06.pdf"
+  ],
+  [
+   "Saint-Lary et al. (2018), Helichrysum italicum essential oil from the Balkans, Perfumer & Flavorist",
+   "https://www.perfumerflavorist.com/flavor/ingredients/article/21856770/helichrysum-italicum-dc-essential-oil-from-balkans"
+  ],
+  [
+   "Eden Botanicals (seller): Helichrysum, Organic",
+   "https://edenbotanicals.com/helichrysum-croatia-organic.html"
+  ],
+  [
+   "Chemical Profiling and Bioactivity Assessment of Helichrysum italicum Essential Oil, Molecules (2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10384098"
+  ],
+  [
+   "Baldovini (2022), odour-active constituents of fragrant raw materials (conference abstract)",
+   "https://glashem.pmf.unsa.ba/index.php/bctbh/article/view/470"
+  ],
+  [
+   "Uehara et al. (2018), odorant constituents of Helichrysum italicum oil (conference abstract)",
+   "https://casopisi.junis.ni.ac.rs/index.php/FUPhysChemTech/article/download/3939/2532"
+  ],
+  [
+   "Talić et al. (2019), Helichrysum italicum from Herzegovina, Croatica Chemica Acta",
+   "https://hrcak.srce.hr/file/318392"
+  ],
+  [
+   "HBNO (seller): Organic Helichrysum Italicum Essential Oil",
+   "https://hbno.com/products/helichrysum-italicum-essential-oil-organic"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Robertet (perfume house): Immortelle essential oil",
+   "https://matieres-premieres.robertet.com/en/immortelle-essential-oil"
+  ]
+ ],
+ "form": [
+  "الزيت المقطّر من القمم المزهرة، والأبسولوت (خلاصة بالمذيبات) من الزهر المجفف. نكتب اسم كل واحد جنب وصفه",
+  "The oil distilled from the flowering tops, and the absolute (a solvent extract) from dried flowers. Each description says which one it is"
+ ],
+ "layers": {
+  "top": [
+   "دار العطور IFF توصف أول ريحة الأبسولوت: فاكهة مجففة وحلاوة ثقيلة. [2]",
+   "The perfume house IFF describes the absolute as opening with dried fruit and a rich sweetness. [2]"
+  ],
+  "heart": [
+   "زيت البلقان شمّوه بعد ربع ساعة: خف الانتعاش والعرقسوس، وصار أنشف. [4] ودار Robertet توصف الزيت كله: بهار وحلبة وكاري، ومعها زعتر وعسل. [14]",
+   "Balkan oil smelled again after a quarter of an hour had less freshness and liquorice, and turned drier. [4] The house Robertet describes the oil as a whole: spice, fenugreek and curry, with thyme and honey. [14]"
+  ],
+  "base": [
+   "موقع ScenTree يعدّ الزيت من نوتات القاعدة، ويقول إنه يضيف توباكو وقش ناشف. [1] وIFF تلقى في الأبسولوت لمسة عنبرية. [2]",
+   "The ScenTree database counts the oil as a base note and says it adds tobacco and hay. [1] IFF finds ambery undertones in the absolute. [2]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم بالساعات. البائع Eden Botanicals يقول إن ثبات زيته قوي. [5]",
+  "We found no figure in hours. The seller Eden Botanicals says its oil has outstanding tenacity. [5]"
+ ],
+ "part": {
+  "t": [
+   "الساق والورق والزهر، مو الزهر بس",
+   "Stem, leaf and flower, not just the flower"
+  ],
+  "d": [
+   "المجهر الإلكتروني بيّن مخازن زيت على سطح كل الأجزاء اللي فحصوها، ومعها شعيرات دقيقة تفرز الزيت. [6]",
+   "An electron microscope showed oil reservoirs on the surface of every part examined, including tiny hairs that secrete it. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "4,6-دايميثيل أوكتان-3,5-دايون",
+    "4,6-Dimethyloctane-3,5-dione"
+   ],
+   "f": "C10H18O2",
+   "smiles": null,
+   "d": [
+    "من المواد اللي تعطي الإيمورتيل ريحته المميزة، حسب أبحاث الشم بالأجهزة لـ Nicolas Baldovini. [7] وفي زيت كورسيكا، أغلب ريحة الكاري طلعت من مادتين من نفس عايلتها الكيميائية. [8]",
+    "One of the compounds behind immortelle's signature smell, according to Nicolas Baldovini's olfactometry work. [7] In Corsican oil, most of the curry smell came from two compounds of its chemical family. [8]"
+   ],
+   "svg": ""
+  },
+  {
+   "n": [
+    "أسيتات النيريل",
+    "Neryl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=O)OC/C=C(/C)CCC=C(C)C",
+   "d": [
+    "اخترناها لكميتها، مو لقوة ريحتها: 43.09٪ من زيت كورسيكا في تحليل نشرته شركة المواد العطرية Charabot، وأقل في زيت البلقان. [3]",
+    "Chosen for its quantity, not its smell: 43.09% of Corsican oil in an analysis published by Charabot, a perfume materials company, and lower in Balkan oil. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,136.2 L 57.6,136.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 54.7,136.2 L 68.8,160.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 59.1,133.7 L 73.2,158.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 57.6,136.2 L 70.9,113.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 79.9,107.1 L 108.0,107.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 108.0,107.1 L 124.8,78.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 124.8,78.0 L 158.4,78.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 127.7,83.1 L 155.5,83.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 158.4,78.0 L 175.2,48.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 158.4,78.0 L 175.2,107.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 175.2,107.1 L 208.8,107.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 208.8,107.1 L 225.6,136.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 225.6,136.2 L 259.2,136.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 228.5,131.2 L 256.3,131.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 259.2,136.2 L 276.0,165.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 259.2,136.2 L 276.0,107.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 55.9,136.2 L 57.6,136.2 L 58.3,135.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.6,107.1 L 108.0,107.1 L 108.8,105.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 124.0,79.5 L 124.8,78.0 L 126.5,78.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 174.4,105.7 L 175.2,107.1 L 176.9,107.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 207.1,107.1 L 208.8,107.1 L 209.6,108.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 224.8,134.8 L 225.6,136.2 L 227.3,136.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 70.0 165.3\nQ 70.0 163.1, 71.2 161.8\nQ 72.3 160.5, 74.4 160.5\nQ 76.5 160.5, 77.6 161.8\nQ 78.8 163.1, 78.8 165.3\nQ 78.8 167.7, 77.6 169.0\nQ 76.5 170.3, 74.4 170.3\nQ 72.3 170.3, 71.2 169.0\nQ 70.0 167.7, 70.0 165.3\nM 74.4 169.2\nQ 75.9 169.2, 76.6 168.2\nQ 77.4 167.3, 77.4 165.3\nQ 77.4 163.5, 76.6 162.5\nQ 75.9 161.6, 74.4 161.6\nQ 72.9 161.6, 72.2 162.5\nQ 71.4 163.5, 71.4 165.3\nQ 71.4 167.3, 72.2 168.2\nQ 72.9 169.2, 74.4 169.2\n' fill='currentColor'/>\n<path class='atom-3' d='M 70.0 107.1\nQ 70.0 104.9, 71.2 103.6\nQ 72.3 102.3, 74.4 102.3\nQ 76.5 102.3, 77.6 103.6\nQ 78.8 104.9, 78.8 107.1\nQ 78.8 109.5, 77.6 110.8\nQ 76.5 112.1, 74.4 112.1\nQ 72.3 112.1, 71.2 110.8\nQ 70.0 109.5, 70.0 107.1\nM 74.4 111.0\nQ 75.9 111.0, 76.6 110.0\nQ 77.4 109.1, 77.4 107.1\nQ 77.4 105.3, 76.6 104.3\nQ 75.9 103.4, 74.4 103.4\nQ 72.9 103.4, 72.2 104.3\nQ 71.4 105.3, 71.4 107.1\nQ 71.4 109.1, 72.2 110.0\nQ 72.9 111.0, 74.4 111.0\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "بيتا داماسكينون",
+    "β-Damascenone"
+   ],
+   "f": "C13H18O",
+   "smiles": "C/C=C/C(=O)C1=C(C)C=CCC1(C)C",
+   "d": [
+    "في اختبار شم على زيت البلقان، شارك فيه 8 أشخاص، أقوى ريحة طلعت فاكهية مثل الخوخ والبرقوق، والباحثين ربطوها بهالمادة. كميتها قليلة جدًا، والتعرف عليها ما كان سهل. [4]",
+    "In a smell test of Balkan oil with 8 people, the strongest odour was fruity, like peach and plum, and the researchers tied it to this compound. There is very little of it, and identifying it was not easy. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,86.2 L 60.0,117.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 60.0,117.4 L 105.0,101.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.5,109.3 L 102.7,95.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.0,101.9 L 141.0,133.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.8,130.4 L 130.0,170.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.9,131.7 L 137.1,172.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 141.0,133.1 L 186.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 186.0,117.5 L 222.0,148.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 193.8,114.8 L 223.5,140.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 222.0,148.7 L 212.9,195.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 222.0,148.7 L 267.0,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 267.0,133.2 L 276.0,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 260.7,127.8 L 268.2,89.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 276.0,86.4 L 240.0,55.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 240.0,55.2 L 195.0,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 195.0,70.8 L 147.4,70.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 195.0,70.8 L 187.5,23.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-11 atom-5' d='M 195.0,70.8 L 186.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 58.2,115.9 L 60.0,117.4 L 62.2,116.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 102.7,102.6 L 105.0,101.9 L 106.8,103.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.2,131.5 L 141.0,133.1 L 143.2,132.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 264.7,133.9 L 267.0,133.2 L 267.4,130.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.5,88.7 L 276.0,86.4 L 274.2,84.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 241.8,56.8 L 240.0,55.2 L 237.8,56.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-4' d='M 125.7 179.9\nQ 125.7 176.6, 127.3 174.8\nQ 128.9 173.0, 131.9 173.0\nQ 134.9 173.0, 136.5 174.8\nQ 138.1 176.6, 138.1 179.9\nQ 138.1 183.1, 136.5 185.0\nQ 134.9 186.9, 131.9 186.9\nQ 129.0 186.9, 127.3 185.0\nQ 125.7 183.2, 125.7 179.9\nM 131.9 185.3\nQ 134.0 185.3, 135.1 184.0\nQ 136.2 182.6, 136.2 179.9\nQ 136.2 177.2, 135.1 175.9\nQ 134.0 174.5, 131.9 174.5\nQ 129.9 174.5, 128.7 175.9\nQ 127.6 177.2, 127.6 179.9\nQ 127.6 182.6, 128.7 184.0\nQ 129.9 185.3, 131.9 185.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كمية المادة الأولى تختلف من مصدر لمصدر: Baldovini يقول أقل من 1٪، [7] ودراسة على نبات من الهرسك قاستها بين 1.4 و5٪. [9] وما رسمناها لأن شكلها ما تأكد عندنا.",
+  "The amount of the first compound varies by source: Baldovini says under 1%, [7] while a study of plants from Herzegovina measured 1.4 to 5%. [9] It is not drawn because we could not confirm its shape."
+ ],
+ "price": {
+  "fig": "$3,488.50 / $2,328.16",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals",
+   "HBNO"
+  ],
+  "basis": [
+   "سعر الزيت المقطّر، مو النبتة ولا الأبسولوت: سعرين معلنين بالدولار لعبوة كيلو من زيت عضوي. صفحة Eden Botanicals ما تذكر الضريبة. [5] وHBNO تحسب الضريبة والشحن عند الدفع. [10] والأبسولوت ما لقينا له سعر كيلو.",
+   "The price of the distilled oil, not of the plant or the absolute: two list prices in US dollars for a 1 kg pack of organic oil. The Eden Botanicals page does not mention tax. [5] HBNO works out tax and shipping at checkout. [10] We found no 1 kg price for the absolute."
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. الإيمورتيل ما لقيناه باسمه في القوائم اللي فحصناها، لكن فيه مواد لها شروط لازم يلتزم فيها اللي يصنع العطر.\nIFRA، التعديل 51: ما لقينا للزيت ولا للأبسولوت معيار بالاسم. وفيه مواد لها حد من العطر الجاهز كله (الفئة 4)، مو من الزيت: الباراكريسول 0.0050٪، وكيتونات الورد مجتمعة، ومنها الداماسكينون، 0.043٪، واليوجينول 2.5٪، والجيرانيول 4.7٪. [11] والباراكريسول واليوجينول من مواد ريحة زيت كورسيكا. [8]\nوموقع ScenTree يذكر في الزيت البينين والليمونين واللينالول وبيتا كاريوفيلين، ومعها الجيرانيول وأسيتات الجيرانيل في المزروع باليونان. [1] واللينالول والليمونين عند IFRA لها شرط نقاوة: قيمة البيروكسيد، وهي مقياس الأكسدة، أقل من 20 مليمول في اللتر. [11]\nالاتحاد الأوروبي: البينين والليمونين واللينالول وبيتا كاريوفيلين والجيرانيول وأسيتات الجيرانيل واليوجينول تنكتب على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وكيتونات الورد لها حد أوروبي منفصل عن حد IFRA، وهو 0.02٪، وتنكتب على الملصق بنفس الشرط. وفيه شرط نقاوة أوروبي بعد: قيمة البيروكسيد أقل من 20 مليمول في اللتر لليمونين، و10 للبينين. [12]\nوكل المواد اللي ذكرناها عند الاتحاد الأوروبي موجودة في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. وصفحتين من قائمتها للمواد المحظورة ما انفتحت لنا. [13]",
+  "These lines concern perfume and cosmetics. We did not find immortelle by name in the lists we checked, but it contains compounds with conditions that the perfume's maker has to follow.\nIFRA, 51st Amendment: we found no standard naming the oil or the absolute. Some of its compounds are limited as a share of the whole finished perfume (category 4), not of the oil: p-cresol 0.0050%, the rose ketones together, damascenone among them, 0.043%, eugenol 2.5% and geraniol 4.7%. [11] p-Cresol and eugenol are among the odorants of Corsican oil. [8]\nScenTree lists pinene, limonene, linalool and beta-caryophyllene in the oil, plus geraniol and geranyl acetate in plants grown in Greece. [1] For linalool and limonene IFRA sets a purity condition: a peroxide value, a measure of oxidation, below 20 millimoles per litre. [11]\nEuropean Union: pinene, limonene, linalool, beta-caryophyllene, geraniol, geranyl acetate and eugenol must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. The rose ketones have an EU limit separate from IFRA's, 0.02%, and are labelled under the same condition. The EU also sets a purity condition: a peroxide value below 20 millimoles per litre for limonene, and 10 for pinene. [12]\nAll the compounds named above for the European Union are on the Saudi Food and Drug Authority's list of restricted substances. Two pages of its list of banned substances did not open for us. [13]"
+ ]
+}

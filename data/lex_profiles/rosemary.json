@@ -1,0 +1,138 @@
+{
+ "id": "rosemary",
+ "src": [
+  [
+   "Première Peau (perfume house): Rosemary Oil",
+   "https://premierepeau.com/pages/glossary-terms/rosemary-oil"
+  ],
+  [
+   "IFF, LMR Naturals: Rosemary Oil Tunisia Org",
+   "https://www.iff.com/scent/lmr-compendium/rosemary-oil-tunisia-org/"
+  ],
+  [
+   "IFF, LMR Naturals: Rosemary Oil Morocco Org",
+   "https://www.iff.com/scent/lmr-compendium/rosemary-oil-morocco-org/"
+  ],
+  [
+   "Eden Botanicals (seller): Rosemary ct Cineole",
+   "https://www.edenbotanicals.com/rosemary-ct-cineol.html"
+  ],
+  [
+   "Böszörményi et al. (2020), rosemary leaves and essential oil, Frontiers in Plant Science",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7063033"
+  ],
+  [
+   "ScenTree (perfumery database): Rosemary oil",
+   "https://www.scentree.co/en/Rosemary_oil.html"
+  ],
+  [
+   "ScenTree (perfumery database): Eucalyptol",
+   "https://www.scentree.co/en/Eucalyptol.html"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Rosemary Oil, Spanish type",
+   "https://www.newdirections.com.au/1-kg-Rosemary-Essential-Oil-Spanish-Type"
+  ],
+  [
+   "Robertet (fragrance house): Rosemary Tunisia, low methyl eugenol oil",
+   "https://matieres-premieres.robertet.com/rosemary-tunisia-low-methyl-eugenol-oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment (full text)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت إكليل الجبل، مقطّر من الأغصان المورقة",
+  "Rosemary oil, distilled from the leafy stems"
+ ],
+ "layers": {
+  "top": [
+   "تفتح عشبية وفيها نعناع ولمحة تشبه اليوكالبتوس، حسب دار العطور Première Peau. [1] وفي الزيت التونسي بداية كافورية فيها خضرة، حسب IFF، وهي شركة عطور ونكهات. [2]",
+   "Herbal and minty at first, with a lift like eucalyptus, says the perfume house Première Peau. [1] IFF, a fragrance and flavour company, finds a camphor-like, green opening in the Tunisian oil. [2]"
+  ],
+  "heart": [
+   "قلب أخضر قوي في الزيت المغربي، وفيه لمحة تذكّر بالصنوبر، حسب IFF. [3] وتقول Première Peau إن ريحة الكافور تبان أكثر بعد كم ساعة. [1]",
+   "IFF finds a powerful green heart in the Moroccan oil, with a hint that recalls pine. [3] Première Peau says the camphor smell comes forward after a few hours. [1]"
+  ],
+  "base": [
+   "في الآخر تبقى ريحة نظيفة، خشبية وبلسمية، حسب متجر الزيوت Eden Botanicals. وبلسمية يعني قريبة من ريحة الراتنج، صمغ الشجر. [4]",
+   "What stays at the end is clean, woody and balsamic, according to the oil seller Eden Botanicals. Balsamic means close to the smell of resin, the gum of trees. [4]"
+  ]
+ },
+ "lasting": [
+  "4 ساعات للزيت بدون تخفيف، حسب Première Peau. طريقة القياس مو مذكورة. [1]",
+  "4 hours for the undiluted oil, according to Première Peau. How it was measured is not stated. [1]"
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "الزيت موجود في الورق والزهر، وأجوده من الورق حسب Première Peau. [1] وعلى الورقة غدد صغيرة، والعلماء يشوفونها بالمجهر. وورقة علمية من 2020 تنقل عن بحث أقدم إن فيها كمية عالية من وحدة من مواد الريحة. [5]",
+   "The oil is in the leaves and flowers, and the best comes from the leaves, says Première Peau. [1] Tiny glands sit on the leaf, and scientists see them under the microscope. A 2020 paper, citing earlier research, says they hold a high amount of one of the smell compounds. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "السينيول (اليوكالبتول)",
+    "1,8-Cineole (eucalyptol)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "أكثر مادة في الزيت المغربي والتونسي، من 38 إلى 55٪. وفي الإسباني من 16 إلى 23٪. [6] ريحته عشبية مثلّجة، والأنف يلقطه من كميات صغيرة جدًا. [7]",
+    "The most abundant compound in Moroccan and Tunisian oil, 38 to 55%. In Spanish oil it is 16 to 23%. [6] It smells herbal and icy, and the nose picks it up in tiny amounts. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكافور",
+    "Camphor"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+   "d": [
+    "من 5 إلى 15٪ في المغربي والتونسي، ومن 12.5 إلى 22٪ في الإسباني. [6] وهو اللي يعطي الزيت جانبه الكافوري. [6]",
+    "5 to 15% of Moroccan and Tunisian oil, and 12.5 to 22% of Spanish oil. [6] It gives the oil its camphor side. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.0,176.0 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 150.3,131.7 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 193.7,158.5 L 232.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 232.6,125.6 L 213.3,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 213.3,78.4 L 162.5,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,82.2 L 123.5,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 127.1,112.1 L 83.2,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 125.3,119.5 L 81.4,108.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 123.5,115.1 L 142.9,162.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 162.5,82.2 L 129.5,43.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 150.3,131.7 L 99.6,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-1' d='M 162.5,82.2 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-2' d='M 142.9,162.3 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 230.7,127.2 L 232.6,125.6 L 231.7,123.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.3,80.7 L 213.3,78.4 L 210.8,78.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.5,113.5 L 123.5,115.1 L 124.5,117.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.9,159.9 L 142.9,162.3 L 145.4,162.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 67.4 103.0\nQ 67.4 99.6, 69.1 97.6\nQ 70.8 95.7, 74.0 95.7\nQ 77.2 95.7, 78.9 97.6\nQ 80.6 99.6, 80.6 103.0\nQ 80.6 106.5, 78.9 108.5\nQ 77.2 110.5, 74.0 110.5\nQ 70.8 110.5, 69.1 108.5\nQ 67.4 106.6, 67.4 103.0\nM 74.0 108.9\nQ 76.2 108.9, 77.4 107.4\nQ 78.6 105.9, 78.6 103.0\nQ 78.6 100.2, 77.4 98.8\nQ 76.2 97.3, 74.0 97.3\nQ 71.8 97.3, 70.6 98.7\nQ 69.4 100.2, 69.4 103.0\nQ 69.4 105.9, 70.6 107.4\nQ 71.8 108.9, 74.0 108.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أي مادة تأثر في ريحة هالزيت أكثر، فاخترنا مادتين من أكثر المواد كمية. ومعهم مادة ثالثة اسمها ألفا بينين، وهي أعلى في الإسباني: من 18 إلى 26٪. [6]",
+  "We found no study showing which compounds matter most to the smell of this oil, so we picked two of the most abundant. A third, alpha-pinene, is there too, and is higher in Spanish oil: 18 to 26%. [6]"
+ ],
+ "price": {
+  "fig": "$237.25 / AU$99",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (نوع السينيول / cineole type)",
+   "New Directions Australia (النوع الإسباني / Spanish type)"
+  ],
+  "basis": [
+   "سعر الزيت، مو العشبة. عبوة الكيلو بـ237.25 دولار أمريكي عند Eden Botanicals، والصفحة ما تذكر الضريبة. [4] وبـ99 دولار أسترالي عند New Directions، والضريبة داخلة فيه. [8]",
+   "The price of the oil, not the herb. The kilo pack is 237.25 US dollars at Eden Botanicals, with no mention of tax on the page, [4] and 99 Australian dollars at New Directions, tax included. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو العشبة اللي في المطبخ. الزيت باسمه ما لقيناه في معايير IFRA ولا في القائمتين الأوروبية [11] والسعودية، [12] لكن فيه مواد عليها شروط. [10]\nالاتحاد الأوروبي يطلب كتابة الكافور والبينين والليمونين واللينالول والتيربينيول على الملصق، إذا زاد الواحد منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [11] وكلهم من مواد هالزيت، [6] وكلهم في قائمة المواد المقيّدة السعودية. [12]\nوفيه شرط على الأكسدة، يقيسونه بقيمة البيروكسيد: عند الاتحاد الأوروبي أقل من 10 مليمول في اللتر للبينين و20 لليمونين. [11] وعند IFRA أقل من 20 لليمونين واللينالول. [10]\nوفيه أثر من مادة اسمها الميثيل يوجينول. حدّها عند IFRA في فئة العطور 0.011٪ من المنتج الجاهز. [10] والاتحاد الأوروبي يحدّها بـ0.01٪ في العطر، و0.004٪ في ماء التواليت، و0.002٪ في الكريم المعطّر، و0.0002٪ في باقي المنتجات اللي تبقى على البشرة، و0.001٪ في اللي ينغسل. [11] وهي في القائمة السعودية المقيّدة. [12]\nوRobertet، وهي دار مواد عطرية، تذكر إن زيتها التونسي العادي فيه 0.05٪ من هالمادة، ونوع ثاني فيه 0.01٪. نسب Robertet محسوبة من الزيت نفسه، والحدود اللي فوق محسوبة من المنتج الجاهز. [9]",
+  "These lines concern perfume and cosmetics, not the herb in your kitchen. We did not find the oil by name in the IFRA Standards or on the EU [11] and Saudi lists, [12] but it contains compounds that carry conditions. [10]\nThe EU requires camphor, pinene, limonene, linalool and terpineol to be named on the label when any of them exceeds 0.001% in leave-on products or 0.01% in rinse-off products. [11] All are in this oil, [6] and all are on the Saudi list of restricted substances. [12]\nThere is also a condition on oxidation, measured as peroxide value: in the EU, below 10 millimoles per litre for pinene and 20 for limonene. [11] At IFRA, below 20 for limonene and linalool. [10]\nThe oil also holds a trace of methyl eugenol. IFRA limits it to 0.011% of the finished product in its fine fragrance category. [10] The EU limits it to 0.01% in fine fragrance, 0.004% in eau de toilette, 0.002% in fragrance cream, 0.0002% in other leave-on products and 0.001% in rinse-off products. [11] It is on the Saudi restricted list. [12]\nRobertet, a fragrance materials house, says its standard Tunisian oil holds 0.05% of it, and another grade 0.01%. Robertet's shares are of the oil itself; the limits above are of the finished product. [9]"
+ ]
+}

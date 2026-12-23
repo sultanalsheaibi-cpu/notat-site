@@ -436,6 +436,36 @@
   }
  },
  {
+  "id": "galaxolide",
+  "t": "الجالاكسولايد",
+  "lat": "Galaxolide",
+  "d": "مسك مصنّع ريحته نظيفة مثل الملابس المغسولة، وارتبط فيه اسم «المسك الأبيض». دخل منعّمات الملابس في الستينات، ثم العطور.",
+  "src": [
+   [
+    "ChEBI: galaxolide (CHEBI:83784)",
+    "https://www.ebi.ac.uk/chebi/CHEBI:83784"
+   ],
+   [
+    "Simon Cotton, Muscone, Molecule of the Month, University of Bristol (school of chemistry)",
+    "https://www.chm.bris.ac.uk/motm/muscone/musconec.htm"
+   ],
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan chemists, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55, 379",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/galaxolide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1,3,4,6,7,8-hexahydro-4,6,6,7,8,8-hexamethylcyclopenta-γ-2-benzopyran",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cashmeran",
   "t": "الكشمير",
   "lat": "Cashmeran",
@@ -1035,6 +1065,32 @@
   }
  },
  {
+  "id": "henna",
+  "t": "الحناء",
+  "lat": "Henna",
+  "d": "شجيرة ورقها للصبغة، وزهرها الصغير اسمه الفاغية، ريحته حلوة ويقطرون منه دهن عطري.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lawsonia inermis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553638-1"
+   ],
+   [
+    "The Good Scents Company (perfumery database): henna flowers and hina attar",
+    "https://www.thegoodscentscompany.com/data/es1062831.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/henna.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lawsonia inermis",
+   "part": "الزهر",
+   "origin": "شمال شرق أفريقيا والجزيرة العربية وجنوب باكستان والهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "iris",
   "t": "الإيريس",
   "lat": "Iris (Orris)",
@@ -1186,6 +1242,32 @@
    "sci": "Polianthes tuberosa",
    "part": "الزهر",
    "origin": "الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "narcissus",
+  "t": "النرجس",
+  "lat": "Narcissus",
+  "d": "زهرة بيضاء تطلع من بصلة، يستخرجون منها مطلق ريحته زهر أخضر وقش وعسل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Narcissus poeticus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66165-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Narcisse Absolute France",
+    "https://www.iff.com/?p=8892"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/narcissus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Narcissus poeticus",
+   "part": "الزهر",
+   "origin": "جنوب أوروبا وشرق وسطها لين أوكرانيا",
    "steps": [],
    "src": []
   }
@@ -1675,6 +1757,58 @@
   }
  },
  {
+  "id": "mint",
+  "t": "النعناع",
+  "lat": "Mint",
+  "d": "عشبة لها أنواع كثيرة. زيت العطور من النعناع الفلفلي: عشبي مثلّج، وأكثر مادة فيه المنثول.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Mentha × piperita",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:450969-1"
+   ],
+   [
+    "ScenTree (perfumery database): Mentha piperita oil",
+    "https://www.scentree.co/en/Mentha_piperita_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mint.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Mentha × piperita",
+   "part": "الورق والقمم المزهرة",
+   "origin": "من أوروبا إلى آسيا الوسطى",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "rosemary",
+  "t": "إكليل الجبل",
+  "lat": "Rosemary",
+  "d": "شجيرة متوسطية من عائلة النعناع، يتقطر من أغصانها زيت عشبي بارد.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Salvia rosmarinus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457138-1"
+   ],
+   [
+    "ScenTree (perfumery database): Rosemary oil",
+    "https://www.scentree.co/en/Rosemary_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rosemary.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Salvia rosmarinus",
+   "part": "الأغصان المورقة",
+   "origin": "حوض البحر المتوسط",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "lavender",
   "t": "اللافندر",
   "lat": "Lavender",
@@ -1726,6 +1860,32 @@
    "sci": "Chamaemelum nobile, Matricaria chamomilla",
    "part": "الزهور",
    "origin": "غرب أوروبا وشمال غرب أفريقيا (الروماني)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "immortelle",
+  "t": "الإيمورتيل",
+  "lat": "Immortelle",
+  "d": "شجيرة متوسطية زهرها أصفر، منها زيت وأبسولوت بريحة كاري وعسل وتوباكو.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Helichrysum italicum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:212898-1"
+   ],
+   [
+    "Hellivan (Charabot, perfume materials house), Immortelle's Sustainable Resurgence, Perfumer & Flavorist (2009)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/04/pf.PF_34_05_034_06.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/immortelle.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Helichrysum italicum",
+   "part": "القمم المزهرة",
+   "origin": "بلدان حول البحر المتوسط",
    "steps": [],
    "src": []
   }

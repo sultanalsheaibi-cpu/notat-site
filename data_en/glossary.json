@@ -436,6 +436,36 @@
   }
  },
  {
+  "id": "galaxolide",
+  "t": "Galaxolide",
+  "lat": "الجالاكسولايد",
+  "d": "A synthetic musk that smells clean, like washed clothes, and became tied to the name “white musk”. It entered fabric softeners in the sixties, then perfume.",
+  "src": [
+   [
+    "ChEBI: galaxolide (CHEBI:83784)",
+    "https://www.ebi.ac.uk/chebi/CHEBI:83784"
+   ],
+   [
+    "Simon Cotton, Muscone, Molecule of the Month, University of Bristol (school of chemistry)",
+    "https://www.chm.bris.ac.uk/motm/muscone/musconec.htm"
+   ],
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan chemists, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55, 379",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/galaxolide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1,3,4,6,7,8-hexahydro-4,6,6,7,8,8-hexamethylcyclopenta-γ-2-benzopyran",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cashmeran",
   "t": "Cashmeran",
   "lat": "الكشمير",
@@ -1035,6 +1065,32 @@
   }
  },
  {
+  "id": "henna",
+  "t": "Henna",
+  "lat": "الحناء",
+  "d": "A shrub whose leaves give the dye and whose small, sweet-smelling flowers are distilled into attar.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lawsonia inermis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553638-1"
+   ],
+   [
+    "The Good Scents Company (perfumery database): henna flowers and hina attar",
+    "https://www.thegoodscentscompany.com/data/es1062831.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/henna.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lawsonia inermis",
+   "part": "Flowers",
+   "origin": "North-east Africa, the Arabian Peninsula, southern Pakistan and India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "iris",
   "t": "Iris (orris)",
   "lat": "الإيريس",
@@ -1186,6 +1242,32 @@
    "sci": "Polianthes tuberosa",
    "part": "Flowers",
    "origin": "India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "narcissus",
+  "t": "Narcissus",
+  "lat": "النرجس",
+  "d": "A white flower grown from a bulb, giving an absolute that smells of green flowers, hay and honey.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Narcissus poeticus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66165-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Narcisse Absolute France",
+    "https://www.iff.com/?p=8892"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/narcissus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Narcissus poeticus",
+   "part": "Flowers",
+   "origin": "Southern and east-central Europe to Ukraine",
    "steps": [],
    "src": []
   }
@@ -1675,6 +1757,58 @@
   }
  },
  {
+  "id": "mint",
+  "t": "Mint",
+  "lat": "النعناع",
+  "d": "A herb of many kinds. The perfume oil comes from peppermint: herbal and icy, with menthol as its main compound.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Mentha × piperita",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:450969-1"
+   ],
+   [
+    "ScenTree (perfumery database): Mentha piperita oil",
+    "https://www.scentree.co/en/Mentha_piperita_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mint.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Mentha × piperita",
+   "part": "Leaves and flowering tops",
+   "origin": "Europe to Central Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "rosemary",
+  "t": "Rosemary",
+  "lat": "إكليل الجبل",
+  "d": "A Mediterranean shrub of the mint family; its stems are distilled into a cool, herbal oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Salvia rosmarinus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457138-1"
+   ],
+   [
+    "ScenTree (perfumery database): Rosemary oil",
+    "https://www.scentree.co/en/Rosemary_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rosemary.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Salvia rosmarinus",
+   "part": "Leafy stems",
+   "origin": "The Mediterranean",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "lavender",
   "t": "Lavender",
   "lat": "اللافندر (الخزامى)",
@@ -1726,6 +1860,32 @@
    "sci": "Chamaemelum nobile, Matricaria chamomilla",
    "part": "Flowers",
    "origin": "Western Europe and north-west Africa (Roman)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "immortelle",
+  "t": "Immortelle",
+  "lat": "الإيمورتيل",
+  "d": "A Mediterranean shrub with yellow flowers; its oil and absolute smell of curry, honey and tobacco.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Helichrysum italicum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:212898-1"
+   ],
+   [
+    "Hellivan (Charabot, perfume materials house), Immortelle's Sustainable Resurgence, Perfumer & Flavorist (2009)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/04/pf.PF_34_05_034_06.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/immortelle.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Helichrysum italicum",
+   "part": "Flowering tops",
+   "origin": "Countries around the Mediterranean",
    "steps": [],
    "src": []
   }

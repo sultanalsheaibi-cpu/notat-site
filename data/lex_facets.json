@@ -1296,6 +1296,144 @@
    "kind": "molecule",
    "alt": "ambroxan ambroxane ambrox ambroxide ambrofix cetalox ambermor ambroxen ambroxin ambrox super molecule 02 6790-58-5 3738-00-9 أمبروكسان الأمبروكسان امبروكسان الامبروكسان امبروكسين أمبروكسايد امبروكسيد أمبروكس امبروكس عنبر صناعي عنبر مصنع سيتالوكس امبروفيكس",
    "film": []
+  },
+  "narcissus": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا",
+    "France"
+   ],
+   "kind": "natural",
+   "alt": "narcissus narcisse narciss narcisus narcissus poeticus poet's daffodil pheasant's eye daffodil tazetta jonquil jonquille نرجس النرجس نرجس الشعراء نرجس بري نرجيس نرقس نارسيس نارسيسوس دافوديل جونكيل عبهر",
+   "film": []
+  },
+  "henna": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "arabia"
+   ],
+   "land": [
+    "الهند والسعودية",
+    "India and Saudi Arabia"
+   ],
+   "kind": "natural",
+   "alt": "henna hena hina heena hinna mehndi mehendi mehandi gulhina gul hina gul heena ruh hina lawsonia lawsonia inermis lawsonia alba mignonette tree egyptian privet حناء الحناء حنا الحنا حنة الحنة حنه حنّا فاغية الفاغية فاغيه زهر الحناء زهرة الحناء دهن الحناء دهن الحنا مهندي عطر الحناء تمر حنة تمر حنا",
+   "film": []
+  },
+  "immortelle": {
+   "fam": [
+    "herbal",
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "كورسيكا والبلقان",
+    "Corsica and the Balkans"
+   ],
+   "kind": "natural",
+   "alt": "immortelle imortelle immortel helichrysum helicrysum helichrysum italicum helichrysum angustifolium everlasting curry plant smilje helichryse hélichryse إيمورتيل الإيمورتيل ايمورتيل امورتيل الإمورتيل زهرة الخلود الخالدة زهرة الخالدة نبات الكاري هيليكريسوم هليكريسوم",
+   "film": []
+  },
+  "mint": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas",
+    "sasia"
+   ],
+   "land": [
+    "الولايات المتحدة والهند",
+    "United States and India"
+   ],
+   "kind": "natural",
+   "alt": "mint peppermint pepper mint mentha piperita menthe poivree menthe nana naana nanaa menthol نعناع النعناع نعنع نعناع فلفلي نعناع المدينة نعناع مديني حساوي مغربي دوش نعناع مغربي نعناع حساوي منت بيبرمنت منثول",
+   "film": []
+  },
+  "rosemary": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "المغرب وتونس وإسبانيا",
+    "Morocco, Tunisia and Spain"
+   ],
+   "kind": "natural",
+   "alt": "rosemary rosmary rosemery rose mary rosmarinus officinalis salvia rosmarinus romarin romero اكليل الجبل إكليل الجبل اكليل جبل روزماري الروزماري روز ماري روزميري حصا البان حصى البان حصالبان حصلبان أزير ازير ندى البحر إكليل البحر",
+   "film": []
+  },
+  "galaxolide": {
+   "fam": [
+    "musk",
+    "floral"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "galaxolide galaxolid galaxolyde galaxalide hhcb abbalide pearlide astrolide musk 50 hexamethylindanopyran 1222-05-5 white musk الجالاكسولايد جالاكسولايد الجالاكسوليد جالاكسوليد جلاكسوليد جالاكسولد قالاكسوليد غالاكسوليد مسك ابيض مسك أبيض المسك الأبيض مسك صناعي مسك مصنع ريحة غسيل",
+   "film": []
   }
  }
 }

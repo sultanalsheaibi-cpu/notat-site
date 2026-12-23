@@ -1,0 +1,110 @@
+{
+ "id": "galaxolide",
+ "src": [
+  [
+   "ChEBI: galaxolide (CHEBI:83784)",
+   "https://www.ebi.ac.uk/chebi/CHEBI:83784"
+  ],
+  [
+   "Simon Cotton, Muscone, Molecule of the Month, University of Bristol (school of chemistry)",
+   "https://www.chm.bris.ac.uk/motm/muscone/musconec.htm"
+  ],
+  [
+   "Premiere Peau (perfume house): Galaxolide",
+   "https://premierepeau.com/pages/glossary-terms/galaxolide"
+  ],
+  [
+   "Nosedesk (materials database for perfumers): Galaxolide",
+   "https://nosedesk.com/materials/galaxolide/"
+  ],
+  [
+   "Fráter, Müller and Kraft (1999), the pure isomers of Galaxolide, Helvetica Chimica Acta 82, 1656 (abstract)",
+   "https://vufind-test.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-i3126-850fc77882f06f81c97eeea248201a922c6e21d8f0cf2d4473ec83c6645c9a743"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Galaxolide 50% in IPM (IFF)",
+   "https://shop.perfumersapprentice.com/p-6089-galaxolide-50-in-ipm-iff.aspx"
+  ],
+  [
+   "ANSES, the French health and safety agency (March 2025): proposal on galaxolide",
+   "https://www.anses.fr/en/content/anses-proposes-classifying-galaxolide-toxic-reproduction-european-clp-regulation"
+  ],
+  [
+   "CTPA, the British cosmetics trade association (June 2026): ECHA and HSE update",
+   "https://www.ctpa.org.uk/news/european-chemical-agency-echa-and-health-and-safety-executive-hse-update-june-2026-9113"
+  ],
+  [
+   "Claritas (EU regulatory consultancy, updated October 2026): Galaxolide",
+   "https://www.claritasregulatory.eu/post/the-galaxolide-ban-is-coming-here-s-what-indie-brands-need-to-know-before-their-next-fragrance-order"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "US EPA (March 2026): Draft Risk Evaluation for HHCB",
+   "https://www.epa.gov/system/files/documents/2026-04/01-hhcb-draft-risk-evaluation-public-release-march-2026.pdf"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل ثخين شبه بدون لون",
+  "The synthetic material itself: a thick, nearly colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "طويل جدًا: أكثر من 400 ساعة على ورقة الشم حسب موقع Nosedesk، يعني قرابة 17 يوم. [4] ودار العطور Premiere Peau تكتب 400 ساعة للمادة بدون تخفيف. [3] هالرقم عن المادة لحالها، مو عن عطر على جلدك.",
+  "Very long: more than 400 hours on a smelling strip, says the site Nosedesk, about 17 days. [4] The perfume house Premiere Peau gives 400 hours for the undiluted material. [3] That figure is for the material alone, not for a perfume on your skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الجالاكسولايد",
+    "Galaxolide"
+   ],
+   "f": "C18H26O",
+   "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+   "d": [
+    "ريحته نظيفة ومسكية وفيها لمسة معدنية، على كلام الكاتب سايمون كوتن في صفحة الكيمياء بجامعة بريستول. [2] وPremiere Peau تتبعت ريحته: في البداية نظيفة وحلوة وزهرية، وبعد ساعات مسك حلو زهري، وبعد أيام مسك خشبي. [3]",
+    "It smells clean and musky with a metallic touch, writes Simon Cotton on the University of Bristol chemistry pages. [2] Premiere Peau followed the smell over time: clean, sweet and floral at first, a sweet floral musk after a few hours, a woody musk after days. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 244.3,180.3 L 240.5,138.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 240.5,138.9 L 274.4,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 274.4,114.9 L 271.3,81.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 263.8,70.4 L 232.8,56.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 232.8,56.1 L 198.9,80.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 198.9,80.2 L 161.1,62.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 193.0,84.3 L 161.8,70.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 161.1,62.8 L 127.2,86.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 127.2,86.8 L 131.0,128.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 133.7,89.8 L 136.9,124.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 131.0,128.2 L 168.8,145.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 168.8,145.6 L 202.7,121.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 168.1,138.4 L 196.2,118.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-11' d='M 131.0,128.2 L 92.8,144.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 92.8,144.7 L 65.4,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 65.4,113.4 L 86.6,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 86.6,77.7 L 100.0,38.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 86.6,77.7 L 48.9,60.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-12 atom-16' d='M 65.4,113.4 L 24.0,117.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-17' d='M 92.8,144.7 L 58.9,168.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-11 atom-18' d='M 92.8,144.7 L 113.2,180.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-10 atom-1' d='M 202.7,121.6 L 240.5,138.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-19 atom-10 atom-5' d='M 202.7,121.6 L 198.9,80.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-20 atom-13 atom-7' d='M 86.6,77.7 L 127.2,86.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 272.7,116.1 L 274.4,114.9 L 274.3,113.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 234.4,56.8 L 232.8,56.1 L 231.1,57.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.0,63.7 L 161.1,62.8 L 159.4,64.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 166.9,144.7 L 168.8,145.6 L 170.5,144.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 265.2 73.5\nQ 265.2 70.7, 266.6 69.1\nQ 268.0 67.5, 270.6 67.5\nQ 273.2 67.5, 274.6 69.1\nQ 276.0 70.7, 276.0 73.5\nQ 276.0 76.4, 274.6 78.0\nQ 273.2 79.6, 270.6 79.6\nQ 268.0 79.6, 266.6 78.0\nQ 265.2 76.4, 265.2 73.5\nM 270.6 78.3\nQ 272.4 78.3, 273.4 77.1\nQ 274.3 75.9, 274.3 73.5\nQ 274.3 71.2, 273.4 70.1\nQ 272.4 68.9, 270.6 68.9\nQ 268.8 68.9, 267.8 70.0\nQ 266.9 71.2, 266.9 73.5\nQ 266.9 75.9, 267.8 77.1\nQ 268.8 78.3, 270.6 78.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ريحته القوية من شكلين بس من أشكال الجزيء الأربعة. [5] ورسمة الجزيء من سجل ChEBI، وهو قاعدة بيانات أوروبية للمركّبات. [1]",
+  "Its strong smell comes from only two of the molecule's four forms. [5] The drawing follows the record in ChEBI, a European database of compounds. [1]"
+ ],
+ "price": {
+  "fig": "$95",
+  "unit": [
+   "للكيلو، مخفف 50٪",
+   "per kilo, diluted to 50%"
+  ],
+  "by": [
+   "Perfumer's Apprentice (مخفف 50٪ / 50% dilution)"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو عند متجر Perfumer's Apprentice الأمريكي، من صنع IFF. النص الثاني من العبوة مذيب اسمه إيزوبروبيل ميريستات. والصفحة ما تذكر الضريبة. [6]",
+   "List price of a 1 kg pack at the American shop Perfumer's Apprentice, made by IFF. The other half of the pack is a solvent called isopropyl myristate. The page does not mention tax. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: المادة مسموحة اليوم في أوروبا، بشرط ينكتب اسمها على العبوة. [10] وفيه مقترح يصنّفها مادة ممكن تضر الجنين، [7] والقرار النهائي ما كان طلع في آخر تحديث قريناه. [8]\nالمقترح من هيئة السلامة الفرنسية ANSES، ونشرت عنه في مارس 2025، وذكرت فيه احتمال التأثير على الخصوبة بعد. [7] واعتمدت لجنة الوكالة الأوروبية للكيماويات رأيها في 2 ديسمبر 2025، وصنّفتها في الفئة 1B للتأثير على الإنجاب، حسب جمعية التجميل البريطانية. [8] وتقول شركة الاستشارات Claritas إن الرأي عن الجنين تحديدًا، وإلى أكتوبر 2026 ما كان التعديل الرسمي نزل. [9] ولائحة التجميل الأوروبية تمنع مواد هالفئة، إلا إذا انعطت استثناء. [10]\nواليوم في أوروبا لازم ينكتب اسمها على العبوة، Hexamethylindanopyran، إذا زادت عن 0.001٪ في منتج يبقى على الجلد، أو 0.01٪ في منتج ينغسل. وبعض المنتجات القديمة ممكن تنباع بدون الاسم لين 31 يوليو 2028. [10]\nوفي السعودية اسمها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء. [11] وقرينا اللي فتح معنا من قائمة المحظور يوم 22 ديسمبر 2026 وما لقيناها فيه، وباقي صفحتين ما فتحت. [12]\nوما لقينا لها معيار في التعديل 51 من IFRA. [13]\nوفي أمريكا، مسودة أولية من وكالة حماية البيئة (مارس 2026) تقول إن الاستخدامات اللي فحصتها، مثل المنظفات، ما تشكّل خطر غير مقبول. أما العطور ومستحضرات التجميل فما يشملها القانون اللي انكتبت المسودة على أساسه. [14]",
+  "These lines concern perfume and cosmetics: the material is allowed in Europe today, with a rule that its name be written on the pack. [10] There is a proposal to classify it as a material that may harm the unborn child, [7] and the final decision was not out in the latest update we read. [8]\nThe proposal is from the French safety agency ANSES, which wrote about it in March 2025 and also named a suspected effect on fertility. [7] The committee of the European Chemicals Agency adopted its opinion on 2 December 2025, putting it in category 1B for effects on reproduction, says the British cosmetics trade association. [8] The consultancy Claritas says the opinion is specifically about the unborn child, and that the formal change had not been published by October 2026. [9] The EU cosmetics regulation prohibits substances of this category unless an exemption is granted. [10]\nToday in Europe its name, Hexamethylindanopyran, must be on the pack above 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. Some older products may be sold without the name until 31 July 2028. [10]\nIn Saudi Arabia its name is on the Food and Drug Authority's list of restricted substances. [11] We read all but two pages of the prohibited list on 22 December 2026 and did not find it; those two would not open. [12]\nWe found no standard for it in the 51st Amendment of IFRA. [13]\nIn America, a first draft by the Environmental Protection Agency (March 2026) says the uses it examined, such as detergents, pose no unreasonable risk. Perfume and cosmetics fall outside the law the draft works under. [14]"
+ ]
+}
