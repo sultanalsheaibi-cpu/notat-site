@@ -4132,5 +4132,367 @@
     "key": "tol_arc"
    }
   ]
+ },
+ "cedar-atlas": {
+  "hook": [
+   "نقوش القباب المتحركة في المسجد النبوي خشب أرز محفور باليد في المغرب.",
+   "The ornament in the moving domes of the Prophet's Mosque is cedar carved by hand in Morocco.",
+   "ced_ras"
+  ],
+  "near": null,
+  "myth": [
+   "تحسب ريحة براية الأقلام خشب أرز؟ Arctander يربطها بزيت «سيدر تكساس» المكرر، وشجرته عرعر.",
+   "Think pencil shavings smell of cedar? Arctander ties that smell to refined \"Texas cedar\" oil, and its tree is a juniper.",
+   "ced_tex"
+  ],
+  "clues": [
+   [
+    "ريحتي خشب، وفيها شي يذكّر بزهر الميموزا",
+    "I smell of wood, with something that recalls mimosa flowers",
+    "ced_arc"
+   ],
+   [
+    "القرود تقشّر جذعي، وأنا أصلًا مهدد بالانقراض",
+    "Monkeys strip my bark, and I am already endangered",
+    "ced_rbg"
+   ],
+   [
+    "اسمي قريب من اللي تحت اللحم في الكبسة، وأنا شجرة",
+    "In Arabic my name is close to what lies under the meat in kabsa, yet I am a tree",
+    "ced_lis"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "labdanum",
+    "why": [
+     "Arctander يقول إن زيته يركب زين مع اللادن",
+     "Arctander says its oil blends well with labdanum"
+    ],
+    "key": "ced_arc"
+   }
+  ]
+ },
+ "pine": {
+  "hook": [
+   "ناس متدربين على الشم وصفوا خشب الصنوبر، وطلع في وصفهم لبان ومحل نجارة.",
+   "Trained sniffers described pine wood, and frankincense and a carpenter's shop were both on their list.",
+   "pin_sch"
+  ],
+  "near": [
+   "قرّب من لوح صنوبر جديد وشمه: يجيك صمغ الشجر واللبان مثل ما وصفوا؟",
+   "Get close to a fresh pine board and smell it. See if you find the resin and frankincense they found.",
+   "pin_sch"
+  ],
+  "myth": [
+   "تحسب كلمة «صنوبر بري» على القارورة تكفي؟ فحصوا 11 زيت مكتوب عليها كذا، ولا واحد طلع مطابق.",
+   "Think the words \"Scots pine\" on a bottle are enough? 11 oils labelled that way were tested, and none matched.",
+   "pin_chi"
+  ],
+  "clues": [
+   [
+    "ريحتي في الهوا ممكن تصير بداية غيمة",
+    "My scent in the air can become the start of a cloud",
+    "pin_clo"
+   ],
+   [
+    "الخشب اللي أعطيك إياه فيه فانيلا وريحة قلم رصاص",
+    "The wood I give you holds vanilla and a smell of pencils",
+    "pin_sch"
+   ],
+   [
+    "أوراقي إبر، ثنتين أو ثلاث أو خمس مع بعض",
+    "My leaves are needles, two, three or five together",
+    "pin_sct"
+   ]
+  ],
+  "pair": null
+ },
+ "clementine": {
+  "hook": [
+   "ازرع بذرتها وما تطلع لك كلمنتينا. لازم تاخذ غصن من الشجرة نفسها.",
+   "Sow its seed and you will not get a clementine. You have to take a branch of the tree itself.",
+   "cle_luro"
+  ],
+  "near": [
+   "قشّر حبة وشوف النقط الصغيرة البارزة على قشرها. هذي غدد الزيت.",
+   "Peel one and look for the small raised dots on its skin. Those are the oil glands.",
+   "cle_ucr"
+  ],
+  "myth": [
+   "تحسبها يوسفي صغير وبس؟ أبوها برتقال، وما عرفوه إلا بفحص الجينات.",
+   "Think it is just a small mandarin? Its father is an orange, and only genetic tests found him.",
+   "cle_luro"
+  ],
+  "clues": [
+   [
+    "لقوا في مستخلص قشري 42 مادة لها ريحة",
+    "They found 42 odorous compounds in an extract of my peel",
+    "cle_but"
+   ],
+   [
+    "أيتام في الجزائر حبّوا شجرتي قبل العلماء",
+    "Orphans in Algeria loved my tree before the scientists did",
+    "cle_tsa"
+   ],
+   [
+    "أمي شجرة يوسفي وأبوي برتقال، وبذوري قليلة",
+    "My mother is a mandarin tree, my father an orange, and I have few seeds",
+    "cle_luro"
+   ]
+  ],
+  "pair": null
+ },
+ "geraniol": {
+  "hook": [
+   "لما ينادي النحل رفاقه للبيت، يطلّع ريحة فيها مادة موجودة في الورد.",
+   "When bees call each other home, their scent holds a compound also found in roses.",
+   "gel_bc"
+  ],
+  "near": [
+   "عندك شاهي دارجيلنغ؟ شم الكوب قبل ما تشربه. الجيرانيول من المواد المهمة في ريحته.",
+   "Got Darjeeling tea at home? Smell the cup before you drink. Geraniol is one of the materials that matter in its aroma.",
+   "gel_dj"
+  ],
+  "myth": [
+   "تحسب إن كلمة GERANIOL على العلبة معناها ورد طبيعي؟ الجيرانيول ممكن يجي من عشب أو من مصنع.",
+   "Think GERANIOL on the box means real rose? Geraniol may come from a grass or a factory.",
+   "gel_st"
+  ],
+  "clues": [
+   [
+    "كيميائي غلط في درجة غلياني، وحسبني مادة جديدة",
+    "A chemist got my boiling point wrong and took me for something new",
+    "gel_g5"
+   ],
+   [
+    "غدة حسبوها غدة عرق، وطلع إنها تنشر ريحتي عند باب البيت",
+    "A gland they took for sweat turned out to spread me at the door of home",
+    "gel_bc"
+   ],
+   [
+    "وردة تصنعني وريحتها قوية، وأختها ريحتها خفيفة جدًا",
+    "One rose makes me and smells strongly; its sister has very little scent",
+    "gel_eu"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "geranium",
+    "why": [
+     "موقع ScenTree يقول إن الجيرانيول يدخل في تركيب ريحة الجيرانيوم، لأنه منعش ووردي.",
+     "ScenTree says it is used in geranium accords for its fresh, rosy side."
+    ],
+    "key": "gel_st"
+   }
+  ]
+ },
+ "linalyl-acetate": {
+  "hook": [
+   "أسيتات الليناليل كان عليها سعر زيت اللافندر، فصاروا الغشاشين يلعبون بنسبتها.",
+   "Linalyl acetate set the price of lavender oil, so cheats learned to fake its share.",
+   "lya_g3"
+  ],
+  "near": [
+   "افتح علبة شاي إيرل قراي وشمّها: يعطّرونه بزيت البرغموت، وهالمادة من أكثر مواده.",
+   "Open a tin of Earl Grey tea and smell it: bergamot oil scents it, and this compound is one of the oil's main ones.",
+   "lya_th"
+  ],
+  "myth": [
+   "تحسب التقطير الطويل يطلّع زيت لافندر أحسن؟ لا، الغلي الطويل يكسر أهم مادة فيه، والسريع يحفظها.",
+   "Think a long distillation gives better lavender oil? No: long boiling breaks its key compound, and speed saves it.",
+   "lya_g3"
+  ],
+  "clues": [
+   [
+    "لا تطوّل عليّ في الموية المغلية، أتكسّر",
+    "Boil me too long in water and I fall apart",
+    "lya_g3"
+   ],
+   [
+    "النحل يختارني أكثر من اللينالول",
+    "Bees choose me more often than linalool",
+    "lya_be"
+   ],
+   [
+    "تشمني في شاي إيرل قراي",
+    "You smell me in Earl Grey tea",
+    "lya_th"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "oakmoss",
+    "why": [
+     "تعطي انتعاش لعطور الشيبر (عيلة عطور فيها طحلب البلوط والباتشولي)",
+     "It freshens chypre perfumes (a family built with oakmoss and patchouli)"
+    ],
+    "key": "lya_st"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "تجتمع معه في عطور الشيبر وتعطيها انتعاش",
+     "They meet in chypre perfumes, where it adds freshness"
+    ],
+    "key": "lya_st"
+   }
+  ]
+ },
+ "benzyl-acetate": {
+  "hook": [
+   "نفس المادة يشمها واحد موز وواحد مزيل مناكير، والاثنين على حق.",
+   "One person smells banana in it, another nail polish remover, and both are right.",
+   "bza_qu"
+  ],
+  "near": [
+   "قرّب بيالة شاي بالياسمين من أنفك: أسيتات البنزيل من المواد اللي تعطيه ريحة الزهر.",
+   "Bring a cup of jasmine tea to your nose: benzyl acetate is one of the materials behind its floral scent.",
+   "bza_te"
+  ],
+  "myth": [
+   "تحسب أسيتات البنزيل لحالها تكفي لريحة الياسمين؟ في تجربة على الشاي أضافوها لحالها، وما ذكّرتهم بالياسمين.",
+   "Think benzyl acetate alone is enough for the smell of jasmine? In a test on tea it was added alone, and it did not remind people of jasmine.",
+   "bza_te"
+  ],
+  "clues": [
+   [
+    "نحلة آسيوية تنشر ريحتي وقت الخطر، وغيرها يشمها ويبتعد",
+    "An Asian bee spreads my scent in danger, and others smell it and keep away",
+    "bza_bee"
+   ],
+   [
+    "أزيد في الهوا نص الليل جنب شجرة ملكة الليل",
+    "I grow stronger in the air at midnight beside the queen of the night",
+    "bza_ce"
+   ],
+   [
+    "في وصفة ياسمين من 1899 كنت أكثر من نصف الخلطة",
+    "In a jasmine recipe from 1899 I was more than half the mixture",
+    "bza_de"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "تدخل في تركيب ريحة الياسمين",
+     "Used to build jasmine scents"
+    ],
+    "key": "bza_st"
+   },
+   {
+    "id": "ylang",
+    "why": [
+     "تدخل في تركيب ريحة الإيلنغ",
+     "Used to build ylang-ylang scents"
+    ],
+    "key": "bza_st"
+   }
+  ]
+ },
+ "lavandin": {
+  "hook": [
+   "مزارع فرنسي لاحظ نبتات سليمة وسط حقل يموت، فأخذ منها أغصان، وطلع منها صنف لافندين انتشر في فرنسا.",
+   "A French farmer noticed healthy plants in the middle of a dying field, took cuttings, and gave France a lavandin that spread across the country.",
+   "lvn_mou"
+  ],
+  "near": [
+   "صابون اليد اللي مكتوب عليه لافندر: ممكن الريحة اللي فيه لافندين.",
+   "Hand soap marked lavender: the smell in it may well be lavandin.",
+   "lvn_p2"
+  ],
+  "myth": [
+   "تحسب حقول فالنسول البنفسجية في صور فرنسا كلها لافندر؟ 80٪ من هالزرع البنفسجي لافندين.",
+   "Think the purple Valensole fields in pictures of France are all lavender? 80% of that purple crop is lavandin.",
+   "lvn_cul"
+  ],
+  "clues": [
+   [
+    "بدايتي منعشة وكافورية، ونهايتي لمحة قش يابس",
+    "I open fresh and camphor-like, and end with a hint of hay",
+    "lvn_iff"
+   ],
+   [
+    "ما لي بذور، ويكثّروني من أغصاني",
+    "I have no seeds; they grow me from cuttings",
+    "lvn_cul"
+   ],
+   [
+    "اسم قريبي مكتوب على الصابون، بس يمكن الريحة ريحتي",
+    "My cousin's name is on the soap, but the smell may be mine",
+    "lvn_p2"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "clove",
+    "why": [
+     "أركتاندر يذكر خلطة قديمة رجعت لها الموضة، فيها اللافندين مع القرنفل.",
+     "Arctander mentions an old-style blend that came back into fashion, joining lavandin with clove."
+    ],
+    "key": "lvn_arc"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "من المواد اللي يقول أركتاندر إنها تركب معه، وتثبّته بعد.",
+     "One of the materials Arctander says go well with it, and that also help it last."
+    ],
+    "key": "lvn_arc"
+   }
+  ]
+ },
+ "tonka": {
+  "hook": [
+   "في كتاب من عام 1857: لا تكثر التونكا في عطرك، ترى الناس بتقول ريحتك نشوق!",
+   "A book from 1857 warns: too much tonka, and people will say your perfume is snuffy.",
+   "ton_pie"
+  ],
+  "near": [
+   "تبي تقرّب ريحتها؟ شم عشب مقصوص بعد ما ينشف. هذا تشبيه صانع العطور Piesse.",
+   "To get close to it, smell cut grass once it has dried. The comparison is the perfumer Piesse's.",
+   "ton_pie"
+  ],
+  "myth": [
+   "تحسب الحبة البيضاء أجود؟ Arctander يقول البياض مو علامة جودة، وفيه من كان يبيّضها بالغش.",
+   "Think a whiter bean is a better one? Arctander says the frost is no sign of quality, and some faked it.",
+   "ton_bean"
+  ],
+  "clues": [
+   [
+    "كانوا يخبّوني بين المفارش عشان تطيب ريحتها",
+    "They used to hide me among the linen to scent it",
+    "ton_osm"
+   ],
+   [
+    "ينقعوني في الكحول، وإذا نشفت لبست أبيض",
+    "Soak me in alcohol and I dry in white",
+    "ton_bean"
+   ],
+   [
+    "أنا بذرة، وفي ريحتي لوز وفانيلا وعشب ناشف",
+    "I am a seed that smells of almond, vanilla and dry hay",
+    "ton_osm"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "Arctander يذكر اللافندر من المواد اللي تركب معها زين",
+     "Arctander names lavender among the materials it blends very well with"
+    ],
+    "key": "ton_abs"
+   },
+   {
+    "id": "bergamot",
+    "why": [
+     "البرغموت من المواد اللي يقول Arctander إنها تركب مع التونكا",
+     "Arctander lists bergamot among the materials that suit tonka"
+    ],
+    "key": "ton_abs"
+   }
+  ]
  }
 }

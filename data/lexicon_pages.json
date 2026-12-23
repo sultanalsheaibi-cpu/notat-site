@@ -7212,6 +7212,522 @@
   "tol_hol": [
    "Holyart (seller): Tolu balsam 1 kg",
    "https://www.holyart.co.uk/consumable-material-consumables/incenses/tolu-balsam-1-kg"
+  ],
+  "ced_kew": [
+   "Kew, Plants of the World Online: Cedrus atlantica",
+   "https://powo.science.kew.org/taxon/50881822-1"
+  ],
+  "ced_lis": [
+   "Lisan al-Arab and other Arabic dictionaries, entry أرز (The Arabic Lexicon)",
+   "https://arabiclexicon.hawramani.com/%D8%A3%D8%B1%D8%B2/"
+  ],
+  "ced_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Atlas",
+   "https://arctanderonline.com/material/ARC-0090"
+  ],
+  "ced_sc": [
+   "ScenTree (perfumery database): Cedarwood Atlas oil",
+   "https://www.scentree.co/en/Cedarwood_Atlas_oil.html"
+  ],
+  "ced_iff": [
+   "IFF, LMR Compendium (perfume house): Cedarwood Oil Atlas Org",
+   "https://www.iff.com/?p=8829"
+  ],
+  "ced_okz": [
+   "Okaz: the movable domes of the Prophet's Mosque",
+   "https://www.okaz.com.sa/article/498034"
+  ],
+  "ced_ras": [
+   "SL Rasch (the engineers of the domes): Sliding Domes",
+   "https://www.sl-rasch.com/?p=548"
+  ],
+  "ced_tex": [
+   "Arctander (1960): Cedarwood Oil, Texas",
+   "https://arctanderonline.com/material/ARC-0096"
+  ],
+  "ced_bio": [
+   "Biolandes (oil producer): Cedarwood Atlas",
+   "https://www.biolandes.com/en/product/cedarwood-atlas-2"
+  ],
+  "ced_jaz": [
+   "Al Jazeera (2018): the Gouraud cedar in Morocco",
+   "https://www.aljazeera.net/misc/2018/2/28/%d8%a3%d8%b1%d8%b2-%d9%83%d9%88%d8%b1%d9%88-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b9%d9%85%d8%a7%d8%b1-%d8%aa%d8%aa%d8%ad%d8%af%d9%89"
+  ],
+  "ced_con": [
+   "The Gymnosperm Database: Cedrus atlantica",
+   "https://conifers.org/pi/Cedrus_atlantica.php"
+  ],
+  "ced_rbg": [
+   "Royal Botanic Garden Edinburgh, Threatened Conifers: Cedrus atlantica",
+   "https://threatenedconifers.rbge.org.uk/conifers/cedrus-atlantica"
+  ],
+  "ced_mus": [
+   "Islam Q&A 662151: sources, grading and wording of the hadith (Muslim 2809)",
+   "https://islamqa.info/ar/answers/662151"
+  ],
+  "ced_bur": [
+   "Burckhardt, Travels in Arabia (visited 1814), p. 461",
+   "https://gutenberg.org/cache/epub/9457/pg9457.txt"
+  ],
+  "ced_hun": [
+   "Hunger magazine: interview with Serge Lutens on 30 years of Féminité du bois",
+   "https://hungermag.com/editorial/serge-lutens-30-years-of-feminite-du-bois"
+  ],
+  "ced_hub": [
+   "Huber et al. (2026), identifying cedar tar in archaeological samples, Scientific Reports",
+   "https://doi.org/10.1038/s41598-026-50080-6"
+  ],
+  "ced_fez": [
+   "Bouramdane et al. (2024), cedar wood from the 9th and 12th centuries, Polymers",
+   "https://doi.org/10.3390/polym16233334"
+  ],
+  "ced_leb": [
+   "Arctander (1960): Cedarwood Oil, Lebanon",
+   "https://arctanderonline.com/material/ARC-0094"
+  ],
+  "pin_sch": [
+   "Schreiner, Bauer and Buettner (2018), the smell of Scots pine wood, Scientific Reports",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5974339/"
+  ],
+  "pin_chi": [
+   "Allenspach et al. (2021), authenticity of Scots pine oil, Scientific Reports",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8376981/"
+  ],
+  "pin_sct": [
+   "ScenTree (perfumery database): Scotch pine oil",
+   "https://www.scentree.co/en/Scotch_pine_oil.html"
+  ],
+  "pin_sca": [
+   "ScenTree (perfumery database): Scotch pine absolute",
+   "https://www.scentree.co/en/Scotch_pine_absolute.html"
+  ],
+  "pin_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Pinus Sylvestris Oil",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  "pin_arp": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Pine Oil",
+   "https://arctanderonline.com/material/ARC-0414"
+  ],
+  "pin_kew": [
+   "Kew, Plants of the World Online: Pinus sylvestris",
+   "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A263353-1"
+  ],
+  "pin_sau": [
+   "Saudipedia (Saudi Ministry of Media): Aleppo pine (in Arabic)",
+   "https://saudipedia.com/%D8%A7%D9%84%D8%B5%D9%86%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A"
+  ],
+  "pin_lut": [
+   "Serge Lutens (perfume house): Fille en aiguilles",
+   "https://sergelutens.com/products/fille-en-aiguilles-eau-de-parfum-spray"
+  ],
+  "pin_dic": [
+   "Al-Mutarrizi (d. 1213) and al-Khalil (d. 786), entry صنبر, Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%B5%D9%86%D8%A8%D8%B1/"
+  ],
+  "pin_pha": [
+   "Flückiger and Hanbury, Pharmacographia (1879): Pix Liquida (wood tar), p. 619-620",
+   "https://www.gutenberg.org/files/67691/old/67691-h/67691-h.htm"
+  ],
+  "pin_clo": [
+   "Kirkby et al. (2016), particles from tree vapours, CLOUD experiment at CERN, Nature",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8384037/"
+  ],
+  "pin_mav": [
+   "Mavive (perfume house): Pino Silvestre",
+   "https://www.mavive.com/en/93-pino-silvestre"
+  ],
+  "cle_luro": [
+   "Luro (2015), L'origine des agrumes, Jardins de France 636 (INRA, HAL)",
+   "https://hal.inrae.fr/hal-02641678v1/document"
+  ],
+  "cle_ucr": [
+   "Givaudan Citrus Variety Collection, University of California, Riverside: Algerian clementine",
+   "https://citrusvariety.ucr.edu/crc279"
+  ],
+  "cle_tsa": [
+   "TSA (Algerian news site, October 2022): Algérie, le renouveau de la clémentine",
+   "https://www.tsa-algerie.com/algerie-le-renouveau-de-la-clementine/"
+  ],
+  "cle_fr": [
+   "Explore France (official French tourism site), in Arabic: 5 دقائق لمعرفة كل شيء عن كليمانتين كورسيكا",
+   "https://www.france.fr/ar/article/5-minutes-pour-tout-savoir-sur-la-clementine-de-corse/"
+  ],
+  "cle_wu": [
+   "Wu et al. (2014), Sequencing of diverse mandarin, pummelo and orange genomes reveals complex history of admixture during citrus domestication, Nature Biotechnology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113729"
+  ],
+  "cle_ku": [
+   "Arab Journal for the Humanities, Kuwait University: study of Abd al-Latif al-Baghdadi on famine in Egypt",
+   "https://journals.ku.edu.kw/ajh/index.php/ajh/article/download/2919/2353"
+  ],
+  "cle_but": [
+   "Büttner et al. (2003), Evaluation of the most odour-active compounds in the peel oil of clementines (abstract), European Food Research and Technology 216",
+   "https://cris.fau.de/publications/116777364"
+  ],
+  "cle_qtl": [
+   "Inheritance and Quantitative Trait Loci Mapping of Aromatic Compounds from Clementine and Sweet Orange Fruit Essential Oils (2023), Genes",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10531275"
+  ],
+  "cle_st": [
+   "ScenTree (perfumery database): Clementine Corsica CP rectified",
+   "https://www.scentree.co/en/Clementine_Corsica_CP_rectified.html"
+  ],
+  "cle_ff": [
+   "The Fragrance Foundry (seller): Clementine Corsica CP Rectified, Synarome",
+   "https://thefragrancefoundry.com/products/clementine-corsica-cp-rectified-synarome"
+  ],
+  "cle_nib": [
+   "Nature In Bottle (seller): Clementine Essential Oil",
+   "https://www.natureinbottle.com/product/clementine_essential_oil"
+  ],
+  "cle_rob": [
+   "Robertet (perfume materials house): Petitgrain clementine Corsican organic oil",
+   "https://matieres-premieres.robertet.com/petitgrain-clementine-corsican-organic-oil"
+  ],
+  "cle_bt": [
+   "Brown Thomas (shop): Molton Brown Sunlit Clementine & Vetiver",
+   "https://www.brownthomas.com/beauty/fragrance/women/sunlit-clementine-vetiver-edp/2000769701.html"
+  ],
+  "cle_jm": [
+   "Jo Malone London (perfume house): Orange Blossom Cologne",
+   "https://jomalone.co.uk/product/25946/10106/colognes/orange-blossom-cologne"
+  ],
+  "cle_gu": [
+   "Guerlain (perfume house): Aqua Allegoria Mandarine Basilic",
+   "https://www.guerlain.com/us/en-us/p/aqua-allegoria-mandarine-basilic---eau-de-toilette-G014394.html"
+  ],
+  "cle_parf": [
+   "Parfumo (perfume community site): Clementine note",
+   "https://www.parfumo.com/Fragrance_Notes/Clementine"
+  ],
+  "cle_sped": [
+   "Saudipedia: اليوسفي",
+   "https://saudipedia.com/%D8%A7%D9%84%D9%8A%D9%88%D8%B3%D9%81%D9%8A"
+  ],
+  "cle_tab": [
+   "جرين تاون / Green Town (seller): يوسفى كلمنتينا",
+   "https://tabukgardens-store.com/products/%D9%8A%D9%88%D8%B3%D9%81%D9%89-%D9%83%D9%84%D9%85%D9%86%D8%AA%D9%8A%D9%86%D8%A7"
+  ],
+  "gel_st": [
+   "ScenTree (perfumery database): Geraniol",
+   "https://www.scentree.co/en/Geraniol.html"
+  ],
+  "gel_se": [
+   "Sephora KSA (shop): Miss Dior Rose N'Roses, Eau de Toilette",
+   "https://sephora.me/sa-en/p/miss-dior-rose-n-roses-eau-de-toilette/P3949102"
+  ],
+  "gel_di": [
+   "Diptyque (perfume house): Eau Rose, Eau de parfum",
+   "https://diptyqueparis.com/en-fr/products/eau-de-parfum-eau-rose-rosep75c"
+  ],
+  "gel_bu": [
+   "Buckley (2007), Fragrance ingredient labelling in products on sale in the U.K., British Journal of Dermatology (abstract)",
+   "https://doi.org/10.1111/j.1365-2133.2007.08018.x"
+  ],
+  "gel_ta": [
+   "The composition of Taif rose oil, Journal of Essential Oil Research 25 (2013) (abstract)",
+   "https://avesis.anadolu.edu.tr/yayin/90fc24a3-b3c9-45ef-86c4-71db278cae53/the-composition-of-taif-rose-oil"
+  ],
+  "gel_bc": [
+   "Bee Culture (beekeeping magazine): Minding Your Bees and Cues",
+   "https://beeculture.com/minding-your-bees-and-cues-50/"
+  ],
+  "gel_gr": [
+   "Gryboś et al. (2025), The Pheromone Landscape of Apis mellifera, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12156914"
+  ],
+  "gel_na": [
+   "Boch and Shearer (1962), Identification of Geraniol as the Active Component in the Nassanoff Pheromone of the Honey Bee, Nature (first page)",
+   "https://www.nature.com/articles/194704b0.pdf"
+  ],
+  "gel_wl": [
+   "Williams, Pickett and Martin (1981), The Nasonov pheromone of the honeybee, Part II, Journal of Chemical Ecology (abstract)",
+   "https://doi.org/10.1007/bf00995745"
+  ],
+  "gel_sc": [
+   "Schmidt (1994), Attraction of reproductive honey bee swarms to artificial nests by Nasonov pheromone, Journal of Chemical Ecology (abstract)",
+   "https://doi.org/10.1007/bf02059741"
+  ],
+  "gel_mu": [
+   "Müller et al. (2009), Efficacy of the botanical repellents geraniol, linalool, and citronella against mosquitoes, Journal of Vector Ecology (abstract)",
+   "https://doi.org/10.1111/j.1948-7134.2009.00002.x"
+  ],
+  "gel_eu": [
+   "AAAS, EurekAlert (2015): the enzyme responsible for scent in roses",
+   "https://www.eurekalert.org/news-releases/783255"
+  ],
+  "gel_ma": [
+   "Magnard et al. (2015), Biosynthesis of monoterpene scent compounds in roses, Science (abstract)",
+   "https://doi.org/10.1126/science.aab0696"
+  ],
+  "gel_g3": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 2: Palmarosa Oil, Part 3",
+   "https://www.chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/122-Palmarosa-Oil-Part-3.html"
+  ],
+  "gel_g5": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 2: Oil of Rose, Part 5",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/344-Oil-Of-Rose-Part-5.html"
+  ],
+  "gel_g1": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 1: Geraniol",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol1/Geraniol.html"
+  ],
+  "gel_sy": [
+   "Symrise (a maker): The fragrance of forests",
+   "https://www.symrise.com/our-stories/the-fragrance-of-forests/"
+  ],
+  "gel_dj": [
+   "Schuh and Schieberle (2006), Characterization of the key aroma compounds in the beverage prepared from Darjeeling black tea, Journal of Agricultural and Food Chemistry (abstract)",
+   "https://doi.org/10.1021/jf052495n"
+  ],
+  "gel_reg": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "gel_wi": [
+   "Arabic Wikipedia (general encyclopedia): جيرانيول",
+   "https://ar.wikipedia.org/wiki/جيرانيول"
+  ],
+  "lya_st": [
+   "ScenTree (perfumery database): Linalyl acetate",
+   "https://www.scentree.co/en/Linalyl_acetate.html"
+  ],
+  "lya_g1": [
+   "Gildemeister and Hoffmann, The Volatile Oils, 2nd ed., vol. 1 (1913), full text at archive.org",
+   "https://archive.org/stream/volatileoils01gilduoft/volatileoils01gilduoft_djvu.txt"
+  ],
+  "lya_g3": [
+   "Gildemeister and Hoffmann, The Volatile Oils, 2nd ed., vol. 3 (1922), full text at archive.org",
+   "https://archive.org/stream/dli.bengal.10689.4509/10689.4509_djvu.txt"
+  ],
+  "lya_th": [
+   "Thermo Fisher Scientific, food blog: Examining the Flavorings of Earl Grey Tea",
+   "https://www.thermofisher.com/blog/food/examining-the-flavorings-of-earl-grey-tea/"
+  ],
+  "lya_or": [
+   "Orth et al. (2013), flavouring substances in 90 Earl Grey teas, Food Additives and Contaminants: Part A (abstract)",
+   "https://doi.org/10.1080/19440049.2013.817687"
+  ],
+  "lya_ll": [
+   "Le Labo (perfume house): Discovery Set, ingredient lists",
+   "https://www.lelabofragrances.com/discovery-set-1050.html"
+  ],
+  "lya_nu": [
+   "NutraIngredients (22 May 2026): NOW's test of lavender oils sold on Amazon",
+   "https://www.nutraingredients.com/Article/2026/05/22/now-testing-of-lavender-essential-oil-sold-on-amazon-yields-concerning-results/"
+  ],
+  "lya_be": [
+   "Lavender flower scent, bees and aphids (2019), BMC Plant Biology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6632208/"
+  ],
+  "lya_el": [
+   "Elsharif et al. (2015), smell of linalool, linalyl acetate and relatives, Frontiers in Chemistry",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594031"
+  ],
+  "lya_pp": [
+   "Première Peau (perfume house): Linalyl acetate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/linalyl-acetate"
+  ],
+  "lya_eu": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "bza_st": [
+   "ScenTree (perfumery database): Benzyl acetate",
+   "https://www.scentree.co/en/Benzyl_acetate.html"
+  ],
+  "bza_gs": [
+   "The Good Scents Company (trade database): benzyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1001611.html"
+  ],
+  "bza_ia": [
+   "IARC, World Health Organization (1999): Benzyl acetate, Monographs vol. 71",
+   "https://publications.iarc.who.int/_publications/media/download/2345/b34672219fd9ad18fb5d7389d0db54e67518e818.pdf"
+  ],
+  "bza_fe": [
+   "Fenn (1989), Aroma Chemical Usage Trends in Modern Perfumery, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+  ],
+  "bza_jf": [
+   "Just Food (Arabic website): what is the night-blooming cestrum",
+   "https://justfood.tv/amp/هل-تعلمين/33829/ما-هي-شجرة-مسك-الليل"
+  ],
+  "bza_ce": [
+   "Qiao et al. (2025), Unraveling the mechanism of fragrance release in Cestrum nocturnum through transcriptome and volatile compound profiling, Scientific Reports",
+   "https://doi.org/10.1038/s41598-025-99542-3"
+  ],
+  "bza_la": [
+   "Bierling, Croy et al. (2025), A dataset of laymen olfactory perception for 74 mono-molecular odors, Scientific Data",
+   "https://doi.org/10.1038/s41597-025-04644-2"
+  ],
+  "bza_qu": [
+   "Quanta Magazine (2025): How Smell Guides Our Inner World",
+   "https://www.quantamagazine.org/how-smell-guides-our-inner-world-20250703/"
+  ],
+  "bza_de": [
+   "German patent DE 132425, Heine & Co., Leipzig (from 5 March 1899): Verfahren zur Darstellung von künstlichem Jasminblüthenöl",
+   "https://patents.google.com/patent/DE132425C/de"
+  ],
+  "bza_wg": [
+   "German History in Documents: Nominal Wages, Cost of Living, and Real Wages in Industry, Trade, and Transportation (1871-1913)",
+   "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/nominal-wages-cost-of-living-and-real-wages-in-industry-trade-and-transportation-1871-1913"
+  ],
+  "bza_te": [
+   "Chen, Jiang et al. (2026), Characterization of key odor-active volatiles in jasmine green tea by sensomics and chemometrics, Food Chemistry: X",
+   "https://doi.org/10.1016/j.fochx.2026.103695"
+  ],
+  "bza_ra": [
+   "Kraft, Ledard and Goutell (2007), From Rallet Nº1 to Chanel Nº5 versus Mademoiselle Chanel Nº1, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2007/09/pf.PF_32_10_036_11.pdf"
+  ],
+  "bza_sp": [
+   "Pinto et al. (2024), Floral scents of the protogynous aroid Spathiphyllum cannifolium: Investigating the chemistry and timing of emission at female and male phases, Plant Species Biology (abstract)",
+   "https://europepmc.org/article/AGR/IND608710084"
+  ],
+  "bza_eb": [
+   "Opedal, Martins and Marjakangas (2020), A database and synthesis of euglossine bee assemblages collected at fragrance baits, Apidologie",
+   "https://link.springer.com/doi/10.1007/s13592-020-00739-4"
+  ],
+  "bza_bee": [
+   "Wen et al. (2017), Foragers of sympatric Asian honey bee species intercept competitor signals by avoiding benzyl acetate from Apis cerana alarm pheromone, Scientific Reports",
+   "https://doi.org/10.1038/s41598-017-03806-6"
+  ],
+  "bza_di": [
+   "Dior (perfume house): J'adore Eau de Parfum",
+   "https://www.dior.com/en_ae/beauty/products/j%E2%80%99adore-eau-de-parfum-C099800246.html"
+  ],
+  "bza_reg": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "bza_fr": [
+   "Fraterworks (seller): Benzyl Acetate",
+   "https://fraterworks.com/products/benzyl-acetate-fcc"
+  ],
+  "bza_pp": [
+   "Premiere Peau (perfume house), Arabic glossary: benzyl acetate",
+   "https://premierepeau.com/ar/pages/glossary-terms/benzyl-acetate"
+  ],
+  "lvn_kew": [
+   "Kew, Plants of the World Online: Lavandula × intermedia",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449048-1"
+  ],
+  "lvn_p1": [
+   "Pokajewicz et al. (2023), Lavandula × intermedia, a Bastard Lavender or a Plant of Many Values? Part I, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096058/"
+  ],
+  "lvn_p2": [
+   "Pokajewicz et al. (2023), Lavandula x intermedia, a Bastard Lavender or a Plant of Many Values? Part II, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10095729/"
+  ],
+  "lvn_mou": [
+   "Moutet (1980), Lavandin Abrialis, lavandin Grosso: what is their future?, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/04/pf.7956.pdf"
+  ],
+  "lvn_smg": [
+   "San Marcos Growers (plant nursery): Lavandula x intermedia 'Grosso'",
+   "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=955"
+  ],
+  "lvn_fam": [
+   "FranceAgriMer: lavender and lavandin oils in 2023",
+   "https://www.franceagrimer.fr/sites/default/files/2025-07/Focus_Lavande_Lavandin_2023.pdf"
+  ],
+  "lvn_cul": [
+   "French Ministry of Culture: lavender growing in Haute-Provence, heritage inventory sheet (2018)",
+   "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/Les-pratiques-de-culture-des-lavandes-en-Haute-Provence"
+  ],
+  "lvn_iff": [
+   "IFF (perfume house): Lavandin Grosso Oil",
+   "https://www.iff.com/?p=8862"
+  ],
+  "lvn_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Lavandin Oil",
+   "https://arctanderonline.com/material/ARC-0266"
+  ],
+  "lvn_rob": [
+   "Robertet (perfume house): Lavandin absolute",
+   "https://matieres-premieres.robertet.com/lavandin-absolute"
+  ],
+  "lvn_eden": [
+   "Eden Botanicals (seller): Lavandin, Grosso, Organic",
+   "https://www.edenbotanicals.com/lavandin-organic.html"
+  ],
+  "lvn_ffe": [
+   "Ffern (perfume house): Lavandin Grosso",
+   "https://ffern.co/ingredients/lavandin-grosso"
+  ],
+  "lvn_giv": [
+   "Urbanowicz (2013), Lavender: a Perfumer's Perspective, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2013/07/pf.PF_38_08_036_03.pdf"
+  ],
+  "lvn_eu": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "lvn_say": [
+   "Sayidaty, citing SPA (April 2026): lavender farms in the Taif mountains",
+   "https://www.sayidaty.net/node/1832398"
+  ],
+  "ton_kew": [
+   "Kew, Plants of the World Online: Dipteryx odorata",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:492769-1"
+  ],
+  "ton_abs": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tonka Absolute",
+   "https://arctanderonline.com/material/ARC-0490"
+  ],
+  "ton_bean": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tonka Beans",
+   "https://arctanderonline.com/material/ARC-0491"
+  ],
+  "ton_st": [
+   "ScenTree (perfumery database): Tonka bean absolute",
+   "https://www.scentree.co/en/Tonka_bean_absolute.html"
+  ],
+  "ton_giv": [
+   "Givaudan (perfume house): Tonka Bean Absolute Brazil",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/tonka-bean-absolute-brazil"
+  ],
+  "ton_gtr": [
+   "Givaudan (perfume house): On the trail of tonka",
+   "https://jp.givaudan.com/node/9711"
+  ],
+  "ton_gfo": [
+   "Givaudan (perfume house): Forest conservation to secure the future of tonka",
+   "https://jp.givaudan.com/node/585476"
+  ],
+  "ton_dsm": [
+   "dsm-firmenich (perfume house): Tonka Bean Resinoid",
+   "https://studio.dsm-firmenich.com/product/tonka-bean-res-pe-988198"
+  ],
+  "ton_osm": [
+   "Osmothèque: Tonka bean and coumarine, from the bean to crystals",
+   "https://www.osmotheque.fr/en/517/"
+  ],
+  "ton_jst": [
+   "JSTOR Daily (2025): Tonka bean, the tale of a contested commodity",
+   "https://daily.jstor.org/tonka-bean-the-tale-of-a-contested-commodity/"
+  ],
+  "ton_emb": [
+   "Embrapa (Brazilian agricultural research agency), Plantas para o Futuro: Cumaru",
+   "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144574/1/Plantas-para-o-Futuro-Norte-616-628.pdf"
+  ],
+  "ton_pie": [
+   "Piesse, The Art of Perfumery (1857): Tonquin, or Tonka",
+   "https://www.gutenberg.org/cache/epub/16378/pg16378.txt"
+  ],
+  "ton_cary": [
+   "Cary Institute of Ecosystem Studies (2025): Getting hit by lightning is good for some tropical trees",
+   "https://www.caryinstitute.org/news-insights/press-release/getting-hit-lightning-good-some-tropical-trees"
+  ],
+  "ton_amo": [
+   "Amouage (Omani perfume house): Tonka Misfah attar",
+   "https://amouage.com/ar-om/products/attar-tonka-misfah"
+  ],
+  "ton_nah": [
+   "Nahdi (Saudi pharmacy chain, seller): Montale Arabian Tonka",
+   "https://www.nahdionline.com/ar-sa/montale-arabian-tonka-eau-de-parfum-100ml/pdp/103140903"
   ]
  },
  "oud": {
@@ -29145,8 +29661,8 @@
     ],
     [
      "من المعجم",
-     "الإيريس",
-     "lexicon/iris"
+     "الصنوبر",
+     "lexicon/pine"
     ]
    ]
   },
@@ -29241,8 +29757,8 @@
     ],
     [
      "From the lexicon",
-     "Iris (orris)",
-     "lexicon/iris"
+     "Pine",
+     "lexicon/pine"
     ]
    ]
   },
@@ -30655,5 +31171,1801 @@
    ]
   },
   "date": "2026-12-23"
+ },
+ "cedar-atlas": {
+  "srcs": [
+   "ced_kew",
+   "ced_lis",
+   "ced_arc",
+   "ced_sc",
+   "ced_iff",
+   "ced_okz",
+   "ced_ras",
+   "ced_tex",
+   "ced_bio",
+   "ced_jaz",
+   "ced_con",
+   "ced_rbg",
+   "ced_mus",
+   "ced_bur",
+   "ced_hun",
+   "ced_hub",
+   "ced_fez",
+   "ced_leb"
+  ],
+  "origin": [
+   "المغرب والجزائر [ced_kew]",
+   "Morocco and Algeria [ced_kew]"
+  ],
+  "ar": {
+   "title": "خشب الأرز الأطلسي من جبال المغرب | معجم نوتات",
+   "desc": "خشب أرز محفور في قباب المسجد النبوي، وزيت يطلع من النشارة، وشجرة صارت مهددة. وش خشب الأرز الحقيقي، ووش اللي ينباع باسمه؟",
+   "alt": "قطع ونشارة من خشب الأرز الأطلسي",
+   "short": "خشب الأرز الأطلسي ياخذونه من شجرة من العايلة الصنوبرية، اسمها العلمي Cedrus atlantica، وموطنها جبال المغرب والجزائر. [ced_kew] واسم الشجرة ينكتب بنفس حروف الأرز اللي ناكله، لكنه شي ثاني. [ced_lis] زيته يتقطر بالبخار من الخشب أو من نشارته، [ced_arc] وريحته خشب حلو يثبت، ومعه لمحة كافور. [ced_arc] وهو من قاعدة العطر، يعني آخر ريحة تبقى، [ced_sc] ودار العطور IFF تصفه بأنه دافي وكريمي. [ced_iff]",
+   "scent": "خشب حلو يثبت، ومعه لمحة كافور [ced_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "خشب أرز في قباب المسجد النبوي",
+     [
+      "في سقف المسجد النبوي 27 قبة تتحرك. [ced_okz] نقوشها من داخل خشب أرز محفور باليد في المغرب، وبعضها مذهّب ومرصّع بحجر الأمازونيت الأخضر. [ced_ras]",
+      "جريدة عكاظ تسميه «خشب الأرز المغربي» وما تحدد نوعه. [ced_okz] وشجر الأرز اللي موطنه المغرب هو الأطلسي، [ced_kew] فهو الأقرب."
+     ]
+    ],
+    [
+     "مو كل «سيدر» خشب أرز",
+     [
+      "ريحة براية أقلام الرصاص؟ Arctander، وهو خبير عطور كتب مرجعه في 1960، يعطي هالوصف لزيت «سيدر تكساس» بعد تنقيته. وشجرته عرعر، مو أرز. [ced_tex] و«السيدر الفرجيني» حتى هو عرعر. [ced_sc]",
+      "أما الأطلسي فخشب أرز حقيقي، وريحته غير. يقول Arctander إن الزيت الصافي ريحته غريبة ومو لطيفة تمامًا، وفيه شي يذكّره بزهر الميموزا والكاسي. [ced_arc] والزهرتين لهم صفحات في المعجم."
+     ]
+    ],
+    [
+     "الزيت من النشارة، والشجرة تتعب",
+     [
+      "شركة Biolandes تقطّر زيتها في المغرب من نشارة تبقى بعد قص الخشب وبيعه. [ced_bio] وIFF تقول إن كيلو الزيت يحتاج قرابة 30 كيلو من المادة الخام. [ced_iff]",
+      "في غابة قريبة من مدينة إفران المغربية شجرة اسمها «أرز كورو». الجزيرة نت كتبت في 2018 إن عمرها فوق 800 سنة، وإنها نشفت من أكثر من عشر سنين، وكانت لسه واقفة وقتها والسياح يتصورون معها. [ced_jaz]",
+      "في 1998 كان تصنيف هالنوع «غير مقلق»، واليوم صار «مهدد بالانقراض» في القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة. [ced_con] والأسباب قطع وحرايق وجفاف ورعي معز. والقرود هناك تقشّر جذوع الشجر، ويظهر إن هالشي زاد المشكلة. [ced_rbg]"
+     ]
+    ],
+    [
+     "شجر الأرز في الحديث، وعطر كان في نجد",
+     [
+      "قال رسول الله ﷺ: «مَثَلُ الْمُؤْمِنِ كَمَثَلِ الزَّرْعِ، لَا تَزَالُ الرِّيحُ تُمِيلُهُ، وَلَا يَزَالُ الْمُؤْمِنُ يُصِيبُهُ الْبَلَاءُ، وَمَثَلُ الْمُنَافِقِ كَمَثَلِ شَجَرَةِ الْأَرْزِ، لَا تَهْتَزُّ حَتَّى تَسْتَحْصِدَ». رواه مسلم (2809)، وهو حديث صحيح. والمقصود بالتشبيه صلابة الشجرة، مو ريحتها. والشرّاح اختلفوا: هي الأرز المعروف أو الصنوبر، فما نقول إنها الأطلسي. [ced_mus]",
+      "ولسان العرب ينقل عن أبي حنيفة، عالم النبات القديم، إن واحد خبير قال له إن الأرز «ذكر الصنوبر»، وإنه مو من نبات أرض العرب، وإن الناس كانوا يولّعون خشبه للإضاءة مثل الشمع. [ced_lis]",
+      "والرحّالة بوركهارت، اللي زار الحجاز في 1814، كتب إن أهل نجد يستعملون بكثرة عطر اسمه Arez، يجيبونه من مكة، ويوصلها من المخا في اليمن. [ced_bur] هل هو من خشب الأرز؟ ما نعرف، لأنه كتب الاسم بس."
+     ]
+    ],
+    [
+     "خشب الأرز عبر الزمن",
+     [
+      "في 1992 طلع عطر Féminité du bois، ومعنى اسمه «أنوثة الخشب». سيرج لوتنس، صاحب فكرته، يقول إن 60٪ منه أخشاب ومنها خشب الأرز، وإنه شم هالريحة وهو يمشي في أسواق مراكش: فيها عسل، وفيها شي حيواني، وتطوّل. وكان يعيد على فريقه: «زيدوا خشب الأرز، زيدوه، أبي غابة!». والمقابلة ما تحدد نوع خشب الأرز. [ced_hun]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "664-332 قبل الميلاد",
+        "قطران من خشب الأرز في خلطات تحنيط مصرية، حسب دراسة من 2026 فحصت بقايا في جرار مومياوات، وما تثبت إنه الأطلسي [ced_hub]"
+       ],
+       [
+        "القرن التاسع",
+        "خشب أرز في مسجد بفاس، والباحثين فحصوا قطعة منه في 2024 [ced_fez]"
+       ],
+       [
+        "1992",
+        "نزول Féminité du bois [ced_hun]"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل هو نفسه أرز لبنان؟",
+     "قريبه، وانحسب فترة طويلة فرع منه. [ced_sc] وفي 1960 ما عاد زيت أرز لبنان الأصلي ينباع لأن شجره صار محمي، وArctander يقول إن اللي ينباع باسمه وقتها أغلب الظن أطلسي. [ced_leb]"
+    ],
+    [
+     "هل أقدر أزرعه في السعودية؟",
+     "ما لقينا مصدر عن زراعته عندنا، والسعودية مو في قائمة حدائق Kew النباتية البريطانية للبلدان اللي ينبت فيها أو دخلها. [ced_kew] شجرة جبال: موطنها على ارتفاع بين 1370 و2200 متر، ومطرها بين 1000 و2000 ملم في السنة. [ced_con]"
+    ],
+    [
+     "وين أشم ريحته وأتأكد إنه الأطلسي؟",
+     "أوضح طريق قارورة زيت مكتوب عليها الاسم العلمي Cedrus atlantica. شمّه من القارورة بس. وكلمة cedarwood لحالها ما تكفي، لأن زيوت العرعر والسرو تنباع بها. [ced_sc] وما عندنا عطر تأكدنا إن خشب الأرز اللي فيه أطلسي بالذات."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الميموزا",
+     "lexicon/mimosa"
+    ],
+    [
+     "من المعجم",
+     "الكاسي",
+     "lexicon/cassie"
+    ],
+    [
+     "من المعجم",
+     "اللادن",
+     "lexicon/labdanum"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Atlas Cedar: Wood of Morocco's Mountains | Notat",
+   "desc": "Cedar carved into the domes of the Prophet's Mosque, an oil made from sawdust, and a tree now endangered. What is a true cedar, and what only borrows the name?",
+   "alt": "Pieces and sawdust of Atlas cedar wood",
+   "short": "The Atlas cedar is a pine-family tree, Cedrus atlantica, native to Morocco and Algeria's mountains. [ced_kew] In Arabic its name is written like \"rice\" but is not rice. [ced_lis] The oil is steam-distilled from wood or sawdust, [ced_arc] and smells of sweet, lasting wood with some camphor. [ced_arc] It is a base note; [ced_sc] the house IFF calls it warm and creamy. [ced_iff]",
+   "scent": "Sweet, lasting wood with a hint of camphor [ced_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Cedar in the domes of the Prophet's Mosque",
+     [
+      "The roof of the Prophet's Mosque has 27 moving domes. [ced_okz] The ornament inside them is cedar, carved by hand in Morocco, some of it gilded and set with green amazonite. [ced_ras]",
+      "The newspaper Okaz calls it \"Moroccan cedar\" and does not give the species. [ced_okz] The cedar native to Morocco is the Atlas cedar, [ced_kew] so it is the likeliest."
+     ]
+    ],
+    [
+     "Not every \"cedar\" is a cedar",
+     [
+      "The smell of a pencil sharpener? Arctander, a fragrance expert whose reference book came out in 1960, gives that description to refined \"Texas cedar\" oil. Its tree is a juniper, not a cedar. [ced_tex] \"Virginia cedar\" is a juniper too. [ced_sc]",
+      "The Atlas is a true cedar and smells different. Undiluted, Arctander says, the oil smells odd and not quite pleasant, with something that reminds him of mimosa and cassie flowers. [ced_arc] Both flowers have pages of their own here."
+     ]
+    ],
+    [
+     "Oil from sawdust, and a tree under strain",
+     [
+      "The company Biolandes distils its oil in Morocco from sawdust left over by the timber trade. [ced_bio] IFF says a kilo of oil takes about 30 kilos of raw material. [ced_iff]",
+      "In a forest near the Moroccan town of Ifrane stands a tree called the Gouraud cedar. Al Jazeera wrote in 2018 that it was over 800 years old, had been dry for more than ten years and was still standing, with tourists coming to be photographed beside it. [ced_jaz]",
+      "In 1998 the species was rated \"Least Concern\"; today it is \"Endangered\" on the IUCN Red List. [ced_con] The causes are logging, fire, drought and grazing goats. The monkeys there strip the bark, which seems to have made things worse. [ced_rbg]"
+     ]
+    ],
+    [
+     "Cedar in a hadith, and a perfume in Najd",
+     [
+      "The Messenger of God ﷺ said: \"The believer is like a crop that the wind keeps bending, and trials keep reaching the believer. The hypocrite is like the cedar tree, which does not sway until it is cut down.\" (Sahih Muslim 2809, an authentic hadith.) The comparison is about how firm the tree is, not its smell. Commentators differ on whether it is the cedar we know or the pine, so we do not say it is the Atlas. [ced_mus]",
+      "The dictionary Lisan al-Arab quotes Abu Hanifa, the early botanist, who had it from an expert that arz is \"the male pine\", that it does not grow in Arab lands, and that people lit its wood like a candle. [ced_lis]",
+      "The traveller Burckhardt, who visited the Hejaz in 1814, wrote that a perfume called Arez was much used in Najd, bought in Mecca and brought from Mocha in Yemen. [ced_bur] Was it cedar wood? We do not know, because he gives only the name."
+     ]
+    ],
+    [
+     "Cedar wood through time",
+     [
+      "In 1992 came the perfume Féminité du bois, \"the femininity of wood\". Serge Lutens, whose idea it was, says 60% of it was woods, cedar among them, and that he met the smell walking through the souks of Marrakesh: honeyed, animal, lasting. He kept telling his team: \"More cedar, more cedar, I want a forest!\" The interview does not say which cedar. [ced_hun]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "664-332 BC",
+        "Cedar tar in Egyptian embalming mixtures, according to a 2026 study of residues in mummy jars, which does not show it was Atlas [ced_hub]"
+       ],
+       [
+        "9th century",
+        "Cedar timber in a mosque in Fez; researchers examined a piece of it in 2024 [ced_fez]"
+       ],
+       [
+        "1992",
+        "Féminité du bois is released [ced_hun]"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is it the same as the cedar of Lebanon?",
+     "A close relative, long treated as a branch of it. [ced_sc] True Lebanon cedar oil was no longer sold in 1960 because the trees were protected, and Arctander says what was sold under that name was most likely Atlas. [ced_leb]"
+    ],
+    [
+     "Can I grow it in Saudi Arabia?",
+     "We found no source on growing it here, and Saudi Arabia is not on the list kept by Kew, Britain's botanic gardens, of countries where it is native or introduced. [ced_kew] It is a mountain tree: at home between 1370 and 2200 metres, with 1000 to 2000 mm of rain a year. [ced_con]"
+    ],
+    [
+     "Where can I smell it and be sure it is Atlas?",
+     "The clearest way is a bottle of oil labelled with the Latin name, Cedrus atlantica. Just smell it from the bottle. The word cedarwood alone is not enough, because juniper and cypress oils are sold under it. [ced_sc] We do not yet have a perfume whose cedar we could confirm as Atlas."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Mimosa",
+     "lexicon/mimosa"
+    ],
+    [
+     "From the lexicon",
+     "Cassie",
+     "lexicon/cassie"
+    ],
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
+    ]
+   ]
+  },
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي من خشب شجرة وحدة [ced_arc]",
+    "A single natural oil from the wood of one tree [ced_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير بالبخار من الخشب أو من نشارته [ced_arc]",
+    "Steam distillation of the wood or its sawdust [ced_arc]"
+   ]
+  ],
+  "date": "2026-12-24"
+ },
+ "pine": {
+  "srcs": [
+   "pin_sch",
+   "pin_chi",
+   "pin_sct",
+   "pin_sca",
+   "pin_arc",
+   "pin_arp",
+   "pin_kew",
+   "pin_sau",
+   "pin_lut",
+   "pin_dic",
+   "pin_pha",
+   "pin_clo",
+   "pin_mav"
+  ],
+  "origin": [
+   "من أوروبا إلى أقصى شرق روسيا [pin_kew]",
+   "From Europe to the Russian Far East [pin_kew]"
+  ],
+  "ar": {
+   "title": "الصنوبر: ريحة خشب ونظافة وغابة | معجم نوتات",
+   "desc": "وش اللي تشمه في خشب الصنوبر؟ وكيف يطلع زيته من الإبر؟ وقصة 11 زيت مكتوب عليها صنوبر بري، ولا واحد منها طلع مطابق.",
+   "alt": "غصن صنوبر بري بإبره وكوز واحد",
+   "short": "الصنوبر البري، واسمه العلمي Pinus sylvestris، شجرة موطنها من أوروبا والقوقاز إلى أقصى شرق روسيا. [pin_kew] زيته العطري يتقطّر بالبخار من أغصانه بورقها الرفيع، اللي نسمّيه إبر. [pin_sct] وريحته خشبية منعشة، وفيها لمسة قريبة من الليمون الأخضر. [pin_sct] وفي سنة 1960 كان أكثر استعماله في معطّرات الجو والصابون والمنظفات، مو في العطور. [pin_arc]",
+   "scent": "خشبي منعش، وفيه لمسة قريبة من الليمون الأخضر [pin_sct]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة محل النجارة",
+     [
+      "لما تقص لوح صنوبر بالمنشار، وش اللي يوصل خشمك؟ باحثين في ألمانيا خلّوا ناس متدربين على الشم يوصفون خشب شجرة صنوبر بري. أقوى شي شمّوه الراتنج، يعني الصمغ اللي ينزل من الشجر. وبعده بفرق كبير ريحة محل النجارة، وريحة لبان البخور. [pin_sch]",
+      "وبعدها أخذوا نشارة من ثلاث شجرات وفكّكوا ريحتها مادة مادة، ولقوا 44 مادة تنشم. منها مادة ريحتها خيار، ومادة ريحتها جوز هند، ومادة ريحتها قلم رصاص. [pin_sch]",
+      "والمفاجأة: الفانيلين، المادة اللي نعرفها من الفانيلا، كان من أقوى المواد في الشجرات الثلاث كلها. بس الناس المتدربين ما ذكروا فانيلا لما شمّوا الخشب نفسه. [pin_sch] يمكن الراتنج غطّى عليها، وهذا تخمين منا."
+     ]
+    ],
+    [
+     "من الإبر للقارورة",
+     [
+      "زيت الصنوبر البري اللي يدخل العطور ما يجي من الخشب، يجي من الأغصان بإبرها. يقصّون الشجرة عشان خشبها، ويستفيدون من الأغصان: يخلّونها في الهوا كم ساعة، ثم يقطّرونها بالبخار من ساعتين إلى ثلاث. [pin_sct]",
+      "والزيت قليل: كل 100 كيلو أغصان تعطي بين 100 و200 غرام، حسب موقع ScenTree. [pin_sct]",
+      "ومن نفس الإبر تطلع خلاصة ثانية اسمها المُطلَق (absolute). ينقعون الأغصان في مذيب، فيطلع شي مثل الشمع، ثم يغسلونه بالكحول ويصفّونه. [pin_sca] والنتيجة سائل أخضر غامق، ريحته أدفى من الزيت وفيها شي من الكراميل. [pin_sca]"
+     ]
+    ],
+    [
+     "11 زيت، ولا واحد طابق الشجرة",
+     [
+      "في 2021 نشر باحثين في سويسرا تجربة: شروا 11 زيت مكتوب عليها صنوبر بري، وقارنوها بزيوت قطّروها من شجر يعرفونه. ولا واحد من الـ11 طلع مطابق. خمسة أقرب للصنوبر الأسود، وستة ما قدروا يحددون نوعها. [pin_chi]",
+      "كيف عرفوا؟ كل زيت فيه عشرات المواد، ونسبها مثل البصمة. قارنوا البصمات بالكمبيوتر، ثم جرّبوا دليل ثاني: الألفا بينين، أكثر مادة في الزيوت اللي شروها، له شكلين، كل واحد كأنه صورة الثاني في المراية. في أغلب الشجر الأصلي يغلب الشكل الأول، والزيوت المشتراة كلها يغلب فيها الثاني. [pin_chi]",
+      "والأغرب إن الزيوت الـ11 كلها عدّت شروط دستور الأدوية الأوروبي، وهو الكتاب الرسمي لمواصفات هالزيوت. [pin_chi] يعني الشروط المعتادة ما كشفتها، واحتاجت فحص أدق.",
+      "والسبب للحين مو معروف. يمكن أحد خلط بين شجرتين متشابهتين، ويمكن الزيت مخفف بزيت التربنتين اللي يطلع مع صناعة الورق. [pin_chi] وللأمانة، اثنين من الباحثين يشتغلون في شركة ممكن تطلّع منتجات من هالبحث، وهم كتبوا هالشي في الدراسة. [pin_chi]",
+      "والشكوى قديمة. ستيفن أركتاندر، خبير مواد عطرية، كتب في 1960 إن اسم زيت الصنوبر البري ينحط على خلطات رديئة، وإن الغش خرّب سمعة الأصلي. [pin_arc]"
+     ]
+    ],
+    [
+     "ليش المنظفات ريحتها صنوبر؟",
+     [
+      "لأن الصنوبر دخل المنظفات من زمان. في 1960 كان فيه زيت ثاني يطلع من بقايا خشب صنوبر أمريكي والجزء اللي يبقى في الأرض بعد القص، وكانوا يحطونه في المنظفات والمطهرات والصابون. ولما نجحت منظفات من هالنوع في أمريكا، صار الزيت نفسه صعب ينلقى. والعطور ما كانت تاخذ منه إلا نسبة بسيطة. [pin_arp]",
+      "وحتى زيت الإبر كان يدخل في معطّرات الجو والمنظفات. وأركتاندر توقّع في 1960 إنه يختفي من السوق شوي شوي. [pin_arc] وما اختفى: موقع ScenTree يذكر اليوم زيوت منه من بلغاريا وفرنسا والنمسا. [pin_sct]",
+      "وإذا تبي تشم الصنوبر في عطر، دوّر Fille en aiguilles من سيرج لوتنس. الدار نفسها تحكي عنه بإبر الصنوبر والراتنج وظل الشجر في الشمس. [pin_lut] وفيه كذلك عطر رجالي إيطالي اسمه Pino Silvestre، من دار Mavive، وتقول إن عمره أكثر من 60 سنة. [pin_mav]"
+     ]
+    ],
+    [
+     "قطران من جذوره، وغيم من ريحته",
+     [
+      "في معاجم العرب القديمة الصنوبر شجر أخضر صيف وشتا. [pin_dic] والمطرّزي، وهو لغوي مات سنة 1213، يقول إن الناس ياخذون من جذوره الزفت، وهو مادة سودا لزجة. [pin_dic] وأي نوع من الصنوبر يقصد؟ ما حدّد.",
+      "وبعده بقرون وصف كتاب إنجليزي من 1879 كيف يطلّعون القطران في شمال أوروبا، أغلبه من نوعين من الشجر، واحد منهم الصنوبر البري. يكوّمون خشب أغلبه من الجذور وأسفل الجذع، ويغطّونه بالتراب، ويخلّون النار هادية من أسبوع إلى أربعة، والقطران ينزل في حفرة تحته. [pin_pha]",
+      "أما الغيم فقصته في مختبر CERN في سويسرا. خلطوا هناك الألفا بينين، وهو من أكثر المواد في زيت الصنوبر، مع الأوزون. طلعت منه حبيبات صغيرة جدًا تسبح في الهوا. [pin_clo] والحبيبات اللي مثلها إذا كبرت ممكن تصير بذرة تتجمع عليها قطرة غيم. [pin_clo]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "كيف أفرّق بين الصنوبر والتنوب؟",
+     "التنوب شجر يشبه الصنوبر كثير. شوف الإبر. إبر الصنوبر تطلع مجموعات: ثنتين أو ثلاث أو خمس مع بعض. والتنوب كل إبرة لحالها على الغصن. [pin_sct]"
+    ],
+    [
+     "ينزرع الصنوبر عندنا؟",
+     "الصنوبر البري نفسه ما تذكر قائمة حدائق كيو النباتية في بريطانيا إنه ينمو في السعودية. [pin_kew] لكن فيه أنواع قريبة منه تنزرع في الرياض. الصنوبر الحلبي ما هو منتشر فيها، لأن الحر والتربة صعبة عليه، ويحتاج مكان محمي. والنوع الأكثر زراعة اسمه إلداريكا، حسب سعوديبيديا. [pin_sau]"
+    ],
+    [
+     "كم تثبت ريحة زيت الصنوبر؟",
+     "قليل. أركتاندر يقول إن ورقة الشم نادرًا يبقى عليها شي بعد 24 ساعة. [pin_arc] يعني هو ريحة بداية العطر، مو آخره."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفانيلين",
+     "lexicon/vanillin"
+    ],
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "اليوكالبتوس",
+     "lexicon/eucalyptus"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Pine: Wood, Clean Floors and Forest Air | Notat",
+   "desc": "What do you smell in pine wood? How does the oil come from the needles? And the story of 11 oils sold as Scots pine, none of which matched.",
+   "alt": "A Scots pine branch with needles and one cone",
+   "short": "Scots pine, Pinus sylvestris, is a tree native from Europe and the Caucasus to the Russian Far East. [pin_kew] Its essential oil is steam-distilled from branches still carrying their thin leaves, known as needles. [pin_sct] The smell is woody and fresh, with a touch close to lime. [pin_sct] In 1960 it went mostly into room sprays, soaps and detergents rather than perfume. [pin_arc]",
+   "scent": "Fresh and woody, with a touch close to lime [pin_sct]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The smell of a carpenter's shop",
+     [
+      "When you cut a pine board with a saw, what reaches your nose? Researchers in Germany asked trained sniffers to describe the wood of one Scots pine. The strongest thing they smelled was resin, the gum that runs from the tree. Far behind it came a carpenter's shop, and the frankincense we burn at home. [pin_sch]",
+      "Then they took shavings from three trees, separated the smell compound by compound, and found 44 with an odour. One smells of cucumber, one of coconut, one of pencils. [pin_sch]",
+      "The surprise was vanillin, the compound we know from vanilla. It was among the strongest compounds in all three trees. Yet the trained sniffers did not mention vanilla when they smelled the wood itself. [pin_sch] Perhaps the resin covers it; that is our guess."
+     ]
+    ],
+    [
+     "From needles to bottle",
+     [
+      "The Scots pine oil used in perfume does not come from the timber. It comes from the branches with their needles. The tree is cut for its wood and the branches are put to use: left in the open air for a few hours, then steamed for two to three hours. [pin_sct]",
+      "There is little oil: every 100 kilos of branches give between 100 and 200 grams, by ScenTree's figures. [pin_sct]",
+      "The same needles give a second extract, called the absolute. The branches are soaked in a solvent, which leaves something like wax; that is washed with alcohol and filtered. [pin_sca] The result is a dark green liquid that smells warmer than the oil, with a hint of caramel. [pin_sca]"
+     ]
+    ],
+    [
+     "11 oils, and not one matched the tree",
+     [
+      "In 2021 researchers in Switzerland published a test. They bought 11 oils labelled Scots pine and compared them with oils distilled from trees they knew. Not one of the 11 matched. Five came out closer to black pine, and six could not be placed. [pin_chi]",
+      "How could they tell? Each oil holds dozens of compounds, and their proportions work like a fingerprint. They compared the fingerprints by computer, then tried a second clue: alpha-pinene, the most abundant compound in the oils they bought, comes in two shapes, each like the other's mirror image. Most of the real trees have more of the first shape, and every bought oil had more of the second. [pin_chi]",
+      "Stranger still, all 11 oils passed the requirements of the European Pharmacopoeia, the official book of standards for such oils. [pin_chi] So the usual requirements did not catch them, and it took a finer test.",
+      "The cause is still unknown. Someone may have confused two similar trees, or the oil may have been diluted with turpentine, which comes out of paper making. [pin_chi] In fairness, two of the researchers work for a company that may make products from this research, and the study says so. [pin_chi]",
+      "The complaint is an old one. Steffen Arctander, an expert on perfume materials, wrote in 1960 that the name of Scots pine oil was being put on poor mixtures, and that adulteration had ruined the reputation of the real thing. [pin_arc]"
+     ]
+    ],
+    [
+     "Why do cleaners smell of pine?",
+     [
+      "Because pine went into cleaners long ago. In 1960 there was another oil, taken from the waste wood of an American pine and the stumps left in the ground after felling, and it was put into detergents, disinfectants and soap. When cleaners of this kind took off in America, the oil itself became hard to find. Perfume used only a small share of it. [pin_arp]",
+      "The needle oil also went to room sprays and detergents. In 1960 Arctander expected it to fade from the market little by little. [pin_arc] It did not: today ScenTree lists oils of it from Bulgaria, France and Austria. [pin_sct]",
+      "If you want to smell pine in a perfume, look for Fille en aiguilles by Serge Lutens. The house itself describes it with pine needles, resin and the shade of trees in the sun. [pin_lut] There is also an Italian men's fragrance called Pino Silvestre, from the house of Mavive, which says it is more than 60 years old. [pin_mav]"
+     ]
+    ],
+    [
+     "Tar from its roots, cloud from its scent",
+     [
+      "In the old Arabic dictionaries, pine is a tree that stays green in summer and winter. [pin_dic] Al-Mutarrizi, a scholar of language who died in 1213, says people took pitch, a black and sticky material, from its roots. [pin_dic] Which kind of pine did he mean? He does not say.",
+      "Centuries later, an English book of 1879 described how tar was made in northern Europe, mostly from two kinds of tree, one of them Scots pine. Wood, mostly roots and the lowest part of the trunk, was piled up, covered with earth and burned slowly for one to four weeks, while the tar ran into a pit below. [pin_pha]",
+      "The cloud is a story from CERN, a laboratory in Switzerland. There they mixed alpha-pinene, one of the main compounds in pine oil, with ozone. It formed tiny particles that float in the air. [pin_clo] Particles like these, once they grow, can become the seed on which a cloud droplet gathers. [pin_clo]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do I tell a pine from a fir?",
+     "The two look much alike. Look at the needles. Pine needles come in groups: two, three or five together. On a fir, each needle sits alone on the branch. [pin_sct]"
+    ],
+    [
+     "Does pine grow in Saudi Arabia?",
+     "Kew, the botanic gardens in Britain, does not list Scots pine as growing in Saudi Arabia. [pin_kew] Related kinds are planted in Riyadh, though. Aleppo pine is not a common sight there, because the heat and soil are hard on it and it needs a sheltered spot. The kind planted most is called eldarica, says Saudipedia. [pin_sau]"
+    ],
+    [
+     "How long does the smell of pine oil last?",
+     "Not long. Arctander says there is rarely anything left on a smelling strip after 24 hours. [pin_arc] So it belongs to the start of a perfume, not the end."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Vanillin",
+     "lexicon/vanillin"
+    ],
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Eucalyptus",
+     "lexicon/eucalyptus"
+    ]
+   ]
+  },
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي من شجرة وحدة [pin_sct]",
+    "A single natural oil from one tree [pin_sct]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الأغصان بإبرها بالبخار [pin_sct]",
+    "Steam distillation of the branches with their needles [pin_sct]"
+   ]
+  ],
+  "date": "2026-12-24"
+ },
+ "clementine": {
+  "srcs": [
+   "cle_luro",
+   "cle_ucr",
+   "cle_tsa",
+   "cle_fr",
+   "cle_wu",
+   "cle_ku",
+   "cle_but",
+   "cle_qtl",
+   "cle_st",
+   "cle_ff",
+   "cle_nib",
+   "cle_rob",
+   "cle_bt",
+   "cle_jm",
+   "cle_gu",
+   "cle_parf",
+   "cle_sped",
+   "cle_tab"
+  ],
+  "origin": [
+   "الجزائر، قريب من وهران [cle_luro]",
+   "Algeria, near Oran [cle_luro]"
+  ],
+  "ar": {
+   "title": "الكلمنتينا: فاكهة من بستان أيتام | معجم نوتات",
+   "desc": "حبة صغيرة طلعت من بستان دار أيتام في الجزائر. أمها يوسفي، ونصفها الثاني حيّر العلماء قرابة 100 سنة، وريحتها لسه فيها لغز.",
+   "alt": "حبات كلمنتينا بورقها، ووحدة مقشّرة",
+   "short": "الكلمنتينا حبة حمضيات من عائلة اليوسفي. أمها يوسفي وأبوها برتقال، وطلعت أول مرة قبل أكثر من 100 سنة قريب من وهران في الجزائر. [cle_luro] يعصرون قشرها على البارد وياخذون زيته. [cle_nib] وريحته بين الاثنين: موقع العطور ScenTree يحطها مع اليوسفي، [cle_st] ومتجر يبيع الزيت يشبّهها بالبرتقال. [cle_ff]",
+   "scent": "حمضية بين اليوسفي [cle_st] والبرتقال [cle_ff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "اليوسفي اللي بذوره قليلة",
+     [
+      "اليوسفي عندنا من فواكه الشتاء، وينزرع في مناطق منها عسير والقصيم والرياض. [cle_sped] والكلمنتينا من عايلته. تعرفها من قشرها: أملس ولامع، ولونه برتقالي غامق، ويتقشر بسهولة. وبذورها قليلة جدًا، وأحيانًا متوسطة. [cle_ucr]",
+      "طعمها حلو، وحموضتها خفيفة. [cle_ucr] وموقع الأخبار الجزائري TSA يقول إن اليوسفي حموضته أوضح، والكلمنتينا ألطف منه. [cle_tsa]",
+      "وليش مرة تلقى فيها بذور ومرة لا؟ لأن شجرتها ما تتلقح من نفسها. [cle_luro] وإذا جاها لقاح من شجر حمضيات ثاني زادت البذور. [cle_ucr]"
+     ]
+    ],
+    [
+     "الشجرة اللي اختارها الأيتام",
+     [
+      "في بلدة مسرغين، قريب من وهران، كان فيه دار أيتام لها بستان. وهناك زرع رجل دين اسمه كليمان بذور يوسفي. [cle_luro]",
+      "كبرت الشجرات، وصار أيتام الدار يحبون وحدة منها بالذات وياكلون من ثمرها. ويقولون إن هذا اللي نبّه كليمان لها. [cle_tsa] كان ثمرها يستوي قبل غيره، وفيه حموضة لذيذة. [cle_luro]",
+      "بعدها شافها عالم نبات اسمه لوي ترابو، وسمّى الثمرة على اسم كليمان. [cle_fr] ولما وصلت أسواق باريس كانت أغلى من اليوسفي بكثير: 100 كيلو يوسفي بـ55 فرنك، و100 كيلو كلمنتينا بـ206. [cle_tsa]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1892",
+        "ترابو يشوف أول شجر الكلمنتينا قريب من وهران. [cle_fr]"
+       ],
+       [
+        "1902",
+        "ينشر مقاله عنها، ومعه الاسم. [cle_fr]"
+       ],
+       [
+        "1925",
+        "أول شحناتها من الجزائر توصل باريس، [cle_tsa] ويبدا زرعها في كورسيكا. [cle_fr]"
+       ],
+       [
+        "2014",
+        "العلماء ينشرون خريطة جيناتها. [cle_wu]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "من وين جا نصفها الثاني؟",
+     [
+      "كليمان زرع بذور يوسفي، فأمها معروفة. بس من أي شجرة جا اللقاح؟ هذا ما انعرف إلا في آخر القرن العشرين. [cle_luro] ترابو قال إنه من نوع من النارنج، وهو البرتقال المر. وباحث بعده رد كلامه، وقال إن الكلمنتينا على الأرجح هي نفسها نوع يوسفي موجود من قبل، اسمه كانتون. [cle_ucr]",
+      "فحص الجينات حسمها: الأب برتقال. [cle_luro] يعني لقاح برتقال وصل لزهرة يوسفي، [cle_fr] ومن بذرتها طلعت شجرة جديدة. ولما قروا جيناتها كاملة لقوا في كل موضع نسخة من اليوسفي ونسخة من البرتقال الحلو. [cle_wu]",
+      "ولقاح مثل هذا صعب يتكرر. لو زرعت بذرة كلمنتينا طلعت لك شجرة غيرها. اللي يبي نفس الشجرة ياخذ غصن منها، ويطعّمه على شجرة ثانية أو يزرعه لين تطلع له جذور. [cle_luro]",
+      "وفكرة إن الحمضيات تختلط أقدم من ترابو بكثير، وهو نفسه نسبها لعبد اللطيف البغدادي. كتب البغدادي عن مصر حوالي عام 1200 إن أنواعها تختلط ببعض، ويطلع منها أصناف ما تنتهي. [cle_tsa] وكتابه اسمه «الإفادة والاعتبار». [cle_ku]"
+     ]
+    ],
+    [
+     "ريحة لسه فيها لغز",
+     [
+      "باحثين في ألمانيا وإسبانيا فحصوا مستخلص من قشرها، ولقوا فيه 42 مادة لها ريحة. وأقواها ثلاث: وحدة ريحتها زهور، ووحدة ريحتها زيتية، ووحدة ريحتها حلوة. [cle_but]",
+      "وفي تجربة ثانية هجّنوا الكلمنتينا مع البرتقال، يعني لقّحوا زهر هذي من هذي، وطلع لهم شجر جديد. جابوا خبراء يشمّون زيت القشر من 73 شجرة منه. ريحة البرتقال لقوها في 33 شجرة، وريحة الكلمنتينا في 7 بس. [cle_qtl]",
+      "وحاولوا يعرفون أي مادة تسوي ريحة الكلمنتينا، وما قدروا. يرجّحون إنها تطلع من مواد كثيرة مع بعض، وبعضها كميته قليلة جدًا. [cle_qtl]"
+     ]
+    ],
+    [
+     "زيت من القشر وزيت من الورق",
+     [
+      "فيه زيت قشر من كورسيكا، يقول المتجر اللي يبيعه إنه نزل السوق في 2025. يعصرون القشر أول، وبعدين يقطّرون الزيت، فيصير بدون لون. [cle_ff]",
+      "والورق له زيت ثاني. دار Robertet، وهي شركة مواد عطرية، تقطّره من ورق الشجر وأغصانه في كورسيكا، وتقول إن ريحته فاكهية وخضراء وفيها عسل. [cle_rob]",
+      "وكورسيكا جزيرة فرنسية في البحر المتوسط. يقطفون فيها الكلمنتينا باليد ومعها ورقها، من نوفمبر إلى أول يناير. ومن 2007 ما تنباع باسم الجزيرة إلا إذا انزرعت وتغلّفت فيها. [cle_fr]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين الكلمنتينا واليوسفي؟",
+     "الكلمنتينا بنت اليوسفي، وأبوها برتقال. [cle_luro] قشرها أملس ولامع وينفتح بسهولة، وبذورها قليلة، [cle_ucr] وطعمها ألطف وأقل حموضة. [cle_tsa]"
+    ],
+    [
+     "في أي عطر أشم الكلمنتينا؟",
+     "عطر Sunlit Clementine & Vetiver من Molton Brown مسمّى عليها، ومتجر Brown Thomas يذكر فيه الكلمنتينا واليوسفي واللايم، وهو ليمون أخضر. [cle_bt] وعطر Orange Blossom من Jo Malone يبدأ بزهرة الكلمنتينا، والدار تسميها أكورد، يعني ريحة يركّبها صانع العطر من أكثر من مادة. [cle_jm] ولا تعتمد على قوائم النوتات لحالها: موقع Parfumo يحط عطر Mandarine Basilic من Guerlain تحت الكلمنتينا، [cle_parf] وصفحة Guerlain تذكر اليوسفي وما تذكر الكلمنتينا. [cle_gu]"
+    ],
+    [
+     "وين ألقى شتلتها، وتعيش عندنا؟",
+     "متجر جرين تاون في تبوك عارض شتلة اسمها «يوسفى كلمنتينا»، وصفحته تذكر التوصيل داخل أحياء تبوك وضباء وتيماء وحقل. شفناها يوم 23 ديسمبر 2026: عمرها 4 سنوات وسعرها 55 ريال. [cle_tab] وجامعة كاليفورنيا تقول إن الجو الحار يخليها تستوي بدري جدًا، ويكبر حجمها ويتحسن طعمها، وإن شجرتها تتحمل البرد. [cle_ucr] وانتبه للري، لأن شجرة اليوسفي حساسة للجفاف. [cle_sped]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اليوسفي",
+     "lexicon/mandarin"
+    ],
+    [
+     "من المعجم",
+     "البرتقال",
+     "lexicon/orange"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Clementine: Fruit of an Orphans' Orchard | Notat",
+   "desc": "A small fruit from an orphanage orchard in Algeria. Its mother is a mandarin, its other half puzzled scientists for about 100 years, its smell is a riddle.",
+   "alt": "Clementines with their leaves, one of them peeled",
+   "short": "Clementine is a citrus fruit of the mandarin family. Its mother is a mandarin, its father an orange, and it appeared over 100 years ago near Oran in Algeria. [cle_luro] Its peel is cold pressed for oil. [cle_nib] The smell sits between the two: ScenTree files it under mandarin, [cle_st] a shop selling the oil likens it to orange. [cle_ff]",
+   "scent": "Citrus, between mandarin [cle_st] and orange [cle_ff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The mandarin with few seeds",
+     [
+      "Mandarins are a winter fruit in Saudi Arabia, grown in places such as Asir, Qassim and Riyadh. [cle_sped] Clementine belongs to the same family. You know it by its skin: smooth, shiny, deep orange and easy to peel. Its seeds are very few, sometimes a medium number. [cle_ucr]",
+      "It tastes sweet and only lightly sharp. [cle_ucr] The Algerian news site TSA says mandarin is more markedly sharp and clementine gentler. [cle_tsa]",
+      "Why seeds one time and none the next? Because the tree cannot pollinate itself. [cle_luro] When pollen reaches it from other citrus trees, there are more seeds. [cle_ucr]"
+     ]
+    ],
+    [
+     "The tree the orphans chose",
+     [
+      "In the town of Misserghin, near Oran, there was an orphanage with an orchard. There a churchman called Clément sowed mandarin seeds. [cle_luro]",
+      "The trees grew up, and the orphans came to love one of them above the rest and ate its fruit. That, it is said, is what drew Clément to it. [cle_tsa] Its fruit ripened before the others and was pleasantly sharp. [cle_luro]",
+      "A botanist called Louis Trabut then saw it and named the fruit after Clément. [cle_fr] When it reached the Paris markets it cost far more than mandarin: 55 francs for 100 kilos of mandarins, 206 for 100 kilos of clementines. [cle_tsa]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1892",
+        "Trabut sees the first clementine trees near Oran. [cle_fr]"
+       ],
+       [
+        "1902",
+        "He publishes his article on them, with the name. [cle_fr]"
+       ],
+       [
+        "1925",
+        "The first shipments from Algeria reach Paris, [cle_tsa] and planting begins in Corsica. [cle_fr]"
+       ],
+       [
+        "2014",
+        "Scientists publish the map of its genes. [cle_wu]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Where did its other half come from?",
+     [
+      "Clément sowed mandarin seeds, so the mother is known. But which tree did the pollen come from? That was settled only at the end of the twentieth century. [cle_luro] Trabut said it came from a kind of bitter orange. A later researcher rejected that and said clementine was probably the same as an existing mandarin called Canton. [cle_ucr]",
+      "Genetic tests settled it: the father is an orange. [cle_luro] Orange pollen had reached a mandarin flower, [cle_fr] and a new tree came from the seed. When all its genes were read, every position held one copy from mandarin and one from sweet orange. [cle_wu]",
+      "A cross like this is unlikely to happen again. Sow a clementine seed and you get a different tree. Whoever wants the same tree takes a branch of it and grafts it onto another tree, or plants it until it roots. [cle_luro]",
+      "The idea that citrus kinds mix is far older than Trabut, and he himself credited it to Abd al-Latif al-Baghdadi. Writing on Egypt around 1200, al-Baghdadi said that the kinds combine with one another and give endless varieties. [cle_tsa] His book is called Al-Ifada wa'l-I'tibar. [cle_ku]"
+     ]
+    ],
+    [
+     "A smell that is still a riddle",
+     [
+      "Researchers in Germany and Spain tested an extract of the peel and found 42 odorous compounds in it. Three were the strongest: one flowery, one fatty and one sweet. [cle_but]",
+      "In another experiment clementine was crossed with orange, the blossom of one pollinated from the other, which gave new trees. Experts smelled the peel oil of 73 of them. They found the smell of orange in 33 trees, and the smell of clementine in only 7. [cle_qtl]",
+      "They tried to work out which compound makes the clementine smell and could not. They think it comes from many compounds together, some in tiny amounts. [cle_qtl]"
+     ]
+    ],
+    [
+     "An oil from the peel, an oil from the leaves",
+     [
+      "There is a peel oil from Corsica that came to market in 2025, according to the shop selling it. The peel is pressed first, then the oil is distilled, which leaves it colourless. [cle_ff]",
+      "The leaves give a second oil. Robertet, a perfume materials company, distils it from the leaves and branches of trees in Corsica and calls its smell fruity and green with honey. [cle_rob]",
+      "Corsica is a French island in the Mediterranean. Clementines are picked there by hand with their leaves, from November to early January. Since 2007 they can be sold under the island's name only if they were grown and packed there. [cle_fr]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is the difference between clementine and mandarin?",
+     "Clementine is the child of a mandarin, with an orange for a father. [cle_luro] Its skin is smooth, shiny and easy to open, its seeds are few, [cle_ucr] and its taste is gentler and less sharp. [cle_tsa]"
+    ],
+    [
+     "Which perfume can I smell clementine in?",
+     "Molton Brown's Sunlit Clementine & Vetiver is named after it, and the shop Brown Thomas mentions clementine, mandarin and lime in it. [cle_bt] Jo Malone's Orange Blossom opens with clementine flower, which the house calls an accord, meaning a smell the perfumer builds from several materials. [cle_jm] Do not rely on note lists alone: Parfumo files Guerlain's Mandarine Basilic under clementine, [cle_parf] while Guerlain's own page names mandarin and never clementine. [cle_gu]"
+    ],
+    [
+     "Where can I find a young tree, and will it live in Saudi Arabia?",
+     "Green Town, a shop in Tabuk, lists a plant called \"yusufi clementina\", and its page mentions delivery within the neighbourhoods of Tabuk, Duba, Tayma and Haql. We saw it on 23 December 2026: 4 years old, 55 riyals. [cle_tab] The University of California says heat makes the fruit ripen very early, grow larger and taste better, and that the tree copes well with cold. [cle_ucr] Mind the watering, because the mandarin tree is sensitive to drought. [cle_sped]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Mandarin",
+     "lexicon/mandarin"
+    ],
+    [
+     "From the lexicon",
+     "Orange",
+     "lexicon/orange"
+    ]
+   ]
+  },
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي من قشر ثمرة وحدة [cle_nib]",
+    "A single natural oil from the peel of one fruit [cle_nib]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "عصر القشر على البارد [cle_nib]، وفيه زيت يعصرونه وبعدين يقطّرونه [cle_ff]",
+    "Cold pressing of the peel [cle_nib]; one oil is distilled after pressing [cle_ff]"
+   ]
+  ],
+  "date": "2026-12-24"
+ },
+ "geraniol": {
+  "srcs": [
+   "gel_wi",
+   "gel_st",
+   "gel_ta",
+   "gel_sy",
+   "gel_se",
+   "gel_di",
+   "gel_bu",
+   "gel_bc",
+   "gel_gr",
+   "gel_na",
+   "gel_wl",
+   "gel_sc",
+   "gel_mu",
+   "gel_eu",
+   "gel_ma",
+   "gel_g5",
+   "gel_g3",
+   "gel_reg",
+   "gel_dj",
+   "gel_g1"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "اسمه بالعربي",
+    "Arabic name",
+    "جيرانيول (من ويكيبيديا العربية، موسوعة عامة) [gel_wi]",
+    "جيرانيول (from Arabic Wikipedia, a general encyclopedia) [gel_wi]"
+   ],
+   [
+    "النوع",
+    "Type",
+    "مادة كيميائية أحادية، يعني مادة وحدة مو خلطة [gel_st]",
+    "A single chemical, not a blend [gel_st]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "الطبيعي يستخلصونه غالبًا من زيت البالماروزا، والصناعي أغلبه يصنعونه من الألفا-بينين [gel_st]",
+    "The natural kind is mostly extracted from palmarosa oil; most of the synthetic is made from alpha-pinene [gel_st]"
+   ],
+   [
+    "أسماء ثانية له",
+    "Other names",
+    "<bdi dir=\"ltr\">Geranyl alcohol, Lemonol, Meranol</bdi> [gel_st]",
+    "Geranyl alcohol, Lemonol, Meranol [gel_st]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">106-24-1</bdi> [gel_st]",
+    "106-24-1 [gel_st]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₁₀H₁₈O</bdi> [gel_st]",
+    "C₁₀H₁₈O [gel_st]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "سائل بدون لون [gel_st]",
+    "A colourless liquid [gel_st]"
+   ]
+  ],
+  "ar": {
+   "title": "الجيرانيول: ريحة ورد يتنادى بها النحل | معجم نوتات",
+   "desc": "مادة في دهن الورد الطائفي، ويمكن اسمها مكتوب على علبة عطرك. كيف ينادي بها النحل رفاقه للبيت، وليش بعض الورد ريحته خفيفة؟",
+   "alt": "سائل بدون لون في قارورة زجاج صغيرة، وجنبها قطعة كتان",
+   "short": "الجيرانيول سائل بدون لون، ريحته ورد وفيها لمحة حمضيات. [gel_st] موجود في دهن الورد الطائفي. [gel_ta] وأغلب الطبيعي يجي من عشب عطري اسمه البالماروزا. [gel_st] صانع العطر يركّب منه ريحة الورد، ويستخدمه عشان يعطي أول العطر انتعاش. [gel_st] والصناعي أغلبه يصنعونه من مادة موجودة في خشب الصنوبر. [gel_st][gel_sy]",
+   "scent": "ورد معه لمحة حمضيات [gel_st]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "اقلب علبة عطرك",
+     [
+      "خذ علبة عطر عندك ودوّر في ظهرها على كلمة GERANIOL. تلقاها مثلًا في مكوّنات «ميس ديور روز إن روزز» في موقع سيفورا السعودية. [gel_se] وفي عطر <bdi dir=\"ltr\">Eau Rose</bdi> من ديبتيك، نسخة «أو دو بارفان»، الجيرانيول هو أول مادة عطرية يذكرونها بالاسم. [gel_di]",
+      "وهو مو في العطور بس. في بحث بريطاني قروا ملصقات 300 منتج معطّر في المحلات في يناير 2006، من الشامبو إلى سائل الصحون. لقوا اسم الجيرانيول على 126 منها، يعني 42٪. [gel_bu]",
+      "ودهن الورد الطائفي فيه جيرانيول. في 2011 أخذ باحثين عينتين من تاجرين في الرياض وفحصوهم، وطلع الجيرانيول بين 14 و20٪ من الدهن. [gel_ta]"
+     ]
+    ],
+    [
+     "ريحة تجذب النحل وتبعد البعوض",
+     [
+      "لو تغيّر شي عند باب الخلية، مثل نحّال واقف قدامه، ممكن النحل وهو راجع يضيّع الباب. فتوقف نحلات عاملات عند المدخل وتحرّك أجنحتها، وتنشر ريحة تدلّ الباقين على البيت. [gel_bc] وهالريحة تطلع من غدة في ظهر النحلة قريب من آخر بطنها. فيها سبع مواد، منها الجيرانيول. [gel_gr]",
+      "اسمها غدة ناسونوف، على اسم عالم الحيوان اللي اكتشفها. [gel_gr] وصفها عام 1883 وحسبها غدة عرق. وبعد 17 سنة عرف باحث ثاني إن النحل يتنادى بريحتها. [gel_bc] وفي 1962 نشرت مجلة Nature بحث يقول إن الجيرانيول هو المادة الفعّالة فيها. [gel_na] وفي 1981 طلع إن الجيرانيول مو لحاله: كل مادة جرّبوها من مواد الغدة تجذب النحل، ولكل وحدة دور في الخليط. [gel_wl]",
+      "ولما جرّبوا خليط من مواد هالغدة في بيوت نحل فاضية، سكنتها 19 جماعة نحل كانت تدوّر بيت جديد. أما البيوت اللي بدون ريحة فسكنتها 4 جماعات بس. [gel_sc]",
+      "والبعوض عكس النحل. في دراسة وحدة، وداخل مكان مغلق، أبعدت فوّاحات فيها جيرانيول صافي 97٪ من البعوض، والشموع اللي فيها 5٪ منه أبعدت 50٪. [gel_mu] التجربة على فوّاحات وشموع، مو على عطر فوق الجلد. وترى الجيرانيول الصافي مو مثل العطر: يهيّج الجلد وممكن يسبب حساسية، ويضر العين ضرر خطير. [gel_st]"
+     ]
+    ],
+    [
+     "ليش بعض الورد ريحته خفيفة؟",
+     [
+      "قارن باحثين في فرنسا بين وردتين من ورد الزينة: <bdi dir=\"ltr\">Papa Meilland</bdi> ريحتها قوية، و<bdi dir=\"ltr\">Rouge Meilland</bdi> ريحتها خفيفة جدًا. فحصوا جينات الثنتين، ولقوا الفرق في إنزيم داخل خلايا البتلة. [gel_eu] الإنزيم مثل عامل صغير في الخلية، وشغل هالإنزيم إنه يساعد الوردة تصنع الجيرانيول. [gel_ma]",
+      "وليش خفّت ريحة ورد الزينة أصلًا؟ لأن الناس اختاروه جيل بعد جيل عشان شكله، وريحته ضعفت مع الوقت. والباحثين يقولون إن الجين المسؤول عن هالإنزيم ممكن يساعد المزارعين يرجّعون للورد ريحته. [gel_eu]"
+     ]
+    ],
+    [
+     "مادة وحدة، وخلاف على اسمها",
+     [
+      "الاسم يذكّرك بنبتة الجيرانيوم، بس المادة عرفوها أول مرة من عشب البالماروزا، في 1870. [gel_g5] الكيميائي ياكوبسن لقى إن أغلب زيته مادة وحدة، وسمّاها جيرانيول. [gel_g3] وزيت البالماروزا كان له اسم قديم يلخبط: «زيت الجيرانيوم التركي»، مع إنه يجي من الهند. [gel_g3]",
+      "وبعدها بعشرين سنة فحص كيميائي اسمه إيكارت دهن الورد، ولقى نفس المادة وما عرفها. ويمكن السبب الأكبر رقم غلط: كتب إن المادة تغلي عند 216 درجة مئوية، وهي تغلي عند 229. فحسبها مادة جديدة وسمّاها «رودينول». [gel_g5] وبعدها اختلف الكيميائيين: أي اسم يبقى، جيرانيول ولا رودينول؟ والفحوص بيّنت إن أغلب دهن الورد الألماني والبلغاري هو جيرانيول، وإن الرودينول نفس المادة بس مو نقية. هالقصة يرويها كتاب الكيميائي غيلدمايستر، وهو نفسه طرف في الخلاف. [gel_g5]"
+     ]
+    ],
+    [
+     "من عشب، أو من شجر الصنوبر",
+     [
+      "الجيرانيول الطبيعي يستخلصونه غالبًا من زيت البالماروزا. أما الصناعي فأغلبه يصنعونه من مادة اسمها ألفا-بينين. [gel_st]",
+      "وهالمادة تطلع من مكان ما تتوقعه: مصانع الورق. لما يطبخون خشب الصنوبر عشان الورق، يبقى سائل ريحته كبريت، وكانوا زمان يحرقونه. واليوم شركة Symrise تقول إنها تنظّفه في مصنعها بفلوريدا وتفصل منه الألفا-بينين، ومنه تصنع مواد للعطور. [gel_sy]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "إذا مكتوب على العلبة GERANIOL، يعني فيه ورد طبيعي؟",
+     "مو لازم. المادة نفسها تجي من دهن الورد، ومن البالماروزا، ومن المصنع. [gel_st] والاسم مكتوب لأن أوروبا تلزم الشركات تكتبه إذا زاد عن نسبة صغيرة، من أي مصدر كان. [gel_reg]"
+    ],
+    [
+     "وين أشمه غير الورد والعطور؟",
+     "في كوب شاهي دارجيلنغ، وهو شاهي أسود هندي. حسب دراسة عليه، الجيرانيول من المواد المهمة في ريحته، ومعه اللينالول. وكميته في الكوب طلعت أعلى من كميته في أوراق الشاهي الناشفة. [gel_dj]"
+    ],
+    [
+     "هل تتغيّر ريحته مع الوقت؟",
+     "إيه، إذا قعد مكشوف للهوا. كتاب غيلدمايستر القديم عن الزيوت العطرية يقول إن الهوا يأكسده وتتأثر ريحته. [gel_g1] فسكّر قارورة عطرك زين بعد كل مرة."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "البالماروزا",
+     "lexicon/palmarosa"
+    ],
+    [
+     "من المعجم",
+     "العطرة (الجيرانيوم)",
+     "lexicon/geranium"
+    ],
+    [
+     "من المعجم",
+     "الورد الطائفي",
+     "lexicon/rose"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Geraniol: The Rose Scent Bees Use as a Call | Notat",
+   "desc": "A compound in Taif rose oil that may be named on your perfume box. How bees use it to call each other home, and why some roses barely smell.",
+   "alt": "A colourless liquid in a small glass vial beside a piece of linen",
+   "short": "Geraniol is a colourless liquid that smells of rose with a touch of citrus. [gel_st] It is found in Taif rose oil. [gel_ta] The natural kind comes mostly from palmarosa, a scented grass. [gel_st] Perfumers build rose notes with it, and use it to freshen the opening. [gel_st] Most synthetic geraniol is made from a compound found in pine wood. [gel_st][gel_sy]",
+   "scent": "Rose with a touch of citrus [gel_st]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Turn your perfume box over",
+     [
+      "Take a perfume box and look on the back for the word GERANIOL. You will find it, for example, in the ingredients of Miss Dior Rose N'Roses on Sephora's Saudi site. [gel_se] In Diptyque's Eau Rose, the eau de parfum version, it is the first scent material named on the list. [gel_di]",
+      "It is not only in perfumes. A British survey read the labels of 300 scented products in shops in January 2006, from shampoo to washing-up liquid. Geraniol was named on 126 of them, or 42%. [gel_bu]",
+      "Taif rose oil has it too. In 2011 researchers took two samples from two dealers in Riyadh and tested them: geraniol made up between 14 and 20% of the oil. [gel_ta]"
+     ]
+    ],
+    [
+     "A smell that draws bees and repels mosquitoes",
+     [
+      "When something changes at the hive entrance, such as a beekeeper standing in front of it, returning bees may miss the door. Workers then stop at the entrance and fan their wings, spreading a scent that guides them home. [gel_bc] The scent comes from a gland on the bee's back near the tip of the abdomen. It contains seven compounds, geraniol among them. [gel_gr]",
+      "It is called the Nasonov gland, after the zoologist who discovered it. [gel_gr] He described it in 1883 and took it for a sweat gland. It was 17 years before another researcher saw that it gives off a scent bees use to call each other. [gel_bc] In 1962 the journal Nature published a paper naming geraniol as its active component. [gel_na] In 1981 it turned out that geraniol does not work alone: each of the gland compounds tried attracts bees, and each plays a part in the blend. [gel_wl]",
+      "When a blend of the gland's compounds was tried in empty nest boxes, 19 swarms moved in, a swarm being a group of bees looking for a new home. Boxes with no scent drew only 4. [gel_sc]",
+      "Mosquitoes are the opposite. In one study, indoors, diffusers holding pure geraniol repelled 97% of mosquitoes, and candles with 5% of it repelled 50%. [gel_mu] The test was on diffusers and candles, not on perfume worn on skin. And pure geraniol is not the same as perfume: it irritates the skin, can cause allergy and can seriously damage the eyes. [gel_st]"
+     ]
+    ],
+    [
+     "Why do some roses barely smell?",
+     [
+      "Researchers in France compared two garden roses: Papa Meilland, which smells strongly, and Rouge Meilland, which has very little scent. They studied the genes of both and traced the difference to an enzyme inside the petal cells. [gel_eu] An enzyme is like a tiny worker in the cell, and this one helps the rose make geraniol. [gel_ma]",
+      "Why did garden roses fade in the first place? Because people chose them, generation after generation, for their looks, and the scent weakened over time. The researchers say the gene behind this enzyme might help growers bring the scent back. [gel_eu]"
+     ]
+    ],
+    [
+     "One compound, and a quarrel over its name",
+     [
+      "The name recalls the geranium plant, but the compound was first known from palmarosa grass, in 1870. [gel_g5] The chemist Jacobsen found that most of its oil is a single compound, and named it geraniol. [gel_g3] The oil also had a confusing old name, \"Turkish geranium oil\", though it came from India. [gel_g3]",
+      "Twenty years later a chemist called Eckart studied rose oil, found the same compound and did not recognise it. Possibly the main reason was a wrong boiling point: he wrote that the material boils at 216 degrees, when it boils at 229. So he took it for something new and called it \"rhodinol\". [gel_g5] Chemists then argued over which name should stay, geraniol or rhodinol. Tests showed that German and Bulgarian rose oil is mostly geraniol, and that rhodinol is the same material, only impure. The story is told in the chemist Gildemeister's book, and he was a party to the quarrel. [gel_g5]"
+     ]
+    ],
+    [
+     "From a grass, or from pine trees",
+     [
+      "Natural geraniol is mostly extracted from palmarosa oil. Most of the synthetic kind starts from a compound called alpha-pinene. [gel_st]",
+      "That compound comes from somewhere you would not expect: paper mills. When pine wood is cooked for paper it leaves a liquid that smells of sulphur, once burned as waste. Today the company Symrise says it cleans it at its plant in Florida, separates out the alpha-pinene and turns it into materials for perfume. [gel_sy]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "If the box says GERANIOL, does it contain real rose?",
+     "Not necessarily. The same compound comes from rose oil, from palmarosa and from factories. [gel_st] The name is there because Europe requires companies to print it when the amount is above a small level, whatever its source. [gel_reg]"
+    ],
+    [
+     "Where can I smell it besides roses and perfume?",
+     "In a cup of Darjeeling, a black tea from India. A study found that geraniol and linalool play an important part in its aroma. There was more geraniol in the cup than in the dry leaves. [gel_dj]"
+    ],
+    [
+     "Does its smell change over time?",
+     "Yes, if left open to the air. Gildemeister's old handbook on fragrant oils says it takes up oxygen from the air and its fragrance suffers. [gel_g1] So close your perfume bottle well after each use."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Palmarosa",
+     "lexicon/palmarosa"
+    ],
+    [
+     "From the lexicon",
+     "Geranium",
+     "lexicon/geranium"
+    ],
+    [
+     "From the lexicon",
+     "Taif rose",
+     "lexicon/rose"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "linalyl-acetate": {
+  "srcs": [
+   "lya_st",
+   "lya_g1",
+   "lya_g3",
+   "lya_th",
+   "lya_or",
+   "lya_ll",
+   "lya_nu",
+   "lya_be",
+   "lya_el",
+   "lya_pp",
+   "lya_eu"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "اسمه بالعربي",
+    "Arabic name",
+    "أسيتات الليناليل، وله اسم ثاني: أسيتات اللينالول [lya_pp]",
+    "أسيتات الليناليل, also written أسيتات اللينالول [lya_pp]"
+   ],
+   [
+    "النوع",
+    "Type",
+    "مادة كيميائية أحادية، يعني مادة وحدة مو خلطة [lya_st]",
+    "A single chemical, not a blend [lya_st]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "الطبيعي: ينفصل من زيت مثل البرغموت. والمصنّع: من اللينالول [lya_st]",
+    "The natural kind is separated from an oil such as bergamot; the synthetic is made from linalool [lya_st]"
+   ],
+   [
+    "اسمه على العبوة",
+    "Name on the pack",
+    "<bdi dir=\"ltr\">Linalyl Acetate</bdi> [lya_eu]",
+    "Linalyl Acetate [lya_eu]"
+   ],
+   [
+    "اسم تجاري قديم من شركة Schimmel",
+    "Old trade name used by Schimmel",
+    "<bdi dir=\"ltr\">Bergamiol</bdi> [lya_g1]",
+    "Bergamiol [lya_g1]"
+   ],
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">3,7-dimethylocta-1,6-dien-3-yl acetate</bdi> [lya_st]",
+    "3,7-dimethylocta-1,6-dien-3-yl acetate [lya_st]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">115-95-7</bdi> [lya_st]",
+    "115-95-7 [lya_st]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₁₂H₂₀O₂</bdi> [lya_st]",
+    "C₁₂H₂₀O₂ [lya_st]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "سائل بدون لون [lya_st]",
+    "A colourless liquid [lya_st]"
+   ]
+  ],
+  "ar": {
+   "title": "أسيتات الليناليل: ريحة الإيرل قراي واللافندر | معجم نوتات",
+   "desc": "مادة تشمها في شاي إيرل قراي وفي اللافندر. ليش المقطّرين يستعجلون عليها، وكيف صارت سبب للغش، وليش النحل يختارها، وليش بدأ اسمها يطلع على علب العطور.",
+   "alt": "سائل شفاف في قارورة زجاج صغيرة، وجنبها حجر فاتح خشن",
+   "short": "أسيتات الليناليل مادة سائلة بدون لون، ريحتها حمضية منعشة بين البرغموت واللافندر. هي من أكثر المواد في زيت البرغموت، [lya_st] ومن أهم مواد زيت اللافندر. [lya_g1] صنّاع العطور يركّبون فيها ريحة البرغموت واللافندر، وتعطي العطور الشرقية انتعاش واضح. [lya_st] وغالبًا تلقاها في الزيوت مع اللينالول، [lya_pp] والمصنّع منها يطلع من اللينالول. [lya_st]",
+   "scent": "حمضي منعش، بين البرغموت واللافندر [lya_st]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "من كوب الشاي لعلبة العطر",
+     [
+      "تعرف ريحة شاي إيرل قراي؟ هذي ريحة البرغموت، وهو ثمرة حمضية يعطّرون الشاي بزيتها. وأسيتات الليناليل من أكثر المواد في هالزيت. [lya_th]",
+      "وإذا تحب الشاي ريحته أوضح، خذه ورق سايب مو أكياس. باحثين فحصوا 90 عيّنة إيرل قراي من 10 دول أوروبية، وطلع السايب فيه من هالمادة أكثر بـ66٪ من الأكياس. ولا تخزّنه وقت طويل، لأن ريحته تنقص. [lya_or]",
+      "وفي العطور تلقاها في أماكن ما تتوقعها. دار Le Labo تنشر مكوّنات 17 عطر في طقم عيّناتها، واسم Linalyl Acetate مكتوب في 15 منها. متوقع تلقاها في Bergamote 22 وLavande 31، بس هي موجودة حتى في Santal 33 اللي اسمه من الصندل. [lya_ll]"
+     ]
+    ],
+    [
+     "سباق مع الموية المغلية",
+     [
+      "هالمادة ما تتحمل. تخيّلها قطعتين ماسكة في بعض: لينالول وحمض الخل. [lya_st] الغلي الطويل في الموية يفك القطعتين، والريحة تضعف. [lya_g3]",
+      "وهذي كانت مشكلة مقطّرين اللافندر في جنوب فرنسا. كان الواحد منهم ينقل قِدره من مكان لمكان، يحط فيه الزهر والموية ويولّع النار تحته. الزيت يطلع، بس بعد غلي طويل راح فيه جزء من المادة. [lya_g3]",
+      "في 1905 فتحت شركة Schimmel مصنع هناك يمرّر البخار على الزهر بسرعة، بدل ما يغليه في الموية. وكانت الشركة مجرّبة الطريقتين على نفس الزهر: زيت البخار طلع أغنى، 50.9٪ من المادة وقريباتها، وزيت القِدر 44٪ بس. وكل ما كان التقطير أسرع، زادت النسبة. [lya_g3]"
+     ]
+    ],
+    [
+     "السعر كان عليها، فبدأ الغش",
+     [
+      "كتاب ألماني قديم عن الزيوت العطرية، كتبه Gildemeister وHoffmann، يقول إن قيمة زيت البرغموت من نسبة أسيتات الليناليل فيه. وتزيد النسبة كل ما استوت الثمرة. واللافندر مثله: ريحته وسعره يمشون معها. [lya_g3]",
+      "ولما صار السعر على رقم، طلع ناس يلعبون بالرقم. الفحص وقتها يقيس المادة وكل قريباتها مع بعض، وما يفرّق بينهم. فكانوا يضيفون للزيت مواد أرخص من نفس العايلة، والفحص يحسبها أسيتات الليناليل. [lya_g1] يكفي 2٪ من مادة مصنوعة من حمض الليمون عشان تزيد النسبة في الفحص 4.3 نقطة، يعني الـ30 تصير 34.3. [lya_g3]",
+      "والغش ما انتهى. في 2026 فحصت شركة NOW زيوت لافندر من 28 علامة تنباع في أمازون، وتقول إن 3 بس طابقت مواصفة اللافندر الأصلي. وانتبه: الشركة نفسها تبيع زيت لافندر، ومنتجها واحد من الثلاثة. [lya_nu]"
+     ]
+    ],
+    [
+     "النحل يختارها",
+     [
+      "فحص باحثين نوع من اللافندر، ولقوا إن زهرته لما تتفتح ينقص فيها اللينالول وتزيد أسيتات الليناليل. وفي هالوقت بالضبط يبدأ النحل يزورها. [lya_be]",
+      "وبعدها حطوا النحل عند مفرق فيه طريقين، واحد فيه ريحة وواحد بدون. مع أسيتات الليناليل راح للريحة قرابة 73٪ من النحل. ومع اللينالول 45٪، يعني كأنه ما جذبهم. أما زيت اللافندر كامل فجذب 87.5٪. [lya_be]",
+      "بس خشمنا غير عن النحل. في اختبار على 8 أشخاص مدرّبين، احتاجوا من أسيتات الليناليل قرابة 35 ضعف اللي يحتاجونه من اللينالول عشان يشمّونها. [lya_el]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "ليش بدأ اسم Linalyl Acetate يطلع على علب العطور؟",
+     "لأن أوروبا صارت تلزم الشركات تكتب اسم المادة إذا زادت عن نسبة بسيطة. والعلب اللي نزلت السوق هناك قبل نهاية يوليو 2026 بدون الاسم، مسموح تكمّل بيعها لين 31 يوليو 2028. فممكن تلقى علبتين من نفس العطر، وحدة فيها الاسم ووحدة بدونه. [lya_eu]"
+    ],
+    [
+     "وش الفرق بينها وبين اللينالول؟",
+     "اللينالول هو الأصل في التصنيع: يفاعلونه مع حمض الخل، فتطلع أسيتات الليناليل وريحتها بين البرغموت واللافندر. [lya_st] وغالبًا تلقاهم مع بعض في نفس الزيت. [lya_pp]"
+    ],
+    [
+     "هل اللي في عطري طبيعي أو مصنّع؟",
+     "ممكن يكون أي واحد، والاسم على العلبة ما يفرّق. [lya_eu] الطبيعي يفصلونه من زيت مثل البرغموت، والمصنّع يطلع من اللينالول. وفيه حل بالنص: ياخذون زيت اللافندر ويحوّلون اللينالول اللي فيه إلى أسيتات الليناليل. [lya_st]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "البرغموت",
+     "lexicon/bergamot"
+    ],
+    [
+     "من المعجم",
+     "اللافندر",
+     "lexicon/lavender"
+    ],
+    [
+     "من المعجم",
+     "اللينالول",
+     "lexicon/linalool"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Linalyl Acetate: Earl Grey and Lavender | Notat",
+   "desc": "You smell it in Earl Grey tea and lavender. Why distillers hurry over it, how it became a reason to cheat, why bees choose it and why boxes now name it.",
+   "alt": "A clear liquid in a small glass vial beside a rough pale stone",
+   "short": "Linalyl acetate is a colourless liquid with a fresh citrus smell between bergamot and lavender. It is one of the main components of bergamot oil [lya_st] and among the most important in lavender oil. [lya_g1] It freshens oriental perfumes and builds bergamot and lavender scents. [lya_st] It often occurs with linalool, [lya_pp] and the synthetic kind is made from it. [lya_st]",
+   "scent": "Fresh citrus, between bergamot and lavender [lya_st]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "From the teacup to the perfume box",
+     [
+      "Do you know the smell of Earl Grey tea? That is bergamot, a citrus fruit whose oil scents the tea. Linalyl acetate is one of the main compounds in that oil. [lya_th]",
+      "If you like your tea more fragrant, buy loose leaves, not bags. Researchers tested 90 Earl Grey samples from 10 European countries, and the loose tea held 66% more of this compound than the bags. Do not store it for long either, because the scent fades. [lya_or]",
+      "In perfume it turns up where you would not expect it. The house Le Labo publishes the ingredients of the 17 perfumes in its sample set, and 15 of them list Linalyl Acetate. You would expect it in Bergamote 22 and Lavande 31, but it is even in Santal 33, which is named after sandalwood. [lya_ll]"
+     ]
+    ],
+    [
+     "A race against boiling water",
+     [
+      "This compound is fragile. Picture two pieces holding on to each other: linalool and acetic acid, the acid in vinegar. [lya_st] Long boiling in water pulls them apart, and the scent weakens. [lya_g3]",
+      "That was the trouble for lavender distillers in the south of France. A distiller carried his still from place to place, filled it with flowers and water and lit a fire underneath. The oil came out, but after a long boil that had destroyed part of the compound. [lya_g3]",
+      "In 1905 the company Schimmel opened a factory there that passed steam through the flowers quickly instead of boiling them in water. The company had tried both ways on the same flowers: the steam oil came out richer, with 50.9% of this compound and its relatives, against 44% from the old still. The faster the distillation, the higher the share. [lya_g3]"
+     ]
+    ],
+    [
+     "It set the price, so people faked it",
+     [
+      "An old German work on fragrant oils, by Gildemeister and Hoffmann, says the value of bergamot oil comes from the linalyl acetate in it. The share rises as the fruit ripens. Lavender is the same: its scent and its price go with it. [lya_g3]",
+      "Once the price hung on a number, some people played with the number. The test of the day measured this compound and all its relatives together and could not tell them apart. So they added cheaper members of the family, and the test counted them as linalyl acetate. [lya_g1] Just 2% of a compound made from citric acid pushed the reading up by 4.3 points, so 30 became 34.3. [lya_g3]",
+      "The cheating has not ended. In 2026 the company NOW tested lavender oils of 28 brands sold on Amazon and says only 3 matched the standard for genuine lavender. Bear in mind that the company sells lavender oil itself, and its product is one of those three. [lya_nu]"
+     ]
+    ],
+    [
+     "The bees choose it",
+     [
+      "Researchers studied one variety of lavender and found that when its flower opens, linalool falls and linalyl acetate rises. That is just when bees begin to visit. [lya_be]",
+      "Then they put bees at a fork with two paths, one scented and one not. With linalyl acetate about 73% of the bees went to the scent. With linalool 45% did, so it hardly seemed to draw them. Whole lavender oil drew 87.5%. [lya_be]",
+      "Our noses are not like theirs. In a test, 8 trained people needed about 35 times as much linalyl acetate as linalool before they could smell it. [lya_el]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Why has Linalyl Acetate started to appear on perfume boxes?",
+     "Because Europe now makes companies name it above a very small amount. Boxes without the name that reached the market there before the end of July 2026 may go on selling until 31 July 2028. So you may find two boxes of the same perfume, one with the name and one without. [lya_eu]"
+    ],
+    [
+     "How does it differ from linalool?",
+     "In manufacture linalool is the starting point: reacted with acetic acid, the acid in vinegar, it gives linalyl acetate, which smells of bergamot and lavender. [lya_st] The two are usually found together in the same oil. [lya_pp]"
+    ],
+    [
+     "Is the one in my perfume natural or synthetic?",
+     "It could be either, and the name on the box does not tell them apart. [lya_eu] The natural kind is separated from an oil such as bergamot; the synthetic kind is made from linalool. There is a halfway route too: lavender oil is taken and the linalool in it is turned into linalyl acetate. [lya_st]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Bergamot",
+     "lexicon/bergamot"
+    ],
+    [
+     "From the lexicon",
+     "Lavender",
+     "lexicon/lavender"
+    ],
+    [
+     "From the lexicon",
+     "Linalool",
+     "lexicon/linalool"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "benzyl-acetate": {
+  "srcs": [
+   "bza_st",
+   "bza_gs",
+   "bza_ia",
+   "bza_fe",
+   "bza_jf",
+   "bza_ce",
+   "bza_la",
+   "bza_qu",
+   "bza_de",
+   "bza_wg",
+   "bza_te",
+   "bza_ra",
+   "bza_sp",
+   "bza_eb",
+   "bza_bee",
+   "bza_di",
+   "bza_reg",
+   "bza_fr",
+   "bza_pp"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "اسمه بالعربي",
+    "Arabic name",
+    "أسيتات البنزيل، وكذلك إيثانوات البنزيل [bza_pp]",
+    "أسيتات البنزيل, also إيثانوات البنزيل [bza_pp]"
+   ],
+   [
+    "النوع",
+    "Type",
+    "مادة كيميائية أحادية، يعني مادة وحدة مو خلطة [bza_st]",
+    "A single chemical, not a blend [bza_st]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تفاعل كحول البنزيل مع حمض الخل، ومعهم حمض قوي مثل الكبريتيك. وممكن يستخلصونها من الياسمين أو الإيلنغ [bza_st]",
+    "Benzyl alcohol reacted with acetic acid, with a strong acid such as sulphuric acid. It can also be extracted from jasmine or ylang-ylang [bza_st]"
+   ],
+   [
+    "من أسمائها على العبوات والقوائم",
+    "Also listed as",
+    "<bdi dir=\"ltr\">benzyl ethanoate, phenylmethyl acetate</bdi> [bza_st]",
+    "benzyl ethanoate, phenylmethyl acetate [bza_st]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">140-11-4</bdi> [bza_st]",
+    "140-11-4 [bza_st]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₉H₁₀O₂</bdi> [bza_st]",
+    "C₉H₁₀O₂ [bza_st]"
+   ],
+   [
+    "شكلها",
+    "What it looks like",
+    "سائل بدون لون [bza_st]",
+    "A colourless liquid [bza_st]"
+   ]
+  ],
+  "ar": {
+   "title": "أسيتات البنزيل: ياسمين ولا موز؟ | معجم نوتات",
+   "desc": "مادة يشمها واحد موز وواحد مزيل مناكير، وهي جزء كبير من زيت الياسمين. وفي 1899 دخلت في وصفة ياسمين من أربع مواد.",
+   "alt": "سائل صافي بدون لون في قارورة زجاج صغيرة، وجنبها حجر أملس فاتح",
+   "short": "أسيتات البنزيل مادة كيميائية وحدة، يعني مو خلطة. [bza_st] هي سائل بدون لون، وريحتها زهر حلو فيه فاكهة وياسمين. [bza_gs] تلقاها طبيعية في خلاصات الياسمين والفل وزهرة الإيلنغ، واليوم يصنعونها من كحول البنزيل وحمض الخل. [bza_st] وهي منتشرة في عطور الصابون والمنظفات والبخور. [bza_ia]",
+   "scent": "زهر حلو منعش، فيه فاكهة وياسمين [bza_gs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "في الصابون، وفي حديقة بالليل",
+     [
+      "يمكن شميتها اليوم وأنت تغسل يدينك. أسيتات البنزيل منتشرة في عطور الصابون والمنظفات والبخور، حسب تقرير من وكالة تابعة لمنظمة الصحة العالمية. [bza_ia] وفي 1989 نشر رونالد فين، نائب رئيس شركة العطور IFF، نتيجة فحص عطور صابون من السوق: لقوها في 85٪ منها بنسبة تزيد عن 1٪، وهذا بدون عطور شركته. [bza_fe]",
+      "وإذا مريت بالليل جنب شجرة مسك الليل، فهي في الهوا حولك. الشجرة لها اسم ثاني: ملكة الليل. [bza_jf] زهرها مقفل بالنهار، ويفتح بالليل وتطلع ريحته. باحثين من جامعة تشنغدو للتقنية في الصين قاسوا مواد ريحته كل ساعتين من المغرب للصبح. وصلت أعلى شي نص الليل، قرابة 14 ضعف اللي كانت عليه الساعة 6 الصبح. وأسيتات البنزيل من المواد الرئيسية فيها. [bza_ce]"
+     ]
+    ],
+    [
+     "موز ولا مزيل مناكير؟",
+     [
+      "في دراسة من 2025 شمّ 1,227 شخص مواد عطرية، كل مادة لحالها، ووصفوها بكلامهم. وكل المشاركين شمّوا أسيتات البنزيل. [bza_la] قرابة 250 منهم قالوا: مزيل مناكير. وقرابة 170 قالوا: موز أو فاكهة ثانية. [bza_qu]",
+      "مين الصح؟ الاثنين. الباحثة أنتونيه بيرلينغ، من فريق الدراسة، تقول إن المادة موجودة في الموز وفي مزيل المناكير، وإن كل واحد يعرف الريحة من المكان اللي تعوّد يشمها فيه. [bza_qu]",
+      "أما أهل العطور فيقولون ريحتها زهر وفاكهة وياسمين. [bza_gs] المرة الجاية إذا شميت صابون ياسمين، اسأل اللي جنبك: وش تذكّرك فيه هالريحة؟"
+     ]
+    ],
+    [
+     "وصفة ياسمين من 1899",
+     [
+      "كيلو واحد من زيت الياسمين كان يحتاج 1,000 كيلو زهر، ويكلّف قرابة 3,000 مارك. هذا كلام شركة Heine & Co الألمانية في براءة اختراع من مارس 1899. [bza_de] وعشان تتخيل المبلغ: متوسط أجر العامل والموظف الألماني في الصناعة والتجارة والنقل كان 784 مارك في سنة 1900 كلها. [bza_wg] حسبناها، وطلع الكيلو بأجر قرابة أربع سنين.",
+      "الشركة حللت الزيت، ولقت إن أكبر جزء فيه أسيتات البنزيل. فكتبت وصفة ياسمين من أربع مواد: 55٪ أسيتات البنزيل، و20٪ كحول البنزيل، و15٪ أسيتات الليناليل، و10٪ لينالول. وقالت إن خلطتها قريبة جدًا من الزيت الطبيعي. [bza_de]",
+      "واليوم يصنعون أسيتات البنزيل بتفاعل كحول البنزيل مع حمض الخل، ومعهم حمض قوي مثل الكبريتيك يسرّع التفاعل. وممكن يستخلصونها من زهر الياسمين أو الإيلنغ. [bza_st]"
+     ]
+    ],
+    [
+     "لحالها ما تصير ياسمين",
+     [
+      "شاي الياسمين شاي أخضر يشرب ريحته من زهر الياسمين. وفي دراسة صينية من 2026 كانت كمية أسيتات البنزيل فيه قرابة 200 ضعف الشاي الأخضر العادي. [bza_te]",
+      "بعدها ركّب الباحثين ريحة الشاي من مواد جاهزة، وشالوا منها أسيتات البنزيل بس. 17 من 24 شخص انتبهوا للفرق. ثم سوّوا العكس: أضافوها لحالها على ريحة شاي أخضر عادي. صارت ريحة الزهر أقوى، بس ما ذكّرتهم بالياسمين. اللي ذكّرهم بالياسمين مادة ثانية، اسمها ألفا فارنيسين. [bza_te]",
+      "وفي العطور تلقاها مع الياسمين نفسه. مثال: عطر Rallet Nº1 من شغل إرنست بو، صانع شانيل رقم 5. ثلاثة باحثين فحصوا قارورة منه إنتاجها بين 1926 و1930، ويرجّحون إن شانيل رقم 5 تطوّر منه. التركيبة اللي أعادوا بناها فيها أسيتات البنزيل، ومعها خلاصة ياسمين مركّزة. [bza_ra]"
+     ]
+    ],
+    [
+     "ريحة تنادي نحل، وتحذّر نحل",
+     [
+      "في أمريكا الاستوائية زهرة اسمها Spathiphyllum cannifolium، وقرابة 80٪ من ريحتها أسيتات البنزيل. وهي من مجموعة نباتات تجذب نحل الأوركيد بريحتها، والريحة نفسها هي اللي يجي يجمعها. [bza_sp] ذكور هالنحل تجمع الروائح من الزهور وغيرها، وتخلط منها «عطر» خاص، وتنشره وقت التزاوج. [bza_eb]",
+      "وفي آسيا المادة نفسها إنذار. باحثين من حديقة نباتات في جنوب الصين لقوا إن نحل العسل الآسيوي إذا أحد هاجمه يطلّع ريحة تحذير، وأسيتات البنزيل من أهم موادها. وأنواع نحل ثانية تلقطها وتبتعد عن المكان. [bza_bee]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "في أي عطر أشمها؟",
+     "ابحث عن عطر فيه ياسمين أو فل. مثلًا، دار ديور تقول إن عطرها J'adore فيه الاثنين. [bza_di] وخلاصات الزهرتين فيها أسيتات البنزيل طبيعيًا. [bza_st] بس اسمها مو مكتوب في قائمة مكونات العطر على موقع الدار. [bza_di] وما لقيناها في قائمة المواد اللي أوروبا تلزم الشركات تكتب اسمها. [bza_reg] يعني غياب الاسم مو دليل إنها غايبة."
+    ],
+    [
+     "هل هي طبيعية ولا مصنّعة؟",
+     "ممكن هذا وممكن هذا. الطبيعية يستخلصونها من زهر مثل الياسمين والنرجس، والمصنّعة تنعمل في المصنع. وهي نفس المادة في الحالتين. [bza_st]"
+    ],
+    [
+     "وش يركب معها في العطر؟",
+     "ScenTree، موقع متخصص في مواد العطور، يقول إنها تدخل في تركيب ريحة الياسمين والإيلنغ. [bza_st] ومتجر Fraterworks يذكر كذلك التوبيروز والغاردينيا، ويقول إنها تربط أول ريحة تطلع من العطر باللي بعدها. [bza_fr]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الياسمين",
+     "lexicon/jasmine"
+    ],
+    [
+     "من المعجم",
+     "الفل",
+     "lexicon/sambac"
+    ],
+    [
+     "من المعجم",
+     "الهيديون",
+     "lexicon/hedione"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Benzyl acetate: jasmine or banana? | Notat",
+   "desc": "Some people smell banana, others nail polish remover, yet this material is a large part of jasmine oil. In 1899 it went into a four-part jasmine recipe.",
+   "alt": "A clear, colourless liquid in a small glass vial beside a smooth pale stone",
+   "short": "Benzyl acetate is a single chemical: one molecule, not a blend. [bza_st] It is a colourless liquid with a sweet floral smell, fruity and jasmine-like. [bza_gs] It occurs naturally in extracts of jasmine, sambac and ylang-ylang, and today it is made from benzyl alcohol and acetic acid. [bza_st] It is widespread in soap, detergent and incense fragrances. [bza_ia]",
+   "scent": "Sweet, fresh floral, with fruit and jasmine [bza_gs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "In the soap, and in a garden at night",
+     [
+      "You may have smelled it today while washing your hands. Benzyl acetate is widespread in soap, detergent and incense fragrances, says a report from a World Health Organization agency. [bza_ia] In 1989 Ronald Fenn, a vice president of the fragrance company IFF, published a survey of soap fragrances on the market. It was in 85% of them at more than 1%, not counting his own company's fragrances. [bza_fe]",
+      "And if you pass a night-blooming cestrum after dark, it is in the air around you. In Arabic the shrub is called night musk, or queen of the night. [bza_jf] Its flowers stay closed by day, then open at night and give off their scent. Researchers at Chengdu University of Technology in China measured its scent compounds every two hours from evening to morning. They peaked at midnight, at about 14 times the level at 6 in the morning. Benzyl acetate is one of the main ones. [bza_ce]"
+     ]
+    ],
+    [
+     "Banana or nail polish remover?",
+     [
+      "In a 2025 study 1,227 people smelled scent materials, one material at a time, and described them in their own words. Every one of them smelled benzyl acetate. [bza_la] About 250 of them said nail polish remover. About 170 said banana or another fruit. [bza_qu]",
+      "Who is right? Both. Antonie Bierling, one of the researchers, says the material is present in bananas and in nail polish remover. Each of us knows a smell from the place where we usually meet it. [bza_qu]",
+      "People in the fragrance trade describe it as floral, fruity and jasmine-like. [bza_gs] Next time you smell a jasmine soap, ask the person beside you what it reminds them of."
+     ]
+    ],
+    [
+     "A jasmine recipe from 1899",
+     [
+      "One kilo of jasmine oil used to take 1,000 kilos of flowers and cost about 3,000 marks. So said the German company Heine & Co in a patent dating from March 1899. [bza_de] To put that in perspective: average pay in German industry, trade and transport was 784 marks for the whole of 1900. [bza_wg] By our sums the kilo came to nearly four years' pay.",
+      "The company analysed the oil and found that its largest part was benzyl acetate. So it wrote a jasmine recipe with four materials: 55% benzyl acetate, 20% benzyl alcohol, 15% linalyl acetate and 10% linalool. It said the mixture came very close to the natural oil. [bza_de]",
+      "Today benzyl acetate is made by reacting benzyl alcohol with acetic acid, with a strong acid such as sulphuric acid to speed the reaction. It can also be extracted from jasmine or ylang-ylang flowers. [bza_st]"
+     ]
+    ],
+    [
+     "On its own it is not jasmine",
+     [
+      "Jasmine tea is green tea that has soaked up the scent of jasmine flowers. A Chinese study in 2026 found about 200 times more benzyl acetate in it than in plain green tea. [bza_te]",
+      "The researchers then rebuilt the smell of the tea from ready-made materials and left out benzyl acetate alone. 17 of 24 people noticed the difference. Then they did the reverse: they added it alone to the smell of plain green tea. The floral smell grew stronger, but it did not remind them of jasmine. What did was another material, alpha-farnesene. [bza_te]",
+      "In perfume you find it beside jasmine itself. One example is Rallet Nº1 by Ernest Beaux, the maker of Chanel No. 5. Three researchers analysed a bottle made between 1926 and 1930, and think No. 5 was most likely developed from it. The formula they rebuilt holds benzyl acetate together with a concentrated jasmine extract. [bza_ra]"
+     ]
+    ],
+    [
+     "A scent that calls some bees and warns others",
+     [
+      "Spathiphyllum cannifolium is a flower of the American tropics, and about 80% of its scent is benzyl acetate. It belongs to a group of plants that draw orchid bees with scent, and the scent itself is what the bees come to collect. [bza_sp] The males gather scents from flowers and elsewhere, blend them into a 'perfume' of their own, and release it while courting. [bza_eb]",
+      "In Asia the same material is an alarm. Researchers at a botanical garden in southern China showed that the Asian honey bee, when attacked, gives off an alarm scent, and benzyl acetate is one of its most important parts. Other bee species pick it up and keep away from the spot. [bza_bee]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which perfume can I smell it in?",
+     "Look for a perfume with jasmine or sambac, the Arabian jasmine. Dior, for example, says its J'adore has both. [bza_di] Extracts of both flowers naturally contain benzyl acetate. [bza_st] Yet its name is not in the ingredient list on the house's website. [bza_di] And we did not find it among the materials that the EU regulation requires to be named. [bza_reg] So a missing name is no proof that it is absent."
+    ],
+    [
+     "Is it natural or synthetic?",
+     "It can be either. The natural kind is extracted from flowers such as jasmine and narcissus, and the synthetic kind is made in a factory. It is the same material either way. [bza_st]"
+    ],
+    [
+     "What goes with it in a perfume?",
+     "ScenTree, a site on perfumery materials, says it is used to build jasmine and ylang-ylang scents. [bza_st] The shop Fraterworks also names tuberose and gardenia, and says it links the opening of a perfume to its heart. [bza_fr]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Jasmine",
+     "lexicon/jasmine"
+    ],
+    [
+     "From the lexicon",
+     "Sambac",
+     "lexicon/sambac"
+    ],
+    [
+     "From the lexicon",
+     "Hedione",
+     "lexicon/hedione"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "lavandin": {
+  "srcs": [
+   "lvn_kew",
+   "lvn_p1",
+   "lvn_p2",
+   "lvn_mou",
+   "lvn_smg",
+   "lvn_fam",
+   "lvn_cul",
+   "lvn_iff",
+   "lvn_arc",
+   "lvn_rob",
+   "lvn_eden",
+   "lvn_ffe",
+   "lvn_giv",
+   "lvn_eu",
+   "lvn_say"
+  ],
+  "origin": [
+   "من جنوب شرق فرنسا إلى شمال شرق إسبانيا [lvn_kew]",
+   "South-east France to north-east Spain [lvn_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي من نبتة هجينة [lvn_iff]",
+    "A single natural oil from a hybrid plant [lvn_iff]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الزهر والسيقان بالموية [lvn_iff]، والمُطلَق بمذيب ثم كحول [lvn_rob]",
+    "Flowers and stems distilled with water [lvn_iff]; the absolute by solvent, then alcohol [lvn_rob]"
+   ]
+  ],
+  "ar": {
+   "title": "اللافندين: يمكن هو اللي تشمه في صابونك | معجم نوتات",
+   "desc": "اللافندين هجين بين اللافندر ونبتة قريبة منه، وممكن يكون هو اللي تشمه في صابونك. قصة المزارع غروسو، وكيف تفرّق بينهم بالعين، وكيف يطلع زيته.",
+   "alt": "سنابل لافندين بنفسجية طويلة على سيقان متفرعة",
+   "short": "اللافندين زيت طبيعي أحادي، يعني من نبتة وحدة مو خلطة، يتقطر من زهرها وسيقانها. [lvn_iff] والنبتة هجين طلع لحاله بين اللافندر ونوع قريب منه اسمه لافندر السنبلة، [lvn_p1] وموطنها من جنوب شرق فرنسا إلى شمال شرق إسبانيا. [lvn_kew] ريحته أعشاب منعشة قريبة من اليوكالبتوس، [lvn_arc] وأغلب استعماله في المنظفات والصابون. [lvn_fam]",
+   "scent": "أعشاب منعشة، قريبة من اليوكالبتوس [lvn_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "صابون «اللافندر» اللي في البيت",
+     [
+      "غسلت يدك بصابون مكتوب عليه لافندر؟ ممكن اللي شميته لافندين. هالكلام من مراجعة علمية نزلت في 2023 عن هالنبتة. [lvn_p2]",
+      "زيت اللافندر الأصلي أغلبه للعطور الراقية ومستحضرات التجميل والعلاج بالروائح. وزيت اللافندين أرخص بكثير وكميته أكبر، فتلقاه في الصابون ومعطرات البيت، وأكثر شي في المنظفات. [lvn_fam]",
+      "تبي تعرف؟ اقرأ المكوّنات على العلبة. إذا لقيت Lavandula Hybrida Oil فهذا لافندين. [lvn_eden] بس مو كل ملصق يوضّح: الاتحاد الأوروبي يجمع زيته وزيت اللافندر تحت اسم واحد، Lavandula Oil/Extract. [lvn_eu]"
+     ]
+    ],
+    [
+     "نبتة ما تجيب بذور",
+     [
+      "في جبال جنوب فرنسا ينبت اللافندر فوق، وينبت لافندر السنبلة تحت. وبينهم ارتفاع يلتقي فيه الاثنين، ومن تلقيحهم يطلع اللافندين. [lvn_mou]",
+      "بس الهجين عقيم، ما له بذور تنزرع. فإذا بغوا نبتة جديدة قصوا غصن من القديمة وغرسوه. [lvn_cul] والنحّالين ينقلون خلاياهم لحقوله وقت الزهر، ويطلع منه عسل. [lvn_cul]"
+     ]
+    ],
+    [
+     "غروسو، المزارع اللي لقى الصنف اللي يتحمّل",
+     [
+      "في الستينات بدت حقول اللافندين في فرنسا تصفرّ وتموت قبل وقتها، وما عرفوا لها علاج. كان أغلبها من صنف واحد اسمه أبريال، وعمر الحقل نزل من 10 أو 15 سنة إلى 5 أو 6. [lvn_mou]",
+      "بعدها لاحظ مزارع من قرية صغيرة نبتات سليمة وسط حقل يموت. أخذ منها أغصان وزرعها، وطلعت قوية وزيتها أكثر. وصاروا جيرانه يجونه يطلبون من أغصانها. [lvn_mou] اسمه بيير غروسو، والصنف على اسمه. [lvn_smg]",
+      "واليوم غروسو أكثر صنف لافندين مزروع في فرنسا، لأن زيته كثير ويتحمل هالمرض أكثر من غيره. [lvn_fam] بس فيه عيب واحد: ريحته أخشن من أبريال وأقرب للخشب، حسب مقال نزل في 1980. [lvn_mou]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1828",
+        "أول وصف منشور للنبتة، في كتاب عن نباتات فرنسا [lvn_p1]"
+       ],
+       [
+        "أول العشرينات",
+        "البروفيسور أبريال يكتشف الصنف اللي انسمى عليه [lvn_mou]"
+       ],
+       [
+        "1972",
+        "ظهور صنف غروسو [lvn_p1]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "من الحقل للزيت",
+     [
+      "في هضبة فالنسول الفرنسية يبدأ القطف قرابة 10 يوليو، ويخلص مع نهاية الشهر. ينتظرون لين يذبل ثلاثة أرباع الزهر. [lvn_cul]",
+      "في وحدة من الطرق يفرمون الزرع وهو أخضر، قطع طولها من 3 إلى 5 سنتيمتر، ويقطّرونه على طول. [lvn_cul]",
+      "وكم يحتاج كيلو الزيت؟ شركة IFF تقول قرابة 80 كيلو من النبات. [lvn_iff] ووزارة الثقافة الفرنسية تقول قرابة 40 كيلو للّتر الواحد، واللافندر الأصلي يحتاج 140 كيلو. [lvn_cul] الرقمين بعيدين عن بعض، ولا واحد من المصدرين وضّح ليش.",
+      "وله مستخلص ثاني اسمه المُطلَق (absolute): يسحبون الريحة من الزهر بمذيب، ثم ينقّونها بالكحول. [lvn_rob] ويطلع أخضر غامق ولزج، والزيت لونه أصفر فاتح. [lvn_p2]"
+     ]
+    ],
+    [
+     "حقول كثيرة، وزيت فايض",
+     [
+      "لما ارتفع سعره زرعوه بكثرة، لين صار الزيت أكثر من اللي يشتريه السوق. ومن 2019 والأسعار نازلة، وهالشي ممكن خلّى مزارعين يتركون جزء من حقولهم بدون حصاد. [lvn_fam]",
+      "والجو له دور بعد. صيف 2017 الجاف قتل عدد من النبتات في فالنسول. [lvn_cul]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "كيف أفرّق بين اللافندر واللافندين إذا شفتهم؟",
+     "شوف عود الزهر. في اللافندر العود ما يتفرع، وفوقه سنبلة قصيرة ومرصوصة. وفي اللافندين العود يتفرع، ونبتته أكبر وورقها أعرض. [lvn_p1] ودار العطور Ffern تقول إن كل ساق في صنف غروسو عليها 3 سنابل. [lvn_ffe]"
+    ],
+    [
+     "في أي عطر ألقاه؟",
+     "من الأمثلة Freedom الرجالي من Tommy Hilfiger. صانعة العطر ماري بيير جوليان قالت في 2013 إنها خلطت فيه اللافندر مع اللافندين، لأن اللافندين يعطي العطر انتعاش قوي. [lvn_giv] وما تأكدنا إن العطر لسه ينباع."
+    ],
+    [
+     "هل ينزرع اللافندين في السعودية؟",
+     "ما لقينا مصدر يأكد. فيه مزارع لافندر على جبال الشفا والهدا في الطائف، ويسمونه هناك الضرم. [lvn_say] بس الخبر ما حدد هل هو لافندر ولا لافندين."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللافندر",
+     "lexicon/lavender"
+    ],
+    [
+     "من المعجم",
+     "اليوكالبتوس",
+     "lexicon/eucalyptus"
+    ],
+    [
+     "من المعجم",
+     "الفوجير",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Lavandin: Maybe the Smell of Your Soap | Notat",
+   "desc": "Lavandin is a hybrid of lavender and a close relative, and may be what you smell in your soap. The farmer Grosso, how to tell them apart, how the oil is made.",
+   "alt": "Tall purple lavandin spikes on branched stems",
+   "short": "Lavandin is a single natural oil, from one plant and not a blend, distilled from its flowers and stems. [lvn_iff] The plant is a hybrid that arose by itself between lavender and a close relative, spike lavender, [lvn_p1] native from south-east France to north-east Spain. [lvn_kew] It smells of fresh herbs, close to eucalyptus, [lvn_arc] and goes mostly into detergents and soap. [lvn_fam]",
+   "scent": "Fresh herbs, close to eucalyptus [lvn_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The 'lavender' soap at home",
+     [
+      "Washed your hands with a soap marked lavender? What you smelled may have been lavandin. So says a scientific review of the plant published in 2023. [lvn_p2]",
+      "True lavender oil goes mainly to fine perfume, cosmetics and aromatherapy. Lavandin oil is far cheaper and more plentiful, so you meet it in soap, home fragrance and, above all, detergents. [lvn_fam]",
+      "Want to know? Read the ingredients on the pack. If you find Lavandula Hybrida Oil, that is lavandin. [lvn_eden] Not every label makes it clear, though: the EU puts its oil and lavender oil under one name, Lavandula Oil/Extract. [lvn_eu]"
+     ]
+    ],
+    [
+     "A plant with no seeds",
+     [
+      "In the mountains of southern France lavender grows higher up and spike lavender lower down. Between them lies a height where both meet, and their crossing gives lavandin. [lvn_mou]",
+      "But the hybrid is sterile, with no seeds to sow. For a new plant, growers cut a branch from an old one and plant it. [lvn_cul] Beekeepers move their hives to its fields at flowering time, and honey comes of it. [lvn_cul]"
+     ]
+    ],
+    [
+     "Grosso, the farmer who found the tough one",
+     [
+      "In the 1960s France's lavandin fields began to yellow and die early, and no one had a cure. Most were of one variety, Abrial, and the life of a field fell from 10 or 15 years to 5 or 6. [lvn_mou]",
+      "Then a farmer from a small village noticed healthy plants in the middle of a dying field. He took cuttings and planted them, and they proved sturdy and richer in oil. Neighbours came asking for some. [lvn_mou] His name was Pierre Grosso, and the variety carries it. [lvn_smg]",
+      "Today Grosso is the most widely grown lavandin in France, because it gives plenty of oil and stands up to that disease better than the others. [lvn_fam] It has a drawback: it smells rougher and woodier than Abrial, according to an article from 1980. [lvn_mou]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1828",
+        "First published description of the plant, in a book on the flora of France [lvn_p1]"
+       ],
+       [
+        "Early 1920s",
+        "Professor Abrial discovers the variety that bears his name [lvn_mou]"
+       ],
+       [
+        "1972",
+        "The Grosso variety is introduced [lvn_p1]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "From field to oil",
+     [
+      "On the Valensole plateau in France, cutting starts around 10 July and ends with the month. Growers wait until three quarters of the flowers have faded. [lvn_cul]",
+      "One method chops the crop while green, into pieces 3 to 5 centimetres long, and sends it straight to distilling. [lvn_cul]",
+      "How much plant for a kilo of oil? The company IFF says about 80 kilos. [lvn_iff] The French Ministry of Culture says about 40 kilos for one litre, against 140 kilos for true lavender. [lvn_cul] The two figures are far apart, and neither source says why.",
+      "There is a second extract, called the absolute: the scent is drawn from the flowers with a solvent, then purified with alcohol. [lvn_rob] It comes out dark green and viscous, while the oil is pale yellow. [lvn_p2]"
+     ]
+    ],
+    [
+     "Plenty of fields, too much oil",
+     [
+      "When its price rose, growers planted so much that there was more oil than the market would buy. Prices have been falling since 2019, and that may have led some growers to leave part of their fields uncut. [lvn_fam]",
+      "The weather plays a part too. The dry summer of 2017 killed a number of plants at Valensole. [lvn_cul]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do I tell lavender from lavandin by eye?",
+     "Look at the flower stem. In lavender it does not branch, and it ends in a short, compact spike. In lavandin it branches, and the plant is larger with broader leaves. [lvn_p1] The perfume house Ffern says each stem of the Grosso variety carries 3 flower heads. [lvn_ffe]"
+    ],
+    [
+     "Which perfume has it?",
+     "One example is Freedom for men by Tommy Hilfiger. Its perfumer, Marypierre Julien, said in 2013 that she combined lavender and lavandin in it because lavandin brings a lot of freshness. [lvn_giv] We have not confirmed that it is still on sale."
+    ],
+    [
+     "Is lavandin grown in Saudi Arabia?",
+     "We found no source that confirms it. There are lavender farms on the Shafa and Hada mountains in Taif, where people call it dhurm. [lvn_say] But the report does not say whether it is lavender or lavandin."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Lavender",
+     "lexicon/lavender"
+    ],
+    [
+     "From the lexicon",
+     "Eucalyptus",
+     "lexicon/eucalyptus"
+    ],
+    [
+     "From the lexicon",
+     "Fougère",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "tonka": {
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "مادة طبيعية وحدة (خلاصة بذور)، مو أكورد ولا خلطة [ton_st]",
+    "A single natural material (an extract of seeds), not an accord or a blend [ton_st]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "بالمذيبات من البذور الناشفة، ثم غسيل بالكحول. والتقطير بالبخار ما يعطي زيت تقريبًا [ton_st][ton_bean]",
+    "With solvents from the dried seeds, then an alcohol wash. Steam distillation gives hardly any oil [ton_st][ton_bean]"
+   ]
+  ],
+  "srcs": [
+   "ton_kew",
+   "ton_abs",
+   "ton_bean",
+   "ton_st",
+   "ton_giv",
+   "ton_gtr",
+   "ton_gfo",
+   "ton_dsm",
+   "ton_osm",
+   "ton_jst",
+   "ton_emb",
+   "ton_pie",
+   "ton_cary",
+   "ton_amo",
+   "ton_nah"
+  ],
+  "origin": [
+   "شمال أمريكا الجنوبية لين شمال البرازيل وغربها [ton_kew]",
+   "Northern South America to northern and western Brazil [ton_kew]"
+  ],
+  "ar": {
+   "title": "حبوب التونكا: البذرة اللي يطلع عليها بياض | معجم نوتات",
+   "desc": "التونكا بذرة من غابات أمريكا الجنوبية، ريحتها عشب ناشف ولوز وفانيلا. كيف تنجمع، ووش البياض اللي عليها، وليش مو كل عطر مكتوب عليه تونكا فيه الحبة.",
+   "alt": "حبوب تونكا سوداء مجعّدة، وعلى بعضها بلورات بيضاء",
+   "short": "التونكا مادة طبيعية وحدة، مو خلطة: بذور شجرة Dipteryx odorata من شمال أمريكا الجنوبية. [ton_kew] ريحتها حلوة ودافية: عشب ناشف، ومعه لمسة كراميل وبرقوق مجفف. [ton_abs] وصناعة العطور تستخدم المطلق، يعني خلاصة مركّزة تطلع بالمذيبات، في العطور العنبرية والفوجير، [ton_st] وهي عايلة من ركايزها اللافندر والكومارين. [ton_osm]",
+   "scent": "عشب ناشف حلو ودافي، مع كراميل وبرقوق مجفف [ton_abs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "تعرف ريحتها قبل اسمها",
+     [
+      "يمكن ما قد مسكت حبة تونكا بيدك، بس الغالب إن ريحتها مرّت عليك. شركة Givaudan، من كبار صنّاع الروائح، تقول إنها حاضرة بقوة في عطرين مشهورين: «أنجل» من Thierry Mugler و«لو مال» من Jean Paul Gaultier. [ton_gtr]",
+      "ووصلت حتى للعطور الزيتية في الخليج. دار أمواج العُمانية عندها دهن عطر اسمه «تونكا مسفاة»: يبدأ بالزعفران، وبعده الفانيلا، وآخره التونكا. [ton_amo]"
+     ]
+    ],
+    [
+     "ينتظرونها لين تنزل من نفسها",
+     [
+      "الشجرة ترتفع من 20 إلى 30 متر، وثمرها ما ينقطف من فوق. ينتظرون الثمرة لين تنزل على الأرض، ويكسرون قشرتها بحجر أو مطرقة، ويطلّعون منها بذرة وحدة. والبذرة تتجعّد إذا نشفت. [ton_giv]",
+      "في فنزويلا يسمونها «سارابيا». وأيام عزّ تجارتها كانت العايلة كلها تنتقل للغابة من فبراير إلى مايو: الرجال يكسرون القشر، والحريم والعيال يطلّعون الحبوب. [ton_jst]",
+      "وعشان تطلع الريحة ينقعون الحبوب في مذيب، فيعطيهم خلاصة أولى اسمها الريزينويد. بعدها يغسلونها بالكحول ويبردونها عشان ينفصل الشمع، ويبخّرون الكحول، والباقي هو المطلق. [ton_st]",
+      "وكم حبة يحتاج كيلو المطلق؟ شركة dsm-firmenich تقول قرابة 10,500 حبة، ووزن الحبة 2 غرام. [ton_dsm] والأوزموتيك، أرشيف العطور في فرنسا، تقول إن المطلق من 10 إلى 15٪ من وزن الحبوب، يعني بحسابنا من 3,300 إلى 5,000 حبة. [ton_osm]"
+     ]
+    ],
+    [
+     "البياض اللي على الحبة",
+     [
+      "بعد التنشيف ينقعون الحبوب في كحول أو روم من 12 إلى 24 ساعة. تنتفخ، ثم تنكمش وهي تنشف، ويطلع على سطحها بياض يلمع. هذا البياض بلورات الكومارين، المادة اللي وراء ريحة العشب الناشف في التونكا. [ton_bean]",
+      "الزبون يحب هالمنظر، بس خبير المواد العطرية Arctander يقول إنه مو علامة جودة. وفيه من كان يغش: يبيّض الحبوب بكومارين مصنّع. [ton_bean]"
+     ]
+    ],
+    [
+     "من دولاب الملابس إلى العطر",
+     [
+      "في البداية كان أغلب استعمالها كريحة للدواليب: يطحنونها ويحطونها في أكياس صغيرة بين المفارش. [ton_osm] وكانوا يطردون فيها العث عن الدواليب، ويغطون فيها ريحة زيت كبد الحوت. [ton_bean]",
+      "وفي كتاب من عام 1857 حذّر صانع العطور Piesse من كثرتها. الناس كانت تعرف ريحتها من علب النشوق، وهو تبغ مطحون يستنشقونه، فإذا زادت في عطرك قالوا: ريحتك نشوق! [ton_pie]",
+      "واليوم صارت معروفة عند الحلوانيين كذلك. [ton_osm] لكن أمريكا منعتها كمكوّن في الأكل من عام 1954، بسبب الكومارين. [ton_jst]"
+     ]
+    ],
+    [
+     "شجرة صلبة، ولها قريبة تستفيد من البرق",
+     [
+      "في غابات بنما شجرة من نفس الجنس اسمها Dipteryx oleifera. الباحثون تابعوا 9 أشجار منها ضربها البرق، وعاشت كلها، واستفادت: راحت عنها أغلب النباتات المتسلقة، وماتت أشجار حولها كانت تزاحمها على الضو. وهذي نوع ثاني، مو شجرة التونكا اللي في العطور. [ton_cary]",
+      "أما شجرة التونكا فالناس تبي خشبها كذلك، لأنه ثقيل وصلب. [ton_emb] وفي حوض نهر كاورا في فنزويلا، 92 عايلة دخلت في اتفاق يحمي الغابة، وبالمقابل صار لحبوبها مشتري مضمون. هذا كلام Givaudan، وهي المشتري. [ton_gfo]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "إذا مكتوب على العطر «تونكا»، هل فيه الحبة نفسها؟",
+     "مو شرط. صانع العطور فرانسيس كوركدجيان يقول إن الكومارين المصنّع هو المختار في أغلب الحالات، لأنه أرخص بكثير. [ton_osm] والفرق ينشم: Arctander يقول إن أثر مطلق التونكا الأصلي أوسع من الكومارين اللي فيه. [ton_abs]"
+    ],
+    [
+     "وش الفرق بين التونكا والفانيلا؟",
+     "مادتين مختلفتين. التونكا بذرة شجرة من عائلة البقوليات، [ton_kew] ريحتها عشب ناشف حلو، [ton_abs] ومعه لوز ولمسة فانيلا. [ton_giv] وقصة الفانيلا في صفحتها."
+    ],
+    [
+     "وش عطر أجرّب فيه التونكا؟",
+     "من اللي ينباع عندنا «أرابيان تونكا» من Montale، وصيدليات النهدي تعرضه للجنسين وتذكر التونكا في قاعدته مع العنبر والمسك، والعود والورد في قلبه. [ton_nah] وإذا تبيها بدون عود، شف «تونكا مسفاة» من أمواج، ونغماته المعلنة زعفران وفانيلا وتونكا. [ton_amo]"
+    ]
+   ],
+   "rel": [
+    [
+     "فيلم من نوتات",
+     "حبوب التونكا: بذرة ما أحد يقطفها",
+     "https://www.youtube.com/watch?v=Ucz-3ZR1fa0"
+    ],
+    [
+     "من المعجم",
+     "الكومارين",
+     "lexicon/coumarin"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ],
+    [
+     "من المعجم",
+     "الفوجير",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Tonka Bean: The Seed That Frosts Itself White | Notat",
+   "desc": "Tonka, a seed from South American forests, smells of dry hay, almond and vanilla. How it is gathered, and why a tonka perfume may hold no bean.",
+   "alt": "Black wrinkled tonka beans, some with white crystals on them",
+   "short": "Tonka is a single natural material, not a blend: the seeds of Dipteryx odorata, a tree of northern South America. [ton_kew] They smell sweet and warm: dry hay, with a touch of caramel and prune. [ton_abs] Perfumery uses the absolute, a concentrated extract made with solvents, in amber and fougère perfumes, [ton_st] the family built on lavender and coumarin among others. [ton_osm]",
+   "scent": "Sweet, warm dry hay, with caramel and prune [ton_abs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "You know the smell before the name",
+     [
+      "You may never have held a tonka bean, but you have most likely met its smell. Givaudan, one of the big fragrance makers, says it features heavily in two famous perfumes: Angel by Thierry Mugler and Le Mâle by Jean Paul Gaultier. [ton_gtr]",
+      "It has reached Gulf perfumery too. The Omani house Amouage has an attar called Tonka Misfah: saffron first, then vanilla, and tonka at the end. [ton_amo]"
+     ]
+    ],
+    [
+     "They wait for it to fall",
+     [
+      "The tree stands 20 to 30 metres high, and its fruit is not picked from the branch. People wait for the fruit to drop, crack the shell with a stone or a hammer, and take out a single seed, which wrinkles as it dries. [ton_giv]",
+      "In Venezuela it is called sarrapia. In the boom years whole families moved into the forest from February to May: cracking the shells was the men's job, and picking out the beans fell to women and children. [ton_jst]",
+      "To get the scent out, the beans are steeped in a solvent, which gives a first extract called a resinoid. It is then washed with alcohol and chilled so the wax separates; once the alcohol is evaporated, the absolute is left. [ton_st]",
+      "How many beans go into a kilo of absolute? dsm-firmenich says about 10,500, at 2 grams each. [ton_dsm] The Osmothèque, the perfume archive in France, says the absolute is 10 to 15% of the weight of the beans, which by our sum means 3,300 to 5,000. [ton_osm]"
+     ]
+    ],
+    [
+     "The white on the bean",
+     [
+      "Once dry, the beans are soaked in alcohol or rum for 12 to 24 hours. They swell, shrink again as they dry, and a shiny white frost appears on them. It is made of crystals of coumarin, the compound behind tonka's smell of dry hay. [ton_bean]",
+      "Buyers like the look, but Arctander, an expert on perfume materials, says it is no sign of quality. Some cheated, too, whitening the beans with synthetic coumarin. [ton_bean]"
+     ]
+    ],
+    [
+     "From the wardrobe to the perfume",
+     [
+      "As a scent it began mostly in wardrobes: ground up and put in small bags between the linen. [ton_osm] It also kept moths away and covered the smell of cod liver oil. [ton_bean]",
+      "In a book from 1857 the perfumer Piesse warned against using too much. People knew the smell from boxes of snuff, a ground tobacco that is sniffed, so an overdose made them call your perfume snuffy. [ton_pie]",
+      "Today pastry chefs know it as well. [ton_osm] The United States, though, has banned it as a food ingredient since 1954 because of its coumarin. [ton_jst]"
+     ]
+    ],
+    [
+     "A hard tree, with a cousin that gains from lightning",
+     [
+      "In the forests of Panama grows a tree of the same genus, Dipteryx oleifera. Researchers followed 9 of them after lightning struck, and all survived. The strike rid them of most of their climbing vines and killed neighbours that competed for light. This is the cousin, not the tonka tree of perfumery. [ton_cary]",
+      "The tonka tree itself is also wanted for its wood, which is heavy and hard. [ton_emb] In Venezuela's Caura basin 92 families have joined an agreement that protects the forest, and in return have a sure buyer for their beans. That is the account of Givaudan, the buyer. [ton_gfo]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "If a perfume lists tonka, does it contain the bean?",
+     "Not necessarily. The perfumer Francis Kurkdjian says synthetic coumarin is preferred in most cases because it costs far less. [ton_osm] The difference can be smelled: Arctander says the effect of true tonka absolute goes well beyond the coumarin in it. [ton_abs]"
+    ],
+    [
+     "How does tonka differ from vanilla?",
+     "They are two different materials. Tonka is the seed of a legume tree. [ton_kew] It smells of sweet dry hay, [ton_abs] with almond and a touch of vanilla. [ton_giv] Vanilla has its own page."
+    ],
+    [
+     "Which perfume can I try it in?",
+     "One sold in Saudi Arabia is Montale's Arabian Tonka. Nahdi pharmacies list it for men and women, with tonka in the base beside amber and musk, and oud and rose in the heart. [ton_nah] For something without oud, look at Amouage's Tonka Misfah, whose listed notes are saffron, vanilla and tonka. [ton_amo]"
+    ]
+   ],
+   "rel": [
+    [
+     "A Notat film",
+     "Tonka beans: the seed no one picks (Arabic)",
+     "https://www.youtube.com/watch?v=Ucz-3ZR1fa0"
+    ],
+    [
+     "From the lexicon",
+     "Coumarin",
+     "lexicon/coumarin"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
+    ],
+    [
+     "From the lexicon",
+     "Fougère",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
  }
 }

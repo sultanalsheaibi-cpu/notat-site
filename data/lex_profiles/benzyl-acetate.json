@@ -1,0 +1,98 @@
+{
+ "id": "benzyl-acetate",
+ "src": [
+  [
+   "The Good Scents Company (trade database): benzyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1001611.html"
+  ],
+  [
+   "ScenTree (perfumery database): Benzyl acetate",
+   "https://www.scentree.co/en/Benzyl_acetate.html"
+  ],
+  [
+   "Chen, Jiang et al. (2026), Characterization of key odor-active volatiles in jasmine green tea by sensomics and chemometrics, Food Chemistry: X",
+   "https://doi.org/10.1016/j.fochx.2026.103695"
+  ],
+  [
+   "Vigon (seller): Benzyl Acetate FCC",
+   "https://www.vigon.com/product/benzyl-acetate/"
+  ],
+  [
+   "Japan, National Institute of Technology and Evaluation (NITE): GHS classification of benzyl acetate, FY2013",
+   "https://www.chem-info.nite.go.jp/chem/english/ghs/13-mhlw-2036e.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA (31 August 2026), end of consultation letter, 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "PubChem: company hazard reports to ECHA for benzyl acetate",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/8785"
+  ],
+  [
+   "IARC, World Health Organization (1999): Benzyl acetate, Monographs vol. 71",
+   "https://publications.iarc.who.int/_publications/media/download/2345/b34672219fd9ad18fb5d7389d0db54e67518e818.pdf"
+  ]
+ ],
+ "form": [
+  "سائل صافي بدون لون، من مادة وحدة",
+  "A clear, colourless liquid of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "4 ساعات على شريط الشم (ورقة يغمسونها في المادة ويشمونها)، حسب قاعدة The Good Scents Company. [1] يعني أثرها قصير، وما لقينا رقم على الجلد.",
+  "4 hours on a smelling strip (paper dipped in the material), according to the Good Scents Company database. [1] So it is short-lived; we found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات البنزيل",
+    "Benzyl acetate"
+   ],
+   "f": "C9H10O2",
+   "smiles": "CC(=O)OCc1ccccc1",
+   "d": [
+    "ريحتها زهر حلو منعش، فيه فاكهة وياسمين، حسب قاعدة The Good Scents Company. [1] وموقع ScenTree يصنّفها مع الزهور البيضا، ومع الروائح اللي تنشم أول ما ترش العطر. [2] وفي دراسة 2026 على شاي الياسمين كانت من المواد الأساسية في ريحته. [3]",
+    "It smells sweet, fresh and floral, with fruit and jasmine, says the Good Scents Company database. [1] The site ScenTree files it under white flowers, among the scents you smell first when you spray a perfume. [2] In the 2026 study of jasmine tea it was one of the key materials in the aroma. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,70.8 L 56.9,105.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 54.1,102.5 L 42.4,141.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.0,104.5 L 49.3,143.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 56.9,105.5 L 95.7,96.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 111.3,102.5 L 136.4,129.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 136.4,129.0 L 182.9,117.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 182.9,117.8 L 215.9,152.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 191.0,115.9 L 218.2,144.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 215.9,152.6 L 262.4,141.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 262.4,141.4 L 276.0,95.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 256.7,135.4 L 267.9,97.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 276.0,95.5 L 243.1,60.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 243.1,60.8 L 196.5,72.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 240.7,68.7 L 202.2,78.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-5' d='M 196.5,72.0 L 182.9,117.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 55.3,103.7 L 56.9,105.5 L 58.9,105.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 135.2,127.7 L 136.4,129.0 L 138.7,128.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.2,150.8 L 215.9,152.6 L 218.2,152.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.1,141.9 L 262.4,141.4 L 263.1,139.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.3,97.8 L 276.0,95.5 L 274.4,93.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.7,62.5 L 243.1,60.8 L 240.7,61.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.9,71.4 L 196.5,72.0 L 195.9,74.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 37.1 151.4\nQ 37.1 148.1, 38.7 146.3\nQ 40.3 144.5, 43.3 144.5\nQ 46.4 144.5, 48.0 146.3\nQ 49.6 148.1, 49.6 151.4\nQ 49.6 154.7, 47.9 156.6\nQ 46.3 158.4, 43.3 158.4\nQ 40.4 158.4, 38.7 156.6\nQ 37.1 154.7, 37.1 151.4\nM 43.3 156.9\nQ 45.4 156.9, 46.5 155.5\nQ 47.7 154.1, 47.7 151.4\nQ 47.7 148.7, 46.5 147.4\nQ 45.4 146.0, 43.3 146.0\nQ 41.3 146.0, 40.1 147.4\nQ 39.0 148.7, 39.0 151.4\nQ 39.0 154.1, 40.1 155.5\nQ 41.3 156.9, 43.3 156.9\n' fill='currentColor'/>\n<path class='atom-3' d='M 97.2 94.3\nQ 97.2 91.1, 98.9 89.3\nQ 100.5 87.4, 103.5 87.4\nQ 106.5 87.4, 108.1 89.3\nQ 109.7 91.1, 109.7 94.3\nQ 109.7 97.6, 108.1 99.5\nQ 106.4 101.4, 103.5 101.4\nQ 100.5 101.4, 98.9 99.5\nQ 97.2 97.6, 97.2 94.3\nM 103.5 99.8\nQ 105.5 99.8, 106.6 98.5\nQ 107.8 97.1, 107.8 94.3\nQ 107.8 91.7, 106.6 90.3\nQ 105.5 89.0, 103.5 89.0\nQ 101.4 89.0, 100.3 90.3\nQ 99.2 91.7, 99.2 94.3\nQ 99.2 97.1, 100.3 98.5\nQ 101.4 99.8, 103.5 99.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كم نسبتها في خلاصة الياسمين المركّزة، واسمها «المُطلَق»؟ المصادر تختلف: جدول ScenTree يقول من 40 إلى 65٪، [2] وقاعدة The Good Scents Company تذكر من 24 إلى 30٪ تقريبًا. [1]",
+  "Sources differ on its share of jasmine absolute, the concentrated extract: the ScenTree table says 40 to 65%, [2] and the Good Scents Company database lists roughly 24 to 30%. [1]"
+ ],
+ "price": {
+  "fig": "$253",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Vigon"
+  ],
+  "basis": [
+   "هذا سعر عبوة كيلو وحدة عند البائع الأمريكي Vigon، وما يذكر الضريبة. وكل ما كبرت الكمية رخص الكيلو: $63 في عبوة 5 كيلو، و$12 في عبوة 220 كيلو. [4]",
+   "The price of a single 1 kg pack from the US seller Vigon, tax not mentioned. The larger the pack, the cheaper the kilo: $63 in a 5 kg pack and $12 in a 220 kg one. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "السائل الصافي قبل ما يتخفف يهيّج الجلد والعين، والبيانات ما تكفي للحكم هل يسبب حساسية جلد، حسب التصنيف الحكومي الياباني. [5] أما في العطور ومستحضرات التجميل الجاهزة، فما لقينا عليه منع ولا نسبة قصوى في القوائم اللي راجعناها. [6][7][8]\nالقوائم اللي بحثنا فيها بالاسم وبالرقم 140-11-4 هي: التعديل 51 من معايير IFRA، [6] واللائحة الأوروبية 1223/2009، [7] والصفحات اللي انفتحت لنا من قوائم هيئة الغذاء والدواء السعودية. [8] وما لقيناها في رسالة IFRA عن معايير التعديل 52 الجاي. [9]\nالتصنيف الياباني للسائل الصافي كلمته «خطر»: H315 وH319 (يهيّج الجلد والعين)، وH336 (ممكن يسبب نعاس أو دوخة)، وH370 (يضر الجهاز التنفسي)، وH372 وH373 (يضر الكلى، وممكن يضر داخل الأنف، مع التعرض الطويل أو المتكرر)، وH227 (سائل قابل للاحتراق). [5]\nوبلاغات الشركات في أوروبا أخف: 62.6٪ منها تذكر H412 (ضار بالكائنات المائية وأثره طويل)، و32.5٪ تقول إن المادة ما تستوفي معايير الخطورة. [10]\nوالوكالة الدولية لأبحاث السرطان حطتها في المجموعة 3، يعني المعلومات ما تكفي لتصنيفها من ناحية السرطان عند الإنسان. [11]\nأما كحول البنزيل، المادة اللي تنصنع منها، فله قيود لو دخل في العطر: حد IFRA له 2.5٪ من العطر الجاهز اللي ينحط على الجلد (الفئة 4). [6] وفي أوروبا ينكتب اسمه على العبوة إذا زاد عن 0.001٪ في المنتج اللي يبقى على الجلد، أو 0.01٪ في اللي ينغسل. [7] وهو كذلك في قائمة المواد المقيّدة عند الهيئة السعودية. [8]",
+  "The pure liquid, before dilution, irritates skin and eyes, and the data are not enough to decide whether it causes skin allergy, says the Japanese government classification. [5] For finished perfumes and cosmetics, we found neither a ban nor a maximum level for it in the lists we checked. [6][7][8]\nThe lists we searched by name and by the number 140-11-4 are: the 51st Amendment of the IFRA Standards, [6] EU Regulation 1223/2009 [7] and the pages we could open of the Saudi Food and Drug Authority lists. [8] Nor did we find it in IFRA's letter on the standards of the coming 52nd Amendment. [9]\nThe Japanese classification of the pure liquid carries the word Danger: H315 and H319 (irritates skin and eyes), H336 (may cause drowsiness or dizziness), H370 (harms the respiratory organs), H372 and H373 (harms the kidneys, and may harm the inside of the nose, through prolonged or repeated exposure) and H227 (combustible liquid). [5]\nCompany reports in Europe are milder: 62.6% of them give H412 (harmful to aquatic life with long lasting effects), and 32.5% say the material does not meet the hazard criteria. [10]\nThe International Agency for Research on Cancer placed it in Group 3, meaning the evidence is not enough to classify it as to cancer in humans. [11]\nBenzyl alcohol, the material it is made from, does have rules if it is used in a perfume: IFRA's limit is 2.5% of the finished perfume applied to skin (category 4). [6] In Europe its name must be on the pack above 0.001% in products left on the skin, or 0.01% in those rinsed off. [7] It is also on the Saudi authority's list of restricted substances. [8]"
+ ]
+}

@@ -1210,6 +1210,32 @@
   }
  },
  {
+  "id": "tonka",
+  "t": "Tonka Bean",
+  "lat": "حبوب التونكا",
+  "d": "Seeds of a tree from northern South America that smell of sweet dry hay, with caramel and prune.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Dipteryx odorata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:492769-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tonka Absolute",
+    "https://arctanderonline.com/material/ARC-0490"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tonka.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Dipteryx odorata",
+   "part": "Seeds",
+   "origin": "Northern South America to northern and western Brazil",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "tobacco",
   "t": "Tobacco",
   "lat": "التوباكو",
@@ -1513,6 +1539,66 @@
   }
  },
  {
+  "id": "linalyl-acetate",
+  "t": "Linalyl acetate",
+  "lat": "أسيتات الليناليل",
+  "d": "A fresh citrus compound in bergamot and lavender oils, and part of the smell of Earl Grey tea.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Linalyl acetate",
+    "https://www.scentree.co/en/Linalyl_acetate.html"
+   ],
+   [
+    "Elsharif et al. (2015), smell of linalool, linalyl acetate and relatives, Frontiers in Chemistry",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594031"
+   ],
+   [
+    "Gildemeister and Hoffmann, The Volatile Oils, 2nd ed., vol. 3 (1922), full text at archive.org",
+    "https://archive.org/stream/dli.bengal.10689.4509/10689.4509_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/linalyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-dimethylocta-1,6-dien-3-yl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "geraniol",
+  "t": "Geraniol",
+  "lat": "الجيرانيول",
+  "d": "A compound that smells of rose with a touch of citrus, found in Taif rose oil and used by bees to call each other.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Geraniol",
+    "https://www.scentree.co/en/Geraniol.html"
+   ],
+   [
+    "The composition of Taif rose oil, Journal of Essential Oil Research 25 (2013) (abstract)",
+    "https://avesis.anadolu.edu.tr/yayin/90fc24a3-b3c9-45ef-86c4-71db278cae53/the-composition-of-taif-rose-oil"
+   ],
+   [
+    "Bee Culture (beekeeping magazine): Minding Your Bees and Cues",
+    "https://beeculture.com/minding-your-bees-and-cues-50/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/geraniol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2E)-3,7-Dimethylocta-2,6-dien-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "phenethyl-alcohol",
   "t": "Phenethyl alcohol",
   "lat": "كحول الفينيل إيثيل",
@@ -1540,6 +1626,40 @@
    "cr": "",
    "crl": "",
    "sci": "2-Phenylethanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "benzyl-acetate",
+  "t": "Benzyl acetate",
+  "lat": "أسيتات البنزيل",
+  "d": "A floral, fruity material that is a large part of jasmine oil, and that some people smell as banana.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Benzyl acetate",
+    "https://www.scentree.co/en/Benzyl_acetate.html"
+   ],
+   [
+    "The Good Scents Company (trade database): benzyl acetate",
+    "https://www.thegoodscentscompany.com/data/rw1001611.html"
+   ],
+   [
+    "Quanta Magazine (2025): How Smell Guides Our Inner World",
+    "https://www.quantamagazine.org/how-smell-guides-our-inner-world-20250703/"
+   ],
+   [
+    "German patent DE 132425, Heine & Co., Leipzig (from 5 March 1899): Verfahren zur Darstellung von künstlichem Jasminblüthenöl",
+    "https://patents.google.com/patent/DE132425C/de"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/benzyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Benzyl ethanoate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2019,6 +2139,32 @@
   }
  },
  {
+  "id": "cedar-atlas",
+  "t": "Atlas Cedar",
+  "lat": "خشب الأرز الأطلسي",
+  "d": "A tree of the pine family native to the mountains of Morocco and Algeria, whose wood gives a sweet, woody oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cedrus atlantica",
+    "https://powo.science.kew.org/taxon/50881822-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Atlas",
+    "https://arctanderonline.com/material/ARC-0090"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-atlas.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedrus atlantica",
+   "part": "Wood",
+   "origin": "Morocco and Algeria",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "javanol",
   "t": "Javanol",
   "lat": "الجافانول",
@@ -2458,6 +2604,32 @@
    "sci": "Citrus reticulata",
    "part": "Fruit peel",
    "origin": "South-eastern China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "clementine",
+  "t": "Clementine",
+  "lat": "الكلمنتينا",
+  "d": "A citrus fruit from Algeria, child of a mandarin and an orange, whose peel is pressed for a perfume oil.",
+  "src": [
+   [
+    "Luro (2015), L'origine des agrumes, Jardins de France 636 (INRA, HAL)",
+    "https://hal.inrae.fr/hal-02641678v1/document"
+   ],
+   [
+    "Givaudan Citrus Variety Collection, University of California, Riverside: Algerian clementine",
+    "https://citrusvariety.ucr.edu/crc279"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/clementine.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × clementina",
+   "part": "Fruit peel",
+   "origin": "Algeria, near Oran",
    "steps": [],
    "src": []
   }
@@ -3069,6 +3241,32 @@
   }
  },
  {
+  "id": "pine",
+  "t": "Pine",
+  "lat": "الصنوبر",
+  "d": "An evergreen tree whose branches and needles are distilled into a fresh, woody oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pinus sylvestris",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A263353-1"
+   ],
+   [
+    "ScenTree (perfumery database): Scotch pine oil",
+    "https://www.scentree.co/en/Scotch_pine_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/pine.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pinus sylvestris",
+   "part": "Branches and needles",
+   "origin": "Europe to the Russian Far East",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "artemisia",
   "t": "Shih (Armoise)",
   "lat": "الشيح",
@@ -3142,6 +3340,32 @@
    "sci": "Lavandula angustifolia",
    "part": "Flowering stems",
    "origin": "France, Italy and Spain",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lavandin",
+  "t": "Lavandin",
+  "lat": "اللافندين",
+  "d": "A hybrid of lavender and spike lavender, whose flowers give a fresh, cheaper oil used mostly in soap and detergents.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lavandula × intermedia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449048-1"
+   ],
+   [
+    "Pokajewicz et al. (2023), Lavandula × intermedia, a Bastard Lavender or a Plant of Many Values? Part I, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096058/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lavandin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula × intermedia",
+   "part": "Flowers and stems",
+   "origin": "South-east France to north-east Spain",
    "steps": [],
    "src": []
   }

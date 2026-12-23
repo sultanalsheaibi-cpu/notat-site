@@ -2648,6 +2648,189 @@
    "kind": "natural",
    "alt": "tolu balsam balsam of tolu tolu balm baume de tolu balsamo de tolu tolu resinoid myroxylon balsamum toluifera tolubalsam بلسم التولو بلسم تولو بلسم طولو بلسم الطولو تولو طولو توليو بلسم تولوه",
    "film": []
+  },
+  "cedar-atlas": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "africa",
+    "med"
+   ],
+   "land": [
+    "المغرب والجزائر",
+    "Morocco and Algeria"
+   ],
+   "kind": "natural",
+   "alt": "atlas cedar cedarwood atlas cedarwood cedar wood cedrus atlantica cèdre cedre atlas moroccan cedar أرز أطلسي ارز اطلسي الأرز الاطلسي خشب الأرز خشب الارز أرز مغربي ارز الاطلس أرز الأطلس سيدر سيدروود سيدار شجرة الأرز",
+   "film": []
+  },
+  "pine": {
+   "fam": [
+    "woody",
+    "balsamic"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "بلغاريا وفرنسا والنمسا",
+    "Bulgaria, France and Austria"
+   ],
+   "kind": "natural",
+   "alt": "pine scots pine scotch pine pinus sylvestris pine needle pine oil pinene pino silvestre صنوبر الصنوبر صنوبر بري الصنوبر البري سنوبر صنوبر سكوتلندي ابر الصنوبر زيت الصنوبر خشب الصنوبر باين بينين",
+   "film": []
+  },
+  "clementine": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "press"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "كورسيكا وإيطاليا",
+    "Corsica and Italy"
+   ],
+   "kind": "natural",
+   "alt": "clementine clementines clementin clemantine clementina clémentine citrus clementina algerian tangerine clemenules petitgrain clementine كلمنتينا الكلمنتينا كلمنتين الكلمنتين كلمنتينة كليمنتين كليمانتين كليمنتينا كلمنتاين حمضيات",
+   "film": []
+  },
+  "geraniol": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "geraniol geranyol geraneol gerianol geraniole geranyl alcohol trans-geraniol lemonol meranol rosoflor géraniol geraniolo гераниол 106-24-1 (2E)-3,7-dimethylocta-2,6-dien-1-ol جيرانيول الجيرانيول جيرانول الجيرانول جرانيول الجرانيول جيرنيول كحول الجيرانيل ليمونول گرانیول جیرانیول",
+   "film": []
+  },
+  "linalyl-acetate": {
+   "fam": [
+    "citrus",
+    "herbal"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "linalyl acetate linalyl acetat linalil acetate linalylacetate linalool acetate acetate de linalyle bergamol bergamiol licareol acetate 115-95-7 3,7-dimethylocta-1,6-dien-3-yl acetate أسيتات الليناليل اسيتات الليناليل أسيتات ليناليل أسيتات اللينالول اسيتات اللينالول",
+   "film": []
+  },
+  "benzyl-acetate": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "benzyl acetate benzyl ethanoate phenylmethyl acetate benzylacetate benzil acetate benzyl acetat benzylacetat acetate de benzyle acétate de benzyle 140-11-4 أسيتات البنزيل اسيتات البنزيل أسيتات بنزيل اسيتات بنزيل إيثانوات البنزيل ايثانوات البنزيل بنزيل أسيتات بنزيل اسيتيت أسيتات البنزل",
+   "film": []
+  },
+  "lavandin": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا وإسبانيا",
+    "France and Spain"
+   ],
+   "kind": "natural",
+   "alt": "lavandin lavandine lavendin lavandula intermedia lavandula x intermedia lavandula hybrida lavandin grosso grosso lavandin abrial abrialis lavandin super sumian dutch lavender bastard lavender لافندين اللافندين لافاندين لافندين غروسو لافندر هجين",
+   "film": []
+  },
+  "tonka": {
+   "fam": [
+    "gourmand",
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent",
+    "tincture"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "فنزويلا والبرازيل",
+    "Venezuela and Brazil"
+   ],
+   "kind": "natural",
+   "alt": "tonka tonka bean tonka beans tonca tonquin tonkin tonquin bean fève tonka feve tonka fava tonka cumaru kumaru coumarou sarrapia dipteryx odorata تونكا التونكا حبوب التونكا حبة التونكا فول التونكا فول تونكا تونكا بين تونكه طونكا فول تونكين سارابيا السارابيا كومارو",
+   "film": [
+    [
+     "Ucz-3ZR1fa0",
+     "حبوب التونكا"
+    ]
+   ]
   }
  }
 }
