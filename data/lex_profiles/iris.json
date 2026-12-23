@@ -1,0 +1,106 @@
+{
+ "id": "iris",
+ "src": [
+  [
+   "Givaudan (perfume house): Orris Pallida Butter 8% irones France",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/orris-pallida-butter-8-irones-france"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Orris Absolute Italy",
+   "https://www.iff.com/scent/lmr-compendium/orris-absolute-italy/"
+  ],
+  [
+   "Meucci et al. (2026), Iris pallida, Industrial Crops & Products 240, 122730",
+   "https://www.iris.santannapisa.it/retrieve/eaf92d94-a22c-4de3-838b-1e1ad3d4809d/1-s2.0-S0926669026001081-main.pdf"
+  ],
+  [
+   "Première Peau (perfume house): Alpha-irone",
+   "https://premierepeau.com/pages/glossary-terms/alpha-irone"
+  ],
+  [
+   "Ieri et al. (2024), The Cultivation of Iris pallida, Springer",
+   "https://flore.unifi.it/retrieve/771d0d7b-09f9-4d8b-9a9b-e26a6a9f86b8/978-3-031-28292-8%20%284%29-224-230.pdf"
+  ],
+  [
+   "Galfré et al. (1993), all irone isomers, Journal of Essential Oil Research (abstract)",
+   "https://agris.fao.org/search/en/records/65dfef3d63b8185d9cb02661"
+  ],
+  [
+   "ScenTree (perfumery database): Alpha-irone",
+   "https://www.scentree.co/en/Alpha-irone.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زبدة الجذر المقطّرة من فرنسا، والمطلق من إيطاليا",
+  "Distilled root butter from France, and the absolute from Italy"
+ ],
+ "layers": {
+  "top": null,
+  "heart": null,
+  "base": [
+   "ورقة علمية تصنف زيته نوتة قاعدة، يعني من اللي تبقى لآخر العطر. [3] ودار Givaudan تصف الزبدة بوجهين: خشن وترابي من جهة، وناعم مثل المسك من جهة، والبودرة حاضرة طول الوقت. [1] أما المطلق، وهو خلاصة تتقطر من الزبدة، فتوصفه شركة IFF بأنه زهري بودري، فيه بنفسج وتحته خشب. [2]",
+   "A scientific paper classes its oil as a base note, one that stays to the end of a perfume. [3] Givaudan, a perfume house, gives the butter two faces: rough and earthy on one side, soft like musk on the other, with powder all the way through. [1] The absolute is an extract distilled from the butter; IFF finds it floral and powdery, with violet and wood beneath. [2]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم للزبدة نفسها. ألفا إيرون، من مواد ريحتها، تبقى ريحته 104 ساعات وهو بدون تخفيف، على كلام دار العطور Première Peau، وطريقة القياس مو مذكورة. [4]",
+  "We found no figure for the butter itself. Alpha-irone, one of the materials behind its smell, lasts 104 hours undiluted according to the perfume house Première Peau, which does not say how it was measured. [4]"
+ ],
+ "part": {
+  "t": [
+   "الجذمور: ساق غليظة تحت التراب",
+   "The rhizome: a thick stem under the soil"
+  ],
+  "d": [
+   "الريحة تتكوّن داخله وهو مخزّن. [3]",
+   "The smell forms inside it during storage. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا إيرون",
+    "alpha-Irone"
+   ],
+   "f": "C14H22O",
+   "smiles": "CC1CC=C(C)C(/C=C/C(C)=O)C1(C)C",
+   "d": [
+    "ريحته قوية، وهي ريحة جذر الإيريس. [7] وفي اختبار شم لكل أشكال الإيرون، تميّز منها اثنين: واحد من ألفا وواحد من غاما. [6]",
+    "It has a powerful orris smell. [7] In a smelling test of every form of irone, two stood out: one alpha and one gamma. [6]"
+   ]
+  },
+  {
+   "n": [
+    "غاما إيرون",
+    "gamma-Irone"
+   ],
+   "f": "C14H22O",
+   "smiles": "C=C1CCC(C)C(C)(C)C1/C=C/C(C)=O",
+   "d": [
+    "واحد من أشكاله هو الثاني اللي تميّز في اختبار الشم. [6] ولقوا الإيرون حتى في قشر الجذر، وخصوصًا غاما. [5]",
+    "One form of it is the other that stood out in the same smelling test. [6] Irones were found even in the root's peel, gamma above all. [5]"
+   ]
+  }
+ ],
+ "molnote": [
+  "الجذر الطازج ما لقوا فيه إيرون. يطلع بعد ما يتأكسد، يعني يتفاعل مع الهوا، وقت التخزين. [3]",
+  "No irone was found in the fresh root. It appears as the root oxidises, that is, reacts with air, in storage. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. جذر الإيريس ما لقيناه باسمه في القوائم اللي فحصناها، والمادة اللي تعطيه ريحته لها حد عند IFRA.\nالإيرون (رقم CAS 1335-94-0) مكتوب ضمن معيار IFRA لمواد الميثيل أيونون، التعديل 51. للعطور، الحد 30٪ من العطر الجاهز كله، وهو للإيرون ومعه مواد قريبة منه اسمها الميثيل أيونون، مجموعة مع بعض. ومنتجات التجميل الثانية لها حدود مختلفة. [8]\nبحثنا عن الإيريس والإيرون في ملاحق اللائحة الأوروبية 1223/2009 وما لقيناهم. [9]\nوما لقيناهم في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، المقروءة 22 ديسمبر 2026. [10]",
+  "These lines concern perfume and cosmetics. We did not find orris root by name in the lists we checked, and the material that gives it its smell has a limit set by IFRA.\nIrone (CAS 1335-94-0) is listed within the IFRA standard for methyl ionones, 51st Amendment. For fine fragrance the limit is 30% of the whole finished perfume, for irone and its close relatives, the methyl ionones, added together. Other cosmetic products have different limits. [8]\nWe searched the annexes of EU Regulation 1223/2009 for orris and irone and did not find them. [9]\nNor did we find them in the Saudi Food and Drug Authority's list of restricted substances, read on 22 December 2026. [10]"
+ ]
+}

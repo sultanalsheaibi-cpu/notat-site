@@ -406,6 +406,32 @@
   }
  },
  {
+  "id": "cashmeran",
+  "t": "Cashmeran",
+  "lat": "الكشمير",
+  "d": "The synthetic material behind the cashmere note: made by IFF, it smells of wood and musk.",
+  "src": [
+   [
+    "IFF (the maker): Cashmeran",
+    "https://www.iff.com/scent/ingredients-compendium/cashmeran/"
+   ],
+   [
+    "ScenTree (perfumery database): Cashmeran",
+    "https://www.scentree.co/en/Cashmeran%C2%AE.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cashmeran.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "6,7-Dihydro-1,1,2,3,3-pentamethyl-4(5H)-indanone",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "Labdanum",
   "lat": "اللادن",
@@ -590,6 +616,32 @@
   }
  },
  {
+  "id": "honey",
+  "t": "Honey",
+  "lat": "العسل",
+  "d": "A sweet substance bees make from flower nectar. In perfumery its smell is extracted from the combs or imitated with a blend.",
+  "src": [
+   [
+    "Natural History Museum, London: What is honey and why do bees make it?",
+    "https://www.nhm.ac.uk/discover/what-is-honey.html"
+   ],
+   [
+    "Hermitage Oils (seller): Honey Lavender Absolute",
+    "https://hermitageoils.com/product/honey-lavender-absolute/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/honey.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Apis mellifera",
+   "part": "Honey and wax combs",
+   "origin": "Made by bees from nectar",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coumarin",
   "t": "Coumarin",
   "lat": "الكومارين",
@@ -754,6 +806,32 @@
    "sci": "Jasminum grandiflorum",
    "part": "Flowers",
    "origin": "East Africa and Arabia to India and China, grown in Egypt",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "iris",
+  "t": "Iris (orris)",
+  "lat": "الإيريس",
+  "d": "Its perfume smell comes from the rhizome, stored for years, then distilled into a powdery, violet-like butter.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Iris pallida",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438939-1"
+   ],
+   [
+    "ScenTree (perfumery database): Iris pallida absolute",
+    "https://www.scentree.co/en/Iris_pallida_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/iris.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Iris pallida",
+   "part": "Rhizome",
+   "origin": "Italy and the north-west Balkans",
    "steps": [],
    "src": []
   }

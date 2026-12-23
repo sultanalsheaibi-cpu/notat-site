@@ -711,6 +711,76 @@
    "kind": "natural",
    "alt": "sambac jasmine sambac jasmin sambac jasminum sambac arabian jasmine ful full foll fell mogra motia mallige sampaguita pikake melati فل الفل الفُل فل جازاني فل جيزاني فل عريشي فل بلدي عزان رديمة الرديمة ياسمين عربي الياسمين العربي رازقي سامباك سمباك سمبك",
    "film": []
+  },
+  "iris": {
+   "fam": [
+    "floral",
+    "earthy"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "africa",
+    "easia"
+   ],
+   "land": [
+    "إيطاليا وفرنسا والمغرب والصين",
+    "Italy, France, Morocco and China"
+   ],
+   "kind": "natural",
+   "alt": "iris orris orris root orris butter iris pallida iris germanica florentina beurre d'iris giaggiolo iriss irys irone ايريس إيريس الايريس الإيريس آيريس ايرس أيرس اوريس أوريس جذر السوسن سوسن السوسن زبدة الايريس إيرسا ايرسا عرق الطيب جذر البنفسج بودري",
+   "film": []
+  },
+  "honey": {
+   "fam": [
+    "gourmand",
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "arabia",
+    "med"
+   ],
+   "land": [
+    "السعودية وفرنسا",
+    "Saudi Arabia and France"
+   ],
+   "kind": "natural",
+   "alt": "honey honney hony miel miele honey absolute honeycomb nectarol asal assal عسل العسل شهد شهدة عسل سدر عسل السدر عسل طلح عسل سمر عسل مجرى عسل نحل",
+   "film": []
+  },
+  "cashmeran": {
+   "fam": [
+    "woody",
+    "musk"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "cashmeran cashmere cashmere wood cashmir kashmir kashmeran casmeran cachemire bois de cachemire musk indanone DPMI 33704-61-9 كشمير الكشمير كشميران الكشميران كاشمير كاشميران كشميري خشب الكشمير خشب كشمير كشمير وود",
+   "film": []
   }
  }
 }

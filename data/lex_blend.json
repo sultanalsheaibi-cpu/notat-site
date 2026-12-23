@@ -187,5 +187,32 @@
    "زهر أبيض يفتح بالليل وتلبسه عروس جازان",
    "A white night flower worn by Jazan brides"
   ]
+ },
+ {
+  "id": "iris",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أنولد وريحتي تراب، وأصير عطر بعد سنين",
+   "Born smelling of earth, perfume only after years"
+  ]
+ },
+ {
+  "id": "honey",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "شوي مني حلو، وكثيري يضايق",
+   "Sweet in small doses, too much offends"
+  ]
+ },
+ {
+  "id": "cashmeran",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "اسمي من شال الشتا، وما فيني خيط صوف",
+   "Named after winter wool, without a single thread"
+  ]
  }
 ]

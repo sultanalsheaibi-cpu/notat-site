@@ -1,0 +1,116 @@
+{
+ "id": "honey",
+ "src": [
+  [
+   "Premiere Peau (perfume house): Honey in perfumery",
+   "https://premierepeau.com/en-dk/pages/glossary-terms/honey"
+  ],
+  [
+   "Mosciano, Perfumer & Flavorist 16 (1991), at The Good Scents Company: honey absolute",
+   "https://www.thegoodscentscompany.com/data/ab1028361.html"
+  ],
+  [
+   "Ruisinger & Schieberle (2012), key aroma compounds in rape honey, J. Agric. Food Chem., at TUM",
+   "https://portal.fis.tum.de/en/publications/characterization-of-the-key-aroma-compounds-in-rape-honey-by-mean/"
+  ],
+  [
+   "Hermitage Oils (seller): Honey Lavender Absolute",
+   "https://hermitageoils.com/product/honey-lavender-absolute/"
+  ],
+  [
+   "Cicha-Wojciechowicz et al. (2024), honey varieties and odour-active compounds in meads, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11677002"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "نوتة العسل في العطر، مثل ما توصفها دار Premiere Peau، ومعها وصف المطلق",
+  "The honey note in perfume as the house Premiere Peau describes it, with a description of the absolute"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمها: حلوة وعسلية، وفيها لمسة ورد وخضرة وعشب، عند دار Premiere Peau. [1]",
+   "Premiere Peau finds it sweet and honeyed at first, with touches of rose, green and grass. [1]"
+  ],
+  "heart": [
+   "بعد ساعات تصير حلوة وبلسمية، يعني حلاوتها ثقيلة، وفيها فواكه وفواكه مجففة. [1] والمطلق نفسه وصفه الخبير Mosciano في 1991: عسل وقش، وفيه بلسم وفواكه. [2]",
+   "After a few hours it turns sweet and balsamic, a heavy sweetness, with fruit and dried fruit. [1] The absolute itself was described by the expert Mosciano in 1991: honey and hay, with balsam and fruit. [2]"
+  ],
+  "base": [
+   "بعد أيام يبقى منها شي ترابي وراتنجي، يعني قريب من صمغ الشجر، وفيه قش وتبغ. [1]",
+   "After some days what stays is earthy and resinous, close to tree gum, with hay and tobacco. [1]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم بالساعات. Premiere Peau تحطها في القاعدة، وتوصف كيف تصير ريحتها بعد أيام. [1]",
+  "We found no figure in hours. Premiere Peau places it in the base and describes its smell after some days. [1]"
+ ],
+ "part": {
+  "t": [
+   "العسل وأقراص الشمع",
+   "Honey and wax combs"
+  ],
+  "d": [
+   "جزء من ريحة العسل جاي من الزهرة: في دراسة على عسل السلجم، رجّح الباحثين إن النحل ينقل مواد منها. [3] والمطلق عند Hermitage يطلع من الأقراص. [4]",
+   "Part of honey's smell comes from the flower: in a study of rapeseed honey the researchers suggested that bees carry compounds over. [3] The absolute sold by Hermitage comes from the combs. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "حمض الفينيل أسيتيك",
+    "Phenylacetic acid"
+   ],
+   "f": "C8H8O2",
+   "smiles": "C1=CC=C(C=C1)CC(=O)O",
+   "d": [
+    "ريحته عسل. طلع من أقوى المواد ريحة في عسل السلجم، في دراسة شم بالأجهزة. [3]",
+    "Smells of honey. It was among the strongest odorants of rapeseed honey in a GC-olfactometry study. [3]"
+   ]
+  },
+  {
+   "n": [
+    "بيتا داماسكينون",
+    "β-Damascenone"
+   ],
+   "f": "C13H18O",
+   "smiles": "C/C=C/C(=O)C1=C(C)C=CCC1(C)C",
+   "d": [
+    "ريحته تفاح مطبوخ، وهو بعد من أقوى المواد ريحة في نفس الدراسة. [3]",
+    "Smells of cooked apple; also among the strongest odorants in the same study. [3]"
+   ]
+  },
+  {
+   "n": [
+    "فينيل أسيتالديهايد",
+    "Phenylacetaldehyde"
+   ],
+   "f": "C8H8O",
+   "smiles": "O=CCC1=CC=CC=C1",
+   "d": [
+    "ريحته تشبه العسل في دراسة شم على شراب مخمّر من عسل الأكاسيا والحنطة السوداء والزيزفون. [5]",
+    "Honey-like in a smell study of drinks fermented from acacia, buckwheat and linden honeys. [5]"
+   ]
+  }
+ ],
+ "molnote": [
+  "الدراسة الأولى على عسل السلجم، والعسل يختلف من زهرة لزهرة. ما لقينا دراسة شم بالأجهزة على عسل السدر.",
+  "The first study is on rapeseed honey, and honey differs from flower to flower. We found no GC-olfactometry study of sidr honey."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو العسل اللي تأكله. وفي ريحة العسل مواد لها حدود في العطر.\nمطلق العسل ما لقيناه باسمه ولا برقمه (91052-92-5) في معايير IFRA، التعديل 51، [6] ولا في ملاحق اللائحة الأوروبية، نسخة 1 مايو 2026، [7] ولا في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [8]\nحدود IFRA تنحسب من العطر الجاهز كله (الفئة 4، يعني العطور). الفينيل أسيتالديهايد: 0.25٪. والداماسكينون مع باقي مواد عايلته، كيتونات الورد، كلها مع بعض: 0.043٪. [6]\nالاتحاد الأوروبي أشد على كيتونات الورد: 0.02٪ من المنتج. [7] والداماسكينون في قائمة المواد المقيّدة عند الهيئة السعودية. [8]",
+  "These lines concern perfume and cosmetics, not the honey you eat. Some compounds in the smell of honey are limited in perfume.\nWe did not find honey absolute by name or number (91052-92-5) in the IFRA Standards, 51st Amendment, [6] in the annexes of the EU Regulation, version of 1 May 2026, [7] or on the Saudi Food and Drug Authority's list of restricted substances. [8]\nIFRA limits are a share of the whole finished perfume (category 4, fine fragrance). Phenylacetaldehyde: 0.25%. Damascenone and the rest of its family, the rose ketones, combined: 0.043%. [6]\nThe EU is stricter on rose ketones: 0.02% of the product. [7] Damascenone is on the Saudi authority's list of restricted substances. [8]"
+ ]
+}

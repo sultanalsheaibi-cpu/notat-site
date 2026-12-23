@@ -406,6 +406,32 @@
   }
  },
  {
+  "id": "cashmeran",
+  "t": "الكشمير",
+  "lat": "Cashmeran",
+  "d": "نوتة ريحتها خشب ومسك، ووراها مادة مصنّعة اسمها كشميران من شركة IFF.",
+  "src": [
+   [
+    "IFF (the maker): Cashmeran",
+    "https://www.iff.com/scent/ingredients-compendium/cashmeran/"
+   ],
+   [
+    "ScenTree (perfumery database): Cashmeran",
+    "https://www.scentree.co/en/Cashmeran%C2%AE.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cashmeran.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "6,7-Dihydro-1,1,2,3,3-pentamethyl-4(5H)-indanone",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "اللادن",
   "lat": "Labdanum",
@@ -590,6 +616,32 @@
   }
  },
  {
+  "id": "honey",
+  "t": "العسل",
+  "lat": "Honey",
+  "d": "مادة حلوة يصنعها النحل من رحيق الزهور. في العطور تنستخرج ريحته من أقراص الشمع، أو تتقلّد بتركيبة.",
+  "src": [
+   [
+    "Natural History Museum, London: What is honey and why do bees make it?",
+    "https://www.nhm.ac.uk/discover/what-is-honey.html"
+   ],
+   [
+    "Hermitage Oils (seller): Honey Lavender Absolute",
+    "https://hermitageoils.com/product/honey-lavender-absolute/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/honey.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Apis mellifera",
+   "part": "العسل وأقراص الشمع",
+   "origin": "يصنعه النحل من الرحيق",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coumarin",
   "t": "الكومارين",
   "lat": "Coumarin",
@@ -754,6 +806,32 @@
    "sci": "Jasminum grandiflorum",
    "part": "الزهر",
    "origin": "من شرق أفريقيا والجزيرة العربية إلى الهند والصين، ويُزرع في مصر",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "iris",
+  "t": "الإيريس",
+  "lat": "Iris (Orris)",
+  "d": "السوسن. ريحته في العطور من جذموره اللي يتخزن سنين ثم يتقطر زبدة بودرية قريبة من البنفسج.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Iris pallida",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438939-1"
+   ],
+   [
+    "ScenTree (perfumery database): Iris pallida absolute",
+    "https://www.scentree.co/en/Iris_pallida_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/iris.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Iris pallida",
+   "part": "الجذمور",
+   "origin": "إيطاليا وشمال غرب البلقان",
    "steps": [],
    "src": []
   }

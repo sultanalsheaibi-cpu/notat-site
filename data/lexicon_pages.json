@@ -1360,6 +1360,186 @@
   "sam_haw": [
    "Images of Old Hawaiʻi (local history site): the pīkake flower",
    "https://imagesofoldhawaii.com/i-love-the-flower-that-constantly-attracts"
+  ],
+  "iri_sc": [
+   "ScenTree (perfumery database): Iris pallida absolute",
+   "https://www.scentree.co/en/Iris_pallida_absolute.html"
+  ],
+  "iri_kew": [
+   "Kew, Plants of the World Online: Iris pallida",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438939-1"
+  ],
+  "iri_iff": [
+   "IFF, LMR Compendium (perfume house): Orris Natural 15 pct irone",
+   "https://www.iff.com/scent/lmr-compendium/orris-natural-15-pct-irone-4095c/"
+  ],
+  "iri_pp": [
+   "Première Peau (perfume house): Orris Root, Perfumery's 5-Year Wait",
+   "https://premierepeau.com/blogs/news/orris-root-perfumerys-5-year-wait-premiere-peau"
+  ],
+  "iri_brio": [
+   "Galano, University of Bristol, Molecule of the Month: the origin of irones",
+   "https://www.chm.bris.ac.uk/motm/irone/origin.htm"
+  ],
+  "iri_pha": [
+   "Flückiger & Hanbury, Pharmacographia (1879), p. 660-663: Rhizoma Iridis",
+   "https://www.gutenberg.org/files/67691/old/67691-h/67691-h.htm"
+  ],
+  "iri_vis": [
+   "Visit Tuscany (official tourism site): iris fields in Valdarno",
+   "https://www.visittuscany.com/it/idee/una-passeggiata-tra-campi-di-giaggiolo-in-valdarno/"
+  ],
+  "iri_agr": [
+   "Palchetti et al. (2025), Iris pallida planting density and harvest age, Agronomy 15(7), 1719",
+   "https://www.mdpi.com/2073-4395/15/7/1719"
+  ],
+  "iri_gre": [
+   "Flora of Greece web portal: Iris albicans",
+   "https://portal.cybertaxonomy.org/flora-greece/cdm_dataportal/taxon/de0a79dc-e06b-4357-8a3f-50e7b6fab3be/images"
+  ],
+  "iri_mas": [
+   "Ibn Fadl Allah al-Umari, Masalik al-Absar, Alam al-Kutub 1999, p. 163, editor's note 4",
+   "https://shamela.ws/book/30188/152"
+  ],
+  "iri_mas2": [
+   "Ibn Fadl Allah al-Umari, Masalik al-Absar, vol. 21, Alam al-Kutub 1999, p. 150: sawsan",
+   "https://shamela.ws/book/30188/398"
+  ],
+  "iri_eu": [
+   "EU CAP Network: Iris, the true scent of Tuscany",
+   "https://eu-cap-network.ec.europa.eu/good-practice/iris-true-scent-tuscany_fr"
+  ],
+  "iri_bri": [
+   "Galano, University of Bristol, Molecule of the Month: cis-gamma-Irone",
+   "https://www.chm.bris.ac.uk/motm/irone/mot2.htm"
+  ],
+  "iri_giv": [
+   "Givaudan (perfume house): Orris Pallida Butter 8% irones France",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/orris-pallida-butter-8-irones-france"
+  ],
+  "iri_sca": [
+   "ScenTree (perfumery database): Alpha-irone",
+   "https://www.scentree.co/en/Alpha-irone.html"
+  ],
+  "hon_nhm": [
+   "Natural History Museum, London: What is honey and why do bees make it?",
+   "https://www.nhm.ac.uk/discover/what-is-honey.html"
+  ],
+  "hon_her": [
+   "Hermitage Oils (seller): Honey Lavender Absolute",
+   "https://hermitageoils.com/product/honey-lavender-absolute/"
+  ],
+  "hon_tgsc": [
+   "Mosciano, Perfumer & Flavorist 16 (1991), at The Good Scents Company: honey absolute",
+   "https://www.thegoodscentscompany.com/data/ab1028361.html"
+  ],
+  "hon_nec": [
+   "ScenTree (perfumery database): Nectarol",
+   "https://www.scentree.co/en/Nectarol%C2%AE.html"
+  ],
+  "hon_scu": [
+   "Southern Cross University: Crystallisation fact sheet",
+   "https://www.scu.edu.au/media/scu-dep/research/documents/Crystalisation-Fact-Sheet-Final-cs-pw02092024.pdf"
+  ],
+  "hon_nhb": [
+   "National Honey Board (USA): What is the shelf life of honey?",
+   "https://www.bjcp.org/mead/shelf.pdf"
+  ],
+  "hon_aseer": [
+   "Arab News (July 2025): Aseer's honey through the year",
+   "https://www.arabnews.com/node/2608620/saudi-arabia"
+  ],
+  "hon_unesco": [
+   "UNESCO Tentative List (file submitted by Saudi Arabia, 2023): The Rural Cultural Landscapes of Sarawat Mountains",
+   "https://whc.unesco.org/fr/listesindicatives/6640"
+  ],
+  "hon_an": [
+   "Arab News / SPA (June 2024): Beehives of Maysan",
+   "https://arabnews.com/node/2535151"
+  ],
+  "hon_gha": [
+   "Al-Ghamdi et al. (2014), honeybee carrying capacity in Al-Baha, Saudi J. Biol. Sci.",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4705286"
+  ],
+  "hon_bil": [
+   "Al-Bilad newspaper (April 2026): Saudi Arabia strengthens its honey industry",
+   "https://www.albiladpress.com/news/2026/6383/finance/989781.html"
+  ],
+  "hon_tum": [
+   "Ruisinger & Schieberle (2012), key aroma compounds in rape honey, J. Agric. Food Chem., at TUM",
+   "https://portal.fis.tum.de/en/publications/characterization-of-the-key-aroma-compounds-in-rape-honey-by-mean/"
+  ],
+  "hon_saud": [
+   "Saudipedia (Saudi Ministry of Media): Honey in Saudi Arabia",
+   "https://saudipedia.com/العسل-في-السعودية"
+  ],
+  "hon_dsm": [
+   "dsm-firmenich (fragrance house): Honey Provence FirAbs",
+   "https://studio.dsm-firmenich.com/product/honey-provence-firabs-pe-942539"
+  ],
+  "hon_pp": [
+   "Premiere Peau (perfume house): Honey in perfumery",
+   "https://premierepeau.com/en-dk/pages/glossary-terms/honey"
+  ],
+  "hon_paa": [
+   "ScenTree (perfumery database): Phenylacetic acid",
+   "https://www.scentree.co/en/Phenylacetic_acid.html"
+  ],
+  "hon_lis": [
+   "Ibn Manzur, Lisan al-Arab, and al-Zabidi, Taj al-Arus: root kh-y-t, at the Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%AE%D9%8A%D8%B7/"
+  ],
+  "hon_fre": [
+   "Freni (2021), P.Oxy. 5242 and perfume recipes in the ancient world, Rosetta 26",
+   "https://rosetta.bham.ac.uk/wp-content/uploads/2024/02/Freni_Perfume-Recipes_Rosetta26.pdf"
+  ],
+  "hon_uct": [
+   "University of Cape Town, Melimetric: Common misconceptions about honey",
+   "https://science.uct.ac.za/node/613883"
+  ],
+  "cas_dress": [
+   "Traditional Saudi Dress (Arabic guide, saudibureau.org, January 2022)",
+   "https://saudibureau.org/files/SAUDI-TRADITIONAL-FASHION.pdf"
+  ],
+  "cas_wat": [
+   "Al-Watan (Saudi newspaper, 12 December 2024): the Kashmir shawl trend",
+   "https://www.alwatan.com.sa/article/1157787"
+  ],
+  "cas_pp": [
+   "Premiere Peau (perfume house): Cashmere",
+   "https://premierepeau.com/pages/glossary-terms/cashmere"
+  ],
+  "cas_cv": [
+   "ChemistryViews (2015): New Pleasures for the Nose",
+   "https://www.chemistryviews.org/details/ezine/7395751/New_Pleasures_for_the_Nose/"
+  ],
+  "cas_st": [
+   "ScenTree (perfumery database): Cashmeran",
+   "https://www.scentree.co/en/Cashmeran%C2%AE.html"
+  ],
+  "cas_tgsc": [
+   "The Good Scents Company: musk indanone (quotes IFF and Scent and Chemistry)",
+   "https://www.thegoodscentscompany.com/data/rw1024092.html"
+  ],
+  "cas_pat": [
+   "US patent 3,773,836 (1973), John B. Hall, IFF",
+   "https://patents.google.com/patent/US3773836A/en"
+  ],
+  "cas_iff": [
+   "IFF (the maker): Cashmeran",
+   "https://www.iff.com/scent/ingredients-compendium/cashmeran/"
+  ],
+  "cas_phys": [
+   "Phys.org / Wiley (2015): new Cashmeran odorants",
+   "https://phys.org/news/2015-01-enantioselective-synthesis-cashmeran-odorants.html"
+  ],
+  "cas_pie": [
+   "Piesse, The Art of Perfumery (19th century): Patchouly",
+   "https://www.gutenberg.org/files/16378/16378-h/16378-h.htm"
+  ],
+  "cas_nic": [
+   "NICNAS, Australian government (2019): assessment of the material",
+   "https://www.industrialchemicals.gov.au/sites/default/files/4H-Inden-4-one%2C%201%2C2%2C3%2C5%2C6%2C7-hexahydro-1%2C1%2C2%2C3%2C3-pentamethyl-_Human%20health%20tier%20II%20assessment.pdf"
   ]
  },
  "oud": {
@@ -7875,6 +8055,525 @@
      "From the lexicon",
      "Neroli",
      "lexicon/neroli"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "iris": {
+  "srcs": [
+   "iri_sc",
+   "iri_kew",
+   "iri_iff",
+   "iri_pp",
+   "iri_brio",
+   "iri_pha",
+   "iri_vis",
+   "iri_agr",
+   "iri_gre",
+   "iri_mas",
+   "iri_mas2",
+   "iri_eu",
+   "iri_bri",
+   "iri_giv",
+   "iri_sca"
+  ],
+  "origin": [
+   "إيطاليا وشمال غرب البلقان [iri_kew]",
+   "Italy and the north-west Balkans [iri_kew]"
+  ],
+  "ar": {
+   "title": "الإيريس: ريحة تطلع بعد سنين | معجم نوتات",
+   "desc": "ريحة الإيريس في العطر ما تجي من الزهرة، تجي من جذر يتخزن سنين. وفيه سوسنة بيضا أصلها من السعودية واليمن.",
+   "alt": "جذامير إيريس وجنبها زهرة سوسن بنفسجية فاتحة",
+   "short": "الإيريس هو السوسن، بس ريحته في العطور ما تجي من الزهرة. تجي من ساق غليظة تحت التراب، نسميها هنا الجذر. [iri_sc] ومن أهم أنواعه في العطور Iris pallida، [iri_sc] وموطنه إيطاليا وشمال غرب البلقان. [iri_kew] يطحنون الجذر الناشف ويقطرونه، وتطلع منه «زبدة الإيريس». [iri_sc] وريحتها زهرية بودرية، قريبة من البنفسج، وتحتها خشب. [iri_iff]",
+   "scent": "بودرة وبنفسج، وتحتها خشب [iri_iff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة تعرفها من شنطة المكياج",
+     [
+      "تعرف ريحة المكياج البودرية؟ دار العطور Première Peau تقول إن ريحة الإيريس تشبهها، وبالتحديد ريحة داخل علبة الروج. [iri_pp]",
+      "والغريب إن الجذر وهو طازج ما فيه ولا شي من هالريحة. [iri_brio] اكسره وتلقاه أبيض وريّان من داخل، وريحته تراب. [iri_pha]"
+     ]
+    ],
+    [
+     "ازرع اليوم وشم بعد سنين",
+     [
+      "يبقى الجذر ثلاث سنين في الأرض قبل ما يطلعونه. [iri_sc] وفي توسكانا، بوسط إيطاليا، تشتغل عوايل كاملة في أحر شهور السنة، ويشيلون الجذور بسكين صغيرة اسمها «رونكولو». [iri_vis]",
+      "بعدها يجي الصبر: 36 شهر على الأقل في أكياس خيش، بغرفة ناشفة ومظلمة. والشغل كله ياخذ من 6 إلى 8 سنوات. [iri_agr] يعني جذر ينزرع في 2026 تطلع زبدته بين 2032 و2034 تقريبًا.",
+      "وبعد هالانتظار، كل 500 كيلو جذور تقريبًا يطلع منها كيلو زبدة بس، على كلام شركة IFF. [iri_iff] وفي تجربة زراعية طلعت الزبدة أقل من كذا بكثير. وأصحاب التجربة يقولون إن الكيلو ممكن يوصل عدة آلاف يورو. [iri_agr]"
+     ]
+    ],
+    [
+     "سوسنة بيضا أصلها من هنا",
+     [
+      "فيه سوسن أبيض اسمه العلمي Iris albicans، وموطنه السعودية واليمن. كان الناس يزينون فيه المقابر، فنقلوه معهم لين وصل اليونان. [iri_gre]",
+      "هذا من أقارب سوسن العطور، مو هو نفسه. أهم اللي ينزرع للعطر نوعين ثانيين: pallida وgermanica. [iri_sc]"
+     ]
+    ],
+    [
+     "قوس قزح في كتاب قديم",
+     [
+      "في كتاب «مسالك الأبصار» لابن فضل الله العمري، فيه سوسن اسمه «إيرسا». ومحقق الكتاب يشرح سبب الاسم: ألوانه كثيرة، بياض وصفار وبنفسجي ولون السما، فشبّهوه بقوس قزح. [iri_mas]",
+      "وجمع المحقق أسماء السوسن، ومنها اسمين يوصفون ريحته: «عرق الطيب» و«جذر البنفسج». [iri_mas2]",
+      "وفي إنجلترا كانوا يخلطون جذره مع اليانسون ويعطرون فيه الكتان. هذا مكتوب في حسابات خزانة الملك إدوارد الرابع عام 1480. [iri_pha]"
+     ]
+    ],
+    [
+     "من 15 طن إلى 52 كيلو",
+     [
+      "تعاونية مزارعين في توسكانا كانت ترسل كل سنة قرابة 15 طن جذور تتقطر في مكان ثاني. بعدها ركّبت مقطّر عندها، وصار اللي تنقله في السنة 52 كيلو بس من المنتج الجاهز. [iri_eu]",
+      "وحتى الانتظار ممكن يختصر: موقع ScenTree يذكر طريقة بالبكتيريا تختصر 3 سنوات لأيام، لكن الريحة تخسر من جودتها. [iri_sc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش علاقة الإيريس بالبنفسج؟",
+     "ريحتهم متشابهة. في 1893 الكيميائيين تيمان وكروغر كانوا يدورون سر ريحة البنفسج، واشتغلوا على زيت الإيريس لأنه يشبهه وأرخص بكثير. لقوا فيه الإيرون، المادة اللي تعطي الإيريس ريحته، وسر البنفسج طلع مواد ثانية اسمها الأيونونات. [iri_bri]"
+    ],
+    [
+     "الإيريس رجالي ولا نسائي؟",
+     "الاثنين. شركة Givaudan تقول إن زبدته تدخل في عطور زهرية رجالية ونسائية، وتركب مع ريحة الجلد وريحة البنفسج. [iri_giv]"
+    ],
+    [
+     "هل كل إيريس في العطور طبيعي؟",
+     "لا. الإيرون يصنعونه في المختبر بعد، ويستخدمون الأيونونات أكثر منه لأنها أرخص. [iri_sca]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الزعفران",
+     "lexicon/saffron"
+    ],
+    [
+     "من المعجم",
+     "الصندل",
+     "lexicon/sandal"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Iris: A Scent That Takes Years | Notat",
+   "desc": "The iris smell in perfume comes not from the flower but from a root stored for years. And one white iris is native to Saudi Arabia and Yemen.",
+   "alt": "Iris rhizomes beside a pale violet iris flower",
+   "short": "Iris is a flower, but its perfume smell comes from a thick underground stem, here called the root. [iri_sc] One of the main species in perfumery is Iris pallida, [iri_sc] native to Italy and the north-west Balkans. [iri_kew] The dried root is ground and distilled into orris butter. [iri_sc] It smells floral and powdery, close to violet, with wood beneath. [iri_iff]",
+   "scent": "Powder and violet, with wood beneath [iri_iff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell you know from the make-up bag",
+     [
+      "You know the powdery smell of make-up? The perfume house Première Peau likens orris to it, and more exactly to the inside of a lipstick tube. [iri_pp]",
+      "The odd thing is that the fresh root has none of it. [iri_brio] Break one and it is white and juicy inside, and smells of earth. [iri_pha]"
+     ]
+    ],
+    [
+     "Plant today, smell it years later",
+     [
+      "The root stays three years in the ground before harvest. [iri_sc] In Tuscany, in central Italy, whole families work through the hottest months, removing the roots with a small knife called a roncolo. [iri_vis]",
+      "Then comes the patience: at least 36 months in burlap sacks, in a dry, dark room. The whole process takes 6 to 8 years. [iri_agr] So a root planted in 2026 becomes butter around 2032 to 2034.",
+      "After all that waiting, about 500 kg of root gives just one kilo of butter, according to the company IFF. [iri_iff] One field trial got far less butter than that. The researchers behind it say a kilo can reach several thousand euros. [iri_agr]"
+     ]
+    ],
+    [
+     "A white iris from here",
+     [
+      "There is a white iris, Iris albicans, that is native to Saudi Arabia and Yemen. People used it to adorn graveyards, and carried it with them as far as Greece. [iri_gre]",
+      "It is a relative of the perfume iris, not the same plant. The main ones grown for scent are two other kinds, pallida and germanica. [iri_sc]"
+     ]
+    ],
+    [
+     "A rainbow in an old book",
+     [
+      "In Masalik al-Absar, an old book by Ibn Fadl Allah al-Umari, one iris is called irsa. The book's editor explains the name: it has so many colours, white, yellow, purple and sky blue, that it was likened to a rainbow. [iri_mas]",
+      "Among the names for iris the editor collected, two describe its smell: 'perfume root' and 'violet root'. [iri_mas2]",
+      "In England the root was mixed with anise to scent linen. The wardrobe accounts of King Edward IV record it in 1480. [iri_pha]"
+     ]
+    ],
+    [
+     "From 15 tonnes to 52 kilos",
+     [
+      "A growers' cooperative in Tuscany used to send about 15 tonnes of root away each year to be distilled elsewhere. Then it set up its own still, and what it ships in a year is just 52 kg of finished product. [iri_eu]",
+      "Even the wait can be cut: ScenTree describes a bacterial treatment that takes 3 years down to days, though the smell loses some of its quality. [iri_sc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What links iris and violets?",
+     "They smell alike. In 1893 the chemists Tiemann and Krüger were after the secret of violets, and worked on orris oil because it smelled similar and was far cheaper. They found irone, the material that gives orris its smell; the secret of violets turned out to be other materials, the ionones. [iri_bri]"
+    ],
+    [
+     "Is iris for men or for women?",
+     "Both. The company Givaudan says the butter goes into floral perfumes for men and for women, and sits well with leather and violet. [iri_giv]"
+    ],
+    [
+     "Is all iris in perfume natural?",
+     "No. Irone is also made in the laboratory, and ionones are used more than it because they are cheaper. [iri_sca]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Saffron",
+     "lexicon/saffron"
+    ],
+    [
+     "From the lexicon",
+     "Sandalwood",
+     "lexicon/sandal"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "honey": {
+  "srcs": [
+   "hon_nhm",
+   "hon_her",
+   "hon_tgsc",
+   "hon_nec",
+   "hon_scu",
+   "hon_nhb",
+   "hon_aseer",
+   "hon_unesco",
+   "hon_an",
+   "hon_gha",
+   "hon_bil",
+   "hon_tum",
+   "hon_saud",
+   "hon_dsm",
+   "hon_pp",
+   "hon_paa",
+   "hon_lis",
+   "hon_fre",
+   "hon_uct"
+  ],
+  "origin": [
+   "يصنعه النحل من رحيق الزهور [hon_nhm]",
+   "Made by honeybees from flower nectar [hon_nhm]"
+  ],
+  "ar": {
+   "title": "العسل: من الجبل إلى العطر | معجم نوتات",
+   "desc": "ليش يتجمد العسل، ومن وين تجي ريحته، ووش يستخدم صانع العطر: العسل اللي في العلبة ولا الشمع؟ ومعها عمارة حجر للنحل في جبال ميسان.",
+   "alt": "قطعة شهد وجنبها وعاء صغير فيه عسل",
+   "short": "العسل يصنعه النحل من رحيق الزهور ويخزنه في عيون الشمع. [hon_nhm] وللعطور يطلعون منه بمذيب خلاصة اسمها المطلق، ومن مصادرها أقراص الشمع اللي كان فيها العسل. [hon_her] وريحة المطلق حلوة، وفيها قش وفواكه. [hon_tgsc] وأحيانًا تجي ريحة العسل في العطر من خلطة جاهزة تقلّده، مثل قاعدة اسمها Nectarol. [hon_nec]",
+   "scent": "حلو عسلي، وفيه قش وفواكه [hon_tgsc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "علبة العسل اللي تجمدت عندك",
+     [
+      "فتحت العلبة ولقيت العسل حبيبات؟ ما خرب، وأكله عادي. وأسرع ما يتجمد إذا كانت الحرارة حول 14 درجة. [hon_scu]",
+      "تبيه يرجع سايل؟ حط العلبة في قدر فيه موية دافية والغطا مفتوح، وابعدها عن المايكرويف. [hon_scu] ولا تسخّنه كل شوي، لأن الضرر يزيد كل مرة. والتخزين الطويل بعد يغمّق لونه ويضعف ريحته. [hon_nhb]",
+      "وعندنا عسل مشهور بهالشي: عسل المجرى من عسير. لونه فاتح ويتجمد بسرعة، وهو من أندر عسل المملكة. [hon_aseer]"
+     ]
+    ],
+    [
+     "عمارة حجر للنحل",
+     [
+      "في ميسان جنوب الطائف، جنب قرية مهجورة اسمها الخرفي، بنوا للنحل مناحل من حجر شكلها مثل واجهات العماير العالية. تسع 1,300 خلية فوق بعض. [hon_unesco] وتوصل لأربع أدوار، والطريق لها صعب ويحتاج واحد يعرفه. [hon_an]",
+      "كم عمرها؟ ملف المملكة عند اليونسكو يقول غالبًا 500 سنة، وعائلة وحدة بنتها وتوارثتها. [hon_unesco] وعبدالوهاب الخضيدي، وهو مهتم بالتاريخ، يقول أكثر من 1,000 سنة. [hon_an]",
+      "والنحل عندنا اليوم أكثر من قبل بكثير. كانت خلايا النحل في المملكة 270,000 في 1995، [hon_gha] ووزارة البيئة تقول إنها تجاوزت مليونين، حسب جريدة البلاد في أبريل 2026. [hon_bil]"
+     ]
+    ],
+    [
+     "ريحة الزهرة في الملعقة",
+     [
+      "الرحيق أول ما يوصل الخلية خفيف، قرابة 70٪ منه موية. يقعد النحل ساعات يهوّي عليه بجناحه لين تنزل الموية إلى قرابة 18٪، ثم يقفل عليه بالشمع. [hon_nhm]",
+      "والزهرة تبقى في الريحة. باحثين حللوا عسل السلجم، وهي النبتة اللي يطلع منها زيت الكانولا، ورجّحوا إن النحل ياخذ من الزهرة بعض المواد اللي تعطي العسل ريحته. [hon_tum]",
+      "وعندنا بعد يختلف العسل من شجرة لشجرة: السدر أشقر يميل للأحمر، [hon_saud] والسيال غامق كهرماني وريحته فيها بهار. [hon_aseer]"
+     ]
+    ],
+    [
+     "صانع العطر يبي الشمع",
+     [
+      "تحسب صانع العطر يفتح علبة عسل؟ عند بائع مواد عطرية اسمه Hermitage، مطلق عسل اللافندر الفرنسي يطلع من أقراص الشمع نفسها. [hon_her] وشركة dsm-firmenich تسوي نوتة عسل من شمع وأقراص باقي فيها أثر عسل، ومعها مواد مصنّعة. [hon_dsm]",
+      "ومن المواد اللي في ريحة العسل وحدة لها وجهين. اسمها حمض الفينيل أسيتيك: شوي منه ريحته عسل، وكثير منه يقرب من ريحة البول. [hon_pp]",
+      "وإذا حطيته جنب الورد، صار الورد أحلى وفيه عسل. [hon_paa]"
+     ]
+    ],
+    [
+     "حبل ويد مدهونة عسل",
+     [
+      "زمان كان فيه ناس ينزلون لعسل الجبل بحبل. أبو ذؤيب، شاعر من هذيل، وصف واحد منهم: «تَدَلَّى عليها بين سِبٍّ وخَيْطةٍ». عليها يعني على الخلية، والسِّب الحبل، والخيطة الوتد في كلام هذيل، وفيه من قال إنها حبل بعد. [hon_lis]",
+      "وديوسقوريدس، طبيب عسكري من أيام الإمبراطور نيرون، كتب طريقة زيت الورد: يحطون في الزيت ورق ألف وردة، ويدهنون يدينهم بعسل معطّر ويقلّبون بالهداوة. وبعد ما يعصرونه ويركد يحطونه في وعاء مدهون بالعسل. [hon_fre]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل العسل اللي في العطر عسل حقيقي؟",
+     "أحيانًا. فيه مطلق طبيعي من أقراص العسل. [hon_her] وأحيانًا يكون قاعدة جاهزة تقلّد ريحته، يعني خلطة مواد، مثل Nectarol. [hon_nec]"
+    ],
+    [
+     "كيف أعرف العسل المغشوش؟",
+     "التجمد مو علامة غش، والعسل السايل بعد مو معناه مغشوش. وأفضل طريقة هي التحليل في المختبر، على كلام جامعة كيب تاون. [hon_uct]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الورد الطائفي",
+     "lexicon/rose"
+    ],
+    [
+     "من المعجم",
+     "الأكورد",
+     "lexicon/accord"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Honey: From the Mountain to Perfume | Notat",
+   "desc": "Why honey sets, where its smell comes from, and what a perfumer uses: the jar or the comb? With a stone tower block for bees in the Maysan mountains.",
+   "alt": "A piece of honeycomb beside a small bowl of honey",
+   "short": "Honey is made by honeybees from flower nectar and stored in wax cells. [hon_nhm] For perfumery a solvent draws out an extract called the absolute; one source is the wax combs that held the honey. [hon_her] The absolute smells sweet, with hay and fruit. [hon_tgsc] At times the smell in a perfume comes from a ready-made imitation, such as a base called Nectarol. [hon_nec]",
+   "scent": "Sweet and honeyed, with hay and fruit [hon_tgsc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The jar that set in your kitchen",
+     [
+      "Opened the jar and found it grainy? It has not spoiled and is fine to eat. Honey sets fastest at around 14 degrees. [hon_scu]",
+      "Want it runny again? Stand the jar in a pan of warm water with the lid off, and keep it out of the microwave. [hon_scu] Do not keep heating it, as the damage adds up each time. Long storage also darkens honey and weakens its smell. [hon_nhb]",
+      "Saudi Arabia has a honey known for this: majra, from Asir. It is pale, sets very quickly and is one of the country's rarest honeys. [hon_aseer]"
+     ]
+    ],
+    [
+     "A stone tower block for bees",
+     [
+      "In Maysan, south of Taif, beside an abandoned village called Al-Kharfi, people built stone apiaries for bees that look like the fronts of tower blocks. They could hold 1,300 hives, one above another. [hon_unesco] They rise to four floors, and the path is hard and needs someone who knows it. [hon_an]",
+      "How old are they? The Saudi file at UNESCO says they are probably 500 years old, and that one family built them and handed them down. [hon_unesco] Abdul Wahab Al-Khudaidi, a history enthusiast, says more than 1,000. [hon_an]",
+      "There are far more bees here today. Saudi Arabia had 270,000 colonies in 1995, [hon_gha] and the environment ministry says they have passed two million, Al-Bilad newspaper reported in April 2026. [hon_bil]"
+     ]
+    ],
+    [
+     "The flower in the spoon",
+     [
+      "Nectar reaches the hive thin, about 70% water. The bees fan it with their wings for hours until the water is down to around 18%, then seal it with wax. [hon_nhm]",
+      "The flower stays in the smell. Researchers who analysed rapeseed honey, from the plant that gives canola oil, suggested that bees bring some of its key smell compounds over from the flower. [hon_tum]",
+      "Honey here also differs from tree to tree: sidr is blond leaning to red, [hon_saud] while seyal is dark amber with a spicy smell. [hon_aseer]"
+     ]
+    ],
+    [
+     "The perfumer wants the comb",
+     [
+      "Do you picture a perfumer opening a jar of honey? At Hermitage, a seller of perfumery materials, the French lavender honey absolute is extracted from the combs themselves. [hon_her] The company dsm-firmenich makes a honey note from wax and comb that still hold traces of honey, together with synthetic ingredients. [hon_dsm]",
+      "One of the compounds in honey's smell has two faces. It is called phenylacetic acid: a little smells of honey, a lot comes close to urine. [hon_pp]",
+      "Put it beside rose, and the rose turns sweeter and honeyed. [hon_paa]"
+     ]
+    ],
+    [
+     "A rope and honeyed hands",
+     [
+      "People once went down to mountain honey on a rope. Abu Dhu'ayb, a poet of the Hudhayl tribe, described one of them: “he let himself down to it between sibb and khayta”. “It” is the hive, the sibb is the rope, and the khayta is the peg in Hudhayl speech, though some said it was a rope too. [hon_lis]",
+      "Dioscorides, a military doctor in the days of the emperor Nero, wrote down a method for rose oil: add the petals of a thousand roses to the oil, rub the hands with scented honey and stir gently. After pressing and settling, the oil goes into a bowl coated with honey. [hon_fre]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is the honey in perfume real honey?",
+     "Sometimes. There is a natural absolute made from honeycombs. [hon_her] At other times it is a ready-made base, a blend that imitates the smell, such as Nectarol. [hon_nec]"
+    ],
+    [
+     "How can I tell fake honey?",
+     "Setting is not a sign of fakery, and runny honey does not have to be fake either. The best way is a laboratory test, says the University of Cape Town. [hon_uct]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Taif rose",
+     "lexicon/rose"
+    ],
+    [
+     "From the lexicon",
+     "Accord",
+     "lexicon/accord"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "cashmeran": {
+  "srcs": [
+   "cas_dress",
+   "cas_wat",
+   "cas_pp",
+   "cas_cv",
+   "cas_st",
+   "cas_tgsc",
+   "cas_pat",
+   "cas_iff",
+   "cas_phys",
+   "cas_pie",
+   "cas_nic"
+  ],
+  "origin": null,
+  "ar": {
+   "title": "الكشمير: لا شجرة ولا صوف | معجم نوتات",
+   "desc": "نوتة الكشمير في العطور مو من شجر ولا من صوف. وراها مادة اسمها كشميران، طلعت من مختبر. وش ريحتها، وكيف انولدت من شوائب، مع المصادر.",
+   "alt": "بلورات بيضاء في قارورة زجاج صغيرة، وجنبها شال كشمير مطوي",
+   "short": "نوتة الكشمير في العطور ريحة مركّبة. [cas_pp] والمادة اللي تعطي «خشب الكشمير» ريحته المعروفة اسمها كشميران (Cashmeran)، [cas_cv] وهي مصنّعة وما توجد في الطبيعة. [cas_st] الاسم تجاري لشركة IFF، [cas_iff] ومأخوذ من نعومة قماش الكشمير. [cas_pp] ريحته تجمع خشب الصنوبر وأخواته مع المسك، [cas_phys] ومعها لمسة بودرة مثل المخمل. [cas_iff]",
+   "scent": "خشب صنوبر ومسك مع بعض [cas_phys]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "تعرفه من شال الشتا",
+     [
+      "الشال الكشميري ينلبس عندنا مع العقال، مثل الغترة والشماغ. [cas_dress] وصحيفة الوطن كتبت عنه كموضة شتا مع الثوب الثقيل الغامق، وزبون فيها مدح خفته ودفاه. [cas_wat]",
+      "بس لا تدوّر على الصوف في العطر. الاسم جا من نعومة القماش، والريحة نفسها طلعت من مختبر. [cas_pp][cas_st]"
+     ]
+    ],
+    [
+     "ريحة بدت من شوائب",
+     [
+      "كان باحث في IFF يفحص شوائب في مادة ثانية، ولفتت نظره وحدة منها. قعد يجرب عليها، ولما أكسدها، يعني خلاها تتفاعل مع الأكسجين، طلع له الكشميران. [cas_tgsc]",
+      "وبراءة الاختراع تقدمت باسم الكيميائي جون هول يوم 18 أغسطس 1969، ووصف الريحة فيها: مسك حلو جدًا وخشب ثمين. [cas_pat]",
+      "والغريب إنه يذوب عند 27 درجة. في غرفة أبرد من كذا يتجمد بلورات، وإذا دفا يرجع سائل بدون لون. [cas_st]"
+     ]
+    ],
+    [
+     "مسك ولا خشب؟",
+     [
+      "الاثنين. فيليب كرافت، كيميائي عطور في شركة جيفودان، قال في 2015 إنه يجمع خشب الصنوبر وأخواته مع المسك، ويناسب عطور العود اللي كانت رايجة وقتها. [cas_phys]",
+      "والشركة اللي تصنعه تزيد على الوصف بهارات وزهور وتفاح وفواكه حمراء. [cas_iff]",
+      "وفي نفس السنة أعلن كرافت وزملاؤه مواد جديدة قريبة منه، بينها نسختين مثل اليد اليمين واليسار: نفس الشكل بس معكوس. وحدة طلعت فاكهية، والثانية خشبية غامقة. واستنتجوا إن الأنف يلقط هالعايلة من الروايح بلاقطين على الأقل، مو واحد. [cas_phys]"
+     ]
+    ],
+    [
+     "يوم كان للشال ريحة",
+     [
+      "في القرن التاسع عشر كان للشال الهندي ريحة فعلًا. كتب العطّار الإنجليزي سبتيموس بيس إن المشترين يعرفون الأصلي من ريحته، وكانت ريحة باتشولي، عشبة شبّه ريحتها بالطحلب والرطوبة. [cas_pie]",
+      "الفرنسيين قلدوا القماش وما قدروا يقلدون الريحة. ولما عرفوا السر جابوا العشبة وعطروا فيها شالاتهم، وباعوها على إنها هندية. [cas_pie]"
+     ]
+    ],
+    [
+     "برا زجاجة العطر",
+     [
+      "وما تلقاه بس في العطور. تقرير حكومي أسترالي يذكره في مزيلات العرق ومعطرات الجو. [cas_nic]",
+      "والشركة نفسها تكتب عنه إنه ما يتحلل حيويًا، يعني ما يتفكك بسهولة في الطبيعة. [cas_iff]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل ريحة الكشمير من صوف الكشمير؟",
+     "لا. الكشميران مادة مصنّعة بالكامل، والاسم جا من نعومة القماش. [cas_st][cas_pp]"
+    ],
+    [
+     "وش هو خشب الكشمير؟ فيه شجرة كذا؟",
+     "لا، هو اسم لريحة، مو لشجرة. إذا انكتب في وصف العطر، فالمقصود عادة ريحة الكشميران. [cas_cv]"
+    ],
+    [
+     "كم يحط العطّار منه؟",
+     "الشركة تقول من أثر بسيط لين 2٪. [cas_iff] بس عطرين معروفين فيه زادوها لين قرابة 25٪: Dans Tes Bras من فريدريك مال (2008)، وDuro من ناسوماتو (2007). [cas_tgsc] والمصدر ما يوضح هي 25٪ من إيش، وحد السلامة ينحسب من العطر الجاهز، فلا تقارن الرقمين مباشرة."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ],
+    [
+     "من المعجم",
+     "المسك",
+     "lexicon/musk"
+    ],
+    [
+     "من المعجم",
+     "الفيتيفر",
+     "lexicon/vetiver"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Cashmere Note: No Tree, No Wool | Notat",
+   "desc": "The cashmere note comes from no tree and no wool. Behind it is Cashmeran, a material born in a lab. Its smell and its odd birth, with sources.",
+   "alt": "White crystals in a small glass vial, beside a folded cashmere shawl",
+   "short": "The cashmere note in perfume is a composed smell. [cas_pp] The material behind the familiar smell of \"cashmere wood\" is Cashmeran, [cas_cv] a synthetic that does not occur in nature. [cas_st] The name is a trade mark of the company IFF, [cas_iff] taken from the softness of cashmere cloth. [cas_pp] It joins conifer wood with musk, [cas_phys] with a powdery touch like velvet. [cas_iff]",
+   "scent": "Conifer wood and musk together [cas_phys]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "You know it from the winter shawl",
+     [
+      "In Saudi Arabia the Kashmir shawl is worn with the iqal, like the ghutra and the shemagh. [cas_dress] The newspaper Al-Watan wrote about it as a winter fashion with a heavy, dark thobe, and one customer there praised how light and warm it is. [cas_wat]",
+      "But do not look for wool in the perfume. The name came from the softness of the cloth; the smell itself came out of a laboratory. [cas_pp][cas_st]"
+     ]
+    ],
+    [
+     "A smell that began as an impurity",
+     [
+      "A researcher at IFF was checking the impurities in another material when one of them caught his eye. He kept trying things on it, and when he oxidised it, meaning he made it react with oxygen, he had Cashmeran. [cas_tgsc]",
+      "The patent was filed in the name of the chemist John Hall on 18 August 1969. It describes the smell as a very sweet musk with precious wood. [cas_pat]",
+      "It has an odd habit: it melts at 27 degrees. In a room cooler than that it sets into crystals, and when it warms up it turns back into a colourless liquid. [cas_st]"
+     ]
+    ],
+    [
+     "Musk or wood?",
+     [
+      "Both. Philip Kraft, a fragrance chemist at the company Givaudan, said in 2015 that it joins conifer wood with musk, and suits the oud perfumes that were in vogue at the time. [cas_phys]",
+      "The company that makes it adds spice, flowers, apple and red fruit to the description. [cas_iff]",
+      "That same year Kraft and his colleagues announced new materials close to it, among them two versions like a right and a left hand: the same shape, but mirrored. One came out fruity, the other dark and woody. They concluded that the nose picks up this family of smells with at least two sensors, not one. [cas_phys]"
+     ]
+    ],
+    [
+     "When the shawl had a smell",
+     [
+      "In the 19th century the Indian shawl really did have a smell. The English perfumer Septimus Piesse wrote that buyers knew the real one by its odour, and that odour was patchouli, a herb whose smell he likened to moss and must. [cas_pie]",
+      "The French copied the cloth but could not copy the smell. Once they learned the secret they brought in the herb, scented their own shawls with it, and sold them as Indian. [cas_pie]"
+     ]
+    ],
+    [
+     "Outside the perfume bottle",
+     [
+      "It is not limited to perfume. An Australian government report lists it in deodorants and air fresheners. [cas_nic]",
+      "The company itself lists it as non-biodegradable, meaning it does not break down easily in nature. [cas_iff]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does the cashmere smell come from cashmere wool?",
+     "No. Cashmeran is fully synthetic, and the name comes from the softness of the cloth. [cas_st][cas_pp]"
+    ],
+    [
+     "What is cashmere wood? Is there such a tree?",
+     "No, it names a smell, not a tree. When a perfume description lists it, it usually means the smell of Cashmeran. [cas_cv]"
+    ],
+    [
+     "How much of it do perfumers use?",
+     "The company says from a trace up to 2%. [cas_iff] Yet two perfumes known for it took it to around 25%: Dans Tes Bras by Frederic Malle (2008) and Duro by Nasomatto (2007). [cas_tgsc] The source does not say 25% of what, and the safety limit is a share of the finished perfume, so do not compare the two figures directly."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ],
+    [
+     "From the lexicon",
+     "Musk",
+     "lexicon/musk"
+    ],
+    [
+     "From the lexicon",
+     "Vetiver",
+     "lexicon/vetiver"
     ]
    ]
   },

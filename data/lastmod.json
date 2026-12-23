@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"dfabde4d70ca55c5bacc1b683ed8e57d",
-"2026-12-22"
+"1b923e7b37f7bd73b9052364b4509c59",
+"2026-12-23"
 ],
 "index|en": [
-"1bc654b3940a36c9b11ab7874b1c10b8",
-"2026-12-22"
+"842ba98009c6a841598b388a446d0982",
+"2026-12-23"
 ],
 "index|es": [
-"5a55b95505871fe77af658ed80ceac60",
-"2026-12-22"
+"8b5a7e0cca49179224d1f91d91c8d0ae",
+"2026-12-23"
 ],
 "index|fr": [
-"05d1866fa0bcf6b44c708719b4ea9c63",
-"2026-12-22"
+"a6348f376b165e25f9792fc17cac9789",
+"2026-12-23"
 ],
 "ingredients|ar": [
-"0f03334d446ea8bf2604f03b5775ad4f",
+"b1940f4188e0120a28b38e9fb68373be",
 "2026-12-23"
 ],
 "ingredients|en": [
-"232b8b1b45331c55f57c2989bf789dc7",
+"1eac63a61c7dfa66bde6f838bdba0cff",
 "2026-12-23"
 ],
 "ingredients|es": [
-"2d1d3c63e3436e1ba598043c56690d98",
+"992b1420d095788cff0d746e552821aa",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"6d16c7858f27126257fa1b91a08049f4",
+"1aeef6c7db4db947f6a6c2a64c3cf1f4",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -335,6 +335,22 @@
 "4a6dae6a7b6d870bb95870ffa764d537",
 "2026-12-23"
 ],
+"lexicon/cashmeran|ar": [
+"55c830851140771f1e205907242edd37",
+"2026-12-23"
+],
+"lexicon/cashmeran|en": [
+"0a7dd0a1201cba343af34d4d1411a9c7",
+"2026-12-23"
+],
+"lexicon/cashmeran|es": [
+"abea598056d3c58d7c39e6e272a4f00b",
+"2026-12-23"
+],
+"lexicon/cashmeran|fr": [
+"2e690a29c0f66463cb2111490394d05c",
+"2026-12-23"
+],
 "lexicon/chypre|ar": [
 "7dcb01a191c5686da5bf02b22157040e",
 "2026-12-22"
@@ -413,6 +429,38 @@
 ],
 "lexicon/fougere|fr": [
 "54c0e10dc038f3e80718a305b3ae7596",
+"2026-12-23"
+],
+"lexicon/honey|ar": [
+"a2019972e1662fb4f4ba49c11a49a2c4",
+"2026-12-23"
+],
+"lexicon/honey|en": [
+"34d16f7e376c7d153e32e36bbaab349c",
+"2026-12-23"
+],
+"lexicon/honey|es": [
+"797c948c3028f577932c81ad89fafd00",
+"2026-12-23"
+],
+"lexicon/honey|fr": [
+"f0194f0f0fbbc816aa00d60d1fc438d8",
+"2026-12-23"
+],
+"lexicon/iris|ar": [
+"bd8ffb1569863dc98128a9fd29ab791e",
+"2026-12-23"
+],
+"lexicon/iris|en": [
+"a2592ccd349c825755713a011ba4fa5d",
+"2026-12-23"
+],
+"lexicon/iris|es": [
+"233fa660a43016b251a65f701f2b58df",
+"2026-12-23"
+],
+"lexicon/iris|fr": [
+"2389e32db6316640b4b793d3bed6c4c3",
 "2026-12-23"
 ],
 "lexicon/jasmine|ar": [
@@ -712,11 +760,11 @@
 "2026-12-23"
 ],
 "lexicon/sambac|es": [
-"9c9e6af21df22f0beb5d1d35e4645dcf",
+"5c1c1cbf919b232f22592d4fe07c5950",
 "2026-12-23"
 ],
 "lexicon/sambac|fr": [
-"a98b4859cb62468838a2bf69113d11f0",
+"5bfe408fb3d8a6c5c96ec62bcbd6cbb4",
 "2026-12-23"
 ],
 "lexicon/sandal|ar": [
@@ -800,19 +848,19 @@
 "2026-12-22"
 ],
 "lexicon|ar": [
-"e6b86489c1d189548adea02d99d45333",
+"6fc21fd311db7d32a6d950891798dc8b",
 "2026-12-23"
 ],
 "lexicon|en": [
-"c5321b01434a2db70fb5d8bc65354d28",
+"cebd1bde9d034186596000b54b0d9e02",
 "2026-12-23"
 ],
 "lexicon|es": [
-"e11dee7bbf7f73a05325600202e5fa6d",
+"5353f4c9bd8106cc203679c769ea1312",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"e008c94f3a2a8defa3c98449ea2a7346",
+"f0bff3ac0e9abdbe71790b262ce0ca09",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1024,19 +1072,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"5c83d72543710b509c08d7eb6a449ce6",
+"3feea11043bca085da2d9426986aa8d0",
 "2026-12-23"
 ],
 "news|en": [
-"87daa17745ae2c83016e4fb8910cf392",
+"5d2d49622fa66e7f669610dc143e0e20",
 "2026-12-23"
 ],
 "news|es": [
-"ee47665256174cdaa592cff6c9e0557d",
+"59047d645910785dfc6fcdd2a1831c3b",
 "2026-12-23"
 ],
 "news|fr": [
-"eba4c71cd78963e0af12cab5328c4af5",
+"002370e9b6c314638f84ebf89a761517",
 "2026-12-23"
 ],
 "oud-index|ar": [

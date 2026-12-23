@@ -1,0 +1,82 @@
+{
+ "id": "cashmeran",
+ "src": [
+  [
+   "IFF (the maker): Cashmeran",
+   "https://www.iff.com/scent/ingredients-compendium/cashmeran/"
+  ],
+  [
+   "ScenTree (perfumery database): Cashmeran",
+   "https://www.scentree.co/en/Cashmeran%C2%AE.html"
+  ],
+  [
+   "Phys.org / Wiley (2015): new Cashmeran odorants",
+   "https://phys.org/news/2015-01-enantioselective-synthesis-cashmeran-odorants.html"
+  ],
+  [
+   "US patent 3,773,836 (1973), John B. Hall, IFF",
+   "https://patents.google.com/patent/US3773836A/en"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Cashmeran (IFF)",
+   "https://shop.perfumersapprentice.com/p-6022-cashmeran-iff.aspx"
+  ],
+  [
+   "IFRA Standards, 51st Amendment (DPMI, pages 82-84)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA (Saudi Arabia): restricted substances list",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مادة مصنّعة من جزيء واحد، مو زيت طبيعي",
+  "A synthetic material made of a single molecule, not a natural oil"
+ ],
+ "layers": null,
+ "lasting": [
+  "IFF، الشركة اللي تصنعه، تقول إن ريحته تثبت 48 ساعة. [1] وما تذكر كيف قاستها.",
+  "IFF, the company that makes it, says it lasts 48 hours. [1] It does not say how that was measured."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الكشميران",
+    "Cashmeran"
+   ],
+   "f": "C14H22O",
+   "smiles": "CC1C(C)(C)C2=C(C(=O)CCC2)C1(C)C",
+   "d": [
+    "الكشميران مادة وحدة. وصف البراءة له: مسك حلو جدًا مع خشب ثمين. [4] والكيميائي فيليب كرافت يقول إنه يجمع خشب الصنوبر وأخواته مع المسك. [3] ووصف IFF فيه بهارات وزهور وتفاح وفواكه حمراء ولمسة حيوانية، ونعومة بودرة مثل المخمل. [1]",
+    "Cashmeran is a single material. Its patent describes a very sweet musk with precious wood. [4] The chemist Philip Kraft says it joins conifer wood and musk. [3] IFF's description has spice, flowers, apple, red fruit and an animalic touch, with a powdery softness like velvet. [1]"
+   ]
+  }
+ ],
+ "molnote": [
+  "المادة خليط متساوي من نسختين معكوستين مثل اليدين، والرسمة ما تبين الفرق بينهم. والأنف يلقطها من كمية صغيرة جدًا: 1.2 نانوغرام في لتر هوا. [2]",
+  "The material is an even mix of two mirror-image forms, like a pair of hands, and the drawing does not separate them. The nose picks it up from a very small amount: 1.2 nanograms per litre of air. [2]"
+ ],
+ "price": {
+  "fig": "$204.50",
+  "unit": [
+   "لكيلو من المادة المصنّعة، تجزئة",
+   "per kilo, synthetic, retail"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو من إنتاج IFF عند بائع واحد، Perfumer's Apprentice، بالدولار. [5] والصفحة ما تذكر الضريبة، ولا إذا المادة مخففة.",
+   "List price of a 1 kg pack of the IFF material at one seller, Perfumer's Apprentice, in US dollars. [5] The page mentions neither tax nor whether the material is diluted."
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر عن العطور ومستحضرات التجميل. منظمة IFRA تحط له حد استعمال، ومن أسبابه إنه ممكن يحسس الجلد. [6]\nالسبب المكتوب في المعيار: تحسس الجلد، والسمّية الجهازية، يعني الأثر على الجسم كله. الحد في العطور (الفئة 4) هو 3.8٪ من العطر الجاهز، ويختلف حسب نوع المنتج. المعيار منشور عام 2020 مع التعديل 49، وهو نفسه في التعديل 51. [6]\nبحثنا عنه برقم CAS وبالاسم في ملاحق اللائحة الأوروبية 1223/2009، نسخة 1 مايو 2026، وما لقيناه. [7]\nوما لقيناه في قوائم هيئة الغذاء والدواء السعودية للمحظور والمقيّد، المقروءة يوم 22 ديسمبر 2026. وصفحتين من قائمة المحظور ما انفتحت لنا. [8]\nوهو مصنّع وما يوجد في الطبيعة. [2]",
+  "These lines concern perfume and cosmetics. IFRA sets a limit on its use, one reason being that it can sensitise the skin. [6]\nThe reasons given in the standard are skin sensitisation and systemic toxicity, meaning effects on the body as a whole. In fine fragrance (category 4) the limit is 3.8% of the finished perfume, and it differs by product type. The standard was published in 2020 with Amendment 49 and still stands in Amendment 51. [6]\nWe searched by CAS number and by name in the annexes of EU Regulation 1223/2009, version of 1 May 2026, and did not find it. [7]\nWe did not find it in the Saudi Food and Drug Authority's prohibited and restricted lists, read on 22 December 2026. Two pages of the prohibited list did not open for us. [8]\nIt is synthetic and does not occur in nature. [2]"
+ ]
+}

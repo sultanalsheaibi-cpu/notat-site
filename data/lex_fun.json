@@ -261,5 +261,145 @@
    ]
   ],
   "pair": null
+ },
+ "iris": {
+  "hook": [
+   "جذر الإيريس الطازج ما فيه ريحة الإيريس. تبدأ تطلع وهو مخزّن، وتوصل أقواها بعد 3 إلى 4 سنوات.",
+   "Fresh iris root does not smell of iris. The scent grows in storage and peaks after 3 to 4 years.",
+   "iri_brio"
+  ],
+  "near": [
+   "شم داخل علبة روج: دار عطور تقول إن الإيريس يشبه ريحتها.",
+   "Smell inside a lipstick tube: one perfume house likens orris to it.",
+   "iri_pp"
+  ],
+  "myth": [
+   "تحسب ريحة الإيريس في العطر من الزهرة؟ لا، من ساق غليظة تحت التراب.",
+   "Think the iris in perfume comes from the flower? No, from a thick stem under the soil.",
+   "iri_sc"
+  ],
+  "clues": [
+   [
+    "عطّروا فيني كتان ملك إنجليزي عام 1480",
+    "I scented an English king's linen in 1480",
+    "iri_pha"
+   ],
+   [
+    "أطلع من الأرض وريحتي تراب، وعطري يجي بالصبر",
+    "I leave the ground smelling of earth; my perfume comes with patience",
+    "iri_pha"
+   ],
+   [
+    "ريحتي مثل داخل علبة الروج",
+    "I smell like the inside of a lipstick tube",
+    "iri_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "ينحط منه شوي مع النوتات الخشبية مثل الصندل",
+     "A little of it goes with woody notes such as sandalwood"
+    ],
+    "key": "iri_sc"
+   }
+  ]
+ },
+ "honey": {
+  "hook": [
+   "في جبال ميسان عمارة حجر توصل لأربع أدوار، بنوها للنحل مو للناس.",
+   "In the Maysan mountains stands a stone block up to four floors high, built for bees, not people.",
+   "hon_an"
+  ],
+  "near": [
+   "وحدة من مواد ريحة العسل موجودة بعد في خلاصة الكاكاو وخلاصة التبغ.",
+   "One of the compounds in honey's smell is also found in cocoa extract and tobacco extract.",
+   "hon_paa"
+  ],
+  "myth": [
+   "تحسب العسل إذا تجمد صار مغشوش؟ التجمد طبيعي في العسل الأصلي.",
+   "Think honey that sets must be fake? Setting is natural in genuine honey.",
+   "hon_uct"
+  ],
+  "clues": [
+   [
+    "شوي مني حلو، وكثيري يضايق",
+    "Sweet in small doses, too much offends",
+    "hon_pp"
+   ],
+   [
+    "نزلوا لي بحبل من راس الجبل",
+    "They came down the mountain to me on a rope",
+    "hon_lis"
+   ],
+   [
+    "ساعات والجناح يهوّي علي لين أثقل",
+    "Wings fan me for hours until I thicken",
+    "hon_nhm"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "وحدة من مواد ريحة العسل تخلي الورد أحلى",
+     "One of the compounds in honey's smell makes rose sweeter"
+    ],
+    "key": "hon_paa"
+   }
+  ]
+ },
+ "cashmeran": {
+  "hook": [
+   "المادة اللي ورا «خشب الكشمير» ما جت من صوف ولا شجر. بدت من شوائب كان باحث يفحصها.",
+   "The material behind \"cashmere wood\" came from no wool and no tree. It began with impurities a researcher was checking.",
+   "cas_tgsc"
+  ],
+  "near": [
+   "يمكن شميته وما تدري. يدخل في مزيلات العرق ومعطرات الجو.",
+   "You may have smelled it without knowing. It goes into deodorants and air fresheners.",
+   "cas_nic"
+  ],
+  "myth": [
+   "تحسب «خشب الكشمير» شجرة؟ لا، هو اسم ينكتب في وصف العطر، والمقصود عادة ريحة الكشميران.",
+   "Think \"cashmere wood\" is a tree? No, it is a name in perfume descriptions, usually for the smell of Cashmeran.",
+   "cas_cv"
+  ],
+  "clues": [
+   [
+    "أتجمد في الغرفة الباردة، وأذوب عند 27 درجة",
+    "I set in a cool room and melt at 27 degrees",
+    "cas_st"
+   ],
+   [
+    "أجمع ريحة الصنوبر مع المسك",
+    "I join the smell of conifers with musk",
+    "cas_phys"
+   ],
+   [
+    "اسمي من شال الشتا، وما فيني خيط صوف",
+    "My name comes from a winter shawl, yet I hold no thread of wool",
+    "cas_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "مثال في براءة اختراعه: 60 جزء من خليط أغلبه كشميران مع 40 جزء زيت فيتيفر",
+     "An example in its patent: 60 parts of a mixture that is mostly Cashmeran with 40 parts vetiver oil"
+    ],
+    "key": "cas_pat"
+   },
+   {
+    "id": "oud",
+    "why": [
+     "كيميائي العطور فيليب كرافت قال في 2015 إنه يناسب عطور العود",
+     "Fragrance chemist Philip Kraft said in 2015 that it suits oud perfumes"
+    ],
+    "key": "cas_phys"
+   }
+  ]
  }
 }
