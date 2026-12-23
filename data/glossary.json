@@ -458,6 +458,36 @@
   }
  },
  {
+  "id": "vanillin",
+  "t": "الفانيلين",
+  "lat": "Vanillin",
+  "d": "المادة اللي تعطي الفانيلا ريحتها المعروفة، وأغلب المستخدم منه اليوم مصنّع.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Vanillin",
+    "https://www.scentree.co/en/Vanillin.html"
+   ],
+   [
+    "Simon Cotton, Education in Chemistry (Royal Society of Chemistry): Vanillin",
+    "https://edu.rsc.org/soundbite/vanillin/2021267.article"
+   ],
+   [
+    "D'Arrigo et al. (2024), producing vanillin from lignin, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10818928"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vanillin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-hydroxy-3-methoxybenzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "اللادن",
   "lat": "Labdanum",
@@ -1078,6 +1108,32 @@
    "sci": "Citrus × limon",
    "part": "القشر",
    "origin": "هجين طلع من الزراعة",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lime",
+  "t": "الليمون الأخضر",
+  "lat": "Lime",
+  "d": "ثمرة حمضية صغيرة لها زيتين: مقطّر من الثمرة المهروسة، ومعصور من القشر.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × aurantiifolia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59599-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Lime Oil, Distilled",
+    "https://arctanderonline.com/material/ARC-0285"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lime.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantiifolia",
+   "part": "القشر والثمرة كاملة",
+   "origin": "نبات مزروع من شرق الهملايا",
    "steps": [],
    "src": []
   }

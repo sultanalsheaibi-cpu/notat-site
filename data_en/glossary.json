@@ -458,6 +458,36 @@
   }
  },
  {
+  "id": "vanillin",
+  "t": "Vanillin",
+  "lat": "الفانيلين",
+  "d": "The compound behind vanilla's familiar smell; most of what is used today is synthetic.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Vanillin",
+    "https://www.scentree.co/en/Vanillin.html"
+   ],
+   [
+    "Simon Cotton, Education in Chemistry (Royal Society of Chemistry): Vanillin",
+    "https://edu.rsc.org/soundbite/vanillin/2021267.article"
+   ],
+   [
+    "D'Arrigo et al. (2024), producing vanillin from lignin, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10818928"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vanillin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-hydroxy-3-methoxybenzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "Labdanum",
   "lat": "اللادن",
@@ -1078,6 +1108,32 @@
    "sci": "Citrus × limon",
    "part": "Peel",
    "origin": "A cultivated hybrid",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lime",
+  "t": "Lime",
+  "lat": "الليمون الأخضر",
+  "d": "A small citrus fruit with two oils: one distilled from the crushed fruit, one pressed from the peel.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × aurantiifolia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59599-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Lime Oil, Distilled",
+    "https://arctanderonline.com/material/ARC-0285"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lime.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantiifolia",
+   "part": "Peel, and the whole fruit",
+   "origin": "Cultivated, from the eastern Himalaya",
    "steps": [],
    "src": []
   }

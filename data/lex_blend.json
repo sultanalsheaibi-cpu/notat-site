@@ -268,5 +268,23 @@
    "كان اسمي زمان الفاكهة المحرّمة",
    "I was once called the forbidden fruit"
   ]
+ },
+ {
+  "id": "lime",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "زيتي ينطبخ مع عصيري الحامض",
+   "My oil is cooked with my sour juice"
+  ]
+ },
+ {
+  "id": "vanillin",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بلورات بيضاء، صنعوني أول مرة من عصارة شجر",
+   "White crystals, first made from tree sap"
+  ]
  }
 ]

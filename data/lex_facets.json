@@ -913,6 +913,50 @@
    "kind": "natural",
    "alt": "grapefruit grape fruit grapefruit oil pink grapefruit white grapefruit ruby red pamplemousse pomelo toronja citrus paradisi nootkatone قريب فروت القريب فروت جريب فروت الجريب فروت قريبفروت جريبفروت كريب فروت غريب فروت قريب فروت احمر قريب فروت وردي قشر القريب فروت زيت القريب فروت بمبلموس حمضيات 8016-20-4 90045-43-5",
    "film": []
+  },
+  "lime": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil",
+    "press"
+   ],
+   "reg": [
+    "americas",
+    "sasia"
+   ],
+   "land": [
+    "المكسيك والهند",
+    "Mexico and India"
+   ],
+   "kind": "natural",
+   "alt": "lime limes lime oil key lime mexican lime west indian lime persian lime tahiti lime bearss citron vert limette lima limon verde citrus aurantifolia citrus aurantiifolia citrus latifolia loomi lumi ليمون اخضر ليمون أخضر الليمون الأخضر لايم اللايم لومي اللومي لومي حساوي بنزهير بن زهير ليمون بنزهير ليمون حامض لمون اخضر حمضيات 8008-26-2 90063-52-8",
+   "film": []
+  },
+  "vanillin": {
+   "fam": [
+    "gourmand",
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "vanillin vanilin vaniline vanilline vanillina vanila powder vanilla crystals 121-33-5 4-hydroxy-3-methoxybenzaldehyde rhovanil naturalline فانيلين الفانيلين فانلين ڤانيلين فانيليا بودرة فانيلا بودرة فانيلا صناعية ونيلا بودرة",
+   "film": []
   }
  }
 }

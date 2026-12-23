@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"aefa7b0b6233f622ecefb784f9ba19d1",
+"6b4ca1fd0474d1defefd21a2e0d2bee2",
 "2026-12-23"
 ],
 "index|en": [
-"b73a6ebb2df68e9fda3aea973be42524",
+"60d4f1b286f5a834b53f758e0559bf7e",
 "2026-12-23"
 ],
 "index|es": [
-"7d595e8ce8a4cca79c7d002d5621b8ff",
+"60c73c4bbdd0b46e3c7470f992363c0e",
 "2026-12-23"
 ],
 "index|fr": [
-"b5fd38049c66d734f4f7cf3cdd8ed234",
+"d22202a2acc545d1ae40e2206054c331",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"b55d1868ae7eef140a72bbf1473a509d",
+"37201f7e87b07bd94dbc4dcf1d3c76c7",
 "2026-12-23"
 ],
 "ingredients|en": [
-"d8b00004c58fefb693919bda6291f793",
+"1d21df2cbe22217057ded76c3c642e3f",
 "2026-12-23"
 ],
 "ingredients|es": [
-"3c743666871c8c9440ccd23023b7ce03",
+"e27295f2824ef13df8584e5c043c770c",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"3b09339d5120defe5cb80ce6ef39096f",
+"b9845c79be008516ee485f2f2b7c58ee",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -472,11 +472,11 @@
 "2026-12-23"
 ],
 "lexicon/grapefruit|es": [
-"6080defcc091c23d006e51c0401a70e9",
+"fc69911d43a30ea506323f346338a7d4",
 "2026-12-23"
 ],
 "lexicon/grapefruit|fr": [
-"f7ec2e2794bbb7af6fb81621bbc68621",
+"49f58e83a0f342065c35b2bdf42b6b9f",
 "2026-12-23"
 ],
 "lexicon/honey|ar": [
@@ -605,6 +605,22 @@
 ],
 "lexicon/lemon|fr": [
 "c810682a2e5ac23b13eaf857fd27476b",
+"2026-12-23"
+],
+"lexicon/lime|ar": [
+"d60ccda4fa818410e57fdcf1cd6e8ba7",
+"2026-12-23"
+],
+"lexicon/lime|en": [
+"4b6bfd4aa1ae5ff1fcc87f442107a005",
+"2026-12-23"
+],
+"lexicon/lime|es": [
+"13206226117ff20a012d26dce78a7982",
+"2026-12-23"
+],
+"lexicon/lime|fr": [
+"e3d7b67d2baa480b6ea2c1e47bc3c18b",
 "2026-12-23"
 ],
 "lexicon/luban|ar": [
@@ -927,6 +943,22 @@
 "05d771fc0b44143dfc5a9b97aa2dec89",
 "2026-12-23"
 ],
+"lexicon/vanillin|ar": [
+"6c12b8259408cf9ed8d62465e9295189",
+"2026-12-23"
+],
+"lexicon/vanillin|en": [
+"4b731708c4f8cbf85ac7ee0d27580059",
+"2026-12-23"
+],
+"lexicon/vanillin|es": [
+"5b2135723e61affb312bbe1bbc664df8",
+"2026-12-23"
+],
+"lexicon/vanillin|fr": [
+"98ef50eb4b7399633e255940137ed31f",
+"2026-12-23"
+],
 "lexicon/vetiver|ar": [
 "33d070089630913e04f809fe9b1ac698",
 "2026-12-22"
@@ -944,19 +976,19 @@
 "2026-12-22"
 ],
 "lexicon|ar": [
-"6679c96c4340d1bb99bf19fa47149e5f",
+"7a730a597b1eb39665dff12dc9f4ddf9",
 "2026-12-23"
 ],
 "lexicon|en": [
-"e32730ce689cf1876894a345c52b48d3",
+"f36eec7875dba0eb0871c0bf1fe99743",
 "2026-12-23"
 ],
 "lexicon|es": [
-"7561832661fd4cb0b249fab92a59f8ac",
+"ab1a58e88fbbed42130cb1814d519156",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"f7ced90383af0af9df64dced027c8fcd",
+"b6228b1685e8153f68c0fb7f20f511c4",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1168,19 +1200,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"84200c60dc3c988cfba76705832dcb8e",
+"4783a6d3fcbfc7e6ef868e48b6f226de",
 "2026-12-23"
 ],
 "news|en": [
-"480cde3fff85800030dca9ccd42f02c9",
+"d2532b31c589582c4663f804392c63d0",
 "2026-12-23"
 ],
 "news|es": [
-"920d94a0262a030e17fc168fd813341a",
+"f727f5fc4ac67570440e764f14bac7ec",
 "2026-12-23"
 ],
 "news|fr": [
-"e0012b54eb45fb3fc7f0f1d2b62ca3ae",
+"2a3ab7358a2a0cbc78b673367937b4f0",
 "2026-12-23"
 ],
 "oud-index|ar": [

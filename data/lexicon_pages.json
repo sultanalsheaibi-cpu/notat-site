@@ -1976,6 +1976,150 @@
   "gf_ifra": [
    "IFRA Standards, 51st Amendment",
    "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  "lim_kew": [
+   "Kew, Plants of the World Online: Citrus × aurantiifolia",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59599-2"
+  ],
+  "lim_arcd": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Lime Oil, Distilled",
+   "https://arctanderonline.com/material/ARC-0285"
+  ],
+  "lim_arce": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Lime Oil, Expressed",
+   "https://arctanderonline.com/material/ARC-0286"
+  ],
+  "lim_sc": [
+   "ScenTree (perfumery database): Lime oil distilled",
+   "https://www.scentree.co/en/Lime_oil_distilled.html"
+  ],
+  "lim_wat": [
+   "Al-Watan (Saudi newspaper, November 2024): the Hasawi loomi and its varieties (in Arabic)",
+   "https://www.alwatan.com.sa/ampArticle/1156568"
+  ],
+  "lim_yaum": [
+   "Al-Yaum (Saudi newspaper, June 2020): the first Hasawi limes of the season (in Arabic)",
+   "https://www.alyaum.com/ampArticle/6260663"
+  ],
+  "lim_peel": [
+   "Al-Watan (Saudi newspaper, July 2023): loomi peel for perfume and spices (in Arabic)",
+   "https://www.alwatan.com.sa/ampArticle/1130755"
+  ],
+  "lim_pp": [
+   "Première Peau (perfume house): Lime",
+   "https://premierepeau.com/pages/glossary-terms/lime"
+  ],
+  "lim_law": [
+   "Lawrence (2014), Progress in Essential Oils: Key, or Acid, Lime Oil, Perfumer & Flavorist 39",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2014/07/pf.PF_39_08_044_08.pdf"
+  ],
+  "lim_chi": [
+   "Chisholm, Wilson and Gaskey (2003), aroma volatiles in key lime oils, Flavour and Fragrance Journal 18 (abstract)",
+   "https://data.zhenzhi.com/details/1/913459429/1/2"
+  ],
+  "lim_ucr": [
+   "University of California, Riverside, Citrus Variety Collection: Mexican lime",
+   "https://citrusvariety.ucr.edu/crc1710"
+  ],
+  "lim_bea": [
+   "University of California, Riverside, Citrus Variety Collection: Bearss lime",
+   "https://citrusvariety.ucr.edu/crc3772"
+  ],
+  "lim_ifas": [
+   "University of Florida, IFAS Extension: Tahiti limes in the United States, FE1122",
+   "https://ask.ifas.ufl.edu/publication/FE1122"
+  ],
+  "lim_fao": [
+   "FAO: citrus diseases of the Near East, chapter 16, Oman",
+   "https://www.fao.org/4/U5000E/U5000E0i.htm"
+  ],
+  "lim_wit": [
+   "Al-Abadi et al. (2016), witches' broom disease of lime, SpringerPlus 5",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5047875"
+  ],
+  "lim_omag": [
+   "Oman Magazine (January 2019): Omani loomi",
+   "https://omanmagazine.com/?p=10303"
+  ],
+  "lim_curk": [
+   "Curk et al. (2016), Phylogenetic origin of limes and lemons, Annals of Botany 117",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817432"
+  ],
+  "lim_ucc": [
+   "University College Cork, Tree Explorers: Common lime (Tilia × europaea)",
+   "https://www.ucc.ie/en/tree-explorers/trees/a-z/tiliaxeuropaea"
+  ],
+  "van_sp": [
+   "Saudipedia (Saudi Ministry of Media): Al-Bukhor (Incense)",
+   "https://saudipedia.com/en/al-bukhor-incense"
+  ],
+  "van_st": [
+   "ScenTree (perfumery database): Vanillin",
+   "https://www.scentree.co/en/Vanillin.html"
+  ],
+  "van_rev": [
+   "D'Arrigo et al. (2024), producing vanillin from lignin, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10818928"
+  ],
+  "van_rsc": [
+   "Simon Cotton, Education in Chemistry (Royal Society of Chemistry): Vanillin",
+   "https://edu.rsc.org/soundbite/vanillin/2021267.article"
+  ],
+  "van_sh": [
+   "Science History Institute, Distillations (2018): What's That Smell You're Reading?",
+   "https://www.sciencehistory.org/stories/magazine/whats-that-smell-youre-reading/"
+  ],
+  "van_sy": [
+   "Symrise (heir to Haarmann's company): The Big Bang",
+   "https://www.symrise.com/our-stories/150-shades-of-innovation/vanilla/the-big-bang"
+  ],
+  "van_br": [
+   "Simon Cotton, Molecule of the Month, University of Bristol (2008): Vanillin (PDF)",
+   "https://www.chm.bris.ac.uk/motm/vanillin/Vanillin%20-%20Molecule%20of%20the%20Month%20-%20February%202008.pdf"
+  ],
+  "van_spk": [
+   "Spektrum der Wissenschaft (December 2025): a short history of vanillin (German)",
+   "https://www.spektrum.de/kolumne/kleine-geschichte-eines-unwiderstehlichen-dufts-aus-dem-reagenzglas/2256635"
+  ],
+  "van_lm": [
+   "LVMH (owner of Guerlain, October 2025): Shalimar at 100",
+   "https://www.lvmh.com/en/news-lvmh/shalimar-guerlin-iconic-perfume-celebrates-100th-anniversary"
+  ],
+  "van_sm": [
+   "Smithsonian Magazine (2013): Jicky, the First Modern Perfume",
+   "https://www.smithsonianmag.com/arts-culture/jicky-the-first-modern-perfume-2355884/"
+  ],
+  "van_ars": [
+   "Arshamian et al. (2022), odor pleasantness across cultures, Current Biology (Oxford copy)",
+   "https://ora.ox.ac.uk/objects/uuid:2f4cefa9-846d-4235-9c4b-160545ea0b49/files/rz316q226d"
+  ],
+  "van_ki": [
+   "Karolinska Institutet (April 2022): People around the world like the same kinds of smell",
+   "https://news.ki.se/people-around-the-world-like-the-same-kinds-of-smell"
+  ],
+  "van_ed": [
+   "University of Edinburgh (2021): vanillin from plastic waste",
+   "https://www.ed.ac.uk/news/2021/bacteria-serves-tasty-solution-to-plastic-crisis"
+  ],
+  "van_pcw": [
+   "DirectPCW (seller): Vanillin",
+   "https://directpcw.com/en/products/va-1"
+  ],
+  "van_pp": [
+   "Première Peau (perfume house): Vanillin, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/vanillin"
+  ],
+  "van_eu": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "van_mw": [
+   "Merriam-Webster Dictionary: benzoin",
+   "https://www.merriam-webster.com/dictionary/benzoin"
+  ],
+  "van_ni": [
+   "NIST Chemistry WebBook: vanillin",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=121-33-5"
   ]
  },
  "oud": {
@@ -10196,6 +10340,443 @@
      "From the lexicon",
      "Bergamot",
      "lexicon/bergamot"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "lime": {
+  "srcs": [
+   "lim_kew",
+   "lim_arcd",
+   "lim_arce",
+   "lim_sc",
+   "lim_wat",
+   "lim_yaum",
+   "lim_peel",
+   "lim_pp",
+   "lim_law",
+   "lim_chi",
+   "lim_ucr",
+   "lim_bea",
+   "lim_ifas",
+   "lim_fao",
+   "lim_wit",
+   "lim_omag",
+   "lim_curk",
+   "lim_ucc"
+  ],
+  "origin": [
+   "نبات مزروع من شرق الهملايا [lim_kew]",
+   "A cultivated plant from the eastern Himalaya [lim_kew]"
+  ],
+  "ar": {
+   "title": "الليمون الأخضر: حبة وحدة وزيتين | معجم نوتات",
+   "desc": "وش يصير لزيت الليمون الأخضر لما ينطبخ مع عصيره؟ ووش علاقته بالكولا؟ ووش الفرق بينه وبين الليمون الأصفر؟ مع المصادر.",
+   "alt": "حبتين ليمون أخضر صغيرة مع أوراقها، ونص حبة تبان بذورها",
+   "short": "الليمون الأخضر، أو اللايم، ثمرة حمضية هجينة. النوع الصغير منه اسمه العلمي Citrus × aurantiifolia، وظهر مع الزراعة في شرق الهملايا. [lim_kew] ويطلع منها زيتين: مقطّر ريحته حادة ومنعشة مثل عصرة الليمون، [lim_arcd] ومعصور من القشر ريحته أغنى وأحلى. [lim_arce] ويستخدمه صانع العطر في العطور الخفيفة المنعشة. [lim_sc]",
+   "scent": "حادة ومنعشة مثل حبة انعصرت الحين [lim_arcd]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "اللومي الحساوي ينقطف وهو أخضر",
+     [
+      "اللومي الحساوي ليمون صغير أخضر يزرعونه في الأحساء، وما ينتظرونه يصفرّ. المهندس الزراعي صادق الرمضان يقول إن عصيره يجهز والحبة خضرا. وهو من نوع اسمه البنزهير. وفيه أصناف ثانية من البنزهير لازم تصفرّ أول، ووقتها تخف ريحتها. كلامه نشرته «الوطن» في 2024. [lim_wat]",
+      "ويزهر من مارس قرابة 45 يوم، ويبدأ قطافه في نص يونيو، على كلام محمد الشيخ، المهتم بالزراعة، لجريدة «اليوم» عام 2020. [lim_yaum] وفي صيف 2023 بدوا مزارعين في الأحساء يجمعون القشر تحت حملة اسمها «لا ترموا قشور اللومي الحساوي»، وفكرتهم يطلّعون منه عطور وبهارات. كانت الفكرة في بدايتها، [lim_peel] وما نعرف وين وصلت."
+     ]
+    ],
+    [
+     "حبة وحدة تعطي زيتين",
+     [
+      "أغلب زيوت الحمضيات تنعصر من القشر وبس. [lim_pp] الليمون الأخضر غير: أكثر زيته مقطّر. [lim_law] يدخّلون الحبة كاملة في مكبس لولبي، فتنفجر أكياس الزيت ويختلط زيتها بعصيرها الحامض. وبعدها ينطبخ الخليط في جهاز التقطير قرابة 10 ساعات. [lim_law] وكانت هذي أوفر طريقة، على كلام مرجع من 1960. [lim_arcd]",
+      "وهنا يصير شي غريب: الحموضة والحرارة يغيّرون الريحة نفسها. باحثين قارنوا الزيت المقطّر بزيت مستخلص بدون هالطبخ، ولقوا في المقطّر روائح جديدة كثيرة ما كانت موجودة. [lim_chi]",
+      "فصار عندنا ريحتين. المقطّر يذكّرك بحبة قطعتها نصين وعصرتها، بس أخشن، وفيه شي من ريحة علبة البوية. هذا وصف ستيفن أركتاندر، صاحب مرجع مشهور عن مواد العطور، في 1960. [lim_arcd] والمعصور على البارد ريحته قشر، غنية وحلوة، ويمكن أقرب لليمون الأصفر. وكان المفضّل في العطور وقتها. [lim_arce]"
+     ]
+    ],
+    [
+     "كان أغلبه يروح للكولا؟",
+     [
+      "أركتاندر كتب في 1960 إن مشروبات الكولا يمكن تاخذ أغلب زيت الليمون الأخضر في العالم. [lim_arcd] يعني يمكن إنك شميته في الكولا قبل لا تشمه في عطر.",
+      "وزيت الليمون الأخضر المقطّر يدخل بعد في العطور المنعشة وفي منتجات البيت، وأولها المنظفات. [lim_sc]"
+     ]
+    ],
+    [
+     "صغير ببذور، وكبير بدون",
+     [
+      "في السوق نوعين. الأول صغير وفيه بذور، واسمه المكسيكي أو «كي لايم». إذا فركت ورق شجرته طلعت لك ريحة مميزة. [lim_ucr] ودار العطور Première Peau تقول إن ريحته أقوى من النوع الثاني. [lim_pp] وهل اللومي الحساوي من هالنوع بالضبط؟ ما لقينا دراسة تثبته.",
+      "والثاني أكبر، واسمه الفارسي أو التاهيتي. من أشهر أصنافه «بيرس»، وما فيه بذور. طلع في كاليفورنيا قرابة عام 1895، من شجرة طلعت من بذرة ثمرة جاية من تاهيتي. [lim_bea] وأغلب الليمون الأخضر اللي ينباع في أمريكا من هالنوع الكبير، على كلام جامعة فلوريدا. [lim_ifas]"
+     ]
+    ],
+    [
+     "لومي عُمان ومرض «مكنسة الساحرة»",
+     [
+      "في أول السبعينات كان الليمون الأخضر أهم شي تصدّره عُمان بعد النفط. وقرابة منتصف السبعينات لاحظ المزارعين مرض جديد. [lim_fao] اسمه «مكنسة الساحرة»: تطلع في الشجرة أغصان متلاصقة بورق صغير، وما تعطي ثمر تقريبًا. [lim_fao] وقتل أكثر من مليون شجرة في عُمان والإمارات وإيران. [lim_wit]",
+      "واللومي اليابس عندهم هو نفس الحبة، بس بريحة ثانية: يغلونها وهي طازجة ثم يتركونها تنشف في الشمس، فتطلع لها ريحة مخمّرة غنية، على وصف مجلة عُمانية. [lim_omag]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين الليمون الأخضر والأصفر؟",
+     "مو حبة وحدة تبدأ خضرا وبعدين تصفرّ. هم إخوان من أب واحد، وهو الأترج، والأم غير: أم الأصفر النارنج، وأم الأخضر الصغير نوع حمضي أقل شهرة اسمه C. micrantha. أما الأخضر الكبير فطلع من تلقيح الليمون الأصفر مع الأخضر الصغير. [lim_curk] والأخضر الصغير نفسه إذا استوى زين يميل للصفار. [lim_ucr]"
+    ],
+    [
+     "مكتوب على العطر lime blossom، هل هو زهر الليمون الأخضر؟",
+     "مو دايمًا. كلمة lime بالإنجليزي اسم شجرة ثانية بعد، وهي الزيزفون، وما لها دخل بالحمضيات. وزهرها يطلع في يونيو ويوليو وريحته قوية. [lim_ucc] ولها اسم إنجليزي ثاني، linden، فإذا شفته على العلبة فالمقصود الزيزفون."
+    ],
+    [
+     "أي زيت يثبت أكثر، المعصور ولا المقطّر؟",
+     "المعصور، وبفرق كبير. فيه مواد طبيعية تمسك الريحة، وفي آخرها يطلع شي عشبي حلو. [lim_arce] والمقطّر يطير بسرعة. [lim_arcd]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الليمون",
+     "lexicon/lemon"
+    ],
+    [
+     "من المعجم",
+     "النيرولي، ويتغيّر طابعه مع الليمون الأخضر",
+     "lexicon/neroli"
+    ],
+    [
+     "من المعجم",
+     "اليوسفي",
+     "lexicon/mandarin"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Lime: One Fruit, Two Oils | Notat",
+   "desc": "What happens to lime oil when it is cooked with its own juice? What has it to do with cola, and how do lime and lemon differ? With sources.",
+   "alt": "Two small green limes with leaves, and a half showing its seeds",
+   "short": "Lime is a hybrid citrus fruit. The small kind, Citrus × aurantiifolia, arose in cultivation in the eastern Himalaya. [lim_kew] It gives two oils: a distilled one, sharp and fresh like a squeeze of lime, [lim_arcd] and one pressed from the peel, which smells richer and sweeter. [lim_arce] Perfumers use it in light, fresh scents. [lim_sc]",
+   "scent": "Sharp and fresh, like a lime just squeezed [lim_arcd]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The Hasawi loomi is picked green",
+     [
+      "The Hasawi loomi, a small green citrus grown in Al-Ahsa in eastern Saudi Arabia, is not left to turn yellow. Agricultural engineer Sadiq Al-Ramadan says its juice is ready while the fruit is still green. It belongs to a type called banzahir, and other varieties of banzahir must turn yellow first, and by then their smell has weakened. Al-Watan newspaper published this in 2024. [lim_wat]",
+      "It flowers from March for about 45 days, and picking starts in mid-June, Mohammed Al-Sheikh, who follows farming there, told Al-Yaum newspaper in 2020. [lim_yaum] In the summer of 2023 growers in Al-Ahsa began collecting the peel under a campaign called \"Don't throw away Hasawi loomi peel\", hoping to make perfumes and spices from it. The idea was just starting, [lim_peel] and we do not know what became of it."
+     ]
+    ],
+    [
+     "One fruit, two oils",
+     [
+      "Most citrus oils are simply pressed from the peel. [lim_pp] Lime is different: most of its oil is distilled. [lim_law] The whole fruit goes into a screw press, the oil sacs burst, and the oil mixes with the sour juice. The mixture then cooks in a still for about 10 hours. [lim_law] A reference from 1960 called this the most economical way. [lim_arcd]",
+      "Then something odd happens: acid and heat change the smell itself. Researchers compared the distilled oil with one extracted without that cooking, and found many new smells in the distilled oil. [lim_chi]",
+      "So there are two smells. The distilled oil recalls a lime cut in half and squeezed, only harsher, with a hint of a paint can. That is how Steffen Arctander, author of a well-known reference on perfume materials, put it in 1960. [lim_arcd] The cold-pressed oil smells of peel, rich and sweet and perhaps closer to lemon. It was the one generally preferred in perfumes at the time. [lim_arce]"
+     ]
+    ],
+    [
+     "Did most of it go into cola?",
+     [
+      "Arctander wrote in 1960 that cola drinks probably took most of the world's lime oil. [lim_arcd] So you may have smelled it in a cola before you ever met it in a perfume.",
+      "Distilled lime oil also goes into fresh perfumes and household products, cleaning products first among them. [lim_sc]"
+     ]
+    ],
+    [
+     "Small with seeds, large without",
+     [
+      "There are two kinds on the market. The first is small and seedy, called Mexican or Key lime. Crush a leaf from its tree and it gives off a scent of its own. [lim_ucr] The perfume house Première Peau says it is more aromatic than the second kind. [lim_pp] Is the Hasawi loomi exactly this kind? We found no study that proves it.",
+      "The second is larger and is called Persian or Tahiti lime. One of its best-known varieties, Bearss, is seedless. It appeared in California in about 1895, from a tree grown from the seed of a fruit that came from Tahiti. [lim_bea] Most limes sold in the United States are of this large kind, says the University of Florida. [lim_ifas]"
+     ]
+    ],
+    [
+     "Oman's limes and witches' broom",
+     [
+      "In the early 1970s limes were Oman's most important export after oil. Around the middle of the decade farmers noticed a new disease. [lim_fao] It is called witches' broom: the tree grows dense tufts of tiny leaves that bear almost no fruit. [lim_fao] It has killed more than a million trees in Oman, the UAE and Iran. [lim_wit]",
+      "Their dried loomi is the same fruit with another smell: it is boiled fresh, then left to dry in the sun, and gains a rich fermented aroma, as an Omani magazine describes it. [lim_omag]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do lime and lemon differ?",
+     "They are not one fruit that starts green and turns yellow. They are half-siblings: both have the citron as father, but the lemon's mother is the bitter orange, and the small lime's is a lesser-known citrus, C. micrantha. The large lime came from crossing the lemon with the small lime. [lim_curk] The small lime does turn yellowish itself when fully ripe. [lim_ucr]"
+    ],
+    [
+     "My perfume says lime blossom. Is that the lime fruit's flower?",
+     "Not always. In English, lime is also the name of another tree, the linden, which is not a citrus. Its flowers open in June and July and smell strong. [lim_ucc] If the box says linden, it means that tree."
+    ],
+    [
+     "Which oil lasts longer, pressed or distilled?",
+     "The pressed oil, by a wide margin. It holds natural compounds that help the scent last, and ends on something herbal and sweet. [lim_arce] The distilled oil flies off quickly. [lim_arcd]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Lemon",
+     "lexicon/lemon"
+    ],
+    [
+     "From the lexicon",
+     "Neroli, which lime gives a new turn",
+     "lexicon/neroli"
+    ],
+    [
+     "From the lexicon",
+     "Mandarin",
+     "lexicon/mandarin"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "vanillin": {
+  "srcs": [
+   "van_eu",
+   "van_ni",
+   "van_br",
+   "van_st",
+   "van_rev",
+   "van_rsc",
+   "van_pp",
+   "van_sp",
+   "van_mw",
+   "van_sh",
+   "van_sy",
+   "van_spk",
+   "van_sm",
+   "van_lm",
+   "van_ars",
+   "van_ki",
+   "van_ed",
+   "van_pcw"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "اسمه على العبوة في أوروبا",
+    "Name on European packs",
+    "<bdi dir=\"ltr\">Vanillin</bdi> [van_eu]",
+    "Vanillin [van_eu]"
+   ],
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">4-hydroxy-3-methoxybenzaldehyde</bdi> [van_ni]",
+    "4-hydroxy-3-methoxybenzaldehyde [van_ni]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">121-33-5</bdi> [van_ni]",
+    "121-33-5 [van_ni]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₈H₈O₃</bdi> [van_ni]",
+    "C₈H₈O₃ [van_ni]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "بلورات بيضاء تذوب عند 81 درجة مئوية [van_br]",
+    "White crystals that melt at 81°C [van_br]"
+   ],
+   [
+    "كيف يُصنع",
+    "How it is made",
+    "أغلبه من الغواياكول، وجزء من اللجنين، وهو مادة في الخشب [van_st][van_rev]",
+    "Mostly from guaiacol, partly from lignin, a substance in wood [van_st][van_rev]"
+   ]
+  ],
+  "ar": {
+   "title": "الفانيلين: ريحة الفانيلا من شجر الغابة | معجم نوتات",
+   "desc": "الفانيلين هو اللي يعطي الفانيلا ريحتها المعروفة. كيف طلع أول فانيلين مصنّع من عصارة شجر، ووش صار لما شمّوه ناس من 9 ثقافات، وليه يتغير لونه.",
+   "alt": "إبر بيضاء من الفانيلين وجنبها قرن فانيلا",
+   "short": "الفانيلين بلورات بيضاء من مادة وحدة، وهي أهم شي يعطي خلاصة الفانيلا طعمها. [van_rsc] موجود في قرن الفانيلا بنسبة 1 إلى 2٪ تقريبًا، [van_rev] بس أغلب سوقه في العالم مصنّع، 88٪. [van_rev] ريحته حلوة كريمية. [van_pp] ويدخل في عطور الفانيلا والعطور الشرقية والعطور اللي تذكرك بالحلى. [van_st]",
+   "scent": "حلو وكريمي في الأول، وبلسمي بعد أيام، حسب Première Peau [van_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة تعرفها من بخور الجاوي",
+     [
+      "الجاوي من أنواع البخور اللي نستخدمها في السعودية. [van_sp] وهو راتنج، يعني صمغ ينزل من الشجر، [van_mw] وفيه فانيلين طبيعي. [van_st] فممكن الفانيلين دخل بيتكم من زمان وما تعرف اسمه.",
+      "وتلقاه في الحلى أكثر من العطر. قاعدة بيانات العطور ScenTree تقول إن 75٪ من إنتاجه يروح للآيسكريم والشوكولاتة. [van_st]",
+      "وحتى في الكتب القديمة ممكن تشمه. الورق المصنوع من الخشب يطلّع فانيلين كل ما قدم، فتجيك من الصفحات ريحة فانيلا خفيفة. [van_sh]"
+     ]
+    ],
+    [
+     "أول فانيلين مصنّع طلع من شجر",
+     [
+      "في ربيع وصيف 1873 كان فيه اثنين كيميائيين ألمان، فيلهلم هارمان وفرديناند تيمان، يجمعون عصارة الشجر. كانوا يقطعون شجر مخروطي، مثل الصنوبر، ويشيلون لحاه، ويكشطون الطبقة الرطبة اللي تحته بشظايا زجاج. [van_sy]",
+      "وبعد تعب موسم كامل ما طلع لهم إلا 2.5 كيلو تقريبًا من الكونيفيرين، المادة اللي يصنعون منها الفانيلين. [van_sy] وفي 1874 ما طلع إلا 7 كيلو فانيلين. [van_spk] وكان غالي: الغرام الواحد بـ7 إلى 9 ماركات ألمانية في بداياته. [van_sy]",
+      "بعدها لقوا طريقة أسهل: يصنعونه من الأوجينول، المادة اللي تعطي القرنفل ريحته. وفي 1895 صار المصنع يطلّع 500 كيلو في السنة. [van_spk]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1858",
+        "الكيميائي الفرنسي غوبلي يستخلص الفانيلين من قرون الفانيلا. [van_br]"
+       ],
+       [
+        "1874",
+        "هارمان وتيمان يصنعونه لأول مرة. [van_st]"
+       ],
+       [
+        "1889",
+        "إيميه غيرلان يحطه في Jicky، أول عطر فيه فانيلين مصنّع حسب ScenTree. [van_st] وأول ما نزل، كان اللي يلبسونه كلهم تقريبًا رجال. [van_sm]"
+       ],
+       [
+        "1925",
+        "يطلع عطر Shalimar. وحسب الشركة، بدايته كم نقطة من الإيثيل فانيلين، وهو قريب للفانيلين وأقوى منه، [van_st] نقّطها جاك غيرلان في قارورة Jicky. [van_lm]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "هل يحبه الناس في كل مكان؟",
+     [
+      "باحثين أعطوا 225 شخص من 9 ثقافات عشرة أقلام شم، كل قلم فيه ريحة، وقالوا لهم رتبوها من أحلى ريحة لأخيسها. فيهم ناس عايشين على الصيد، وناس من مدينة مكسيكو. [van_ars] وطلع قلم الفانيلا هو الأول، والريحة اللي فيه هي الفانيلين. [van_ars][van_ki]",
+      "والباحثين حسبوا وش اللي يحدد الترتيب: 54٪ منه تقريبًا ذوق كل واحد، و41٪ من الريحة نفسها، والثقافة 6٪ بس. [van_ars][van_ki] والثقافات التسع ما فيها ثقافة عربية، يعني ما جرّبوها علينا. [van_ars]",
+      "وخشومنا مو سوا معه: فيه ناس تكفيهم كمية بسيطة عشان يشمونه، وغيرهم يحتاج أكثر منها بـ50 مرة وزيادة. [van_st] فإذا قال لك أحد «ما أشمه» وأنت تشمه، يمكن كلكم صادقين."
+     ]
+    ],
+    [
+     "من وين يجي اليوم؟",
+     [
+      "قليل منه يجي من الفانيلا نفسها. حسب مراجعة علمية من 2024، نصيب القرون من سوقه 1.5٪ بس. [van_rev]",
+      "والمصنّع قرابة 85٪ منه يبدأ من مواد جاية من البترول. [van_pp] و15٪ من الإنتاج يجي من اللجنين، مادة موجودة في الخشب وتبقى بعد صناعة الورق. وحسب نفس المراجعة، شركة وحدة بس تبيع هالنوع، وهي في النرويج. [van_rev]",
+      "واللجنين موجود في علف البقر بعد. باحثة يابانية اسمها ياماموتو طلّعت الفانيلين من روث البقر، وأخذت عليها في 2007 جايزة «إيغ نوبل»، النسخة الساخرة من نوبل. [van_rsc]",
+      "وفي 2021 باحثين من جامعة إدنبرة حوّلوا قارورة بلاستيك مستعملة إلى فانيلين ببكتيريا معدّلة. الفكرة لسه في المختبر، ويقولون إنها تحتاج تجارب زيادة قبل ما ينحط هالفانيلين في الأكل. [van_ed]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين الفانيلين والفانيلا؟",
+     "الفانيلين مادة وحدة، والفانيلا خلاصة القرن كاملة، والفانيلين أهم شي في طعمها. [van_rsc] وممكن يجي من القرن أو من المصنع. [van_rev]"
+    ],
+    [
+     "ليه يتغير لون الفانيلين؟",
+     "حسب ScenTree يحمرّ من الضوء، [van_st] وواحد من البايعين يقول يصفرّ مع الوقت. [van_pcw] هالكلام عن البودرة نفسها، وما لقينا قياس موثوق على عطر جاهز."
+    ],
+    [
+     "كيف أعرف إن عطري فيه فانيلين؟",
+     "دوّر كلمة <bdi dir=\"ltr\">Vanillin</bdi> في المكونات على العلبة. أوروبا تلزم الشركات تكتبه على المنتجات اللي تنزل سوقها بعد 31 يوليو 2026، إذا زاد عن نسبة بسيطة. واللي نزل قبلها ينباع لين 31 يوليو 2028. فإذا ما لقيت الاسم، يمكن العبوة قديمة أو الكمية أقل من الحد. [van_eu]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ],
+    [
+     "من المعجم",
+     "الجاوي",
+     "lexicon/benzoin"
+    ],
+    [
+     "من المعجم",
+     "الكومارين",
+     "lexicon/coumarin"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Vanillin: A Vanilla Smell from Forest Trees | Notat",
+   "desc": "Vanillin gives vanilla its familiar smell. How the first synthetic vanillin came from tree sap, what 9 cultures made of it, and why its colour changes.",
+   "alt": "White needles of vanillin beside a vanilla pod",
+   "short": "Vanillin forms white crystals of a single compound, the most important one in the flavour of vanilla extract. [van_rsc] It makes up about 1 to 2% of the vanilla pod, [van_rev] yet 88% of the world market is synthetic. [van_rev] Its smell is sweet and creamy. [van_pp] It goes into vanilla, oriental and dessert-like perfumes. [van_st]",
+   "scent": "Sweet and creamy at first, balsamic after days, says Première Peau [van_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell you know from benzoin incense",
+     [
+      "Benzoin, called jawi in Arabic, is one of the incenses used in Saudi Arabia. [van_sp] It is a resin, a gum that seeps from trees, [van_mw] and it contains natural vanillin. [van_st] So vanillin may have been in your home long before you knew its name.",
+      "It goes into sweets more than perfume. The perfumery database ScenTree says 75% of what is made ends up in ice cream and chocolate. [van_st]",
+      "You may even smell it in old books. Paper made from wood gives off vanillin as it ages, so the pages carry a faint vanilla smell. [van_sh]"
+     ]
+    ],
+    [
+     "The first synthetic vanillin came from trees",
+     [
+      "In the spring and summer of 1873 two German chemists, Wilhelm Haarmann and Ferdinand Tiemann, were collecting tree sap. Conifers, such as pines, were felled and stripped of bark, and the wet layer beneath was scraped off with shards of glass. [van_sy]",
+      "A whole season's work gave them only about 2.5 kilos of coniferin, the material they turned into vanillin. [van_sy] In 1874 no more than 7 kilos of vanillin were made. [van_spk] It was costly: a single gram went for 7 to 9 German marks in the early days. [van_sy]",
+      "Then came an easier route, starting from eugenol, the compound that gives cloves their smell. By 1895 the factory was making 500 kilos a year. [van_spk]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1858",
+        "The French chemist Gobley isolates vanillin from vanilla pods. [van_br]"
+       ],
+       [
+        "1874",
+        "Haarmann and Tiemann make it for the first time. [van_st]"
+       ],
+       [
+        "1889",
+        "Aimé Guerlain puts it in Jicky, the first perfume with synthetic vanillin according to ScenTree. [van_st] At first it was worn almost only by men. [van_sm]"
+       ],
+       [
+        "1925",
+        "Shalimar appears. The company says it began with a few drops of ethylvanillin, a stronger relative of vanillin, [van_st] that Jacques Guerlain poured into a bottle of Jicky. [van_lm]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Do people everywhere like it?",
+     [
+      "Researchers gave 225 people from 9 cultures ten scent pens, each with its own smell, and asked them to rank them from best to worst. They included hunter-gatherer groups and residents of Mexico City. [van_ars] The vanilla pen came first, and the smell in it was vanillin. [van_ars][van_ki]",
+      "They also worked out what decides the ranking: about 54% is personal taste, 41% the smell itself, and culture only 6%. [van_ars][van_ki] None of the nine cultures was Arab, so it was not tested on us. [van_ars]",
+      "Our noses are not equal here: some people need more than 50 times as much as others to smell it. [van_st] So if someone says they cannot smell it and you can, you may both be right."
+     ]
+    ],
+    [
+     "Where does it come from today?",
+     [
+      "Little of it comes from vanilla itself. A 2024 scientific review gives pods only 1.5% of the market. [van_rev]",
+      "About 85% of the synthetic form starts from petroleum-based materials. [van_pp] Another 15% of output comes from lignin, a substance in wood that is left over from paper-making. By the same review, only one company sells this kind, and it is in Norway. [van_rev]",
+      "Cattle feed contains lignin too. A Japanese researcher named Yamamoto obtained vanillin from cow dung, and in 2007 it won her an Ig Nobel, the tongue-in-cheek version of the Nobel. [van_rsc]",
+      "In 2021 researchers at the University of Edinburgh turned a used plastic bottle into vanillin with engineered bacteria. The idea is still in the laboratory, and they say more tests are needed before this vanillin goes into food. [van_ed]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is the difference between vanillin and vanilla?",
+     "Vanillin is one compound; vanilla is the whole extract of the pod, with vanillin as its most important flavour compound. [van_rsc] Vanillin can come from the pod or from a factory. [van_rev]"
+    ],
+    [
+     "Why does vanillin change colour?",
+     "ScenTree says it turns red in light, [van_st] and one seller notes that it yellows with time. [van_pcw] This is about the powder itself; we found no reliable measurement on a finished perfume."
+    ],
+    [
+     "How do I know if my perfume contains vanillin?",
+     "Look for the word Vanillin in the ingredients on the box. Europe requires companies to print it on products placed on its market after 31 July 2026, above a very small amount. Those placed earlier may be sold until 31 July 2028. If the name is missing, the pack may be older or the amount below the limit. [van_eu]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
+    ],
+    [
+     "From the lexicon",
+     "Benzoin",
+     "lexicon/benzoin"
+    ],
+    [
+     "From the lexicon",
+     "Coumarin",
+     "lexicon/coumarin"
     ]
    ]
   },

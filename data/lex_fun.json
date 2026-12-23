@@ -673,5 +673,93 @@
     "key": "gf_pp"
    }
   ]
+ },
+ "lime": {
+  "hook": [
+   "أغلب زيوت الحمضيات تنعصر وبس، إلا الليمون الأخضر: أكثر زيته ينطبخ مع عصيره الحامض ساعات.",
+   "Most citrus oils are simply pressed. Not lime: most of its oil is cooked for hours with its own sour juice.",
+   "lim_law"
+  ],
+  "near": [
+   "ريحته تلقاها في منتجات البيت، وأولها المنظفات، وفي العطور المنعشة.",
+   "You meet its smell in household products, cleaners first, and in fresh perfumes.",
+   "lim_sc"
+  ],
+  "myth": [
+   "تحسب الليمون الأخضر الصغير ليمون أصفر ما استوى؟ لا، هم إخوان من الأب بس: أبوهم الأترج، والأم غير.",
+   "Think a small lime is an unripe lemon? No, they are half-siblings: the citron fathered both, with different mothers.",
+   "lim_curk"
+  ],
+  "clues": [
+   [
+    "في ريحة زيتي المقطّر شي من علبة البوية",
+    "My distilled oil has a hint of the paint can",
+    "lim_arcd"
+   ],
+   [
+    "زيتي ينطبخ مع عصيري الحامض ساعات قبل ما يوصلك",
+    "My oil is cooked for hours with my sour juice before it reaches you",
+    "lim_law"
+   ],
+   [
+    "يعرفوني الناس أخضر، وإذا استويت زين ملت للصفار",
+    "People know me green, yet I turn yellowish when fully ripe",
+    "lim_ucr"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "neroli",
+    "why": [
+     "كتاب أركتاندر يقول إن زيت الليمون الأخضر المعصور يعطي النيرولي طابع جديد في الكولونيا.",
+     "Arctander's book says pressed lime oil gives neroli a new turn in colognes."
+    ],
+    "key": "lim_arce"
+   }
+  ]
+ },
+ "vanillin": {
+  "hook": [
+   "قارورة بلاستيك مستعملة تحوّلت في مختبر إلى فانيلين، المادة اللي تعطي الفانيلا ريحتها.",
+   "A laboratory turned a used plastic bottle into vanillin, the compound that gives vanilla its smell.",
+   "van_ed"
+  ],
+  "near": [
+   "افتح كتاب قديم وشم صفحاته. ريحة الفانيلا الخفيفة فيها جاية من الورق نفسه.",
+   "Open an old book and smell its pages. The faint vanilla smell comes from the paper itself.",
+   "van_sh"
+  ],
+  "myth": [
+   "تحسب الفانيلين هو الفانيلا؟ لا، هو مادة وحدة منها، والفانيلا خلاصة القرن كاملة.",
+   "Think vanillin is vanilla? No, it is one compound in it; vanilla is the whole extract of the pod.",
+   "van_rsc"
+  ],
+  "clues": [
+   [
+    "ناس من 9 ثقافات رتبوا عشر روايح، وأنا طلعت الأول",
+    "People from 9 cultures ranked ten smells, and I came first",
+    "van_ki"
+   ],
+   [
+    "أول ما صنعوني كانوا يكشطون عصارة الشجر بشظايا زجاج",
+    "When I was first made, tree sap was scraped off with shards of glass",
+    "van_sy"
+   ],
+   [
+    "بلورات بيضاء، وأغلبي يروح للآيسكريم والشوكولاتة",
+    "White crystals, and most of me goes into ice cream and chocolate",
+    "van_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "coumarin",
+    "why": [
+     "الفانيلين والكومارين اجتمعوا في عطر Jicky من غيرلان عام 1889",
+     "Vanillin and coumarin met in Guerlain's Jicky in 1889"
+    ],
+    "key": "van_sm"
+   }
+  ]
  }
 }
