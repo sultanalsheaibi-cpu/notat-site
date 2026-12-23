@@ -2991,5 +2991,468 @@
    ]
   ],
   "pair": null
+ },
+ "cypress": {
+  "hook": [
+   "خليفة طلب شجرة سرو، فطلعت له على 1300 جمل، وانقتل قبل ما توصل.",
+   "A caliph sent for a cypress tree. It set out on 1300 camels, and he was killed before it arrived.",
+   "cyp_iran"
+  ],
+  "near": [
+   "إذا لقيت كرة سرو ناشفة، افرك بذورها الصغيرة وشمّها، ثم اغسل يدك، ولا تخليها مع الصغار. فيها زيوت عطرية.",
+   "If you find a dry cypress cone, crush the small seeds and smell them, then wash your hands, and keep the seeds away from small children. They hold aromatic oils.",
+   "cyp_con"
+  ],
+  "myth": [
+   "تحسب السرو العمودي والعريض نوعين؟ لا، نوع واحد بشكلين.",
+   "Think the narrow cypress and the broad one are two species? No, one species in two shapes.",
+   "cyp_con"
+  ],
+  "clues": [
+   [
+    "أبدأ مثل إبر الصنوبر، وآخري حلاوة ناعمة",
+    "I open like pine needles and end in a soft sweetness",
+    "cyp_arc"
+   ],
+   [
+    "خشبي بقى في أبواب معبد قرابة 400 سنة كأنه جديد",
+    "My wood hung in temple doors for nearly 400 years and still looked new",
+    "cyp_plin"
+   ],
+   [
+    "يزرعوني صفوف في وجه الريح في شمال السعودية",
+    "They plant me in rows against the wind in northern Saudi Arabia",
+    "cyp_jouf"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "labdanum",
+    "why": [
+     "Arctander يقول إن الجزء الثقيل من زيت السرو يدخل مع اللادن في عطور العنبر.",
+     "Arctander says the heavy part of cypress oil goes with labdanum in amber perfumes."
+    ],
+    "key": "cyp_arc"
+   }
+  ]
+ },
+ "juniper": {
+  "hook": [
+   "أقدم شجيرة معروفة في العالم عرعر: عمرها 1647 سنة، حسب دراسة من 2025.",
+   "The oldest known shrub in the world is a juniper: 1647 years old, by a study from 2025.",
+   "jun_old"
+  ],
+  "near": [
+   "في الكولونيا وعطور بعد الحلاقة ومعطرات الجو.",
+   "In colognes, after-shaves and room sprays.",
+   "jun_arc"
+  ],
+  "myth": [
+   "تحسب حبة العرعر الزرقا توتة؟ لا، هي كوز حراشفه طرية ولاصقة ببعض.",
+   "Think the blue juniper fruit is a berry? No, it is a cone with soft scales joined together.",
+   "jun_ph"
+  ],
+  "clues": [
+   [
+    "ريحتي منعشة ودافية مع بعض، وفيها إبر صنوبر",
+    "I smell fresh and warm at once, with pine needles",
+    "jun_arc"
+   ],
+   [
+    "أبدأ خضرا وأصير زرقا، وأتأخر لين أستوي",
+    "I start green and turn blue, and I am slow to ripen",
+    "jun_sc"
+   ],
+   [
+    "شكلي توتة زرقا، وأنا كوز",
+    "I look like a blue berry, but I am a cone",
+    "jun_ph"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "labdanum",
+    "why": [
+     "Arctander يقول إن خلاصة اللادن، وهو صمغ عطري، تثبّت ريحة العرعر بشكل ممتاز.",
+     "Arctander calls the absolute of labdanum, a scented gum, an excellent fixative for juniper oil."
+    ],
+    "key": "jun_arc"
+   }
+  ]
+ },
+ "guaiac": {
+  "hook": [
+   "قبل أكثر من 100 سنة، فيه من غشّ زيت الورد في بلغاريا بزيت طالع من خشب.",
+   "More than 100 years ago, some rose oil in Bulgaria was faked with an oil that came from a wood.",
+   "gua_gro"
+  ],
+  "near": [
+   "كتاب من 1916 يشبّه ريحة زيته بالبنفسج والشاهي.",
+   "A book from 1916 likens the smell of its oil to violets and tea.",
+   "gua_gild"
+  ],
+  "myth": [
+   "تحسب عيدان البالو سانتو اللي تنباع للحرق من شجرة الغاياك؟ لا، من شجرة ثانية لها نفس الاسم.",
+   "Think the palo santo sticks sold for burning come from the guaiac tree? No, they come from another tree with the same name.",
+   "gua_pp"
+  ],
+  "clues": [
+   [
+    "زيتي يجمد على حرارة الغرفة",
+    "My oil sets solid at room temperature",
+    "gua_gild"
+   ],
+   [
+    "خشبي ثقيل لدرجة إنه يغرق في الموية",
+    "My wood is so heavy that it sinks in water",
+    "gua_dot"
+   ],
+   [
+    "أنا خشب، وزيتي استخدموه في غش زيت الورد",
+    "I am a wood, and my oil was used to fake rose oil",
+    "gua_gro"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose-damask",
+    "why": [
+     "ScenTree تذكر استخدامه في نوتات الورد",
+     "ScenTree lists its use in rose notes"
+    ],
+    "key": "gua_sc"
+   },
+   {
+    "id": "iris",
+    "why": [
+     "Arctander يقول إنه يركب زين مع مواد الإيريس",
+     "Arctander says it blends well with orris materials"
+    ],
+    "key": "gua_arc"
+   }
+  ]
+ },
+ "spikenard": {
+  "hook": [
+   "بعض الخلفاء كانوا يفتشون السنبل في السفن، ويشيلون السم المخلوط معه بملقط حديد ويرمونه في البحر.",
+   "Some caliphs had spikenard searched aboard ships, and the poison mixed in it was lifted out with iron tongs and thrown into the sea.",
+   "sp_nuw2"
+  ],
+  "near": [
+   "عند العطار: اسأل عن «عشبة السنبلة»، وشم القطع الناشفة.",
+   "At the herb shop: ask for sunbula and smell the dried pieces.",
+   "sp_att"
+  ],
+  "myth": [
+   "تحسب عشبة السنبلة من القمح؟ لا. الاسم من شكلها بس، وهي نبتة من الجبال البعيدة في الهند ونيبال.",
+   "Think the sunbula herb comes from wheat? No. Only its shape gave it the name; it grows in the far mountains of India and Nepal.",
+   "sp_pli"
+  ],
+  "clues": [
+   [
+    "القطعة مني أخف من غرام، ويقلعون مني أكثر من مليار في موسم",
+    "One piece of me weighs under a gram, and over a billion are dug up in a season",
+    "sp_tra"
+   ],
+   [
+    "امسك أحسن أنواعي في كفك ساعة، وتشم شي مثل التفاح",
+    "Hold the best of me in your palm for an hour and you smell something like apple",
+    "sp_nuw"
+   ],
+   [
+    "فتشوني في السفن، والسم اللي معي شالوه بملقط ورموه في البحر",
+    "They searched me aboard ships, lifted out the poison with tongs and threw it into the sea",
+    "sp_nuw2"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "Arctander يقول إن زيته يركب زين مع الفيتيفر",
+     "Arctander says its oil blends well with vetiver"
+    ],
+    "key": "sp_arc"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "ومن اللي يركب معه عند Arctander: اللادن",
+     "Arctander also pairs it with labdanum"
+    ],
+    "key": "sp_arc"
+   }
+  ]
+ },
+ "costus": {
+  "hook": [
+   "المادة اللي تعطي القسط ريحته لقوها كذلك في إفرازات جلد ذكور الماعز!",
+   "The compound that gives costus its smell was also found in the skin secretions of male goats!",
+   "cos_pf"
+  ],
+  "near": [
+   "تبي تقرّب الريحة؟ شم جبن ماعز. الحمض الأهم في زيت القسط يقوّي ريحة الماعز في الجبن.",
+   "Want to get close to it? Smell a goat cheese. The key acid in costus oil strengthens the goaty smell of cheese.",
+   "cos_agr"
+  ],
+  "myth": [
+   "تحسب «العود الهندي» في صحيح البخاري هو عود البخور؟ لا، المقصود القسط، وهو نبتة ثانية.",
+   "Think the \"Indian oud\" in Sahih al-Bukhari is the oud we burn? No, costus is meant, and it is another plant.",
+   "cos_iqa"
+  ],
+  "clues": [
+   [
+    "زيتي وزنه قريب من وزن الموية، فما يطفو عليها بسهولة",
+    "My oil weighs almost the same as water, so it does not float up easily",
+    "cos_arc"
+   ],
+   [
+    "شبّهوا ريحتي بالكلب المبلول ومعاطف الفرو",
+    "People compared my smell to wet dogs and fur coats",
+    "cos_arc"
+   ],
+   [
+    "ينادوني العود الهندي، وأنا مو عود",
+    "They call me Indian oud, but I am not oud",
+    "cos_iqa"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "Arctander يذكر الباتشولي من المواد اللي يندمج معها زيت القسط زين",
+     "Arctander lists patchouli among the materials costus oil blends well with"
+    ],
+    "key": "cos_arc"
+   }
+  ]
+ },
+ "birch-tar": {
+  "hook": [
+   "قطعة قطران انمضغت قبل 5,700 سنة، ولقوا فيها الحمض النووي كامل للي مضغتها.",
+   "A lump of tar chewed 5,700 years ago still held the chewer's complete genome.",
+   "bir_gum"
+  ],
+  "near": [
+   "ريحة القطران في أسواق الباحة الشعبية. هي من شجر السمر، والبتولا نفس الفكرة.",
+   "The smell of tar in Al-Baha's traditional markets. It comes from samr, not birch, but the idea is the same.",
+   "bir_saud"
+  ],
+  "myth": [
+   "تحسب ريحته مثل الجلد الروسي؟ الحقيقة إن الجلد هو اللي أخذ ريحته من القطران.",
+   "Think it smells like Russian leather? It is the other way round: the leather got its smell from the tar.",
+   "bir_arc"
+  ],
+  "clues": [
+   [
+    "ريحتي في الجلد كانت تبعد العثة عن البيوت",
+    "My smell in leather kept moths out of homes",
+    "bir_lig"
+   ],
+   [
+    "أبدأ دخان وخشب محروق، وأنتهي حلو وزيتي",
+    "I open as smoke and charred wood and end sweet and oily",
+    "bir_arc"
+   ],
+   [
+    "الجلد الروسي أخذ ريحته مني",
+    "Russia leather took its smell from me",
+    "bir_bpc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "labdanum",
+    "why": [
+     "شانيل تقول إن عطرها Cuir de Russie يجمع خشب البتولا مع اللادن",
+     "Chanel says its Cuir de Russie blends birch wood with labdanum"
+    ],
+    "key": "bir_cha"
+   }
+  ]
+ },
+ "myrrh": {
+  "hook": [
+   "قبل قرابة 200 سنة، رجع باحث لبلده بعينات من شجر المر لقاها في جازان.",
+   "About 200 years ago a researcher took home specimens of myrrh trees he had found at Jazan.",
+   "myr_pha"
+  ],
+  "near": [
+   "في المبخرة: ناس في السعودية يبخّرون بيوتهم بالمر.",
+   "In the incense burner: some people in Saudi Arabia scent their homes with myrrh.",
+   "myr_sha"
+  ],
+  "myth": [
+   "تحسب إن ريحة المر مثل طعمه؟ الطعم مر، والريحة طيبة.",
+   "Think myrrh smells the way it tastes? The taste is bitter; the smell is pleasant.",
+   "myr_pha"
+  ],
+  "clues": [
+   [
+    "طائر في حكاية قديمة صنع مني بيضة وحملها إلى مصر",
+    "In an old tale a bird made an egg of me and carried it to Egypt",
+    "myr_her"
+   ],
+   [
+    "في زيتي ريحة ما تتوقعها: المشروم",
+    "My oil has a note you would not expect: mushroom",
+    "myr_sc"
+   ],
+   [
+    "سمّوني من مرارة طعمي، وأنا صمغ عطري",
+    "They named me for my bitter taste, and I am a fragrant gum",
+    "myr_lis"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "زيت المر يخلي اللافندر في العطر أقرب لريحته في الطبيعة، حسب ScenTree",
+     "ScenTree says myrrh oil makes the lavender in a perfume feel more natural"
+    ],
+    "key": "myr_sc"
+   }
+  ]
+ },
+ "elemi": {
+  "hook": [
+   "كتاب من 1879 يرى إن أول «إيليمي» كان لبان صومالي. ووقت ما انكتب الكتاب كان هاللبان ينشحن إلى ميناء جدة، والناس يعلكونه.",
+   "A book of 1879 holds that the first \"elemi\" was a Somali frankincense. When the book was written, that frankincense was shipped to the port of Jeddah and chewed.",
+   "ele_phar"
+  ],
+  "near": [
+   "ريحته بين الليمون والفلفل، وتشبه شوي ريحة زيت الشبت، العشبة اللي نحطها مع الأكل.",
+   "Its smell is somewhere between lemon and pepper, a little like the oil of dill, the herb we put in food.",
+   "ele_arc"
+  ],
+  "myth": [
+   "تحسب الراتنج ما له ريحة إلا إذا انحرق؟ الإيليمي ريحته ليمون وفلفل وهو خام.",
+   "Think a resin has no smell until it burns? Elemi smells of lemon and pepper while still raw.",
+   "ele_arc"
+  ],
+  "clues": [
+   [
+    "استعملوني في التحنيط بمصر القديمة",
+    "I was used for embalming in ancient Egypt",
+    "ele_nat"
+   ],
+   [
+    "أطلع من الشجرة مثل العسل المتبلور",
+    "I come out of the tree like crystallised honey",
+    "ele_fao"
+   ],
+   [
+    "أنا قريب اللبان، بس ريحتي ليمون وفلفل",
+    "I am a relative of frankincense, but I smell of lemon and pepper",
+    "ele_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "Arctander يقول إنه يركب زين مع اللبان",
+     "Arctander says it blends well with frankincense"
+    ],
+    "key": "ele_arco"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "ومع خلاصات اللابدنوم، حسب Arctander",
+     "And with labdanum extracts, according to Arctander"
+    ],
+    "key": "ele_arco"
+   }
+  ]
+ },
+ "heliotropin": {
+  "hook": [
+   "مادة تطغى على أغلب نكهات الفرنش فانيلا التجارية، وقرن الفانيلا ما فيه منها إلا أثر.",
+   "It dominates most commercial French vanilla flavours, yet the vanilla pod holds barely a trace.",
+   "hel_wr"
+  ],
+  "near": [
+   "شم نكهة فرنش فانيلا جاهزة، ودوّر على الجانب الزهري البودري. غالبًا هذا دور الهيليوتروبين.",
+   "Smell a ready-made French vanilla flavour and look for its floral, powdery side: that is often heliotropin's part.",
+   "hel_wr"
+  ],
+  "myth": [
+   "تحسب نوتة الهيليوتروب مستخرجة من الزهرة؟ صنّاع العطور اليوم يعتمدون على مادة مصنّعة.",
+   "Think the heliotrope note is extracted from the flower? Perfumers today rely on a synthetic material.",
+   "hel_ps"
+  ],
+  "clues": [
+   [
+    "كانوا يصنعوني من المادة الحارة في الفلفل الأسود",
+    "I used to be made from the hot substance in black pepper",
+    "hel_gi"
+   ],
+   [
+    "بلوراتي بيضاء، وتسيح قريب من حرارة جسمك",
+    "My white crystals melt near your body temperature",
+    "hel_st"
+   ],
+   [
+    "ريحتي فانيلا ولوز، ونعومة البودرة",
+    "I smell of vanilla and almond, soft as powder",
+    "hel_tg"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "iris",
+    "why": [
+     "مع بعض يعطون حلاوة تذكّر ببودرة التلك وأحمر الشفايف",
+     "Together they give a sweetness like talcum powder and lipstick"
+    ],
+    "key": "hel_ps"
+   },
+   {
+    "id": "vanilla",
+    "why": [
+     "الاثنين حلوين، وحلاوتهم تبان أكثر مع بعض",
+     "Both are sweet, and together their sweetness comes out"
+    ],
+    "key": "hel_ps"
+   }
+  ]
+ },
+ "muscone": {
+  "hook": [
+   "في دراسة على ستة أيائل، بدأ المسك أبيض وريحته كريهة، وطابت ريحته بعدها داخل كيس الأيل.",
+   "In a study of six deer, musk started out white and foul-smelling, then turned good inside the deer's pouch.",
+   "mco_rip"
+  ],
+  "near": [
+   "في عطور الجلد والخشب، يعطيها لمسة بودرة.",
+   "In leather and woody perfumes, where it adds a powdery touch.",
+   "mco_fir"
+  ],
+  "myth": [
+   "تحسب أيل المسك هو الوحيد اللي يطلّع الموسكون؟ لقوه كذلك في إفراز ذكر البنغول.",
+   "Think the musk deer is the only animal that makes muscone? It was also found in the secretion of the male pangolin.",
+   "mco_pan"
+  ],
+  "clues": [
+   [
+    "قريبي نزل السوق قبلي بسبب فرع صغير فيني",
+    "My cousin reached the market before me because of a small branch on me",
+    "mco_ch"
+   ],
+   [
+    "شكلي مثل السبحة، حلقة من 15 ذرة",
+    "I am shaped like prayer beads, a ring of 15 atoms",
+    "mco_nob"
+   ],
+   [
+    "إذا شميت مسك طبيعي، فأنا أهم رائحة فيه",
+    "If you smell natural musk, I am its major odorant",
+    "mco_sato"
+   ]
+  ],
+  "pair": null
  }
 }

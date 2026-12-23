@@ -5536,6 +5536,714 @@
   "pea_reg": [
    "EU Regulation 1223/2009, consolidated 1 May 2026",
    "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "cyp_wc": [
+   "Kew, World Checklist of Vascular Plants, via GBIF: Cupressus sempervirens",
+   "https://www.gbif.org/species/2684030"
+  ],
+  "cyp_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cypress Oil",
+   "https://arctanderonline.com/material/ARC-0147"
+  ],
+  "cyp_jouf": [
+   "Selim et al. (2014), oil of cypress from Sakaka, Al-Jouf, BMC Complementary and Alternative Medicine 14, 179",
+   "https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/1472-6882-14-179"
+  ],
+  "cyp_pin": [
+   "ScenTree (perfumery database): Alpha-Pinene",
+   "https://www.scentree.co/en/Alpha-pinene.html"
+  ],
+  "cyp_sc": [
+   "ScenTree (perfumery database): Cypress oil",
+   "https://www.scentree.co/en/Cypress_oil.html"
+  ],
+  "cyp_con": [
+   "The Gymnosperm Database (C. J. Earle): Cupressus sempervirens",
+   "https://www.conifers.org/cu/Cupressus_sempervirens.php"
+  ],
+  "cyp_nab": [
+   "نباتاتي (Nabataty, Saudi gardening site): شجرة السرو",
+   "https://nabataty.com/plants/سرو"
+  ],
+  "cyp_abs": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cypress Absolute",
+   "https://arctanderonline.com/material/ARC-0146"
+  ],
+  "cyp_qaz": [
+   "القزويني، آثار البلاد وأخبار العباد، ص 446: كشم",
+   "https://shamela.ws/book/9631/444"
+  ],
+  "cyp_iran": [
+   "Encyclopaedia Iranica: Cypress (Houshang Alam, 1993)",
+   "https://www.iranicaonline.org/?p=7847"
+  ],
+  "cyp_qazb": [
+   "القزويني، آثار البلاد وأخبار العباد، ص 447: تتمة كشم",
+   "https://shamela.ws/book/9631/445"
+  ],
+  "cyp_plin": [
+   "Pliny, Natural History, book 16, ch. 60 and 79 (tr. Bostock and Riley, Project Gutenberg)",
+   "https://gutenberg.org/cache/epub/59131/pg59131.txt"
+  ],
+  "cyp_umar": [
+   "ابن فضل الله العمري، مسالك الأبصار، ج 20، ص 188: سرو",
+   "https://shamela.ws/book/30188/177"
+  ],
+  "cyp_fire": [
+   "Della Rocca et al. (2015), Possible land management uses of common cypress to reduce wildfire initiation risk: a laboratory study, Journal of Environmental Management (abstract)",
+   "https://doi.org/10.1016/j.jenvman.2015.05.020"
+  ],
+  "cyp_cank": [
+   "Della Rocca et al. (2018), Resistance to Cypress Canker Disease in Italian cypress..., Forest Ecology and Management (abstract)",
+   "https://doi.org/10.1016/j.foreco.2018.05.008"
+  ],
+  "cyp_pol": [
+   "Charpin et al. (2019), Cypress Pollinosis: from Tree to Clinic, Clinical Reviews in Allergy and Immunology (abstract)",
+   "https://doi.org/10.1007/s12016-017-8602-y"
+  ],
+  "cyp_jm": [
+   "Jo Malone London: Cypress & Grapevine",
+   "https://www.jomalone.com/our-stories/cypress-grapevine"
+  ],
+  "cyp_cnr": [
+   "CNRTL (French national language resource): etymology of 'chypre'",
+   "https://www.cnrtl.fr/etymologie/chypre"
+  ],
+  "jun_kew": [
+   "Kew World Checklist of Vascular Plants, at GBIF: Juniperus communis",
+   "https://www.gbif.org/species/206941360"
+  ],
+  "jun_efsa": [
+   "EFSA (2023), juniper oil and tincture from the berries of Juniperus communis, EFSA Journal",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116538/"
+  ],
+  "jun_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Juniperberry Oil",
+   "https://arctanderonline.com/material/ARC-0240"
+  ],
+  "jun_sp": [
+   "Saudipedia (Saudi Ministry of Media): Where does juniper grow in Saudi Arabia? (in Arabic)",
+   "https://saudipedia.com/%D8%A3%D9%8A%D9%86-%D9%8A%D9%86%D9%85%D9%88-%D8%B4%D8%AC%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%B9%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F"
+  ],
+  "jun_asir": [
+   "Khalofah (2022), juniper trees on fire-damaged and intact soils, Asir, PLOS ONE",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794100/"
+  ],
+  "jun_kewp": [
+   "Kew World Checklist of Vascular Plants, at GBIF: Juniperus procera",
+   "https://www.gbif.org/species/206940354"
+  ],
+  "jun_sc": [
+   "ScenTree (perfumery database): Juniper berry oil",
+   "https://www.scentree.co/en/Juniper_berry_oil.html"
+  ],
+  "jun_ph": [
+   "Flückiger and Hanbury, Pharmacographia (1879): Fructus Juniperi, p. 624-626",
+   "https://www.gutenberg.org/files/67691/old/67691-h/67691-h.htm"
+  ],
+  "jun_lis": [
+   "Lisan al-Arab and Taj al-Arus, root عرر, at The Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%B9%D8%B1%D8%B1/"
+  ],
+  "jun_name": [
+   "Tracing Ten Arabic-Name Plant Groups (2026), Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861307/"
+  ],
+  "jun_pen": [
+   "Penhaligon's (perfume house): Juniper Sling",
+   "https://www.penhaligons.com/uk/en/product/juniper-sling-000000000065173405"
+  ],
+  "jun_old": [
+   "Carrer et al. (2025), Common juniper, the oldest nonclonal woody species, Ecology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11751590/"
+  ],
+  "jun_die": [
+   "Al-Yasi (2025), Juniperus procera dieback in southwestern Saudi Arabia, Scientific Reports",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328629/"
+  ],
+  "jun_seed": [
+   "Jabbour and Alzahrani (2024), seed germination of Juniperus procera, PeerJ",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11015829/"
+  ],
+  "jun_lab": [
+   "Salih et al. (2021), mass propagation of Juniperus procera, BMC Plant Biology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8059214/"
+  ],
+  "jun_wat": [
+   "Al-Watan (Saudi newspaper, 30 June 2021): Soudah Development protects the juniper (in Arabic)",
+   "https://www.alwatan.com.sa/article/1080250"
+  ],
+  "jun_pp": [
+   "Première Peau (perfume house), glossary: Juniper Berry Oil",
+   "https://premierepeau.com/pages/glossary-terms/juniper-berry-oil"
+  ],
+  "gua_tick": [
+   "Luns et al. (2021), Effect of essential oils against acaricide-susceptible and acaricide-resistant Rhipicephalus ticks, Experimental & Applied Acarology",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8041689/fullTextXML"
+  ],
+  "gua_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Guaiacwood Oil",
+   "https://arctanderonline.com/material/ARC-0208"
+  ],
+  "gua_gild": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 2 (1916): Guaiac Wood Oil",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/385-Guaiac-Wood-Oil.html"
+  ],
+  "gua_gro": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 2 (1916): Oil of Rose, part 8",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/344-Oil-Of-Rose-Part-8.html"
+  ],
+  "gua_rev": [
+   "The Blossoming of Technology for the Analysis of Complex Aroma Bouquets (2019), Molecules",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6600270/fullTextXML"
+  ],
+  "gua_sc": [
+   "ScenTree (perfumery database): Guaiac wood oil",
+   "https://www.scentree.co/en/Guaiac_wood_oil.html"
+  ],
+  "gua_dot": [
+   "doTERRA (seller), Source to You: Guaiacwood",
+   "https://sourcetoyou.com/en/stories/story/guaiacwood"
+  ],
+  "gua_pp": [
+   "Première Peau (perfume house): Palo santo, two different trees (Arabic)",
+   "https://premierepeau.com/ar/blogs/news/palo-santo"
+  ],
+  "gua_her": [
+   "Hermès: Eau de citron noir, Eau de cologne",
+   "https://www.hermes.com/uk/en/product/eau-de-citron-noir-eau-de-cologne-V40411/"
+  ],
+  "gua_ent": [
+   "Entrepreneur Middle East (2018): The Executive Selection, Hermès",
+   "https://www.entrepreneur.com/en-ae/lifestyle/the-executive-selection-hermes/313708"
+  ],
+  "gua_lab": [
+   "Le Labo: Gaiac 10",
+   "https://www.lelabofragrances.com/gaiac-10.html"
+  ],
+  "gua_doy": [
+   "Arthur Conan Doyle, A Study in Scarlet, Project Gutenberg",
+   "https://www.gutenberg.org/cache/epub/244/pg244.txt"
+  ],
+  "gua_eu": [
+   "Commission Regulation (EU) 2026/1383: CITES species lists and annotations",
+   "http://publications.europa.eu/resource/celex/32026R1383"
+  ],
+  "sp_kew": [
+   "Kew, Plants of the World Online: Nardostachys jatamansi",
+   "https://powo.science.kew.org/taxon/859418-1"
+  ],
+  "sp_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spikenard Oil",
+   "https://arctanderonline.com/material/ARC-0462"
+  ],
+  "sp_hk": [
+   "Hong Kong Chinese Materia Medica Standards, vol. 6: Nardostachyos Radix et Rhizoma",
+   "https://cmro.gov.hk/hkcmms/vol6/pdf_e/Nardostachyos_Radix_et_Rhizoma_v6_e.pdf"
+  ],
+  "sp_nbri": [
+   "Singh et al. (2011), Botanical standardization of the Jatamansi, their substitute and adulterant species, Indian Journal of Traditional Knowledge",
+   "https://nopr.niscpr.res.in/bitstream/123456789/12816/4/IJTK%2010%284%29%20599-603.pdf"
+  ],
+  "sp_att": [
+   "متجر عطار (بائع): عشبة السنبلة / Attar store (seller)",
+   "https://attar-sa.com/%D8%B3%D9%86%D8%A8%D9%84%D8%A9"
+  ],
+  "sp_pha": [
+   "Flückiger and Hanbury, Pharmacographia (1879): Radix Sumbul, history of the word sumbul",
+   "https://gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "sp_nbk": [
+   "النويري، نهاية الأرب: بطاقة الكتاب وفهرسه / al-Nuwayri, Nihayat al-Arab: book card and contents",
+   "https://shamela.ws/book/10283"
+  ],
+  "sp_nuw": [
+   "النويري، نهاية الأرب في فنون الأدب، ج 12، ص 43-44 / al-Nuwayri, Nihayat al-Arab, vol. 12, p. 43-44",
+   "https://shamela.ws/book/10283/4016"
+  ],
+  "sp_nuw2": [
+   "النويري، نهاية الأرب، ج 12، ص 44: البيش / al-Nuwayri, vol. 12, p. 44: bish",
+   "https://shamela.ws/book/10283/4017"
+  ],
+  "sp_bis": [
+   "Salmoné (1889) and other dictionaries on البيش, Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%A8%D9%8A%D8%B4/"
+  ],
+  "sp_bis2": [
+   "Dozy, Supplément aux dictionnaires arabes, and others on سنبل, Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%B3%D9%86%D8%A8%D9%84/"
+  ],
+  "sp_aco": [
+   "Aconite poisoning following the percutaneous absorption of Aconitum alkaloids, Forensic Science International (2012), abstract",
+   "https://doi.org/10.1016/j.forsciint.2012.06.016"
+  ],
+  "sp_pli": [
+   "Pliny the Elder, Natural History, book 12, ch. 26, tr. Bostock and Riley, Project Gutenberg",
+   "https://gutenberg.org/cache/epub/59131/pg59131.txt"
+  ],
+  "sp_muz": [
+   "Muziris Papyrus, National Centre for Biological Sciences (TIFR) on Google Arts & Culture; original in the Austrian National Library",
+   "https://artsandculture.google.com/asset/muzuris-papyrus/pgEfEaSKzCNECw"
+  ],
+  "sp_rag": [
+   "Raggetti (2024), Stolen Horses and Scented Garments: Vegetal and Mineral Yellow in Arabic Technical Literature, Ambix",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11062290/fullTextXML"
+  ],
+  "sp_tra": [
+   "Smith-Hall et al. (2023), The sustainability of trade in wild plants: Nardostachys jatamansi, PNAS Nexus",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10635652/fullTextXML"
+  ],
+  "sp_cit": [
+   "Species+ (UNEP-WCMC and CITES): Nardostachys jatamansi",
+   "https://www.speciesplus.net/api/v1/taxon_concepts/68467"
+  ],
+  "sp_pp": [
+   "Première Peau (perfume house), glossary: Nard",
+   "https://premierepeau.com/pages/glossary-terms/nard"
+  ],
+  "sp_lus": [
+   "Lush (perfume house): Himalaya perfume",
+   "https://www.lush.com/uk/en/p/himalaya-perfume"
+  ],
+  "sp_nst": [
+   "Now Smell This: L'Artisan L'Eau de Jatamansi fragrance review (Robin, 7 May 2007)",
+   "https://nstperfume.com/2007/05/07/lartisan-leau-de-jatamansi-fragrance-review/"
+  ],
+  "cos_kew": [
+   "Kew, Plants of the World Online: Dolomiaea costus",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77210782-1"
+  ],
+  "cos_lis": [
+   "Arabic Lexicon: قسط (Lisan al-Arab, Dozy and others)",
+   "https://arabiclexicon.hawramani.com/قسط/"
+  ],
+  "cos_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Costus Oil",
+   "https://arctanderonline.com/material/ARC-0134"
+  ],
+  "cos_ifr": [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  "cos_pf": [
+   "Boelens (1996), Chemical and Sensory Evaluation of Trace Compounds in Naturals, Perfumer & Flavorist 21",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9603.pdf"
+  ],
+  "cos_agr": [
+   "Impact of 4-alkyl branched-chain fatty acids on goaty-odor olfactory perception in Yunnan goat milk cake (abstract, FAO AGRIS)",
+   "https://agris.fao.org/search/en/records/65dff0684c5aef494fe6e39b"
+  ],
+  "cos_abs": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Costus Absolute",
+   "https://arctanderonline.com/material/ARC-0133"
+  ],
+  "cos_fat": [
+   "Arabic Lexicon: كست (al-Nihaya, Taj al-Arus, Majma Bihar al-Anwar)",
+   "https://arabiclexicon.hawramani.com/كست/"
+  ],
+  "cos_dor": [
+   "Sahih al-Bukhari 5715, narrated by Umm Qays bint Mihsan (Dorar)",
+   "https://dorar.net/h/Pj02wT5q"
+  ],
+  "cos_iqa": [
+   "Islam Q&A 290827: the Indian oud (in Arabic)",
+   "https://islamqa.info/ar/answers/290827"
+  ],
+  "cos_nuw": [
+   "Al-Nuwayri, Nihayat al-Arab, vol. 12, p. 49-51: chapter on costus and its kinds (in Arabic)",
+   "https://shamela.ws/book/10283/4024"
+  ],
+  "cos_buk": [
+   "Sahih al-Bukhari 5341, narrated by Umm Atiyya (surahquran.com)",
+   "https://surahquran.com/Hadith-20403.html"
+  ],
+  "cos_son": [
+   "Sahih al-Bukhari 5342, with word notes (sounah.com, in Arabic)",
+   "https://sounah.com/hadith/4539/"
+  ],
+  "cos_pli": [
+   "Pliny the Elder, Natural History, Book 12, chapter 25 (Bostock and Riley, 1855), Perseus",
+   "http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D12%3Achapter%3D25"
+  ],
+  "cos_ia": [
+   "McCrindle's notes on the Periplus, Indian Antiquary vol. 8 (1879)",
+   "https://jainqq.org/pagetext/Indian_Antiquary_Vol_08/032500/134"
+  ],
+  "cos_hon": [
+   "Honigberger, Thirty-five Years in the East (1852), quoted by SearchKashmir",
+   "https://searchkashmir.org/?p=3838"
+  ],
+  "cos_pha": [
+   "Flückiger and Hanbury, Pharmacographia (1879), Project Gutenberg",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "cos_spp": [
+   "Species+ (CITES database): Saussurea costus",
+   "https://www.speciesplus.net/api/v1/taxon_concepts/28010"
+  ],
+  "cos_hk": [
+   "Hong Kong Chinese Materia Medica Standards, vol. 2: Radix Aucklandiae",
+   "https://cmro.gov.hk/hkcmms/vol2/pdf_e/Radix_Aucklandiae_v2_e.pdf"
+  ],
+  "cos_vog": [
+   "Vogue Portugal: Patchouli, Beauty Forbidden Issue (perfumer Miguel Matos)",
+   "https://vogue.pt/english-version-patchouli-beauty-forbidden-issue"
+  ],
+  "cos_kun": [
+   "Kuniyal et al. (2005), Kuth cultivation in the Lahaul valley, Biodiversity and Conservation (abstract)",
+   "https://link.springer.com/article/10.1007/s10531-004-4365-x"
+  ],
+  "cos_caf": [
+   "CaFleureBon (2019): lecture by Bernard Bourgeois of the Osmothèque on lost or rare materials",
+   "https://cafleurebon.com/esxence-2019-lecture-with-bernard-bourgeois-parfumeur-osmothecaire-losmotheque-the-circle-of-lost-or-rare-materials/"
+  ],
+  "cos_sfd": [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  "bir_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Birch Tar",
+   "https://arctanderonline.com/material/ARC-0054"
+  ],
+  "bir_nea": [
+   "Production method of the Königsaue birch tar documents cumulative culture in Neanderthals, Archaeological and Anthropological Sciences (2023)",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10202989/fullTextXML"
+  ],
+  "bir_bpc": [
+   "British Pharmaceutical Codex (1911): Oleum Rusci, Birch Tar Oil, at Henriette's Herbal",
+   "https://www.henriettes-herb.com/eclectic/bpc1911/betula_oleu.html"
+  ],
+  "bir_saud": [
+   "سعوديبيديا: استخراج القطران من الخشب في السعودية",
+   "https://saudipedia.com/استخراج-القطران-من-الخشب-في-السعودية"
+  ],
+  "bir_lig": [
+   "Ligatus: Russian Yufte as ‘Russia Leather’ in Eighteenth- and Nineteenth-Century Western Bookbinding (PDF)",
+   "https://www.ligatus.org.uk/sites/default/files/VT-ligatus-yufte_0.pdf"
+  ],
+  "bir_bat": [
+   "رحلة ابن بطوطة، الجزء 2، ص 258-259 (OpenITI)",
+   "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0779IbnBattuta/0779IbnBattuta.Rihla/0779IbnBattuta.Rihla.Shamela0011769-ara1.completed"
+  ],
+  "bir_doz": [
+   "Dozy, Supplément aux dictionnaires arabes: بُلغاري",
+   "https://arabiclexicon.hawramani.com/%D8%A8%D9%8F%D9%84%D8%BA%D8%A7%D8%B1%D9%8A"
+  ],
+  "bir_khl": [
+   "Dozy, Supplément aux dictionnaires arabes: خلنج",
+   "https://arabiclexicon.hawramani.com/%d8%ae%d9%84%d9%86%d8%ac/?book=34"
+  ],
+  "bir_gum": [
+   "A 5700 year-old human genome and oral microbiome from chewed birch pitch, Nature Communications (2019)",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6917805/fullTextXML"
+  ],
+  "bir_sct": [
+   "ScenTree (perfumery database): Birch tar oil (rectified)",
+   "https://www.scentree.co/en/Birch_tar_oil_(rectified).html"
+  ],
+  "bir_cha": [
+   "Chanel (perfume house): Cuir de Russie eau de parfum",
+   "https://www.chanel.com/za/fragrance/p/122240/cuir-de-russie-eau-de-parfum-amber-leather-floral/"
+  ],
+  "bir_fra": [
+   "Fraterworks (seller): Birch Tar Oil, Rectified",
+   "https://fraterworks.com/products/birch-tar-extra-oil-rectified"
+  ],
+  "bir_lenta": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Birch Bark Oil",
+   "https://arctanderonline.com/material/ARC-0052"
+  ],
+  "bir_kew": [
+   "Kew, World Checklist of Vascular Plants, via GBIF: Betula pendula",
+   "https://api.gbif.org/v1/species/206774307/distributions?limit=200"
+  ],
+  "myr_sha": [
+   "Shalabi and Otaif (2022), Commiphora Jacq (Burseraceae) in Saudi Arabia, Botanical, Phytochemical and Ethnobotanical Notes, Ecologies 3",
+   "https://www.mdpi.com/2673-4133/3/2/5"
+  ],
+  "myr_kew": [
+   "Kew, Plants of the World Online: Commiphora myrrha",
+   "https://powo.science.kew.org/taxon/127741-1"
+  ],
+  "myr_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrrh",
+   "https://arctanderonline.com/material/ARC-0334"
+  ],
+  "myr_oil": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrrh Oil",
+   "https://arctanderonline.com/material/ARC-0336"
+  ],
+  "myr_lis": [
+   "لسان العرب، مادة مرر (Lisan al-Arab, root m-r-r), at The Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D9%85%D8%B1%D8%B1/"
+  ],
+  "myr_pha": [
+   "Flückiger and Hanbury, Pharmacographia (2nd ed., 1879): Myrrha",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "myr_ipni": [
+   "International Plant Names Index: Commiphora myrrha",
+   "https://www.ipni.org/n/127741-1"
+  ],
+  "myr_als": [
+   "Alsherif (2019), Ecological studies of Commiphora genus (myrrha) in Makkah region, Saudi Arabia, Heliyon 5",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6512879/"
+  ],
+  "myr_dak": [
+   "Dakan Alliban (frankincense shop, Oman): فوائد المر وأضراره والفرق بينه وبين اللبان",
+   "https://dakanalliban.com/myrrh-benefits-evidence-guide/"
+  ],
+  "myr_sc": [
+   "ScenTree (perfumery database): Myrrh oil",
+   "https://www.scentree.co/en/Myrrh_oil.html"
+  ],
+  "myr_jl": [
+   "John Lewis (seller): Jo Malone London Myrrh & Tonka Cologne Intense",
+   "https://www.johnlewis.com/jo-malone-london-myrrh-tonka-cologne-intense/p4083417?size=50ml"
+  ],
+  "myr_her": [
+   "Herodotus, The Histories, books 2 and 3, tr. Macaulay (Project Gutenberg)",
+   "https://www.gutenberg.org/cache/epub/2707/pg2707.txt"
+  ],
+  "myr_nova": [
+   "Peter Tyson, Where Is Punt?, PBS NOVA (2009)",
+   "https://www.pbs.org/wgbh/nova/article/egypt-punt/"
+  ],
+  "myr_han": [
+   "Hanuš et al. (2005), Myrrh – Commiphora Chemistry, Biomedical Papers 149",
+   "https://biomed.papers.upol.cz/pdfs/bio/2005/01/01.pdf"
+  ],
+  "myr_ap": [
+   "Associated Press (April 2026), at PBS News: Drought threatens myrrh tree key to luxury perfumes and African incomes",
+   "https://www.pbs.org/newshour/world/drought-threatens-myrrh-tree-key-to-luxury-perfumes-and-african-incomes"
+  ],
+  "myr_pp": [
+   "Première Peau (perfume house): Myrrh: The Bitter Resin of the Pharaohs, and What It Smells Like",
+   "https://premierepeau.com/blogs/news/myrrh-resin-pharaohs-perfumery-pp"
+  ],
+  "myr_ifra": [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  "myr_res": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrrh Resinoid",
+   "https://arctanderonline.com/material/ARC-0337"
+  ],
+  "myr_fyf": [
+   "عطارة فيفا (seller, Saudi Arabia): مره - 40 جرام (مر حجازي)",
+   "https://fyfaa.com/%D9%85%D8%B1%D9%87---40-%D8%AC%D8%B1%D8%A7%D9%85-(-%D9%85%D8%B1-%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A-)/p11068817"
+  ],
+  "myr_ksu": [
+   "Ahamad et al. (2017), Analysis of inorganic and organic constituents of myrrh resin by GC–MS and ICP-MS, Saudi Pharmaceutical Journal 25",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5506701/"
+  ],
+  "ele_kew": [
+   "Kew, World Checklist of Vascular Plants (on GBIF): Canarium luzonicum",
+   "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Canarium%20luzonicum"
+  ],
+  "ele_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Elemi",
+   "https://arctanderonline.com/material/ARC-0157"
+  ],
+  "ele_arco": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Elemi Oil",
+   "https://arctanderonline.com/material/ARC-0158"
+  ],
+  "ele_fao": [
+   "FAO, Gums, resins and latexes of plant origin (NWFP 6): Elemi",
+   "https://plantuse.plantnet.org/en/Elemi_(FAO,_NWFP_6)"
+  ],
+  "ele_phar": [
+   "Flückiger and Hanbury, Pharmacographia (1879): Elemi, Project Gutenberg",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "ele_mw": [
+   "Merriam-Webster dictionary: elemi",
+   "https://www.merriam-webster.com/dictionary/elemi"
+  ],
+  "ele_dozy": [
+   "Dozy, Supplément aux dictionnaires arabes: لامي",
+   "https://arabiclexicon.hawramani.com/لامي/"
+  ],
+  "ele_bio": [
+   "Biolandes (producer): Elemi essential oil",
+   "https://biolandes.com/en/product/elemi-essential-oil/"
+  ],
+  "ele_dsm": [
+   "dsm-firmenich (perfume house): Elemi Philippines EO",
+   "https://studio.dsm-firmenich.com/product/elemi-philippines-eo-pe-939853"
+  ],
+  "ele_i11": [
+   "Philippine Daily Inquirer (2011): Bicol-grown 'pili' has the fragrance world over a barrel",
+   "https://newsinfo.inquirer.net/?p=6798"
+  ],
+  "ele_nat": [
+   "Rageot et al. (2023), Biomolecular analyses enable new insights into ancient Egyptian embalming, Nature",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9908542/fullTextXML"
+  ],
+  "ele_i26": [
+   "Teresa May Bandiola, Philippine Daily Inquirer (July 2026): A luxury ingredient with a poverty problem",
+   "https://opinion.inquirer.net/193143/a-luxury-ingredient-with-a-poverty-problem"
+  ],
+  "ele_i25": [
+   "Philippine Daily Inquirer (December 2025): Bicol eyed for elemi essential oil development",
+   "https://business.inquirer.net/?p=566284"
+  ],
+  "ele_ama": [
+   "Amouage: Outlands",
+   "https://amouage.com/pages/essences-outlands"
+  ],
+  "ele_dio": [
+   "Dior: Dior Homme Sport",
+   "https://www.dior.com/en_int/beauty/products/dior-homme-sport-Y0996476.html"
+  ],
+  "ele_sau": [
+   "Dior: Eau Sauvage Parfum",
+   "https://www.dior.com/en_gb/beauty/products/eau-sauvage-parfum-Y0896220.html"
+  ],
+  "ele_soe": [
+   "Scents of Earth (incense seller): Elemi, Philippines",
+   "https://scents-of-earth.com/elemi-canarium-commune-philippines/"
+  ],
+  "ele_eden": [
+   "Eden Botanicals (seller): Elemi EO",
+   "https://www.edenbotanicals.com/elemi.html"
+  ],
+  "hel_st": [
+   "ScenTree (perfumery database): Heliotropin",
+   "https://www.scentree.co/en/Heliotropin.html"
+  ],
+  "hel_wr": [
+   "Wright (2015), Piperonal in Flavors, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2015/06/pf.PF_40_06_018_02.pdf"
+  ],
+  "hel_ps": [
+   "The Perfume Society (UK): Heliotrope",
+   "https://perfumesociety.org/ingredients-post/heliotrope/"
+  ],
+  "hel_mw": [
+   "Merriam-Webster: heliotrope, etymology",
+   "https://www.merriam-webster.com/dictionary/heliotrope"
+  ],
+  "hel_pi": [
+   "Piesse, The Art of Perfumery (1857): Heliotrope",
+   "https://gutenberg.org/cache/epub/16378/pg16378.txt"
+  ],
+  "hel_ask": [
+   "Askinson (1892), Perfumes and Their Preparation",
+   "https://gutenberg.org/cache/epub/55735/pg55735.txt"
+  ],
+  "hel_jz": [
+   "Ethnobotanical Study of Indigenous Medicinal Plants of Jazan Region, Saudi Arabia (2019)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6582903/"
+  ],
+  "hel_qt": [
+   "Phondani et al. (2016), Ethnobotanical magnitude towards sustainable utilization of wild foliage in Arabian Desert",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4936766/"
+  ],
+  "hel_gi": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 1: Heliotropin",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol1/Heliotropin.html"
+  ],
+  "hel_pn": [
+   "Piperonal synthase from black pepper (Piper nigrum) synthesizes a phenolic aroma compound, piperonal, as a CoA-independent catalysis (2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8948145/"
+  ],
+  "hel_kr": [
+   "Krahe et al. (2021), Co-Oxidative Transformation of Piperine to Piperonal and 3,4-Methylenedioxycinnamaldehyde by a Lipoxygenase from Pleurotus sapidus (abstract)",
+   "https://doi.org/10.1002/cbic.202100183"
+  ],
+  "hel_fe": [
+   "Fenn (1989), Aroma Chemical Usage Trends in Modern Perfumery, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+  ],
+  "hel_fr": [
+   "Frolova (2012), L'Heure Bleue at 100, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/12/pf.PF_37_12_024_01.pdf"
+  ],
+  "hel_tg": [
+   "The Good Scents Company (trade database): heliotropin",
+   "http://www.thegoodscentscompany.com/data/rw1005891.html"
+  ],
+  "hel_inc": [
+   "International Narcotics Control Board: Red List, 23rd edition, July 2025 (Arabic)",
+   "https://www.incb.org/documents/PRECURSORS/RED_LIST/RED_LIST_A.pdf"
+  ],
+  "hel_nz": [
+   "Nez magazine (November 2026): Iris and violet, by Jessica Mignot",
+   "https://mag.bynez.com/en/reports/perfume-trends-the-notes-making-a-splash-today/iris-and-violet-the-elegant-return-of-powdery-fragrances/"
+  ],
+  "hel_sh": [
+   "Perfume Shrine blog (2012): Perfumery Material: Heliotrope",
+   "https://perfumeshrine.blogspot.com/2012/06/perfumery-material-heliotrope.html"
+  ],
+  "mco_st": [
+   "ScenTree: Muscone",
+   "https://www.scentree.co/en/Muscone%C2%AE.html"
+  ],
+  "mco_ppl": [
+   "Première Peau (perfume house): l-Muscone",
+   "https://premierepeau.com/pages/glossary-terms/l-muscone"
+  ],
+  "mco_lae": [
+   "dsm-firmenich (maker): MUSCONE LAEVO, product 954117",
+   "https://studio.dsm-firmenich.com/product/muscone-laevo-pe-954117"
+  ],
+  "mco_sato": [
+   "Sato-Akuhara et al. (2016), Ligand Specificity and Evolution of Mammalian Musk Odor Receptors, Journal of Neuroscience 36, 4482",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601836/"
+  ],
+  "mco_fir": [
+   "dsm-firmenich (maker): MUSCONE, product 962195",
+   "https://studio.dsm-firmenich.com/product/muscone-pe-962195"
+  ],
+  "mco_nob": [
+   "Leopold Ruzicka, Nobel Lecture: Multimembered Rings, Higher Terpene Compounds and Male Sex Hormones (PDF, nobelprize.org)",
+   "https://www.nobelprize.org/uploads/2018/06/ruzicka-lecture.pdf"
+  ],
+  "mco_br": [
+   "Simon Cotton (2010), Muscone (and other musks), Molecule of the Month, University of Bristol (school of chemistry)",
+   "https://www.chm.bris.ac.uk/motm/muscone/musconec.htm"
+  ],
+  "mco_sp": [
+   "سعوديبيديا (ديسمبر 2022): آثار جزيرة دارين",
+   "https://saudipedia.com/article/13529/"
+  ],
+  "mco_yaq": [
+   "ياقوت الحموي (القرن 13 الميلادي)، معجم البلدان: دارين",
+   "https://arabiclexicon.hawramani.com/?p=140691"
+  ],
+  "mco_rip": [
+   "Elucidating metabolites and biosynthetic pathways during musk maturation: insights from forest musk deer (2025), Frontiers in Pharmacology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12066291/"
+  ],
+  "mco_mook": [
+   "Pickthall (1960), The Musk Odour, Journal of the Society of Cosmetic Chemists 11, 423",
+   "https://library.scconline.org/cdn-1708620924161/Musk-Odour.pdf"
+  ],
+  "mco_pf": [
+   "Perfumer & Flavorist 17 (November/December 1992): Natural and Synthetic Musks in Perfumery",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9248.pdf"
+  ],
+  "mco_nbio": [
+   "Nobel Prize: Leopold Ruzicka, biographical",
+   "https://www.nobelprize.org/prizes/chemistry/1939/ruzicka/biographical/"
+  ],
+  "mco_ch": [
+   "Gautschi, Bajgrowicz and Kraft (Givaudan chemists, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55, 379",
+   "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+  ],
+  "mco_pan": [
+   "Yu et al. (2025), Muscone-specific olfactory protein MjavOBP3 identified as the putative scent-marking pheromone in the Sunda pangolin (Manis javanica), Communications Biology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11947183/"
+  ],
+  "mco_eu": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "mco_or": [
+   "Sato-Akuhara et al. (2023), Genetic variation in the human olfactory receptor OR5AN1 associates with the perception of musks, Chemical Senses",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9874024/"
   ]
  },
  "oud": {
@@ -23699,10 +24407,10 @@
    "Eastern North America, from south-east Canada to Mexico [cv_kew]"
   ],
   "ar": {
-   "title": "خشب الأَرْز الفرجيني: ريحة براية الأقلام | معجم نوتات",
+   "title": "خشب الأَرْز الأمريكي: ريحة براية الأقلام | معجم نوتات",
    "desc": "ليش ارتبط الأرز ببراية الأقلام؟ القصة في شجرة أمريكية اسمها أرز وهي عرعر، ولها قريبة في جبالنا الغربية. القصة والزيت، مع المصادر.",
-   "alt": "قطعة خشب أحمر من الأرز الفرجيني وحولها نشارة ملفوفة مثل براية القلم",
-   "short": "الأَرْز الفرجيني شجرة من شرق أمريكا الشمالية، اسمها العلمي Juniperus virginiana. [cv_kew] الناس يسمّونها أرز، وهي في الحقيقة عرعر. [cv_sct] زيتها العطري يتقطر من الخشب المطحون، [cv_sct] ومنه نشارة المناشر، وأغلبه في الخشب الأحمر اللي وسط الجذع. [cv_arc] وريحته خشب ناشف يذكّرك بقلم الرصاص وأنت تبريه. [cv_rob]",
+   "alt": "قطعة حمراء من خشب الأرز الأمريكي وحولها نشارة ملفوفة مثل براية القلم",
+   "short": "خشب الأَرْز الأمريكي، واسمه الثاني الأرز الفرجيني، من شجرة في شرق أمريكا الشمالية اسمها العلمي Juniperus virginiana. [cv_kew] يسمّونها أرز، وهي في الحقيقة عرعر. [cv_sct] زيتها العطري يتقطر من الخشب المطحون، [cv_sct] ومنه نشارة المناشر، وأغلبه في الخشب الأحمر اللي وسط الجذع. [cv_arc] وريحته خشب ناشف يذكّرك بقلم الرصاص وأنت تبريه. [cv_rob]",
    "scent": "خشب ناشف فيه نوتة قلم رصاص [cv_rob]",
    "more": [],
    "story": [],
@@ -23750,7 +24458,7 @@
    "faq": [
     [
      "وش الفرق بينه وبين الأرز الأطلسي؟",
-     "الأطلسي أرز حقيقي من عائلة الصنوبر، والفرجيني من عائلة السرو. وزيت الأطلسي ريحته غير: فيه شي من الكافور، وتحته خشب حلو يذكّر بزهر الميموزا. [cv_ara]"
+     "الأطلسي أرز حقيقي من عائلة الصنوبر، والأمريكي من عائلة السرو. وزيت الأطلسي ريحته غير: فيه شي من الكافور، وتحته خشب حلو يذكّر بزهر الميموزا. [cv_ara]"
     ],
     [
      "وين ألقى ريحته؟",
@@ -24118,6 +24826,2015 @@
      "From the lexicon",
      "Linalool",
      "lexicon/linalool"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "cypress": {
+  "srcs": [
+   "cyp_wc",
+   "cyp_arc",
+   "cyp_jouf",
+   "cyp_pin",
+   "cyp_sc",
+   "cyp_con",
+   "cyp_nab",
+   "cyp_abs",
+   "cyp_qaz",
+   "cyp_iran",
+   "cyp_qazb",
+   "cyp_plin",
+   "cyp_umar",
+   "cyp_fire",
+   "cyp_cank",
+   "cyp_pol",
+   "cyp_jm",
+   "cyp_cnr"
+  ],
+  "origin": [
+   "شرق المتوسط وليبيا وإيران [cyp_wc]",
+   "Eastern Mediterranean, Libya and Iran [cyp_wc]"
+  ],
+  "ar": {
+   "title": "السرو: ريحة صنوبر آخرها حلاوة | معجم نوتات",
+   "desc": "السرو يصد الريح في شمال السعودية، وريحة زيته أولها صنوبر وآخرها حلاوة. قصة شجرة سافرت على الجمال، وكيف يطلع الزيت، مع المصادر.",
+   "alt": "غصن سرو أخضر بأوراق مثل الحراشف، وعليه ثمار كروية خشبية",
+   "short": "السرو شجرة خضراء طول السنة من شرق المتوسط وإيران، واسمها العلمي Cupressus sempervirens. [cyp_wc] زيتها العطري يتقطر من ورقها وأغصانها الصغيرة. [cyp_arc] يبدأ منعش مثل إبر الصنوبر، ولما يجف تبقى منه حلاوة ناعمة قريبة من «عنبر العطور»، وهو خلطة أساسها اللادن. [cyp_arc] وهو مزروع عندنا في شمال السعودية. [cyp_jouf]",
+   "scent": "منعش مثل الصنوبر، وآخره حلاوة ناعمة [cyp_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "الشجرة اللي توقف في وجه الريح",
+     [
+      "لو شفت صف شجر غامق واقف في وجه الريح في شمال السعودية، ممكن يكون سرو. الناس هناك يزرعونه مصدات وزينة، مثل ما ذكر فريق بحث أخذ منه أغصان من حدائق سكاكا في الجوف، في أغسطس 2013. [cyp_jouf]",
+      "قطّروا الأغصان في المختبر، وطلع قرابة نص الزيت من البينين، وهو مادة ريحتها خشب منعش. [cyp_jouf] [cyp_pin] ونسبته في الزيت الفرنسي اللي يشتغل فيه صنّاع العطور قريبة: من 40 إلى 65٪. [cyp_sc]",
+      "وتشوف السرو بشكلين: عمودي ضيق مثل القلم، وعريض فروعه مفرودة. الاثنين نفس النوع. وأغلب المختصين يشوفون إن العريض هو الشكل البري، والعمودي طلع من زراعة الناس له من زمان. [cyp_con]",
+      "والعمودي ينباع في المشاتل باسم «السرو الإيطالي». [cyp_nab] والطريف إن قائمة حدائق كيو النباتية في لندن ما تعدّه أصلي في إيطاليا، وتقول إنه انتقل لها من برا. موطنه أقرب لنا: من تركيا ولبنان وسوريا إلى إيران. [cyp_wc]"
+     ]
+    ],
+    [
+     "الريح تكسر، والمقطّر يجمع",
+     [
+      "في جنوب فرنسا كانوا يقطّرون اللي يطلع من تقليم شجر السرو كل سنة، ويمكن معه الأغصان اللي تكسرها «الميسترال»، ريح الشتاء القوية عندهم. كذا وصفها Arctander، مؤلف مرجع في المواد العطرية، عام 1960. [cyp_arc]",
+      "والشجر بخيل بزيته. Arctander يقول إن الورق والأغصان ما تعطي إلا 0.2 إلى 0.3٪ من وزنها. [cyp_abs] وعلى رقمه حسبنا إن كيلو الزيت يحتاج بين 330 و500 كيلو ورق وأغصان.",
+      "والتقطير ياخذ من 12 إلى 18 ساعة. السبب إن المواد الثقيلة، وهي أثمن ما في الزيت، ما تطلع إلا في الآخر. [cyp_abs]"
+     ]
+    ],
+    [
+     "سروة سافرت على الجمال",
+     [
+      "القزويني يحكي في كتابه «آثار البلاد» عن سروة في قرية اسمها كشم، تتبع نيسابور في خراسان، يعني إيران اليوم. يقول ما انشاف مثلها في الطول والحسن. [cyp_qaz]",
+      "سمع عنها الخليفة المتوكل وحب يشوفها، وما قدر يسافر لها. فأمر بقطعها ونقل جذعها وأغصانها له على الجمال. أهل القرية ترجّوا وعرضوا مال عشان تنترك، وما نفع. لفّوها باللباد وأرسلوها. [cyp_qaz]",
+      "موسوعة إيرانيكا تنقل عن كتب قديمة أرقام الرحلة: 1300 جمل، و18 شهر في الطريق إلى سامراء. ولما ما بقى على القافلة إلا محطة وحدة، انقتل المتوكل وما شافها. [cyp_iran]",
+      "وعلي بن الجهم، شاعر من زمنه، قال فيها: «فالسرو يجري والمنية تنزل»، يعني السروة ماشية في طريقها، والموت سبقها للخليفة. [cyp_qazb]"
+     ]
+    ],
+    [
+     "مهر البنت",
+     [
+      "عند الرومان مثل قديم: مزرعة السرو مهر للبنت. ذكره بلينيوس، كاتب روماني من القرن الأول. وأصل المثل إن المزرعة كانت تجيب دخل زين من بيع أغصانها أعمدة. [cyp_plin]",
+      "وما كانت تعجبه ريحة الشجرة، قال إنها حادة ومزعجة. وفي حاشية الترجمة الإنجليزية تعليق يقول إن بلينيوس يبالغ. [cyp_plin]",
+      "وذكر إن أبواب معبد في أفسس، في تركيا اليوم، كانت من خشب السرو، وبقت قرابة 400 سنة كأنها جديدة. [cyp_plin]",
+      "والعمري، صاحب موسوعة «مسالك الأبصار»، يذكر فايدة ثانية للخشب: يسوون من نشارة السرو كرات ويحطونها وسط الدقيق، فيبقى زمان طويل ما يخرب. [cyp_umar]"
+     ]
+    ],
+    [
+     "شجرة بطيئة الاشتعال، ومرض يلاحقها",
+     [
+      "باحثين جرّبوا ورق السرو العريض في المختبر، وطلع إنه ياخذ وقت لين يشتعل. ومن الأسباب إن ورقه يحتفظ بالموية حتى في الصيف. وناقشوا فكرة زراعته حواجز تبطّئ حرايق الغابات حول المتوسط. [cyp_fire]",
+      "وفي نفس المنطقة يلاحقه فطر جاي من كاليفورنيا، يسبب مرض قاتل اسمه تقرّح السرو. وفي إيطاليا اختاروا أشجار تقاومه، ولما جرّبوا أربعة منها على سلالات ثانية من الفطر، وحدة ما صمدت. [cyp_cank]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وين ينجح السرو عندنا، ومتى أزرعه؟",
+     "موقع نباتاتي السعودي يقول إن أحسن مناطقه الطائف وأبها والباحة، وينجح في الرياض والقصيم وحائل إذا انسقى. [cyp_nab] وفي سكاكا موجود في الحدائق. [cyp_jouf] وقت زراعته من أكتوبر إلى فبراير. [cyp_nab] وانتبه لغبار طلعه من يناير إلى مارس، [cyp_pol] [cyp_nab] لأنه يسبب حساسية لبعض الناس. [cyp_pol]"
+    ],
+    [
+     "وش الفرق بين السرو والعرعر والصنوبر؟",
+     "شوف الورقة والثمرة. السرو ورقه حراشف وثمرته كرة خشبية. والعرعر من نفس العايلة، لكن ثمرته حبة لينة زرقاء غامقة، وهو اللي ينبت بري في جبال السروات. والصنوبر من عايلة ثانية، وورقه إبر طويلة. [cyp_nab]"
+    ],
+    [
+     "في أي عطر ألقى ريحة السرو؟",
+     "عند Jo Malone عطر اسمه Cypress & Grapevine، يعني السرو والعنب، وتوصفه الدار بريحة السرو الخشبية الراتنجية. ما ذكرت الصفحة هل فيه زيت سرو طبيعي. [cyp_jm] وArctander يقول إن زيت السرو يدخل أحيانًا في الكولونيا الحمضية وعطور الشيبر. [cyp_arc] واسم «الشيبر» نفسه ما جا من السرو، جا من اسم جزيرة قبرص بالفرنسي. [cyp_cnr]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللادن",
+     "lexicon/labdanum"
+    ],
+    [
+     "من المعجم",
+     "الشيبر",
+     "lexicon/chypre"
+    ],
+    [
+     "من المعجم",
+     "الهيل",
+     "lexicon/cardamom"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Cypress: Pine at First, Sweet at the End | Notat",
+   "desc": "Cypress shields northern Saudi Arabia from the wind. Its oil opens like pine and ends sweet. A tree that travelled by camel, with sources.",
+   "alt": "A green cypress branch with scale-like leaves and round woody cones",
+   "short": "Cypress is an evergreen tree of the eastern Mediterranean and Iran, known to science as Cupressus sempervirens. [cyp_wc] Its essential oil is distilled from the leaves and small twigs. [cyp_arc] It opens fresh like pine needles and dries to a soft sweetness close to perfumery's amber, a blend built on labdanum. [cyp_arc] It is also planted in northern Saudi Arabia. [cyp_jouf]",
+   "scent": "Fresh as pine, with a soft sweetness at the end [cyp_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The tree that stands up to the wind",
+     [
+      "If you see a dark row of trees standing up to the wind in northern Saudi Arabia, it may well be cypress. People there plant it as a windbreak and for looks, notes a research team that took branches from gardens in Sakaka, Al-Jouf, in August 2013. [cyp_jouf]",
+      "They distilled them in the laboratory, and close to half of the oil was pinene, a compound that smells of fresh wood. [cyp_jouf] [cyp_pin] The French oil used by perfumers is close to it on this compound: 40 to 65%. [cyp_sc]",
+      "You will see cypress in two shapes: narrow and upright like a pencil, or broad with spreading branches. Both are the same species. Most specialists think the broad shape is the wild one, and that the narrow one came from people growing the tree long ago. [cyp_con]",
+      "The narrow one is sold in nurseries as \"Italian cypress\". [cyp_nab] Oddly enough, the plant list of Kew Gardens in London does not count it as native to Italy, but as brought there from elsewhere. Its home is closer to us: from Turkey, Lebanon and Syria to Iran. [cyp_wc]"
+     ]
+    ],
+    [
+     "The wind breaks, the distiller gathers",
+     [
+      "In the south of France they used to distil what came from the yearly pruning, perhaps with twigs torn off by the violent winter wind, the mistral. That is how Arctander, author of a reference work on perfume materials, described it in 1960. [cyp_arc]",
+      "The tree is stingy with its oil. Arctander says the leaves and twigs give only 0.2 to 0.3% of their weight. [cyp_abs] On his figure, we work out that a kilo of oil needs between 330 and 500 kilos of leaves and twigs.",
+      "Distillation runs for 12 to 18 hours. The reason is that the heavy compounds, the most valuable part of the oil, only come over at the end. [cyp_abs]"
+     ]
+    ],
+    [
+     "A cypress that travelled by camel",
+     [
+      "In his book Athar al-Bilad, al-Qazwini tells of a cypress in a village called Kishm, in the district of Nishapur in Khurasan, in today's Iran. Nothing like it had been seen, he says, for height and beauty. [cyp_qaz]",
+      "The caliph al-Mutawakkil heard of it and wished to see it, but could not make the journey. So he ordered it cut down and its trunk and branches brought to him on camels. The villagers pleaded and offered money to have it spared, to no avail. It was wrapped in felt and sent off. [cyp_qaz]",
+      "Encyclopaedia Iranica, citing old accounts, gives the figures of the journey: 1300 camels, and 18 months on the road to Samarra. With the caravan one stage away, al-Mutawakkil was killed and never saw it. [cyp_iran]",
+      "Ali ibn al-Jahm, a poet of his time, wrote of it: \"the cypress runs on, and death comes down\": the tree was still on its way when death reached the caliph. [cyp_qazb]"
+     ]
+    ],
+    [
+     "A daughter's dowry",
+     [
+      "The Romans had an old saying: a cypress plantation is a dowry for a daughter. Pliny, a Roman writer of the first century, recorded it, and it came from the good money such a plantation made by selling its branches as poles. [cyp_plin]",
+      "He did not care for the smell of the tree, which he called sharp and unpleasant. A footnote in the English translation says that he exaggerates. [cyp_plin]",
+      "He also tells of the doors of a temple at Ephesus, in today's Turkey: made of cypress wood, and after nearly 400 years still like new. [cyp_plin]",
+      "Al-Umari, author of the encyclopaedia Masalik al-Absar, has another use for the wood: cypress sawdust is made into balls and left in the middle of flour, which then keeps for a long time without spoiling. [cyp_umar]"
+     ]
+    ],
+    [
+     "A tree slow to burn, and a disease on its trail",
+     [
+      "Researchers tested the leaves of broad cypress in the laboratory and found them slow to catch fire, partly because they hold on to their water even in summer. They discussed planting it as barriers to slow forest fires around the Mediterranean. [cyp_fire]",
+      "In the same region it is pursued by a fungus from California that causes a deadly disease called cypress canker. In Italy trees that resist it have been picked out, and when four of them were tried against other strains of the fungus, one did not hold up. [cyp_cank]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Where does cypress do well in Saudi Arabia, and when should I plant it?",
+     "The Saudi gardening site Nabataty says its best areas are Taif, Abha and Al-Baha, and that it does well in Riyadh, Qassim and Hail if watered. [cyp_nab] In Sakaka it already grows in gardens. [cyp_jouf] Plant it from October to February. [cyp_nab] Mind its pollen from January to March, [cyp_pol] [cyp_nab] as it causes allergy in some people. [cyp_pol]"
+    ],
+    [
+     "How do cypress, juniper and pine differ?",
+     "Look at the leaf and the fruit. Cypress has scale leaves and a woody ball for a cone. Juniper is of the same family, but its fruit is a soft dark-blue berry, and it is the one that grows wild in the Sarawat mountains. Pine belongs to another family and has long needles. [cyp_nab]"
+    ],
+    [
+     "Which perfume can I smell cypress in?",
+     "Jo Malone has one called Cypress & Grapevine, which the house describes by the resinous, woody scent of cypress trees. The page does not say whether it holds natural cypress oil. [cyp_jm] Arctander says cypress oil is sometimes used in citrus colognes and chypre perfumes. [cyp_arc] The name \"chypre\" itself does not come from cypress but from the French name of the island of Cyprus. [cyp_cnr]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
+    ],
+    [
+     "From the lexicon",
+     "Chypre",
+     "lexicon/chypre"
+    ],
+    [
+     "From the lexicon",
+     "Cardamom",
+     "lexicon/cardamom"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "juniper": {
+  "srcs": [
+   "jun_kew",
+   "jun_efsa",
+   "jun_arc",
+   "jun_sp",
+   "jun_asir",
+   "jun_kewp",
+   "jun_sc",
+   "jun_ph",
+   "jun_lis",
+   "jun_name",
+   "jun_pen",
+   "jun_old",
+   "jun_die",
+   "jun_seed",
+   "jun_lab",
+   "jun_wat",
+   "jun_pp"
+  ],
+  "origin": [
+   "المناطق الباردة والمعتدلة من نصف الكرة الشمالي [jun_kew]",
+   "Cold and temperate Northern Hemisphere [jun_kew]"
+  ],
+  "ar": {
+   "title": "العرعر: توتة زرقا وهي كوز | معجم نوتات",
+   "desc": "عرعر جبال عسير له قريب صغير في أوروبا، وثمر هالقريب هو اللي يطلع منه زيت العطر. وش الفرق بينهم، ووين تشم ريحته، وكم عمر أقدم شجيرة، مع المصادر.",
+   "alt": "غصن عرعر بإبر خضرا وثمر أزرق غامق",
+   "short": "العرعر في العطور زيت يتقطّر من ثمر شجيرة اسمها العلمي Juniperus communis، من عايلة السرو. [jun_efsa] تنبت في المناطق الباردة والمعتدلة من نصف الكرة الشمالي. [jun_kew] وثمرها يشبه التوت، لكنه كوز طري. [jun_efsa] وريحة زيتها منعشة ودافية مع بعض، فيها حلاوة خشب وصمغ شجر وإبر صنوبر. [jun_arc]",
+   "scent": "منعش ودافي: حلاوة خشب وصمغ شجر وإبر صنوبر [jun_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "عرعر جبالنا وعرعر العطر",
+     [
+      "إذا طلعت السودة أو منتزه السحاب في أبها، فالخضرة اللي حولك فيها عرعر كثير. وله ريحة منعشة، لأن ورقه فيه زيوت عطرية. [jun_sp] هذا نوع اسمه العلمي Juniperus procera، [jun_asir] وموطنه من إريتريا لين زيمبابوي، ومعها جنوب غرب الجزيرة العربية. [jun_kewp]",
+      "أما زيت العطر فيجي من قريبه، العرعر الشائع. [jun_sc] عرعرنا إذا نبت في أرض مستوية يوصل من 10 إلى 15 متر، [jun_asir] وقريبه في أغلب أوروبا شجيرة ما توصل مترين. [jun_ph]"
+     ]
+    ],
+    [
+     "توتة زرقا، وهي كوز",
+     [
+      "الحبة الزرقا هي كوز، مثل كوز الصنوبر اللي تعرفه بس طري. ثلاث حراشف طرية تكبر وتلتصق ببعض، وتقفل على ثلاث بذور. [jun_ph]",
+      "وتبي صبر. تقعد خضرا طول سنتها الأولى. متى تستوي؟ المصادر تختلف: كتاب من 1879 يقول في خريفها الثاني، [jun_ph] وموقع ScenTree يقول إنهم يجمعونها في أغسطس وسبتمبر من سنتها الثالثة، وقت ما يتحول لونها من أخضر إلى أزرق غامق. يضربون الأغصان وينزل الثمر، ثم ينقّونه ويجففونه على حصير. [jun_sc]",
+      "وأبو حنيفة الدينوري، عالم النبات القديم، وصف ثمر العرعر بألوانه: يطلع أخضر، ثم يبيضّ، ثم يسودّ مثل الفحم، ووقتها يحلو وياكلونه. [jun_lis] أي عرعر يقصد؟ ما نعرف بالضبط، لأن الاسم في الكتب القديمة كان أحيانًا يشمل أكثر من نوع من شجر عايلة السرو. [jun_name]"
+     ]
+    ],
+    [
+     "وين تشم ريحته؟",
+     [
+      "في عطور الرجال، ومع نوتات الصنوبر والعنبر والبخور. [jun_sc] وخبير المواد العطرية Arctander يذكره في الكولونيا وعطور بعد الحلاقة ومعطرات الجو. [jun_arc]",
+      "وتبي مثال تجربه؟ عطر Juniper Sling من دار Penhaligon's. الدار تكتب بين نوتاته الرئيسية ثمر العرعر والفيتيفر والفلفل الأسود. [jun_pen]",
+      "وممكن تكون شميت عرعر ثاني وأنت ما تدري. الزيت اللي ينكتب عليه «خشب أرز فرجينيا» يطلع من نوع عرعر اسمه Juniperus virginiana، مو من شجر الأرز. [jun_sc]"
+     ]
+    ],
+    [
+     "زيت أصلي وزيت من بقايا",
+     [
+      "كل 100 كيلو ثمر تعطي بين 0.8 و1.6 كيلو زيت. [jun_sc]",
+      "وArctander كتب سنة 1960 إن أغلب الزيت في السوق وقتها ما كان يتقطّر من الثمر مباشرة. كانوا يطلعونه من اللي يبقى بعد تخمير الثمر لمشروب كحولي في وسط أوروبا. [jun_arc]",
+      "والأنف يفرّق بينهم: الأصلي فيه حلاوة دافية مثل صمغ الشجر. وزيت البقايا أقرب للتربنتين، السائل اللي يخففون فيه الدهان، وحلاوته قليلة أو مفقودة. [jun_arc]"
+     ]
+    ],
+    [
+     "شجيرة عمرها 1647 سنة",
+     [
+      "باحثين جمعوا مقاطع من سيقان العرعر الشائع، من غرينلاند لين شمال جبال الأورال في روسيا، وعدّوا حلقاتها. أقدم شجيرة بينها وصل عمرها 1647 سنة، من أقصى شمال أوروبا، وما هي من الحية اليوم. ويقولون إنها أقدم شجيرة معروفة في العالم وقت نشر الدراسة سنة 2025. [jun_old] أما أقدم شجيرة حية لقوها فمن شمال السويد، وأول حلقة فيها من سنة 845. [jun_old]",
+      "وعرعر جبالنا تعبان هالأيام. في دراسة نزلت سنة 2025، باحث من جامعة الطائف فحص 12 موقع بين الطايف والباحة وعسير، ولقى إن الشجر تحت ارتفاع 2800 متر أطرافه تيبس وتموت، وفوق 3000 متر حاله أحسن، والجو هناك أبرد والمطر أكثر. [jun_die]",
+      "والزراعة من البذور مو سهلة، لأن البذرة تقعد نايمة وما تنبت بسهولة. [jun_seed] وباحثين من جامعة الملك سعود واجهوا نفس المشكلة، فكثّروه في المختبر من أطراف أغصان صغيرة طولها قرابة 1 سنتيمتر. [jun_lab] وفي السودة سوّرت شركة السودة للتطوير مواقع منه بعد ما تضرر من القطع والحرق، وزرعت شجر جديد، حسب صحيفة «الوطن» في 2021. [jun_wat]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل عرعر عسير يدخل في العطور؟",
+     "ما لقيناه بين أشهر أنواع العرعر في العطور عند ScenTree. الموقع يذكر أربعة: العرعر الشائع، ونوعين يطلع منهم زيوت خشب أرز فرجينيا وتكساس، ونوع يطلع منه زيت اسمه الكاد (cade)، غير الكادي. [jun_sc]"
+    ],
+    [
+     "هل مدينة عرعر مسمّاة على الشجر؟",
+     "ما لقينا مصدر يأكدها. قاموس «تاج العروس» يقول إن عرعر اسم لعدة أماكن في نجد وغيرها، وما يذكر السبب. [jun_lis]"
+    ],
+    [
+     "هل زيت الثمر مثل زيت الأغصان؟",
+     "لا. دار Première Peau تقول إن زيت الأغصان ريحته تختلف تمامًا، وأقرب للتربنتين. [jun_pp] فاقرا على العبوة: berry يعني الثمر، وleaf يعني الورق والأغصان."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللادن",
+     "lexicon/labdanum"
+    ],
+    [
+     "من المعجم",
+     "القصعين",
+     "lexicon/clary-sage"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Juniper: A Blue Berry That Is a Cone | Notat",
+   "desc": "The juniper of the Asir mountains has a small cousin in Europe, whose berries give the perfume oil. How they differ and where you smell it.",
+   "alt": "A juniper sprig with green needles and dark blue berries",
+   "short": "Juniper in perfume is an oil distilled from the berries of a shrub, Juniperus communis, of the cypress family. [jun_efsa] It grows in the cold and temperate parts of the Northern Hemisphere. [jun_kew] Its fruit looks like a berry but is a soft, fleshy cone. [jun_efsa] The oil smells fresh and warm at once, of sweet wood, tree resin and pine needles. [jun_arc]",
+   "scent": "Fresh and warm: sweet wood, resin and pine needles [jun_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Our mountain juniper and the perfume one",
+     [
+      "Go up to Al-Soudah, or to Al-Sahab park in Abha, and much of the green around you is juniper. It has a refreshing smell, because its leaves hold scented oils. [jun_sp] This is Juniperus procera, [jun_asir] native from Eritrea to Zimbabwe and to the south-west of the Arabian Peninsula. [jun_kewp]",
+      "The perfume oil comes from its relative, common juniper. [jun_sc] Our tree reaches 10 to 15 metres on flat ground, [jun_asir] while its relative, in most of Europe, is a shrub of under two metres. [jun_ph]"
+     ]
+    ],
+    [
+     "A blue berry that is a cone",
+     [
+      "The blue fruit is a cone, like the pine cone you know, only soft. Three soft scales swell, join together and close over three seeds. [jun_ph]",
+      "It takes patience. It stays green all through its first year. When is it ripe? Sources differ: a book from 1879 says in its second autumn, [jun_ph] while ScenTree says it is gathered in August and September of its third year, as the colour turns from green to dark blue. People beat the branches to bring the fruit down, then sort it and dry it on mats. [jun_sc]",
+      "Abu Hanifa al-Dinawari, the early plant scholar, described the fruit of the ʿarʿar by its colours: it comes out green, then whitens, then turns black as charcoal, and by then it is sweet and people eat it. [jun_lis] Which juniper did he mean? We do not know exactly, because in old books the name sometimes covered more than one kind of tree in the cypress family. [jun_name]"
+     ]
+    ],
+    [
+     "Where can you smell it?",
+     [
+      "In men's perfumes, and alongside pine, amber and incense notes. [jun_sc] Arctander, an expert on perfume materials, lists it in colognes, after-shaves and room sprays. [jun_arc]",
+      "Want one to try? Juniper Sling, by the house Penhaligon's. The house gives its key notes as juniper berry, vetiver and black pepper. [jun_pen]",
+      "You may have smelled another juniper without knowing. The oil labelled \"Virginia cedarwood\" comes from a juniper, Juniperus virginiana, not from a cedar tree. [jun_sc]"
+     ]
+    ],
+    [
+     "True oil and leftover oil",
+     [
+      "Every 100 kilos of berries give between 0.8 and 1.6 kilos of oil. [jun_sc]",
+      "Arctander wrote in 1960 that most of the oil then on the market was not distilled straight from the berries. It was left over from an alcoholic drink made by fermenting them in central Europe. [jun_arc]",
+      "The nose can tell them apart: the true oil has a warm sweetness like tree gum. The leftover oil is closer to turpentine, the liquid used to thin paint, with little or no sweetness. [jun_arc]"
+     ]
+    ],
+    [
+     "A shrub 1647 years old",
+     [
+      "Researchers collected stem sections of common juniper, from Greenland to the north of Russia's Ural mountains, and counted the rings. The oldest reached 1647 years, in the far north of Europe, and is not among the living ones today. They call it the oldest known shrub in the world as of the study's publication in 2025. [jun_old] The oldest living one they found was in northern Sweden, and its first ring dates from the year 845. [jun_old]",
+      "The juniper of our mountains is struggling today. In a study published in 2025, a researcher at Taif University examined 12 sites across Taif, Al-Baha and Asir, and found that below 2800 metres the trees dry out and die back from the edges, while above 3000 metres they do better, where the air is cooler and there is more rain. [jun_die]",
+      "Growing it from seed is not easy, because the seeds lie dormant and do not sprout easily. [jun_seed] Researchers at King Saud University, facing the same problem, multiplied it in the laboratory from small shoot tips about 1 centimetre long. [jun_lab] In Al-Soudah, the company Soudah Development fenced some stands damaged by cutting and fire, and planted new trees, according to the newspaper Al-Watan in 2021. [jun_wat]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is the juniper of Asir used in perfume?",
+     "We did not find it among the most common perfume junipers at ScenTree. The site names four: common juniper, two that give the Virginia and Texas cedarwood oils, and one that gives an oil called cade, not to be confused with kadi. [jun_sc]"
+    ],
+    [
+     "Is the city of Arar named after the tree?",
+     "We found no source that confirms it. The dictionary Taj al-Arus says ʿArʿar is the name of several places in Najd and elsewhere, and gives no reason. [jun_lis]"
+    ],
+    [
+     "Is berry oil the same as twig oil?",
+     "No. The house Première Peau says twig oil smells completely different and closer to turpentine. [jun_pp] So read the label: berry means the fruit, leaf means leaves and twigs."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
+    ],
+    [
+     "From the lexicon",
+     "Clary sage",
+     "lexicon/clary-sage"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "guaiac": {
+  "srcs": [
+   "gua_tick",
+   "gua_arc",
+   "gua_gild",
+   "gua_gro",
+   "gua_rev",
+   "gua_sc",
+   "gua_dot",
+   "gua_pp",
+   "gua_her",
+   "gua_ent",
+   "gua_lab",
+   "gua_doy",
+   "gua_eu"
+  ],
+  "origin": [
+   "منطقة تشاكو في الأرجنتين وباراغواي [gua_tick]",
+   "The Chaco region of Argentina and Paraguay [gua_tick]"
+  ],
+  "ar": {
+   "title": "خشب الغاياك: خشب فيه ريحة ورد | معجم نوتات",
+   "desc": "زيت الغاياك طالع من خشب، ومع كذا استخدموه في غش زيت الورد. وش سر ريحته، وليش يجمد، ووش الفرق بينه وبين البالو سانتو، مع المصادر.",
+   "alt": "قطع من خشب الغاياك بلون بني مخضر",
+   "short": "خشب الغاياك اللي في العطور يجي من شجرة اسمها Bulnesia sarmientoi، تنبت في منطقة تشاكو بين الأرجنتين وباراغواي. [gua_tick] يقطّرون من خشبها زيت ريحته حلوة وناعمة، بين الورد والخشب، [gua_arc] ويجمد على حرارة الغرفة. [gua_gild] والغاياك الأصلي جنس ثاني من الشجر اسمه Guaiacum. [gua_sc]",
+   "scent": "خشب حلو وناعم قريب من الورد [gua_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "خشب مع اللومي",
+     [
+      "اللومي، الليمون الأسود الناشف اللي نعرفه من الطبخ، صار كولونيا عند دار هيرميس اسمها Eau de citron noir. [gua_ent]",
+      "والدار تقول إن فيها ليمون وشاهي أسود، ومعهم ريحة دخانية من خشب الغاياك. [gua_her]",
+      "ودار Le Labo، اللي بنت عليه عطر، تقول إن خشب الأرز أجف منه. [gua_lab]",
+      "أما الخشب نفسه، فخبير أخشاب أمريكي اسمه Samuel Record كتب في 1921 إن ريحته تذكّر شوي بالصندل. [gua_pp]"
+     ]
+    ],
+    [
+     "زيت دخل في غش الورد",
+     [
+      "قبل أكثر من 100 سنة كان صنّاع العطور يستخدمون زيت الغاياك عشان يركّبون ريحة ورد الشاي (tea rose)، وهو نوع من الورد. [gua_gild]",
+      "وفي بلغاريا وقتها، فيه غشاشين استغلوا هالشبه وخلطوا زيت الغاياك مع زيت الورد. [gua_gro]",
+      "وكيف كانوا يعرفون الغش؟ يبرّدون الزيت ويشوفونه تحت المجهر. بلورات الغاياك إبر طويلة في وسطها خط محفور، وبلورات الورد أصغر وأنحف. [gua_gro]",
+      "ومن وين جاه الورد؟ لما الباحثين فصلوا مواد الزيت وشمّوها، لقوا إن من أقواها مادة ريحتها وردية اسمها البولنيسول. [gua_rev]"
+     ]
+    ],
+    [
+     "خشب يغرق وزيت يجمد",
+     [
+      "الخشب ثقيل لدرجة إنه يغرق في الموية. وأول ما يقصّونه يصير أزرق غامق، ثم يخف اللون. هذا كلام doTERRA، وهي شركة تبيع زيته. [gua_dot]",
+      "وعشان إنه كثيف يطحنونه أنعم من أغلب الأخشاب قبل التقطير، [gua_dot] والتقطير ممكن يوصل إلى 30 ساعة. [gua_sc]",
+      "والزيت نفسه غريب: اتركه على حرارة الغرفة ويجمد شوي شوي، لين يصير كتلة بيضاء أو مصفرّة. وما يذوب إلا بين 40 و50 درجة مئوية. [gua_gild]",
+      "وأحيانًا تطلع فيه ريحة لحم مدخّن ما أحد يبيها. Arctander، خبير عطور ألّف كتاب عن المواد العطرية في 1960، يقول ممكن السبب حمض يضيفونه وقت التقطير عشان يطلع زيت أكثر، والحمض ممكن يحرق شوي من الخشب. [gua_arc]"
+     ]
+    ],
+    [
+     "اسم واحد لأكثر من شجرة",
+     [
+      "الغاياك الأصلي (Guaiacum) من جزر البهاما [gua_arc] وأمريكا الوسطى. وغاياك العطور من أمريكا الجنوبية، وهو شجرة ثانية. [gua_sc]",
+      "والأصلي له قصة بوليسية. Arctander كتب إن شرلوك هولمز كشف بقع الدم بصبغة من راتنجه، يعني صمغه. [gua_arc] رجعنا لرواية «دراسة في اللون القرمزي» وطلع فيها العكس: هولمز يقول إن فحص الغاياك القديم متعب ومو مضمون، ويتباهى بفحص اخترعه هو. [gua_doy]",
+      "وفيه اسم ثاني يلخبط: بالو سانتو، يعني «الخشب المقدس» بالإسبانية. يطلقونه على شجرة غاياك العطور، ويطلقونه على شجرة ثانية من عايلة اللبان، وهي اللي تنباع عيدانها للحرق. [gua_pp]",
+      "وشجرة غاياك العطور مصنّفة مهددة بالانقراض في القائمة الحمراء (IUCN)، وهي قائمة عالمية تبيّن أي الكائنات في خطر. [gua_pp]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وين أقدر أشم الغاياك في عطر؟",
+     "عند Le Labo عطر مبني عليه اسمه Gaiac 10. في طوكيو ينباع طول السنة، وباقي الفروع والموقع في أغسطس وسبتمبر. [gua_lab] وعند هيرميس تلقاه في Eau de citron noir. [gua_her] وما تأكدنا إذا العطرين ينباعون في السعودية."
+    ],
+    [
+     "هل ينفع بخور؟",
+     "كان ينحرق في بلده. كتاب Record من 1921 يقول إن ريحته تبان أكثر مع الحرارة، وإن الناس هناك كانوا يطلبونه بخور للكنايس. [gua_pp] وما لقينا مصدر يذكر بيعه بخور عندنا."
+    ],
+    [
+     "الشجرة محمية، يعني عطري ممنوع؟",
+     "لا. الاتفاقية الدولية (CITES) تنظّم تجارة الخشب والخلاصات، لكنها ما تشمل العطر الجاهز اللي فيه منها. [gua_eu]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الورد الدمشقي",
+     "lexicon/rose-damask"
+    ],
+    [
+     "من المعجم",
+     "خشب الأرز الأمريكي",
+     "lexicon/cedar-virginia"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Guaiac Wood: A Wood With a Rose in It | Notat",
+   "desc": "Guaiac oil comes from a wood, yet it was used to fake rose oil. Where its scent comes from, why it sets solid, and how it differs from palo santo.",
+   "alt": "Pieces of guaiac wood, greenish brown",
+   "short": "The guaiac wood of perfumery comes from a tree called Bulnesia sarmientoi, which grows in the Chaco region between Argentina and Paraguay. [gua_tick] Its wood is distilled into an oil with a soft, sweet smell, both rosy and woody, [gua_arc] that sets solid at room temperature. [gua_gild] True guaiac is another genus of tree, Guaiacum. [gua_sc]",
+   "scent": "A soft, sweet wood close to rose [gua_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A wood paired with loomi",
+     [
+      "Loomi, the dried black lemon we know from cooking, became a cologne at the house of Hermès, named Eau de citron noir. [gua_ent]",
+      "The house says it holds lemon and black tea, with a smoky smell from guaiac wood. [gua_her]",
+      "Le Labo, a house with a perfume built on it, finds cedar the drier of the two. [gua_lab]",
+      "As for the wood itself, Samuel Record, an American wood expert who wrote about it in 1921, found its smell a little like sandalwood. [gua_pp]"
+     ]
+    ],
+    [
+     "The oil that faked rose",
+     [
+      "More than 100 years ago perfumers used guaiac oil to build the smell of the tea rose, a type of rose. [gua_gild]",
+      "In Bulgaria at that time, some cheats made use of the likeness and mixed guaiac oil into rose oil. [gua_gro]",
+      "How was it detected? The oil was cooled and put under a microscope. Guaiac crystals are long needles with a groove down the middle; rose crystals are smaller and thinner. [gua_gro]",
+      "Where does the rose come from? When researchers separated the oil's compounds and smelled them, a rosy one called bulnesol was among the strongest. [gua_rev]"
+     ]
+    ],
+    [
+     "A wood that sinks, an oil that sets",
+     [
+      "The wood is so heavy that it sinks in water. As soon as it is cut it turns deep blue, then the colour fades. That is according to doTERRA, a company that sells the oil. [gua_dot]",
+      "Because it is so dense, it is ground finer than most woods before distillation, [gua_dot] which can take up to 30 hours. [gua_sc]",
+      "The oil is odd too: leave it at room temperature and it slowly sets into a white or yellowish mass. It melts only between 40 and 50 degrees Celsius. [gua_gild]",
+      "Now and then it has an unwanted smell of smoked meat. Arctander, a perfume expert who published a book on scented materials in 1960, says the cause may be acid added during distillation to get more oil, which can scorch some of the wood. [gua_arc]"
+     ]
+    ],
+    [
+     "One name, more than one tree",
+     [
+      "True guaiac (Guaiacum) is from the Bahamas [gua_arc] and Central America. The guaiac of perfumery is from South America, and it is a different tree. [gua_sc]",
+      "The true one has a detective story. Arctander wrote that Sherlock Holmes found bloodstains with a tincture of its resin, the tree's gum. [gua_arc] We went back to the novel A Study in Scarlet and found the opposite there: Holmes calls the old guaiac test clumsy and uncertain, and boasts of a test he invented himself. [gua_doy]",
+      "Another name causes confusion: palo santo, Spanish for \"holy wood\". It is used for the guaiac tree of perfumery, and also for a different tree of the frankincense family, the one whose sticks are sold for burning. [gua_pp]",
+      "The guaiac tree of perfumery is classed as endangered on the IUCN Red List, a world list that shows which species are in danger. [gua_pp]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Where can I smell guaiac in a perfume?",
+     "Le Labo has a perfume built on it, Gaiac 10. It is sold all year in Tokyo, and in its other shops and online in August and September. [gua_lab] At Hermès you will find it in Eau de citron noir. [gua_her] We have not confirmed that either is sold in Saudi Arabia."
+    ],
+    [
+     "Can it be burned as incense?",
+     "It was, where it grows. Record's book of 1921 says its smell is clearer when heated, and that people there wanted it as incense for churches. [gua_pp] We found no source for its sale as incense in Saudi Arabia."
+    ],
+    [
+     "The tree is protected, so is my perfume banned?",
+     "No. The international convention (CITES) controls trade in the wood and its extracts; a finished perfume containing them is not covered. [gua_eu]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Damask rose",
+     "lexicon/rose-damask"
+    ],
+    [
+     "From the lexicon",
+     "Virginia cedar",
+     "lexicon/cedar-virginia"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "spikenard": {
+  "srcs": [
+   "sp_kew",
+   "sp_arc",
+   "sp_hk",
+   "sp_nbri",
+   "sp_att",
+   "sp_pha",
+   "sp_nbk",
+   "sp_nuw",
+   "sp_nuw2",
+   "sp_bis",
+   "sp_bis2",
+   "sp_aco",
+   "sp_pli",
+   "sp_muz",
+   "sp_rag",
+   "sp_tra",
+   "sp_cit",
+   "sp_pp",
+   "sp_lus",
+   "sp_nst"
+  ],
+  "origin": [
+   "جبال الهملايا لين غرب ووسط الصين وشمال ميانمار [sp_kew]",
+   "Himalaya to west and central China and northern Myanmar [sp_kew]"
+  ],
+  "ar": {
+   "title": "السنبل الهندي: عطر كان يوصل ومعه سم | معجم نوتات",
+   "desc": "عند العطار اسمه عشبة السنبلة. كيف كان الزين منه ينعرف من الكف، وليش كانوا يفتشونه في السفن، ووش يصير له اليوم في جبال نيبال.",
+   "alt": "جذامير سنبل هندي ناشفة، فوقها ألياف بنية محمرة مثل السنبلة",
+   "short": "السنبل الهندي، أو الناردين، نبتة تنبت من جبال الهملايا لين الصين وشمال ميانمار، واسمها العلمي Nardostachys jatamansi. [sp_kew] من جذورها وجذمورها (ساق مدفونة في الأرض) يتقطر زيت خشبي حلو وثقيل. [sp_arc] وهو عطر قديم: النويري كتب باب عن السنبل والقرنفل في موسوعته «نهاية الأرب»، بعد أبواب المسك والعود. [sp_nuw]",
+   "scent": "ثقيل وخشبي حلو، فيه بهار ولمسة حيوانية [sp_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "سنبلة عند العطار، ومو قمح",
+     [
+      "تدخل متجر عطارة سعودي على النت، وتلقى «عشبة السنبلة الباكستانية» معروضة للشعر. والمتجر يكتب اسمها الثاني: جاتامانسي. [sp_att] وهذا الاسم الهندي للسنبل. [sp_nbri]",
+      "وكلمة «سنبل» بالعربي هي نفسها سنبلة الزرع. [sp_pha] وليش سنبلة؟ مترجم كتاب بليني، وهو كاتب روماني قديم، يقول إن أسفل النبتة محاط بشي يشبه السنابل. [sp_pli] ويمكن يقصد الألياف البنية المحمرة اللي تغطي الجذمور، وهي باقية من أعناق الورق القديم. [sp_nbri]"
+     ]
+    ],
+    [
+     "امسكه ساعة، وشم كفك",
+     [
+      "زمان كان السنبل درجات، مثل العود اليوم. النويري توفي سنة 733 هـ (القرن الرابع عشر الميلادي)، [sp_nbk] وينقل عن أحمد بن أبي يعقوب إن أحسن القطع هي الحمراء المنظّفة من الزغب، وكان اسمها «العصافير». امسك وحدة منها في كفك ساعة ثم شمها، تلقى ريحة مثل التفاح. [sp_nuw]",
+      "وبليني عنده علامات للأصلي: خفيف، ولونه أحمر، وريحته حلوة. والغشاشين كانوا يخلطونه بالصمغ والإثمد (حجر الكحل). [sp_pli]",
+      "وكان يدخل في تعطير الثياب. في وصفة عربية قديمة لصبغ الثياب، نقلتها الباحثة لوتشيا راجيتي، يطحنون «سنبل العصافير الأحمر» مع الزعفران والقسط (جذر عطري) وعطر مخلوط بالمسك. ثم يبخّرون الثوب وهو رطب لين ينشف. [sp_rag]"
+     ]
+    ],
+    [
+     "ملقط حديد في الميناء",
+     [
+      "في نفس الكتاب حكاية: يقال إن أودية السنبل في الهند مليانة أفاعي، وما يدخلها أحد إلا بجزمة طويلة نعلها خشب أو حديد. [sp_nuw]",
+      "والخطر الثاني سم اسمه «البِيش» يجي مخلوط مع السنبل. كان بعض الخلفاء يحط ناس يفتشون السنبل في السفن الجاية من الهند إلى الأبلّة وغيرها من المواني. إذا لقوا البِيش شالوه بملقط حديد، وجمعوه في وعاء، ورموه في البحر. [sp_nuw2]",
+      "وليش الملقط؟ يقول النويري إن اللي يمسكه بيده ممكن يموت، خصوصًا إذا كانت عرقانة. وناس قالوا إن البِيش من قرون الأفاعي، وبعض العلماء قالوا إنه نبات. [sp_nuw2] وقاموس سالمون (1889) يترجمه aconite، [sp_bis] وهي نبتة سامة. ومراجعة في مجلة Forensic Science International من 2012 تقول إن سم هالنبتة يقدر يعدّي من جلد الإنسان. [sp_aco] أما الموت من لمسة وحدة، فهذا كلام الكتاب القديم."
+     ]
+    ],
+    [
+     "ستين وعاء في شحنة وحدة",
+     [
+      "في القرن الثاني الميلادي انكتبت بردية موزيريس، وأصلها في مكتبة النمسا الوطنية. تحكي عن شحنة من تجارة الهند فيها عاج وقماش و60 وعاء من سنبل نهر الغانج. [sp_muz]",
+      "وعند بليني كان السنبل له المكان الأول في العطور الرومانية. الرطل منه بـ100 دينار روماني، والنوع اللي ينبت في بلاد الغال (فرنسا اليوم) بـ3 بس. والغريب إنه يذم نوع ينبت على ضفاف الغانج، ويقول ريحته كريهة. [sp_pli] هل هو نفسه اللي في البردية؟ ما نعرف."
+     ]
+    ],
+    [
+     "قطعة أخف من غرام، ومليار مثلها",
+     [
+      "أغلب سنبل العالم اليوم من نيبال، وكله بري. من أغسطس لين ديسمبر تطلع العوايل إلى المراعي العالية وتقلعه، ثم ينزّلونه على ظهور الغنم لين الطريق. [sp_tra]",
+      "القطعة الناشفة وزنها في المتوسط 0.66 غرام. ودراسة نشرتها PNAS Nexus قدّرت اللي انقلع في موسم 2014-2015 بأكثر من 1.7 مليار قطعة. [sp_tra]",
+      "والنبتة مهددة بالانقراض بدرجة حرجة، [sp_tra] وتجارتها بين الدول عليها رقابة باتفاقية CITES. [sp_cit] وفيه أمل: في تجربة 3 سنين في مراعي نيبال، رجّعوا راس النبتة للأرض ومعه 2 سنتيمتر من الجذمور بعد ما قلعوها. وبهالطريقة رجعت تنمو أسرع من طرق القلع الثانية اللي جربوها. [sp_tra]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل السنبل هو الناردين؟",
+     "غالبًا نعم. اسمه بالإنجليزي nard جاي من اللاتيني واليوناني nardos. [sp_pp] والنويري يسميه «السنبل الهندي». [sp_nuw] بس «سنبل» و«ناردين» أسماء لنباتات ثانية كذلك، [sp_bis2] فاسأل عن «الهندي»."
+    ],
+    [
+     "وين ألقاه، وكيف أعرف إنه هو؟",
+     "لقيناه في متجر عطارة سعودي على النت باسم «عشبة السنبلة»، ويقول إنها باكستانية. [sp_att] شكلها قطع بنية غامقة فوقها ألياف. [sp_hk] وانتبه: باحثين من معهد النبات في لكناو يقولون إن نبتتين ثانيات تنباع في الهند بنفس الاسم. [sp_nbri]"
+    ],
+    [
+     "وش ريحته، وفي أي عطر ألقاه؟",
+     "ريحة خشب حلوة وثقيلة، تذكّر Arctander بالهيل والزنجبيل وخشب الأرز وجذور الفاليريان، وفيها لمسة حيوانية. [sp_arc] وهو مكتوب في مكوّنات عطر Himalaya من دار Lush، وكانت صفحته تقول «غير متوفر» وقت ما قريناها. [sp_lus] وفي 2007 نزّلت دار L'Artisan عطر باسمه: L'Eau de Jatamansi. [sp_nst]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ],
+    [
+     "من المعجم",
+     "الفيتيفر",
+     "lexicon/vetiver"
+    ],
+    [
+     "من المعجم",
+     "الزعفران",
+     "lexicon/saffron"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Spikenard: The Perfume That Hid a Poison | Notat",
+   "desc": "A Saudi herb shop sells it as sunbula. How the palm once gave the best away, why it was searched aboard ships, and its fate in Nepal today.",
+   "alt": "Dried spikenard rhizomes topped with reddish-brown fibres like an ear of grain",
+   "short": "Spikenard, or nard (Nardostachys jatamansi), is a plant that grows from the Himalaya to China and northern Myanmar. [sp_kew] Its roots and rhizome, a buried stem, are distilled into a heavy, sweet, woody oil. [sp_arc] It is an old perfume: al-Nuwayri's encyclopaedia Nihayat al-Arab has a chapter on spikenard and cloves, after those on musk and oud. [sp_nuw]",
+   "scent": "Heavy, sweet and woody, with spice and an animal touch [sp_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "An ear of grain that is not wheat",
+     [
+      "Open a Saudi herb shop online and you will find \"Pakistani sunbula herb\" on offer for hair. The shop adds its other name: jatamansi. [sp_att] That is the Indian name for spikenard. [sp_nbri]",
+      "The Arabic word sunbul simply means an ear of grain. [sp_pha] Why grain? Pliny was a writer of ancient Rome, and his translator says the base of the plant is surrounded by what look like ears of grain. [sp_pli] He may mean the reddish-brown fibres that cover the rhizome, left by old leaf stalks. [sp_nbri]"
+     ]
+    ],
+    [
+     "Hold it for an hour, then smell your palm",
+     [
+      "Spikenard once came in grades, as oud does now. Al-Nuwayri died in 733 AH (the 14th century). [sp_nbk] He quotes Ahmad ibn Abi Yaqub: the best pieces are the red ones cleaned of their fluff, and they were called \"sparrows\". Hold one in your palm for an hour, then smell it, and you will notice something like apple. [sp_nuw]",
+      "Pliny lists the signs of the real thing: light, red and sweet-smelling. Cheats mixed in gum and antimony, the mineral used in old kohl. [sp_pli]",
+      "It scented clothes as well. In an old Arabic recipe for dyeing clothes, published by the scholar Lucia Raggetti, \"red spikenard of the sparrows\" is ground with saffron, costus (a fragrant root) and a musk-scented perfume. The garment was then held over incense smoke while damp, until it dried. [sp_rag]"
+     ]
+    ],
+    [
+     "Iron tongs at the port",
+     [
+      "The same book tells a tale: the valleys of India where spikenard grows are said to be full of vipers, and nobody enters without tall boots soled in wood or iron. [sp_nuw]",
+      "The second danger was a poison called bish that arrived mixed in with the spikenard. Some caliphs posted men to search the spikenard on ships coming from India to al-Ubulla and other ports. When they found bish they lifted it out with iron tongs, collected it in a vessel and threw it into the sea. [sp_nuw2]",
+      "Why the tongs? Al-Nuwayri says a person who touched it could die, above all with a sweaty hand. Some said bish came from the horns of vipers, while some scholars said it was a plant. [sp_nuw2] Salmoné's dictionary (1889) translates it as aconite, [sp_bis] a poisonous plant. A 2012 review in Forensic Science International says that plant's poison can pass through human skin. [sp_aco] Death from a single touch is the old book's claim."
+     ]
+    ],
+    [
+     "Sixty containers in one shipment",
+     [
+      "In the 2nd century AD the Muziris papyrus was written; the original is in the Austrian National Library. It describes a cargo from the India trade with ivory, cloth and 60 containers of spikenard from the Ganges. [sp_muz]",
+      "Pliny gives spikenard first place among Roman perfumes. A pound cost 100 denarii, while the kind that grew in Gaul (today's France) cost only 3. Oddly, he condemns a kind that grew on the banks of the Ganges and says it stank. [sp_pli] Was that the kind in the papyrus? We do not know."
+     ]
+    ],
+    [
+     "Lighter than a gram, and a billion more like it",
+     [
+      "Most of the world's spikenard now comes from Nepal, all of it wild. From August to December families climb to the high pastures to dig it up, then bring it down to the road on the backs of sheep. [sp_tra]",
+      "A dried piece weighs 0.66 grams on average. A study in PNAS Nexus put the 2014-2015 harvest at more than 1.7 billion pieces. [sp_tra]",
+      "The plant is critically endangered, [sp_tra] and trade in it between countries is controlled under CITES. [sp_cit] There is some hope: in a trial of 3 years in Nepal's pastures, the plant was dug up and its top put back in the ground with 2 centimetres of rhizome, and it regrew faster than with the other harvesting methods they tried. [sp_tra]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is sunbul the same as nard?",
+     "Mostly, yes. Its English name, nard, comes from the Latin and the Greek nardos. [sp_pp] Al-Nuwayri calls it Indian sunbul. [sp_nuw] Sunbul and nardin have been names for other plants too, [sp_bis2] so ask for the Indian one."
+    ],
+    [
+     "Where can I find it, and how do I know it is the right one?",
+     "We found it in a Saudi herb shop online, sold as sunbula. The shop says it is Pakistani. [sp_att] It looks like dark brown pieces topped with fibres. [sp_hk] Take care: researchers at the botanical institute in Lucknow say two other plants are sold in India under the same name. [sp_nbri]"
+    ],
+    [
+     "What does it smell like, and which perfume has it?",
+     "A sweet, heavy wood that reminds Arctander of cardamom, ginger, cedarwood and valerian root, with an animal touch. [sp_arc] It is listed in the ingredients of Himalaya by the house Lush, whose page said \"unavailable\" when we read it. [sp_lus] In 2007 L'Artisan launched a scent named after it: L'Eau de Jatamansi. [sp_nst]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ],
+    [
+     "From the lexicon",
+     "Vetiver",
+     "lexicon/vetiver"
+    ],
+    [
+     "From the lexicon",
+     "Saffron",
+     "lexicon/saffron"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "costus": {
+  "srcs": [
+   "cos_kew",
+   "cos_lis",
+   "cos_arc",
+   "cos_ifr",
+   "cos_pf",
+   "cos_agr",
+   "cos_abs",
+   "cos_fat",
+   "cos_dor",
+   "cos_iqa",
+   "cos_nuw",
+   "cos_buk",
+   "cos_son",
+   "cos_pli",
+   "cos_ia",
+   "cos_hon",
+   "cos_pha",
+   "cos_spp",
+   "cos_hk",
+   "cos_vog",
+   "cos_kun",
+   "cos_caf",
+   "cos_sfd"
+  ],
+  "origin": [
+   "من شمال باكستان لين الصين وشمال فيتنام [cos_kew]",
+   "Northern Pakistan to China and northern Vietnam [cos_kew]"
+  ],
+  "ar": {
+   "title": "القُسط: العود الهندي اللي مو عود | معجم نوتات",
+   "desc": "جذر من الهملايا وصل لبخور العرب ومعابد الصين. ليش اسمه العود الهندي وهو مو عود، ووش الحمض الغريب اللي في زيته، وليش طلع من العطور.",
+   "alt": "قطع جافة من جذر القسط",
+   "short": "القُسط جذر نبتة جبلية من عايلة الأقحوان، تنبت من شمال باكستان لين الصين وشمال فيتنام. [cos_kew] العرب عرفوه بخور يجي من الهند. [cos_lis] ومن الجذر يقطّرون زيت أصفر ريحته خشب قديم وفيها شي من ريحة الحيوان. [cos_arc] واليوم IFRA تمنع زيته في العطور. [cos_ifr]",
+   "scent": "خشب عتيق وسوسن، وتحته ريحة شعر وفرو [cos_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة تعرفها من الحوش",
+     [
+      "وقفت مرة جنب تيس؟ الريحة القوية هذي لها حمض لقوه باحثين في إفرازات جلد ذكور الماعز. ونفس الحمض هو أهم مادة تعطي زيت القسط ريحته. [cos_pf]",
+      "وأنفك يلقط هالحمض بكمية ما تتخيلها: أقل من 2 غرام في مليون لتر موية. [cos_pf] وإذا زادوه على جبن ماعز صيني، قويت فيه ريحة الماعز وخفّت ريحة الحليب. [cos_agr]",
+      "وArctander، خبير مواد عطرية كتب في 1960، يقول إن الناس شبّهوا زيت القسط بشعر الإنسان، ومعاطف الفرو، والكلب المبلول. بس كمية قليلة منه كانت تدفّي بعض العطور، وتخلي ريحتها طبيعية وتثبت أكثر. [cos_arc] وخلاصته بالمذيبات أنعم وقريبة جدًا من ريحة الجذر نفسه: خشب حلو ودهون، بدون حدّة الزيت. [cos_abs]"
+     ]
+    ],
+    [
+     "اسم يلخبط الكل",
+     [
+      "القُسط بضم القاف، مو قِسط السيارة. وتلقاه في الكتب القديمة بأكثر من كتابة: قُسط وكُسط وكُشط، [cos_lis] وكُست بالتاء. [cos_fat]",
+      "واسمه الثاني هو اللي يلخبط: العود الهندي. في صحيح البخاري (5715) ينذكر «العود الهندي»، وفي نفس الرواية توضيح إن المقصود الكُست. [cos_dor] وموقع الإسلام سؤال وجواب يقول إنه غير العود الهندي اللي نتبخر فيه اليوم. اسم واحد لنبتتين. [cos_iqa] والرواية عن التداوي، وهذا مو موضوع المعجم. حنا هنا عشان الريحة."
+     ]
+    ],
+    [
+     "من بخور العرب لمعابد الصين",
+     [
+      "لسان العرب يقول إن القسط «عود» يجي من الهند وينحط في البخور. والعود هنا قطعة تتبخر فيها، مو العود اللي نعرفه. [cos_lis] وفي الحديث ينذكر باسم «كُست أظفار». وكلمة «أظفار» لها تفسيرين: نوع بخور ثاني شكله مثل ظفر الإنسان، أو إن الصحيح «ظفار»، مدينة على ساحل اليمن كان القسط الهندي يوصل لها. [cos_fat]",
+      "وكتاب نهاية الأرب للنويري حط للقسط باب لحاله بين أبواب الطيب، مع المسك والعنبر والعود. ونقل فيه عن التميمي إن أحسن القسط الهندي الأبيض الثقيل، وإن اللي يميل للسواد من أرخص أنواعه. [cos_nuw]",
+      "والحديث ترويه أم عطية رضي الله عنها، في حداد المرأة: «كنا ننهى أن نحد على ميت فوق ثلاث، إلا على زوج؛ أربعة أشهر وعشرا، ولا نكتحل، ولا نطيب، ولا نلبس ثوبا مصبوغا إلا ثوب عصب، وقد رخص لنا عند الطهر إذا اغتسلت إحدانا من محيضها في نبذة من كست أظفار، وكنا ننهى عن اتباع الجنائز». رواه البخاري (5341). [cos_buk] والنبذة قطعة صغيرة، وثوب العصب قماش يمني ينصبغ غزله قبل ما ينسج. وانسمح لها بالقسط عند الطهر عشان تروح الريحة، مو عشان تتعطر. [cos_son]",
+      "والرومان عرفوه بعد. الكاتب بليني مدح ريحته، وقال كذلك إن الأبيض أحسن من الأسود. وفيه باحث يشك إن قسطه هو نفس جذر اليوم. [cos_pli] وفي القرن التاسع عشر كان يطلع من الهند للصين، ويحرقونه بخور في المعابد. [cos_ia] وحكومة كشمير احتكرته وقتها، مثل ما احتكرت الزعفران. [cos_hon]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "243 قبل الميلاد",
+        "ملك سوريا سلوقس الثاني وأخوه يهدون معبد أبولو ذهب وفضة ولبان ومر وقسط [cos_pha]"
+       ],
+       [
+        "745 ميلادي",
+        "رجل دين في روما يرسل هدية لأسقف كبير في ألمانيا: 4 أونصات قسط، ومعها قرفة وفلفل [cos_pha]"
+       ],
+       [
+        "1985",
+        "النبتة تنتقل للملحق الأول من سايتس، الاتفاقية الدولية لتجارة الأنواع المهددة [cos_spp]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "زيت ما يبي ينفصل عن الموية",
+     [
+      "القطعة الناشفة من الجذر قاسية، بنية ومجعّدة، وطولها من 5 إلى 20 سنتيمتر. [cos_hk] يفرمونها وينقعونها في الموية، ثم يقطّرونها. وهنا تبدأ المشكلة: وزن الزيت قريب من وزن الموية، فما يطفو فوقها بسهولة مثل باقي الزيوت. لازم يسحبونه منها بمذيب. [cos_arc]",
+      "وفيه طريقة ثانية: يستخلصون الجذر بالمذيبات بدون تقطير، وتطلع خلاصة كثيفة اسمها المطلق. [cos_abs]",
+      "ولأنه كان غالي، انغش كثير. يخلطونه بزيت جذر الراسن، وهو نبتة من قرايبه. الريحة تتشابه شوي، بس الراسن ما فيه أهم شي: ريحة الحيوان. [cos_arc]"
+     ]
+    ],
+    [
+     "ليش اختفى من العطور؟",
+     [
+      "لأن زيته يسبب حساسية للجلد، فمنعته IFRA. وأول معيار لها عنه نزل في 1974. [cos_ifr] وصانع العطور Miguel Matos قال لمجلة فوغ إن القسط من المواد اللي يحبها، وإنه ممنوع. [cos_vog]",
+      "والنبتة نفسها لها قصة ثانية: صارت مهددة بالانقراض. في وادي لاهول في الهملايا الهندية بدوا مزارعين يزرعونها في عشرينات القرن الماضي، لكنها تاخذ وقت طويل، وسعرها يطلع وينزل، ورخيص نسبيًا. فصاروا يزرعون مكانها بازلاء وبطاطس. [cos_kun]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين القسط الهندي والقسط البحري؟",
+     "الكتب القديمة ما تتفق كلها. بعضها يقول البحري هو الأبيض والهندي هو الأسود، [cos_lis] والتميمي يذكر هندي أبيض كذلك. [cos_nuw] والتجار العرب كانوا يجيبونه من الهند في البحر، ومن هنا جا اسم البحري، حسب موقع الإسلام سؤال وجواب. [cos_iqa]"
+    ],
+    [
+     "في أي عطر ألقى ريحته؟",
+     "ما لقينا دار عطور تقول إن في عطرها قسط. لكن Ida Meister، محررة في موقع CaFleureBon، تذكر نوتة القسط في Le Mâle من جان بول غوتييه، في مقالها عن محاضرة لخبير من أرشيف العطور الفرنسي (الأوزموتيك). [cos_caf] والنوتة وصف للريحة، مو دليل إن زيت الجذر موجود داخل العطر."
+    ],
+    [
+     "المنع على الجذر ولا على زيته؟",
+     "قائمة هيئة الغذاء والدواء السعودية تمنع زيت الجذر كمكوّن عطري في مستحضرات التجميل. [cos_sfd] وIFRA تمنع الزيت والخلاصات. [cos_ifr] أما الجذر نفسه فالقيود عليه عشان حماية النبتة: هي في الملحق الأول من اتفاقية سايتس للتجارة بين الدول. [cos_spp]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "العود",
+     "lexicon/oud"
+    ],
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ],
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Costus: The Indian Oud That Is Not Oud | Notat",
+   "desc": "A Himalayan root that reached Arab incense and Chinese temples. Why it was called Indian oud, which odd acid scents its oil, and why perfumery dropped it.",
+   "alt": "Dried pieces of costus root",
+   "short": "Costus is the root of a mountain plant in the daisy family, native from northern Pakistan to China and northern Vietnam. [cos_kew] The Arabs knew it as incense from India. [cos_lis] The root is distilled into a yellow oil that smells of old wood with something animal in it. [cos_arc] Today IFRA bans the oil in perfume. [cos_ifr]",
+   "scent": "Old wood and orris, with hair and fur underneath [cos_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell you know from the farmyard",
+     [
+      "Ever stood next to a billy goat? Researchers found an acid with that strong smell in the skin secretions of male goats. The same acid is the most important thing giving costus oil its smell. [cos_pf]",
+      "Your nose catches this acid in tiny amounts: under 2 grams in a million litres of water. [cos_pf] Added to a Chinese goat cheese, it made the goat smell stronger and the milky smell weaker. [cos_agr]",
+      "Arctander, an expert on perfume materials writing in 1960, says people compared costus oil to human hair, fur coats and wet dogs. Yet a little of it warmed some perfumes, made them smell natural and helped them last. [cos_arc] Its solvent extract is gentler and very close to the root itself: sweet wood and fat, without the harshness of the oil. [cos_abs]"
+     ]
+    ],
+    [
+     "A name that confuses everyone",
+     [
+      "In Arabic the word is qust, not to be confused with qist, an instalment payment. The spelling shifts from book to book: qust, kust and kusht, [cos_lis] and one spelling ends in another Arabic t. [cos_fat]",
+      "Its other name is the confusing one: al-oud al-hindi, Indian oud. Sahih al-Bukhari (5715) mentions \"Indian oud\", and the same narration explains that costus is meant. [cos_dor] The site Islam Q&A says this is not the Indian oud we burn as incense today. One name, two plants. [cos_iqa] The narration is about healing, which this lexicon leaves alone. We are here for the smell."
+     ]
+    ],
+    [
+     "From Arab incense to Chinese temples",
+     [
+      "The great dictionary Lisan al-Arab calls costus an \"oud\" from India that goes into incense, meaning a piece you burn as incense, not the oud we know. [cos_lis] In hadith it appears as \"kust azfar\". The word azfar has two explanations: another incense, shaped like a fingernail, or, more correctly, Zafar, a town on the coast of Yemen where Indian costus arrived. [cos_fat]",
+      "Al-Nuwayri's Nihayat al-Arab gives costus its own chapter among the perfumes, with musk, ambergris and oud. It quotes al-Tamimi: the best Indian costus is white and heavy, and the blackish kind is among the cheapest. [cos_nuw]",
+      "The hadith is from Umm Atiyya, may God be pleased with her, on women in mourning: \"We were forbidden to mourn a dead person for more than three days, except for a husband, for whom it was four months and ten days. We were not to use kohl or perfume, or wear dyed clothes other than asb cloth. When one of us washed at the end of her period, we were allowed a small piece of kust azfar. And we were forbidden to follow funerals.\" Reported by al-Bukhari (5341). [cos_buk] Asb is a Yemeni cloth whose yarn is dyed before weaving. Costus was allowed at that time to remove an odour, not as perfume. [cos_son]",
+      "The Romans knew it too. Pliny praised its smell, and he too wrote that white is better than black. One scholar doubted that his costus is the same root as the modern one. [cos_pli] In the nineteenth century it was shipped from India to China and burned as incense in temples. [cos_ia] The government of Kashmir made it a monopoly in those days, as it did saffron. [cos_hon]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "243 BC",
+        "Seleucus II, king of Syria, and his brother give the temple of Apollo gold, silver, frankincense, myrrh and costus [cos_pha]"
+       ],
+       [
+        "AD 745",
+        "A churchman in Rome sends a gift to a senior bishop in Germany: 4 ounces of costus, with cinnamon and pepper [cos_pha]"
+       ],
+       [
+        "1985",
+        "The plant moves to Appendix I of CITES, the treaty on trade in endangered species [cos_spp]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "An oil that will not leave the water",
+     [
+      "A dried piece of the root is hard, brown and wrinkled, 5 to 20 centimetres long. [cos_hk] It is chopped, soaked in water and distilled. Then the trouble starts: the oil weighs almost the same as water, so it does not float up easily as other oils do. It has to be drawn out with a solvent. [cos_arc]",
+      "There is another way: extract the root with solvents and skip distillation. That gives a thick extract called the absolute. [cos_abs]",
+      "Because it was expensive, it was often faked. It was mixed with oil from the root of elecampane, a related plant. The two smell a little alike, but elecampane lacks the main thing: the animal smell. [cos_arc]"
+     ]
+    ],
+    [
+     "Why did it leave perfumery?",
+     [
+      "The oil causes skin allergy, so IFRA banned it. Its first standard on costus came out in 1974. [cos_ifr] The perfumer Miguel Matos told Vogue that costus is an ingredient he loves, and that it is banned. [cos_vog]",
+      "The plant itself has another story: it became endangered. In the Lahaul valley of the Indian Himalaya farmers began growing it in the twenties of the last century, but it takes a long time, and its price is unsteady and rather low. So they began planting peas and potatoes in its place. [cos_kun]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is the difference between Indian costus and sea costus?",
+     "The old books do not all agree. Some say the sea kind is white and the Indian kind black, [cos_lis] while al-Tamimi lists a white Indian kind as well. [cos_nuw] Arab traders brought it from India by sea, which is where the name sea costus comes from, says Islam Q&A. [cos_iqa]"
+    ],
+    [
+     "Which perfume can I smell it in?",
+     "We found no perfume house that says there is costus in its perfume. But Ida Meister, an editor at the site CaFleureBon, mentions a costus note in Le Mâle by Jean Paul Gaultier, in her article on a lecture by an expert from the Osmothèque, the French perfume archive. [cos_caf] A note describes a smell. It is not proof that the root oil is in the bottle."
+    ],
+    [
+     "Is the ban on the root or on its oil?",
+     "The Saudi Food and Drug Authority's list bans the root oil as a fragrance ingredient in cosmetics. [cos_sfd] IFRA bans the oil and the extracts. [cos_ifr] The root itself is controlled for another reason, to protect the plant: it is in Appendix I of CITES, the treaty on international trade. [cos_spp]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Oud",
+     "lexicon/oud"
+    ],
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
+    ],
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "birch-tar": {
+  "srcs": [
+   "bir_arc",
+   "bir_nea",
+   "bir_bpc",
+   "bir_saud",
+   "bir_lig",
+   "bir_bat",
+   "bir_doz",
+   "bir_khl",
+   "bir_gum",
+   "bir_sct",
+   "bir_cha",
+   "bir_fra",
+   "bir_lenta",
+   "bir_kew"
+  ],
+  "origin": [
+   "أوروبا وآسيا، وأجزاء من ألاسكا وكندا، والمغرب [bir_kew]",
+   "Europe and Asia, parts of Alaska and Canada, and Morocco [bir_kew]"
+  ],
+  "ar": {
+   "title": "قطران البتولا: اللي عطى الجلد الروسي ريحته | معجم نوتات",
+   "desc": "دخان وخشب محروق، وبعدها جلد مدبوغ حلو. قصة قطران البتولا: من خف ابن بطوطة إلى علكة عمرها 5,700 سنة، ووش يجمعه بقطران الباحة.",
+   "alt": "لفّة من قشر شجر البتولا الأبيض، وجنبها صحن قزاز فيه قطران أسود",
+   "short": "قطران البتولا سائل زيتي شبه أسود، [bir_arc] يطلع من قشر شجر البتولا إذا تسخّن، وما يسيل من الشجرة لحاله. [bir_nea] والعطور تاخذ منه الزيت المنقّى، ولونه من الأصفر الفاتح إلى البني. [bir_arc] ريحته دخان وخشب محروق، وبعدها تطلع ريحة حلوة وزيتية مثل الجلد المدبوغ. [bir_arc] والجلد الروسي القديم أخذ ريحته المشهورة منه. [bir_bpc]",
+   "scent": "دخان وخشب محروق، وبعدها جلد مدبوغ حلو [bir_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة قطران في أسواق الباحة",
+     [
+      "تدخل الأسواق الشعبية في الباحة فتستقبلك ريحة قوية: القطران. يعرفونه هناك باسم «الشوب»، ويطلّعه حرفيين من شجر السمر، وتنطلى فيه أبواب البيوت القديمة ونوافذها، حسب سعوديبيديا. [bir_saud]",
+      "قطران البتولا نفس الفكرة من شجرة ثانية: قشر يتسخّن فيطلع منه سائل غامق. [bir_arc] ونوع الشجرة يفرق في الريحة. سعوديبيديا تقول إن قطران العُتُم، وهو الزيتون البري في جبال الجنوب الغربي، أطيب ريحة من قطران السمر. [bir_saud]"
+     ]
+    ],
+    [
+     "علكة عمرها 5,700 سنة",
+     [
+      "في جنوب الدنمارك لقوا قطعة من قطران البتولا مضغها أحد قبل 5,700 سنة. وفي 2019 نشر باحثين في مجلة Nature Communications إنهم طلّعوا منها الحمض النووي كامل. اللي مضغتها أنثى، والأغلب إن بشرتها غامقة وشعرها بني غامق وعيونها زرقا. وفيها أثر بندق وبط، ويمكن كانت آخر أكلة لها. [bir_gum]",
+      "وليش تمضغه؟ القطران يقسى إذا برد، والباحثين ينقلون رأي إن الناس كانت تليّنه بالمضغ قبل ما تلصق فيه أدواتها. [bir_gum] واستعماله أقدم من كذا بكثير: في ألمانيا قطعتين عمرها بين 45 و80 ألف سنة، ودراسة من 2023 تقول إن اللي صنعها إنسان نياندرتال. [bir_nea]"
+     ]
+    ],
+    [
+     "الجلد الروسي أخذ ريحته منه",
+     [
+      "يقولون عن زيت قطران البتولا إن ريحته «مثل الجلد الروسي». Arctander، وهو خبير عطور كتب مرجعه في 1960، يقول إن الكلام مو دقيق: الجلد هو اللي ريحته قطران، لأنهم يدبغونه بمنتجات القطران. مثل اللي يشم الفانيلين ويقول ريحته شوكولاتة. [bir_arc]",
+      "والجلد هذا على الأرجح هو اللي يسمّونه الروس «يوفت»: جلد بقر مدبوغ، مدهون بزيت البتولا وشحم الفقمة. في القرن الثامن عشر كانت بيوت في إيطاليا تغطي فيه جدران غرف كاملة بدل الحرير، لأن ريحته تبعد العثة، الحشرة اللي تاكل القماش. وكتاب روسي من 1829 يقول إن أهل إيطاليا تعوّدوا على الريحة لين صارت تعجبهم. [bir_lig]"
+     ]
+    ],
+    [
+     "خف ابن بطوطة في البرد",
+     [
+      "كان ابن بطوطة مسافر في برد يجمّد الماء على لحيته، ولابس ثلاث فروات وثلاثة خفاف فوق بعض، والخف حذاء يغطي القدم. واللي فوق من «البرغالي»، ويشرحه بأنه جلد فرس مبطن بجلد ذيب. ومن كثر اللبس ما كان يقدر يركب إلا إذا ركّبوه أصحابه. [bir_bat]",
+      "وش هو البرغالي؟ قاموس دوزي، من القرن التاسع عشر، يشرح كلمة قريبة منها في النطق، «بلغاري»: جلد البلغار، يعني الجلد الروسي. [bir_doz] والكتاب الروسي نفسه يقول إن اليوفت كان اسمه قبل «بلغاري». [bir_lig] فالأقرب إنه هو، لكن ابن بطوطة ما ذكر ريحته. [bir_bat]",
+      "وينقل دوزي ملاحظة مكتوبة على طرف مخطوطة لابن البيطار، عالم النبات: الدهن اللي يدهن فيه الروس هالجلد يطلع من شجر الخلنج. [bir_doz] بس دوزي يشرح الخلنج بأنه «نوع من الشجر» وما يذكر البتولا، فما نعرف إذا كانت هي المقصودة. [bir_khl]"
+     ]
+    ],
+    [
+     "من سائل أسود إلى زيت العطر",
+     [
+      "القطران الخام ما يدخل العطر. يقطّرونه بالبخار فيطلع زيت أفتح بكثير، وممكن يغسلونه ويقطّرونه مرة ثانية لين يصير بلون القش. [bir_arc] والتنقية لها سبب ثاني: الحرارة العالية تطلّع معه مواد ضارة، والتقطير يشيل أغلبها، حسب ScenTree. [bir_sct]",
+      "وفيه فرق بين قطران القشر وقطران الخشب. Arctander يقول إن المواد اللي على الأغلب تعطي ريحة الجلد الحلوة كثيرة في قطران القشر وقليلة جدًا في قطران الخشب، وإن اللي كان ينباع في وقته كثير منه مخلوط من الاثنين. [bir_arc]",
+      "واليوم عند شانيل عطر اسمه Cuir de Russie، يعني «جلد روسيا». الدار تقول إن فيه لمسات دخانية، وإنه يجمع خشب البتولا مع اللادن، وما تذكر القطران بالاسم. [bir_cha]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل هو نفسه زيت البتولا اللي ريحته مثل العلك؟",
+     "لا. هذاك زيت البتولا الحلوة، من شجرة أمريكية اسمها Betula lenta، وقشرها يتقطر بالبخار بدون حرق. ريحته باردة مثل نكهة الونترغرين اللي في العلك ومعجون الأسنان، وما فيها دخان. [bir_lenta] فدوّر على القارورة كلمة tar، يعني قطران."
+    ],
+    [
+     "هل هو قطران العرعر؟",
+     "لا. قطران العرعر له اسم ثاني في العطور: زيت الكاد (Cade). وArctander يذكره من المواد اللي يغشّون فيها قطران البتولا. [bir_arc]"
+    ],
+    [
+     "وين أشم ريحته؟",
+     "تلقاه منقّى في قوارير صغيرة عند متاجر مواد العطور. متجر Fraterworks مثلًا يبيعه من قشر بتولا فنلندية. [bir_fra] شمّه على ورقة، مو على بشرتك. وريحة القطران في أسواق الباحة تعطيك فكرة، بس هي من السمر. [bir_saud]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللادن",
+     "lexicon/labdanum"
+    ],
+    [
+     "من المعجم",
+     "التوباكو",
+     "lexicon/tobacco"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Birch Tar: The Scent Behind Russia Leather | Notat",
+   "desc": "Smoke and charred wood, then sweet leather. The story of birch tar, from Ibn Battuta's boots to a piece of gum chewed 5,700 years ago.",
+   "alt": "A roll of white birch bark beside a glass dish of black birch tar",
+   "short": "Birch tar is an oily, almost black liquid, [bir_arc] extracted by heating birch bark, as the tree does not ooze it on its own. [bir_nea] Perfumery uses only the rectified oil, pale yellow to brownish. [bir_arc] It smells of smoke and charred wood, then turns sweet and oily, like tanned leather. [bir_arc] Old Russia leather took its famous smell from it. [bir_bpc]",
+   "scent": "Smoke and charred wood, then sweet leather [bir_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The smell of tar in Al-Baha's markets",
+     [
+      "Walk into the traditional markets of Al-Baha, in south-west Saudi Arabia, and a strong smell meets you: tar, known there as shub. Craftsmen make it from samr, an acacia, and it coats the doors and windows of old houses, says Saudipedia. [bir_saud]",
+      "Birch tar is the same idea from another tree: bark is heated until a dark liquid comes out. [bir_arc] The tree makes a difference to the smell. Saudipedia says tar from utum, the wild olive of the south-western mountains, smells better than tar from samr. [bir_saud]"
+     ]
+    ],
+    [
+     "A piece of gum 5,700 years old",
+     [
+      "In southern Denmark, a lump of birch tar turned up that someone had chewed 5,700 years ago. In 2019 researchers reported in Nature Communications that they had recovered the chewer's complete genome from it. She was female, probably with dark skin, dark brown hair and blue eyes. There were traces of hazelnut and duck too, perhaps from her last meal. [bir_gum]",
+      "Why chew it? The tar hardens as it cools, and the researchers cite a view that chewing softened it before it was used to glue tools. [bir_gum] Its use goes back much further: two pieces from Germany are between 45 and 80 thousand years old, and a 2023 study says Neanderthals made them. [bir_nea]"
+     ]
+    ],
+    [
+     "Russia leather took its smell from the tar",
+     [
+      "People say birch tar oil smells \"like Russian leather\". Arctander, a fragrance expert who published his reference book in 1960, says that is not quite right: the leather smells of the tar it is tanned with. It is like smelling vanillin and calling it chocolate. [bir_arc]",
+      "This leather was most likely what Russians call yufte: tanned cattle hide dressed with birch oil and seal fat. In the 18th century some Italian homes lined the walls of whole rooms with it instead of silk, because its smell kept away clothes moths. A Russian book of 1829 says the Italians grew so used to the smell that they came to like it. [bir_lig]"
+     ]
+    ],
+    [
+     "Ibn Battuta's boots in the cold",
+     [
+      "The traveller Ibn Battuta was crossing a cold that froze water on his beard, in three fur coats and three pairs of boots, one over the other. The outer pair was of burghali, which he explains as horse hide lined with wolf skin. He wore so much that he could not mount until his companions lifted him up. [bir_bat]",
+      "What was burghali? Dozy's 19th-century dictionary explains a similar-sounding word, bulghari, as the leather of the Bulghars, that is, Russia leather. [bir_doz] The same Russian book says yufte used to be called bulgary. [bir_lig] So that is the likeliest answer, though Ibn Battuta does not mention its smell. [bir_bat]",
+      "Dozy also quotes a note in the margin of a manuscript of Ibn al-Baytar, the plant scholar: the oil the Rus rub into this leather comes from the khalanj tree. [bir_doz] But Dozy explains khalanj as \"a kind of tree\" and does not mention birch, so we cannot say whether that is the tree. [bir_khl]"
+     ]
+    ],
+    [
+     "From black liquid to perfume oil",
+     [
+      "Crude tar does not go into perfume. It is steam distilled into a far paler oil, which can be washed and distilled again until it is the colour of straw. [bir_arc] There is another reason to purify it: the high heat also creates harmful substances, and distilling removes most of them, says ScenTree. [bir_sct]",
+      "Bark tar and wood tar are not the same. Arctander says the materials that most likely give the sweet leather smell are plentiful in bark tar and scarce in wood tar, and that in his day what was sold was often a mixture of the two. [bir_arc]",
+      "Today Chanel has a perfume called Cuir de Russie, \"Russia leather\". The house speaks of smoky accents and of birch wood blended with labdanum, and does not mention tar by name. [bir_cha]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is it the birch oil that smells like chewing gum?",
+     "No. That is sweet birch oil, from an American tree, Betula lenta, whose bark is steam distilled without burning. It has the cool smell of wintergreen, the flavour of some chewing gums and toothpastes, and no smoke. [bir_lenta] So look for the word tar on the bottle."
+    ],
+    [
+     "Is it the same as juniper tar?",
+     "No. Juniper tar goes by another name in perfumery, cade oil. Arctander lists it among the things birch tar is adulterated with. [bir_arc]"
+    ],
+    [
+     "Where can I smell it?",
+     "It is sold purified, in small bottles, by perfumery suppliers. Fraterworks, for one, sells it from Finnish birch bark. [bir_fra] Smell it on paper, not on your skin. The tar in Al-Baha's markets gives you an idea, but it is made from samr. [bir_saud]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
+    ],
+    [
+     "From the lexicon",
+     "Tobacco",
+     "lexicon/tobacco"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "myrrh": {
+  "srcs": [
+   "myr_sha",
+   "myr_kew",
+   "myr_arc",
+   "myr_oil",
+   "myr_lis",
+   "myr_pha",
+   "myr_ipni",
+   "myr_als",
+   "myr_dak",
+   "myr_sc",
+   "myr_jl",
+   "myr_her",
+   "myr_nova",
+   "myr_han",
+   "myr_ap",
+   "myr_pp",
+   "myr_ifra",
+   "myr_res",
+   "myr_fyf",
+   "myr_ksu"
+  ],
+  "origin": [
+   "جنوب الجزيرة العربية وشرق أفريقيا [myr_kew]",
+   "Southern Arabia and East Africa [myr_kew]"
+  ],
+  "ar": {
+   "title": "المر: شجرته في جبال جازان | معجم نوتات",
+   "desc": "المر صمغ عطري من شجرة تنبت في جازان. ليش اسمه مر وريحته حلوة، وكيف تبخّر فيه وتختاره، ووش قصته مع طائر الفينيق.",
+   "alt": "قطع صمغ المر",
+   "short": "المُرّ صمغ عطري يطلع من ساق شجيرة شوكية [myr_sha] اسمها العلمي Commiphora myrrha، وموطنها جنوب وجنوب غرب الجزيرة العربية، ومنها السعودية، وشرق أفريقيا. [myr_kew] ينشف على شكل قطع لونها من الأصفر إلى البني المحمرّ، [myr_arc] ويقطّرون منها زيت ريحته دافية وبهارية، وكل ما طال وقتها صارت أحلى. [myr_oil] واسمه جا من مرارته. [myr_lis]",
+   "scent": "دافي وبهاري، وكل ما طال وقته صار أحلى [myr_oil]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "شجرة من جبال جازان",
+     [
+      "قبل قرابة 200 سنة رجع باحث اسمه Ehrenberg من رحلة في المنطقة، ومعه عينات من شجر المر. لقاها في جازان وفي الجبال القريبة منها. [myr_pha]",
+      "عالم النبات Nees درس العينات، ونشر وصف شجرة المر ومعه رسمة لها في 1828. [myr_pha] وهو اللي سمّاها myrrha، والاسم باقي لليوم في اسمها العلمي. [myr_ipni] وبعده بسنين رجع عالم ثاني للعينات نفسها، ولقى فيها نوعين مو نوع واحد، والبطاقة اللي مكتوب عليها جازان كانت على النوع الثاني. [myr_pha]",
+      "طيب، المر نفسه ينبت في جازان؟ إيه. باحثين جمعوا Commiphora myrrha نفسها في 2018 و2019 من شرق صبيا وشرق أبو عريش وجبال الريث. تعرفها من شوكها وزهرها الأحمر، وورقتها اللي من ثلاث وريقات. [myr_sha] وتنبت بعد في منطقة مكة، على منحدر عند شِعب يصب في وادي نعمان. [myr_als]"
+     ]
+    ],
+    [
+     "كيف تبخّر فيه، وكيف تختاره؟",
+     [
+      "المر من بخور البيوت في السعودية. طلع اسمه في دراسة من جامعتي جازان وعين شمس، سألت 167 شخص وش يستفيدون من شجر المر والأشجار القريبة منه. [myr_sha]",
+      "إذا بتجربه، حط على الجمرة قطعة بحجم حبة العدس وافتح الشباك، ولا تبخّر عند رضيع ولا عند أحد صدره حساس. هذي نصيحة متجر عُماني اسمه «دكان اللبان»، ويقول إن ريحة المر في المبخرة أدفى وأثقل من اللبان. [myr_dak] ولا تنتظره يسيح: المر ما يذوب بالحرارة مثل راتنج الصنوبر. [myr_pha]",
+      "وإذا جيت تشتري، خل الحكم لأنفك. القطعة اللي عليها تراب شكلها ما يعجب، بس ممكن تكون ريحتها قوية. [myr_arc] واكسر وحدة وشف داخلها: لونها بني وتلمع كأن عليها زيت، وكثير مرات فيها علامات بيضا مثل الهلال الأبيض اللي في أسفل الظفر. [myr_pha]"
+     ]
+    ],
+    [
+     "طعمه مر، وفي زيته ريحة مشروم",
+     [
+      "لسان العرب يقول إن المر سمّوه كذا لمرارته. [myr_lis] والمرارة في الطعم. [myr_pha] أما ريحة الصمغ فدافية وحلوة، وفيها بهار خفيف. [myr_arc]",
+      "والمفاجأة في زيته: ريحة مشروم، أو الفُطر. موقع ScenTree لمواد العطور يقول إنها واضحة فيه، وإذا زادت كمية الزيت في العطر غطّت على غيرها. والرزينويد، الخلاصة اللي يطلّعونها بالكحول، أقرب للجلد المدبوغ والعرقسوس. [myr_sc]",
+      "وانتبه: كلمة «مر» على العطر ممكن تكون عن شجرة ثانية. عطر Myrrh & Tonka من Jo Malone London فيه مر اسمه omumbiri، من صحراء ناميب في جنوب القارة الأفريقية، ومعه لافندر وحبوب تونكا. [myr_jl] وشجرة المر اللي في جازان ما تنبت هناك، حسب حدائق Kew. [myr_kew]"
+     ]
+    ],
+    [
+     "طائر يحمل بيضة من المر",
+     [
+      "المؤرخ اليوناني القديم هيرودوت نقل حكاية عن طائر الفينيق: إذا مات أبوه، صنع بيضة من المر، وحط أبوه داخلها، وطار بها من جزيرة العرب إلى معبد الشمس في مصر. وهيرودوت نفسه كتب إنه ما يصدقها. [myr_her]",
+      "وفي كلامه عن خيرات الجزيرة، ذكر اللبان والقرفة والمر، وقال إن أهلها يتعبون في جمعها كلها إلا المر. [myr_her]",
+      "وقبله بزمن طويل، قرابة 2500 قبل الميلاد، رجعت رحلة مصرية من بلاد بونت، وهي أرض ما نعرف مكانها بالضبط، ومعها 80,000 مكيال من مادة يظن العلماء إنها المر. والمصدر ما يوضح كم حجم المكيال. [myr_nova]"
+     ]
+    ],
+    [
+     "من شجر إثيوبيا إلى القارورة",
+     [
+      "أغلب المر في العالم يجي من الصومال وإثيوبيا، حسب مراجعة علمية من 2005. [myr_han] وفي قرى شرق إثيوبيا ياخذون الصمغ اللي يطلع من جروح طبيعية في الشجر. ما يجرحونه بأنفسهم، لأن الجرح يعرّض الشجرة للحشرات والأمراض. [myr_ap] وفي أماكن ثانية يجرحون اللحاء عشان يزيد الصمغ. [myr_arc] وأول ما يطلع الصمغ يكون أبيض مصفرّ وملمسه مثل الزبدة، ثم يحمرّ ويقسى. [myr_pha]",
+      "والجفاف اليوم مشكلة هناك. في أبريل 2026 نقلت وكالة AP إن الشجر الكبير صار يعطي صمغ أقل، والشتلات اللي تعيش قلّت. واللي يجمع الكيلو يطلع له منه 3.50 إلى 10 دولار، وفيه عطور فيها مر توصل القارورة منها 500 دولار. [myr_ap]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين المر واللبان؟",
+     "الاثنين صمغ شجر من عايلة نباتية وحدة اسمها البخورية. [myr_sc] بس كل واحد من شجرة. وبالأنف الفرق واضح: اللبان منعش وفيه حمضيات وصنوبر، والمر أثقل وأدفى، حسب دار العطور Première Peau. [myr_pp]"
+    ],
+    [
+     "هل «المر الحلو» هو المر؟",
+     "لا. «المر الحلو» اسم يطلقونه على صمغ شجر ثاني قريب من المر، ومنه الأوبوبوناكس. [myr_ifra] [myr_han] وريحة الأوبوبوناكس غير ريحة المر بوضوح. [myr_res] فإذا شفت الاسم على زيت أو بخور، دوّر الاسم العلمي للمر: Commiphora myrrha. [myr_kew]"
+    ],
+    [
+     "وين ألقى المر في السعودية؟",
+     "عند العطّار. اسأل عن «المُرّة» أو «المر الحجازي»: متجر عطارة فيفا يبيع 40 غرام منه بـ17.25 ريال مع الضريبة، في ديسمبر 2026. [myr_fyf] وباحثين من جامعة الملك سعود شروا المر لدراستهم من سوق في الرياض. [myr_ksu]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "اللابدنوم",
+     "lexicon/labdanum"
+    ],
+    [
+     "من المعجم",
+     "اللافندر",
+     "lexicon/lavender"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Myrrh: Its Tree Grows in Jazan | Notat",
+   "desc": "Myrrh is a fragrant gum from a tree that grows in Jazan. Why it is named bitter yet smells sweet, how to burn and choose it, and a phoenix tale.",
+   "alt": "Pieces of myrrh gum",
+   "short": "Myrrh is a fragrant gum from the stem of a thorny shrub, [myr_sha] Commiphora myrrha, native to the southern and south-western Arabian Peninsula, Saudi Arabia included, and East Africa. [myr_kew] It dries into lumps from yellow to reddish brown. [myr_arc] The oil distilled from them smells warm and spicy, sweeter the longer it wears. [myr_oil] Its Arabic name comes from its bitterness. [myr_lis]",
+   "scent": "Warm and spicy, sweeter the longer it wears [myr_oil]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A tree from the hills of Jazan",
+     [
+      "About 200 years ago a researcher named Ehrenberg came home from a journey through the region with specimens of myrrh trees. He had found them at Jazan and in the hills near it. [myr_pha]",
+      "The botanist Nees studied the specimens and published a description and picture of the myrrh tree in 1828. [myr_pha] He named it myrrha, and the word is still in its scientific name. [myr_ipni] Years later another botanist went back to the same specimens and found two species, not one, and the label naming Jazan was on the second. [myr_pha]",
+      "So does true myrrh grow in Jazan? Yes. In 2018 and 2019 researchers collected Commiphora myrrha itself east of Sabya, east of Abu Arish and in the Al-Rayth mountains. You know it by its thorns, its red flowers and its leaves of three leaflets. [myr_sha] It also grows in the Makkah region, on a slope by a side stream of the Nu'man valley. [myr_als]"
+     ]
+    ],
+    [
+     "How to burn it, and how to choose it",
+     [
+      "Myrrh is one of the incenses burned in Saudi homes. It came up in a study from Jazan and Ain Shams universities, which asked 167 people how they use the myrrh tree and its relatives. [myr_sha]",
+      "To try it, put a piece the size of a lentil on the coal and open a window, and do not burn it near a baby or anyone with a sensitive chest. So advises Dakan Alliban, an Omani frankincense shop, which finds myrrh in the burner warmer and heavier than frankincense. [myr_dak] Do not wait for it to run: myrrh does not melt in the heat as pine resin does. [myr_pha]",
+      "When you buy it, let your nose decide. A piece covered in dirt looks poor, yet may smell strong. [myr_arc] Break one and look inside: it is brown with an oily look, and often has white marks like the white half-moon at the base of a fingernail. [myr_pha]"
+     ]
+    ],
+    [
+     "Bitter to taste, with mushroom in the oil",
+     [
+      "Lisan al-Arab, the classical Arabic dictionary, says murr was named for its bitterness. [myr_lis] That bitterness is in the taste. [myr_pha] The gum itself smells warm and sweet, with a light spice. [myr_arc]",
+      "The surprise is in the oil: mushroom. ScenTree, a site on perfume materials, says the note is clear in it, and that too much oil in a perfume lets it take over. The resinoid, an extract made with alcohol, is closer to leather and liquorice. [myr_sc]",
+      "One thing to watch: \"myrrh\" on a perfume may mean another tree. Myrrh & Tonka by Jo Malone London has one called omumbiri, from the Namib desert in the south of the African continent, with lavender and tonka bean. [myr_jl] The myrrh tree of Jazan does not grow wild there, according to Kew Gardens. [myr_kew]"
+     ]
+    ],
+    [
+     "A bird carrying an egg of myrrh",
+     [
+      "The ancient Greek historian Herodotus passed on a tale about the phoenix: when its father dies, the bird shapes an egg of myrrh, lays him inside and flies him from Arabia to the temple of the Sun in Egypt. Herodotus himself wrote that he did not believe it. [myr_her]",
+      "Listing the riches of Arabia, frankincense, cinnamon and myrrh among them, he said its people struggled to gather all of them except myrrh. [myr_her]",
+      "Long before him, about 2500 BC, an Egyptian expedition came back from Punt, a land whose exact place is still unknown, with 80,000 measures of a substance scholars believe was myrrh. The source does not say how big a measure was. [myr_nova]"
+     ]
+    ],
+    [
+     "From a tree in Ethiopia to the bottle",
+     [
+      "Most of the world's myrrh comes from Somalia and Ethiopia, according to a 2005 scientific review. [myr_han] In villages of eastern Ethiopia people take the gum that comes from the trees' natural wounds. They do not cut the trees themselves, since a cut exposes the tree to insects and disease. [myr_ap] Elsewhere collectors do cut the bark to get more. [myr_arc] When the gum first comes out it is yellowish white and buttery, then it reddens and hardens. [myr_pha]",
+      "Drought is now a problem there. In April 2026 the news agency AP reported that the mature trees were giving less gum and that fewer young ones were surviving. Whoever gathers a kilo gets $3.50 to $10 for it, while some perfumes made with myrrh reach $500 a bottle. [myr_ap]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do myrrh and frankincense differ?",
+     "Both are gums from trees of one plant family, the Burseraceae. [myr_sc] But each has its own tree. The nose tells them apart: frankincense is bright, with citrus and pine, while myrrh is heavier and warmer, says the perfume house Première Peau. [myr_pp]"
+    ],
+    [
+     "Is \"sweet myrrh\" the same as myrrh?",
+     "No. \"Sweet myrrh\" is a name given to the gum of other trees close to myrrh, opoponax among them. [myr_ifra] [myr_han] Opoponax smells clearly different from myrrh. [myr_res] If you see the name on an oil or an incense, look for the scientific name of myrrh: Commiphora myrrha. [myr_kew]"
+    ],
+    [
+     "Where can I find myrrh in Saudi Arabia?",
+     "At a herb and spice shop. Ask for \"murrah\" or \"murr hijazi\": the shop Fayfa sells 40 g for 17.25 riyals, tax included, in December 2026. [myr_fyf] Researchers at King Saud University bought the myrrh for their study from a market in Riyadh. [myr_ksu]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
+    ],
+    [
+     "From the lexicon",
+     "Lavender",
+     "lexicon/lavender"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "elemi": {
+  "srcs": [
+   "ele_kew",
+   "ele_arc",
+   "ele_arco",
+   "ele_fao",
+   "ele_phar",
+   "ele_mw",
+   "ele_dozy",
+   "ele_bio",
+   "ele_dsm",
+   "ele_i11",
+   "ele_nat",
+   "ele_i26",
+   "ele_i25",
+   "ele_ama",
+   "ele_dio",
+   "ele_sau",
+   "ele_soe",
+   "ele_eden"
+  ],
+  "origin": [
+   "الفلبين [ele_kew]",
+   "The Philippines [ele_kew]"
+  ],
+  "ar": {
+   "title": "الإيليمي: قريب اللبان بريحة ليمون | معجم نوتات",
+   "desc": "الإيليمي راتنج من الفلبين، ريحته ليمون وفلفل، وشجرته من عايلة اللبان. من وين جا اسمه، وكيف يجمعونه، ووش لقوا منه في ورشة تحنيط مصرية، مع المصادر.",
+   "alt": "قطعة من راتنج الإيليمي، طرية ولونها أصفر فاتح",
+   "short": "الإيليمي راتنج طري، يعني صمغ شجر له ريحة، يطلع من شجرة Canarium luzonicum في الفلبين. [ele_kew] الشجرة من نفس عايلة اللبان والمر، [ele_arc] والراتنج الطازج قوامه مثل العسل المتبلور. [ele_fao] يقطّرون منه زيت خفيف ومنعش، ريحته ليمون وفلفل، وبعدها ينشف على ريحة بلسمية دافية. ويستخدمونه عشان ينعش بداية العطر. [ele_arco]",
+   "scent": "ليمون وفلفل، وآخره بلسمي وخشبي [ele_arco]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "الاسم جاه من راتنج ثاني",
+     [
+      "اللبان اللي تعرفه من المبخرة له قريب ريحته ليمون وفلفل: الإيليمي. [ele_arc]",
+      "واسم «إيليمي» كان موجود قبل ما يسمّون فيه راتنج الفلبين. مرجع إنجليزي من 1879 اسمه Pharmacographia، يتكلم عن المواد اللي تنباع عند الصيادلة، يرى إن أول «إيليمي» كان نوع من اللبان الصومالي، اسمه Luban Meyeti. [ele_phar]",
+      "وفي زمن الكتاب كان التجار يشحنون هاللبان الصومالي إلى ميناء جدة واليمن، والناس يعلكونه مثل المستكة. وريحته ليمون وتربنتين، يعني قريبة من ريحة الصنوبر. [ele_phar] أما اسم «إيليمي» فانتقل مع السنين لراتنج من أمريكا، ثم لراتنج الفلبين. [ele_phar]",
+      "ومن وين جا الاسم؟ قاموس Merriam-Webster يقول غالبًا من العربي «اللامي». [ele_mw] ومعجم دوزي للألفاظ العربية يذكر إن «اللامي» صمغ معروف في مصر، ويدخل في الورنيش. [ele_dozy] أما Pharmacographia فيقول ممكن يكون أصله يوناني. [ele_phar]"
+     ]
+    ],
+    [
+     "جرح صغير وصبر طويل",
+     [
+      "العامل يشيل من قشر الجذع شريط ارتفاعه 2 سم، بسكين ومطرقة خشب. وبعد يومين تقريبًا يشيل شريط أضيق فوقه، ويكمّل لين آخر مكان توصله يده. [ele_fao] وشركة Biolandes، اللي تقطّره في فرنسا، تقول إنهم يشيلون شريط كل يوم. [ele_bio]",
+      "يطلع من الجرح راتنج لزج مثل العسل المتبلور، وإذا جلس في الهوا يقسى. [ele_fao]",
+      "والشجرة تحتاج حوالي 7 سنين لين تعطي كمية كبيرة، حسب نفس الشركة. [ele_bio] وكل 5.5 كيلو راتنج يطلع منها كيلو زيت واحد، حسب دار dsm-firmenich. [ele_dsm]",
+      "وله استعمال ثاني في غابات الفلبين: يلفونه بورق الشجر ويولعونه عشان ينوّر لهم. [ele_fao] وفي 2011 كان راتنج شجرة قريبة منها، اسمها بيلي، ينباع ملفوف في سوق مدينة قوبات (Gubat) الفلبينية، يولعون فيه مواقد المطبخ. [ele_i11]"
+     ]
+    ],
+    [
+     "في ورشة تحنيط مصرية",
+     [
+      "في سقارة بمصر ورشة تحنيط من القرن السابع قبل الميلاد، والأواني فيها مكتوب عليها وش داخلها أو وش استعمالها. باحثين حللوا البقايا، ولقوا الإيليمي في 15 وعاء على الأقل. [ele_nat]",
+      "كان يدخل في خلطات لتحنيط الراس. ودخل كذلك في خلطة لأشرطة الكتان اللي تنلف فيها المومياء، مع دهون وزيت أو قطران من شجر مثل العرعر وشجر الأرز. [ele_nat]",
+      "وفيه وعاء مكتوب عليه «عشان تصير ريحته طيبة». لقوا فيه دهن حيوان وراتنج من العايلة الكبيرة اللي منها الإيليمي واللبان، والدراسة ما تحدد من أي شجرة. [ele_nat]",
+      "ومن وين وصلهم الإيليمي؟ شجره ينبت في غابات آسيا وغابات أفريقيا، والباحثين ما حسموا من أي وحدة. [ele_nat]"
+     ]
+    ],
+    [
+     "100 غرام بسعر الكيلو",
+     [
+      "صيدلانية فلبينية اسمها تيريزا بانديولا كتبت في يوليو 2026 إنها اشترت 100 غرام راتنج بـ95 بيزو، عملة الفلبين. وتنقل عن ناس يجمعونه إن الكيلو الخام كامل ممكن ينباع عندهم بحوالي 100 بيزو. [ele_i26] يعني اللي دفعته في 100 غرام يقارب اللي ممكن ياخذه الجامع في كيلو كامل. [ele_i26]",
+      "واللي يجرح الشجرة ويجمع الراتنج ما ياخذ إلا جزء صغير من السعر الأخير، حسب كلامها. [ele_i26]",
+      "ولأن الزيت ما يتحمل التخزين الطويل، كانوا في العادة يصدّرون الراتنج خام، والبلد اللي يستورده يقطّره، حسب تقرير من التسعينات لمنظمة الأغذية والزراعة (الفاو). [ele_fao]",
+      "واليوم فيه محاولة تغيّر هالشي: جهات من الفلبين وكوريا الجنوبية وقّعت مذكرة تعاون لمدة 5 سنين مع جمعية محلية، تشمل أجهزة لاستخلاص الزيت في منطقة بيكول الفلبينية نفسها. [ele_i25]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "في أي عطر أشم الإيليمي؟",
+     "دار أمواج العمانية تحطه مع اللبان في افتتاحية عطر Outlands. [ele_ama] وديور توصف ريحته في Dior Homme Sport إنها ليمون وراتنج. [ele_dio] وتذكره كذلك في Eau Sauvage Parfum: ينعش البداية، ويرجع يبان في الآخر مع البهار. [ele_sau] دوّر على ريحته من أول رشة."
+    ],
+    [
+     "ينفع بخور؟ ووين ألقاه عندنا؟",
+     "إيه، الراتنج نفسه ينباع بخور. متجر البخور الأمريكي Scents of Earth يوصف ريحته: ليمون وخشب، وفيها لمحة من الشمر واللبان والعشب. [ele_soe] ومن ألقابه «لبان الفقير». [ele_eden] وما لقينا مصدر يذكر متجر في السعودية يبيعه. إذا دوّرت عليه اكتب اسمه بالإنجليزي: elemi resin. والزيت موجود بعبوات صغيرة، مثل 15 مل بـ10.75 دولار عند Eden Botanicals الأمريكي. [ele_eden]"
+    ],
+    [
+     "كيف أحفظ زيته؟",
+     "في مكان بارد ومظلم والقارورة مقفلة زين، حسب متجر Eden Botanicals. [ele_eden] واشتره طازج، لأنه مع الوقت يثخن وممكن تصير ريحته مزعجة. ولا تحطه على الجمر ولا تسخّنه: خبير العطور Arctander يحذّر إن تسخين الزيت ممكن يسبب انفجار. [ele_arco] اللي ينحرق بخور هو الراتنج، مو الزيت."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "الفلفل الوردي",
+     "lexicon/pink-pepper"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Elemi: Frankincense's Lemony Relative | Notat",
+   "desc": "Elemi is a resin from the Philippines that smells of lemon and pepper. Where its name comes from, how it is gathered, and its place in Egyptian embalming.",
+   "alt": "A piece of elemi resin, soft and pale yellow",
+   "short": "Elemi is a soft, scented tree resin from Canarium luzonicum, a tree of the Philippines. [ele_kew] The tree belongs to the family of frankincense and myrrh, [ele_arc] and the fresh resin is as thick as crystallised honey. [ele_fao] The light oil distilled from it smells of lemon and pepper, then dries down warm and balsamic. Perfumers use it for a fresh opening. [ele_arco]",
+   "scent": "Lemon and pepper, ending balsamic and woody [ele_arco]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A name taken from another resin",
+     [
+      "The frankincense you know from the incense burner has a relative that smells of lemon and pepper: elemi. [ele_arc]",
+      "The name \"elemi\" existed before it was given to the Philippine resin. Pharmacographia, an English reference of 1879 on the materials sold by pharmacists, gives its opinion that the first \"elemi\" was a kind of Somali frankincense called Luban Meyeti. [ele_phar]",
+      "In the book's own day traders shipped this Somali frankincense to the port of Jeddah and to Yemen, and people chewed it like mastic. It smelled of lemon and turpentine, close to pine. [ele_phar] The name \"elemi\", over the years, passed to a resin from America, then to the one from the Philippines. [ele_phar]",
+      "And where does the name come from? Merriam-Webster says probably from the Arabic al-lami. [ele_mw] Dozy's dictionary of Arabic words lists al-lami as a gum known in Egypt and used in varnish. [ele_dozy] Pharmacographia, though, says it may be Greek. [ele_phar]"
+     ]
+    ],
+    [
+     "A small cut and a long wait",
+     [
+      "The tapper takes a strip 2 cm high off the bark of the trunk, with a knife and a wooden mallet. About two days later he takes a narrower strip above it, and carries on as high as his hand can reach. [ele_fao] Biolandes, a company that distils the resin in France, says a strip is removed every day. [ele_bio]",
+      "A sticky resin like crystallised honey comes out of the cut, and it hardens if left in the air. [ele_fao]",
+      "A tree needs about 7 years before it gives plenty, says the same company. [ele_bio] Every 5.5 kilos of resin give a single kilo of oil, according to the house dsm-firmenich. [ele_dsm]",
+      "It has another use in the forests of the Philippines: people roll it in leaves and light it as a lamp. [ele_fao] In 2011 the resin of a related tree, called pili, was sold in rolls at the market of Gubat, a Philippine town, to get kitchen stoves going. [ele_i11]"
+     ]
+    ],
+    [
+     "In an Egyptian embalming workshop",
+     [
+      "At Saqqara in Egypt there is an embalming workshop from the seventh century BC, with vessels labelled by content or use. Researchers analysed the residues and found elemi in at least 15 vessels. [ele_nat]",
+      "It went into mixtures for embalming the head. It was also in a mixture for the linen bandages wrapped around the mummy, along with fats and the oil or tar of trees such as juniper and cedar. [ele_nat]",
+      "One vessel is inscribed \"to make his odour pleasant\". It held animal fat and a resin from the large family that includes elemi and frankincense; the study does not say from which tree. [ele_nat]",
+      "Where did they get elemi? Its trees grow in the forests of Asia and of Africa, and the researchers leave open which one it was. [ele_nat]"
+     ]
+    ],
+    [
+     "100 grams for the price of a kilo",
+     [
+      "Teresa Bandiola, a Philippine pharmacist, wrote in July 2026 that she had bought 100 grams of the resin for 95 pesos, the Philippine currency. She reports from people who gather it that a whole raw kilo may sell for about 100 pesos. [ele_i26] So what she paid for 100 grams is close to what a gatherer may get for a full kilo. [ele_i26]",
+      "Whoever cuts the tree and gathers the resin gets only a small part of the final price, she says. [ele_i26]",
+      "The oil does not stand long storage. That is why the resin usually travelled raw and was distilled in the country importing it, according to a report from the 1990s by the Food and Agriculture Organization (FAO). [ele_fao]",
+      "There is now an attempt to change that: agencies from the Philippines and South Korea have signed a 5-year memorandum with a local association, which includes equipment for extracting the oil in the Bicol region of the Philippines itself. [ele_i25]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which perfume can I smell elemi in?",
+     "The Omani house Amouage puts it beside frankincense in the opening of Outlands. [ele_ama] Dior calls it lemony and resinous in Dior Homme Sport. [ele_dio] Dior also names it in Eau Sauvage Parfum: it freshens the start, then shows again in the spicy base. [ele_sau] Look for its smell from the first spray."
+    ],
+    [
+     "Can it be burned as incense, and where is it sold in Saudi Arabia?",
+     "Yes, the resin itself is sold as incense. Scents of Earth, a US incense shop, describes its smell as lemon and wood with a hint of fennel, frankincense and grass. [ele_soe] One of its nicknames is \"poor man's frankincense\". [ele_eden] We found no source naming a shop in Saudi Arabia that sells it. When searching, use its English name: elemi resin. The oil comes in small bottles too, such as 15 ml for $10.75 at the US shop Eden Botanicals. [ele_eden]"
+    ],
+    [
+     "How do I store the oil?",
+     "Somewhere cool and dark, with the bottle tightly closed, says the shop Eden Botanicals. [ele_eden] Buy it fresh, because with time it thickens and its smell can turn unpleasant. Do not put it on coals or heat it: the perfume expert Arctander warns that heating the oil can cause an explosion. [ele_arco] What is burned as incense is the resin, not the oil."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Pink pepper",
+     "lexicon/pink-pepper"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "heliotropin": {
+  "srcs": [
+   "hel_st",
+   "hel_wr",
+   "hel_ps",
+   "hel_mw",
+   "hel_pi",
+   "hel_ask",
+   "hel_jz",
+   "hel_qt",
+   "hel_gi",
+   "hel_pn",
+   "hel_kr",
+   "hel_fe",
+   "hel_fr",
+   "hel_tg",
+   "hel_inc",
+   "hel_nz",
+   "hel_sh"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "من أسمائه على العبوات والقوائم",
+    "Also listed as",
+    "<bdi dir=\"ltr\">Piperonal, heliotropine, piperonyl aldehyde</bdi> [hel_tg]",
+    "Piperonal, heliotropine, piperonyl aldehyde [hel_tg]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">120-57-0</bdi> [hel_st]",
+    "120-57-0 [hel_st]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₈H₆O₃</bdi> [hel_st]",
+    "C₈H₆O₃ [hel_st]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "مادة صلبة بيضاء [hel_st]",
+    "A white solid [hel_st]"
+   ],
+   [
+    "متى اكتشفوه",
+    "Discovered",
+    "1869 حسب ScenTree [hel_st]",
+    "1869, according to ScenTree [hel_st]"
+   ]
+  ],
+  "ar": {
+   "title": "الهيليوتروبين: سر الفرنش فانيلا | معجم نوتات",
+   "desc": "مادة تطغى على أغلب نكهات الفرنش فانيلا التجارية، وقرن الفانيلا ما فيه منها إلا أثر. كيف صنعوها من الفلفل، ووش قصة خلاصة زهرة ما فيها من الزهرة شي.",
+   "alt": "بلورات بيضاء في صحن قزاز صغير، وجنبها زهر هيليوتروب بنفسجي",
+   "short": "الهيليوتروبين بلورات بيضاء تدخل في العطور، [hel_st] وريحته فانيلا ولوز [hel_st] مع نعومة البودرة. [hel_tg] اسمه الثاني بيبرونال، [hel_st] وموجود طبيعيًا في الفلفل الأسود. [hel_pn] صنّاع العطور يحطونه في نوتات الميموزا والتوبيروز وزهرة القرنفل، [hel_st] ويعتمدون عليه اليوم في ريحة زهرة بنفسجية اسمها الهيليوتروب، بدل ما يستخرجونها من الزهرة نفسها. [hel_ps]",
+   "scent": "فانيلا ولوز [hel_st] مع إحساس البودرة [hel_tg]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "تعرفه من الفرنش فانيلا",
+     [
+      "لو عمرك طلبت شي بنكهة الفرنش فانيلا، فممكن تكون ذقت الهيليوتروبين وما تدري. جون رايت، خبير يركّب النكهات، كتب في 2015 إن هالمادة هي الطاغية على أغلب نكهات الفانيلا التجارية اللي على الطريقة الفرنسية. [hel_wr]",
+      "والغريب إن قرن الفانيلا نفسه ما فيه من هالمادة إلا أثر. رايت يقول إنها عادة أقل من جزء واحد في المليون في فانيلا البوربون الأصلية. [hel_wr]",
+      "وفي العطر تلقى الهيليوتروبين في الجانب البودري. موقع The Perfume Society البريطاني يقول إن الهيليوتروب مع البنفسج والإيريس يعطي حلاوة تذكّر ببودرة التلك وأحمر الشفايف. [hel_ps]"
+     ]
+    ],
+    [
+     "خلاصة زهرة ما فيها من الزهرة شي",
+     [
+      "ريحة المادة قريبة مرّة من زهرة اسمها الهيليوتروب، واسمها في السوق هيليوتروبين. [hel_ask] واسم الزهرة أصله يوناني، ومعناه «اللي تلتفت للشمس». [hel_mw]",
+      "في 1857 كتب صانع العطور بيس إن ريحة هالزهرة تشبه خلطة لوز وفانيلا، واستغرب إن صنّاع العطور ما يستخرجون ريحتها. أما «خلاصة الهيليوتروب» اللي كانت تنباع في محلات باريس ولندن، فكانت فانيلا وورد وزهر برتقال وعنبر، وخمس نقط من زيت اللوز. وكانت تمشي على الناس كأنها من الزهرة. [hel_pi]",
+      "وفي 1892 ذكر الكيميائي أسكنسون إنهم صاروا يستخدمون الهيليوتروبين لنفس الخلاصة. ونبّه إن ريحته تشبه الزهرة، بس هو مو نفس المادة اللي تعطي الزهرة ريحتها. [hel_ask]",
+      "وعندنا في البر نبتات من قرايب هالزهرة، وبعضها اسمه الرمرام. كلها من جنس نباتي اسمه العلمي Heliotropium. دراسة من جازان سجّلت رمرام في سهول تهامة، [hel_jz] ودراسة من قطر ذكرت نوع ثاني من الرمرام ينبت في شرق السعودية. [hel_qt] وما لقينا مصدر يوصف ريحته، فما نقدر نقول إنها تشبه ريحة العطر."
+     ]
+    ],
+    [
+     "بدايته من حبة الفلفل",
+     [
+      "كانوا أول يصنعون الهيليوتروبين من البيبيرين، [hel_gi] وهي المادة اللي تخلي الفلفل الأسود حار. [hel_kr] ثم لقوا طريقة أرخص بكثير وتركوا الفلفل. [hel_gi]",
+      "والفلفل يصنع هالمادة لحاله، وهي من المواد المهمة في ريحته. في 2022 باحثين عرفوا الإنزيم اللي يصنعها داخل النبتة، والإنزيم مثل عامل صغير يحوّل مادة إلى مادة. وهالإنزيم لقوه في ورق الفلفل أكثر من ثمره. [hel_pn]",
+      "وقبلهم بسنة، باحثين ثانين أخذوا إنزيم من نوع من الفطر وجرّبوه على المادة الحارة في الفلفل. وطلع لهم الهيليوتروبين، ومعه مادة ثانية ريحتها تشبه الفانيلا. [hel_kr]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1857",
+        "بيس ينشر وصفة تقلّد ريحة الزهرة بالفانيلا واللوز. [hel_pi]"
+       ],
+       [
+        "1869",
+        "سنة اكتشاف المادة، حسب ScenTree. [hel_st]"
+       ],
+       [
+        "1912",
+        "يطلع عطر L'Heure Bleue من غيرلان، وفيه حلاوة الهيليوتروبين. [hel_fr]"
+       ],
+       [
+        "1989",
+        "خبير يفحص عطور راقية من السوق، ويلقاه في 43 من كل 100 منها، بنسبة تزيد عن 1٪. [hel_fe]"
+       ],
+       [
+        "2021",
+        "إنزيم من الفطر يحوّل المادة الحارة في الفلفل إلى هيليوتروبين. [hel_kr]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "بلورات تسيح في الحر",
+     [
+      "هالبلورات تسيح على حرارة بسيطة: بين 35 و39 درجة، حسب أي مصدر تقرا. [hel_gi][hel_st][hel_tg] يعني قريب من حرارة جسمك. وفي صيفنا ممكن تتحول إلى سائل وهي في مكانها.",
+      "وكتاب غيلدمايستر القديم عن الزيوت العطرية يقول إن البلورات تذوب في الموية المغلية أسهل من الباردة، ومن الموية الحارة ممكن تتكوّن بلورات جديدة طولها 2.5 سم وأكثر. ويقول إن الضوء يصفّرها وممكن يقلبها بنية، فينصح بتخزينها في مكان بارد ومظلم. [hel_gi] وScenTree تقول إنها ممكن تغيّر لون مستحضرات التجميل كذلك. [hel_st]"
+     ]
+    ],
+    [
+     "مادة عطر عليها رقابة",
+     [
+      "الهيئة الدولية لمراقبة المخدرات حاطّة البيبرونال، يعني الهيليوتروبين، في قائمة المواد المراقبة. القائمة فيها مواد يكثر استغلالها في تصنيع الممنوعات، حتى لو كان لها شغل عادي مثل العطور. [hel_inc]",
+      "وScenTree تقول إن استيراده إذا زاد عن كميات معيّنة ما يصير إلا بضوابط، وإن خلطة جاهزة اسمها Heliotropex بدت تاخذ مكانه شوي شوي. [hel_st] والكلام هنا عن المادة الخام اللي يشتري منها المصنّع."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بينه وبين الفانيلين؟",
+     "المادتين تركيبهم متشابه. [hel_pn] والفرق في الريحة إن الهيليوتروبين فيه لمحة يانسون ولوز ما هي في الفانيلين، حسب ScenTree. [hel_st]"
+    ],
+    [
+     "مكتوب على عطري «هيليوتروب»، يعني فيه الزهرة؟",
+     "الأغلب لا. يقدرون يستخلصون ريحة الزهرة، بس صنّاع العطور اليوم يعتمدون على الهيليوتروبين المصنّع، حسب The Perfume Society. [hel_ps] ومدونة Perfume Shrine تقول إن المادة ما هي موجودة في ريحة الزهرة أصلًا، وتذكر دراسة يابانية من 1995. [hel_sh] الدراسة نفسها ما وصلنا لها."
+    ],
+    [
+     "في أي عطر ألقاه؟",
+     "مثال معروف: L'Heure Bleue من غيرلان. باتريسيا دو نيكولاي، صانعة عطور ورئيسة متحف الأوسموتيك للعطور وقتها، قالت إنه الرمز العالمي لكلمة «بودري» في العطور. [hel_fr] ومن الجديد Musc Pallida من هيرميس بتركيز أو دو بارفان: مجلة Nez لقت فيه أثر خفيف من الهيليوتروبين. [hel_nz]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفانيلين",
+     "lexicon/vanillin"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ],
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Heliotropin: The Secret of French Vanilla | Notat",
+   "desc": "It dominates most commercial French vanilla flavours, yet vanilla pods hold barely a trace. How it was made from pepper, and a flower extract with no flower.",
+   "alt": "White crystals in a small glass dish beside purple heliotrope flowers",
+   "short": "Heliotropin is a fragrance material that comes as white crystals, [hel_st] smelling of vanilla and almond [hel_st] with a powdery softness. [hel_tg] Its other name is piperonal, [hel_st] and it occurs naturally in black pepper. [hel_pn] Perfumers use it in mimosa, tuberose and carnation notes, [hel_st] and rely on it today for the scent of the purple heliotrope flower, instead of extracting the flower itself. [hel_ps]",
+   "scent": "Vanilla and almond [hel_st] with a powdery feel [hel_tg]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "You know it from French vanilla",
+     [
+      "If you have ever ordered something French vanilla, you may have tasted heliotropin without knowing it. John Wright, an expert who composes flavours, wrote in 2015 that this material dominates most commercial French-style vanilla flavours. [hel_wr]",
+      "The odd part is that the vanilla pod itself holds barely a trace. Wright says it is normally below one part per million in genuine Bourbon vanilla. [hel_wr]",
+      "In perfume you meet it on the powdery side. The Perfume Society, a British site, says heliotrope with violet and iris gives a sweetness that recalls talcum powder and lipstick. [hel_ps]"
+     ]
+    ],
+    [
+     "A flower extract with no flower in it",
+     [
+      "The material smells remarkably like a flower called heliotrope, and is sold as heliotropin. [hel_ask] The flower's own name comes from Greek and means that it turns towards the sun. [hel_mw]",
+      "In 1857 the perfumer Piesse wrote that this flower smells like a mix of almond and vanilla, and he was surprised that perfumers did not extract it. The 'extract of heliotrope' sold in the shops of Paris and London was in fact vanilla, rose, orange blossom and ambergris, with five drops of almond oil. It passed with the public as the real flower. [hel_pi]",
+      "In 1892 the chemist Askinson noted that heliotropin had come into use for the same extract. He cautioned that it smells like the flower but is not the same substance that gives the flower its scent. [hel_ask]",
+      "Relatives of this flower grow wild in Saudi Arabia, and some are called ramram. They all belong to one plant genus, Heliotropium. A study from Jazan recorded a ramram on the Tihama plains, [hel_jz] and a study from Qatar lists another kind of ramram that grows in eastern Saudi Arabia. [hel_qt] We found no source that describes its smell, so we cannot say it is like the perfume."
+     ]
+    ],
+    [
+     "It began with a peppercorn",
+     [
+      "Heliotropin used to be made from piperine, [hel_gi] the substance that makes black pepper hot. [hel_kr] Then a much cheaper route was found and pepper was dropped. [hel_gi]",
+      "Pepper makes this material by itself, and it matters to the smell of the spice. In 2022 researchers identified the enzyme that makes it inside the plant; an enzyme is like a tiny worker that turns one substance into another. The enzyme was more present in the pepper leaves than in the fruit. [hel_pn]",
+      "A year before them, other researchers took an enzyme from a type of mushroom and tried it on pepper's hot substance. Out came heliotropin, along with a second material that smells like vanilla. [hel_kr]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1857",
+        "Piesse publishes a recipe that imitates the flower with vanilla and almond. [hel_pi]"
+       ],
+       [
+        "1869",
+        "The year the material was discovered, according to ScenTree. [hel_st]"
+       ],
+       [
+        "1912",
+        "Guerlain's L'Heure Bleue appears, with the sweetness of heliotropin in it. [hel_fr]"
+       ],
+       [
+        "1989",
+        "An expert examines fine fragrances on the market and finds it in 43 of every 100, at more than 1%. [hel_fe]"
+       ],
+       [
+        "2021",
+        "A mushroom enzyme turns pepper's hot substance into heliotropin. [hel_kr]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Crystals that melt in the heat",
+     [
+      "It takes little heat to melt these crystals: between 35 and 39 degrees Celsius, depending on the source you read. [hel_gi][hel_st][hel_tg] That is close to your body temperature. In a Saudi summer it could turn to liquid where it stands.",
+      "Gildemeister's old book on essential oils says that the crystals dissolve more easily in boiling water than in cold, and that new crystals 2.5 cm long and more can form from hot water. It also says light turns them yellow or even brown, so it advises keeping them somewhere cool and dark. [hel_gi] ScenTree adds that the material may discolour cosmetic products too. [hel_st]"
+     ]
+    ],
+    [
+     "A perfume material under control",
+     [
+      "The International Narcotics Control Board keeps piperonal, that is heliotropin, on its list of controlled chemicals. The list holds substances often misused to make illegal drugs, even when they have an ordinary job such as perfume. [hel_inc]",
+      "ScenTree says that importing it above certain amounts is regulated, and that a ready-made blend called Heliotropex is gradually taking its place. [hel_st] This is about the raw material a manufacturer buys."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How does it differ from vanillin?",
+     "The two are similar in structure. [hel_pn] The difference in smell is that heliotropin has a hint of aniseed and almond that vanillin lacks, according to ScenTree. [hel_st]"
+    ],
+    [
+     "My perfume lists 'heliotrope'. Does it contain the flower?",
+     "Most likely not. The flower's scent can be extracted, but perfumers today rely on synthetic heliotropin, says The Perfume Society. [hel_ps] The Perfume Shrine blog says the material is not found in the flower's scent at all, and mentions a Japanese study from 1995. [hel_sh] We could not reach the study itself."
+    ],
+    [
+     "Which perfume can I find it in?",
+     "A well-known example is Guerlain's L'Heure Bleue. Patricia de Nicolaï, a perfumer and then head of the Osmothèque perfume museum, called it the universal symbol of the word 'powdery' in perfume. [hel_fr] A recent one is Hermès's Musc Pallida in eau de parfum strength: Nez magazine found a light trace of heliotropin in it. [hel_nz]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Vanillin",
+     "lexicon/vanillin"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
+    ],
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "muscone": {
+  "srcs": [
+   "mco_st",
+   "mco_ppl",
+   "mco_lae",
+   "mco_sato",
+   "mco_fir",
+   "mco_nob",
+   "mco_br",
+   "mco_sp",
+   "mco_yaq",
+   "mco_rip",
+   "mco_mook",
+   "mco_pf",
+   "mco_nbio",
+   "mco_ch",
+   "mco_pan",
+   "mco_eu",
+   "mco_or"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">3-methylcyclopentadecan-1-one</bdi> [mco_st]",
+    "3-methylcyclopentadecan-1-one [mco_st]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">541-91-3</bdi>، والشكل الطبيعي <bdi dir=\"ltr\">10403-00-6</bdi> [mco_ppl]",
+    "541-91-3, and 10403-00-6 for the natural form [mco_ppl]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₁₆H₃₀O</bdi> [mco_st]",
+    "C₁₆H₃₀O [mco_st]"
+   ],
+   [
+    "الاسم التجاري والصانع",
+    "Trade name and maker",
+    "<bdi dir=\"ltr\">Muscone</bdi> و<bdi dir=\"ltr\">Muscone Laevo</bdi>، شركة dsm-firmenich [mco_lae]",
+    "Muscone and Muscone Laevo, the company dsm-firmenich [mco_lae]"
+   ],
+   [
+    "كيف ينصنع",
+    "How it is made",
+    "بالكيمياء، ومن الطرق المنتشرة إنهم يبدون بمادة اسمها السترونيلال [mco_st]",
+    "Chemical synthesis; one widespread route starts from citronellal [mco_st]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "سائل بدون لون [mco_st]",
+    "A colourless liquid [mco_st]"
+   ]
+  ],
+  "ar": {
+   "title": "الموسكون: قلب ريحة المسك الطبيعي | معجم نوتات",
+   "desc": "وش المادة اللي ورا ريحة المسك الطبيعي؟ استخلصوا الموسكون في 1906، وعرفوا شكله بعد 20 سنة، واليوم ينصنع في المختبر. ومتى تطيب ريحة المسك بعد ما تبدأ كريهة؟",
+   "alt": "قارورة زجاج صغيرة غطاها أسود، وفيها سائل بدون لون",
+   "short": "الموسكون هو أهم مادة تعطي المسك الطبيعي ريحته، والمسك يفرزه ذكر أيل المسك. [mco_sato] ريحته ناعمة وحلوة وفيها دفا حيواني. [mco_fir] شكله حلقة كبيرة من 15 ذرة كربون، [mco_nob] وكان الكيميائيين يحسبون حلقة بهالكبر مستحيلة. [mco_br] والموسكون اللي ينباع اليوم لصنّاع العطور مصنوع في المختبر. [mco_st]",
+   "scent": "مسكية ناعمة وحلوة، فيها بودرة ودفا حيواني، حسب الشركة اللي تصنعه [mco_fir]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "مسك دارين وأهم مادة في المسك",
+     [
+      "في القطيف بلدة اسمها دارين، وكان لها مسك باسمها: «المسك الداري». [mco_sp] ياقوت الحموي، صاحب «معجم البلدان»، يقول إن دارين ميناء كان المسك يجيه من الهند. [mco_yaq] وقبله بقرون كان الناس ساكنين في دارين ويتاجرون فيها، واللي لقوه في الحفر هناك يرجع تاريخه إلى ما بين 250 و400 م. [mco_sp]",
+      "ما نعرف أحد حلل مسك دارين نفسه. لكن مسك الأيل عمومًا أهم ريحة فيه تجي من مادة وحدة: الموسكون. [mco_sato] والموسكون مو كل المسك، لأن المسك خليط فيه مواد كثيرة غيره. [mco_br]"
+     ]
+    ],
+    [
+     "المسك يبدأ بريحة كريهة",
+     [
+      "المسك ما يطلع من الأيل جاهز. باحثين في الصين جمعوه من ستة أيائل في يونيو وأغسطس وأكتوبر. في آخر يونيو كان أبيض ورطب، وريحته قوية وكريهة. [mco_rip]",
+      "في آخر أغسطس صار بني فاتح وطابت ريحته. وفي آخر أكتوبر صار حبيبات بنية غامقة، ريحتها منعشة وتشدّك وتثبت. [mco_rip] كل هذا وهو داخل كيس صغير في جسم الأيل. [mco_rip]"
+     ]
+    ],
+    [
+     "20 سنة عشان يعرفون شكله",
+     [
+      "استخلصوا الموسكون من المسك في 1906، وما عرفوا شكله إلا في 1926. [mco_sato] تخيّل سبحة من 15 حبة، وفي حبة منها تعليقة صغيرة. هذا هو شكله تقريبًا: حلقة من 15 ذرة كربون، ومعها فرع صغير. [mco_nob]",
+      "ليش طوّلوا؟ لأن الكيميائيين كانوا مقتنعين إن الحلقة اللي فيها أكثر من 8 ذرات ما تثبت. [mco_br] واللي حل اللغز، ليوبولد روزيتشكا، بدأ بمادة قريبة من الموسكون اسمها السيفيتون، تجي من حيوان الزباد. وقال في محاضرة نوبل إن المادة نفسها ما أخّرته كثر ما أخّره هالاعتقاد، وإنه هو كان مقتنع فيه مثلهم. [mco_nob]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1906",
+        "يستخلصون الموسكون من المسك ويعطونه اسمه. [mco_mook]"
+       ],
+       [
+        "1926",
+        "روزيتشكا يكشف شكله. [mco_sato]"
+       ],
+       [
+        "1939",
+        "روزيتشكا ياخذ نوبل في الكيمياء مع عالم ثاني. [mco_br]"
+       ],
+       [
+        "1951",
+        "أول مرة ينصنع في المختبر صافي، بنفس الشكل اللي في الطبيعة. [mco_pf]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "بغوا يصنعون الموسكون، فباعوا قريبه",
+     [
+      "روزيتشكا كان يشتغل مع شركة عطور في جنيف، [mco_nbio] وهي الشركة اللي صارت بعدين Firmenich. كانوا يبون يصنعون الموسكون ويبيعونه، لكن طريقتهم ما نفعت معه بسبب الفرع الصغير اللي في الحلقة. [mco_ch]",
+      "فباعوا قريبه اللي بدون فرع، وسمّوه Exaltone. كان الكيلو بـ50,000 فرنك سويسري، وفي نفس الوقت كان فيه مسك مصنّع ثاني سعر كيلوه أقل من 100 فرنك. [mco_ch] ولو أحد باع الموسكون الطبيعي وقتها، كان الكيلو يوصل قرابة 300,000 فرنك، حسب حساب كيميائيين من شركة Givaudan. [mco_ch] ومع كذا السعر ما وقّف صنّاع العطور: مسك ثاني من نفس العايلة كان الكيلو منه بـ100,000 فرنك ولقى من يشتريه. [mco_ch]"
+     ]
+    ],
+    [
+     "من الأيل إلى المختبر",
+     [
+      "قتل أيل واحد يعطي قرابة 25 غرام من أكياس المسك الناشفة، [mco_br] والمسك الجيد نسبة الموسكون فيه من 2٪ وفوق. [mco_rip] وهذا تقدير تقريبي منّا: لو حسبنا الـ25 غرام كلها مسك، ونسبة الموسكون فيه 2٪، فالكيلو الواحد من الموسكون يبي له قرابة 2,000 أيل. المسك الأغنى ينقّص العدد، ووزن الكيس نفسه يزيده.",
+      "عشان كذا جا المختبر. dsm-firmenich تبيع اليوم موسكون مصنّع بالكامل، ومكتوب في صفحته إنه معتمد «حلال» وإنه يتحلل في الطبيعة بسهولة. هذا كلام الشركة عن منتجها. [mco_fir]",
+      "والأيل مو لحاله. في 2025 نشر باحثين إنهم لقوا الموسكون في إفراز ذكر البنغول، الحيوان اللي جسمه مغطى بحراشف. جرّبوا على ستة منها: حطوا نقطة موسكون في غرفة، فراح الذكور للنقطة ووقفوا عندها، أما الإناث فقرّبت منها وما وقفت عليها. [mco_pan]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الموسكون هو المسك نفسه؟",
+     "لا. المسك خليط من مواد كثيرة، والموسكون هو أهمها. [mco_br] والشركة اللي تصنعه تقول إنه مهم في تركيب ريحة تشبه المسك الطبيعي. [mco_lae] وهو كذلك غير «المسك الأبيض»، لأن هالاسم مرتبط بمسك مصنّع ثاني اسمه الجالاكسولايد. [mco_br]"
+    ],
+    [
+     "كيف أعرف إنه في عطري؟",
+     "صعب تعرف من العبوة. ما لقينا الموسكون بين المواد اللي تلزم أوروبا الشركات تكتب اسمها، فممكن يكون داخل كلمة «Parfum» العامة. [mco_eu] والأقرب تسأل البايع: المسك هذا موسكون ولا نوع ثاني من المسك المصنّع؟"
+    ],
+    [
+     "ليش غيري يلقط ريحة الموسكون وأنا ما ألقطها؟",
+     "ممكن السبب في الجينات. في تجربة في جامعة طوكيو على 54 شخص، أصحاب نسخة معيّنة من جين من جينات الشم لقطوا الموسكون في المتوسط بكمية أقل من اللي احتاجها غيرهم. [mco_or]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "المسك",
+     "lexicon/musk"
+    ],
+    [
+     "من المعجم",
+     "الجالاكسولايد",
+     "lexicon/galaxolide"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Muscone: The Heart of Natural Musk | Notat",
+   "desc": "What is behind the smell of natural musk? A molecule isolated in 1906, understood 20 years later and now made in a laboratory. And when musk turns good.",
+   "alt": "A small glass vial with a black cap, holding a colourless liquid",
+   "short": "Muscone is the major odorant in natural musk, the secretion of the male musk deer. [mco_sato] It smells soft and sweet with an animal warmth. [mco_fir] Its shape is a large ring of 15 carbon atoms, [mco_nob] a size chemists used to think impossible. [mco_br] The muscone sold to perfumers today is made in a laboratory. [mco_st]",
+   "scent": "Soft, sweet and musky, with powder and an animal warmth, says the company that makes it [mco_fir]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Darin musk, and the substance that matters most",
+     [
+      "In Qatif, on Saudi Arabia's Gulf coast, there is a town called Darin that gave its name to a musk, “Dari musk”. [mco_sp] Yaqut al-Hamawi, author of the geographical dictionary Mu'jam al-Buldan, calls it a port to which musk was brought from India. [mco_yaq] Centuries before Yaqut, Darin was already a place of homes and trade, and finds from the dig there date to between 250 and 400 CE. [mco_sp]",
+      "We know of no one who has analysed Darin's own musk. In deer musk generally, though, the major odorant is one substance: muscone. [mco_sato] It is not the whole of musk, because musk is a mixture with many other substances in it. [mco_br]"
+     ]
+    ],
+    [
+     "Musk starts out smelling foul",
+     [
+      "Musk does not leave the deer ready to use. Researchers in China collected it from six deer in June, August and October. At the end of June it was white and wet, with a strong, foul smell. [mco_rip]",
+      "By the end of August it was light brown and smelled good. By the end of October it had become dark brown grains with a refreshing, fascinating and lasting smell. [mco_rip] All of this happens inside a small pouch in the deer's body. [mco_rip]"
+     ]
+    ],
+    [
+     "20 years to learn its shape",
+     [
+      "Muscone was isolated from musk in 1906, and its shape was not known until 1926. [mco_sato] Picture a string of 15 prayer beads with a tiny charm hanging from one of them. That is roughly its shape: a ring of 15 carbon atoms with one small branch. [mco_nob]",
+      "Why so long? Chemists were convinced that a ring of more than 8 atoms could not be stable. [mco_br] The man who solved it, Leopold Ruzicka, began with a relative of muscone called civetone, which comes from the civet. He said in his Nobel lecture that what held him back then was less the substance than this belief, and that he had shared it too. [mco_nob]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1906",
+        "Muscone is isolated from musk and gets its name. [mco_mook]"
+       ],
+       [
+        "1926",
+        "Ruzicka works out its shape. [mco_sato]"
+       ],
+       [
+        "1939",
+        "Ruzicka shares the Nobel Prize in Chemistry with another scientist. [mco_br]"
+       ],
+       [
+        "1951",
+        "For the first time a laboratory makes it pure, in the form found in nature. [mco_pf]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "They wanted muscone and sold its cousin",
+     [
+      "Ruzicka was working with a perfume company in Geneva, [mco_nbio] the one that later became Firmenich. The aim was to make and sell muscone, but their method failed with it because of the small branch on the ring. [mco_ch]",
+      "So they sold its cousin without the branch and called it Exaltone. A kilo cost 50,000 Swiss francs, while a kilo of another synthetic musk of the time cost less than 100 francs. [mco_ch] Had anyone sold natural muscone then, a kilo would have come to about 300,000 francs, by the reckoning of chemists at the company Givaudan. [mco_ch] Even so, the price did not stop perfumers: another musk from the same family cost 100,000 francs a kilo and still found buyers. [mco_ch]"
+     ]
+    ],
+    [
+     "From the deer to the laboratory",
+     [
+      "Killing one deer yields about 25 grams of dried musk pods, [mco_br] and good musk holds 2% muscone or more. [mco_rip] Here is our own rough estimate: counting all 25 grams as musk with 2% muscone, a single kilo of muscone would take about 2,000 deer. Richer musk lowers the number, and the weight of the pod itself raises it.",
+      "That is why the laboratory stepped in. dsm-firmenich now sells a fully synthetic muscone, and its page says it is certified halal and breaks down readily in nature. That is the company speaking of its own product. [mco_fir]",
+      "The deer is not alone, either. In 2025 researchers reported finding muscone in the secretion of the male pangolin, the animal covered in scales. They tested six of them with a spot of muscone in a room: the males went to the spot and stayed, while the females came near but did not stop at it. [mco_pan]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is muscone the same thing as musk?",
+     "No. Musk is a mixture of many substances, and muscone is the most important of them. [mco_br] Its maker calls it important for rebuilding the smell of natural musk. [mco_lae] It is not “white musk” either, a name that became tied to another synthetic musk, Galaxolide. [mco_br]"
+    ],
+    [
+     "How do I know if it is in my perfume?",
+     "The pack will rarely tell you. We did not find muscone among the substances whose names the EU makes companies write, so it may sit inside the general word “Parfum”. [mco_eu] Your best chance is to ask the seller: is this musk muscone, or another kind of synthetic musk?"
+    ],
+    [
+     "Why can someone else pick up muscone when I hardly can?",
+     "The reason may lie in the genes. In a test at the University of Tokyo with 54 people, those with a certain version of one smell gene picked up muscone, on average, in smaller amounts than others needed. [mco_or]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Musk",
+     "lexicon/musk"
+    ],
+    [
+     "From the lexicon",
+     "Galaxolide",
+     "lexicon/galaxolide"
     ]
    ]
   },
