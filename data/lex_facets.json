@@ -977,7 +977,55 @@
     "Japan"
    ],
    "kind": "natural",
-   "alt": "yuzu yuza yuja yuzu citrus citrus junos citrus x junos japanese citron japanese lemon yuzu lemon youzou 柚子 يوزو اليوزو يوزوه يوزا يوجا ليمون ياباني الليمون الياباني حمضيات يابانية زيت يوزو قشر يوزو yuzunone يوزونون 233683-84-6",
+   "alt": "yuzu yuza yuja yuzu citrus citrus junos citrus x junos japanese citron japanese lemon yuzu lemon youzou 柚子 يوزو اليوزو يوزوه يوزا يوجا ترنج ياباني ليمون ياباني الليمون الياباني حمضيات يابانية زيت يوزو قشر يوزو yuzunone يوزونون 233683-84-6",
+   "film": []
+  },
+  "petitgrain": {
+   "fam": [
+    "green",
+    "floral"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas",
+    "med"
+   ],
+   "land": [
+    "باراغواي وتونس",
+    "Paraguay and Tunisia"
+   ],
+   "kind": "natural",
+   "alt": "petitgrain petit grain petitgrain bigarade petitgrain paraguay petigrain pettigrain petitgrane petit-grain bigaradier bitter orange leaf oil citrus aurantium amara بيتي غران البيتي غران بيتيغرين البيتيغرين بتيتغرين البتيتغرين بتي غرين بيتي جرين بيتيجرين بتيت جرين بيتي قران بتي قران ورق النارنج زيت ورق النارنج ورق البرتقال المر ورق النارنج ورق نارنج 8014-17-3",
+   "film": []
+  },
+  "orange-blossom": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent",
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "تونس والمغرب ومصر",
+    "Tunisia, Morocco and Egypt"
+   ],
+   "kind": "natural",
+   "alt": "orange blossom orange flower orange blossom absolute orange flower absolute orange flower water orange blossom water orang blossom orange blosom fleur d'oranger fleur doranger azahar zagara zahr mazaher naranj citrus aurantium زهر البرتقال زهر برتقال زهرة البرتقال ازهار البرتقال أزهار البرتقال زهر النارنج زهر نارنج ماء الزهر ماء زهر مزهر ماي زهر موية زهر قداح القداح مطلق زهر البرتقال فلور دورانج فلور دي اورانج اورنج بلوسوم اورانج بلوسم 8030-28-2 8016-38-4",
    "film": []
   }
  }

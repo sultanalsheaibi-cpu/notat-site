@@ -796,5 +796,101 @@
    ]
   ],
   "pair": null
+ },
+ "petitgrain": {
+  "hook": [
+   "اسمه بالفرنسي «حبة صغيرة»، وهو من الورق! الحبة هي ثمرة نارنج خضرا كانوا يقطّرونها معه.",
+   "Its French name means “little grain”, yet it comes from leaves. The grain is an unripe bitter orange that used to be distilled with them.",
+   "pet_dsm"
+  ],
+  "near": [
+   "إذا لقيت شجرة نارنج، افرك ورقة بين أصابعك وشمها. غدد الزيت داخل الورقة نفسها.",
+   "If you find a bitter orange tree, rub a leaf between your fingers and smell it. The oil glands are in the leaf itself.",
+   "pet_uc"
+  ],
+  "myth": [
+   "تحسب النيرولي والبيتي غران زيت واحد؟ لا. النيرولي من زهر النارنج، والبيتي غران من ورقه وأغصانه.",
+   "Think neroli and petitgrain are one oil? No. Neroli is from bitter orange blossom, petitgrain from its leaves and twigs.",
+   "pet_sc"
+  ],
+  "clues": [
+   [
+    "في كتاب من 1857، مكاني المفتاح الأسود في بيانو الروايح",
+    "In a book from 1857 I am a black key on a keyboard of smells",
+    "pet_pie"
+   ],
+   [
+    "اسمي بالفرنسي «حبة صغيرة»، بس لا تدوّرني عند العطّار",
+    "In French I am called little grain, but do not look for me at the spice seller",
+    "pet_dsm"
+   ],
+   [
+    "أختي من زهر الشجرة، وأنا من ورقها",
+    "My sister is from the tree's blossom, and I am from its leaves",
+    "pet_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "neroli",
+    "why": [
+     "Givaudan تقول إنه ينحط كثير في الكولونيا جنب النيرولي.",
+     "Givaudan says it often goes into colognes beside neroli."
+    ],
+    "key": "pet_giv"
+   }
+  ]
+ },
+ "orange-blossom": {
+  "hook": [
+   "كيلو واحد من مطلق هالزهرة ياخذ قرابة 1.3 مليون زهرة، على حساب دار عطور.",
+   "One kilo of this flower's absolute takes about 1.3 million flowers, by one perfume house's count.",
+   "obl_dsm"
+  ],
+  "near": [
+   "في قارورة ماء الزهر، وفي الحلى والمشروبات اللي تنعمل فيه.",
+   "In a bottle of orange flower water, and in the sweets and drinks made with it.",
+   "obl_sabq"
+  ],
+  "myth": [
+   "تحسب ريحته في العطر من شجرة البرتقال اللي ناكله؟ المطلق يجي غالبًا من زهر النارنج، البرتقال المر.",
+   "Think it comes from the orange we eat? The absolute usually comes from the blossom of the bitter orange.",
+   "obl_dsm"
+  ],
+  "clues": [
+   [
+    "اسمي بالإسبانية كلمة عربية، ولي قرابة مع كلمة الحظ",
+    "My Spanish name is Arabic, and a cousin of the word for luck",
+    "obl_raez"
+   ],
+   [
+    "لبستني ملكة يوم عرسها، وقلّدوني بالشمع",
+    "A queen wore me at her wedding, and others copied me in wax",
+    "obl_asu"
+   ],
+   [
+    "ريحتي في الحلى، وقارورتي جنب قارورة ماء الورد",
+    "I scent sweets, and my bottle stands beside the rose water",
+    "obl_sabq"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "دار dsm-firmenich تقول إن المطلق يركب مع الياسمين في التركيبات الزهرية.",
+     "The house dsm-firmenich says the absolute combines well with jasmine in floral compositions."
+    ],
+    "key": "obl_dsm"
+   },
+   {
+    "id": "bergamot",
+    "why": [
+     "ونفس الدار تقول إنه يركب مع كل زيوت الحمضيات، والبرغموت منها.",
+     "The same house says it combines well with all citrus oils, and bergamot is one."
+    ],
+    "key": "obl_dsm"
+   }
+  ]
  }
 }

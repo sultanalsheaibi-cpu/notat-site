@@ -1035,6 +1035,58 @@
   }
  },
  {
+  "id": "orange-blossom",
+  "t": "زهر البرتقال",
+  "lat": "Orange blossom",
+  "d": "زهر النارنج الأبيض. منه ماء الزهر، ومنه مطلق ريحته دافية وحلوة فيها لمسة عسل.",
+  "src": [
+   [
+    "IFF, LMR Naturals (perfume house): Orange Flower Absolute Egypt",
+    "https://www.iff.com/?p=8903"
+   ],
+   [
+    "dsm-firmenich (perfume house): Orange Flower Tunisia Abs",
+    "https://studio.dsm-firmenich.com/product/orange-flower-tunisia-abs-pe-942790"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/orange-blossom.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantium",
+   "part": "الزهر",
+   "origin": "تونس والمغرب ومصر",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "petitgrain",
+  "t": "البيتي غران",
+  "lat": "Petitgrain",
+  "d": "زيت أخضر منعش يقطّرونه من ورق وأغصان النارنج، نفس الشجرة اللي زهرها يعطي النيرولي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × aurantium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59600-2"
+   ],
+   [
+    "Givaudan (perfume house): Petitgrain Oil Paraguay",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/petitgrain-oil-paraguay"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/petitgrain.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantium",
+   "part": "الورق والأغصان الصغيرة",
+   "origin": "جنوب الصين، وأكثر الزيت من باراغواي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "bitter-orange",
   "t": "البرتقال المر",
   "lat": "Bitter orange",

@@ -1035,6 +1035,58 @@
   }
  },
  {
+  "id": "orange-blossom",
+  "t": "Orange blossom",
+  "lat": "زهر البرتقال",
+  "d": "The white flower of the bitter orange. It gives orange flower water, and an absolute that smells warm and sweet with a touch of honey.",
+  "src": [
+   [
+    "IFF, LMR Naturals (perfume house): Orange Flower Absolute Egypt",
+    "https://www.iff.com/?p=8903"
+   ],
+   [
+    "dsm-firmenich (perfume house): Orange Flower Tunisia Abs",
+    "https://studio.dsm-firmenich.com/product/orange-flower-tunisia-abs-pe-942790"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/orange-blossom.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantium",
+   "part": "Flowers",
+   "origin": "Tunisia, Morocco and Egypt",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "petitgrain",
+  "t": "Petitgrain",
+  "lat": "البيتي غران",
+  "d": "A fresh green oil distilled from the leaves and twigs of bitter orange, the tree whose blossom gives neroli.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × aurantium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59600-2"
+   ],
+   [
+    "Givaudan (perfume house): Petitgrain Oil Paraguay",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/petitgrain-oil-paraguay"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/petitgrain.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantium",
+   "part": "Leaves and small twigs",
+   "origin": "Southern China; the oil mainly from Paraguay",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "bitter-orange",
   "t": "Bitter orange",
   "lat": "البرتقال المر",

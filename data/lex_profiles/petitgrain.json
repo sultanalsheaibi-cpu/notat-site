@@ -1,0 +1,154 @@
+{
+ "id": "petitgrain",
+ "src": [
+  [
+   "Première Peau (perfume house): Petitgrain (in Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/petitgrain"
+  ],
+  [
+   "Givaudan (perfume house): Petitgrain Oil Paraguay",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/petitgrain-oil-paraguay"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Petitgrain Bigarade Oil Tunisia",
+   "https://www.iff.com/scent/lmr-compendium/petitgrain-bigarade-oil-tunisia/"
+  ],
+  [
+   "ScenTree (perfumery database): Petitgrain bigarade oil",
+   "https://www.scentree.co/en/Petitgrain_bigarade_oil.html"
+  ],
+  [
+   "Lawrence (2003), Progress in Essential Oils: Petitgrain or Citrus Leaf Oils, Perfumer & Flavorist 28",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_28_03_054_34.pdf"
+  ],
+  [
+   "Sarrou et al. (2013), peel, flower and leaf oils of Citrus aurantium grown in Greece, Molecules 18",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6270488"
+  ],
+  [
+   "McNeil, citrus guide, University of California Agriculture and Natural Resources",
+   "https://ucanr.edu/sites/default/files/2025-07/mc%20neil%20citrus%20guide_1.pdf"
+  ],
+  [
+   "Olfactive Studio (perfume house): a visit to petitgrain growers in Paraguay, January 2023",
+   "https://www.olfactivestudio.com/blogs/news/petitgrain-in-the-shade-of-paraguays-orange-tree"
+  ],
+  [
+   "Boelens and van Gemert (1994), volatile nitrogen compounds, Perfumer & Flavorist 19",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9438.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Petitgrain Bigarade, Paraguay, organic",
+   "https://www.edenbotanicals.com/petitgrain-bigarade-paraguay-organic.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر من ورق وأغصان النارنج",
+  "Oil distilled from bitter orange leaves and twigs"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه: حمضيات فيها مرارة، حسب دار العطور Première Peau. [1] وشركة العطور IFF تقول إن زيت تونس بدايته منعشة وحمضية. [3]",
+   "Citrus with a bitter edge at first, says the perfume house Première Peau. [1] The fragrance company IFF finds a fresh, citrusy opening in the Tunisian oil. [3]"
+  ],
+  "heart": [
+   "بعد ساعات يطلع الأخضر والزهر، ومعهم أعشاب وخشب. [1] وGivaudan توصف الزيت كله بأنه أخضر وزهري وحلو، يذكّر بزهر البرتقال، وتحته خشب وأعشاب. [2]",
+   "After some hours green and floral notes come up, with herbs and wood. [1] Givaudan describes the oil as a whole as green, floral and sweet, recalling orange blossom, over wood and herbs. [2]"
+  ],
+  "base": [
+   "بعد أيام تبقى حلاوة أنشف من حلاوة زهر البرتقال. [1]",
+   "After some days a sweetness is left, drier than that of orange blossom. [1]"
+  ]
+ },
+ "lasting": [
+  "قرابة 20 ساعة على ورقة الشم للزيت بدون تخفيف، حسب Première Peau. وهي نفسها تلقى له أثر حلو بعد أيام، فخذ الرقم كتقدير. [1] وفي قاعدة ScenTree هو من نوتات البداية والوسط، يعني مو من اللي يبقى للآخر. [4]",
+  "About 20 hours on a blotter for the undiluted oil, says Première Peau. It also finds a sweet trace after days, so take the figure as an estimate. [1] The ScenTree database lists it as a top and heart note, not one of the last to leave. [4]"
+ ],
+ "part": {
+  "t": [
+   "الورق والأغصان الصغيرة",
+   "Leaves and small twigs"
+  ],
+  "d": [
+   "في ورق الحمضيات غدد زيت، مثل اللي في القشر. [7] وفي دراسة على شجر نارنج في اليونان، الورق الناضج أعطى زيت أكثر من الورق الجديد: 0.45 مقابل 0.27 مل من كل 100 غرام. [6]",
+   "Citrus leaves hold oil glands, as the rind does. [7] In a study of bitter orange trees in Greece, mature leaves gave more oil than new ones: 0.45 against 0.27 ml from every 100 g. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "أسيتات الليناليل",
+    "Linalyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "d": [
+    "أكثر مادة في زيت أوروبي: 50.81٪. [5] وفي زيت يوناني مقطّر في مختبر كانت 23.00٪ بس من الورق الناضج. [6] وهي موجودة في اللافندر بعد. [8]",
+    "The most abundant in a European oil: 50.81%. [5] In a Greek oil distilled in a laboratory it was only 23.00%, from mature leaves. [6] Lavender contains it too. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,66.8 L 55.5,90.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.5,90.0 L 91.5,74.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.0,94.1 L 90.7,81.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 91.5,74.4 L 123.0,97.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 123.0,97.6 L 158.9,81.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 158.9,81.9 L 190.5,105.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 190.5,105.2 L 222.0,128.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 190.5,105.2 L 167.2,136.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 167.2,136.8 L 182.9,172.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 174.0,137.5 L 188.3,170.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 190.5,105.2 L 208.5,80.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 220.2,74.4 L 252.7,78.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 249.4,77.7 L 262.7,108.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 254.7,75.3 L 268.1,105.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 252.7,78.1 L 276.0,46.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-1 atom-13' d='M 55.5,90.0 L 51.2,129.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 89.7,75.1 L 91.5,74.4 L 93.1,75.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 121.4,96.5 L 123.0,97.6 L 124.8,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.2,82.7 L 158.9,81.9 L 160.5,83.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.4,135.2 L 167.2,136.8 L 168.0,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.1,77.9 L 252.7,78.1 L 253.9,76.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 208.7 73.7\nQ 208.7 71.0, 210.0 69.5\nQ 211.3 68.1, 213.8 68.1\nQ 216.2 68.1, 217.5 69.5\nQ 218.9 71.0, 218.9 73.7\nQ 218.9 76.4, 217.5 77.9\nQ 216.2 79.5, 213.8 79.5\nQ 211.3 79.5, 210.0 77.9\nQ 208.7 76.4, 208.7 73.7\nM 213.8 78.2\nQ 215.5 78.2, 216.4 77.1\nQ 217.3 75.9, 217.3 73.7\nQ 217.3 71.5, 216.4 70.4\nQ 215.5 69.3, 213.8 69.3\nQ 212.1 69.3, 211.2 70.4\nQ 210.2 71.5, 210.2 73.7\nQ 210.2 75.9, 211.2 77.1\nQ 212.1 78.2, 213.8 78.2\n' fill='currentColor'/>\n<path class='atom-11' d='M 263.3 114.0\nQ 263.3 111.3, 264.6 109.9\nQ 265.9 108.4, 268.4 108.4\nQ 270.9 108.4, 272.2 109.9\nQ 273.5 111.3, 273.5 114.0\nQ 273.5 116.7, 272.2 118.2\nQ 270.8 119.8, 268.4 119.8\nQ 266.0 119.8, 264.6 118.2\nQ 263.3 116.7, 263.3 114.0\nM 268.4 118.5\nQ 270.1 118.5, 271.0 117.4\nQ 271.9 116.2, 271.9 114.0\nQ 271.9 111.8, 271.0 110.7\nQ 270.1 109.6, 268.4 109.6\nQ 266.7 109.6, 265.8 110.7\nQ 264.9 111.8, 264.9 114.0\nQ 264.9 116.3, 265.8 117.4\nQ 266.7 118.5, 268.4 118.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "26.62٪ من الزيت الأوروبي. [5] وفي اليوناني 58.21٪ من الورق الجديد، و36.03٪ من الناضج. [6]",
+    "26.62% of the European oil. [5] In the Greek one, 58.21% from new leaves and 36.03% from mature ones. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا تربينيول",
+    "alpha-Terpineol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1=CCC(CC1)C(C)(C)O",
+   "d": [
+    "5.10٪ من الزيت الأوروبي. [5]",
+    "5.10% of the European oil. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,109.6 L 229.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 229.4,109.6 L 206.1,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 221.3,109.6 L 202.1,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 206.1,69.3 L 159.5,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 159.5,69.3 L 136.3,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 136.3,109.6 L 159.5,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 159.5,149.9 L 206.1,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 136.3,109.6 L 89.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 89.7,109.6 L 89.7,156.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 89.7,109.6 L 89.7,63.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 89.7,109.6 L 50.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-1' d='M 206.1,149.9 L 229.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 207.3,71.3 L 206.1,69.3 L 203.8,69.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 161.9,69.3 L 159.5,69.3 L 158.4,71.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.4,147.9 L 159.5,149.9 L 161.9,149.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.8,149.9 L 206.1,149.9 L 207.3,147.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 24.0 103.1\nL 25.8 103.1\nL 25.8 108.7\nL 32.5 108.7\nL 32.5 103.1\nL 34.3 103.1\nL 34.3 116.3\nL 32.5 116.3\nL 32.5 110.2\nL 25.8 110.2\nL 25.8 116.3\nL 24.0 116.3\nL 24.0 103.1\n' fill='currentColor'/>\n<path class='atom-10' d='M 37.0 109.6\nQ 37.0 106.5, 38.6 104.7\nQ 40.2 102.9, 43.1 102.9\nQ 46.0 102.9, 47.6 104.7\nQ 49.1 106.5, 49.1 109.6\nQ 49.1 112.8, 47.6 114.7\nQ 46.0 116.5, 43.1 116.5\nQ 40.2 116.5, 38.6 114.7\nQ 37.0 112.9, 37.0 109.6\nM 43.1 115.0\nQ 45.1 115.0, 46.2 113.6\nQ 47.3 112.3, 47.3 109.6\nQ 47.3 107.0, 46.2 105.7\nQ 45.1 104.4, 43.1 104.4\nQ 41.1 104.4, 40.0 105.7\nQ 38.9 107.0, 38.9 109.6\nQ 38.9 112.3, 40.0 113.6\nQ 41.1 115.0, 43.1 115.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "هذي أكثر المواد كمية، بس مو شرط إنها أقواها ريحة. وفيه ورقة علمية من 1994 ترجع ريحة الورق الأخضر لعايلة مواد ثانية اسمها ميثوكسي بيرازين. [9]",
+  "These are the most abundant, not necessarily the strongest smelling. A 1994 paper credits the leafy green note to other compounds, the methoxypyrazines. [9]"
+ ],
+ "price": {
+  "fig": "US$506",
+  "unit": [
+   "للكيلو، زيت عضوي، سعر التجزئة",
+   "per kilo, organic oil, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو الورق. هذا سعر عبوة الكيلو عند Eden Botanicals، زيت عضوي من باراغواي، بالدولار الأمريكي، والصفحة ما تذكر الضريبة. [10]",
+   "The price of the oil, not the leaves. List price of a 1 kg pack at Eden Botanicals: organic, from Paraguay, in US dollars, with no mention of tax. [10]"
+  ],
+  "trade": [
+   "هذا للي يشتري عبوة وحدة. أما في السوق العالمي فقرابة 50 دولار للكيلو، حسب Olfactive Studio بعد زيارة في 2023. [8]",
+   "That is for a buyer of a single pack. On the international market it is about $50 per kilo, according to Olfactive Studio after a visit in 2023. [8]"
+  ],
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومنتجات التجميل. ما لقينا حد لهالزيت نفسه عند IFRA، لكن بعض المواد اللي داخله لها شروط يتبعها المصنّع.\nفي IFRA، التعديل 51: الزيوت الغنية باللينالول لازم تكون قيمة البيروكسيد فيها أقل من 20 مليمول في اللتر، عشان ما تتأكسد. [11] والجيرانيول، وهو 2.24٪ من زيت أوروبي، [5] حده 4.7٪ من العطر الجاهز كله. [11] ومادة methyl N-methylanthranilate حدها 0.10٪ من العطر الجاهز، لأنها ممكن تسبب تفاعل على الجلد مع الضوء. [11] لقوا منها كميات من أثر بسيط لين 0.14٪ في خمس عينات إيطالية، و2.51٪ في دراسة من 1968. [5] وهالحدّين للفئة 4 عند IFRA، يعني العطور، وباقي المنتجات لها حدود ثانية. [11]\nوفي الاتحاد الأوروبي ينكتب على الملصق اللينالول وأسيتات الليناليل والتربينيول والجيرانيول وأسيتات الجيرانيل والليمونين، إذا زاد الواحد منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وmethyl N-methylanthranilate ما تزيد عن 0.1٪ في منتج يبقى على البشرة، و0.2٪ في منتج ينغسل، وممنوعة في واقي الشمس والمنتجات اللي تبقى على البشرة وتنباع للتعرّض للأشعة فوق البنفسجية، الطبيعية أو الصناعية. [12]\nوكل هالمواد في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. وزيت ورق النارنج نفسه ما لقيناه فيها باسمه. [13]",
+  "This concerns perfume and cosmetics. We found no limit for this oil itself from IFRA, but some of the compounds in it carry conditions that makers follow.\nIn IFRA's 51st Amendment, oils rich in linalool must keep a peroxide value below 20 millimoles per litre, to guard against oxidation. [11] Geraniol, 2.24% of a European oil, [5] is limited to 4.7% of the whole finished perfume. [11] Methyl N-methylanthranilate is limited to 0.10% of the finished perfume because it can cause a skin reaction in light. [11] It was found from a trace to 0.14% in five Italian samples, and at 2.51% in a 1968 study. [5] Both limits are for IFRA's category 4, perfumes; other products have their own. [11]\nIn the EU, linalool, linalyl acetate, terpineol, geraniol, geranyl acetate and limonene must each be named on the label above 0.001% in leave-on products or 0.01% in rinse-off ones. Methyl N-methylanthranilate may not pass 0.1% in leave-on products or 0.2% in rinse-off ones, and it is banned in leave-on sunscreens and in leave-on products sold for exposure to natural or artificial UV light. [12]\nAll of these are on the Saudi Food and Drug Authority's list of restricted substances. The leaf oil itself we did not find there by name. [13]"
+ ]
+}
