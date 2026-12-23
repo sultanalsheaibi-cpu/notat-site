@@ -533,5 +533,101 @@
     "key": "iso_ed"
    }
   ]
+ },
+ "orange": {
+  "hook": [
+   "رشة زيت من قشر برتقالة تعدّت سرعتها 100 كيلو في الساعة.",
+   "A spray of oil from an orange peel has topped 100 kilometres per hour.",
+   "ora_smi"
+  ],
+  "near": [
+   "قبل ما ترمي القشرة، اثنها بعيد عن عيونك وشم الرذاذ. هذا هو زيت البرتقال نفسه.",
+   "Before you throw the peel away, bend it, away from your eyes, and smell the mist. That is orange oil itself.",
+   "ora_smi"
+  ],
+  "myth": [
+   "تحسب الصرة في أبو صرة شكل وبس؟ هي ثمرة ثانية صغيرة في طرف الكبيرة.",
+   "Think the navel is only a shape? It is a second, tiny fruit at the tip of the big one.",
+   "ora_ucr"
+  ],
+  "clues": [
+   [
+    "يعصروني عشان الكاس، وعطري يطلع من اللي ينرمي",
+    "I am squeezed for the glass, and my scent comes from what is thrown away",
+    "ora_ife"
+   ],
+   [
+    "إذا رشّيت زيتي على بالونة موية ممكن تفقع",
+    "Spray my oil on a water balloon and it may pop",
+    "ora_chx"
+   ],
+   [
+    "اسمي بالعربي على اسم بلد في أوروبا",
+    "In Arabic I am named after a country in Europe",
+    "ora_mei"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "دار العطور dsm-firmenich تقول إنه يركب مع اللافندر والبهارات والحمضيات الثانية.",
+     "The perfume house dsm-firmenich says it blends well with lavender, spices and other citrus."
+    ],
+    "key": "ora_dsm"
+   }
+  ]
+ },
+ "bitter-orange": {
+  "hook": [
+   "كلمة orange الإنجليزية جاية من كلمة عربية: «نارنج»، يعني البرتقال المر.",
+   "The English word orange comes from an Arabic one: naranj, the bitter orange.",
+   "bor_ety"
+  ],
+  "near": [
+   "في مربى المرملاد، إذا مكتوب عليه Seville. هذا أكبر استعمال لبرتقال إشبيلية المر.",
+   "In marmalade, if the jar says Seville. That is the biggest use for Seville oranges.",
+   "bor_bri"
+  ],
+  "myth": [
+   "تحسب إن أوروبا عرفت البرتقال الحلو أول؟ لا، المر وصل إيطاليا قبله بقرون.",
+   "Think Europe knew the sweet orange first? No, the bitter one reached Italy centuries earlier.",
+   "bor_ety"
+  ],
+  "clues": [
+   [
+    "دخلت مرارتي المختبر، وطلعت أحلى من السكر",
+    "My bitterness went into a laboratory and came out sweeter than sugar",
+    "bor_bri"
+   ],
+   [
+    "من زهري زيت، ومن قشري زيت، ومن أغصاني زيت",
+    "One oil from my flowers, one from my peel, one from my twigs",
+    "bor_sc"
+   ],
+   [
+    "شكلي يغريك تاكلني، بس أحلى ما أكون مربى",
+    "I look tempting, but I am better as jam",
+    "bor_kewp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "Arctander يعدّ اللافندر من المواد اللي تركب معه.",
+     "Arctander lists lavender among the materials it blends well with."
+    ],
+    "key": "bor_arc"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "اللابدانوم راتنج، وArctander يحطه في نفس القائمة.",
+     "Labdanum, a resin, is on Arctander's list too."
+    ],
+    "key": "bor_arc"
+   }
+  ]
  }
 }

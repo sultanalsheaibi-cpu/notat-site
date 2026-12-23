@@ -847,6 +847,51 @@
    "kind": "molecule",
    "alt": "iso e super isoe super iso-e-super iso e supper isoesuper iso super isocyclemone OTNE molecule 01 molecule 1 موليكيول موليكيول 01 آيزو إي سوبر ايزو اي سوبر أيزو إي سوبر ايزو إي سوبر إيزو إي سوبر إيزو سوبر ايزو سوبر ايسو اي سوبر Tetramethyl acetyloctahydronaphthalenes 54464-57-2 54464-59-4 68155-66-8 68155-67-9",
    "film": []
+  },
+  "orange": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "press"
+   ],
+   "reg": [
+    "americas",
+    "med",
+    "arabia"
+   ],
+   "land": [
+    "البرازيل وإسبانيا",
+    "Brazil and Spain"
+   ],
+   "kind": "natural",
+   "alt": "orange sweet orange oranje ornge naranja dulce arancia dolce orange douce citrus sinensis citrus aurantium dulcis navel valencia blood orange برتقال البرتقال برتقالة برتقان برتكان بورتقال برتقال حلو ابو صره أبو صرة ابو سرة أبو سرة برتقال سكري برتقال دموي برتقال صيفي فالنسيا قشر برتقال زيت برتقال حمضيات 8008-57-9 8028-48-6",
+   "film": []
+  },
+  "bitter-orange": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "press"
+   ],
+   "reg": [
+    "med",
+    "americas"
+   ],
+   "land": [
+    "مصر وإيطاليا والبرازيل",
+    "Egypt, Italy and Brazil"
+   ],
+   "kind": "natural",
+   "alt": "bitter orange bitter orange oil sour orange seville orange bigarade orange amere orange amère naranja amarga arancia amara bigarrade naranj narenj citrus aurantium amara marmalade curacao daidai برتقال مر البرتقال المر برتقال المر نارنج النارنج نارنجي نارج لارنج ارنج برتقال حامض برتقال اشبيلية ابو صفير بوصفير خشخاش بيغاراد بيجاراد زيت قشر البرتقال المر مرملاد حمضيات 68916-04-1 72968-50-4",
+   "film": []
   }
  }
 }

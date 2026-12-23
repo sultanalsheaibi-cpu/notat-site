@@ -1005,6 +1005,32 @@
   }
  },
  {
+  "id": "bitter-orange",
+  "t": "Bitter orange",
+  "lat": "البرتقال المر",
+  "d": "The fruit of the naranj tree, a hybrid of pomelo and mandarin; its peel is pressed for a fresh, dry oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × aurantium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59600-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bitter Orange Oil",
+    "https://arctanderonline.com/material/ARC-0375"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bitter-orange.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × aurantium",
+   "part": "Fruit peel",
+   "origin": "A hybrid known only in cultivation, originally from southern China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "bergamot",
   "t": "Bergamot",
   "lat": "البرغموت",
@@ -1052,6 +1078,32 @@
    "sci": "Citrus × limon",
    "part": "Peel",
    "origin": "A cultivated hybrid",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "orange",
+  "t": "Orange",
+  "lat": "البرتقال",
+  "d": "A sweet citrus fruit whose peel is pressed for a juicy oil that opens a perfume.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × aurantium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59600-2"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Orange Oil CP Spain",
+    "https://www.iff.com/scent/lmr-compendium/orange-oil-cp-spain/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/orange.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × sinensis",
+   "part": "Peel",
+   "origin": "Southern China",
    "steps": [],
    "src": []
   }

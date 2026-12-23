@@ -241,5 +241,23 @@
    "شجرة تشبه النخلة، وعطرها من الشجرة الذكر",
    "A palm-like tree with scented male flowers only"
   ]
+ },
+ {
+  "id": "orange",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "اثنِ قشري وأرشّ عليك عطري",
+   "Bend my peel and I spray my scent"
+  ]
+ },
+ {
+  "id": "bitter-orange",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "زهري وقشري وأغصاني، ثلاثة زيوت من شجرة وحدة",
+   "Flower, peel and twig: three oils, one tree"
+  ]
  }
 ]

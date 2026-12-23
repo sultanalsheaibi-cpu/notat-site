@@ -1,0 +1,159 @@
+{
+ "id": "orange",
+ "src": [
+  [
+   "IFF, LMR Compendium (perfume house): Orange Oil CP Spain",
+   "https://www.iff.com/scent/lmr-compendium/orange-oil-cp-spain/"
+  ],
+  [
+   "Première Peau (perfume house): Orange",
+   "https://premierepeau.com/pages/glossary-terms/orange"
+  ],
+  [
+   "ScenTree (perfumery database): Orange, cold pressed (sweet)",
+   "https://www.scentree.co/en/Orange_cold_pressed_(Sweet).html"
+  ],
+  [
+   "Première Peau (perfume house): Blood Orange",
+   "https://premierepeau.com/pages/glossary-terms/blood-orange"
+  ],
+  [
+   "Smith et al. (2018), High-speed microjets from citrus oil glands, PNAS",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042112"
+  ],
+  [
+   "Qiao et al. (2008), aroma compounds in the juice and peel oil of Jinchen sweet orange, Molecules 13",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245415"
+  ],
+  [
+   "Högnadóttir and Rouseff (2003), aroma active compounds in orange essence oil, J. Chromatography A 998",
+   "https://diverdi.colostate.edu/C431/experiments/gas%20chromatography%20and%20the%20smelloscope/references/j_chromat_a_2003_v998_p201.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Orange, Sweet, Organic",
+   "https://www.edenbotanicals.com/orange-sweet-organic.html"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Orange Australian Essential Oil",
+   "https://www.newdirections.com.au/1-Kg-Orange-Australian-Essential-Oil"
+  ],
+  [
+   "US Food and Drug Administration (FDA): Aromatherapy",
+   "https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "زيت القشر المعصور على البارد",
+  "Cold-pressed peel oil"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه برتقال منعش، على كلام دار العطور Première Peau. [2] ودار IFF تقول إن زيتها الإسباني عصيري وحلو، ويذكّرك ببرتقالة توّك قشّرتها. [1]",
+   "It opens as fresh orange, says the perfume house Première Peau. [2] IFF finds its Spanish oil juicy and sweet, a reminder of an orange you have just peeled. [1]"
+  ],
+  "heart": [
+   "بعد ساعات تصير عصيرية وحلوة، على كلام Première Peau. [2]",
+   "After a few hours it turns juicy and sweet, says Première Peau. [2]"
+  ],
+  "base": [
+   "بعد أيام تبقى ريحة القشر، ومعها شوي زهر وخشب ولمسة دهنية، على كلام Première Peau. [2]",
+   "After a few days a smell of peel is left, with a little flower and wood and a fatty touch, says Première Peau. [2]"
+  ]
+ },
+ "lasting": [
+  "دار Première Peau تقول إن زيت البرتقال الصافي يثبت 17 ساعة، بس نفس الصفحة تصف ريحته بعد أيام، وما شرحت الفرق ولا كيف قاسوها. [2] والبرتقال الدموي عندها 139 ساعة. [4] وما لقينا رقم لثباته داخل عطر جاهز. وتقول ScenTree، قاعدة بيانات المواد العطرية، إن الحمضيات تضعف داخل العطر نفسه مع مرور الوقت. [3]",
+  "Première Peau gives 17 hours for pure orange oil, but the same page describes its smell after days, and explains neither the gap nor how it was measured. [2] For blood orange it gives 139 hours. [4] We found no figure for how long it lasts in a finished perfume. The ScenTree database says citrus notes tend to fade in perfumes as time passes. [3]"
+ ],
+ "part": {
+  "t": [
+   "قشر الثمرة",
+   "The peel of the fruit"
+  ],
+  "d": [
+   "الزيت محبوس في غدد صغيرة تحت سطح القشر الملوّن، وتنفجر لبرا إذا انثنى القشر. [5]",
+   "The oil is held in small glands under the coloured skin of the peel, and they burst outwards when the peel is bent. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "ريحته زهرية. [7] ولما الباحثين فصلوا زيت قشر برتقال صيني اسمه جينتشن لمواده، وشمّوها وحدة وحدة، أخذ أعلى درجة: 3.9 من 4. [6]",
+    "It smells floral. [7] When researchers split the peel oil of a Chinese orange called Jinchen into its compounds and sniffed them one by one, it scored highest: 3.9 out of 4. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الديكانال",
+    "Decanal"
+   ],
+   "f": "C10H20O",
+   "smiles": "CCCCCCCCCC=O",
+   "d": [
+    "ريحته قريبة من الليمون، وفيها لمسة دهنية. [7] ومن أقوى ثلاث مواد في نفس الاختبار: 3.6 من 4. [6]",
+    "It smells close to lemon, with something fatty in it. [7] One of the three strongest in the same test: 3.6 out of 4. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,113.7 L 48.9,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 48.9,99.3 L 73.9,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 73.9,113.7 L 98.8,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 98.8,99.3 L 123.7,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 123.7,113.7 L 148.7,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 148.7,99.3 L 173.6,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 173.6,113.7 L 198.5,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 198.5,99.3 L 223.5,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 223.5,113.7 L 248.4,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 248.4,99.3 L 268.6,111.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 248.4,104.3 L 266.5,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 47.7,100.1 L 48.9,99.3 L 50.2,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 72.6,113.0 L 73.9,113.7 L 75.1,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 97.6,100.1 L 98.8,99.3 L 100.0,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.5,113.0 L 123.7,113.7 L 125.0,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.4,100.1 L 148.7,99.3 L 149.9,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.4,113.0 L 173.6,113.7 L 174.8,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 197.3,100.1 L 198.5,99.3 L 199.8,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 222.2,113.0 L 223.5,113.7 L 224.7,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 247.2,100.1 L 248.4,99.3 L 249.4,99.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 268.5 115.6\nQ 268.5 113.7, 269.5 112.6\nQ 270.4 111.5, 272.3 111.5\nQ 274.1 111.5, 275.0 112.6\nQ 276.0 113.7, 276.0 115.6\nQ 276.0 117.6, 275.0 118.7\nQ 274.0 119.9, 272.3 119.9\nQ 270.5 119.9, 269.5 118.7\nQ 268.5 117.6, 268.5 115.6\nM 272.3 118.9\nQ 273.5 118.9, 274.2 118.1\nQ 274.8 117.3, 274.8 115.6\nQ 274.8 114.0, 274.2 113.2\nQ 273.5 112.4, 272.3 112.4\nQ 271.0 112.4, 270.3 113.2\nQ 269.7 114.0, 269.7 115.6\nQ 269.7 117.3, 270.3 118.1\nQ 271.0 118.9, 272.3 118.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "ريحته بين الليمون والنعناع والبرتقال. وهو أكثر مادة في الزيت، قرابة 91٪ من زيت قشر جينتشن، ومع كذا درجته في الشم 2.5 من 4. [6]",
+    "It smells of lemon, mint and orange. It is the most abundant compound, about 91% of the Jinchen peel oil, yet it scored only 2.5 out of 4 for smell. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 266.4,108.6 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 215.4,108.6 L 189.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.6,108.6 L 185.5,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 189.9,64.5 L 138.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.9,64.5 L 113.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.4,108.6 L 138.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,152.8 L 189.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 113.4,108.6 L 62.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.2,104.8 L 33.6,150.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.8,108.6 L 40.2,154.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 62.4,108.6 L 36.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 189.9,152.8 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 191.2,66.7 L 189.9,64.5 L 187.4,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.5,64.5 L 138.9,64.5 L 137.6,66.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.6,150.6 L 138.9,152.8 L 141.5,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.4,152.8 L 189.9,152.8 L 191.2,150.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 65.0,108.6 L 62.4,108.6 L 61.1,106.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "النسب تختلف من زيت لزيت: في زيت ثاني، يطلع وقت تركيز العصير، كان الليمونين 94.5٪. [7]",
+  "Figures differ from oil to oil: in another one, recovered while juice is concentrated, limonene was 94.5%. [7]"
+ ],
+ "price": {
+  "fig": "US$104.25 / A$79.20",
+  "by": [
+   "Eden Botanicals (عضوي / organic)",
+   "New Directions Australia (أسترالي / Australian)"
+  ],
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت مو سعر الفاكهة. هذا سعر عبوة الكيلو من المعصور على البارد عند بائعين: Eden Botanicals بالدولار الأمريكي، والصفحة ما تذكر الضريبة، والمنشأ مكتوب «متنوع». [8] وNew Directions بالدولار الأسترالي، والسعر شامل ضريبة المبيعات الأسترالية (GST)، وما تنضاف على الطلبات من برا أستراليا. [9]",
+   "This is the price of the oil, not of the fruit. Two list prices for a 1 kg pack of cold-pressed oil: Eden Botanicals, in US dollars, with no mention of tax and the origin given as \"various\". [8] New Directions, in Australian dollars, including the Australian sales tax (GST), which is not charged on international orders. [9]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام يخص العطور ومستحضرات التجميل، مو أكل البرتقال. وتقول هيئة الغذاء والدواء الأمريكية (FDA) إن بعض زيوت الحمضيات الآمنة في الأكل ممكن تضر في مستحضرات التجميل، خصوصًا على بشرة تتعرض للشمس. وهذا كلام عام عن الحمضيات، مو عن البرتقال الحلو بالذات. [10]\nفي التعديل 51 من معايير IFRA، ما لقينا زيت قشر البرتقال الحلو باسمه. اللي له حد هو زيت قشر النارنج، البرتقال المر: 1.25٪ من العطر الجاهز كله (الفئة 4 عندهم). والليمونين، أكثر مادة في الزيت، له حد للأكسدة يشمل الزيوت الغنية فيه: قيمة البيروكسيد أقل من 20 مليمول في اللتر. [11]\nوفي الاتحاد الأوروبي، لازم ينكتب زيت قشر البرتقال والليمونين على الملصق، كل واحد منهم إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [12]\nوالاثنين في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [13] والفوروكومارينات، وهي مواد تتفاعل مع الشمس، محظورة في مستحضرات التجميل إلا الموجود منها طبيعيًا في الزيوت، في الاتحاد الأوروبي [12] وفي السعودية. [14] وفي واقي الشمس ومنتجات التسمير لازم تكون أقل من 1 ملغم في الكيلو عند الجهتين. [12] [14]",
+  "This concerns perfume and cosmetics, not eating oranges. The US Food and Drug Administration (FDA) says that certain citrus oils used safely in food can be harmful in cosmetics, above all on skin exposed to the sun. That is about citrus oils in general, not sweet orange in particular. [10]\nIn the 51st Amendment of the IFRA Standards we did not find sweet orange peel oil by name. The one with a limit is the peel oil of bitter orange: 1.25% of the whole finished perfume (its category 4). Limonene, the main compound in the oil, has an oxidation limit that also covers oils rich in it: a peroxide value below 20 millimoles per litre. [11]\nIn the EU, orange peel oil and limonene must each be named on the label above 0.001% in leave-on products or 0.01% in rinse-off ones. [12]\nBoth are on the Saudi Food and Drug Authority's list of restricted substances. [13] Furocoumarins, compounds that react with sunlight, are banned in cosmetics except for what natural oils normally contain, in the EU [12] and in Saudi Arabia. [14] In sunscreens and tanning products both require them to be below 1 mg per kilo. [12] [14]"
+ ]
+}
