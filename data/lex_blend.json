@@ -898,5 +898,50 @@
    "مادة خام من مصانع الورق، وريحتي غسيل نظيف",
    "From paper mills, yet I smell of laundry"
   ]
+ },
+ {
+  "id": "cocoa",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "قبل التحميص ريحتي خل وعرق",
+   "Before roasting I smell of vinegar and sweat"
+  ]
+ },
+ {
+  "id": "hay",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ما أفوح إلا بعد ما يقصّوني وأنشف",
+   "I smell sweet only once cut and dried"
+  ]
+ },
+ {
+  "id": "beeswax",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أضوي وأعطّر، وبدايتي قشور صغيرة",
+   "I give light and scent, born as scales"
+  ]
+ },
+ {
+  "id": "seaweed",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "من رمادي طلع بخار بنفسجي اسمه اليود",
+   "From my ash rose a violet vapour: iodine"
+  ]
+ },
+ {
+  "id": "ethylene-brassylate",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "مسك خرج من مختبر النايلون",
+   "A musk from the nylon laboratory"
+  ]
  }
 ]

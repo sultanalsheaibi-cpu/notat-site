@@ -1,0 +1,163 @@
+{
+ "id": "tolu-balsam",
+ "src": [
+  [
+   "Première Peau (perfume house), glossary: Tolu Balsam",
+   "https://premierepeau.com/pages/glossary-terms/tolu-balsam"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tolu Balsam, pp. 444-446",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  [
+   "Fraterworks (seller): Tolu Balsam Resinoid 50% TEC",
+   "https://fraterworks.com/products/tolu-balsam-resinoid"
+  ],
+  [
+   "Greenish, A Text Book of Materia Medica: Balsam of Tolu",
+   "https://chestofbooks.com/health/materia-medica-drugs/Textbook-Materia-Medica/Balsam-Of-Tolu-Balsamum-Tolutanum.html"
+  ],
+  [
+   "Boelens, de Rijke and Haring (1981/82), Studies of some balsamics in perfumery, Perfumer & Flavorist 6",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/04/pf.8152.pdf"
+  ],
+  [
+   "British Pharmaceutical Codex (1911): Balsamum Tolutanum",
+   "https://www.henriettes-herb.com/eclectic/bpc1911/myroxylon-tolu.html"
+  ],
+  [
+   "ScenTree (perfumery database): Tolu balsam resinoid",
+   "https://www.scentree.co/en/Tolu_balsam_resinoid.html"
+  ],
+  [
+   "Hermitage Oils (seller): Balsam Tolu Absolute",
+   "https://hermitageoils.com/product/balsam-tolu-absolute/"
+  ],
+  [
+   "Holyart (seller): Tolu balsam 1 kg",
+   "https://www.holyart.co.uk/consumable-material-consumables/incenses/tolu-balsam-1-kg"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=8"
+  ],
+  [
+   "SFDA: قائمة المواد المحظورة (prohibited cosmetic substances, in Arabic), page 113",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList?page=113"
+  ],
+  [
+   "ScenTree (perfumery database): Cinnamaldehyde",
+   "https://www.scentree.co/en/Cinnamaldehyde.html"
+  ],
+  [
+   "PubChem: GHS hazard statements (UN classification)",
+   "https://pubchem.ncbi.nlm.nih.gov/ghs/"
+  ]
+ ],
+ "form": [
+  "المُطلَق (absolute)، يعني خلاصة صافية يطلّعونها من البلسم بالكحول",
+  "The absolute, a clean extract drawn from the balsam with alcohol"
+ ],
+ "layers": {
+  "top": [
+   "حلاوة قريبة من الفانيلا، حسب وصف دار Première Peau. [1]",
+   "A sweetness close to vanilla, according to the house Première Peau. [1]"
+  ],
+  "heart": [
+   "بعد ساعات تطلع القرفة، ومعها بلسم حلو وخشب دافي. [1]",
+   "After some hours cinnamon comes up, with sweet balsam and warm wood. [1]"
+  ],
+  "base": [
+   "بعد أيام تهدا الحلاوة وتبقى ريحة راتنج ثابتة. [1] وArctander، خبير المواد العطرية، يلقى في البلسم الخام لمسة زهور خفيفة وفانيلا في الخلفية. [2]",
+   "After some days the sweetness settles into a lasting resin smell. [1] In the crude balsam Arctander finds a faint floral touch with vanilla in the background. [2]"
+  ]
+ },
+ "lasting": [
+  "أكثر من 400 ساعة على ورقة التجربة، حسب المتجر Fraterworks. والرقم مو عن المُطلَق، هو عن خلاصة ثانية اسمها الرزينويد، يطلّعونها بمذيب، ومخففة إلى النصف. [3]",
+  "More than 400 hours on a smelling strip, according to the seller Fraterworks. The figure is not for the absolute but for another solvent extract, the resinoid, diluted by half. [3]"
+ ],
+ "part": {
+  "t": [
+   "خشب الجذع بعد ما ينجرح",
+   "The wood of the trunk, once cut"
+  ],
+  "d": [
+   "الغالب إن البلسم يتكوّن في خشب الجذع الجديد بعد الجرح، مو في القشرة. [4]",
+   "The balsam probably forms in the new wood of the trunk after the cut, not in the bark. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الفانيلين",
+    "Vanillin"
+   ],
+   "f": "C8H8O3",
+   "smiles": "COC1=C(C=CC(=C1)C=O)O",
+   "d": [
+    "المادة اللي تعطي الفانيلا ريحتها. كميتها في البلسم قليلة، 0.05٪ في مرجع من 1911، [6] لكن Boelens وزملاه، وهم باحثين في العطور، يقولون إنها مهمة لحلاوة أنواع البلسم اللي درسوها، ومنها التولو. [5]",
+    "The compound that gives vanilla its smell. There is little of it in the balsam, 0.05% in a 1911 reference, [6] yet the perfume researchers Boelens and colleagues call it important to the sweetness of the balsams they studied, tolu among them. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 254.1,189.7 L 253.6,148.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 245.2,134.1 L 209.0,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 209.0,113.8 L 208.4,62.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 201.3,109.5 L 200.8,67.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 208.4,62.8 L 163.9,37.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 163.9,37.9 L 120.0,63.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.0,46.7 L 127.8,68.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 120.0,63.9 L 120.7,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 120.7,114.9 L 165.2,139.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 128.3,110.4 L 165.1,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 120.7,114.9 L 76.8,141.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 76.8,141.0 L 40.7,120.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 76.7,132.1 L 44.4,114.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-3 atom-10' d='M 208.4,62.8 L 243.9,41.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-2' d='M 165.2,139.9 L 209.0,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 166.1,39.1 L 163.9,37.9 L 161.7,39.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.2,62.6 L 120.0,63.9 L 120.1,66.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 162.9,138.6 L 165.2,139.9 L 167.4,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 79.0,139.7 L 76.8,141.0 L 75.0,140.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 246.9 138.8\nQ 246.9 135.3, 248.6 133.4\nQ 250.3 131.4, 253.5 131.4\nQ 256.7 131.4, 258.4 133.4\nQ 260.1 135.3, 260.1 138.8\nQ 260.1 142.3, 258.4 144.3\nQ 256.7 146.3, 253.5 146.3\nQ 250.3 146.3, 248.6 144.3\nQ 246.9 142.3, 246.9 138.8\nM 253.5 144.6\nQ 255.7 144.6, 256.9 143.2\nQ 258.1 141.7, 258.1 138.8\nQ 258.1 136.0, 256.9 134.5\nQ 255.7 133.1, 253.5 133.1\nQ 251.3 133.1, 250.1 134.5\nQ 248.9 135.9, 248.9 138.8\nQ 248.9 141.7, 250.1 143.2\nQ 251.3 144.6, 253.5 144.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 27.6 112.7\nQ 27.6 109.3, 29.3 107.3\nQ 31.0 105.4, 34.2 105.4\nQ 37.4 105.4, 39.1 107.3\nQ 40.9 109.3, 40.9 112.7\nQ 40.9 116.2, 39.1 118.2\nQ 37.4 120.2, 34.2 120.2\nQ 31.0 120.2, 29.3 118.2\nQ 27.6 116.3, 27.6 112.7\nM 34.2 118.6\nQ 36.4 118.6, 37.6 117.1\nQ 38.8 115.6, 38.8 112.7\nQ 38.8 109.9, 37.6 108.5\nQ 36.4 107.0, 34.2 107.0\nQ 32.0 107.0, 30.8 108.4\nQ 29.6 109.9, 29.6 112.7\nQ 29.6 115.6, 30.8 117.1\nQ 32.0 118.6, 34.2 118.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 245.6 36.8\nQ 245.6 33.3, 247.3 31.4\nQ 249.0 29.5, 252.2 29.5\nQ 255.4 29.5, 257.1 31.4\nQ 258.8 33.3, 258.8 36.8\nQ 258.8 40.3, 257.1 42.3\nQ 255.4 44.3, 252.2 44.3\nQ 249.0 44.3, 247.3 42.3\nQ 245.6 40.3, 245.6 36.8\nM 252.2 42.7\nQ 254.4 42.7, 255.6 41.2\nQ 256.8 39.7, 256.8 36.8\nQ 256.8 34.0, 255.6 32.5\nQ 254.4 31.1, 252.2 31.1\nQ 250.0 31.1, 248.8 32.5\nQ 247.6 33.9, 247.6 36.8\nQ 247.6 39.7, 248.8 41.2\nQ 250.0 42.7, 252.2 42.7\n' fill='currentColor'/>\n<path class='atom-10' d='M 261.1 29.6\nL 263.1 29.6\nL 263.1 35.8\nL 270.4 35.8\nL 270.4 29.6\nL 272.4 29.6\nL 272.4 44.1\nL 270.4 44.1\nL 270.4 37.4\nL 263.1 37.4\nL 263.1 44.1\nL 261.1 44.1\nL 261.1 29.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "بنزوات البنزيل",
+    "Benzyl benzoate"
+   ],
+   "f": "C14H12O2",
+   "smiles": "O=C(OCc1ccccc1)c1ccccc1",
+   "d": [
+    "أكثر مادة في الرزينويد، من 50 إلى 55٪ حسب ScenTree. [7] وريحتها لحالها خفيفة: ستة من صنّاع العطور شمّوا الاثنين وعطوا درجة من 9 لقوة الريحة البلسمية: 3 لهالمادة، و8 لبلسم التولو. [5]",
+    "The most abundant in the resinoid, 50 to 55% at ScenTree. [7] On its own it smells light: six perfumers rated balsamic strength out of 9, giving it 3 and tolu balsam 8. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 114.6,155.5 L 115.2,124.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 120.0,155.6 L 120.6,124.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 117.9,125.7 L 143.7,111.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 155.6,111.7 L 180.7,126.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 180.7,126.9 L 212.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 212.5,109.3 L 243.6,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 218.0,106.3 L 243.7,121.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 243.6,128.0 L 275.3,110.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 275.3,110.5 L 276.0,74.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 269.9,107.3 L 270.5,77.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 276.0,74.2 L 244.9,55.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 244.9,55.5 L 213.2,73.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 244.8,61.8 L 218.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 117.9,125.7 L 86.8,106.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 86.8,106.9 L 87.5,70.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 81.4,103.7 L 82.0,73.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 87.5,70.6 L 56.4,51.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 56.4,51.9 L 24.7,69.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 56.3,58.2 L 30.1,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 24.7,69.5 L 24.0,105.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 24.0,105.7 L 55.1,124.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 29.5,102.7 L 55.2,118.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-9 atom-4' d='M 213.2,73.0 L 212.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-15 atom-10' d='M 55.1,124.5 L 86.8,106.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 119.2,124.9 L 117.9,125.7 L 116.3,124.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 179.5,126.1 L 180.7,126.9 L 182.3,126.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.0,127.1 L 243.6,128.0 L 245.1,127.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 273.7,111.4 L 275.3,110.5 L 275.3,108.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 276.0,76.0 L 276.0,74.2 L 274.4,73.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 246.5,56.4 L 244.9,55.5 L 243.3,56.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.8,72.2 L 213.2,73.0 L 213.1,74.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 87.5,72.5 L 87.5,70.6 L 86.0,69.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.0,52.9 L 56.4,51.9 L 54.9,52.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 26.3,68.6 L 24.7,69.5 L 24.7,71.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.0,103.9 L 24.0,105.7 L 25.6,106.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 53.5,123.5 L 55.1,124.5 L 56.7,123.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 112.5 162.0\nQ 112.5 159.5, 113.7 158.1\nQ 114.9 156.7, 117.2 156.7\nQ 119.5 156.7, 120.7 158.1\nQ 121.9 159.5, 121.9 162.0\nQ 121.9 164.5, 120.7 165.9\nQ 119.5 167.3, 117.2 167.3\nQ 114.9 167.3, 113.7 165.9\nQ 112.5 164.5, 112.5 162.0\nM 117.2 166.1\nQ 118.8 166.1, 119.6 165.1\nQ 120.5 164.0, 120.5 162.0\nQ 120.5 159.9, 119.6 158.9\nQ 118.8 157.9, 117.2 157.9\nQ 115.6 157.9, 114.8 158.9\nQ 113.9 159.9, 113.9 162.0\nQ 113.9 164.0, 114.8 165.1\nQ 115.6 166.1, 117.2 166.1\n' fill='currentColor'/>\n<path class='atom-2' d='M 144.9 108.1\nQ 144.9 105.7, 146.2 104.3\nQ 147.4 102.9, 149.7 102.9\nQ 151.9 102.9, 153.2 104.3\nQ 154.4 105.7, 154.4 108.1\nQ 154.4 110.6, 153.1 112.1\nQ 151.9 113.5, 149.7 113.5\nQ 147.4 113.5, 146.2 112.1\nQ 144.9 110.7, 144.9 108.1\nM 149.7 112.3\nQ 151.2 112.3, 152.1 111.3\nQ 152.9 110.2, 152.9 108.1\nQ 152.9 106.1, 152.1 105.1\nQ 151.2 104.1, 149.7 104.1\nQ 148.1 104.1, 147.2 105.1\nQ 146.4 106.1, 146.4 108.1\nQ 146.4 110.2, 147.2 111.3\nQ 148.1 112.3, 149.7 112.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "السينامالدهيد",
+    "Cinnamaldehyde"
+   ],
+   "f": "C9H8O",
+   "smiles": "O=C/C=C/c1ccccc1",
+   "d": [
+    "المادة اللي تعطي القرفة ريحتها. [14] لقاها Boelens وزملاه في التولو، [5] وفي الرزينويد 2٪ أو أكثر، حسب ScenTree. [7]",
+    "The compound that gives cinnamon its smell. [14] Boelens and colleagues found it in tolu, [5] and ScenTree gives 2% or more in the resinoid. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 35.4,99.6 L 63.0,123.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 40.1,94.3 L 64.6,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.0,123.8 L 107.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 107.5,108.8 L 142.7,139.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.9,116.7 L 138.1,145.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 142.7,139.7 L 187.1,124.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.1,124.7 L 222.4,155.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 194.8,122.1 L 224.0,147.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 222.4,155.6 L 266.8,140.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 266.8,140.5 L 276.0,94.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 260.7,135.2 L 268.3,97.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 276.0,94.5 L 240.7,63.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 240.7,63.6 L 196.3,78.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 239.2,71.6 L 202.4,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-4' d='M 196.3,78.7 L 187.1,124.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 61.7,122.6 L 63.0,123.8 L 65.3,123.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.2,109.5 L 107.5,108.8 L 109.2,110.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.0,138.2 L 142.7,139.7 L 144.9,139.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 220.6,154.1 L 222.4,155.6 L 224.6,154.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 264.6,141.3 L 266.8,140.5 L 267.3,138.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.5,96.8 L 276.0,94.5 L 274.2,93.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.5,65.1 L 240.7,63.6 L 238.5,64.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.5,77.9 L 196.3,78.7 L 195.9,81.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 24.0 90.3\nQ 24.0 87.1, 25.6 85.3\nQ 27.2 83.5, 30.1 83.5\nQ 33.0 83.5, 34.6 85.3\nQ 36.2 87.1, 36.2 90.3\nQ 36.2 93.5, 34.6 95.4\nQ 33.0 97.2, 30.1 97.2\nQ 27.2 97.2, 25.6 95.4\nQ 24.0 93.5, 24.0 90.3\nM 30.1 95.7\nQ 32.1 95.7, 33.2 94.3\nQ 34.3 93.0, 34.3 90.3\nQ 34.3 87.7, 33.2 86.4\nQ 32.1 85.0, 30.1 85.0\nQ 28.1 85.0, 27.0 86.4\nQ 25.9 87.7, 25.9 90.3\nQ 25.9 93.0, 27.0 94.3\nQ 28.1 95.7, 30.1 95.7\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "حسب Boelens وزملاه، ما فيه مادة لحالها ريحتها البلسمية بقوة البلسم الطبيعي. [5] وما لقينا دراسة تبيّن أي مادة أقوى في ريحة التولو نفسه.",
+  "According to Boelens and colleagues, no single compound smells as strongly balsamic as the natural balsams. [5] We found no study showing which compound counts most in tolu's own smell."
+ ],
+ "price": {
+  "fig": "€780 / £199.16",
+  "by": [
+   "Hermitage Oils (المُطلَق / absolute)",
+   "Holyart (الراتنج الخام / raw resin)"
+  ],
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "basis": [
+   "انتبه، السعرين لشيئين مختلفين. €780 للمُطلَق الصلب عند Hermitage Oils، من أسعار الجملة وبدون الضريبة. [8] و£199.16 للراتنج الخام عند Holyart، بعد خصم 5٪، والصفحة ما توضح الضريبة. [9]",
+   "These are two different materials. €780 is for solid absolute at Hermitage Oils, from its wholesale prices, VAT excluded. [8] £199.16 is for raw resin at Holyart, after a 5% discount; the page does not mention tax. [9]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن الخلاصة المركّزة اللي يستعملها المصنّعين، مو عن عطر جاهز. خلّها بعيدة عن العين والجلد: تضر العين ضرر شديد، وتهيّج الجلد وممكن تسبب له حساسية، وتضر أعضاء الجسم، حسب ScenTree. [7]\nوضرر الأعضاء (H372) معناه في التصنيف العالمي: مع التعرض الطويل أو المتكرر. [15] والتولو غير بلسم البيرو الخام، الممنوع في العطور. [10]\nعبارات الخطر كاملة عند ScenTree، وهي عن الرزينويد: H315 وH317 وH318 وH372. وهو كذلك سام جدًا للأحياء المائية (H400 وH411). [7]\nالتولو نفسه ما لقيناه باسمه ولا برقمه 9000-64-0 في معايير IFRA، التعديل 51، [10] ولا في اللائحة الأوروبية، [11] ولا في صفحات قوائم هيئة الغذاء والدواء السعودية اللي انفتحت لنا (صفحتين من قائمة المحظور ما انفتحت). [12] بس فيه حدود على مواد موجودة داخله.\nحدود IFRA في العطر الجاهز اللي ينرش على الجلد: بنزوات البنزيل 4.8٪، والكحول البنزيلي 2.5٪، والأوجينول 2.5٪، وسيناميت البنزيل 2.0٪، وكحول السيناميل 1.2٪، والفارنيسول 1.2٪، والسينامالدهيد 0.25٪، والبنزالدهيد 0.25٪. ولباقي المنتجات حدود ثانية. [10] والمتجر Fraterworks يكتب لخلاصته المخففة إلى النصف حد 10.8٪ من العطر الجاهز. [3]\nوالاتحاد الأوروبي يطلب كتابة أسماء هالثمان مواد على العبوة، ومعها الفانيلين والبيتا كاريوفيلين والبينين، إذا زادت أي مادة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والبينين عليه حد لتأكسده كذلك. [11] وهالمواد كلها مذكورة في التولو في دراسة Boelens. [5]\nوأربع منها (الفانيلين والبنزالدهيد والبيتا كاريوفيلين والبينين) شرطها جديد: المنتج اللي نزل السوق في 31 يوليو 2026 أو قبله بدون أسمائها مسموح ينباع لين 31 يوليو 2028. [11]\nوهالمواد الـ11 كلها في قائمة المواد المقيّدة عند الهيئة السعودية. [12] أما بلسم البيرو الخام فهو ممنوع عندها كمكوّن عطري، [13] وخلاصات البيرو لها حد: 0.41٪ في العطر عند IFRA، [10] و0.4٪ في أوروبا. [11]",
+  "This is about the concentrated extract that manufacturers use, not a finished perfume. Keep it away from eyes and skin: it causes serious eye damage, irritates the skin and may cause a skin allergy, and damages organs, according to ScenTree. [7]\nIn the global classification the organ statement (H372) means through prolonged or repeated exposure. [15] Tolu is not crude Peru balsam, which is banned in perfume. [10]\nScenTree's full hazard statements, for the resinoid, are H315, H317, H318 and H372. It is also very toxic to aquatic life (H400 and H411). [7]\nWe did not find tolu itself, by name or by its number 9000-64-0, in the IFRA Standards, 51st Amendment, [10] in the EU regulation [11] or in the pages of the Saudi Food and Drug Authority's lists that opened for us (two pages of the prohibited list did not). [12] There are limits, though, on compounds inside it.\nIFRA limits in a finished perfume sprayed on skin: benzyl benzoate 4.8%, benzyl alcohol 2.5%, eugenol 2.5%, benzyl cinnamate 2.0%, cinnamyl alcohol 1.2%, farnesol 1.2%, cinnamaldehyde 0.25%, benzaldehyde 0.25%. Other products have other limits. [10] The seller Fraterworks gives a limit of 10.8% of the finished perfume for its extract diluted by half. [3]\nThe EU requires these eight, plus vanillin, beta-caryophyllene and pinene, to be named on the pack when any one exceeds 0.001% in a leave-on product or 0.01% in a rinse-off one. Pinene also has a limit on how far it has oxidised. [11] All of these are listed for tolu in Boelens's study. [5]\nFor four of them (vanillin, benzaldehyde, beta-caryophyllene and pinene) the rule is new: a product placed on the market on or before 31 July 2026 without their names may be sold until 31 July 2028. [11]\nAll 11 compounds are on the Saudi authority's list of restricted substances. [12] Peru balsam is prohibited there in crude form as a fragrance ingredient, [13] and its extracts are capped: 0.41% of a perfume at IFRA, [10] and 0.4% in the EU. [11]"
+ ]
+}

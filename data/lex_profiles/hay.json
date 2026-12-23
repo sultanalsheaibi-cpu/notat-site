@@ -1,0 +1,108 @@
+{
+ "id": "hay",
+ "src": [
+  [
+   "ScenTree (perfumery database): Hay absolute",
+   "https://www.scentree.co/en/Hay_absolute.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Hay Absolute",
+   "https://arctanderonline.com/material/ARC-0214"
+  ],
+  [
+   "Première Peau (perfume house): Hay Absolute",
+   "https://premierepeau.com/pages/glossary-terms/hay-absolute"
+  ],
+  [
+   "Tava (2001), Coumarin-containing grass: volatiles from sweet vernalgrass, J. Essential Oil Research (abstract)",
+   "https://doi.org/10.1080/10412905.2001.9712236"
+  ],
+  [
+   "Masanetz and Grosch (1998), Hay-like off-flavour of dry parsley, Z. Lebensm. Unters. Forsch. A (abstract)",
+   "https://link.springer.com/article/10.1007/s002170050225"
+  ],
+  [
+   "Liang et al. (2022), Characterization of hay-like off-odor in basil samples, Food Research International (abstract)",
+   "https://doi.org/10.1016/j.foodres.2022.112080"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=7"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "خلاصة مركّزة من العشب الناشف، اسمها المُطلَق (absolute)، يطلّعونها بمذيب وبعدين بكحول",
+  "A concentrated extract of dried grass, called an absolute, made with a solvent and then alcohol"
+ ],
+ "layers": {
+  "top": null,
+  "heart": null,
+  "base": [
+   "ScenTree تصنّفه نوتة قاعدة. [1] وأركتاندر، مؤلف مرجع معروف عن مواد العطور، يوصف ريحته كلها على بعض: قوية وحلوة جدًا، فيها عشب خفيف، وتحتها مربى تين أو برقوق. [2]",
+   "ScenTree classes it as a base note. [1] Arctander, author of a standard reference on perfume materials, describes the smell as a whole: strong and very sweet, faintly grassy, with fig or prune jam underneath. [2]"
+  ]
+ },
+ "lasting": [
+  "تبقى الريحة 400 ساعة على ورقة اختبار العطر، حسب دار العطور Première Peau. وما ذكرت كيف قاستها. [3]",
+  "The smell lasts 400 hours on a smelling strip, according to the perfume house Première Peau. It does not say how this was measured. [3]"
+ ],
+ "part": {
+  "t": [
+   "العشب الناشف كله",
+   "The whole dried grass"
+  ],
+  "d": [
+   "يستخدمون ساقه وورقه، وأحيانًا معه زهره أو بذوره. [2] ودراسة قطّرت ورق عشبة الربيع العطرة، وهي من أعشاب التبن، ولقت الكومارين أكثر مادة في زيته. [4]",
+   "Its stems and leaves are used, sometimes with its flowers or seeds. [2] A study distilled the leaves of sweet vernal grass, one of the hay grasses, and found coumarin to be the most abundant substance in the oil. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكومارين",
+    "Coumarin"
+   ],
+   "f": "C9H6O2",
+   "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "d": [
+    "أكثر مادة طلعت من تبن عشبة الربيع العطرة: 46.8٪ من زيته المقطّر. [4] وأركتاندر يشبّه ريحة خلاصة التبن بالكومارين. [2]",
+    "The most abundant substance from sweet vernal grass hay: 46.8% of its distilled oil. [4] Arctander describes the absolute as smelling like coumarin. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.3,121.1 L 260.4,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 260.1,118.0 L 253.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 260.4,70.8 L 212.9,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 212.9,52.4 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.2,61.1 L 181.4,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 173.2,84.4 L 181.0,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 181.0,134.8 L 228.6,153.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.9,129.2 L 227.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 181.0,134.8 L 141.4,166.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 141.4,166.8 L 93.8,148.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 140.0,158.1 L 100.6,142.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 93.8,148.4 L 85.9,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 89.3,95.3 L 48.0,79.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 86.6,102.4 L 45.2,86.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 85.9,98.1 L 117.3,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-0' d='M 228.6,153.2 L 268.3,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-3' d='M 133.9,69.2 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 267.9,118.6 L 268.3,121.1 L 266.3,122.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.8,73.3 L 260.4,70.8 L 258.1,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.2,53.3 L 212.9,52.4 L 210.9,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.2,152.2 L 228.6,153.2 L 230.6,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.3,165.2 L 141.4,166.8 L 139.0,165.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.2,149.4 L 93.8,148.4 L 93.4,145.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 86.3,100.6 L 85.9,98.1 L 87.5,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 31.7 79.7\nQ 31.7 76.3, 33.4 74.3\nQ 35.1 72.4, 38.3 72.4\nQ 41.5 72.4, 43.2 74.3\nQ 44.9 76.3, 44.9 79.7\nQ 44.9 83.2, 43.2 85.2\nQ 41.5 87.2, 38.3 87.2\nQ 35.1 87.2, 33.4 85.2\nQ 31.7 83.3, 31.7 79.7\nM 38.3 85.6\nQ 40.5 85.6, 41.7 84.1\nQ 42.9 82.6, 42.9 79.7\nQ 42.9 76.9, 41.7 75.5\nQ 40.5 74.0, 38.3 74.0\nQ 36.1 74.0, 34.9 75.5\nQ 33.7 76.9, 33.7 79.7\nQ 33.7 82.7, 34.9 84.1\nQ 36.1 85.6, 38.3 85.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 119.0 66.1\nQ 119.0 62.6, 120.7 60.7\nQ 122.4 58.7, 125.6 58.7\nQ 128.8 58.7, 130.5 60.7\nQ 132.2 62.6, 132.2 66.1\nQ 132.2 69.6, 130.5 71.6\nQ 128.7 73.6, 125.6 73.6\nQ 122.4 73.6, 120.7 71.6\nQ 119.0 69.6, 119.0 66.1\nM 125.6 71.9\nQ 127.8 71.9, 129.0 70.5\nQ 130.2 69.0, 130.2 66.1\nQ 130.2 63.2, 129.0 61.8\nQ 127.8 60.4, 125.6 60.4\nQ 123.4 60.4, 122.2 61.8\nQ 121.0 63.2, 121.0 66.1\nQ 121.0 69.0, 122.2 70.5\nQ 123.4 71.9, 125.6 71.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "3-ميثيل نونان-2,4-ديون",
+    "3-Methylnonane-2,4-dione"
+   ],
+   "f": "C10H18O2",
+   "smiles": "CCCCCC(=O)C(C)C(C)=O",
+   "d": [
+    "هي أكثر شي يعطي البقدونس الناشف ريحة التبن، من بين 27 مادة قوية قاسوها فيه. [5] ولقوها كذلك سبب نفس الريحة في الريحان. [6]",
+    "The main cause of the hay-like character of dried parsley, among 27 strong odorants measured in it. [5] It was also found behind the same character in basil. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,82.8 L 244.4,108.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 244.4,108.1 L 206.6,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 206.6,93.5 L 175.1,118.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 175.1,118.8 L 137.3,104.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 137.3,104.2 L 105.7,129.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 102.4,128.3 L 107.8,162.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 108.4,127.3 L 113.8,162.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 105.7,129.5 L 67.9,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 67.9,114.9 L 36.3,140.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 67.9,114.9 L 61.8,74.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 61.8,74.8 L 24.0,60.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 62.3,78.3 L 88.7,57.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 58.5,73.5 L 84.8,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 246.0,106.9 L 244.4,108.1 L 242.5,107.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 208.5,94.2 L 206.6,93.5 L 205.1,94.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 176.6,117.6 L 175.1,118.8 L 173.2,118.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.2,104.9 L 137.3,104.2 L 135.7,105.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 107.3,128.3 L 105.7,129.5 L 103.8,128.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 62.1,76.8 L 61.8,74.8 L 59.9,74.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-6' d='M 106.6 169.6\nQ 106.6 166.9, 108.0 165.3\nQ 109.3 163.8, 111.9 163.8\nQ 114.4 163.8, 115.8 165.3\nQ 117.1 166.9, 117.1 169.6\nQ 117.1 172.4, 115.8 174.0\nQ 114.4 175.6, 111.9 175.6\nQ 109.3 175.6, 108.0 174.0\nQ 106.6 172.4, 106.6 169.6\nM 111.9 174.3\nQ 113.6 174.3, 114.6 173.1\nQ 115.5 171.9, 115.5 169.6\nQ 115.5 167.4, 114.6 166.2\nQ 113.6 165.1, 111.9 165.1\nQ 110.1 165.1, 109.2 166.2\nQ 108.2 167.3, 108.2 169.6\nQ 108.2 171.9, 109.2 173.1\nQ 110.1 174.3, 111.9 174.3\n' fill='currentColor'/>\n<path class='atom-11' d='M 88.1 49.5\nQ 88.1 46.7, 89.4 45.2\nQ 90.8 43.6, 93.4 43.6\nQ 95.9 43.6, 97.3 45.2\nQ 98.6 46.7, 98.6 49.5\nQ 98.6 52.3, 97.2 53.9\nQ 95.9 55.4, 93.4 55.4\nQ 90.8 55.4, 89.4 53.9\nQ 88.1 52.3, 88.1 49.5\nM 93.4 54.1\nQ 95.1 54.1, 96.0 53.0\nQ 97.0 51.8, 97.0 49.5\nQ 97.0 47.2, 96.0 46.1\nQ 95.1 44.9, 93.4 44.9\nQ 91.6 44.9, 90.6 46.1\nQ 89.7 47.2, 89.7 49.5\nQ 89.7 51.8, 90.6 53.0\nQ 91.6 54.1, 93.4 54.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا أحد قاس مادة البقدونس هذي في خلاصة التبن نفسها. ورقم الكومارين فوق عن زيت مقطّر، مو عن الخلاصة.",
+  "We found nobody who has measured this parsley substance in hay absolute itself. The coumarin figure above is for a distilled oil, not for the absolute."
+ ],
+ "price": null,
+ "safety": [
+  "هذا عن الخلاصة وهي مركّزة، ويهم اللي يخلط العطور بنفسه: تضر لو انبلعت، وتهيّج العين بقوة، وممكن تسبب حساسية للجلد. المصدر موقع مواد العطور ScenTree. [1]\nعبارات الخطر على المادة المركّزة في ScenTree: H302 (ضار إذا انبلع)، وH317 (ممكن يسبب حساسية للجلد)، وH319 (تهييج شديد للعين)، وH225 (سائل وبخار سريع الاشتعال). والأخيرة تتعارض مع رقم ثاني في الصفحة نفسها: نقطة الوميض فوق 100 درجة مئوية. فارجع لنشرة السلامة من المورّد. [1]\nفي الخلاصة كومارين: 8٪ في جدول ScenTree وقرابة 15٪ في شرحها. [1] والحد عند IFRA للكومارين 1.5٪ من العطر الجاهز اللي ينرش على الجلد، ولباقي المنتجات حدود ثانية. والكومارين اللي يجي من الخلاصة يدخل ضمن هالحد. [7]\nوفي الاتحاد الأوروبي ينكتب اسم الكومارين على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8] وهو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [9]\nأركتاندر ذكر عام 1960 إن الخلاصة ممكن تنغش بميثيل كومارين. [2] ومن هالأنواع 6-ميثيل كومارين و7-ميثيل كومارين، والاثنين ممنوعين في معايير IFRA. [7] والاتحاد الأوروبي يمنع الثاني، ويحط للأول حد 0.003٪ في منتجات الفم. [8] والأول في قائمة المقيّد السعودية، [9] والثاني في قائمة المحظور. [10]\nخلاصة التبن نفسها ما لقيناها باسمها ولا برقمها في معايير IFRA، التعديل 51، [7] ولا في اللائحة الأوروبية، [8] ولا في الصفحات السعودية اللي قدرنا نفتحها. وهذا مو دليل إنها بدون شروط.",
+  "This is about the undiluted extract and matters to those who blend perfume themselves: it is harmful if swallowed, causes serious eye irritation and may cause a skin allergy. The source is ScenTree, a website on perfume materials. [1]\nHazard statements for the concentrated material on ScenTree: H302 (harmful if swallowed), H317 (may cause a skin allergy), H319 (serious eye irritation) and H225 (highly flammable liquid and vapour). The last does not fit the flash point above 100°C on the same page, so refer to the supplier's safety data sheet. [1]\nThe extract contains coumarin: 8% in ScenTree's table and about 15% in its notes. [1] The IFRA limit for coumarin is 1.5% of the finished perfume sprayed on skin, with other limits for other products. Coumarin that comes from the extract counts towards that limit. [7]\nIn the EU, coumarin must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [8] It is on the Saudi Food and Drug Authority list of restricted substances. [9]\nArctander noted in 1960 that the extract may be adulterated with methyl coumarins. [2] Among them are 6-methylcoumarin and 7-methylcoumarin, both prohibited by the IFRA Standards. [7] The EU bans the second and sets a limit of 0.003% for the first in oral products. [8] The first is on the Saudi restricted list, [9] the second on the prohibited list. [10]\nWe did not find hay absolute itself by name or number in the IFRA Standards, 51st Amendment, [7] in the EU regulation, [8] or in the Saudi pages that opened for us. That is not proof that it is free of conditions."
+ ]
+}

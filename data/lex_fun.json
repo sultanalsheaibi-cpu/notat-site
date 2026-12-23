@@ -3854,5 +3854,275 @@
     "key": "dhm_pp"
    }
   ]
+ },
+ "cocoa": {
+  "hook": [
+   "ولا مادة من مواد الشوكولاتة الأساسية ريحتها شوكولاتة. وحدة منها ريحتها عرق، ووحدة ريحتها ملفوف مطبوخ.",
+   "Not one of chocolate's key compounds smells of chocolate. One smells of sweat, and one of cooked cabbage.",
+   "coc_sa"
+  ],
+  "near": [
+   "افتح علبة بودرة كاكاو وشمّها: يمكن تلقط العسل والكراميل، وهم من أقوى روائحها.",
+   "Open a tin of cocoa powder and smell: you may catch honey and caramel, among its strongest smells.",
+   "coc_f06"
+  ],
+  "myth": [
+   "تحسب عطر الشوكولاتة لازم فيه كاكاو؟ لا، ممكن يكون ريحة مركّبة من عدة مواد.",
+   "Think a chocolate perfume must contain cocoa? No, it can be a smell built from several materials.",
+   "coc_gue"
+  ],
+  "clues": [
+   [
+    "قبل التحميص ريحتي خل وعرق",
+    "Before roasting I smell of vinegar and sweat",
+    "coc_f19"
+   ],
+   [
+    "كنت فلوس، وكان فيه اللي يزوّرني ويحشيني رمل",
+    "I was money, and forgers filled me with sand",
+    "coc_wh"
+   ],
+   [
+    "ناس تتبعوا ريحة مثل ريحتي في حقل بخشومهم",
+    "People followed a smell like mine across a field by nose",
+    "coc_bps"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vanilla",
+    "why": [
+     "دار Premiere Peau تقول إنهم يركبون مع بعض",
+     "The perfume house Premiere Peau says they combine well"
+    ],
+    "key": "coc_pp"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "دار Premiere Peau تقول إنهم يركبون مع بعض",
+     "The perfume house Premiere Peau says they combine well"
+    ],
+    "key": "coc_pp"
+   }
+  ]
+ },
+ "hay": {
+  "hook": [
+   "ريحة كراميل خفيفة من كومة تبن مو علامة حلوة دايم: ممكن تعني إنها تسخن من داخلها، والسخونة الزايدة تولّعها.",
+   "A faint caramel smell from a haystack is not always good news: it can mean the stack is heating inside, and too much heat sets it alight.",
+   "hay_nds"
+  ],
+  "near": [
+   "افتح علبة بقدونس ناشف قديمة في مطبخك وشمّها. فيها طابع قريب من التبن.",
+   "Open an old jar of dried parsley in your kitchen and smell it. It smells a little like hay.",
+   "hay_gros"
+  ],
+  "myth": [
+   "تحسب تبن العطور هو تبن القمح؟ شركة Biolandes تاخذه من عشب مروج يقصّونه وهو مزهر.",
+   "Think the hay in perfume is wheat straw? The company Biolandes takes it from meadow grass cut while in flower.",
+   "hay_bio"
+  ],
+  "clues": [
+   [
+    "في فرنسا لي نوع ينربط بخيط أحمر وأبيض",
+    "One French kind of me is tied with red and white twine",
+    "hay_cra"
+   ],
+   [
+    "تقريبًا ما لي ريحة لين يقصّوني",
+    "I have almost no smell until I am cut",
+    "hay_pie"
+   ],
+   [
+    "حلاوتي تحتها مربى تين، وأصلي عشب أخضر",
+    "Fig jam sits under my sweetness, and I began as green grass",
+    "hay_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "أركتاندر ينصح فيه مع اللافندر، لأنه يعطيه حلاوة عشبية من تحت.",
+     "Arctander suggests it with lavender, to give a sweet, grassy undertone."
+    ],
+    "key": "hay_arc"
+   },
+   {
+    "id": "orange-blossom",
+    "why": [
+     "ويقول إنه يعطي نتايج ملفتة مع زهر البرتقال.",
+     "He also finds the effect interesting with orange flower."
+    ],
+    "key": "hay_arc"
+   }
+  ]
+ },
+ "beeswax": {
+  "hook": [
+   "شموع المسجد النبوي الكبيرة كان فيها شمع نحل وعنبر وكافور، تضوي وتعطّر.",
+   "The large candles of the Prophet's Mosque held beeswax, ambergris and camphor, giving both light and scent.",
+   "bwx_bie"
+  ],
+  "near": [
+   "قرص العسل اللي ينباع بشمعه: شمّ الشمع نفسه قبل العسل.",
+   "Honeycomb sold with its wax: smell the wax itself before the honey.",
+   "bwx_gue"
+  ],
+  "myth": [
+   "تحسب النحل يجمع الشمع من الزهر؟ يطلع من غدد تحت بطن النحلة.",
+   "Think bees gather wax from flowers? It comes from glands under the bee's abdomen.",
+   "bwx_gue"
+  ],
+  "clues": [
+   [
+    "من حروفي عند العرب كلمة معناها الضحك والمزح",
+    "My Arabic letters also make a word for laughing and joking",
+    "bwx_lis"
+   ],
+   [
+    "فيني أثر عسل وتبن ناشف، وما أنا عسل",
+    "I carry a trace of honey and hay, yet I am not honey",
+    "bwx_arc"
+   ],
+   [
+    "أبدأ قشور صغيرة، وأصير بيت كله غرف",
+    "I begin as tiny scales and become a house full of rooms",
+    "bwx_gue"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "يدخل في تركيب ريحة الياسمين",
+     "It is used to build jasmine scents"
+    ],
+    "key": "bwx_sct"
+   },
+   {
+    "id": "tobacco",
+    "why": [
+     "يدخل في روائح التبغ",
+     "It is used in tobacco scents"
+    ],
+    "key": "bwx_sct"
+   }
+  ]
+ },
+ "seaweed": {
+  "hook": [
+   "اليود طلع أول مرة من رماد الأعشاب البحرية، على شكل بخار بنفسجي.",
+   "Iodine first appeared from seaweed ash, as a violet vapour.",
+   "sea_lin"
+  ],
+  "near": [
+   "بين سبتمبر وفبراير ممكن تشوف طحلب بني اسمه السرجسوم على شواطي البحر الأحمر.",
+   "Between September and February you may see a brown alga called sargassum on Red Sea beaches.",
+   "sea_kau"
+  ],
+  "myth": [
+   "تحسب ريحة الشاطي أوزون؟ لا، أساسها غاز اسمه DMS.",
+   "Think the smell of the seaside is ozone? No, it is mainly a gas called DMS.",
+   "sea_uea"
+  ],
+  "clues": [
+   [
+    "ريحتي ملح ودخان وجلد مدبوغ، وأنا من البحر",
+    "I smell of salt, smoke and leather, and I come from the sea",
+    "sea_frat"
+   ],
+   [
+    "من رمادي طلع بخار بنفسجي",
+    "A violet vapour rose from my ash",
+    "sea_lin"
+   ],
+   [
+    "يسموني أعشاب، وأنا طحلب من البحر",
+    "My Arabic name says grass, yet I am an alga from the sea",
+    "sea_kid"
+   ]
+  ],
+  "pair": null
+ },
+ "mahaleb": {
+  "hook": [
+   "كتاب عطور عمره أكثر من ألف سنة فيه وصفة ثياب معطّرة بالمحلب، ومكتوب تحتها: صبغ نساء بني أمية.",
+   "A perfume book over a thousand years old scents cloth with mahlab, with a note: this was the dye of Umayyad women.",
+   "mah_rag"
+  ],
+  "near": [
+   "في «المَشطة»، عجينة المحلب والقرنفل اللي تتوزع على شعر المرأة في عسير قبل الضفاير.",
+   "In Asir's mashta, a paste of mahlab and cloves spread through a woman's hair before braiding.",
+   "mah_wat"
+  ],
+  "myth": [
+   "تنطقه المِحلب بكسر الميم؟ هذا إناء الحليب. الحبة العطرية اسمها المَحلب بالفتح.",
+   "Do you say mihlab, with an i? That is the milk pail. The scented seed is mahlab, with an a.",
+   "mah_taj"
+  ],
+  "clues": [
+   [
+    "خشب شجرتي صار عيدان غليون ريحتها طيبة",
+    "The wood of my tree became sweet-smelling pipe stems",
+    "mah_dul"
+   ],
+   [
+    "ريحتي لوز وفانيلا، وأنا لا لوز ولا فانيلا",
+    "I smell of almond and vanilla, and am neither",
+    "mah_ocl"
+   ],
+   [
+    "يعجنوني مع القرنفل لضفاير عسير",
+    "I am kneaded with cloves for the braids of Asir",
+    "mah_wat"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "saffron",
+    "why": [
+     "يجتمعون في وصفات الثياب المعطّرة في كتاب التميمي",
+     "They meet in the scented cloth recipes of al-Tamimi's book"
+    ],
+    "key": "mah_rag"
+   }
+  ]
+ },
+ "ethylene-brassylate": {
+  "hook": [
+   "قبل ما يطلّع فريق النايلون أول خيط له، كان عنده مسك من صنعه، وهو الأخ الأكبر لهالمسك.",
+   "Before the nylon team pulled its first fibre, it already had a musk of its own, the elder brother of this one.",
+   "ebr_iw"
+  ],
+  "near": [
+   "ممكن تلقاه في منتجات للبيت والعناية الشخصية.",
+   "You may meet it in products for the home and personal care.",
+   "ebr_pc"
+  ],
+  "myth": [
+   "تحسب كل مسك يجي من الأيل؟ هذا مسك ما ينوجد في الطبيعة أصلًا.",
+   "Think every musk comes from a deer? This one is not found in nature at all.",
+   "ebr_tk"
+  ],
+  "clues": [
+   [
+    "ياخذون حلقتي ويفتحونها، فأصير بلاستيك يتحلل",
+    "Open my ring and I become a plastic that breaks down",
+    "ebr_pl"
+   ],
+   [
+    "جزء من قصتي يبدأ من اسم الجرجير",
+    "Part of my story starts with the name of rocket leaves",
+    "ebr_mw"
+   ],
+   [
+    "مسك مصنّع، واللي صنعوني هم أهل النايلون",
+    "A synthetic musk, made by the people of nylon",
+    "ebr_iw"
+   ]
+  ],
+  "pair": null
  }
 }

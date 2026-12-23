@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"3ccfb63ef936d9925f5c2c43476ac236",
+"a0fc9f355975c308bf94e883ef347cb1",
 "2026-12-23"
 ],
 "index|en": [
-"2cef21770325968c5d554db2201c8ab9",
+"e63d29455f6738d0424142c80c3403bf",
 "2026-12-23"
 ],
 "index|es": [
-"94462f5e4d9cdb0015ec58cde021fefb",
+"5e9686c4f8f788f93338c163397b6a3b",
 "2026-12-23"
 ],
 "index|fr": [
-"788d31cf62b9795c15c30d554a285599",
+"94d4451fbdbdf715627b366b85c99171",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"e3d91cc3c877a6335fb8e7cf45bd6c0d",
+"7c1edb488c686266ddd4570620ef487d",
 "2026-12-23"
 ],
 "ingredients|en": [
-"c99e4727d0a6bcf63ab154508247c471",
+"93725611c60b898d502d6882afef4d7b",
 "2026-12-23"
 ],
 "ingredients|es": [
-"42ba73c432025d0038b75b7a780a0b7c",
+"4fa6c41555c4596d976973602f440469",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"5f3a796da0831474a430b32d1cb47229",
+"6d4b5f75c8aac62685ee2d216977d6ea",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -349,6 +349,22 @@
 ],
 "lexicon/basil|fr": [
 "b7eac24ad907bf362bd9bdb816ddbb49",
+"2026-12-23"
+],
+"lexicon/beeswax|ar": [
+"98281c8ee5b93404ac037831357259d5",
+"2026-12-23"
+],
+"lexicon/beeswax|en": [
+"a6e930ac1563633cf9263b2c93ac5df5",
+"2026-12-23"
+],
+"lexicon/beeswax|es": [
+"65e4963347a012508d45152d16fb8cf3",
+"2026-12-23"
+],
+"lexicon/beeswax|fr": [
+"4fa5d606f48d1ac7f1fbc87f476b96ad",
 "2026-12-23"
 ],
 "lexicon/benzoin|ar": [
@@ -623,6 +639,22 @@
 "8852955f33e84eb66166b069a8da0aba",
 "2026-12-23"
 ],
+"lexicon/cocoa|ar": [
+"d47569f74fca7697702eaa3ec1a31579",
+"2026-12-23"
+],
+"lexicon/cocoa|en": [
+"8f10f60cf49c8b3e4d9f4c1a088b46f2",
+"2026-12-23"
+],
+"lexicon/cocoa|es": [
+"10c272b1ba9b4bcd42f918938981ceb7",
+"2026-12-23"
+],
+"lexicon/cocoa|fr": [
+"b46170e7678b19c1c1862e8685920f74",
+"2026-12-23"
+],
 "lexicon/coffee|ar": [
 "3654565a6e92b79f033d08cdd4f83f2a",
 "2026-12-23"
@@ -776,11 +808,11 @@
 "2026-12-23"
 ],
 "lexicon/dihydromyrcenol|es": [
-"6408990830df79886ced24e3a9e5456d",
+"a8c8e26c187eccdd6bcb98dabace631d",
 "2026-12-23"
 ],
 "lexicon/dihydromyrcenol|fr": [
-"5a7875c1c0d329f6b5ac1d95bb1c0aa0",
+"ef3370a39f632a4e3e339641ebeeedaf",
 "2026-12-23"
 ],
 "lexicon/elemi|ar": [
@@ -813,6 +845,22 @@
 ],
 "lexicon/ethyl-maltol|fr": [
 "ff10e664725193e8813ab2bb98d8aee8",
+"2026-12-23"
+],
+"lexicon/ethylene-brassylate|ar": [
+"0fd5578db35411ca84ec1085031df590",
+"2026-12-23"
+],
+"lexicon/ethylene-brassylate|en": [
+"adcc5fab1dc951909e6055de9d7b39dc",
+"2026-12-23"
+],
+"lexicon/ethylene-brassylate|es": [
+"b88de33491df738745da7b85c8e924c1",
+"2026-12-23"
+],
+"lexicon/ethylene-brassylate|fr": [
+"9f0f31db00b13b91b3dac0db4a35bbb4",
 "2026-12-23"
 ],
 "lexicon/eucalyptus|ar": [
@@ -973,6 +1021,22 @@
 ],
 "lexicon/guaiac|fr": [
 "74b397f79bbe6ab2d20a96fa3c6dfffa",
+"2026-12-23"
+],
+"lexicon/hay|ar": [
+"3efc7c2fcbafdf72a4035743459d1b51",
+"2026-12-23"
+],
+"lexicon/hay|en": [
+"d08d90cf8fae651ecbfac5e13b15e5ea",
+"2026-12-23"
+],
+"lexicon/hay|es": [
+"9d002646ae03b805feb795822104a79d",
+"2026-12-23"
+],
+"lexicon/hay|fr": [
+"7b2fe1a59653bb94c6cd2d6cb1a32f3a",
 "2026-12-23"
 ],
 "lexicon/hedione|ar": [
@@ -1261,6 +1325,22 @@
 ],
 "lexicon/luban|fr": [
 "31779ef29c7364d4c0b85c884ddb0090",
+"2026-12-23"
+],
+"lexicon/mahaleb|ar": [
+"8d93be7e01872f43a57da2f4c1a7035d",
+"2026-12-23"
+],
+"lexicon/mahaleb|en": [
+"3128e95e74d071af405e0fe134f1afbb",
+"2026-12-23"
+],
+"lexicon/mahaleb|es": [
+"de0a47eab570e4295bc7ecda960f45ec",
+"2026-12-23"
+],
+"lexicon/mahaleb|fr": [
+"ae59f499baa1696ef22b4c7b73a12b1e",
 "2026-12-23"
 ],
 "lexicon/mandarin|ar": [
@@ -1855,6 +1935,22 @@
 "f2fb0108ccf9dbdcfd5c65cb420f4a88",
 "2026-12-23"
 ],
+"lexicon/seaweed|ar": [
+"7a3b5467ae08545fe850cabf66b33459",
+"2026-12-23"
+],
+"lexicon/seaweed|en": [
+"51f37f471188fb00ee2be7b20878497c",
+"2026-12-23"
+],
+"lexicon/seaweed|es": [
+"dbb0420b3d507fa4d7f954f87aa94fc4",
+"2026-12-23"
+],
+"lexicon/seaweed|fr": [
+"0d7d8d509c6cac21cc3e3fb2655ae62d",
+"2026-12-23"
+],
 "lexicon/sillage|ar": [
 "3443ee5eec2e73d15ad363f0dd6c3a1f",
 "2026-12-23"
@@ -2064,19 +2160,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"6df9acf29b49f8838b85f471bf2d10ed",
+"b8b4da0e5ccb7416e2344593007ececc",
 "2026-12-23"
 ],
 "lexicon|en": [
-"9eec1b434af2d833d5f2f84c14932863",
+"e6a4bfd1e2c498aabc17f25412626d7f",
 "2026-12-23"
 ],
 "lexicon|es": [
-"9c58b4bba14b4f9fe8fc641bffd8bacc",
+"e7c04ef7e4f3caef35ee4b4d1492c936",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"c8b91499d09be4be7ec166d074a522c6",
+"75059308dfbb16f81ef17cb5aa54c6ae",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -2288,19 +2384,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"3102fad4ced34f5635b4101797c28cf8",
+"74a49d63266d8befa958ee110b45eeaf",
 "2026-12-23"
 ],
 "news|en": [
-"26f522d3924ebdff703de7f2d5f935e9",
+"a434479bdf45aa360b30b28b658acfbb",
 "2026-12-23"
 ],
 "news|es": [
-"1f73b42e3728a9f743b5a5905913551d",
+"9beaeffb0a94c8983f6cbcced6ed738c",
 "2026-12-23"
 ],
 "news|fr": [
-"985ca8bac32b34dc209ebd14e32fd96f",
+"9e6e68b1b9d4f61feec6faed85f87d0e",
 "2026-12-23"
 ],
 "oud-index|ar": [
