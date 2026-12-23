@@ -1,0 +1,135 @@
+{
+ "id": "yuzu",
+ "src": [
+  [
+   "Première Peau (perfume house): Yuzu",
+   "https://premierepeau.com/pages/glossary-terms/yuzu"
+  ],
+  [
+   "Eden Botanicals (seller): Yuzu, Distilled",
+   "https://www.edenbotanicals.com/yuzu-distilled.html?page=2"
+  ],
+  [
+   "Ketan Shah (December 2025), the essence of Japanese citrus, Perfumer & Flavorist",
+   "https://www.perfumerflavorist.com/flavor/pharmaceuticals/article/22953089/unearthing-the-essence-of-japanese-citrus-part-1"
+  ],
+  [
+   "Smith et al. (2018), High-speed microjets from citrus oil glands, PNAS",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042112"
+  ],
+  [
+   "Miyazawa et al. (2009), novel character impact compounds in yuzu peel oil, J. Agric. Food Chem. 57 (abstract)",
+   "https://pherobase.com/literature/data/details/S/20254"
+  ],
+  [
+   "T. Hasegawa (Japanese flavour and fragrance company), 2015 award paper: new flavour materials (in Japanese)",
+   "https://www.t-hasegawa.co.jp/storage/upload/document/201908/ENCd4dheFxsTCxBtSeWtQ9XrMzJIo85LsuDUCyVI.pdf"
+  ],
+  [
+   "Perfumer & Flavorist (October 2026), on Uehara and Baldovini, yuzunone in citrus oils, Food Chemistry 338",
+   "https://www.perfumerflavorist.com/fragrance/ingredients/news/22977109/research-rewind-yuzus-signature-odorant-may-play-a-smaller-role-than-expected"
+  ],
+  [
+   "US Food and Drug Administration (FDA): Aromatherapy",
+   "https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "Molecules 27 (2022), 6277: citrus oils authenticated by their furanocoumarins",
+   "https://www.mdpi.com/1420-3049/27/19/6277"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "زيت القشر: معصور على البارد عند Première Peau، ومقطّر عند Eden Botanicals",
+  "Peel oil: cold pressed at Première Peau, distilled at Eden Botanicals"
+ ],
+ "layers": {
+  "top": [
+   "حمضية منعشة وحلوة، بين القريب فروت واليوسفي والبرتقال، على كلام دار العطور Première Peau عن الزيت المعصور. [1]",
+   "Fresh, sweet citrus, between grapefruit, mandarin and orange, says the perfume house Première Peau of the cold-pressed oil. [1]"
+  ],
+  "heart": null,
+  "base": [
+   "بعد أيام يبقى زهر خفيف في المعصور، على كلام Première Peau. [1] والمقطّر يحلو آخره ويصير بلسمي، على كلام البائع Eden Botanicals. [2]",
+   "After a few days the cold-pressed oil leaves a light floral note, says Première Peau. [1] The distilled one ends sweet and balsamic, says the seller Eden Botanicals. [2]"
+  ]
+ },
+ "lasting": [
+  "دار Première Peau تقول إن ريحته تثبت 24 ساعة، بس تصف ريحته بعد أيام وما شرحت الفرق ولا كيف قاسته. [1] والبائع Eden Botanicals يقول إن زيته يثبت أكثر من زيوت قشر الحمضيات الثانية، بدون رقم. [2]",
+  "Première Peau says its smell lasts 24 hours, yet describes its smell after days, and explains neither the gap nor how it was measured. [1] The seller Eden Botanicals says its oil outlasts other citrus peel oils, with no figure. [2]"
+ ],
+ "part": {
+  "t": [
+   "قشر الثمرة",
+   "The peel of the fruit"
+  ],
+  "d": [
+   "في الحمضيات عمومًا، الزيت محبوس في غدد صغيرة داخل القشر، وإذا ثنيته ترش لبرا. [4]",
+   "In citrus fruit generally, the oil is held in small glands in the peel, which burst outwards when it is bent. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اليوزونون",
+    "Yuzunone"
+   ],
+   "f": "C11H16O",
+   "smiles": "CCC(=O)CC/C=C\\C=C\\C=C",
+   "d": [
+    "باحثين يابانيين لقوه في زيت قشر اليوزو، ويقولون إن له دور كبير في ريحته المميزة. [5] وشركتهم T. Hasegawa تقول إنك تشمه في الموية حتى لو كان 10 أجزاء من تريليون بس. [6]",
+    "Japanese researchers found it in yuzu peel oil and say it does a great deal for the distinctive smell. [5] Their company, T. Hasegawa, says a trace of it can be smelled in water: 10 parts per trillion. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,137.7 L 44.4,111.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 44.4,111.3 L 77.4,115.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 74.5,115.4 L 85.3,141.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 79.1,113.5 L 89.9,139.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 77.4,115.8 L 97.8,89.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 97.8,89.5 L 130.7,94.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 130.7,94.0 L 151.1,67.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 151.1,67.6 L 184.1,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 153.3,73.0 L 180.6,76.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 184.1,72.1 L 196.7,103.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 196.7,103.0 L 229.7,107.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 200.3,98.4 L 230.4,102.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 229.7,107.4 L 242.3,138.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 242.3,138.3 L 275.3,142.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 245.9,133.7 L 276.0,137.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 43.4,112.6 L 44.4,111.3 L 46.0,111.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 75.7,115.6 L 77.4,115.8 L 78.4,114.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.7,90.8 L 97.8,89.5 L 99.4,89.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 129.1,93.8 L 130.7,94.0 L 131.8,92.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 150.1,69.0 L 151.1,67.6 L 152.8,67.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 182.5,71.9 L 184.1,72.1 L 184.8,73.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.1,101.4 L 196.7,103.0 L 198.4,103.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 228.1,107.2 L 229.7,107.4 L 230.4,109.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 241.7,136.7 L 242.3,138.3 L 244.0,138.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 85.7 146.7\nQ 85.7 144.4, 86.8 143.1\nQ 87.9 141.9, 90.0 141.9\nQ 92.1 141.9, 93.2 143.1\nQ 94.3 144.4, 94.3 146.7\nQ 94.3 149.0, 93.2 150.3\nQ 92.0 151.6, 90.0 151.6\nQ 87.9 151.6, 86.8 150.3\nQ 85.7 149.0, 85.7 146.7\nM 90.0 150.5\nQ 91.4 150.5, 92.2 149.5\nQ 93.0 148.6, 93.0 146.7\nQ 93.0 144.8, 92.2 143.9\nQ 91.4 142.9, 90.0 142.9\nQ 88.5 142.9, 87.8 143.9\nQ 87.0 144.8, 87.0 146.7\nQ 87.0 148.6, 87.8 149.5\nQ 88.5 150.5, 90.0 150.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "أكثر مادة في الزيت كمية: 78.80٪ في تحليل من شركة Berjé. [3] وما لقينا دراسة تقيس دوره في ريحة اليوزو بالذات.",
+    "The most abundant compound in the oil: 78.80% in an analysis from the company Berjé. [3] We found no study that measures its part in the smell of yuzu itself."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 266.4,108.6 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 215.4,108.6 L 189.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.6,108.6 L 185.5,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 189.9,64.5 L 138.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.9,64.5 L 113.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.4,108.6 L 138.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,152.8 L 189.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 113.4,108.6 L 62.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.2,104.8 L 33.6,150.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.8,108.6 L 40.2,154.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 62.4,108.6 L 36.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 189.9,152.8 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 191.2,66.7 L 189.9,64.5 L 187.4,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.5,64.5 L 138.9,64.5 L 137.6,66.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.6,150.6 L 138.9,152.8 L 141.5,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.4,152.8 L 189.9,152.8 L 191.2,150.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 65.0,108.6 L 62.4,108.6 L 61.1,106.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "دور اليوزونون عليه خلاف: دراسة ثانية فحصت خمسة زيوت تجارية من اليوزو وحمضيات ثانية، وقالت إن أثره في ريحتها محدود جدًا. [7]",
+  "The role of yuzunone is disputed: a second study tested five commercial oils of yuzu and other citrus, and found it adds very little to their smell. [7]"
+ ],
+ "price": {
+  "fig": "US$1,894.75",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت مو سعر الثمرة. عبوة كيلو من زيت القشر المقطّر الياباني عند البائع Eden Botanicals، بالدولار الأمريكي، والصفحة ما تذكر الضريبة. [2]",
+   "This is the price of the oil, not of the fruit. A 1 kg pack of Japanese distilled peel oil from the seller Eden Botanicals, in US dollars, with no mention of tax. [2]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام يخص العطور ومستحضرات التجميل، مو الأكل. وتقول هيئة الغذاء والدواء الأمريكية (FDA) إن بعض زيوت الحمضيات ممكن تضر البشرة إذا تعرضت للشمس، وهذا عن الحمضيات عمومًا، وما لقينا كلام رسمي عن اليوزو بالذات. [8]\nفي التعديل 51 من معايير IFRA ما لقينا زيت اليوزو باسمه ولا برقمه 233683-84-6. ومعيار زيوت الحمضيات عندهم يحدد البيرغابتين، مادة تتفاعل مع الشمس، بـ0.0015٪ من العطر الجاهز كله (الفئة 4). والليمونين له حد للأكسدة يشمل الزيوت الغنية فيه: قيمة البيروكسيد أقل من 20 مليمول في اللتر. [9]\nوفي دراسة من 2022، زيت اليوزو المعصور فيه 597.1 جزء في المليون من الفوروكومارينات، عايلة البيرغابتين، والبيرغابتين واحد منها بدون ذكر كميته. وعيّنة مقطّرة استخدموها في الفحص ما وصل فيها مجموع الكومارينات، وهي العايلة الأوسع، 0.001 جزء في المليون. وهذي مجاميع عوايل كاملة، ما تنقارن بحد البيرغابتين. [10]\nوما لقينا اليوزو باسمه في اللائحة الأوروبية. [11] ولا في قوائم هيئة الغذاء والدواء السعودية اللي قريناها، وصفحتين من قائمة المحظور ما انفتحت. [12] [13]\nوالليمونين لازم ينكتب على الملصق في الاتحاد الأوروبي إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل، [11] وهو في قائمة المقيّد السعودية. [12] والفوروكومارينات محظورة عند الجهتين إلا الموجود منها طبيعيًا في الزيوت. وفي واقي الشمس ومنتجات التسمير لازم تكون أقل من 1 ملغم في الكيلو. [11] [13]",
+  "This concerns perfume and cosmetics, not food. The US Food and Drug Administration (FDA) says certain citrus oils can be harmful on skin exposed to the sun; that is about citrus in general, and we found no official word on yuzu itself. [8]\nIn the 51st Amendment of the IFRA Standards we did not find yuzu oil by name or by its number, 233683-84-6. Its citrus oils standard caps bergapten, a compound that reacts with sunlight, at 0.0015% of the whole finished perfume (category 4). Limonene has an oxidation limit that also covers oils rich in it: a peroxide value below 20 millimoles per litre. [9]\nIn a 2022 study, cold-pressed yuzu oil held 597.1 parts per million of furocoumarins, the family of bergapten; bergapten was among them, with no amount given. In a distilled sample used in the testing, total coumarins, the wider family, were below 0.001 parts per million. These are totals for whole families, not to be compared with the bergapten cap. [10]\nWe did not find yuzu by name in the EU regulation. [11] Nor was it in the Saudi Food and Drug Authority lists we read, of which two pages of the prohibited list did not open. [12] [13]\nLimonene must be named on the label in the EU above 0.001% in leave-on products or 0.01% in rinse-off ones, [11] and it is on the Saudi restricted list. [12] Furocoumarins are banned by both except for what natural oils normally contain. In sunscreens and tanning products they must be below 1 mg per kilo. [11] [13]"
+ ]
+}

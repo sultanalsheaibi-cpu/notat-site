@@ -1191,6 +1191,36 @@
   }
  },
  {
+  "id": "yuzu",
+  "t": "اليوزو",
+  "lat": "Yuzu",
+  "d": "ثمرة حمضية تنزرع في اليابان، ريحة زيت قشرها بين القريب فروت واليوسفي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Citrus × junos",
+    "https://powo.science.kew.org/taxon/771942-1"
+   ],
+   [
+    "JETRO, Japan External Trade Organization: Yuzu",
+    "https://www.jetro.go.jp/en/trends/foods/ingredients/yuzu.html"
+   ],
+   [
+    "Première Peau (perfume house): Yuzu",
+    "https://premierepeau.com/pages/glossary-terms/yuzu"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/yuzu.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × junos",
+   "part": "القشر",
+   "origin": "الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "mandarin",
   "t": "اليوسفي",
   "lat": "Mandarin",

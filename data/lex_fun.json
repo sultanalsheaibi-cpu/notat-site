@@ -761,5 +761,40 @@
     "key": "van_sm"
    }
   ]
+ },
+ "yuzu": {
+  "hook": [
+   "في اليابان يحطون هالثمرة في البانيو أقصر يوم في السنة، وفي حديقة حيوان هناك تدخل الكابيبارا البانيو معها.",
+   "In Japan this fruit goes into the bath on the shortest day of the year, and at one zoo there the capybaras bathe with it.",
+   "yuz_ifl"
+  ],
+  "near": [
+   "في مطعم ياباني: كاتبة لقته في الرياض مع السمك والبطاطس. شمه قبل ما تذوقه.",
+   "At a Japanese restaurant: a writer found it in Riyadh with fish and with potato. Smell it before you taste it.",
+   "yuz_an"
+  ],
+  "myth": [
+   "تحسب اليوزو ليمون ياباني؟ لا، أبوه يوسفي بري من جبال في الصين.",
+   "Think yuzu is a Japanese lemon? No, its father is a wild mandarin from mountains in China.",
+   "yuz_wu"
+  ],
+  "clues": [
+   [
+    "أبدأ بين القريب فروت واليوسفي، وبعد أيام تبقى مني ريحة زهر خفيفة",
+    "I open between grapefruit and mandarin, and days later leave a light floral note",
+    "yuz_pp"
+   ],
+   [
+    "المثل يقول إني أحمق، لأني أتأخر 18 سنة لين أثمر",
+    "A proverb calls me foolish, for taking 18 years to fruit",
+    "yuz_dime"
+   ],
+   [
+    "في اليابان أطفو في البانيو الحار أقصر يوم في السنة",
+    "In Japan I float in the hot bath on the shortest day of the year",
+    "yuz_nip"
+   ]
+  ],
+  "pair": null
  }
 }

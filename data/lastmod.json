@@ -208,19 +208,19 @@
 "2026-12-23"
 ],
 "ingredients|ar": [
-"37201f7e87b07bd94dbc4dcf1d3c76c7",
+"990710ed3695aaced670e9a822e39920",
 "2026-12-23"
 ],
 "ingredients|en": [
-"1d21df2cbe22217057ded76c3c642e3f",
+"f64a570401a5d4c6438fc3b491175db5",
 "2026-12-23"
 ],
 "ingredients|es": [
-"e27295f2824ef13df8584e5c043c770c",
+"dee4725fcf20bacb29ef70e42b7edf69",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"b9845c79be008516ee485f2f2b7c58ee",
+"62fb8d5a14c28addfd0a90afed35c81c",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -952,11 +952,11 @@
 "2026-12-23"
 ],
 "lexicon/vanillin|es": [
-"5b2135723e61affb312bbe1bbc664df8",
+"7a1cde83cb52c7be3eb8a0c75e09f1bb",
 "2026-12-23"
 ],
 "lexicon/vanillin|fr": [
-"98ef50eb4b7399633e255940137ed31f",
+"50c44cf158bace73749fdf972ac0c850",
 "2026-12-23"
 ],
 "lexicon/vetiver|ar": [
@@ -975,20 +975,36 @@
 "f507318126261aa78dd94433db6f3544",
 "2026-12-22"
 ],
+"lexicon/yuzu|ar": [
+"6c969ee498121d66bb6a5680ca53f89d",
+"2026-12-23"
+],
+"lexicon/yuzu|en": [
+"def14dbf3df98209ddcfd30aaafc03a2",
+"2026-12-23"
+],
+"lexicon/yuzu|es": [
+"29302f3e79b3bc3e926af14ab63e12b9",
+"2026-12-23"
+],
+"lexicon/yuzu|fr": [
+"aba454bc31b5608c6433927d4f1031c8",
+"2026-12-23"
+],
 "lexicon|ar": [
-"7a730a597b1eb39665dff12dc9f4ddf9",
+"32f6ae3ccbc4bbc22082555693d19011",
 "2026-12-23"
 ],
 "lexicon|en": [
-"f36eec7875dba0eb0871c0bf1fe99743",
+"79d8fbfa89b6f01eb4368fc442d7e390",
 "2026-12-23"
 ],
 "lexicon|es": [
-"ab1a58e88fbbed42130cb1814d519156",
+"9aeccf28b49e27dc2c475e466120e448",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"b6228b1685e8153f68c0fb7f20f511c4",
+"e969f8564f26755ba9f3e21ab0c245d5",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1200,19 +1216,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"4783a6d3fcbfc7e6ef868e48b6f226de",
+"ab4c40279505a77c817739e4145c2ae8",
 "2026-12-23"
 ],
 "news|en": [
-"d2532b31c589582c4663f804392c63d0",
+"c630335405a3f4f96bfe8193536e0bdb",
 "2026-12-23"
 ],
 "news|es": [
-"f727f5fc4ac67570440e764f14bac7ec",
+"94a3b2ddd83d136a9447348f0fdae8c9",
 "2026-12-23"
 ],
 "news|fr": [
-"2a3ab7358a2a0cbc78b673367937b4f0",
+"87ebf3b96d2c06e69e5b496a657d8a15",
 "2026-12-23"
 ],
 "oud-index|ar": [

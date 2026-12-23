@@ -2120,6 +2120,74 @@
   "van_ni": [
    "NIST Chemistry WebBook: vanillin",
    "https://webbook.nist.gov/cgi/cbook.cgi?ID=121-33-5"
+  ],
+  "yuz_kew": [
+   "Kew, Plants of the World Online: Citrus × junos",
+   "https://powo.science.kew.org/taxon/771942-1"
+  ],
+  "yuz_jet": [
+   "JETRO, Japan External Trade Organization: Yuzu",
+   "https://www.jetro.go.jp/en/trends/foods/ingredients/yuzu.html"
+  ],
+  "yuz_eden": [
+   "Eden Botanicals (seller): Yuzu, Distilled",
+   "https://www.edenbotanicals.com/yuzu-distilled.html?page=2"
+  ],
+  "yuz_pp": [
+   "Première Peau (perfume house): Yuzu",
+   "https://premierepeau.com/pages/glossary-terms/yuzu"
+  ],
+  "yuz_nip": [
+   "Nippon.com (2016): the aromatic pleasures of yuzu",
+   "https://www.nippon.com/en/views/b06004/soaking-and-seasoning-the-aromatic-pleasures-of-yuzu.html"
+  ],
+  "yuz_an": [
+   "Arab News (March 2024): a Japanese restaurant in Riyadh",
+   "https://arabnews.com/node/2469601"
+  ],
+  "yuz_wu": [
+   "Wu et al. (2021), origins of mandarins and their hybrids, Nature Communications 12",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8313541"
+  ],
+  "yuz_waraku": [
+   "Waraku (Japanese culture magazine, 2025): why a yuzu bath on the winter solstice (in Japanese)",
+   "https://intojapanwaraku.com/culture/58678/"
+  ],
+  "yuz_ifl": [
+   "IFLScience (December 2022): why do capybaras take yuzu baths?",
+   "https://www.iflscience.com/why-do-capybaras-take-yuzu-baths-66884"
+  ],
+  "yuz_has": [
+   "T. Hasegawa (Japanese flavour and fragrance company), 2015 award paper: new flavour materials (in Japanese)",
+   "https://www.t-hasegawa.co.jp/storage/upload/document/201908/ENCd4dheFxsTCxBtSeWtQ9XrMzJIo85LsuDUCyVI.pdf"
+  ],
+  "yuz_miy": [
+   "Miyazawa et al. (2009), novel character impact compounds in yuzu peel oil, J. Agric. Food Chem. 57 (abstract)",
+   "https://pherobase.com/literature/data/details/S/20254"
+  ],
+  "yuz_pf": [
+   "Perfumer & Flavorist (October 2026), on Uehara and Baldovini, yuzunone in citrus oils, Food Chemistry 338",
+   "https://www.perfumerflavorist.com/fragrance/ingredients/news/22977109/research-rewind-yuzus-signature-odorant-may-play-a-smaller-role-than-expected"
+  ],
+  "yuz_gsc": [
+   "The Good Scents Company (trade database): yuzu specialty",
+   "https://www.thegoodscentscompany.com/data/pb1046531.html"
+  ],
+  "yuz_dime": [
+   "@DIME (Shogakukan, January 2024): the proverb of the peach, the persimmon and the yuzu (in Japanese)",
+   "https://dime.jp/genre/1138405/"
+  ],
+  "yuz_zoom": [
+   "Zoom Japan (March 2024): yuzu in Kitagawa village",
+   "https://zoomjapan.info/wp/2024/03/18/n138-zoom-gourmand-yuzu-today-yuzu-forever/"
+  ],
+  "yuz_kochi": [
+   "Kochi Visitors and Convention Association: the Yuzu Road",
+   "https://visitkochijapan.com/en/highlights/yuzuroad"
+  ],
+  "yuz_maff": [
+   "Japanese Ministry of Agriculture, on Google Arts & Culture: Yuzu",
+   "https://artsandculture.google.com/story/hQUB24_448-YKQ"
   ]
  },
  "oud": {
@@ -10777,6 +10845,194 @@
      "From the lexicon",
      "Coumarin",
      "lexicon/coumarin"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "yuzu": {
+  "srcs": [
+   "yuz_kew",
+   "yuz_jet",
+   "yuz_eden",
+   "yuz_pp",
+   "yuz_nip",
+   "yuz_an",
+   "yuz_wu",
+   "yuz_waraku",
+   "yuz_ifl",
+   "yuz_has",
+   "yuz_miy",
+   "yuz_pf",
+   "yuz_gsc",
+   "yuz_dime",
+   "yuz_zoom",
+   "yuz_kochi",
+   "yuz_maff"
+  ],
+  "origin": [
+   "الصين [yuz_jet]",
+   "China [yuz_jet]"
+  ],
+  "ar": {
+   "title": "اليوزو: حمضية تطفو في البانيو | معجم نوتات",
+   "desc": "حمضية يحطونها اليابانيين في البانيو أقصر يوم في السنة. من وين جات ريحتها، وليه اختلف الباحثين عليها، وكيف يطلع زيتها، مع المصادر.",
+   "alt": "حبة يوزو مع ورقتها، ونص حبة تبان بذورها",
+   "short": "اليوزو ثمرة حمضية اسمها العلمي Citrus × junos، من عائلة السذاب. [yuz_kew] يرجّحون إن أصلها من الصين، ووصلت اليابان عن طريق كوريا قبل أكثر من 1,200 سنة. [yuz_jet] زيتها العطري يطلع من القشر، [yuz_eden] وريحته منعشة وحلوة، بين القريب فروت واليوسفي والبرتقال. [yuz_pp] واليابانيين يطوّفونها في بانيو الموية الحارة بالشتا. [yuz_nip]",
+   "scent": "بين القريب فروت واليوسفي والبرتقال [yuz_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "يمكن ذقته في الرياض",
+     [
+      "لو دخلت مطعم ياباني في الرياض، ممكن يمر عليك اليوزو وما تنتبه له. في مراجعة لواحد من هالمطاعم سنة 2024، ذكرت كاتبة في عرب نيوز ثلاث أصناف فيها يوزو: سمك وبطاطس وعصير. [yuz_an]",
+      "وهو مو ليمون. فحص الجينات يقول إن أبوه يوسفي بري من جبال مانغشان في الصين، وأمه حمضية آسيوية اسمها إيتشانغ بابيدا. [yuz_wu] وحدائق كيو البريطانية تضيف لهم أصل ثالث: البوملي. [yuz_kew]"
+     ]
+    ],
+    [
+     "بانيو أقصر يوم في السنة",
+     [
+      "في اليابان، يوم الانقلاب الشتوي في آخر ديسمبر، يشرّطون حبات اليوزو ويطوّفونها في البانيو الحار. وبعض الأماكن تحطها في شبكة عشان يسهل التنظيف. [yuz_nip]",
+      "العادة موجودة في كتاب عن مناسبات طوكيو القديمة نزل عام 1838، ومكتوب فيه إن بيوت الاستحمام العامة تجهّز موية يوزو حارة هاليوم. ويقال إن أصحابها بدؤوها عشان يجذبون الزباين. [yuz_waraku]",
+      "ويمكن العادة لها علاقة بلعبة كلام: اسم الانقلاب الشتوي بالياباني «توجي»، ونطقه مثل كلمة ثانية معناها الاستحمام في الينابيع الحارة. [yuz_nip]",
+      "حتى الكابيبارا، القارض الكبير، له نصيب. في الثمانينات لاحظ عامل في حديقة حيوان يابانية إن الكابيبارا تتجمع على بركة موية دافية، فصار لها حوض حار، وفي الشتا يطفو معها اليوزو. [yuz_ifl]"
+     ]
+    ],
+    [
+     "وش سر ريحته؟",
+     [
+      "في 2009 نشر باحثين يابانيين إنهم لقوا في زيت قشره مادة ما كانت معروفة، وسموها يوزونون على اسمه. [yuz_has] ويقولون إن لها دور كبير في ريحته. [yuz_miy] وشركتهم تقول إن قطرة وحدة منها في مسبح طوله 50 متر تكفي تشمها. [yuz_has]",
+      "بعدها جت دراسة ثانية فحصت خمسة زيوت من السوق، من اليوزو وحمضيات ثانية. جهاز التحليل ما لقى المادة في ولا واحد منها. ولما شمّها 8 أشخاص، بعضهم بس ميّزها، وفي زيت واحد من زيوت اليوزو. [yuz_pf] يعني السالفة للحين ما انحسمت."
+     ]
+    ],
+    [
+     "زيت بعد العصير",
+     [
+      "البائع Eden Botanicals يقول إن زيته يطلع كذا: يعصرون الثمر أول، وبعدها يقطرون القشر اللي بقى تحت ضغط منخفض. [yuz_eden]",
+      "والكمية قليلة: قرابة 300 كيلو قشر مبشور عشان يطلع 2 كيلو زيت، على كلام نفس البائع. [yuz_eden]",
+      "وكلمة «يوزو» على العطر ما تعني دايمًا إن فيه هالزيت. فيه خلطات جاهزة بريحة اليوزو تنباع لصنّاع العطور. [yuz_gsc]"
+     ]
+    ],
+    [
+     "شجرة تعلّم الصبر",
+     [
+      "عند اليابانيين مثل معناه: الخوخ والكستنا ثلاث سنين، والكاكي ثمان، واليوزو الأحمق 18. يقولونه عن الشي اللي ما يجي بسرعة. [yuz_dime]",
+      "والمثل قريب من الواقع. شجرة اليوزو من البذرة تاخذ من 10 إلى 20 سنة لين تثمر، والمطعّمة، يعني غصنها مركّب على جذع شجرة ثانية، تثمر بعد 4 أو 5 سنين. [yuz_zoom]",
+      "وفي جبال كوتشي، جنوب اليابان، أشجار يوزو عمرها فوق 300 سنة. ولما ضعف شغل الأخشاب هناك في الستينات، زرعوا الجبال المقطوعة يوزو. [yuz_kochi] وصار قرابة نص يوزو اليابان من كوتشي، بأرقام 2016. [yuz_jet] وفي قرية هناك اسمها كيتاغاوا، يمتلي الهوا بريحته كل نوفمبر. [yuz_zoom]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش يشبه اليوزو من الحمضيات اللي نعرفها؟",
+     "تخيّل قريب فروت وفيه يوسفي. كذا وصفه موقع Nippon.com الياباني. [yuz_nip] واليوسفي من أهله فعلًا: أبوه يوسفي بري. [yuz_wu]"
+    ],
+    [
+     "متى موسمه، وكيف أحتفظ بريحته؟",
+     "ذروة قطافه في أكتوبر ونوفمبر. وتقول طبّاخة يابانية، في قصة نشرتها وزارة الزراعة هناك، إن القشر إذا جمّدته تستخدمه طول السنة. [yuz_maff]"
+    ],
+    [
+     "أقدر أجرب بانيو اليوزو في البيت؟",
+     "إيه، إذا لقيت الثمر. شرّط الحبة وطوّفها في البانيو، [yuz_nip] والموية الحارة تطلّع ريحتها أكثر. [yuz_waraku] وانتبه إذا بشرتك حساسة أو متشققة، لأنها ممكن تهيّجها. [yuz_nip]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اليوسفي",
+     "lexicon/mandarin"
+    ],
+    [
+     "من المعجم",
+     "القريب فروت",
+     "lexicon/grapefruit"
+    ],
+    [
+     "من المعجم",
+     "النارنج، البرتقال المر",
+     "lexicon/bitter-orange"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Yuzu: The Citrus That Goes in the Bath | Notat",
+   "desc": "A Japanese citrus set afloat in the bath on the shortest day of the year. Where its smell comes from, why researchers disagree, and how its oil is made.",
+   "alt": "A yuzu fruit with its leaf, and a half showing its seeds",
+   "short": "Yuzu is a citrus fruit, Citrus × junos, of the rue family. [yuz_kew] It is thought to come from China, and reached Japan by way of Korea more than 1,200 years ago. [yuz_jet] Its essential oil comes from the peel, [yuz_eden] with a fresh, sweet smell between grapefruit, mandarin and orange. [yuz_pp] In Japan it is famous for floating in hot winter baths. [yuz_nip]",
+   "scent": "Between grapefruit, mandarin and orange [yuz_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "You may have tasted it in Riyadh",
+     [
+      "Walk into a Japanese restaurant in Riyadh and yuzu may pass by without you noticing. Reviewing one of them in 2024, an Arab News writer mentioned three items with yuzu: a fish dish, a potato dish and a juice drink. [yuz_an]",
+      "It is not a lemon. Genetic testing says its father is a wild mandarin from the Mangshan mountains in China, and its mother an Asian citrus called Ichang papeda. [yuz_wu] Kew Gardens in Britain adds a third ancestor: the pomelo. [yuz_kew]"
+     ]
+    ],
+    [
+     "A bath for the shortest day",
+     [
+      "In Japan, on the winter solstice in late December, people score yuzu fruit and float it in the hot bath. Some places put it in a net to make cleaning up easier. [yuz_nip]",
+      "The custom appears in a book on the yearly events of old Tokyo, published in 1838, which says the public bathhouses heat a yuzu bath that day. Their owners are said to have started it to draw customers. [yuz_waraku]",
+      "Wordplay may have helped: the Japanese for winter solstice, \"toji\", sounds the same as another word that means bathing in hot springs. [yuz_nip]",
+      "Even the capybara, that large rodent, gets a share. In the 1980s a keeper at a Japanese zoo noticed them gathering at a puddle of warm water. They were given a hot bath, and in winter yuzu floats in it with them. [yuz_ifl]"
+     ]
+    ],
+    [
+     "What is the secret of its smell?",
+     [
+      "In 2009 Japanese researchers reported a compound in the peel oil that had not been known before, and named it yuzunone, after the fruit. [yuz_has] They say it does a great deal for the smell. [yuz_miy] Their company says one drop of it in a 50-metre pool is enough to smell. [yuz_has]",
+      "Then a second study tested five oils from the market, of yuzu and other citrus. The analyser did not find the compound in any of them. When 8 people sniffed, only some caught it, and only in one yuzu oil. [yuz_pf] So the matter is still not settled."
+     ]
+    ],
+    [
+     "Oil after the juice",
+     [
+      "The seller Eden Botanicals says its oil is made this way: the fruit is juiced first, then the peel left over is distilled under low pressure. [yuz_eden]",
+      "The yield is small: about 300 kilos of grated peel for 2 kilos of oil, according to the same seller. [yuz_eden]",
+      "The word \"yuzu\" on a perfume does not always mean this oil is in it. Ready-made blends that smell of yuzu are sold to perfume makers. [yuz_gsc]"
+     ]
+    ],
+    [
+     "A tree that teaches patience",
+     [
+      "The Japanese have a proverb that runs: peach and chestnut three years, persimmon eight, and the foolish yuzu 18. It is said of things that cannot be rushed. [yuz_dime]",
+      "It is not far from the truth. A yuzu tree grown from seed takes 10 to 20 years to fruit, while a grafted one, its shoot joined to the stock of another tree, fruits after 4 or 5. [yuz_zoom]",
+      "In the hills of Kochi, in southern Japan, some yuzu trees are over 300 years old. When the timber trade there weakened in the 1960s, the bare slopes were planted with yuzu. [yuz_kochi] In 2016 figures, Kochi grew about half of Japan's yuzu. [yuz_jet] In a village there called Kitagawa, the air fills with its scent every November. [yuz_zoom]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which familiar citrus is yuzu like?",
+     "Imagine a grapefruit with some mandarin in it. That is how the Japanese site Nippon.com describes it. [yuz_nip] The mandarin really is family: yuzu's father is a wild one. [yuz_wu]"
+    ],
+    [
+     "When is it in season, and how do I keep the smell?",
+     "Picking peaks in October and November. A Japanese cook, in a story published by the country's Ministry of Agriculture, says that if you freeze the peel you can use it all year. [yuz_maff]"
+    ],
+    [
+     "Can I try a yuzu bath at home?",
+     "Yes, if you can find the fruit. Score the fruit and float it in the bath; [yuz_nip] hot water brings out more of the smell. [yuz_waraku] Take care if your skin is sensitive or chapped, as it may irritate it. [yuz_nip]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Mandarin",
+     "lexicon/mandarin"
+    ],
+    [
+     "From the lexicon",
+     "Grapefruit",
+     "lexicon/grapefruit"
+    ],
+    [
+     "From the lexicon",
+     "Bitter orange, naranj in Arabic",
+     "lexicon/bitter-orange"
     ]
    ]
   },
