@@ -1,0 +1,103 @@
+{
+ "id": "cumin",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cumin Oil",
+   "https://arctanderonline.com/material/ARC-0139"
+  ],
+  [
+   "British Pharmaceutical Codex (1911): Cummin Fruit, at Henriette's Herbal",
+   "https://www.henriettes-herb.com/eclectic/bpc1911/cuminum.html"
+  ],
+  [
+   "ScenTree (perfumery database): Cumin seed oil",
+   "https://www.scentree.co/en/Cumin_seed_oil.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cumin Absolute",
+   "https://arctanderonline.com/material/ARC-0138"
+  ],
+  [
+   "J. Verghese (1991), Cumin, Perfumer & Flavorist 16(5), 61-64 (review; the author worked at Synthite, a spice extract company)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9147.pdf"
+  ],
+  [
+   "Vigon (seller): Cumin Oil",
+   "https://www.vigon.com/product/cumin-oil/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الكمون المقطّر بالبخار من الثمرة الناشفة",
+  "Steam-distilled oil of the dried cumin fruit"
+ ],
+ "layers": {
+  "top": [
+   "يحطون منه شوي في أول العطر، ويعطي لمسة خضراء فيها بهار وخشب، على كلام Arctander. [1]",
+   "Traces of it go into the opening of a perfume for a green touch of spice and wood, according to Arctander. [1]"
+  ],
+  "heart": null,
+  "base": null
+ },
+ "lasting": [
+  "ما لقينا رقم بالساعات. Arctander يقول إن الزيت يتطاير وينتشر بقوة، أكثر من خلاصة الكمون اللي تطلع بالمذيب ثم الكحول. [4]",
+  "We found no figure in hours. Arctander says the oil evaporates and spreads strongly, more than cumin absolute, an extract made with solvent and then alcohol. [4]"
+ ],
+ "part": {
+  "t": [
+   "قنوات الزيت في الثمرة",
+   "The oil canals of the fruit"
+  ],
+  "d": [
+   "كل نصف من الثمرة فيه 6 قنوات زيت دقيقة، منها 4 في الظهر و2 في الوجه الثاني. [2]",
+   "Each half of the fruit holds 6 fine oil canals, 4 along the back and 2 on the other face. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "كمينالدهيد",
+    "Cuminaldehyde"
+   ],
+   "f": "C10H12O",
+   "smiles": null,
+   "d": [
+    "من 15٪ لين 46٪ من الزيت. [3] هي المادة الرئيسية فيه. النسخة المصنّعة منها ريحتها حادة، والزيت الطبيعي أنعم منها بكثير. [1]",
+    "15% to 46% of the oil. [3] It is the main compound in it. The synthetic version smells sharp; the natural oil is far softer. [1]"
+   ],
+   "svg": ""
+  }
+ ],
+ "molnote": [
+  "ومو لحالها. مراجعة علمية من 1991 تذكر معها ثلاث مواد ثانية تصنع ريحة الكمون، وحدة منها ريحتها بين العرق والزنخ. [5]",
+  "It does not work alone. A 1991 review names three other compounds that make the cumin smell, one of which smells between sweat and rancid fat. [5]"
+ ],
+ "price": {
+  "fig": "$483",
+  "unit": [
+   "للكيلو، سعر قائمة المورّد",
+   "per kilo, supplier list price"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو حب الكمون. سعر عبوة الكيلو عند Vigon الأمريكية. رقمه الكيميائي رقم الزيت الطبيعي، لكن الموقع يحطه تحت المواد المصنّعة، وما يذكر الضريبة ولا بلد الكمون. [6]",
+   "The price of the oil, not of cumin seed. The price of a 1 kg pack at Vigon in the United States. Its chemical registry number is that of the natural oil, but the site files it under synthetic materials, and mentions neither tax nor country of origin. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو الكمون اللي في أكلك. الزيت المركّز ممكن يقتل لو انبلع ودخل مجرى التنفس، ويهيّج الجلد وممكن يسبب حساسية، حسب تصنيف ScenTree. [3] وIFRA تحدد أقصى كمية منه في العطر، لأنه يخلي الجلد يتأثر بالضوء. [7]\nوالزيت المركّز قابل للاشتعال، ويضر الأحياء المائية. [3]\nحد زيت الكمون عند IFRA هو 0.40٪ من العطر الجاهز، وعليه معيار باسمه في التعديل 51. [7] والاتحاد الأوروبي عنده الحد نفسه، 0.4٪، في المنتجات اللي تبقى على البشرة. [8]\nومواد ذكرتها تحاليل زيت الكمون [3] [5] لها حدود في العطر الجاهز عند IFRA: الكمينالدهيد 0.47٪، وكحول الكمينيل 2.5٪، والبيريلالدهيد 0.30٪، والأنيسالدهيد 1.4٪، وسينامات البنزيل 2.0٪. واللينالول والليمونين لهم شرط نقاوة. [7] والاتحاد الأوروبي أشد في البيريلالدهيد: 0.1٪. [8]\nوفي أوروبا لازم تنكتب أسماء مواد منه على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة أو 0.01٪ في منتج ينغسل، منها البينين والليمونين واللينالول. ورقم البيروكسيد، يعني مقياس الأكسدة، لازم يكون تحت 10 للبينين والتربينين، وتحت 20 لليمونين. [8]\nوزيت الكمون ومستخلصه في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [9]",
+  "These lines concern perfume and cosmetics, not the cumin in your food. The concentrated oil may be fatal if swallowed and it enters the airways; it irritates skin and may cause allergy, by the ScenTree classification. [3] IFRA caps the amount allowed in a perfume because it makes skin react to light. [7]\nThe concentrated oil is flammable and harmful to aquatic life. [3]\nThe IFRA limit for cumin oil is 0.40% of the finished perfume, under a standard of its own in the 51st Amendment. [7] The EU has the same limit, 0.4%, in leave-on products. [8]\nCompounds reported in analyses of cumin oil [3] [5] have their own IFRA limits in the finished perfume: cuminaldehyde 0.47%, cuminyl alcohol 2.5%, perillaldehyde 0.30%, anisaldehyde 1.4% and benzyl cinnamate 2.0%. Linalool and limonene carry a purity condition. [7] The EU is stricter on perillaldehyde: 0.1%. [8]\nIn Europe several of its compounds, among them pinene, limonene and linalool, must be named on the label above 0.001% in a leave-on product or 0.01% in a rinse-off product. The peroxide value, a measure of oxidation, must stay under 10 for pinene and the terpinenes, and under 20 for limonene. [8]\nCumin oil and extract are on the Saudi Food and Drug Authority's list of restricted substances. [9]"
+ ]
+}

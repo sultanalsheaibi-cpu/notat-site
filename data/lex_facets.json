@@ -1786,6 +1786,188 @@
    "kind": "natural",
    "alt": "clove cloves clove bud syzygium aromaticum eugenia caryophyllata caryophyllus girofle clou de girofle laung cengkeh قرنفل القرنفل قرنفول كرنفل مسمار مسمار قرنفل مسامير القرنفل كبش قرنفل عويدي بهار القرنفل",
    "film": []
+  },
+  "blackcurrant-bud": {
+   "fam": [
+    "fruit",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [],
+   "land": [
+    "فرنسا",
+    "France"
+   ],
+   "kind": "natural",
+   "alt": "blackcurrant bud black currant buds cassis cassis bud bourgeon de cassis bourgeons de cassis ribes nigrum blackcurrent black current كشمش الكشمش كشمش أسود كشمش اسود براعم الكشمش كاسيس الكاسيس كاسس بلاك كرنت بلاك كارنت ريباس أسود",
+   "film": []
+  },
+  "nutmeg": {
+   "fam": [
+    "spice",
+    "woody"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "seasia",
+    "americas"
+   ],
+   "land": [
+    "إندونيسيا وغرينادا",
+    "Indonesia and Grenada"
+   ],
+   "kind": "natural",
+   "alt": "nutmeg nutmeg oil mace muscade noix de muscade macis muskatnuss nuez moscada noce moscata pala myristica fragrans nutmag nutmeag jawz al-tib jozat altib jouzat al teeb جوزة الطيب جوزه الطيب جوز الطيب جوزة طيب جوزالطيب جوزبوا جوز بوا بسباسة البسباسة بسباس نتمق نوتميغ",
+   "film": []
+  },
+  "pink-pepper": {
+   "fam": [
+    "spice",
+    "citrus",
+    "woody"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas",
+    "africa"
+   ],
+   "land": [
+    "البرازيل وبيرو ومدغشقر وريونيون",
+    "Brazil, Peru, Madagascar and Réunion"
+   ],
+   "kind": "natural",
+   "alt": "pink pepper pink peppercorn pink peper pinkpepper baie rose baies roses schinus schinus molle schinus terebinthifolius terebinthifolia aroeira rose pepper brazilian pepper peruvian pepper molle فلفل وردي الفلفل الوردي فلفل وردى بينك بيبر بنك ببر باي روز فلفل كاذب فلفل زهري شينوس",
+   "film": []
+  },
+  "ginger": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "easia",
+    "seasia",
+    "africa"
+   ],
+   "land": [
+    "الهند والصين وإندونيسيا ونيجيريا ومدغشقر",
+    "India, China, Indonesia, Nigeria and Madagascar"
+   ],
+   "kind": "natural",
+   "alt": "ginger zingiber officinale gingembre jengibre zenzero ingwer zanjabil zanjabeel zangabil زنجبيل الزنجبيل زنجبيل طازج زنجبيل طري زنجبيل مطحون جنزبيل جنجبيل سكنجبير سكين جبير جنجر",
+   "film": []
+  },
+  "cumin": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "med"
+   ],
+   "land": [
+    "الهند وسوريا ومصر",
+    "India, Syria and Egypt"
+   ],
+   "kind": "natural",
+   "alt": "cumin cummin comino cominos kamoun kammun kamoon jeera zeera cuminum cyminum كمون الكمون كمّون حب كمون سنوت السنوت كمون مطحون",
+   "film": []
+  },
+  "coriander": {
+   "fam": [
+    "spice",
+    "floral"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "med"
+   ],
+   "land": [
+    "الهند والمغرب وروسيا وبلغاريا",
+    "India, Morocco, Russia and Bulgaria"
+   ],
+   "kind": "natural",
+   "alt": "coriander coriandre corriander coriender cilantro coriandrum sativum koriander dhania kuzbara kuzbarah kozbara كزبرة الكزبرة كزبره الكزبره كسبرة كسبره كزبرة ناشفة حب كزبرة حبوب الكزبرة كوريندر كورياندر جلجلان",
+   "film": []
+  },
+  "aldehyde-c12-mna": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-12 mna aldehyde c12 mna aldehyde mna c12 mna c-12 mna 2-methylundecanal 2-methyl undecanal methylundecanal methyl nonyl acetaldehyde methylnonylacetaldehyde 110-41-8 aldehyd aldehide aldehydic aldehydes ألدهيد الدهيد الالدهيد الألدهيد الدهيدات ألدهيدات الديهايد الدهايد ام ان اي ميثيل أونديكانال ميثيل نونيل أسيتالدهيد ريحة نظافة ريحة غسيل ريحة صابون",
+   "film": []
+  },
+  "methyl-ionone": {
+   "fam": [
+    "floral",
+    "woody"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "methyl ionone methylionone methyl ionon methyl-ionone metyl ionone gamma methyl ionone methyl ionone gamma alpha isomethyl ionone alpha-isomethyl ionone isomethyl ionone alpha iso methyl ionone isoraldeine isoraldeine 70 isoraldeine 95 iraldeine raldeine iralia cetone alpha violet powder violettone 1335-46-2 127-51-5 127-42-4 ميثيل ايونون ميثيل أيونون الميثيل ايونون ميثايل ايونون ميتيل ايونون الفا ايزوميثيل ايونون ألفا آيزوميثيل أيونون ايزورالدين ايراليا بنفسج بودري بودرة بنفسج ريحة البودرة",
+   "film": []
   }
  }
 }

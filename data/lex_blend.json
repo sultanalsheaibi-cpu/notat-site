@@ -610,5 +610,77 @@
    "زهرة انقطفت قبل ما تفتح",
    "A flower picked before it could open"
   ]
+ },
+ {
+  "id": "blackcurrant-bud",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "يقطفوني في الشتا، وفي ريحتي طرف قط",
+   "Picked in winter, with a hint of cat"
+  ]
+ },
+ {
+  "id": "nutmeg",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "الدود ياكل دهني ويترك عطري",
+   "Worms eat my fat, leave my scent"
+  ]
+ },
+ {
+  "id": "pink-pepper",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "اسمي فلفل، وعايلتي الكاجو والفستق",
+   "Called pepper, but kin to cashew and pistachio"
+  ]
+ },
+ {
+  "id": "ginger",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي تطلع مع البخار، ولسعتي تبقى",
+   "My smell steams off; my sting stays"
+  ]
+ },
+ {
+  "id": "cumin",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "وعدوني بالموية، وصاروا يضربون فيني المثل",
+   "They promised me water, and I became proverbial"
+  ]
+ },
+ {
+  "id": "coriander",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ورقي ريحته عشب، وبذوري ريحتها زهور",
+   "My leaf smells grassy, my seed of flowers"
+  ]
+ },
+ {
+  "id": "aldehyde-c12-mna",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي نظيفة، ومخترعي بنى سيارات سباق",
+   "I smell clean; my inventor built racing cars"
+  ]
+ },
+ {
+  "id": "methyl-ionone",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أبدأ ليمون في المصنع، وأطلع بودرة بنفسج",
+   "Lemon goes in, violet powder comes out"
+  ]
  }
 ]
