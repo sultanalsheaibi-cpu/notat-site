@@ -826,5 +826,77 @@
    "فيني حلقة حسبها الكيميائيين مستحيلة",
    "I hold a ring chemists thought impossible"
   ]
+ },
+ {
+  "id": "cypriol",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "جذر تحت الأرض، وريحتي تذكّرك بالعود",
+   "A root underground whose smell recalls oud"
+  ]
+ },
+ {
+  "id": "opoponax",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "صمغ أخذ اسمه من صمغ ثاني",
+   "A gum that took another gum's name"
+  ]
+ },
+ {
+  "id": "peru-balsam",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "يجمعوني بخرق قماش، وريحتي قرفة وفانيلا",
+   "Gathered with rags; smells of cinnamon and vanilla"
+  ]
+ },
+ {
+  "id": "styrax",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "تبدأ ريحتي حادة، وبعدها زهر وبهار",
+   "I open harsh, then turn to flowers"
+  ]
+ },
+ {
+  "id": "mastic",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "شجرتي تنجرح، ودموعي تبخّر الكاسات",
+   "My tree is cut; my tears scent cups"
+  ]
+ },
+ {
+  "id": "oakmoss",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "غابة وبحر ومدبغة جلد في ريحة وحدة",
+   "Forest, seashore and tannery in one smell"
+  ]
+ },
+ {
+  "id": "javanol",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ريحتي صندل، وأصلي من شجر الصنوبر",
+   "I smell of sandalwood but start in pine"
+  ]
+ },
+ {
+  "id": "dihydromyrcenol",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "مادة خام من مصانع الورق، وريحتي غسيل نظيف",
+   "From paper mills, yet I smell of laundry"
+  ]
  }
 ]

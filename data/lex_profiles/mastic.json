@@ -1,0 +1,136 @@
+{
+ "id": "mastic",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Mastic",
+   "https://arctanderonline.com/material/ARC-0311"
+  ],
+  [
+   "Hermitage Oils (seller): Mastic Tree Organic E.O (Lentisk)",
+   "https://hermitageoils.com/product/mastic-tree-essential-oil-lentisk/"
+  ],
+  [
+   "Biolandes (natural extracts producer): Mastic",
+   "https://biolandes.com/en/product/mastic/"
+  ],
+  [
+   "Fraterworks (seller): Mastic (Lentisque) Oil, Rectified",
+   "https://fraterworks.com/products/mastique-lentisque-oil"
+  ],
+  [
+   "Flückiger and Hanbury, Pharmacographia (1879): Mastiche",
+   "https://www.gutenberg.org/ebooks/67691"
+  ],
+  [
+   "Tabanca et al. (2020), Chemical Characterization and Biological Activity of the Mastic Gum Essential Oils of Pistacia lentiscus Var. Chia from Turkey, Molecules 25",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7248992/"
+  ],
+  [
+   "Rigling et al. (2019), Aroma Investigation of Chios Mastic Gum (Pistacia lentiscus Variety Chia) Using Headspace Gas Chromatography Combined with Olfactory Detection and Chiral Analysis, Journal of Agricultural and Food Chemistry (abstract)",
+   "https://doi.org/10.1021/acs.jafc.9b00143"
+  ],
+  [
+   "PubChem: alpha-Pinene, GHS classification (company reports to ECHA)",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6654/JSON?heading=GHS+Classification"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "Behne-Lippert and Lachenmeier (2026), Metabolic Fate, Mode-of-Action Considerations, and Benchmark-Dose Risk Assessment of the Natural Monoterpene β-Myrcene, Metabolites 16",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13805860/"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من راتنج المستكة",
+  "Steam-distilled oil of mastic resin"
+ ],
+ "layers": {
+  "top": [
+   "منعشة وبلسمية، وفيها شي من التربنتين، حسب خبير العطور Arctander. [1] ومتجر Hermitage Oils يشبّهها بإبر الصنوبر في غابة الصبح. [2]",
+   "Fresh and balsamic, with something of turpentine, says the perfumery expert Arctander. [1] The seller Hermitage Oils compares it to pine needles in a morning forest. [2]"
+  ],
+  "heart": null,
+  "base": [
+   "تبقى منها ريحة خشب قريبة من الصندل، حسب شركة Biolandes اللي تبيع الزيت. [3]",
+   "It stays woody and leans towards sandalwood, says Biolandes, a company that sells the oil. [3]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا كم يثبت زيت الراتنج. أما زيت ورق الشجيرة فيثبت 14 ساعة على شريط تجربة العطر، حسب متجر Fraterworks. [4] ورزينويد المستكة، خلاصتها بالمذيبات، يقول Arctander إنه يثبّت العطر زين. [1]",
+  "We found no figure for the resin oil. The one we found is for the leaf oil: 14 hours on a smelling strip, says the seller Fraterworks. [4] Arctander rates mastic resinoid, the solvent extract, a good fixative. [1]"
+ ],
+ "part": {
+  "t": [
+   "لحاء الساق والأغصان",
+   "The bark of the stem and branches"
+  ],
+  "d": [
+   "الراتنج في قنوات داخل اللحاء، والخشب نفسه ما فيه راتنج، فيكفي جرح خفيف عشان ينزل. [5] والمشمشي في الرسمة هو الراتنج.",
+   "The resin sits in ducts in the bark; the wood itself has none, so a shallow cut is enough to make it flow. [5] The apricot in the drawing is the resin."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "أكثر مادة في الزيت، بين 51.9 و70.8٪ في ثلاثة زيوت من تركيا. [6] وفي دراسة شم على مستكة خيوس طلع هو المادة الغالبة. [7]",
+    "The most abundant in the oil: 51.9 to 70.8% in three oils from Turkey. [6] A smelling study of Chios mastic also found it the dominant compound. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "بيتا ميرسين",
+    "β-Myrcene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC(=CCCC(=C)C=C)C",
+   "d": [
+    "دراسة الشم لقت إن ريحة المستكة ما تكمل بدونه. [7] ونسبته في الزيت تتغير كثير: من 2.5 إلى 20.1٪ في نفس الزيوت الثلاثة. [6]",
+    "The smelling study found that the smell of mastic is not complete without it. [7] Its share of the oil varies widely: 2.5 to 20.1% in the three oils. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,93.7 L 66.5,111.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 66.5,111.7 L 103.3,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 73.8,114.9 L 104.3,91.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 103.3,84.0 L 145.8,102.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 145.8,102.0 L 182.7,74.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 182.7,74.2 L 225.2,92.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 225.7,96.2 L 264.1,67.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 221.5,90.6 L 259.9,61.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 225.2,92.2 L 230.8,138.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 230.8,138.0 L 273.3,156.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 237.2,133.2 L 276.0,149.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-1 atom-9' d='M 66.5,111.7 L 72.1,157.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 101.5,85.3 L 103.3,84.0 L 105.5,84.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.7,101.1 L 145.8,102.0 L 147.7,100.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 180.8,75.6 L 182.7,74.2 L 184.8,75.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 223.0,91.3 L 225.2,92.2 L 225.4,94.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.5,135.7 L 230.8,138.0 L 232.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "نسبته صغيرة، من 0.3 إلى 0.4٪ في الزيوت الثلاثة، [6] ومع هذا عدّته دراسة الشم من المواد الأساسية لريحة المستكة. [7]",
+    "Its share is small, 0.3 to 0.4% in the three oils, [6] yet the smelling study counted it among the compounds essential to the smell. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "دراسة الشم كانت على الراتنج نفسه، ونسب الزيت من دراسة ثانية. [7] [6] ومن المواد الأساسية فيها كذلك الليمونين والبيريلين. [7]",
+  "The smelling study worked on the resin itself; the oil percentages come from another study. [7] [6] Limonene and perillene were also among its essential compounds. [7]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن الزيت المركّز، أما أكل الحبوب ودخانها فما بحثنا في سلامتهم. الزيت يشتعل، وممكن يهيّج الجلد أو يسبب له حساسية، ولو انبلع ودخل مجرى التنفس ممكن يقتل، حسب بلاغات الشركات للوكالة الأوروبية للمواد الكيميائية عن المادة الغالبة فيه. [8]\nالمادة هي الألفا بينين، ورموز الخطر حقتها H226 وH304 وH315 وH317، وفي بلاغات أقل H302 (ضار لو انبلع) وH318 (ضرر للعين)، ومعها H400 وH410 (سام للأحياء المائية). [8] وما لقينا تصنيف مستقل لزيت الراتنج نفسه. والميرسين مصنّف عند الوكالة الدولية لأبحاث السرطان في المجموعة 2B (ممكن يكون مسرطن للإنسان)، بناءً على تجارب انعطى فيها لفيران وجرذان عن طريق الفم. [13]\nIFRA: ما لقينا المستكة باسمها ولا بأرقام CAS في التعديل 51. وعلى الليمونين واللينالول مواصفة نقاوة، لأن نواتج أكسدتهم تسبب حساسية: البيروكسيد أقل من 20 مليمول في اللتر. وألدهيد الأنيس له حد 1.4٪ في العطر الجاهز اللي ينرش على الجلد، وطلع منه 0.1٪ في زيت واحد بس من الثلاثة. [9] [6]\nوأسيتات الليناليل (0.2 إلى 0.4٪ في الزيوت الثلاثة) وأسيتات النيريل (0.1 إلى 0.2٪) [6] في قائمة التعديل 52 القادم. [12]\nالاتحاد الأوروبي: البينين والليمونين واللينالول والكاريوفيلين وأسيتات الليناليل والتربينيول والأنيثول تنكتب بأسمائها على العبوة إذا زادت عن 0.001٪ في منتج يبقى على الجلد، أو 0.01٪ في منتج ينغسل. وبيروكسيد البينين أقل من 10 مليمول في اللتر، والليمونين أقل من 20. والمواد اللي انضافت جديد (البينين والكاريوفيلين وأسيتات الليناليل والتربينيول والأنيثول) لها مهلة: المنتج اللي نزل السوق إلى 31 يوليو 2026 ينباع لين 31 يوليو 2028. [10]\nوهالمواد السبع كلها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والمستكة نفسها ما لقيناها باسمها. [11]",
+  "These lines concern the concentrated oil; we have not looked into the safety of eating the grains or of their smoke. The oil is flammable, can irritate the skin or cause an allergy, and may be fatal if swallowed and drawn into the airways, according to company reports to the European Chemicals Agency on its main compound. [8]\nThat compound is alpha-pinene, with statements H226, H304, H315 and H317, in fewer reports H302 (harmful if swallowed) and H318 (eye damage), plus H400 and H410 (toxic to aquatic life). [8] We found no separate classification for the resin oil itself. The International Agency for Research on Cancer places myrcene in Group 2B (possibly carcinogenic to humans), based on studies in mice and rats given it by mouth. [13]\nIFRA: we did not find mastic by name or CAS number in the 51st Amendment. Limonene and linalool carry a purity specification, because their oxidation products cause allergy: peroxides below 20 millimoles per litre. Anisaldehyde has a limit of 1.4% in a finished perfume sprayed on skin; 0.1% of it was found in only one of the three oils. [9] [6]\nLinalyl acetate (0.2 to 0.4% of the three oils) and neryl acetate (0.1 to 0.2%) [6] are on the list for the coming 52nd Amendment. [12]\nEU: pinene, limonene, linalool, caryophyllene, linalyl acetate, terpineol and anethole must be named on the pack above 0.001% in products left on the skin, or 0.01% in products rinsed off. Peroxides must be below 10 millimoles per litre for pinene and 20 for limonene. The new entries (pinene, caryophyllene, linalyl acetate, terpineol and anethole) have a grace period: a product placed on the market by 31 July 2026 may be sold until 31 July 2028. [10]\nAll seven are on the Saudi Food and Drug Authority's list of restricted substances; we did not find mastic itself by name. [11]"
+ ]
+}

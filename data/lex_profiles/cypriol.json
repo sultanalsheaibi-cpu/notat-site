@@ -1,0 +1,131 @@
+{
+ "id": "cypriol",
+ "src": [
+  [
+   "Première Peau (perfume house): Cypriol Oil or Nagarmotha, glossary",
+   "https://premierepeau.com/pages/glossary-terms/cypriol-oil-or-nagarmotha"
+  ],
+  [
+   "Fraterworks (seller): Cypriol \"Signature\" Oil",
+   "https://fraterworks.com/products/cypriol-nagarmotha-oil"
+  ],
+  [
+   "ScenTree (perfumery database): Cypriol oil",
+   "https://www.scentree.co/en/Cypriol_oil.html"
+  ],
+  [
+   "Singh et al. (2026), Compositional Analysis of the Essential Oil Extracted From Cyperus scariosus R. Br. Populations Collected From India, Chemistry & Biodiversity (abstract)",
+   "https://doi.org/10.1002/cbdv.71387"
+  ],
+  [
+   "Clery, Cason and Zelenay (2016), Constituents of Cypriol Oil (Cyperus scariosus R.Br.): N-Containing Molecules and Key Aroma Components, Journal of Agricultural and Food Chemistry (abstract)",
+   "https://doi.org/10.1021/acs.jafc.6b00680"
+  ],
+  [
+   "Wood et al. (2008), From wine to pepper: rotundone, an obscure sesquiterpene, is a potent spicy aroma compound, Journal of Agricultural and Food Chemistry (abstract)",
+   "https://doi.org/10.1021/jf800183k"
+  ],
+  [
+   "Validation of Broth Macrodilution Volatilization Method for Testing of Essential Oils in Liquid and Vapor Phase (2023), Molecules, table of the oil's composition",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304056/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Severe Irritant Contact Dermatitis to Cyperus Scariosus (2026), Indian Journal of Dermatology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155712/"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من جذور السيبريول الهندي",
+  "Steam-distilled oil of the Indian root"
+ ],
+ "layers": {
+  "top": [
+   "يفوح من أول لحظة: قرفة ولبان على خشب ناشف. هذا وصف دار العطور Première Peau، [1] ومتجر Fraterworks يشم القرفة في أوله كذلك. [2]",
+   "Fills the air from the start, with cinnamon and frankincense over dry wood, says the perfume house Première Peau. [1] The seller Fraterworks also finds cinnamon in the opening. [2]"
+  ],
+  "heart": [
+   "بعدها يصير خشب وتراب، قريب من خشب الأرز الفرجيني والفيتيفر. وهذا كلام الدار نفسها. [1]",
+   "It turns woody and earthy, close to Virginia cedarwood and vetiver, says the same house. [1]"
+  ],
+  "base": [
+   "في الآخر يبقى خشب فيه حلاوة، مع جلد مدبوغ ودخان وشوية فلفل، حسب الدار نفسها. [1]",
+   "What stays is sweet wood, with leather, smoke and a little pepper, says the same house. [1]"
+  ]
+ },
+ "lasting": [
+  "متجر Fraterworks يقول إنه يبقى أكثر من 140 ساعة على شريط الشم، وما يشرح كيف جرّبه. [2] وموقع ScenTree يحطه في قاعدة العطر، يعني من آخر ما يروح. [3]",
+  "More than 140 hours on a smelling strip, says the seller Fraterworks, without details of the test. [2] ScenTree places it in the base of a perfume, among the last things to fade. [3]"
+ ],
+ "part": {
+  "t": [
+   "الجزء المدفون تحت الأرض",
+   "The underground part"
+  ],
+  "d": [
+   "الزيت يطلع من الجزء اللي تحت الأرض: ساق مدفونة اسمها الجذمور، وحولها جذور كثيفة. [3] وللتسهيل نقول «جذور».",
+   "The oil comes from the part below ground: a buried stem, the rhizome, with its dense roots. [3] Elsewhere on this page we simply say roots."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الروتندون",
+    "Rotundone"
+   ],
+   "f": "C15H22O",
+   "smiles": "CC1CCC(CC2=C1C(=O)CC2C)C(=C)C",
+   "d": [
+    "باحثين في 2016 قاسوا مواد من الريحة في زيت السيبريول، وطلع الروتندون أقواها. [5] وهو من أقوى المواد في ريحة الفلفل الأسود كذلك. [6]",
+    "The strongest contributor to the smell of cypriol oil among the compounds measured in a 2016 study. [5] It is also among the most powerful aroma compounds in black pepper. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 85.2,200.6 L 117.7,171.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 117.7,171.8 L 157.6,188.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 157.6,188.7 L 195.7,167.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 195.7,167.9 L 203.2,125.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 203.2,125.2 L 174.5,92.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 174.5,92.7 L 131.2,94.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 131.2,94.9 L 105.9,130.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 123.1,94.9 L 103.4,122.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 105.9,130.1 L 64.6,116.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 64.6,112.9 L 34.8,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 68.4,118.2 L 38.6,140.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 64.6,116.9 L 64.3,73.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 64.3,73.6 L 105.5,60.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 105.5,60.0 L 118.7,18.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-4 atom-13' d='M 203.2,125.2 L 244.9,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 247.6,116.0 L 258.8,72.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 241.3,114.4 L 252.5,70.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 244.9,113.4 L 276.0,143.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-7 atom-1' d='M 105.9,130.1 L 117.7,171.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-6' d='M 105.5,60.0 L 131.2,94.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 155.6,187.8 L 157.6,188.7 L 159.5,187.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 193.8,168.9 L 195.7,167.9 L 196.1,165.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 175.9,94.3 L 174.5,92.7 L 172.3,92.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 66.6,117.6 L 64.6,116.9 L 64.6,114.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 64.3,75.8 L 64.3,73.6 L 66.4,72.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.9,114.0 L 244.9,113.4 L 246.5,114.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 24.0 142.7\nQ 24.0 139.7, 25.5 138.1\nQ 26.9 136.4, 29.6 136.4\nQ 32.4 136.4, 33.8 138.1\nQ 35.3 139.7, 35.3 142.7\nQ 35.3 145.7, 33.8 147.4\nQ 32.3 149.0, 29.6 149.0\nQ 26.9 149.0, 25.5 147.4\nQ 24.0 145.7, 24.0 142.7\nM 29.6 147.6\nQ 31.5 147.6, 32.5 146.4\nQ 33.5 145.1, 33.5 142.7\nQ 33.5 140.3, 32.5 139.0\nQ 31.5 137.8, 29.6 137.8\nQ 27.8 137.8, 26.7 139.0\nQ 25.7 140.2, 25.7 142.7\nQ 25.7 145.2, 26.7 146.4\nQ 27.8 147.6, 29.6 147.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "السيبيرين",
+    "Cyperene"
+   ],
+   "f": "C15H24",
+   "smiles": "CC1=C2CC3CCC(C)C2(CC1)C3(C)C",
+   "d": [
+    "كميته في الزيت كبيرة: من 6.3 إلى 32٪ في عينات من الهند. [4]",
+    "Among the most abundant: 6.3 to 32% of the oil in samples from India. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 42.0,137.9 L 88.1,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 88.1,116.0 L 132.9,140.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 96.4,112.1 L 131.7,131.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 132.9,140.5 L 154.8,186.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 154.8,186.5 L 205.3,179.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 205.3,179.9 L 253.9,163.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 253.9,163.3 L 258.0,112.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 258.0,112.5 L 216.0,83.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 216.0,83.5 L 220.1,32.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 216.0,83.5 L 169.9,105.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 169.9,105.4 L 148.0,59.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 148.0,59.3 L 97.5,65.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-9 atom-12' d='M 169.9,105.4 L 214.7,129.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 214.7,129.8 L 241.4,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 214.7,129.8 L 241.8,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-11 atom-1' d='M 97.5,65.9 L 88.1,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-9 atom-2' d='M 169.9,105.4 L 132.9,140.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-12 atom-4' d='M 214.7,129.8 L 205.3,179.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 153.7,184.2 L 154.8,186.5 L 157.3,186.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.5,164.1 L 253.9,163.3 L 254.1,160.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 257.8,115.0 L 258.0,112.5 L 255.9,111.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.1,61.6 L 148.0,59.3 L 145.5,59.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 100.0,65.6 L 97.5,65.9 L 97.0,68.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "السيبيروتندون",
+    "Cyperotundone"
+   ],
+   "f": "C15H22O",
+   "smiles": "CC1=C2CC3CCC(C)C2(CC1=O)C3(C)C",
+   "d": [
+    "نسبته تفرق كثير من عينة لعينة: من 3.1 إلى 26.8٪. [4]",
+    "Its share varies widely: 3.1 to 26.8% in the same samples. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 53.5,172.2 L 92.3,139.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 92.3,139.1 L 141.9,151.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 99.3,133.1 L 138.4,142.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 141.9,151.1 L 170.8,193.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 170.8,193.1 L 219.7,178.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 219.7,178.6 L 261.7,149.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 261.7,149.8 L 257.7,98.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 257.7,98.9 L 211.7,76.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 211.7,76.9 L 207.7,26.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 211.7,76.9 L 169.7,105.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 169.7,105.8 L 135.5,68.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 135.5,68.8 L 88.4,88.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 92.6,86.5 L 55.1,63.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 88.7,92.9 L 51.2,69.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-9 atom-13' d='M 169.7,105.8 L 173.7,156.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 173.7,156.7 L 154.7,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 173.7,156.7 L 124.1,168.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-11 atom-1' d='M 88.4,88.3 L 92.3,139.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-9 atom-2' d='M 169.7,105.8 L 141.9,151.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-13 atom-4' d='M 173.7,156.7 L 219.7,178.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 169.3,191.0 L 170.8,193.1 L 173.2,192.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 259.6,151.2 L 261.7,149.8 L 261.5,147.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 257.9,101.5 L 257.7,98.9 L 255.4,97.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.2,70.6 L 135.5,68.8 L 133.1,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 90.7,87.3 L 88.4,88.3 L 88.6,90.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 38.3 61.6\nQ 38.3 58.2, 40.0 56.2\nQ 41.7 54.3, 44.9 54.3\nQ 48.1 54.3, 49.8 56.2\nQ 51.5 58.2, 51.5 61.6\nQ 51.5 65.1, 49.8 67.1\nQ 48.1 69.1, 44.9 69.1\nQ 41.7 69.1, 40.0 67.1\nQ 38.3 65.2, 38.3 61.6\nM 44.9 67.5\nQ 47.1 67.5, 48.3 66.0\nQ 49.5 64.5, 49.5 61.6\nQ 49.5 58.8, 48.3 57.4\nQ 47.1 55.9, 44.9 55.9\nQ 42.7 55.9, 41.5 57.3\nQ 40.3 58.8, 40.3 61.6\nQ 40.3 64.5, 41.5 66.0\nQ 42.7 67.5, 44.9 67.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الروتندون مو لحاله. دراسة 2016 تقول إن معه مواد من نفس عايلته الكيميائية، وكلها تساهم في ريحة الزيت الخشبية العنبرية. [5]",
+  "Rotundone is not alone. The 2016 study says others of its chemical family join it, and all contribute to the oil's woody, ambery character. [5]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن الزيت الصافي اللي يشتغل فيه صانع العطر، مو عن عطرك الجاهز. الزيت الصافي ممكن يقتل لو أحد بلعه ودخل منه شي للرئة، حسب موقع ScenTree. [3]\nزيت السيبريول ما لقيناه باسمه ولا برقمه 68916-60-9 في معايير IFRA، التعديل 51، [8] ولا في لائحة التجميل الأوروبية، [9] ولا في قوائم هيئة الغذاء والدواء السعودية اللي قريناها. [10]\nلكن ممكن يكون فيه مادة لها حد. دراسة هندية تنقلها Première Peau لقت من 5.95 إلى 20.43٪ من مادة تكتبها longifolin، [1] والأقرب إنها اللونجيفولين (longifolene). وتحليل ثاني ما ذكرها. [7] وIFRA تحدّ اللونجيفولين بـ1.5٪ من العطر الجاهز اللي ينرش على الجلد، ولباقي المنتجات حدود ثانية. [8] فالحساب يكون على شهادة تحليل الدفعة نفسها.\nوالتحليل الثاني لقى في الزيت بينين (1.34٪ ألفا و1.88٪ بيتا) وقليل من السانتالول، وأثر من التيربينيول. [7] وموقع ScenTree يذكر لينالول إلى 1٪. [3] والاتحاد الأوروبي يطلب كتابة البينين والسانتالول والتيربينيول واللينالول على الملصق إذا زادت أي وحدة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وأول ثلاث مواد لها مهلة: المنتج اللي نزل السوق في موعد أقصاه 31 يوليو 2026 بدون ما يكتبها، مسموح ينباع إلى 31 يوليو 2028. ويطلب إن البيروكسيد في البينين يكون أقل من 10 ملمول في اللتر. [9] والأربعة في قائمة المواد المقيّدة عند الهيئة السعودية. [10]\nوفي 2026 سجّل أطباء في الهند حالتين تهيّج شديد وفقاعات بعد ما حطّ المريضين على جلدهم خلطة من ورق النبتة وبذورها، مو من الزيت العطري. [11]\nوموقع ScenTree يصنّف الزيت كذلك إنه ضار بالكائنات المائية، وأثره يطول. [3]",
+  "This is about the pure oil a perfumer works with, not your finished perfume. The pure oil may be fatal if it is swallowed and some of it enters the airways, says ScenTree. [3]\nWe did not find cypriol oil by name or by its number 68916-60-9 in the IFRA Standards, 51st Amendment, [8] in the EU cosmetics regulation, [9] or in the Saudi Food and Drug Authority lists we read. [10]\nIt may contain a limited substance, though. An Indian study quoted by Première Peau found 5.95 to 20.43% of what it spells longifolin, [1] most likely longifolene. Another analysis does not mention it. [7] IFRA limits longifolene to 1.5% of a finished perfume sprayed on skin, with other limits for other products. [8] The calculation should rest on the certificate of analysis of the batch itself.\nThat other analysis found pinene (1.34% alpha and 1.88% beta), a little santalol and a trace of terpineol. [7] ScenTree mentions up to 1% linalool. [3] The EU requires pinene, santalol, terpineol and linalool to be named on the label when any one exceeds 0.001% in leave-on products or 0.01% in rinse-off products. The first three have a grace period: a product placed on the market by 31 July 2026 without naming them may be sold until 31 July 2028. It also requires peroxides in pinene to be under 10 mmol per litre. [9] All four are on the Saudi authority's list of restricted substances. [10]\nIn 2026 doctors in India reported two cases of severe irritation and blisters in patients who had put on their skin a mixture made from the plant's leaves and seeds, not from the essential oil. [11]\nScenTree also classes the oil as harmful to aquatic life, with long-lasting effects. [3]"
+ ]
+}
