@@ -629,5 +629,49 @@
     "key": "bor_arc"
    }
   ]
+ },
+ "grapefruit": {
+  "hook": [
+   "قشر حبة قريب فروت ناضجة فيه قرابة 29 ألف كيس زيت، على تقدير باحثين درسوا صنف دنكن.",
+   "The peel of one ripe grapefruit holds about 29 thousand sacs of oil, by researchers' estimate for the Duncan variety.",
+   "gf_voo"
+  ],
+  "near": [
+   "في الكولونيا والعطور المنعشة، ويعطيها لمسة فاكهة.",
+   "In colognes and fresh perfumes, where it adds a fruity touch.",
+   "gf_sc"
+  ],
+  "myth": [
+   "تحسب اسمه جا من طعم العنب؟ الأرجح من شكله: ثمره الصغير يطلع في مجموعات تشبه العنقود.",
+   "Think it is named for a taste of grapes? More likely for its look: the small fruit grows in clusters like a bunch.",
+   "gf_www"
+  ],
+  "clues": [
+   [
+    "مادة في عصيري ريحتها كبريت إذا كانت صافية، وتصير ريحتي إذا تخففت",
+    "A compound in my juice smells of sulphur when pure, and of me when thinned",
+    "gf_sm"
+   ],
+   [
+    "كان اسمي زمان الفاكهة المحرّمة",
+    "I was once called the forbidden fruit",
+    "gf_www"
+   ],
+   [
+    "اسمي بالإنجليزي فيه عنب، وأنا من الحمضيات",
+    "My English name has grapes in it, but I am a citrus",
+    "gf_www"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "دار Première Peau تقول إن القريب فروت يركب مع الفيتيفر، والنوتكاتون موجود في الاثنين.",
+     "The perfume house Première Peau says grapefruit goes well with vetiver; both contain nootkatone."
+    ],
+    "key": "gf_pp"
+   }
+  ]
  }
 }

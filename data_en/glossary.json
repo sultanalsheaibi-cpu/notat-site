@@ -1109,6 +1109,32 @@
   }
  },
  {
+  "id": "grapefruit",
+  "t": "Grapefruit",
+  "lat": "القريب فروت",
+  "d": "A citrus fruit, a hybrid of pomelo and sweet orange; its peel is pressed for a fresh, slightly bitter oil.",
+  "src": [
+   [
+    "US Department of Agriculture, GRIN-Global: Citrus × paradisi",
+    "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=10772"
+   ],
+   [
+    "Eden Botanicals (seller): Grapefruit, Pink",
+    "https://www.edenbotanicals.com/grapefruit-pink.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/grapefruit.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × paradisi",
+   "part": "Fruit peel",
+   "origin": "The Caribbean islands, from a chance cross",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "mandarin",
   "t": "Mandarin",
   "lat": "اليوسفي",

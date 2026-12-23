@@ -1896,6 +1896,86 @@
   "bor_king": [
    "Felter and Lloyd, King's American Dispensatory (1898): Bitter Orange Peel",
    "https://www.henriettes-herb.com/eclectic/kings/citrus-aura_cortex.html"
+  ],
+  "gf_bow": [
+   "Bowman and Gmitter (1990), Caribbean Forbidden Fruit, Fruit Varieties Journal 44",
+   "https://journal.americanpomological.org/index.php/jofaps/article/download/1830/1834/4019"
+  ],
+  "gf_grin": [
+   "US Department of Agriculture, GRIN-Global: Citrus × paradisi",
+   "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=10772"
+  ],
+  "gf_eden": [
+   "Eden Botanicals (seller): Grapefruit, Pink",
+   "https://www.edenbotanicals.com/grapefruit-pink.html"
+  ],
+  "gf_sc": [
+   "ScenTree (perfumery database): Grapefruit oil",
+   "https://www.scentree.co/en/Grapefruit_oil.html"
+  ],
+  "gf_sabq": [
+   "Sabq (Saudi newspaper, January 2025): citrus festival in Al-Hariq",
+   "https://sabq.org/article/lHDzR7m"
+  ],
+  "gf_okaz": [
+   "Okaz (Saudi newspaper, June 2025): Estidamah centre in Najran",
+   "https://www.okaz.com.sa/news/local/2201776"
+  ],
+  "gf_www": [
+   "World Wide Words (Michael Quinion, word historian): Grapefruit",
+   "https://www.worldwidewords.org/qa-gra3.html"
+  ],
+  "gf_sch": [
+   "Schoenauer and Schieberle (2016), odour of monoterpenoid mercaptans, J. Agric. Food Chem. 64 (abstract)",
+   "https://portal.fis.leibniz-lsb.tum.de/en/publications/structure-odor-activity-studies-on-monoterpenoid-mercaptans-synth-4/"
+  ],
+  "gf_sm": [
+   "ScenTree (perfumery database): Grapefruit Mercaptan",
+   "https://www.scentree.co/en/Grapefruit_Mercaptan.html"
+  ],
+  "gf_lin": [
+   "Lin and Rouseff (2001), aroma-impact compounds in cold-pressed grapefruit oil, Flavour and Fragrance Journal 16 (abstract)",
+   "https://vufind-test.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-c3621-4db3d92a3de831f8b7b1d3e11d30aad1c6ecbdb4760297ff8782cd7272c81fb13"
+  ],
+  "gf_pp": [
+   "Première Peau (perfume house): Grapefruit",
+   "https://premierepeau.com/pages/glossary-terms/grapefruit"
+  ],
+  "gf_voo": [
+   "Voo, Grimes and Lange (2012), secretory glands in citrus peel, Plant Physiology 159",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375987"
+  ],
+  "gf_iffw": [
+   "IFF, LMR Compendium (perfume house): Grapefruit Oil CP White Mexico",
+   "https://www.iff.com/scent/lmr-compendium/grapefruit-oil-cp-white-mex-fcr-lmr/"
+  ],
+  "gf_usda": [
+   "US Department of Agriculture: Florida citrus forecast, January 2026",
+   "https://www.nass.usda.gov/Statistics_by_State/Florida/Publications/Citrus/Citrus_Forecast/2025-26/cit0126.pdf"
+  ],
+  "gf_pop": [
+   "Popular Science (July 2026): Radiation fruit and today's grapefruit",
+   "https://www.popsci.com/health/radiation-grapefruit-atomic-gardening/"
+  ],
+  "gf_ifas": [
+   "University of Florida, IFAS Extension Nassau County: Grapefruit fact sheet",
+   "https://blogs.ifas.ufl.edu/nassauco/2017/05/27/fact-sheet-grapefruit"
+  ],
+  "gf_alj": [
+   "Al Jazeera (December 2025): the pomelo (in Arabic)",
+   "https://www.aljazeera.net/lifestyle/2025/12/22/%d9%84%d9%8a%d8%b3%d8%aa-%d8%a8%d8%b1%d8%aa%d9%82%d8%a7%d9%84%d8%a7-%d9%88%d9%84%d8%a7-%d9%8a%d9%88%d8%b3%d9%81%d9%8a%d8%a7-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b3%d8%aa%d8%ad%d9%82"
+  ],
+  "gf_ucd": [
+   "University of California, Davis, Postharvest Center: Grapefruit",
+   "https://postharvest.ucdavis.edu/produce-facts-sheets/grapefruit"
+  ],
+  "gf_epa": [
+   "US Environmental Protection Agency (2020): Nootkatone Now Registered by EPA",
+   "https://www.epa.gov/pesticides/nootkatone-now-registered-epa"
+  ],
+  "gf_ifra": [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
   ]
  },
  "oud": {
@@ -9924,6 +10004,193 @@
      "From the lexicon",
      "Mandarin",
      "lexicon/mandarin"
+    ],
+    [
+     "From the lexicon",
+     "Bergamot",
+     "lexicon/bergamot"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "grapefruit": {
+  "srcs": [
+   "gf_bow",
+   "gf_grin",
+   "gf_eden",
+   "gf_sc",
+   "gf_sabq",
+   "gf_okaz",
+   "gf_www",
+   "gf_sch",
+   "gf_sm",
+   "gf_lin",
+   "gf_pp",
+   "gf_voo",
+   "gf_iffw",
+   "gf_usda",
+   "gf_pop",
+   "gf_ifas",
+   "gf_alj",
+   "gf_ucd",
+   "gf_epa",
+   "gf_ifra"
+  ],
+  "origin": [
+   "جزر الكاريبي، من تلقيح صدفة [gf_bow]",
+   "The Caribbean islands, from a chance cross [gf_bow]"
+  ],
+  "ar": {
+   "title": "القريب فروت: فاكهة طلعت بالصدفة | معجم نوتات",
+   "desc": "ليه اسمه من العنب وهو من الحمضيات؟ ومن وين جا لبّه الأحمر؟ ووش المادة اللي في عصيره وما لقتها دراسة في زيت قشره؟ قصة القريب فروت مع المصادر.",
+   "alt": "حبة قريب فروت كاملة، ونص حبة لبّها أحمر",
+   "short": "القريب فروت، أو الجريب فروت، من الحمضيات، واسمه العلمي Citrus × paradisi. هجين بين البوملي، وهو ثمرة حمضية كبيرة، والبرتقال الحلو. [gf_grin] زيته ينعصر من القشر، وريحته منعشة وحلوة وفيها شوي مرارة. [gf_eden] وصانع العطر يستخدمه في الكولونيا والعطور المنعشة، ويعطيها لمسة فاكهة. [gf_sc]",
+   "scent": "حمضية منعشة، حلوة وفيها شوي مرارة [gf_eden]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "أحمر وأصفر في مهرجان الحريق",
+     [
+      "في مهرجان الحمضيات بمحافظة الحريق، في منطقة الرياض، كان القريب فروت الأحمر والأصفر من الأصناف الرئيسية. هذا كلام إبراهيم العجيان، مدير مكتب وزارة البيئة والمياه والزراعة هناك، في يناير 2025. [gf_sabq] وفي نجران مركز أبحاث زراعي اسمه «استدامة» عنده 12 صنف منه، على خبر نشرته عكاظ. [gf_okaz]"
+     ]
+    ],
+    [
+     "كان اسمه الفاكهة المحرّمة",
+     [
+      "أغلب المختصين يقولون إن القريب فروت ما خطط له أحد. تلقّح برتقال حلو مع بوملي بالصدفة في جزر الكاريبي، في القرن السابع عشر أو الثامن عشر، وطلعت فاكهة جديدة. [gf_bow]",
+      "وفي 1750 كتب عنه قس اسمه غريفيث هيوز في جزيرة بربادوس، وأغلب المختصين يعدّونه أول ذكر له. [gf_bow] كانوا يسمّونه وقتها «الفاكهة المحرّمة»، لأن ناس كانوا يدوّرون على الشجرة اللي في قصة آدم، وقالوا يمكن هي هذي. [gf_www]",
+      "أما grapefruit، يعني «فاكهة العنب»، فانكتب أول مرة عام 1814 في كتاب عن نباتات جامايكا. مؤلفه جون لونان قال إن السبب طعم يشبه العنب. ومايكل كوينيون، وهو باحث في أصول الكلمات، يقول إنه غلطان: الثمر وهو صغير وأخضر يطلع في مجموعات تشبه عنقود العنب. [gf_www]"
+     ]
+    ],
+    [
+     "ريحة في العصير، هل هي في الزيت؟",
+     [
+      "من أهم مفاتيح ريحة العصير مادة كبريتية اسمها مركابتان القريب فروت. والكمية اللي تكفي أنفك عشان يلقطها من أقل ما انقاس لمادة ريحة في الأكل. [gf_sch] والغريب إنها وهي مركّزة كبريت وبس، وما يطلع لك القريب فروت إلا إذا خففتها. [gf_sm]",
+      "وفي 2001 فحص باحثين زيت قشر تجاري، يفصلون مواده ويشمّونها وحدة وحدة. لقوا 38 مادة لها ريحة، والمركابتان ما كان بينها. [gf_lin] لكن قاعدة بيانات ScenTree تقول إنه ممكن يطلع من الزيت، فالمسألة ما انحسمت. [gf_sm]",
+      "ومن أقوى اللي شمّوه في الزيت مادة اسمها النوتكاتون. [gf_lin] ودار العطور Première Peau تقول إنها موجودة بعد في الفيتيفر، وهو عشبة عطرها في جذورها، وتعطي الفيتيفر نفحة قريب فروت تبان في آخر العطر. [gf_pp]"
+     ]
+    ],
+    [
+     "من 29 ألف كيس إلى قارورة الزيت",
+     [
+      "إذا مسكت حبة، ترى زيتها في القشر اللي تحت يدك. باحثين درسوا صنف اسمه دنكن، وقدّروا إن قشر الحبة الناضجة فيه قرابة 29 ألف كيس زيت صغير. الأكياس تتكوّن والحبة صغيرة، وبعدها تكبر معها ويتجمع فيها الزيت. [gf_voo]",
+      "القطاف في الغالب من يناير إلى يونيو. [gf_pp] القشر يدخل آلة تعصره وتطلّع زيته، وبعدها يدور الخليط بسرعة عالية لين ينفصل الزيت عن الموية والشمع. [gf_sc] ودار IFF تقول إن الكيلو من زيتها المكسيكي الأبيض ياخذ 250 كيلو من المادة النباتية، وما وضّحت هو وزن الثمر ولا القشر. [gf_iffw]",
+      "وفي فلوريدا المحصول ينزل. توقعات يناير 2026 كانت أقل بالثلث تقريبًا من محصول موسم 2022-2023. [gf_usda] ومن الأمراض اللي تصيب شجر الحمضيات اليوم «الاخضرار»: يموّت الشجر بدري، فيقل زيت القشر وتنزل جودته. [gf_sc]"
+     ]
+    ],
+    [
+     "الأحمر بدأ صدفة وثبّته الإشعاع",
+     [
+      "لبّ القريب فروت كان أصفر باهت، لين طلع أول واحد وردي بالصدفة عام 1906. [gf_pop] وبعدها لقوا حبة حمراء على شجرة من الصنف الوردي، وفي 1929 أخذ صنف «روبي رد» الأحمر أول براءة اختراع لقريب فروت. بس الأحمر كان يبهت ويرجع وردي. [gf_ifas]",
+      "فاستخدموا الإشعاع عشان يغيّرون صفات النبات ويثبت اللون. [gf_ifas] وفي 1984 طلع من جامعة Texas A&M صنف «ريو رد»، وهو اليوم قرابة 75٪ من قريب فروت تكساس. والحبة نفسها ما فيها إشعاع. [gf_pop]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين القريب فروت والبوملي؟",
+     "البوملي واحد من أصلين طلع منهم القريب فروت، والثاني البرتقال الحلو. [gf_bow] والبوملي أحلى وأقل مرارة. [gf_alj]"
+    ],
+    [
+     "على أي حرارة ينحفظ القريب فروت؟",
+     "جامعة كاليفورنيا في ديفيس توصي للتخزين التجاري بدرجة بين 12 و14، لأن البرد الزايد ممكن يطلّع في القشر نقر وبقع بنية. واختر حبة مستوية من البداية، لأنه ما يستوي بعد القطف. [gf_ucd]"
+    ],
+    [
+     "هل ريحة القريب فروت تطرد البعوض؟",
+     "النوتكاتون، من مواد ريحته، سجّلتها وكالة حماية البيئة الأمريكية عام 2020 مادة لطوارد الحشرات. بس كميتها في القشر ضئيلة، [gf_epa] وما لقينا مصدر يقول إن القشر لحاله يكفي. ولا تدهن بزيته بدل الطارد، لأنه يتفاعل مع الشمس على الجلد. [gf_ifra]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفيتيفر، وفيه النوتكاتون بعد",
+     "lexicon/vetiver"
+    ],
+    [
+     "من المعجم",
+     "الليمون",
+     "lexicon/lemon"
+    ],
+    [
+     "من المعجم",
+     "البرغموت",
+     "lexicon/bergamot"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Grapefruit: The Fruit Born by Accident | Notat",
+   "desc": "Why is a citrus fruit named after grapes? Where did its red flesh come from? And which juice compound did a study not find in the peel oil? With sources.",
+   "alt": "A whole grapefruit and a half with red flesh",
+   "short": "Grapefruit is a citrus fruit, Citrus × paradisi, a hybrid of the pomelo, a large citrus fruit, and the sweet orange. [gf_grin] Its oil is pressed from the peel, and smells fresh and sweet with a little bitterness. [gf_eden] Perfumers use it in colognes and fresh perfumes, where it adds a fruity touch. [gf_sc]",
+   "scent": "Fresh citrus, sweet with a little bitterness [gf_eden]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Red and yellow at the Al-Hariq festival",
+     [
+      "At the citrus festival in Al-Hariq, in the Riyadh region, red and yellow grapefruit were among the main varieties. So said Ibrahim Al-Ajyan, head of the environment, water and agriculture ministry's office there, in January 2025. [gf_sabq] In Najran an agricultural research centre called Estidamah keeps 12 varieties of it, the newspaper Okaz reported. [gf_okaz]"
+     ]
+    ],
+    [
+     "It was once called the forbidden fruit",
+     [
+      "Most specialists say nobody planned the grapefruit. A sweet orange and a pomelo crossed by chance in the Caribbean islands, in the seventeenth or eighteenth century, and a new fruit appeared. [gf_bow]",
+      "In 1750 a clergyman, Griffith Hughes, wrote about it in Barbados, which most specialists count as its first mention. [gf_bow] It was then called the forbidden fruit, because people looking for the tree in the story of Adam thought this might be the one. [gf_www]",
+      "The name grapefruit was first printed in 1814, in a book on the plants of Jamaica. Its author, John Lunan, put it down to a taste like grapes. Michael Quinion, who researches word origins, says he was wrong: while small and green, the fruit grows in clusters that look like a bunch of grapes. [gf_www]"
+     ]
+    ],
+    [
+     "A smell in the juice: is it in the oil?",
+     [
+      "One of the main keys to the smell of the juice is a sulphur compound called grapefruit mercaptan. The amount your nose needs to catch it is among the lowest ever measured for a smell in food. [gf_sch] Oddly, neat it is nothing but sulphur, and the grapefruit only shows once you dilute it. [gf_sm]",
+      "In 2001 researchers examined a commercial peel oil, separating its compounds and sniffing them one by one. They found 38 with a smell, and the mercaptan was not among them. [gf_lin] Yet the ScenTree database says it can be drawn from the oil, so the matter is not settled. [gf_sm]",
+      "One of the strongest smells they did find in the oil is a compound called nootkatone. [gf_lin] The perfume house Première Peau says it is in vetiver too, a grass whose scent is in its roots, and gives it a touch of grapefruit late in a perfume. [gf_pp]"
+     ]
+    ],
+    [
+     "From 29 thousand sacs to a bottle of oil",
+     [
+      "When you hold a grapefruit, its oil is in the peel under your hand. Researchers studied a variety called Duncan and estimated that the peel of a ripe fruit holds about 29 thousand small sacs of oil. The sacs form while the fruit is small, then grow with it and fill with oil. [gf_voo]",
+      "Picking mostly runs from January to June. [gf_pp] The peel goes into a machine that presses out its oil, and the mixture is then spun fast until the oil parts from the water and wax. [gf_sc] The perfume house IFF says a kilo of its white Mexican oil takes 250 kilos of plant material, without saying whether that is fruit or peel. [gf_iffw]",
+      "In Florida the crop is shrinking. The January 2026 forecast was about a third below the crop of the 2022-2023 season. [gf_usda] One of the diseases hitting citrus trees today is greening: it kills trees early, which cuts both the amount and the quality of the oil. [gf_sc]"
+     ]
+    ],
+    [
+     "Red began by chance, and radiation made it last",
+     [
+      "Grapefruit flesh was pale yellow until the first pink one appeared by chance in 1906. [gf_pop] Later a red fruit was found on a tree of the pink variety, and in 1929 the red Ruby Red took the first grapefruit patent. But the red tended to fade back to pink. [gf_ifas]",
+      "So radiation was used to change the plant's traits and hold the colour. [gf_ifas] In 1984 Texas A&M University brought out Rio Red, which is now about 75% of Texas grapefruit. The fruit itself is not radioactive. [gf_pop]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do grapefruit and pomelo differ?",
+     "The pomelo is one of the two parents of the grapefruit; the other is the sweet orange. [gf_bow] The pomelo is sweeter and less bitter. [gf_alj]"
+    ],
+    [
+     "At what temperature does grapefruit keep best?",
+     "For commercial storage the University of California, Davis advises 12 to 14 °C, as too much cold can leave pits and brown patches on the peel. Choose a ripe one from the start, as it does not ripen after picking. [gf_ucd]"
+    ],
+    [
+     "Does the smell of grapefruit repel mosquitoes?",
+     "Nootkatone, one of its smell compounds, was registered by the US Environmental Protection Agency in 2020 as an ingredient for insect repellents. But the peel holds only a minute amount, [gf_epa] and we found no source saying the peel alone is enough. And do not put the oil on your skin as a repellent, as it reacts with sunlight on skin. [gf_ifra]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Vetiver, which also contains nootkatone",
+     "lexicon/vetiver"
+    ],
+    [
+     "From the lexicon",
+     "Lemon",
+     "lexicon/lemon"
     ],
     [
      "From the lexicon",

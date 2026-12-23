@@ -208,19 +208,19 @@
 "2026-12-23"
 ],
 "ingredients|ar": [
-"c21c506659b8a0cbb8f013aeaa840c90",
+"b55d1868ae7eef140a72bbf1473a509d",
 "2026-12-23"
 ],
 "ingredients|en": [
-"8197217b7620a37c4173cab11d54eebb",
+"d8b00004c58fefb693919bda6291f793",
 "2026-12-23"
 ],
 "ingredients|es": [
-"b0b3fd75dc4c238db2e908c871babcd7",
+"3c743666871c8c9440ccd23023b7ce03",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"92234f9de334a07ee1ecf89aa0131281",
+"3b09339d5120defe5cb80ce6ef39096f",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -328,11 +328,11 @@
 "2026-12-23"
 ],
 "lexicon/bitter-orange|es": [
-"d61a0ec608bb7b2562f7e58059f8d940",
+"3b2ca2453c85921cdbbe810e7ab11c0c",
 "2026-12-23"
 ],
 "lexicon/bitter-orange|fr": [
-"bcdcb3cbf186862f6de20b22fdaa27aa",
+"3cbc3a908adcdb9a9080d645794c1131",
 "2026-12-23"
 ],
 "lexicon/cardamom|ar": [
@@ -461,6 +461,22 @@
 ],
 "lexicon/fougere|fr": [
 "54c0e10dc038f3e80718a305b3ae7596",
+"2026-12-23"
+],
+"lexicon/grapefruit|ar": [
+"54c5b4e5de4a0c779536b804df37038e",
+"2026-12-23"
+],
+"lexicon/grapefruit|en": [
+"0f9bbb7623c68035501e7d28dd7960e6",
+"2026-12-23"
+],
+"lexicon/grapefruit|es": [
+"6080defcc091c23d006e51c0401a70e9",
+"2026-12-23"
+],
+"lexicon/grapefruit|fr": [
+"f7ec2e2794bbb7af6fb81621bbc68621",
 "2026-12-23"
 ],
 "lexicon/honey|ar": [
@@ -928,19 +944,19 @@
 "2026-12-22"
 ],
 "lexicon|ar": [
-"5a795656deabd23b1c01376f76c1bc4b",
+"6679c96c4340d1bb99bf19fa47149e5f",
 "2026-12-23"
 ],
 "lexicon|en": [
-"cae3fbae5c01159515dfe0cf3be31b3f",
+"e32730ce689cf1876894a345c52b48d3",
 "2026-12-23"
 ],
 "lexicon|es": [
-"781ce5da0fcca8f08d4ce94f407e6eed",
+"7561832661fd4cb0b249fab92a59f8ac",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"1eebe78712bc99006cef0af02aa93696",
+"f7ced90383af0af9df64dced027c8fcd",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1152,19 +1168,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"5482f1d5b6865e167e0902b939006d14",
+"84200c60dc3c988cfba76705832dcb8e",
 "2026-12-23"
 ],
 "news|en": [
-"d4930828dc343bd07736a8b47a64b46e",
+"480cde3fff85800030dca9ccd42f02c9",
 "2026-12-23"
 ],
 "news|es": [
-"494a86b27feda68d91b4848cfc11269e",
+"920d94a0262a030e17fc168fd813341a",
 "2026-12-23"
 ],
 "news|fr": [
-"176552875ace043f86c8d324f72e672c",
+"e0012b54eb45fb3fc7f0f1d2b62ca3ae",
 "2026-12-23"
 ],
 "oud-index|ar": [

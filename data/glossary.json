@@ -1109,6 +1109,32 @@
   }
  },
  {
+  "id": "grapefruit",
+  "t": "القريب فروت",
+  "lat": "Grapefruit",
+  "d": "ثمرة حمضية هجين بين البوملي والبرتقال الحلو، يعصرون من قشرها زيت منعش وفيه شوي مرارة.",
+  "src": [
+   [
+    "US Department of Agriculture, GRIN-Global: Citrus × paradisi",
+    "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=10772"
+   ],
+   [
+    "Eden Botanicals (seller): Grapefruit, Pink",
+    "https://www.edenbotanicals.com/grapefruit-pink.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/grapefruit.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus × paradisi",
+   "part": "قشر الثمرة",
+   "origin": "جزر الكاريبي، من تلقيح صدفة",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "mandarin",
   "t": "اليوسفي",
   "lat": "Mandarin",
