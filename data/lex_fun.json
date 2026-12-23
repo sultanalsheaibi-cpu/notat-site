@@ -1663,5 +1663,434 @@
    ]
   ],
   "pair": null
+ },
+ "sage": {
+  "hook": [
+   "شجيرة الشارع الفضية اللي تفتح زهر بنفسجي بعد المطر اسمها المرامية الفضية، وهي مو مرمية أبدًا.",
+   "The silvery street shrub that flowers purple after rain is called silver sage in Arabic, and it is no sage at all.",
+   "sag_nab"
+  ],
+  "near": [
+   "شم مرمية ناشفة على مهلك. الباحثين لقوا فيها غير الريحة العشبية لمحات نعناع وقرنفل وصنوبر. كم وحدة لقطت؟",
+   "Smell dried sage slowly. With the herbs, researchers found hints of mint, clove and pine. How many did you catch?",
+   "sag_chi"
+  ],
+  "myth": [
+   "تحسب مرمية الشاهي ومرمية العطر نبتة وحدة؟ الشائعة في الأردن نوع ثاني، اسمه المرمية ثلاثية الفصوص.",
+   "Think tea sage and perfume sage are one plant? The common one in Jordan is another species, three-lobed sage.",
+   "sag_jor"
+  ],
+  "clues": [
+   [
+    "من أقوى المواد في ريحتي وحدة لقبها ألدهيد الخيار",
+    "One of the strongest compounds in my smell is nicknamed cucumber aldehyde",
+    "sag_cuc"
+   ],
+   [
+    "مقطرة في جزيرة كان أول شغلها ورقي، وعرضت زيوتها في لندن",
+    "An island distillery began with my leaves, and showed its oils in London",
+    "sag_cres"
+   ],
+   [
+    "الروزماري من قرايبي، وناس يحطوني مع الشاهي",
+    "Rosemary is my relative, and some people add me to tea",
+    "sag_nab"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rosemary",
+    "why": [
+     "Arctander يقول إن زيت المرمية يركب زين مع زيت إكليل الجبل",
+     "Arctander says sage oil blends well with rosemary oil"
+    ],
+    "key": "sag_boe"
+   }
+  ]
+ },
+ "clary-sage": {
+  "hook": [
+   "ريحة القصعين الطازج تلصق في الثياب وما تعجب ناس كثير، ومع التقطير تختفي من الزيت.",
+   "Fresh clary sage clings to clothes and many dislike it, yet that smell vanishes from the oil in distilling.",
+   "cly_boe"
+  ],
+  "near": [
+   "في عطر H24 من Hermès: الدار تقول إن انتعاشه قايم على القصعين والنرجس ومواد ثانية.",
+   "In H24 by Hermès: the house names clary sage and narcissus among the notes its freshness rests on.",
+   "cly_her"
+  ],
+  "myth": [
+   "تحسب القصعين هو مرمية المطبخ؟ الاسم واحد في لبنان، بس القصعين اللي في العطور نوع ثاني.",
+   "Think qas'in is kitchen sage? In Lebanon the name is the same, but the perfumer's plant is another species.",
+   "cly_aub"
+  ],
+  "clues": [
+   [
+    "في زهرتي رافعة، وفي دراسة تركية ما قدرت نحلة العسل تحرّكها",
+    "My flower has a lever, and in a Turkish study the honeybee could not move it",
+    "cly_sen"
+   ],
+   [
+    "يحصدوني في أحر ساعات اليوم، وأنا ألمع من الزيت",
+    "They cut me in the hottest hours, glowing with oil",
+    "cly_giv"
+   ],
+   [
+    "أبدأ عشب منعش، وبعد ساعات أصير شاي وبهار",
+    "I start as fresh herbs, and hours later I am tea and spice",
+    "cly_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "يعطي تركيبة اللافندر ريحة طبيعية أكثر",
+     "It gives a lavender accord a more natural smell"
+    ],
+    "key": "cly_sc"
+   },
+   {
+    "id": "bergamot",
+    "why": [
+     "ومع تركيبة البرغموت نفس الشي",
+     "It does the same for bergamot"
+    ],
+    "key": "cly_sc"
+   },
+   {
+    "id": "narcissus",
+    "why": [
+     "Hermès جمعته مع النرجس في عطر H24",
+     "Hermès joined it with narcissus in H24"
+    ],
+    "key": "cly_her"
+   }
+  ]
+ },
+ "artemisia": {
+  "hook": [
+   "نوع الشيح اللي في العطور يتقطر في المغرب، وحدائق كيو ما تسجّله في السعودية مع إن الاسم واحد.",
+   "The shih of perfume is distilled in Morocco, and Kew does not record that species in Saudi Arabia, though the name is shared.",
+   "art_kew"
+  ],
+  "near": [
+   "جرّب تشم ورقه الطري قبل ما ينحط مع الشاهي في الشمال.",
+   "Smell the fresh leaves before they go into the tea in the north.",
+   "art_mad"
+  ],
+  "myth": [
+   "تحسب «شيح» اسم نبتة وحدة؟ الاسم ينقال على أكثر من نوع من نفس الجنس.",
+   "Think shih is one plant? The name is used for more than one species of the same genus.",
+   "art_jud"
+  ],
+  "clues": [
+   [
+    "كنت مكنسة في البيت وزينة في الشعر",
+    "I was a broom in the house and an ornament in the hair",
+    "art_lis"
+   ],
+   [
+    "أنبت في وديان الشمال، وأصفر في الخريف وأزهر في الشتا",
+    "I grow in northern valleys, yellow in autumn and flower in winter",
+    "art_slow"
+   ],
+   [
+    "ورقي الطري ينحط مع الشاهي في الحدود الشمالية",
+    "My fresh leaves go into tea in the Northern Borders",
+    "art_mad"
+   ]
+  ],
+  "pair": null
+ },
+ "marjoram": {
+  "hook": [
+   "الوزاب اللي في عصابة عسير، والدوش اللي مع نعناع المدينة: نبتة وحدة، اسمها البردقوش.",
+   "The wazab in Asir's headbands and the doosh among Madinah's mints are one plant: marjoram.",
+   "mar_kku"
+  ],
+  "near": [
+   "جاك نعناع من المدينة وفيه ورق صغير جدًا؟ يمكن يكون الدوش، يعني البردقوش، ويمكن الحبيق. اسأل البائع.",
+   "Got a bunch of Madinah mint with very small leaves in it? It may be doosh, that is, marjoram, or it may be hubaiq. Ask the seller.",
+   "mar_sabq"
+  ],
+  "myth": [
+   "تحسب الدوش نعناع؟ هو من عائلة النعناع الكبيرة، بس أقرب للأوريغانو.",
+   "Think doosh is a mint? It belongs to the wider mint family, but is closer kin to oregano.",
+   "mar_far"
+  ],
+  "clues": [
+   [
+    "كنت كلمة السر في مسرحية لشكسبير",
+    "I was the password in a Shakespeare play",
+    "mar_lear"
+   ],
+   [
+    "اسمي القديم فيه أذن فأر",
+    "There is a mouse's ear in my old name",
+    "mar_lex"
+   ],
+   [
+    "ورقتي صغيرة، وتلقاني مع نعناع المدينة وأنا مو نعناع",
+    "My leaf is tiny, and you find me among Madinah's mints though I am no mint",
+    "mar_sabq"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "fougere",
+    "why": [
+     "Givaudan تستخدم البردقوش في الفوجير الحديث عشان الانتعاش ولمسة الزهور",
+     "Givaudan uses marjoram in modern fougères for freshness and a floral touch"
+    ],
+    "key": "mar_giv"
+   }
+  ]
+ },
+ "lemongrass": {
+  "hook": [
+   "ريحة البنفسج المصنّعة بدأت قصتها من مادة موجودة في زيت حشيشة الليمون.",
+   "The story of synthetic violet began with a compound found in lemongrass oil.",
+   "lgr_sta"
+  ],
+  "near": [
+   "ريحة الليمون في المنظف أو معطر الجو. زيت حشيشة الليمون يدخل فيهم كثير.",
+   "The lemon smell of a cleaner or an air freshener. Lemongrass oil is widely used in both.",
+   "lgr_sc"
+  ],
+  "myth": [
+   "تحسب كل ريحة ليمون من ليمونة؟ هالعشبة زيتها ممكن يوصل 85٪ سيترال، مادة تنحط في نوتات الليمون.",
+   "Think every lemon smell comes from a lemon? This grass's oil can be 85% citral, a compound used in lemon notes.",
+   "lgr_scc"
+  ],
+  "clues": [
+   [
+    "النحلة تفرز مادة موجودة في ريحتي",
+    "The honeybee gives off one of the compounds in my scent",
+    "lgr_bee"
+   ],
+   [
+    "كيميائي كان يدوّر ريحة البنفسج، فبدأ من مادة في زيتي",
+    "A chemist chasing violet began with a compound in my oil",
+    "lgr_sta"
+   ],
+   [
+    "ورقي ريحته ليمون، وما عندي ولا ليمونة",
+    "My leaves smell of lemon, yet I bear no lemons",
+    "lgr_pros"
+   ]
+  ],
+  "pair": null
+ },
+ "citronella": {
+  "hook": [
+   "«صابون العسل» في 1857 ما كان في وصفته عسل. ريحته كانت من عشبة السترونيلا.",
+   "The 'honey soap' of 1857 had no honey in its recipe. Its scent came from citronella grass.",
+   "cit_pie"
+  ],
+  "near": [
+   "شمعة طرد البعوض اللي تنولع برا: فيه نوع منها ريحته سترونيلا.",
+   "The mosquito candle people light outdoors: one kind smells of citronella.",
+   "cit_guel"
+  ],
+  "myth": [
+   "تحسب «نبتة البعوض» في المشتل سترونيلا؟ ممكن تكون جيرانيوم ريحة ورقه ليمون.",
+   "Think the nursery's 'mosquito plant' is citronella? It may be a geranium with lemon-scented leaves.",
+   "cit_csu"
+  ],
+  "clues": [
+   [
+    "فيه نمل أصفر إذا خاف طلعت منه ريحتي",
+    "A yellow ant gives off my smell when threatened",
+    "cit_psu"
+   ],
+   [
+    "عطّرت صابون سموه على العسل",
+    "I scented a soap that was named after honey",
+    "cit_pie"
+   ],
+   [
+    "ليمون وورد من عشبة، وتلقاني في شمعة البعوض",
+    "Lemon and rose from a grass, and you meet me in mosquito candles",
+    "cit_guel"
+   ]
+  ],
+  "pair": null
+ },
+ "palmarosa": {
+  "hook": [
+   "كانوا يعرفون إن التقطير خلص من الصوت: إذا صار «بُل بُل» سحبوا النار.",
+   "They knew by ear when distilling was done: at “bul-bul” they drew the fire.",
+   "pal_gi2"
+  ],
+  "near": [
+   "إذا مرّيت بإذخر في جبال الحجاز، افرك ورقه وشمّه. هو من نفس جنس البالماروزا.",
+   "If you come across idhkhir in the Hejaz mountains, rub a leaf and smell it. It is of the same genus as palmarosa.",
+   "pal_ksa"
+  ],
+  "myth": [
+   "تحسب «زيت الجيرانيوم التركي» جيرانيوم من تركيا؟ كان زيت عشب من الهند، يوصل عن طريق إسطنبول.",
+   "Think “Turkish geranium oil” was geranium from Turkey? It was a grass oil from India that came by way of Istanbul.",
+   "pal_gi1"
+  ],
+  "clues": [
+   [
+    "أختفي داخل زيت أغلى مني، والكربون يفضحني",
+    "I hide inside a dearer oil, and carbon gives me away",
+    "pal_pel"
+   ],
+   [
+    "سافرت من بومباي بالبحر، وكمّلت مع الحجاج إلى تركيا",
+    "I left Bombay by sea and went on to Turkey with pilgrims",
+    "pal_phc"
+   ],
+   [
+    "ما فيني ولا وردة، وريحتي ورد",
+    "There is no rose in me, yet I smell of rose",
+    "pal_icar"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "geranium",
+    "why": [
+     "آركتاندر يقول إن قليل من زيت الجيرانيوم وطحلب السنديان معها يعطي أساس ممتاز لعطور الصابون.",
+     "Arctander says small amounts of geranium oil and oakmoss with it make an excellent base for soap perfumes."
+    ],
+    "key": "pal_arc"
+   }
+  ]
+ },
+ "eucalyptus": {
+  "hook": [
+   "المادة اللي تعطي اليوكالبتوس ريحته الباردة موجودة بعد في الهيل، من 35 إلى 40٪ من زيته.",
+   "The compound behind the cold smell of eucalyptus is also in cardamom: 35 to 40% of its oil.",
+   "euc_scm"
+  ],
+  "near": [
+   "ورقة كينا من شجرة في الشارع أو الاستراحة: افركها بين أصابعك وشمها.",
+   "A kina leaf from a tree on the street or at a rest house: rub it between your fingers and smell it.",
+   "euc_nab"
+  ],
+  "myth": [
+   "تحسب شجرة الكافور اللي في شوارعنا هي الكافور؟ لا، هي يوكالبتوس. الكافور الحقيقي من شجر ثاني في آسيا.",
+   "Think the kafur tree on Saudi streets is camphor? No, it is eucalyptus. True camphor comes from other trees in Asia.",
+   "euc_ira"
+  ],
+  "clues": [
+   [
+    "في غابات بعيدة، نحل يخزّن الروايح في رجوله وتجذبه مادتي",
+    "In far forests, bees that store smells in their legs are drawn to my compound",
+    "euc_bee"
+   ],
+   [
+    "زهرتي تلبس غطا، ومنه جا اسمي",
+    "My flower wears a cap, and that gave me my name",
+    "euc_sct"
+   ],
+   [
+    "ينادوني في الشارع كافور، وأنا مو كافور",
+    "On the street they call me camphor, and I am not",
+    "euc_nab"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "ScenTree يقول إن اليوكالبتول يُستخدم عشان يقوّي ريحة اللافندر.",
+     "ScenTree says eucalyptol is used to boost lavender scents."
+    ],
+    "key": "euc_scm"
+   }
+  ]
+ },
+ "calone": {
+  "hook": [
+   "المادة اللي تعطي عطور كثيرة ريحة البحر، انكتب في براءتها الأولى إن طعمها وريحتها مثل الحبحب.",
+   "The material that gives many perfumes their sea smell was first patented as tasting and smelling of watermelon.",
+   "cal_pt"
+  ],
+  "near": [
+   "يمكن في شامبوك أو منعّم ملابسك: الشركة اللي تصنعه تذكره لهم، وللصابون والشموع.",
+   "It may be in your shampoo or fabric softener: its maker lists it for both, and for soap and candles.",
+   "cal_pp"
+  ],
+  "myth": [
+   "تحسب ريحة البحر في العطر جاية من البحر؟ الكالون مصنّع، وما فيه مصدر طبيعي يجي منه.",
+   "Think the sea smell in a perfume comes from the sea? Calone is synthetic, and no natural source supplies it.",
+   "cal_sc"
+  ],
+  "clues": [
+   [
+    "لو كثّرت مني في العطر، ممكن تطلع ريحة معدنية تلوّع الكبد",
+    "Put too much of me in a perfume and I can turn metallic and sickening",
+    "cal_nz"
+   ],
+   [
+    "على ورقة الشم أبدأ بشي، وبعد كم يوم أصير شمام",
+    "On a smelling strip I start as one thing, and days later I am melon",
+    "cal_pp"
+   ],
+   [
+    "مادة مصنّعة، ريحتي بحر وهوا منعش",
+    "I am synthetic, and smell of the sea and fresh air",
+    "cal_ds"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vanilla",
+    "why": [
+     "صانعة عطور حطته مع الفانيلا عشان توازنها",
+     "A perfumer put it with vanilla as a counterbalance"
+    ],
+    "key": "cal_nz"
+   }
+  ]
+ },
+ "linalool": {
+  "hook": [
+   "الناس حسبوا خشب عطري من المكسيك هو العود. ومن اسم هالخشب جا اسم اللينالول.",
+   "People took a scented wood from Mexico for oud, and linalool got its name from that wood.",
+   "lin_gi"
+  ],
+  "near": [
+   "شم غسيلك وهو نظيف. الغسيل من أكبر استخدامات اللينالول، حسب شركة BASF اللي تصنعه.",
+   "Smell your clean laundry. Washing products are among linalool's biggest uses, says BASF, which makes it.",
+   "lin_ba"
+  ],
+  "myth": [
+   "تحسب حبوب الكزبرة ريحتها مثل ورقها؟ لا، الحبوب ريحتها زهرية من اللينالول، والورق ريحته من مواد ثانية.",
+   "Think coriander seeds smell like the leaves? No, the seeds are floral from linalool; other compounds scent the leaves.",
+   "lin_mg"
+  ],
+  "clues": [
+   [
+    "لي نسختين مثل اليد اليمين واليسار، والفراشة تفرّق بينهم",
+    "I have two forms, like right and left hands, and a moth can tell them apart",
+    "lin_mo"
+   ],
+   [
+    "عشان طن واحد مني كانوا يقطعون 25 شجرة أو أكثر من الأمازون",
+    "A tonne of me once took 25 or more Amazon trees",
+    "lin_fp"
+   ],
+   [
+    "تشمني في حبوب الكزبرة وفي اللافندر",
+    "You smell me in coriander seeds and in lavender",
+    "lin_mg"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vanillin",
+    "why": [
+     "اجتمعوا في عطر Jicky من غيرلان عام 1889",
+     "They met in Guerlain's Jicky in 1889"
+    ],
+    "key": "lin_br"
+   }
+  ]
  }
 }

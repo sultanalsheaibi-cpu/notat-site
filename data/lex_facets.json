@@ -1434,6 +1434,241 @@
    "kind": "molecule",
    "alt": "galaxolide galaxolid galaxolyde galaxalide hhcb abbalide pearlide astrolide musk 50 hexamethylindanopyran 1222-05-5 white musk الجالاكسولايد جالاكسولايد الجالاكسوليد جالاكسوليد جلاكسوليد جالاكسولد قالاكسوليد غالاكسوليد مسك ابيض مسك أبيض المسك الأبيض مسك صناعي مسك مصنع ريحة غسيل",
    "film": []
+  },
+  "sage": {
+   "fam": [
+    "herbal",
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "البلقان",
+    "The Balkans"
+   ],
+   "kind": "natural",
+   "alt": "sage common sage dalmatian sage salvia officinalis salvia sauge salbei kadulja مرمية المرمية ميرمية الميرمية مريمية المريمية مرامية المرامية ميرامية ميرميه مرميه مريميه سالفيا السالفيا لسان الإبل الأسفاقس",
+   "film": []
+  },
+  "clary-sage": {
+   "fam": [
+    "herbal",
+    "balsamic"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "easia",
+    "americas"
+   ],
+   "land": [
+    "فرنسا والصين وأمريكا",
+    "France, China and the USA"
+   ],
+   "kind": "natural",
+   "alt": "clary sage clarysage clary clari sage salvia sclarea sauge sclaree sauge sclarée muscatel sage muskateller salbei clear eye قصعين القصعين كلاري سيج كلاري سايج كلاري ساج مريمية كلاري المريمية المتصلبة الميرمية العطرية مرمية العطور المرمية الكلارية سالفيا سكلاريا",
+   "film": []
+  },
+  "artemisia": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "المغرب",
+    "Morocco"
+   ],
+   "kind": "natural",
+   "alt": "shih sheeh sheeh sheih chih armoise artemisia artemesia herba-alba herba alba white wormwood desert wormwood mugwort oil sieberi شيح الشيح شيح ابيض الشيح الابيض ارمواز أرمواز ارطماسيا ارتيميسيا 8022-37-5",
+   "film": []
+  },
+  "marjoram": {
+   "fam": [
+    "herbal",
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "مصر",
+    "Egypt"
+   ],
+   "kind": "natural",
+   "alt": "marjoram marjoran majoram marjorum sweet marjoram origanum majorana majorana hortensis marjolaine mejorana maggiorana wazab wizab doosh dosh bardaqosh bardaqoush mardaqoush marzanjoush بردقوش البردقوش بردكوش بردقوس مردقوش المردقوش مردكوش مرزنجوش المرزنجوش مرزجوش وزاب الوزاب دوش الدوش نعناع دوش سمسق",
+   "film": []
+  },
+  "lemongrass": {
+   "fam": [
+    "citrus",
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "seasia",
+    "americas"
+   ],
+   "land": [
+    "الهند وإندونيسيا وأمريكا الوسطى",
+    "India, Indonesia and Central America"
+   ],
+   "kind": "natural",
+   "alt": "lemongrass lemon grass lemongras cymbopogon citratus flexuosus cochin grass malabar grass verveine des indes citronnelle حشيشة الليمون عشبة الليمون عشب الليمون ليمون جراس ليمون قراس ليمونجراس لمون جراس سيرة الليمون الليمون الهندي زيت حشيشة الليمون",
+   "film": []
+  },
+  "citronella": {
+   "fam": [
+    "citrus",
+    "green",
+    "floral"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "seasia",
+    "sasia"
+   ],
+   "land": [
+    "إندونيسيا وسريلانكا",
+    "Indonesia and Sri Lanka"
+   ],
+   "kind": "natural",
+   "alt": "citronella citronela citronelle citronnelle sitronella java citronella ceylon citronella cymbopogon winterianus cymbopogon nardus serai wangi السترونيلا سترونيلا ستورنيلا سيترونيلا السيترونيلا سترونيللا عشبة السترونيلا زيت السترونيلا زيت الأترجية حشيشة البعوض شمعة البعوض",
+   "film": []
+  },
+  "palmarosa": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "seasia",
+    "africa"
+   ],
+   "land": [
+    "الهند وإندونيسيا ومدغشقر",
+    "India, Indonesia and Madagascar"
+   ],
+   "kind": "natural",
+   "alt": "palmarosa palma rosa palmarossa palmerosa palmarose rosha rusa grass rosha grass indian geranium turkish geranium oil motia cymbopogon martini cymbopogon martinii بالماروزا البالماروزا بلماروزا بالما روزا بالماروسا البلماروزا بالمروزا عشبة الورد جيرانيوم هندي الجيرانيوم الهندي زيت الجيرانيوم التركي إدريس ياغي ادريس ياغي موتيا 8014-19-5 84649-81-0",
+   "film": []
+  },
+  "eucalyptus": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "easia",
+    "med"
+   ],
+   "land": [
+    "الصين والبرتغال وإسبانيا",
+    "China, Portugal and Spain"
+   ],
+   "kind": "natural",
+   "alt": "eucalyptus eucalypt eucaliptus eucalyptos eucalyptus globulus blue gum camaldulensis red gum gum tree eucalyptol cineole kina keena kafur kafoor يوكالبتوس اليوكالبتوس يوكاليبتوس اوكالبتوس أوكالبتوس اوكاليبتوس كينا الكينا كين الكين كينة كافور شجرة الكافور الصمغ الأزرق الصمغ الأحمر يوكالبتول سينيول",
+   "film": []
+  },
+  "calone": {
+   "fam": [
+    "marine"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "calone calone 1951 calon kalone watermelon ketone methylbenzodioxepinone methyl benzodioxepinone 28940-11-6 aquamor ganone calone 161 oceanone oceone ozonor ozeone marine note aquatic ocean sea breeze كالون الكالون كالوني كيتون البطيخ كيتون الحبحب نوتة بحرية نوتات بحرية نوتات مائية اوزون ريحة البحر رائحة البحر بحري مائي",
+   "film": []
+  },
+  "linalool": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "linalool linalol linalul linalool lynalool licareol coriandrol linalyl alcohol linalool synthetic 78-70-6 3,7-dimethylocta-1,6-dien-3-ol لينالول اللينالول لينالوول لينلول لينالوأول الينالول ليناليل كورياندرول ليكاريول",
+   "film": []
   }
  }
 }
