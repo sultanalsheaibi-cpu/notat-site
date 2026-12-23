@@ -1,0 +1,106 @@
+{
+ "id": "beeswax",
+ "src": [
+  [
+   "Premiere Peau (perfume house): Beeswax Absolute",
+   "https://premierepeau.com/pages/glossary-terms/beeswax-absolute"
+  ],
+  [
+   "Arctander (1960), Perfume and Flavor Materials of Natural Origin: Beeswax Absolute",
+   "https://arctanderonline.com/material/ARC-0042"
+  ],
+  [
+   "Starowicz et al. (2021), Characterizing the Volatile and Sensory Profiles, and Sugar Content of Beeswax, Beebread, Bee Pollen, and Honey, Molecules 26, 3410",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200221"
+  ],
+  [
+   "de Groot et al. (2026), Propolis and Beeswax in Cosmetics: A Market Survey and Literature Review, Contact Dermatitis 94, 494",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070719"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ]
+ ],
+ "form": [
+  "مُطلَق شمع النحل، من شمع أصفر مغسول بالكحول",
+  "Beeswax absolute, from yellow wax washed with alcohol"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه: حلو، فيه عسل وفواكه صفرا، حسب دار Premiere Peau. [1]",
+   "Sweet at first, with honey and yellow fruit, says the perfume house Premiere Peau. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة تطلع فواكه مجففة ومكسرات وأعشاب. [1]",
+   "After a few hours come dried fruit, nuts and herbs. [1]"
+  ],
+  "base": [
+   "بعد كم يوم يبقى تبن وتبغ وعنبر دافي وفانيلا، ومعها لمسة شوكولاتة. [1] وأركتاندر وصف المُطلَق كله في 1960: هادي وحلو وزيتي، فيه تبن وشمع وأثر عسل. [2]",
+   "After a few days hay, tobacco, warm amber and vanilla remain, with a touch of chocolate. [1] Arctander described the absolute as a whole in 1960: mild, sweet and oily, with hay, wax and a trace of honey. [2]"
+  ]
+ },
+ "lasting": [
+  "تبقى ريحة المُطلَق الصافي قرابة 400 ساعة، يعني أكثر من أسبوعين، حسب دار Premiere Peau. وما وضّحت كيف قاستها. [1]",
+  "The undiluted absolute keeps its smell for about 400 hours, more than two weeks, says the perfume house Premiere Peau. It does not explain how this was measured. [1]"
+ ],
+ "part": {
+  "t": [
+   "الشمع نفسه",
+   "The wax itself"
+  ],
+  "d": [
+   "الريحة في شمع الأقراص الأصفر، وتختلف حسب الزهر اللي زاره النحل. [2]",
+   "The smell sits in the yellow comb wax and varies with the flowers the bees visited. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الأوكتانال",
+    "Octanal"
+   ],
+   "f": "C8H16O",
+   "smiles": "CCCCCCCC=O",
+   "d": [
+    "من عايلة الألدهيدات، وطلع أكثرها في عيّنة شمع من بولندا: 13.4٪ من المواد الطيّارة. هذي كمية، مو قياس لقوة الشم. [3]",
+    "One of the aldehydes, and the most plentiful of them in the vapour of a Polish beeswax: 13.4% of the volatiles. That is an amount, not a measure of smell strength. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,114.8 L 55.1,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.1,96.8 L 86.2,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 86.2,114.8 L 117.3,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 117.3,96.8 L 148.3,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 148.3,114.8 L 179.4,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 179.4,96.8 L 210.5,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 210.5,114.8 L 241.6,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 241.6,96.8 L 266.8,111.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 241.6,103.0 L 264.1,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 53.5,97.7 L 55.1,96.8 L 56.6,97.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 84.6,113.9 L 86.2,114.8 L 87.7,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 115.7,97.7 L 117.3,96.8 L 118.8,97.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 146.8,113.9 L 148.3,114.8 L 149.9,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.9,97.7 L 179.4,96.8 L 181.0,97.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 209.0,113.9 L 210.5,114.8 L 212.1,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.0,97.7 L 241.6,96.8 L 242.9,97.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 266.7 117.1\nQ 266.7 114.7, 267.9 113.3\nQ 269.1 112.0, 271.3 112.0\nQ 273.6 112.0, 274.8 113.3\nQ 276.0 114.7, 276.0 117.1\nQ 276.0 119.6, 274.8 121.0\nQ 273.6 122.4, 271.3 122.4\nQ 269.1 122.4, 267.9 121.0\nQ 266.7 119.6, 266.7 117.1\nM 271.3 121.2\nQ 272.9 121.2, 273.7 120.2\nQ 274.6 119.2, 274.6 117.1\nQ 274.6 115.1, 273.7 114.1\nQ 272.9 113.1, 271.3 113.1\nQ 269.8 113.1, 268.9 114.1\nQ 268.1 115.1, 268.1 117.1\nQ 268.1 119.2, 268.9 120.2\nQ 269.8 121.2, 271.3 121.2\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "النونانال",
+    "Nonanal"
+   ],
+   "f": "C9H18O",
+   "smiles": "CCCCCCCCC=O",
+   "d": [
+    "الثاني بعده بين الألدهيدات في نفس الدراسة: 11٪. [3]",
+    "Second among the aldehydes in the same study: 11%. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,116.8 L 51.9,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 51.9,101.3 L 79.3,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 79.3,117.7 L 107.2,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 107.2,102.3 L 134.5,118.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 134.5,118.7 L 162.5,103.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,103.2 L 189.8,119.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 189.8,119.7 L 217.7,104.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 217.7,104.2 L 245.1,120.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.1,120.7 L 267.8,108.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.2,115.1 L 265.5,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 50.5,102.1 L 51.9,101.3 L 53.3,102.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 77.9,116.9 L 79.3,117.7 L 80.7,117.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.8,103.0 L 107.2,102.3 L 108.6,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 133.2,117.9 L 134.5,118.7 L 135.9,117.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 161.1,104.0 L 162.5,103.2 L 163.8,104.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 188.5,118.9 L 189.8,119.7 L 191.2,118.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 216.3,105.0 L 217.7,104.2 L 219.1,105.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 243.7,119.8 L 245.1,120.7 L 246.2,120.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 267.7 103.1\nQ 267.7 101.0, 268.8 99.7\nQ 269.8 98.5, 271.9 98.5\nQ 273.9 98.5, 274.9 99.7\nQ 276.0 101.0, 276.0 103.1\nQ 276.0 105.3, 274.9 106.6\nQ 273.8 107.8, 271.9 107.8\nQ 269.9 107.8, 268.8 106.6\nQ 267.7 105.3, 267.7 103.1\nM 271.9 106.8\nQ 273.2 106.8, 274.0 105.9\nQ 274.7 104.9, 274.7 103.1\nQ 274.7 101.4, 274.0 100.5\nQ 273.2 99.6, 271.9 99.6\nQ 270.5 99.6, 269.7 100.4\nQ 269.0 101.3, 269.0 103.1\nQ 269.0 105.0, 269.7 105.9\nQ 270.5 106.8, 271.9 106.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "النسب من عيّنة شمع وحدة، مو من المُطلَق. وما لقينا دراسة مفتوحة تقيس أي مادة أقوى في الشم.",
+  "The shares come from one sample of wax, not from the absolute. We found no open study measuring which compound smells strongest."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. وشمع النحل ممكن يسبب حساسية جلد عند ناس قليلين، ومنهم اللي عنده حساسية من العكبر (صمغ النحل)، وأغلب الحالات من مرطبات الشفاه، حسب مراجعة علمية من أمستردام. [4]\nوفي بريطانيا فحصوا 2,828 شخص يشتبهون إن عندهم حساسية جلد، تحسس 10 من الشمع الأصفر و3 من الأبيض. [4] الفحص كان على الشمع نفسه، والمُطلَق ينعمل من الأصفر. [2]\nما لقينا شمع النحل باسمه ولا برقميه (8012-89-3 و8006-40-4) في معايير IFRA، التعديل 51، [5] ولا في ملاحق اللائحة الأوروبية، نسخة 1 مايو 2026، [6] ولا في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [7]\nوفي ريحة الشمع كميات صغيرة من مواد عليها قيود. [3] IFRA تحط لها حد أعلى في العطر الجاهز اللي ينرش على الجلد (الفئة 4): البنزالدهيد 0.25٪، والفورفورال 0.001٪، وكحول البنزيل 2.5٪. ولباقي المنتجات حدود ثانية. [5]\nالاتحاد الأوروبي يحد الفورفورال عند 0.001٪. ويطلب كتابة اسم البنزالدهيد وكحول البنزيل والبينين على العبوة إذا زاد أي واحد منها عن 0.001٪ في منتج يبقى على الجلد، أو 0.01٪ في منتج ينشطف. وللبينين شرط ثاني: رقم البيروكسيد، وهو مقياس للتأكسد، يكون أقل من 10 مليمول في اللتر. والمنتجات القديمة اللي ما تذكر البنزالدهيد والبينين مسموح تنباع لين 31 يوليو 2028. [6] والمواد الأربع في قائمة الهيئة السعودية. [7]\nكحول الفينيل إيثيل، وهو بعد في ريحة الشمع بكمية صغيرة، [3] موجود في قائمة IFRA للمعايير الجديدة المتوقعة في التعديل 52. [8]",
+  "These lines concern perfume and cosmetics. Beeswax can cause skin allergy in a small number of people, among them some who are allergic to propolis (bee glue); most cases come from lip balms, says a scientific review from Amsterdam. [4]\nIn the United Kingdom, among 2,828 people tested for suspected skin allergy, 10 reacted to yellow wax and 3 to white wax. [4] The test was on the wax itself, and the absolute is made from the yellow kind. [2]\nWe did not find beeswax by name or by its two numbers (8012-89-3 and 8006-40-4) in the IFRA Standards, 51st Amendment, [5] in the annexes of the EU Regulation, version of 1 May 2026, [6] or on the Saudi Food and Drug Authority's list of restricted substances. [7]\nThe wax's aroma contains small amounts of some restricted compounds. [3] IFRA sets their maximum in finished perfume sprayed on skin (category 4): benzaldehyde 0.25%, furfural 0.001%, benzyl alcohol 2.5%. Other products have other limits. [5]\nThe EU caps furfural at 0.001%. It also requires benzaldehyde, benzyl alcohol and pinene to be named on the pack when any one of them exceeds 0.001% in a product left on the skin, or 0.01% in one rinsed off. Pinene has a second condition: its peroxide value, a measure of oxidation, must be below 10 mmol per litre. Older products that do not name benzaldehyde and pinene may stay on sale until 31 July 2028. [6] All four are on the Saudi authority's list. [7]\nPhenethyl alcohol, also present in the wax smell in a small amount, [3] is on IFRA's list of new standards expected in the 52nd Amendment. [8]"
+ ]
+}

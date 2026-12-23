@@ -461,6 +461,32 @@
   }
  },
  {
+  "id": "seaweed",
+  "t": "الأعشاب البحرية",
+  "lat": "Seaweed",
+  "d": "طحلب بني من سواحل شمال الأطلسي، يستخلصون منه مادة داكنة ريحتها شاطي بعد عاصفة.",
+  "src": [
+   [
+    "MarLIN (Marine Life Information Network): Bladder wrack (Fucus vesiculosus)",
+    "https://www.marlin.ac.uk/species/detail/1330"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Seaweed Absolute, p. 419",
+    "https://arctanderonline.com/material/ARC-0456"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/seaweed.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Fucus vesiculosus",
+   "part": "الطحلب كامل",
+   "origin": "سواحل شمال الأطلسي وبحر الشمال والبلطيق",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "dihydromyrcenol",
   "t": "الديهيدروميرسينول",
   "lat": "Dihydromyrcenol",
@@ -631,6 +657,36 @@
    "cr": "",
    "crl": "",
    "sci": "3-methylcyclopentadecan-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ethylene-brassylate",
+  "t": "الإيثيلين براسيلات",
+  "lat": "Ethylene brassylate",
+  "d": "مسك مصنّع ناعم ونظيف، طلع من فريق DuPont اللي صنع النايلون. ومعروف باسم Musk T.",
+  "src": [
+   [
+    "Shyndriayeva (King's College London, 2015), Perfume at the Forefront of Macrocyclic Compound Research: From Switzerland to Du Pont, IWHC Tokyo proceedings",
+    "https://www.euchems.eu/wp-content/uploads/2025/02/IWHC_2015_Tokyo_Proceedings-TRANSFORMATION-OF-CHEMISTRY-FROM-THE-1920S-TO-THE-1960S.pdf"
+   ],
+   [
+    "Science History Institute, Distillations: Nylon, A Revolution in Textiles",
+    "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+   ],
+   [
+    "Takasago (maker): Aroma Ingredients Compendium 2023, Musk T",
+    "https://assets.takasago.com/prod/default/s3fs-public/2023-07/230719_%E5%85%A8%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ethylene-brassylate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1,4-dioxacycloheptadecane-5,17-dione",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1046,6 +1102,32 @@
   }
  },
  {
+  "id": "beeswax",
+  "t": "شمع النحل",
+  "lat": "Beeswax",
+  "d": "شمع تطلّعه النحلة من غدد تحت بطنها. خلاصته في العطور حلوة هادية، فيها تبن وأثر عسل.",
+  "src": [
+   [
+    "Arctander (1960), Perfume and Flavor Materials of Natural Origin: Beeswax Absolute",
+    "https://arctanderonline.com/material/ARC-0042"
+   ],
+   [
+    "University of Guelph, Honey Bee Research Centre: Building new home",
+    "https://www.uoguelph.ca/research/photo-contest/building-new-home"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/beeswax.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Apis mellifera",
+   "part": "الشمع نفسه",
+   "origin": "يصنعه نحل العسل",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coumarin",
   "t": "الكومارين",
   "lat": "Coumarin",
@@ -1123,6 +1205,32 @@
    "sci": "Nicotiana tabacum",
    "part": "الورق",
    "origin": "بوليفيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hay",
+  "t": "التبن",
+  "lat": "Hay",
+  "d": "عشب مروج يقصّونه أخضر وينشّفونه، ويستخلصون منه مُطلَق حلو لقاعدة العطر.",
+  "src": [
+   [
+    "King Saud University, Forage Crops Production, lecture 5 (Dr. Al-Suhaibani)",
+    "https://faculty.ksu.edu.sa/sites/default/files/%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%20%D9%85%D8%AD%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D8%A7%D9%81%20-%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9%205.pdf"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Hay Absolute",
+    "https://arctanderonline.com/material/ARC-0214"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hay.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Poaceae",
+   "part": "العشب الناشف",
+   "origin": "فرنسا",
    "steps": [],
    "src": []
   }
@@ -2355,6 +2463,36 @@
   }
  },
  {
+  "id": "mahaleb",
+  "t": "المحلب",
+  "lat": "Mahlab",
+  "d": "لب نواة كرز بري ريحته لوز وفانيلا، يدخل في عطور الشعر والثياب من زمان.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Prunus mahaleb",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729931-1"
+   ],
+   [
+    "Yilmaz and Karatas (2023), Evaluation of the sensory properties, volatile aroma compounds and functional food potentials of cold-press produced mahaleb (Prunus mahaleb L.) seed oil, OCL 30, 19",
+    "https://www.ocl-journal.org/10.1051/ocl/2023018"
+   ],
+   [
+    "Farag et al. (2021), Profiling of Primary Metabolites and Volatile Determinants in Mahlab Cherry (Prunus mahaleb L.) Seeds in the Context of Its Different Varieties and Roasting as Analyzed Using Chemometric Tools, Foods 10, 728",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066072/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mahaleb.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Prunus mahaleb",
+   "part": "لب النواة",
+   "origin": "من أوروبا إلى آسيا الوسطى وشمال باكستان، والمغرب",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "fennel",
   "t": "الشمر",
   "lat": "Fennel",
@@ -2586,6 +2724,32 @@
    "sci": "Coffea arabica",
    "part": "الحبوب المحموسة",
    "origin": "إثيوبيا وجنوب السودان وشمال كينيا"
+  }
+ },
+ {
+  "id": "cocoa",
+  "t": "الكاكاو",
+  "lat": "Cocoa",
+  "d": "بذور شجرة أمريكية، يستخلصون ريحتها بعد التخمير والتحميص، وتعطي العطر ريحة الشوكولاتة السودا.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Theobroma cacao",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320783-2"
+   ],
+   [
+    "ScenTree (perfumery database): Cacao absolute",
+    "https://www.scentree.co/en/Cacao_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cocoa.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Theobroma cacao",
+   "part": "البذور",
+   "origin": "من كوستاريكا لين أمريكا الجنوبية الاستوائية",
+   "steps": [],
+   "src": []
   }
  },
  {

@@ -2515,6 +2515,137 @@
    "kind": "molecule",
    "alt": "dihydromyrcenol dihydro myrcenol dihidromyrcenol dihydromircenol dhm dhmol 18479-58-8 2,6-dimethyl-7-octen-2-ol floralym lymolene myrcetol clean laundry fresh fabric softener detergent ديهيدروميرسينول الديهيدروميرسينول دايهيدروميرسينول دايهايدروميرسينول ديهيدرو ميرسينول ثنائي هيدروميرسينول ميرسينول ريحة الغسيل ريحة النظافة رائحة الغسيل النظيف منعم الملابس صابون منعش",
    "film": []
+  },
+  "cocoa": {
+   "fam": [
+    "gourmand",
+    "balsamic"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "americas",
+    "seasia"
+   ],
+   "land": [
+    "ساحل العاج وغانا وإندونيسيا",
+    "Ivory Coast, Ghana and Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "cocoa cacao coco cocao cacoa chocolate choclate chocolat theobroma cacao كاكاو الكاكاو كاكو ككاو شوكولاتة شوكولاته شوكلاته شكولاته شوكولا تشوكلت بودرة كاكاو کاکائو कोकोआ kakao kakaobaum cacaoyer cacau chocolate tree cocoa tree cocoa absolute cacao absolute مطلق الكاكاو",
+   "film": []
+  },
+  "hay": {
+   "fam": [
+    "herbal",
+    "gourmand"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "جنوب فرنسا",
+    "Southern France"
+   ],
+   "kind": "natural",
+   "alt": "hay hay absolute new mown hay foin foin coupe foin coupé flouve sweetgrass sweet vernal grass anthoxanthum hierochloe تبن التبن دريس الدريس قش عشب ناشف عشب مجفف مطلق التبن برسيم ناشف heu fieno",
+   "film": []
+  },
+  "beeswax": {
+   "fam": [
+    "balsamic",
+    "gourmand"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا والمغرب",
+    "France and Morocco"
+   ],
+   "kind": "natural",
+   "alt": "beeswax bees wax bee wax beewax beeswax absolute cire d'abeille absolue cire d'abeille cera alba cera flava cera d'api cera de abeja bal mumu balmumu mum موم الموم मोम شمع نحل شمع النحل شمع عسل شمع العسل الشمع العسلي شمع طبيعي",
+   "film": []
+  },
+  "seaweed": {
+   "fam": [
+    "marine",
+    "green"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "sea"
+   ],
+   "land": [
+    "بريتاني في فرنسا",
+    "Brittany, France"
+   ],
+   "kind": "natural",
+   "alt": "seaweed sea weed seaweeds seaweed absolute algae absolute algae alga fucus fucus absolute fucus vesiculosus fucus serratus bladderwrack bladder wrack black tang rockweed sea oak algue algue marine algues alga marinha rumput laut أعشاب بحرية اعشاب بحرية اعشاب بحريه الأعشاب البحرية عشب البحر عشب بحري طحالب بحرية طحالب بحريه طحلب بحري الطحلب الفقاعي طحالب بنية فوقس أعشاب البحر اعشاب البحر حامول البحر قش البحر",
+   "film": []
+  },
+  "mahaleb": {
+   "fam": [
+    "gourmand",
+    "spice"
+   ],
+   "role": [],
+   "ext": [
+    "raw"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "سوريا وتركيا",
+    "Syria and Türkiye"
+   ],
+   "kind": "natural",
+   "alt": "mahlab mahleb mahaleb mahalab mahlep mahalep mahlepi machlepi makhlepi prunus mahaleb cerasus mahaleb st lucie cherry saint lucie cherry rock cherry cerisier de sainte lucie bois de sainte lucie felsenkirsche steinweichsel ciliegio canino cerezo de santa lucia idrisagaci İdrisağacı μαχλέπι μαχαλέπι מהלב محلب المحلب حب المحلب حب محلب حبة المحلب حبوب المحلب محلب حب محلب مطحون محلب سوري المحلبية",
+   "film": []
+  },
+  "ethylene-brassylate": {
+   "fam": [
+    "musk"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ethylene brassylate ethylene brasylate ethylenebrassylate ethyl brassylate musk t musk-t muskt astrotone astratone astra-tone mc-5 musk nn emeressence 1150 ethylene glycol brassylate ethylene tridecanedioate ethylene undecane dicarboxylate 105-95-3 الإيثيلين براسيلات ايثيلين براسيلات إثيلين براسيلات اثيلين براسيلات اثيلين براسيليت براسيلات الإيثيلين مسك تي مسك T استروتون أستراتون مسك مصنع",
+   "film": []
   }
  }
 }

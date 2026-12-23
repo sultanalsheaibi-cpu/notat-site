@@ -1,0 +1,105 @@
+{
+ "id": "seaweed",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Seaweed Absolute, p. 419",
+   "https://arctanderonline.com/material/ARC-0456"
+  ],
+  [
+   "Fraterworks (seller): Seaweed Fucus Absolute",
+   "https://fraterworks.com/products/seaweed-fucus-absolute"
+  ],
+  [
+   "Garicano Vilar et al. (2020), A chemometric approach to characterize the aroma of selected brown and red edible seaweeds/extracts, Journal of the Science of Food and Agriculture",
+   "https://core.ac.uk/download/343689612.pdf"
+  ],
+  [
+   "Jerković et al. (2018), Phytochemical study of the headspace volatile organic compounds of fresh algae and seagrass from the Adriatic Sea, PLoS One",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940206/"
+  ],
+  [
+   "University of East Anglia (2007): news release on the smell of the seaside, EurekAlert",
+   "https://www.eurekalert.org/news-releases/505565"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "ScenTree (perfumery database): Red seaweed SFE",
+   "https://www.scentree.co/en/Red_seaweed_SFE.html"
+  ],
+  [
+   "NextSDS: company notifications to ECHA for Fucus vesiculosus extract, CAS 84696-13-9",
+   "https://nextsds.com/substances/84696-13-9"
+  ]
+ ],
+ "form": [
+  "خلاصة (أبسوليوت) أعشاب بحرية بنية من جنس الفوقس، Fucus",
+  "Absolute of brown Fucus seaweed"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمها يطلع لك ملح ويود بقوة، ومعهم ريحة ناشفة، وتحتها دخان وجلد مدبوغ. هذا وصف متجر Fraterworks، وهو يبيع الخلاصة. [2]",
+   "It opens with strong, salty iodine and dryness, with smoke and leather beneath, in the words of Fraterworks, a shop that sells it. [2]"
+  ],
+  "heart": [
+   "ما لقينا وصف لهالمرحلة لحالها. ستيفن أركتاندر، في كتابه عن مواد العطور، يوصف الريحة كلها: خضراء عشبية بقوة، وخشبية ناشفة، ومعها نفحة اسمها عند أهل العطور فينولية (phenolic). [1]",
+   "We found no description of this stage on its own. Steffen Arctander, in his book on perfume materials, describes the smell as a whole: intensely green and herbal, dry-woody, with a note perfumers call phenolic. [1]"
+  ],
+  "base": [
+   "في آخرها تطلع لمسة معدنية تذكّر بالمحار، حسب نفس المتجر. ويقول إنها إذا تخففت صارت أكثر خضرة وأقرب لريحة الموية. [2]",
+   "Late on, a mineral touch like oysters comes through, says the same shop. It adds that dilution makes the material greener and more watery. [2]"
+  ]
+ },
+ "lasting": [
+  "أكثر من 400 ساعة على ورقة الشم، حسب متجر Fraterworks. [2] والصفحة ما تشرح طريقة القياس.",
+  "More than 400 hours on a smelling strip, according to the shop Fraterworks. [2] The page does not explain how this was measured."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "هيبتانال",
+    "Heptanal"
+   ],
+   "f": "C7H14O",
+   "smiles": "CCCCCCC=O",
+   "d": [
+    "ريحتها دهنية، وفيها شي من السمك والطحالب. باحثين أخذوا 5 أنواع طحالب تنأكل ومستخلص طحالب واحد، وشمّوا موادها وحدة وحدة، ولقوا ريحة هالمادة بارزة فيها كلها. [3]",
+    "A compound with a fatty smell, with fish and seaweed in it. Researchers took 5 edible seaweeds and one seaweed extract, sniffed their compounds one by one, and found this one stood out in all of them. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,117.7 L 59.9,98.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 59.9,98.2 L 94.7,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 94.7,119.6 L 130.7,100.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 130.7,100.2 L 165.5,121.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 165.5,121.6 L 201.4,102.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 201.4,102.2 L 236.2,123.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 236.2,123.6 L 265.5,107.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 236.4,116.5 L 262.6,102.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 58.1,99.2 L 59.9,98.2 L 61.7,99.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 93.0,118.6 L 94.7,119.6 L 96.5,118.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 128.9,101.2 L 130.7,100.2 L 132.4,101.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.7,120.5 L 165.5,121.6 L 167.3,120.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.6,103.2 L 201.4,102.2 L 203.2,103.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 234.5,122.5 L 236.2,123.6 L 237.7,122.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 265.4 101.5\nQ 265.4 98.7, 266.8 97.2\nQ 268.1 95.6, 270.7 95.6\nQ 273.3 95.6, 274.6 97.2\nQ 276.0 98.7, 276.0 101.5\nQ 276.0 104.3, 274.6 105.9\nQ 273.2 107.5, 270.7 107.5\nQ 268.1 107.5, 266.8 105.9\nQ 265.4 104.3, 265.4 101.5\nM 270.7 106.2\nQ 272.5 106.2, 273.4 105.0\nQ 274.4 103.8, 274.4 101.5\nQ 274.4 99.2, 273.4 98.1\nQ 272.5 96.9, 270.7 96.9\nQ 268.9 96.9, 268.0 98.1\nQ 267.0 99.2, 267.0 101.5\nQ 267.0 103.8, 268.0 105.0\nQ 268.9 106.2, 270.7 106.2\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "كبريتيد ثنائي الميثيل (DMS)",
+    "Dimethyl sulfide (DMS)"
+   ],
+   "f": "C2H6S",
+   "smiles": "CSC",
+   "d": [
+    "الغاز اللي يعطي الشاطي ريحته المعروفة. [5] ولقوه في الهوا فوق طحالب طازجة من البحر الأدرياتيكي. [4]",
+    "The gas behind the well-known smell of the seaside. [5] It was also found in the air above fresh algae from the Adriatic. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 105.8,126.0 L 143.7,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 156.3,104.1 L 194.2,126.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='atom-1' d='M 145.9 105.4\nQ 146.1 105.5, 146.8 105.8\nQ 147.4 106.0, 148.2 106.2\nQ 148.9 106.4, 149.7 106.4\nQ 151.0 106.4, 151.8 105.7\nQ 152.6 105.1, 152.6 103.9\nQ 152.6 103.1, 152.2 102.6\nQ 151.8 102.1, 151.2 101.9\nQ 150.6 101.6, 149.6 101.3\nQ 148.3 100.9, 147.5 100.5\nQ 146.8 100.2, 146.2 99.4\nQ 145.7 98.6, 145.7 97.3\nQ 145.7 95.5, 146.9 94.4\nQ 148.1 93.2, 150.6 93.2\nQ 152.3 93.2, 154.2 94.0\nL 153.7 95.6\nQ 152.0 94.9, 150.7 94.9\nQ 149.2 94.9, 148.5 95.5\nQ 147.7 96.1, 147.7 97.1\nQ 147.7 97.8, 148.1 98.3\nQ 148.5 98.8, 149.1 99.0\nQ 149.7 99.3, 150.7 99.6\nQ 152.0 100.0, 152.7 100.4\nQ 153.5 100.8, 154.1 101.7\nQ 154.6 102.5, 154.6 103.9\nQ 154.6 105.9, 153.3 107.0\nQ 152.0 108.0, 149.7 108.0\nQ 148.4 108.0, 147.5 107.8\nQ 146.5 107.5, 145.4 107.0\nL 145.9 105.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم على خلاصة الفوقس نفسها. نعرف المادتين من أعشاب بحرية ثانية ومن هوا البحر، وما نعرف كم يبقى منها في الخلاصة.",
+  "We found no smell study of Fucus absolute itself. These two compounds come from other seaweeds and from sea air, and we do not know how much of them stays in the absolute."
+ ],
+ "price": null,
+ "safety": [
+  "ممكن يسبب حساسية لبعض الناس، حسب بلاغات الشركات في أوروبا عن مستخلصه. [10]\nهالأسطر تخص العطور ومستحضرات التجميل. حسب نفس البلاغات، مستخلص الفوقس الحويصلي مو مصنّف كمادة خطرة، بس عليه تنبيه الحساسية EUH208. [10] بحثنا عن الفوقس والأعشاب البحرية بالاسم وبأرقام CAS (68917-51-1 و84696-13-9 و92128-82-0)، وما لقيناها في معايير IFRA، التعديل 51، [6] ولا في ملاحق اللائحة الأوروبية، [7] ولا في الصفحات اللي انفتحت من قوائم هيئة الغذاء والدواء السعودية. [8] وما لقينا الهيبتانال ولا كبريتيد ثنائي الميثيل في القوائم الثلاث.\nوفيه مستخلص ثاني من طحلب أحمر اسمه الدولس، له تحذير يخصه: يهيّج الجلد ويهيّج العين بشدة، وفيه كومارين وأيزويوجينول، حسب موقع ScenTree. [9] وIFRA تحط حدود للكومارين والأيزويوجينول. [6]",
+  "Some people may have an allergic reaction to it, according to companies that notified its extract in Europe. [10]\nThese lines concern perfume and cosmetics. In the same notifications, bladderwrack extract is not classified as hazardous but carries the allergy statement EUH208. [10] We searched for Fucus and seaweed by name and by CAS number (68917-51-1, 84696-13-9 and 92128-82-0) and did not find them in the IFRA Standards, 51st Amendment, [6] in the annexes of the EU regulation, [7] or in the pages that opened of the Saudi Food and Drug Authority's lists. [8] Heptanal and dimethyl sulfide were not in the three lists either.\nA different extract, from a red seaweed called dulse, has its own warning: it irritates skin, seriously irritates eyes, and contains coumarin and isoeugenol, according to ScenTree. [9] IFRA sets limits for coumarin and isoeugenol. [6]"
+ ]
+}
