@@ -31,7 +31,7 @@ def page(i,lang):
     K=X[i]['srcs']; N=0 if ar else 1
     def rf(t): return re.sub(r'\s*\[([a-z_0-9]+)\]',lambda m:(((chr(0x200f) if ar else '')+chr(0x2060)) if deep else '')+f'<sup><a href="#s-{m[1]}" aria-label="{L("المصدر","Source")} {K.index(m[1])+1}">{K.index(m[1])+1}</a></sup>',t)
     org=(X[i].get('origin') or ['',''])[N]; ol=X[i].get('olabel',['الموطن','Origin'])[N]
-    rows=[] if kind=='concept' else [(w[N],rf(w[2+N])) for w in X[i]['rows']]+[(L('الرائحة','Scent'),rf(x['scent']))] if kind=='molecule' else [(L('الاسم العلمي','Scientific name'),f'<i lang="la" dir="ltr">{c["sci"]}</i>'),(L('الجزء المستخدم','Part used'),c['part']),(ol,rf(org)),
+    rows=[] if kind=='concept' else [(w[N],rf(w[2+N])) for w in X[i]['rows']]+[(L('الرائحة','Scent'),rf(x['scent']))] if kind=='molecule' else [(L('الاسم العلمي','Scientific name'),f'<i lang="la" dir="ltr">{c["sci"]}</i>'),(L('الجزء المستخدم','Part used'),c['part']),*[(w[N],rf(w[2+N])) for w in X[i].get('rows') or []],(ol,rf(org)),
       (L('الرائحة','Scent'),rf(x['scent'])),(L('السعر المرجعي','Reference price'),rf(X[i]['price'][N]) if X[i].get('price') else None),(L('أكبر المصدّرين والمستوردين','Main exporters and importers'),rf(X[i]['trade'][N]) if X[i].get('trade') else None)]
     S=[(k,SRC[k][0] if ar or len(SRC[k])<3 else SRC[k][2],SRC[k][1]) for k in K]
     cite=re.sub(r'\s*\[[a-z_0-9]+\]','',x['short'])+'\n\n'+L(f'«{g["t"]}»، معجم نوتات العطري، نوتات، {fd(d,1)}، {u}',f'“{g["t"]}”, The Notat Fragrance Lexicon, Notat, {fd(d,0)}, {u}')

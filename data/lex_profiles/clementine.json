@@ -1,0 +1,142 @@
+{
+ "id": "clementine",
+ "src": [
+  [
+   "Nature In Bottle (seller): Clementine Essential Oil",
+   "https://www.natureinbottle.com/product/clementine_essential_oil"
+  ],
+  [
+   "ScenTree (perfumery database): Clementine Corsica CP rectified",
+   "https://www.scentree.co/en/Clementine_Corsica_CP_rectified.html"
+  ],
+  [
+   "The Fragrance Foundry (seller): Clementine Corsica CP Rectified, Synarome",
+   "https://thefragrancefoundry.com/products/clementine-corsica-cp-rectified-synarome"
+  ],
+  [
+   "Givaudan Citrus Variety Collection, University of California, Riverside: Algerian clementine",
+   "https://citrusvariety.ucr.edu/crc279"
+  ],
+  [
+   "Büttner et al. (2003), Evaluation of the most odour-active compounds in the peel oil of clementines (abstract), European Food Research and Technology 216",
+   "https://cris.fau.de/publications/116777364"
+  ],
+  [
+   "Inheritance and Quantitative Trait Loci Mapping of Aromatic Compounds from Clementine and Sweet Orange Fruit Essential Oils (2023), Genes",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10531275"
+  ],
+  [
+   "Health-Promoting Properties and Potential Application in the Food Industry of Citrus medica L. and Citrus × clementina Hort. Ex Tan. Essential Oils (2023 review), Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10005512"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "US Food and Drug Administration (FDA): Aromatherapy",
+   "https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy"
+  ],
+  [
+   "González-Mas et al. (2021), Untargeted Metabolomics of Rind Essential Oils Allowed to Differentiate Two Closely Related Clementine Varieties, Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8470288"
+  ]
+ ],
+ "form": [
+  "زيت القشر المعصور على البارد. وفيه زيت من كورسيكا يعصرونه وبعدين يقطّرونه",
+  "Cold-pressed peel oil. One from Corsica is distilled after pressing"
+ ],
+ "layers": {
+  "top": [
+   "ريحته تطلع في أول العطر. متجر Nature In Bottle يوصف الزيت الإيطالي بأنه حمضي وحلو، وفيه حدّة خضرا. [1] وموقع ScenTree يصنّف زيت كورسيكا مع روايح اليوسفي والروايح الخضرا. [2] والمتجر اللي يبيع زيت كورسيكا يقول إنه قوي مثل البرتقال، وفيه شي برّي. [3]",
+   "It shows at the start of a perfume. The shop Nature In Bottle describes the Italian oil as citrusy and sweet with a green tang. [1] ScenTree classes the Corsican oil with mandarin smells and green smells. [2] The shop selling the Corsican oil calls it strongly orange-like with something wild in it. [3]"
+  ],
+  "heart": null,
+  "base": null
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "قشر الثمرة",
+   "The fruit peel"
+  ],
+  "d": [
+   "غدد الزيت بارزة في القشر، وهي اللي تخلي سطحه محبّب شوي. [4]",
+   "The oil glands stand out in the peel and make its surface slightly pebbled. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "من أقوى ثلاث مواد في اختبار الشم على مستخلص القشر، وهو اللي ريحته زهور. [5] وكميته قليلة: 1.02٪ في مستخلص قشر ثمر من تركيا. [7]",
+    "One of the three strongest compounds in a smell test on peel extract, and the flowery one. [5] There is little of it: 1.02% in a peel extract of Turkish fruit. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "(E,E)-2,4-ديكادينال",
+    "(E,E)-2,4-Decadienal"
+   ],
+   "f": "C10H16O",
+   "smiles": "CCCCC/C=C/C=C/C=O",
+   "d": [
+    "من الثلاث الأقوى كذلك، وريحته زيتية. [5]",
+    "Also one of the three strongest, with a fatty smell. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,113.7 L 48.9,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 48.9,99.3 L 73.9,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 73.9,113.7 L 98.8,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 98.8,99.3 L 123.7,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 123.7,113.7 L 148.7,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 148.7,99.3 L 173.6,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 148.7,104.3 L 171.4,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 173.6,113.7 L 198.5,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 198.5,99.3 L 223.5,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 198.5,104.3 L 221.3,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 223.5,113.7 L 248.4,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 248.4,99.3 L 268.6,111.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 248.4,104.3 L 266.5,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 47.7,100.1 L 48.9,99.3 L 50.2,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 72.6,113.0 L 73.9,113.7 L 75.1,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 97.6,100.1 L 98.8,99.3 L 100.0,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.5,113.0 L 123.7,113.7 L 125.0,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.4,100.1 L 148.7,99.3 L 149.9,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.4,113.0 L 173.6,113.7 L 174.8,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 197.3,100.1 L 198.5,99.3 L 199.8,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 222.2,113.0 L 223.5,113.7 L 224.7,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 247.2,100.1 L 248.4,99.3 L 249.4,99.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 268.5 115.6\nQ 268.5 113.7, 269.5 112.6\nQ 270.4 111.5, 272.3 111.5\nQ 274.1 111.5, 275.0 112.6\nQ 276.0 113.7, 276.0 115.6\nQ 276.0 117.6, 275.0 118.7\nQ 274.0 119.9, 272.3 119.9\nQ 270.5 119.9, 269.5 118.7\nQ 268.5 117.6, 268.5 115.6\nM 272.3 118.9\nQ 273.5 118.9, 274.2 118.1\nQ 274.8 117.3, 274.8 115.6\nQ 274.8 114.0, 274.2 113.2\nQ 273.5 112.4, 272.3 112.4\nQ 271.0 112.4, 270.3 113.2\nQ 269.7 114.0, 269.7 115.6\nQ 269.7 117.3, 270.3 118.1\nQ 271.0 118.9, 272.3 118.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "الأكثر كمية: 88.12٪ في نفس المستخلص التركي. [7] وما هو من أقوى ثلاث في اختبار الشم. [5]",
+    "The most abundant: 88.12% in the same Turkish extract. [7] It was not among the strongest three in the smell test. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 266.4,108.6 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 215.4,108.6 L 189.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.6,108.6 L 185.5,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 189.9,64.5 L 138.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.9,64.5 L 113.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.4,108.6 L 138.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,152.8 L 189.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 113.4,108.6 L 62.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.2,104.8 L 33.6,150.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.8,108.6 L 40.2,154.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 62.4,108.6 L 36.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 189.9,152.8 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 191.2,66.7 L 189.9,64.5 L 187.4,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.5,64.5 L 138.9,64.5 L 137.6,66.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.6,150.6 L 138.9,152.8 L 141.5,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.4,152.8 L 189.9,152.8 L 191.2,150.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 65.0,108.6 L 62.4,108.6 L 61.1,106.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "باقي من الثلاث مادة ريحتها حلوة، اسمها بالإنجليزي wine lactone. والاختبار كان على مستخلص بالمذيب، مو على الزيت المعصور، وقرينا ملخصه بس. [5] وفي دراسة ثانية ما قدر الباحثين يربطون ريحة الكلمنتينا بأي مادة لحالها. [6]",
+  "The remaining one of the three smells sweet and is called wine lactone. The test used a solvent extract, not the pressed oil, and we read only its abstract. [5] In a second study the researchers could not tie the clementine smell to any one compound. [6]"
+ ],
+ "price": {
+  "fig": "$43.30",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو الفاكهة. معلن لعبوة كيلو عند Nature In Bottle، من إيطاليا، ويوم فتحنا الصفحة كان عليه خصم إلى $35.94. الصفحة ما ذكرت الضريبة. [1]",
+   "The price of the oil, not the fruit. List price of a 1 kg pack at Nature In Bottle, from Italy, reduced to $35.94 on the day we opened the page. The page does not mention tax. [1]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "الكلام هنا عن الزيت المركّز، مو الفاكهة: يهيّج الجلد، وممكن يسبب حساسية، وخطر على الحياة لو انبلع ودخل مجرى التنفس، حسب المتجر اللي يبيعه. [3] وتقول هيئة الغذاء والدواء الأمريكية (FDA) إن بعض زيوت الحمضيات الآمنة في الأكل ممكن تضر في مستحضرات التجميل، خصوصًا على جلد يتعرض للشمس. [12]\nزيت الكلمنتينا ما لقيناه باسمه في معايير IFRA، التعديل 51، [8] ولا في اللائحة الأوروبية، [9] ولا في قوائم هيئة الغذاء والدواء السعودية. [10] لكن المواد اللي داخله عليها شروط.\nالليمونين، أكثر مادة فيه: لازم قيمة البيروكسيد، وهي مقياس الأكسدة، تكون أقل من 20 مليمول في اللتر عند IFRA [8] وفي الاتحاد الأوروبي. [9] واللينالول كذلك له شرط بيروكسيد عند IFRA: أقل من 20. [8] وفي الاتحاد الأوروبي الحد 10 للبينين والتربينولين والألفا تربينين والغاما تربينين و3-كارين. [9]\nحدود IFRA في العطر الجاهز كله اللي ينرش على الجلد (الفئة 4)، ولباقي المنتجات حدود ثانية: السيترونيلال 0.49٪، والسيترال 0.60٪، والكارفون 0.59٪. [8] والسيترونيلال وصل 0.75٪ في مستخلص قشر ثمر من تركيا، مو في عطر، حسب مراجعة علمية، [7] والكارفون مذكور في زيت قشر صنفين إسبانيين. [13]\nمواد عائلة 2,4-دايينال، ومنها الديكادينال، تمنع IFRA إضافتها كمادة عطرية، وما تسمح إلا بآثارها اللي تجي مع المواد الطبيعية. [8]\nفي الاتحاد الأوروبي لازم ينكتب الليمونين واللينالول والسيترال والبينين والتربينولين والألفا تربينين والتربينيول والكارفون وأسيتات الجيرانيل والبيتا كاريوفيلين على الملصق، إذا زادت الوحدة عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وكلها ما عدا الليمونين واللينالول والسيترال لها مهلة: المنتج اللي نزل السوق إلى 31 يوليو 2026 ممكن يبقى معروض بدون أسمائها إلى 31 يوليو 2028. وفي التربينولين والألفا تربينين، بشرط إنه ماشي على شروط 15 أغسطس 2023. [9] وهذي المواد العشر، ومعها الغاما تربينين و3-كارين، في قائمة المواد المقيّدة عند الهيئة السعودية. [10]\nوالفوروكومارينات، وهي مواد في بعض الحمضيات تتفاعل مع الشمس، لازم تكون أقل من 1 ملغم في الكيلو في واقي الشمس ومنتجات التسمير، في الاتحاد الأوروبي [9] وعند الهيئة السعودية. [11] ما لقينا قياس لها في زيت الكلمنتينا.",
+  "This is about the concentrated oil, not the fruit: it irritates skin, may cause an allergic reaction, and may be fatal if swallowed and it enters the airways, according to the shop that sells it. [3] The US Food and Drug Administration (FDA) says certain citrus oils that are safe in food can be harmful in cosmetics, above all on skin exposed to the sun. [12]\nWe did not find clementine oil by name in the IFRA Standards, 51st Amendment, [8] in the EU regulation [9] or in the lists of the Saudi Food and Drug Authority. [10] The compounds inside it do carry conditions.\nLimonene, its main compound: the peroxide value, a measure of oxidation, must be below 20 millimoles per litre under IFRA [8] and in the EU. [9] Linalool also has a peroxide condition from IFRA: below 20. [8] In the EU the limit is 10 for pinene, terpinolene, alpha-terpinene, gamma-terpinene and 3-carene. [9]\nIFRA limits in the whole finished perfume sprayed on skin (category 4), with other limits for other products: citronellal 0.49%, citral 0.60%, carvone 0.59%. [8] Citronellal reached 0.75% in a peel extract of Turkish fruit, not in a perfume, according to a scientific review, [7] and carvone is reported in the peel oil of two Spanish varieties. [13]\nThe 2,4-dienals, decadienal among them, are barred by IFRA as added fragrance ingredients. Only the traces that come with natural materials are accepted. [8]\nIn the EU, limonene, linalool, citral, pinene, terpinolene, alpha-terpinene, terpineol, carvone, geranyl acetate and beta-caryophyllene must be named on the label when any one exceeds 0.001% in a leave-on product or 0.01% in a rinse-off one. All of them but limonene, linalool and citral have a grace period: products placed on the market up to 31 July 2026 may stay on sale without those names until 31 July 2028. For terpinolene and alpha-terpinene the product must also meet the conditions of 15 August 2023. [9] These ten, with gamma-terpinene and 3-carene, are on the Saudi authority's list of restricted substances. [10]\nFurocoumarins, compounds in some citrus that react with sunlight, must be below 1 mg per kilo in sunscreens and tanning products, both in the EU [9] and under the Saudi authority. [11] We found no measurement of them in clementine oil."
+ ]
+}

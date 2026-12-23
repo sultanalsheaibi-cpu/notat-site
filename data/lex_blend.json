@@ -952,5 +952,77 @@
    "اسمي على مذيب البوية، وريحتي فانيلا وقرفة",
    "Paint solvent bears my name; I smell sweet"
   ]
+ },
+ {
+  "id": "cedar-atlas",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "زيتي يطلع من نشارة، وشجرتي صارت مهددة",
+   "Oil from sawdust, from an endangered tree"
+  ]
+ },
+ {
+  "id": "pine",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أوراقي إبر، والخشب اللي مني فيه فانيلا",
+   "My leaves are needles; my wood holds vanilla"
+  ]
+ },
+ {
+  "id": "clementine",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أمي شجرة يوسفي وأبوي برتقال",
+   "Mother a mandarin, father an orange"
+  ]
+ },
+ {
+  "id": "geraniol",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "النحل ينادي بريحتي رفاقه للبيت",
+   "Bees use me to call each other home"
+  ]
+ },
+ {
+  "id": "linalyl-acetate",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "الموية المغلية تفكّني، والنحل يحب ريحتي",
+   "Boiling water breaks me; bees like my smell"
+  ]
+ },
+ {
+  "id": "benzyl-acetate",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ناس يقولون موز، وناس يقولون مزيل مناكير",
+   "Banana to some, nail polish remover to others"
+  ]
+ },
+ {
+  "id": "lavandin",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ما لي بذور، ويكثّروني من أغصاني",
+   "No seeds; they grow me from cuttings"
+  ]
+ },
+ {
+  "id": "tonka",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بذرة سوداء مجعّدة، يطلع عليها بياض يلمع",
+   "A black wrinkled seed that grows white frost"
+  ]
  }
 ]

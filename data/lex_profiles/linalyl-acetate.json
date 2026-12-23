@@ -1,0 +1,91 @@
+{
+ "id": "linalyl-acetate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Linalyl acetate",
+   "https://www.scentree.co/en/Linalyl_acetate.html"
+  ],
+  [
+   "Elsharif et al. (2015), smell of linalool, linalyl acetate and relatives, Frontiers in Chemistry",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594031"
+  ],
+  [
+   "BASF (maker), product sheet (30 May 2025): Linalyl Acetate",
+   "https://download.basf.com/p1/EN_StaticDocuments_28127/en/Technical_Information_Linalyl_Acetate_BMBcert%25C2%25AE"
+  ],
+  [
+   "Première Peau (perfume house): Linalyl acetate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/linalyl-acetate"
+  ],
+  [
+   "Vigon (seller): Linalyl Acetate Synthetic FCC",
+   "https://www.vigon.com/product/linalyl-acetate-synthetic/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA letter on the 52nd Amendment, 31 August 2026 (PDF)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Air-oxidized linalyl acetate (2015), Contact Dermatitis (abstract)",
+   "https://doi.org/10.1111/cod.12350"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة، والمصنّع منها خليط من شكلين متعاكسين، مثل اليد اليمين واليد اليسار",
+  "A liquid of a single compound, the synthetic kind being a mix of two mirror forms, like a right and a left hand"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم (شريط يغمسونه في العطر) تقعد يوم حسب شركة BASF اللي تصنعها، [3] و20 ساعة حسب دار العطور Première Peau. [4] وما لقينا رقم على البشرة.",
+  "On a smelling strip (paper dipped in the scent) it lasts one day according to BASF, which makes it, [3] and 20 hours according to the perfume house Première Peau. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الليناليل",
+    "Linalyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "d": [
+    "ريحة حمضية منعشة، قريبة من البرغموت وفيها لافندر. [1] شمّها 8 أشخاص مدرّبين، وأكثرهم قال: حمضيات. وواحد من كل أربعة قال: صابون. [2] وبعد كم ساعة تصير أحلى وفيها كمثرى، حسب دار Première Peau. [4]",
+    "A fresh citrus smell, close to bergamot, with lavender in it. [1] Eight trained people smelled it and most said citrus; one in four said soap. [2] After a few hours it turns sweeter, with pear, says the house Première Peau. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,66.8 L 55.5,90.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.5,90.0 L 91.5,74.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.0,94.1 L 90.7,81.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 91.5,74.4 L 123.0,97.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 123.0,97.6 L 158.9,81.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 158.9,81.9 L 190.5,105.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 190.5,105.2 L 222.0,128.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 190.5,105.2 L 167.2,136.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 167.2,136.8 L 182.9,172.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 174.0,137.5 L 188.3,170.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 190.5,105.2 L 208.5,80.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 220.2,74.4 L 252.7,78.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 249.4,77.7 L 262.7,108.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 254.7,75.3 L 268.1,105.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 252.7,78.1 L 276.0,46.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-1 atom-13' d='M 55.5,90.0 L 51.2,129.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 89.7,75.1 L 91.5,74.4 L 93.1,75.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 121.4,96.5 L 123.0,97.6 L 124.8,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.2,82.7 L 158.9,81.9 L 160.5,83.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.4,135.2 L 167.2,136.8 L 168.0,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.1,77.9 L 252.7,78.1 L 253.9,76.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 208.7 73.7\nQ 208.7 71.0, 210.0 69.5\nQ 211.3 68.1, 213.8 68.1\nQ 216.2 68.1, 217.5 69.5\nQ 218.9 71.0, 218.9 73.7\nQ 218.9 76.4, 217.5 77.9\nQ 216.2 79.5, 213.8 79.5\nQ 211.3 79.5, 210.0 77.9\nQ 208.7 76.4, 208.7 73.7\nM 213.8 78.2\nQ 215.5 78.2, 216.4 77.1\nQ 217.3 75.9, 217.3 73.7\nQ 217.3 71.5, 216.4 70.4\nQ 215.5 69.3, 213.8 69.3\nQ 212.1 69.3, 211.2 70.4\nQ 210.2 71.5, 210.2 73.7\nQ 210.2 75.9, 211.2 77.1\nQ 212.1 78.2, 213.8 78.2\n' fill='currentColor'/>\n<path class='atom-11' d='M 263.3 114.0\nQ 263.3 111.3, 264.6 109.9\nQ 265.9 108.4, 268.4 108.4\nQ 270.9 108.4, 272.2 109.9\nQ 273.5 111.3, 273.5 114.0\nQ 273.5 116.7, 272.2 118.2\nQ 270.8 119.8, 268.4 119.8\nQ 266.0 119.8, 264.6 118.2\nQ 263.3 116.7, 263.3 114.0\nM 268.4 118.5\nQ 270.1 118.5, 271.0 117.4\nQ 271.9 116.2, 271.9 114.0\nQ 271.9 111.8, 271.0 110.7\nQ 270.1 109.6, 268.4 109.6\nQ 266.7 109.6, 265.8 110.7\nQ 264.9 111.8, 264.9 114.0\nQ 264.9 116.3, 265.8 117.4\nQ 266.7 118.5, 268.4 118.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الشكلين المتعاكسين من هالمادة ريحتهم قريبة من بعض، حسب ScenTree. [1]",
+  "The two mirror forms smell alike, according to ScenTree. [1]"
+ ],
+ "price": {
+  "fig": "$276",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة من المادة المصنّعة عند البائع الأمريكي Vigon، وما يذكر الضريبة. وإذا أخذت عبوة 5 كيلو ينزل الكيلو إلى 86 دولار. [5]",
+   "A single 1 kg pack of the synthetic material from the US seller Vigon, which does not mention tax. In a 5 kg pack the kilo drops to $86. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. أوروبا تلزم الشركات تكتب اسم هالمادة على العبوة، لأنها ممكن تسبب حساسية لبعض الناس. [1][6]\nفي الاتحاد الأوروبي لازم ينكتب اسمها إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. واللي نزل السوق قبل نهاية يوليو 2026 بدون الاسم ينباع لين 31 يوليو 2028. [6]\nما لقينا لها معيار في التعديل 51 من IFRA. [7] ورسالة من IFRA في أغسطس 2026 تحطها ضمن المعايير الجديدة المتوقعة في يناير 2027، ومعها حدود للكمية. [8]\nوهي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والقائمة اللي قريناها ما توضّح نوع القيد. [9]\nالسائل الصافي قبل تخفيفه يهيّج العين والبشرة حسب المورّد Vigon. [5]\nإذا تفاعلت مع الهوا وقت طويل تتكوّن منها مواد تسبب الحساسية: في فحص على 1717 مريض عند أطباء الجلد، تحسس منها 2.2٪. [10]",
+  "These lines concern perfume and cosmetics. Europe makes companies name this compound on the pack, because it can cause allergy in some people. [1][6]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. Products placed on the market before the end of July 2026 without the name may be sold until 31 July 2028. [6]\nWe found no standard for it in IFRA's 51st Amendment. [7] An IFRA letter of August 2026 lists it among the new standards expected in January 2027, with limits on the amount. [8]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; the list as we read it does not show the kind of restriction. [9]\nThe pure liquid, before dilution, irritates eyes and skin according to the supplier Vigon. [5]\nLong contact with air forms substances that cause allergy: in a test of 1717 patients seen for skin complaints, 2.2% reacted to them. [10]"
+ ]
+}

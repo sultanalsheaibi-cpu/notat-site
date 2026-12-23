@@ -1,0 +1,147 @@
+{
+ "id": "lavandin",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Lavandin Oil",
+   "https://arctanderonline.com/material/ARC-0266"
+  ],
+  [
+   "IFF (perfume house): Lavandin Grosso Oil",
+   "https://www.iff.com/?p=8862"
+  ],
+  [
+   "Molina et al. (2024), Enhancing Essential Oil Extraction from Lavandin Grosso Flowers via Plasma Treatment, International Journal of Molecular Sciences",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10889515/"
+  ],
+  [
+   "Pokajewicz et al. (2023), Lavandula × intermedia, a Bastard Lavender or a Plant of Many Values? Part I, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096058/"
+  ],
+  [
+   "Eden Botanicals (seller): Lavandin, Grosso, Organic",
+   "https://www.edenbotanicals.com/lavandin-organic.html"
+  ],
+  [
+   "New Directions Australia (seller): 1kg Lavandin Grosso Essential Oil",
+   "https://www.newdirections.com.au/1-kg-Lavandin-Grosso-Essential-Oil"
+  ],
+  [
+   "Golgemma, on the Biolandes site: safety data sheet, Lavandin Grosso France oil (2025)",
+   "https://www.biolandes.com/wp-content/uploads/fiche-securite-546.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA: 52nd Amendment, end of consultation letter (31 August 2026)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ]
+ ],
+ "form": [
+  "زيت اللافندين المقطّر من الزهر وسيقانه",
+  "Lavandin oil distilled from the flowers and their stems"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه منعش جدًا، قريب من اليوكالبتوس، ومعه ريحة أعشاب قوية. هذا وصف أركتاندر في مرجعه عن مواد العطور من 1960، ويقول إن بداية الزيت المفروض ما يبان فيها الكافور بوضوح. [1]",
+   "The first impression is very fresh, close to eucalyptus, with a strong herbal smell. That is the description in Arctander's 1960 reference book on perfume materials, which says this opening should not smell plainly of camphor. [1]"
+  ],
+  "heart": [
+   "في أول دقيقة على ورقة الشم تغلب عليه ريحة الخشب والأعشاب، حسب أركتاندر. [1]",
+   "Within the first minute on a smelling strip, woody and herbal notes take over, according to Arctander. [1]"
+  ],
+  "base": [
+   "إذا نشف تبقى منه لمحة قش يابس، حسب دار المواد العطرية IFF عن زيتها الفرنسي. [2]",
+   "Once dry, it leaves a hint of hay, according to the perfume house IFF on its French oil. [2]"
+  ]
+ },
+ "lasting": [
+  "ثباته ضعيف. أركتاندر يقول إن بعد ساعات قليلة على ورقة الشم يصعب إنك تفرّق الزيت الزين من الرديء. [1] وما لقينا رقم بالساعات.",
+  "It does not last well. Arctander says that after a few hours on a smelling strip it can be impossible to tell a good oil from a poor one. [1] We found no figure in hours."
+ ],
+ "part": {
+  "t": [
+   "غدد صغيرة على الزهرة",
+   "Tiny glands on the flower"
+  ],
+  "d": [
+   "تحت المجهر تبان على الزهرة خطوط غايرة مثل الصفوف، وداخلها غدد مدورة، والزيت مخزون في هالغدد. [3]",
+   "Under a microscope the flower shows row-like grooves with round glands inside them, and the oil is stored in those glands. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكافور",
+    "Camphor"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+   "d": [
+    "من المواد اللي تعطي اللافندين حدّته، وهو فيه أكثر بكثير من اللافندر. النسبة اللي تتكرر أكثر من غيرها من 5 إلى 10٪، حسب مراجعة علمية من 2023. [4]",
+    "One of the materials that give lavandin its sharp edge, and there is far more of it here than in lavender. The share found most often is 5 to 10%, according to a 2023 scientific review. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.0,176.0 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 150.3,131.7 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 193.7,158.5 L 232.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 232.6,125.6 L 213.3,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 213.3,78.4 L 162.5,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,82.2 L 123.5,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 127.1,112.1 L 83.2,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 125.3,119.5 L 81.4,108.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 123.5,115.1 L 142.9,162.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 162.5,82.2 L 129.5,43.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 150.3,131.7 L 99.6,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-1' d='M 162.5,82.2 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-2' d='M 142.9,162.3 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 230.7,127.2 L 232.6,125.6 L 231.7,123.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.3,80.7 L 213.3,78.4 L 210.8,78.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.5,113.5 L 123.5,115.1 L 124.5,117.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.9,159.9 L 142.9,162.3 L 145.4,162.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 67.4 103.0\nQ 67.4 99.6, 69.1 97.6\nQ 70.8 95.7, 74.0 95.7\nQ 77.2 95.7, 78.9 97.6\nQ 80.6 99.6, 80.6 103.0\nQ 80.6 106.5, 78.9 108.5\nQ 77.2 110.5, 74.0 110.5\nQ 70.8 110.5, 69.1 108.5\nQ 67.4 106.6, 67.4 103.0\nM 74.0 108.9\nQ 76.2 108.9, 77.4 107.4\nQ 78.6 105.9, 78.6 103.0\nQ 78.6 100.2, 77.4 98.8\nQ 76.2 97.3, 74.0 97.3\nQ 71.8 97.3, 70.6 98.7\nQ 69.4 100.2, 69.4 103.0\nQ 69.4 105.9, 70.6 107.4\nQ 71.8 108.9, 74.0 108.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "من أكثر مادتين في الزيت، وزيادته تخلي الريحة أقرب للزهور، حسب نفس المراجعة. ونسبته في زيوت صنف غروسو من 22.5 إلى 51.3٪. [4]",
+    "One of the two most abundant materials in the oil; the same review says more of it makes the smell more floral. In oils of the Grosso variety it runs from 22.5 to 51.3%. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "أسيتات الليناليل",
+    "Linalyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "d": [
+    "المادة الثانية من ناحية الكمية، وتقرّب الريحة للزهور مثل اللينالول. نسبتها في زيوت غروسو من 17.8 إلى 34.2٪. [4]",
+    "The other most abundant material, which also pulls the smell towards flowers. In Grosso oils it runs from 17.8 to 34.2%. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,66.8 L 55.5,90.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.5,90.0 L 91.5,74.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.0,94.1 L 90.7,81.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 91.5,74.4 L 123.0,97.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 123.0,97.6 L 158.9,81.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 158.9,81.9 L 190.5,105.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 190.5,105.2 L 222.0,128.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 190.5,105.2 L 167.2,136.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 167.2,136.8 L 182.9,172.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 174.0,137.5 L 188.3,170.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 190.5,105.2 L 208.5,80.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 220.2,74.4 L 252.7,78.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 249.4,77.7 L 262.7,108.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 254.7,75.3 L 268.1,105.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 252.7,78.1 L 276.0,46.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-1 atom-13' d='M 55.5,90.0 L 51.2,129.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 89.7,75.1 L 91.5,74.4 L 93.1,75.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 121.4,96.5 L 123.0,97.6 L 124.8,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.2,82.7 L 158.9,81.9 L 160.5,83.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.4,135.2 L 167.2,136.8 L 168.0,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.1,77.9 L 252.7,78.1 L 253.9,76.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 208.7 73.7\nQ 208.7 71.0, 210.0 69.5\nQ 211.3 68.1, 213.8 68.1\nQ 216.2 68.1, 217.5 69.5\nQ 218.9 71.0, 218.9 73.7\nQ 218.9 76.4, 217.5 77.9\nQ 216.2 79.5, 213.8 79.5\nQ 211.3 79.5, 210.0 77.9\nQ 208.7 76.4, 208.7 73.7\nM 213.8 78.2\nQ 215.5 78.2, 216.4 77.1\nQ 217.3 75.9, 217.3 73.7\nQ 217.3 71.5, 216.4 70.4\nQ 215.5 69.3, 213.8 69.3\nQ 212.1 69.3, 211.2 70.4\nQ 210.2 71.5, 210.2 73.7\nQ 210.2 75.9, 211.2 77.1\nQ 212.1 78.2, 213.8 78.2\n' fill='currentColor'/>\n<path class='atom-11' d='M 263.3 114.0\nQ 263.3 111.3, 264.6 109.9\nQ 265.9 108.4, 268.4 108.4\nQ 270.9 108.4, 272.2 109.9\nQ 273.5 111.3, 273.5 114.0\nQ 273.5 116.7, 272.2 118.2\nQ 270.8 119.8, 268.4 119.8\nQ 266.0 119.8, 264.6 118.2\nQ 263.3 116.7, 263.3 114.0\nM 268.4 118.5\nQ 270.1 118.5, 271.0 117.4\nQ 271.9 116.2, 271.9 114.0\nQ 271.9 111.8, 271.0 110.7\nQ 270.1 109.6, 268.4 109.6\nQ 266.7 109.6, 265.8 110.7\nQ 264.9 111.8, 264.9 114.0\nQ 264.9 116.3, 265.8 117.4\nQ 266.7 118.5, 268.4 118.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة على زيت اللافندين. اخترنا المادتين الأكثر كمية، ومعها الكافور لأنه من الأشياء اللي تفرّقه عن اللافندر.",
+  "We found no GC-olfactometry study of lavandin oil. We chose the two most abundant materials, plus camphor because it helps set lavandin apart from lavender."
+ ],
+ "price": {
+  "fig": "$177.50 / AU$148.50",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (غروسو فرنسي عضوي / French Grosso, organic)",
+   "New Directions (غروسو من رومانيا / Grosso from Romania)"
+  ],
+  "basis": [
+   "سعر الزيت، مو النبتة. سعرين لزيتين مختلفين من بائعين، مو سعر واحد بعملتين، وكلهم لعبوة كيلو. Eden Botanicals بالدولار الأمريكي، وصفحته ما تذكر الضريبة. [5] وNew Directions بالدولار الأسترالي، والضريبة الأسترالية داخلة. [6]",
+   "The price of the oil, not the plant. Two prices for two different oils from two sellers, not one price in two currencies, each for a 1 kg pack. Eden Botanicals, in US dollars, does not mention tax on its page. [5] New Directions, in Australian dollars, includes Australian GST. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "الزيت المركّز ممكن يحسّس الجلد ويهيّج العين تهيّج قوي، حسب نشرة السلامة من المورّد الفرنسي Golgemma. [7] والاتحاد الأوروبي يعدّه من مسببات الحساسية في العطور، ويلزم الشركات تكتبه على العلبة. [9]\nهالأسطر تخص العطور ومستحضرات التجميل. عبارات الخطر في النشرة للزيت الصافي: H317 حساسية في الجلد، وH319 تهيّج قوي في العين، وH412 ضار بالأحياء المائية لمدة طويلة. [7]\nزيت اللافندين ما لقيناه باسمه ولا بأرقام CAS حقته في معايير IFRA، التعديل 51. [8]\nاللينالول والليمونين، والزيوت الطبيعية الغنية فيهم: عليهم شرط نقاوة عند IFRA، لأن أكسدتهم تطلّع مواد تسبب حساسية قوية. قيمة البيروكسيد، وهي مقياس الأكسدة، لازم تكون أقل من 20 مليمول في اللتر. [8]\nمواد كميتها قليلة في الزيت ولها حد عند IFRA في العطر الجاهز اللي ينرش على الجلد: الكومارين 1.5٪، والجيرانيول 4.7٪، وألفا بيسابولول 2.4٪، وألدهيد الكمون 0.47٪. ولباقي المنتجات حدود ثانية. وفي مستخلص الزهر لقوا مادة اسمها 7-ميثوكسي كومارين. [4] هذي ممنوع تنضاف لحالها، وحدّها 0.01٪ في المنتج الجاهز إذا جت من مستخلص طبيعي. [8]\nفي الاتحاد الأوروبي ينكتب الزيت على الملصق باسم Lavandula Oil/Extract إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والقائمة الأوروبية تعطي المنتجات القديمة مهلة لين 31 يوليو 2028 في زيت اللافندر، وما لقينا هالمهلة لزيت اللافندين. [9]\nوبنفس الرقمين، 0.001٪ و0.01٪، تنكتب مواد من اللي داخله: اللينالول، وأسيتات الليناليل، والكافور، والتيربينيول، والكاريوفيلين، والجيرانيول، وأسيتات الجيرانيل، والليمونين، والبينين، والتيربينولين، والكومارين. وفي أوروبا لازم يكون بيروكسيد الليمونين أقل من 20 مليمول في اللتر، والبينين والتيربينين والتيربينولين أقل من 10. [9]\nزيت اللافندين في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [10] وهي غير قائمة الممنوعات، والنسخة اللي قريناها ما تبيّن أي حد.\nوالتعديل 52 من IFRA، المتوقع في يناير 2027، فيه حدود مقترحة لأسيتات الليناليل. ورسالة IFRA تذكر إن شركات نبّهت إنها ممكن تأثر على منتجات فيها زيت اللافندين، خصوصًا مزيلات العرق، وردّت IFRA إنها ما راح تغيّر القيم المقترحة. [11]",
+  "The neat oil may cause a skin allergy and serious eye irritation, according to the safety sheet of the French supplier Golgemma. [7] The EU counts it among fragrance allergens and has companies name it on the pack. [9]\nThese lines concern perfume and cosmetics. Hazard statements on the sheet, for the neat oil: H317 allergic skin reaction, H319 serious eye irritation, H412 harmful to aquatic life with long lasting effects. [7]\nWe did not find lavandin oil by name or by its CAS numbers in the IFRA Standards, 51st Amendment. [8]\nLinalool and limonene, and natural oils rich in them: IFRA sets a purity condition, because their oxidation products are strong sensitisers. The peroxide value, a measure of oxidation, must be below 20 millimoles per litre. [8]\nMaterials present in small amounts that have an IFRA limit in the finished perfume sprayed on skin: coumarin 1.5%, geraniol 4.7%, alpha-bisabolol 2.4%, cumin aldehyde 0.47%. Other products have other limits. An extract of the flowers was found to hold 7-methoxycoumarin. [4] It is banned as an added ingredient and capped at 0.01% of the finished product when it comes from a natural extract. [8]\nIn the EU the oil is named on the label as Lavandula Oil/Extract above 0.001% in leave-on products or 0.01% in rinse-off products. The grace period for older products, to 31 July 2028, is marked there on lavender oil; we did not find it on the lavandin line. [9]\nAt the same two figures, 0.001% and 0.01%, materials inside it are named: linalool, linalyl acetate, camphor, terpineol, caryophyllene, geraniol, geranyl acetate, limonene, pinene, terpinolene and coumarin. In the EU the peroxide value must be below 20 millimoles per litre for limonene, and below 10 for pinene, terpinene and terpinolene. [9]\nLavandin oil is on the Saudi Food and Drug Authority's list of restricted substances. [10] This is not the list of prohibited substances, and the copy we read shows no limit.\nIFRA's 52nd Amendment, expected in January 2027, has proposed limits for linalyl acetate. IFRA's letter notes that companies warned these may affect products containing lavandin oil, deodorants above all; IFRA answered that it will not change the proposed values. [11]"
+ ]
+}

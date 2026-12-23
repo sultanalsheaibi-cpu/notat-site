@@ -1,0 +1,104 @@
+{
+ "id": "mahaleb",
+ "src": [
+  [
+   "Yilmaz and Karatas (2023), Evaluation of the sensory properties, volatile aroma compounds and functional food potentials of cold-press produced mahaleb (Prunus mahaleb L.) seed oil, OCL 30, 19",
+   "https://www.ocl-journal.org/10.1051/ocl/2023018"
+  ],
+  [
+   "Farag et al. (2021), Profiling of Primary Metabolites and Volatile Determinants in Mahlab Cherry (Prunus mahaleb L.) Seeds in the Context of Its Different Varieties and Roasting as Analyzed Using Chemometric Tools, Foods 10, 728",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066072/"
+  ],
+  [
+   "Premiere Peau (perfume house): Dukhan, smoke-based perfumery",
+   "https://premierepeau.com/blogs/news/dukhan-the-worlds-only-smoke-based-perfumery"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "A Cherry Seed-Derived Spice, Mahleb, is Recognized by Anti-Almond Antibodies Including Almond-Allergic Patient IgE (2017), Journal of Food Science",
+   "https://doi.org/10.1111/1750-3841.13757"
+  ],
+  [
+   "Düll (2011), Ein Kulturrelikt im Ahrtal: Die Steinweichsel (Prunus mahaleb L.), Heimatjahrbuch Kreis Ahrweiler",
+   "https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/06/hjb2011.37.pdf"
+  ]
+ ],
+ "form": [
+  "الحبة اللي داخل النواة، كاملة أو مطحونة، وزيتها المعصور على البارد",
+  "The seed inside the stone, whole or ground, and its cold-pressed oil"
+ ],
+ "layers": {
+  "top": null,
+  "heart": [
+   "ما لقينا أحد قسّم ريحته على مراحل، فهذا وصفها كلها. عشرة مدرّبين قيّموا الزيت المعصور منه، وأوضح شي طلع لهم اللوز، وبعده ريحة العجين، ثم لمسة فانيلا وبرودة خفيفة. [1] ودار العطور Premiere Peau تشم في الحبة نفسها لوز مر وكرز. [3]",
+   "We found nobody who splits the smell into stages, so this describes the whole. Ten trained assessors rated the oil pressed from it: almond stood out most, then dough, then a touch of vanilla and a light coolness. [1] The perfume house Premiere Peau finds bitter almond and cherry in the seed itself. [3]"
+  ],
+  "base": null
+ },
+ "lasting": [
+  "ما لقينا رقم يقول كم تبقى ريحته.",
+  "We found no figure for how long the smell lasts."
+ ],
+ "part": {
+  "t": [
+   "الحبة اللي داخل النواة",
+   "The seed inside the stone"
+  ],
+  "d": [
+   "تكسر نواة الكرزة وتاخذ الحبة الصغيرة اللي داخلها. لحم الثمرة مو هو المطلوب. [2]",
+   "The cherry stone is cracked for the small seed inside. The flesh of the fruit is not what is wanted. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "البنزالدهيد",
+    "Benzaldehyde"
+   ],
+   "f": "C7H6O",
+   "smiles": "C1=CC=C(C=C1)C=O",
+   "d": [
+    "المادة اللي تعطي اللوز المر ريحته. في محلب أحمر من مصر كانت 18.71٪ من المواد اللي تطلع في الهوا، وفي محلب أبيض من مصر 2.60٪. [2]",
+    "The compound behind the smell of bitter almonds. In red mahlab from Egypt it made up 18.71% of what the kernels released into the air, and in white mahlab from Egypt 2.60%. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 56.2,120.8 L 90.8,158.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 64.8,118.9 L 93.4,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 90.8,158.3 L 140.5,147.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 140.5,147.1 L 155.7,98.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 134.5,140.6 L 147.1,100.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 155.7,98.4 L 121.1,60.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 121.1,60.9 L 71.3,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 118.5,69.3 L 77.3,78.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-3 atom-6' d='M 155.7,98.4 L 205.4,87.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 205.4,87.2 L 231.7,115.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 202.8,95.6 L 226.1,120.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-0' d='M 71.3,72.1 L 56.2,120.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 57.9,122.7 L 56.2,120.8 L 56.9,118.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 89.0,156.4 L 90.8,158.3 L 93.2,157.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 138.0,147.6 L 140.5,147.1 L 141.3,144.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.8,62.8 L 121.1,60.9 L 118.6,61.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 73.8,71.6 L 71.3,72.1 L 70.6,74.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.9,87.7 L 205.4,87.2 L 206.7,88.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 230.6 127.3\nQ 230.6 123.8, 232.3 121.9\nQ 234.0 119.9, 237.2 119.9\nQ 240.4 119.9, 242.1 121.9\nQ 243.8 123.8, 243.8 127.3\nQ 243.8 130.8, 242.1 132.8\nQ 240.4 134.8, 237.2 134.8\nQ 234.0 134.8, 232.3 132.8\nQ 230.6 130.8, 230.6 127.3\nM 237.2 133.1\nQ 239.4 133.1, 240.6 131.7\nQ 241.8 130.2, 241.8 127.3\nQ 241.8 124.4, 240.6 123.0\nQ 239.4 121.6, 237.2 121.6\nQ 235.0 121.6, 233.8 123.0\nQ 232.6 124.4, 232.6 127.3\nQ 232.6 130.2, 233.8 131.7\nQ 235.0 133.1, 237.2 133.1\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكومارين",
+    "Coumarin"
+   ],
+   "f": "C9H6O2",
+   "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "d": [
+    "ريحته قريبة من الفانيلا. وهنا العكس: 19.75٪ في الأبيض المصري، و1.14٪ في الأحمر. [2]",
+    "It smells close to vanilla. Here the order is reversed: 19.75% in the white Egyptian kernels and 1.14% in the red. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.3,121.1 L 260.4,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 260.1,118.0 L 253.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 260.4,70.8 L 212.9,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 212.9,52.4 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.2,61.1 L 181.4,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 173.2,84.4 L 181.0,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 181.0,134.8 L 228.6,153.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.9,129.2 L 227.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 181.0,134.8 L 141.4,166.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 141.4,166.8 L 93.8,148.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 140.0,158.1 L 100.6,142.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 93.8,148.4 L 85.9,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 89.3,95.3 L 48.0,79.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 86.6,102.4 L 45.2,86.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 85.9,98.1 L 117.3,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-0' d='M 228.6,153.2 L 268.3,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-3' d='M 133.9,69.2 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 267.9,118.6 L 268.3,121.1 L 266.3,122.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.8,73.3 L 260.4,70.8 L 258.1,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.2,53.3 L 212.9,52.4 L 210.9,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.2,152.2 L 228.6,153.2 L 230.6,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.3,165.2 L 141.4,166.8 L 139.0,165.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.2,149.4 L 93.8,148.4 L 93.4,145.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 86.3,100.6 L 85.9,98.1 L 87.5,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 31.7 79.7\nQ 31.7 76.3, 33.4 74.3\nQ 35.1 72.4, 38.3 72.4\nQ 41.5 72.4, 43.2 74.3\nQ 44.9 76.3, 44.9 79.7\nQ 44.9 83.2, 43.2 85.2\nQ 41.5 87.2, 38.3 87.2\nQ 35.1 87.2, 33.4 85.2\nQ 31.7 83.3, 31.7 79.7\nM 38.3 85.6\nQ 40.5 85.6, 41.7 84.1\nQ 42.9 82.6, 42.9 79.7\nQ 42.9 76.9, 41.7 75.5\nQ 40.5 74.0, 38.3 74.0\nQ 36.1 74.0, 34.9 75.5\nQ 33.7 76.9, 33.7 79.7\nQ 33.7 82.7, 34.9 84.1\nQ 36.1 85.6, 38.3 85.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 119.0 66.1\nQ 119.0 62.6, 120.7 60.7\nQ 122.4 58.7, 125.6 58.7\nQ 128.8 58.7, 130.5 60.7\nQ 132.2 62.6, 132.2 66.1\nQ 132.2 69.6, 130.5 71.6\nQ 128.7 73.6, 125.6 73.6\nQ 122.4 73.6, 120.7 71.6\nQ 119.0 69.6, 119.0 66.1\nM 125.6 71.9\nQ 127.8 71.9, 129.0 70.5\nQ 130.2 69.0, 130.2 66.1\nQ 130.2 63.2, 129.0 61.8\nQ 127.8 60.4, 125.6 60.4\nQ 123.4 60.4, 122.2 61.8\nQ 121.0 63.2, 121.0 66.1\nQ 121.0 69.0, 122.2 70.5\nQ 123.4 71.9, 125.6 71.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا أحد فصل مواد المحلب وشمها وحدة وحدة. فاخترنا مادتين موجودة فيه بكثرة وريحتها قريبة من وصفه. والنسب من عينات قليلة، وتختلف من بلد لبلد.",
+  "We found nobody who has separated mahlab's compounds and smelled them one by one. We chose two that are abundant in it and smell close to its description. The figures come from a few samples and vary by country."
+ ],
+ "price": null,
+ "safety": [
+  "المحلب واللوز أقارب: دراسة لقت إن أجسام مضادة من ناس عندهم حساسية لوز تتعرف على بروتين المحلب كذلك. [8] والحبة فيها آثار من مواد ممكن يطلع منها السيانيد السام، وفي الأكل ينحط منها كمية قليلة بس. [2][9]\nباقي الأسطر عن العطور ومستحضرات التجميل. ما لقينا المحلب باسمه في معايير IFRA، ولا في القوائم الأوروبية والسعودية اللي فحصناها.\nلكن في الحبة وزيتها مواد عليها قيود. [1][2] أولها الهيرنيارين: IFRA تمنع إضافته كمادة عطرية، وتقبل المستخلصات الطبيعية اللي فيها منه إذا ما زاد عن 0.01٪ من المنتج الجاهز. [4] والهيرنيارين والديهيدروكومارين ممنوعين كمواد عطرية في الاتحاد الأوروبي [5] وعند هيئة الغذاء والدواء السعودية. [7]\nوIFRA تمنع كذلك إضافة ترانس-2-هبتينال و2,4-ديينال. [4] والأول ممنوع كمادة عطرية عند الاتحاد الأوروبي [5] والهيئة السعودية. [7] والنفثالين ما طلع إلا في المحمّص، [2] وهو ممنوع عند الجهتين. [5][7] والدراسة ذكرت 2-هبتينال بدون ما تحدد شكله. [2]\nحدود IFRA للعطر اللي ينرش على الجلد (الفئة 4)، من العطر الجاهز كله: الكومارين 1.5٪، والبنزالدهيد والسينامال والفينيل أسيتالدهيد 0.25٪ لكل واحد، والديهيدروكومارين 0.21٪، وكومين ألدهيد 0.47٪، والكارفون 0.59٪، والأوجينول 2.5٪، وكحول البنزيل 2.5٪، وبنزوات البنزيل 4.8٪، والإستراغول 0.014٪، و2-هكسينال 0.0077٪. والليمونين له مواصفة نقاوة. ولباقي المنتجات حدود ثانية. [4]\nوفي الاتحاد الأوروبي لازم ينكتب على الملصق الكومارين والسينامال والبنزالدهيد والليمونين والأوجينول وكحول البنزيل وبنزوات البنزيل والكارفون والتربينيول والبيتا كاريوفيلين، إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وترانس-2-هكسينال حده 0.002٪. [5] وكل هالمواد اللي في هالسطر في قائمة المواد المقيّدة عند الهيئة السعودية. [6] وللبنزالدهيد والكارفون والتربينيول والبيتا كاريوفيلين مهلة: المنتجات اللي نزلت السوق الأوروبي إلى 31 يوليو 2026 تقدر تنباع بدون ذكرهم إلى 31 يوليو 2028. [5]",
+  "Mahlab and almond are relatives: a study found that antibodies from people with almond allergy also recognise mahlab protein. [8] The seed holds traces of compounds that can release poisonous cyanide, and in food it is used only in small amounts. [2][9]\nThe remaining lines concern perfume and cosmetics. We did not find mahlab by name in the IFRA Standards, or in the European and Saudi lists we checked.\nThe seed and its oil do hold compounds that carry restrictions. [1][2] The first is herniarin: IFRA does not allow it to be added as a fragrance ingredient, and accepts natural extracts that contain it as long as it stays at or below 0.01% of the finished product. [4] Herniarin and dihydrocoumarin are banned as fragrance ingredients in the EU [5] and by the Saudi Food and Drug Authority. [7]\nIFRA also does not allow trans-2-heptenal or 2,4-dienals to be added. [4] The first is banned as a fragrance ingredient by the EU [5] and the Saudi authority. [7] Naphthalene appeared only in roasted kernels, [2] and both ban it. [5][7] The study reports 2-heptenal without naming the isomer. [2]\nIFRA limits for perfume sprayed on skin (category 4), as a share of the whole finished perfume: coumarin 1.5%; benzaldehyde, cinnamal and phenylacetaldehyde 0.25% each; dihydrocoumarin 0.21%; cuminaldehyde 0.47%; carvone 0.59%; eugenol 2.5%; benzyl alcohol 2.5%; benzyl benzoate 4.8%; estragole 0.014%; 2-hexenal 0.0077%. Limonene has a purity specification. Other products have other limits. [4]\nIn the EU, coumarin, cinnamal, benzaldehyde, limonene, eugenol, benzyl alcohol, benzyl benzoate, carvone, terpineol and beta-caryophyllene must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. trans-2-Hexenal is limited to 0.002%. [5] Every compound in this paragraph is on the Saudi authority's list of restricted substances. [6] Benzaldehyde, carvone, terpineol and beta-caryophyllene have a transition period: products placed on the EU market by 31 July 2026 may be sold without naming them until 31 July 2028. [5]"
+ ]
+}

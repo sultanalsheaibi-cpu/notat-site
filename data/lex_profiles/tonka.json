@@ -1,0 +1,122 @@
+{
+ "id": "tonka",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tonka Absolute",
+   "https://arctanderonline.com/material/ARC-0490"
+  ],
+  [
+   "ScenTree (perfumery database): Tonka bean absolute",
+   "https://www.scentree.co/en/Tonka_bean_absolute.html"
+  ],
+  [
+   "The Good Scents Company: tonka bean absolute, with the words of the seller Hermitage Oils",
+   "https://www.thegoodscentscompany.com/data/ab1004711.html"
+  ],
+  [
+   "Embrapa (Brazilian agricultural research agency), Plantas para o Futuro: Cumaru",
+   "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144574/1/Plantas-para-o-Futuro-Norte-616-628.pdf"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tonka Beans",
+   "https://arctanderonline.com/material/ARC-0491"
+  ],
+  [
+   "Study (2026), Int. J. Mol. Sci. 27: Dipteryx odorata seed extracts",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840717/"
+  ],
+  [
+   "ScenTree (perfumery database): Dihydrocoumarin",
+   "https://www.scentree.co/en/Dihydrocoumarin.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=7"
+  ],
+  [
+   "SFDA: list of prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList?page=42"
+  ],
+  [
+   "Species+ (CITES): Dipteryx",
+   "https://www.speciesplus.net/api/v1/taxon_concepts/13170"
+  ]
+ ],
+ "form": [
+  "مطلق الحبوب، خلاصة كثيفة مثل العجينة",
+  "Bean absolute, a thick paste-like extract"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تبدأ ريحتها بودرة ناشفة ودافية، ومعها حليب وفانيلا. هذا وصف البائع Hermitage Oils لمطلق من فنزويلا. [3]",
+   "Dry, warm powder with milk and vanilla, as the seller Hermitage Oils describes a Venezuelan absolute. [3]"
+  ],
+  "heart": [
+   "بعدها جوز هند وعشب حلو ومكسرات، على وصف البائع نفسه. [3] وقاعدة بيانات ScenTree تصنّف التونكا بين القلب والقاعدة. [2]",
+   "Coconut, sweet grass and a nutty touch, says the same seller. [3] ScenTree places tonka between heart and base. [2]"
+  ],
+  "base": [
+   "وآخرها عشب ناشف وفاكهة وأعشاب دافية. [3] وخبير المواد العطرية Arctander يقول إنها تثبّت العطر وتدفّيه، وتعطيه حلاوة ما هي حلاوة زهور. [1]",
+   "Dry hay, fruit and warm herbs, in that seller's words. [3] Arctander, an expert on perfume materials, describes it as a fixative that adds warmth and a non-floral sweetness. [1]"
+  ]
+ },
+ "lasting": [
+  "طويل: 400 ساعة للمطلق بدون تخفيف، على قاعدة بيانات The Good Scents Company، والصفحة ما تقول كيف انقاس ولا على وش. [3]",
+  "Long: 400 hours for the undiluted absolute, according to The Good Scents Company database, whose page does not say how or on what it was measured. [3]"
+ ],
+ "part": {
+  "t": [
+   "البذرة",
+   "The seed"
+  ],
+  "d": [
+   "كل ثمرة فيها بذرة وحدة، عليها قشرة رقيقة، والريحة في البذرة نفسها. [4] والتقطير بالبخار ما يطلّع منها زيت تقريبًا، عشان كذا يستخدمون المذيبات. [5]",
+   "Each fruit holds a single seed under a thin skin, and that seed carries the scent. [4] Steam distillation yields hardly any oil from it, which is why solvents are used. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكومارين",
+    "Coumarin"
+   ],
+   "f": "C9H6O2",
+   "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "d": [
+    "أكثر مادة في خلاصة الحبوب، [6] وهي البلورات البيضاء اللي تطلع عليها. [5] ما لقينا دراسة تقيس أي مادة في التونكا أقوى ريحة، فبدينا بالكومارين لأنه الأكثر.",
+    "The most abundant compound in extracts of the bean, [6] and the white crystals that form on it. [5] We found no study that measures which compound in tonka smells strongest, so we start with coumarin as the most abundant."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.3,121.1 L 260.4,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 260.1,118.0 L 253.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 260.4,70.8 L 212.9,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 212.9,52.4 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.2,61.1 L 181.4,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 173.2,84.4 L 181.0,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 181.0,134.8 L 228.6,153.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.9,129.2 L 227.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 181.0,134.8 L 141.4,166.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 141.4,166.8 L 93.8,148.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 140.0,158.1 L 100.6,142.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 93.8,148.4 L 85.9,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 89.3,95.3 L 48.0,79.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 86.6,102.4 L 45.2,86.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 85.9,98.1 L 117.3,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-0' d='M 228.6,153.2 L 268.3,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-3' d='M 133.9,69.2 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 267.9,118.6 L 268.3,121.1 L 266.3,122.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.8,73.3 L 260.4,70.8 L 258.1,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.2,53.3 L 212.9,52.4 L 210.9,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.2,152.2 L 228.6,153.2 L 230.6,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.3,165.2 L 141.4,166.8 L 139.0,165.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.2,149.4 L 93.8,148.4 L 93.4,145.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 86.3,100.6 L 85.9,98.1 L 87.5,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 31.7 79.7\nQ 31.7 76.3, 33.4 74.3\nQ 35.1 72.4, 38.3 72.4\nQ 41.5 72.4, 43.2 74.3\nQ 44.9 76.3, 44.9 79.7\nQ 44.9 83.2, 43.2 85.2\nQ 41.5 87.2, 38.3 87.2\nQ 35.1 87.2, 33.4 85.2\nQ 31.7 83.3, 31.7 79.7\nM 38.3 85.6\nQ 40.5 85.6, 41.7 84.1\nQ 42.9 82.6, 42.9 79.7\nQ 42.9 76.9, 41.7 75.5\nQ 40.5 74.0, 38.3 74.0\nQ 36.1 74.0, 34.9 75.5\nQ 33.7 76.9, 33.7 79.7\nQ 33.7 82.7, 34.9 84.1\nQ 36.1 85.6, 38.3 85.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 119.0 66.1\nQ 119.0 62.6, 120.7 60.7\nQ 122.4 58.7, 125.6 58.7\nQ 128.8 58.7, 130.5 60.7\nQ 132.2 62.6, 132.2 66.1\nQ 132.2 69.6, 130.5 71.6\nQ 128.7 73.6, 125.6 73.6\nQ 122.4 73.6, 120.7 71.6\nQ 119.0 69.6, 119.0 66.1\nM 125.6 71.9\nQ 127.8 71.9, 129.0 70.5\nQ 130.2 69.0, 130.2 66.1\nQ 130.2 63.2, 129.0 61.8\nQ 127.8 60.4, 125.6 60.4\nQ 123.4 60.4, 122.2 61.8\nQ 121.0 63.2, 121.0 66.1\nQ 121.0 69.0, 122.2 70.5\nQ 123.4 71.9, 125.6 71.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الدايهيدروكومارين",
+    "Dihydrocoumarin"
+   ],
+   "f": "C9H8O2",
+   "smiles": "C1CC(=O)OC2=CC=CC=C21",
+   "d": [
+    "قريب الكومارين، وريحته ما تفرق عنه كثير، [7] وقاعدة ScenTree تذكر له 1.85٪ في المطلق. [2]",
+    "A close relative of coumarin that does not smell very different from it; [7] ScenTree lists it at 1.85% of the absolute. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 141.4,52.4 L 93.8,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 93.8,70.8 L 85.9,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 86.6,116.8 L 45.2,132.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 89.3,123.9 L 48.0,139.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 85.9,121.1 L 117.3,146.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 133.9,150.0 L 173.2,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 173.2,134.8 L 212.9,166.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 181.4,131.6 L 214.2,158.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 212.9,166.8 L 260.4,148.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 260.4,148.4 L 268.3,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 253.6,142.9 L 260.1,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 268.3,98.1 L 228.6,66.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 228.6,66.0 L 181.0,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 227.3,74.8 L 187.9,90.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-0' d='M 181.0,84.4 L 141.4,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-5' d='M 181.0,84.4 L 173.2,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 139.0,53.3 L 141.4,52.4 L 143.3,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.2,69.8 L 93.8,70.8 L 93.4,73.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 86.3,118.6 L 85.9,121.1 L 87.5,122.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 210.9,165.2 L 212.9,166.8 L 215.2,165.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 258.1,149.4 L 260.4,148.4 L 260.8,145.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 267.9,100.6 L 268.3,98.1 L 266.3,96.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.6,67.6 L 228.6,66.0 L 226.2,67.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 31.7 139.5\nQ 31.7 136.1, 33.4 134.1\nQ 35.1 132.2, 38.3 132.2\nQ 41.5 132.2, 43.2 134.1\nQ 44.9 136.1, 44.9 139.5\nQ 44.9 143.1, 43.2 145.1\nQ 41.5 147.0, 38.3 147.0\nQ 35.1 147.0, 33.4 145.1\nQ 31.7 143.1, 31.7 139.5\nM 38.3 145.4\nQ 40.5 145.4, 41.7 143.9\nQ 42.9 142.4, 42.9 139.5\nQ 42.9 136.7, 41.7 135.3\nQ 40.5 133.8, 38.3 133.8\nQ 36.1 133.8, 34.9 135.3\nQ 33.7 136.7, 33.7 139.5\nQ 33.7 142.5, 34.9 143.9\nQ 36.1 145.4, 38.3 145.4\n' fill='currentColor'/>\n<path class='atom-4' d='M 119.0 153.2\nQ 119.0 149.7, 120.7 147.8\nQ 122.4 145.9, 125.6 145.9\nQ 128.8 145.9, 130.5 147.8\nQ 132.2 149.7, 132.2 153.2\nQ 132.2 156.7, 130.5 158.7\nQ 128.7 160.7, 125.6 160.7\nQ 122.4 160.7, 120.7 158.7\nQ 119.0 156.7, 119.0 153.2\nM 125.6 159.1\nQ 127.8 159.1, 129.0 157.6\nQ 130.2 156.1, 130.2 153.2\nQ 130.2 150.4, 129.0 148.9\nQ 127.8 147.5, 125.6 147.5\nQ 123.4 147.5, 122.2 148.9\nQ 121.0 150.3, 121.0 153.2\nQ 121.0 156.1, 122.2 157.6\nQ 123.4 159.1, 125.6 159.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المصادر تختلف في نسبة الكومارين في المطلق: Arctander يقول من 20 إلى 45٪، [1] وScenTree من 50 إلى 70٪. [2] والحبة نفسها عادةً فيها من 1 إلى 3٪ بس. [6]",
+  "Sources differ on how much coumarin the absolute holds: Arctander says 20 to 45%, [1] ScenTree 50 to 70%. [2] The bean itself usually holds only 1 to 3%. [6]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. الكومارين، المادة اللي تعطي التونكا ريحة العشب الناشف، ممكن يسبب حساسية للجلد، ولهذا ينكتب اسمه (Coumarin) على بعض علب العطور. [2][9]\nIFRA، الفئة 4 (العطور): حد الكومارين في العطر الجاهز 1.5٪، وحد الدايهيدروكومارين 0.21٪، [8] ويُحسب معه الكومارين اللي يجي من مطلق التونكا نفسه. [2]\nالاتحاد الأوروبي: الكومارين ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والدايهيدروكومارين ممنوع إذا انضاف كمادة عطرية. [9]\nهيئة الغذاء والدواء السعودية: الكومارين في قائمة المواد المقيّدة، [10] والدايهيدروكومارين في قائمة المحظورة إذا انضاف كمادة عطرية. [11]\nCITES: جنس الشجرة في الملحق الثاني، والقيد مكتوب للخشب بأنواعه، مو للحبوب. [12] وما نكتب سعر للمواد اللي شجرتها في ملاحق CITES.",
+  "This concerns perfume and cosmetics, not food. Coumarin, the compound that gives tonka its smell of dry hay, may cause skin allergy, which is why you may see its name on a perfume box. [2][9]\nIFRA, category 4 (fine fragrance): the limit in the finished perfume is 1.5% for coumarin and 0.21% for dihydrocoumarin, [8] and the coumarin that comes with tonka absolute itself is counted too. [2]\nEU: coumarin must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. Dihydrocoumarin is prohibited when added as a fragrance ingredient. [9]\nSaudi SFDA: coumarin is on the list of restricted substances, [10] and dihydrocoumarin on the prohibited list when added as a fragrance ingredient. [11]\nCITES: the tree's genus is in Appendix II, with a note that covers the wood in its various forms, not the beans. [12] We print no price for materials whose tree is in the CITES appendices."
+ ]
+}
