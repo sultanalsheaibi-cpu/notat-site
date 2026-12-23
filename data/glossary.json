@@ -1037,6 +1037,36 @@
   }
  },
  {
+  "id": "benzyl-benzoate",
+  "t": "بنزوات البنزيل",
+  "lat": "Benzyl benzoate",
+  "d": "مادة ريحتها خفيفة وحلوة، تذوّب مواد العطر الثقيلة وتساعد الريحة تطوّل.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Benzyl benzoate",
+    "https://www.scentree.co/en/Benzyl_benzoate.html"
+   ],
+   [
+    "Gildemeister and Hoffmann, The Volatile Oils, 2nd ed., vol. 1, p. 513-514 and 539-540",
+    "https://archive.org/stream/volatileoils01gilduoft/volatileoils01gilduoft_djvu.txt"
+   ],
+   [
+    "Merriam-Webster: benzoin",
+    "https://www.merriam-webster.com/dictionary/benzoin"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/benzyl-benzoate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "phenylmethyl benzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "vanilla",
   "t": "الفانيلا",
   "lat": "Vanilla",
@@ -1401,6 +1431,32 @@
   }
  },
  {
+  "id": "rose-centifolia",
+  "t": "الورد المئوي (ورد مايو)",
+  "lat": "Centifolia rose",
+  "d": "وردة وردية مدوّرة مليانة بتلات، خلاصتها حلوة وقريبة من العسل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Rosa × centifolia",
+    "https://powo.science.kew.org/taxon/324763-2"
+   ],
+   [
+    "ScenTree (perfumery database): Rose absolute (centifolia)",
+    "https://www.scentree.co/en/Rose_absolute_(centifolia).html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rose-centifolia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Rosa × centifolia",
+   "part": "الزهر",
+   "origin": "هجين هولندي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "geranium",
   "t": "الجيرانيوم",
   "lat": "Geranium",
@@ -1509,6 +1565,36 @@
   }
  },
  {
+  "id": "benzyl-salicylate",
+  "t": "ساليسيلات البنزيل",
+  "lat": "Benzyl salicylate",
+  "d": "مادة خفيفة وحلوة فيها زهر، تعطي العطور ريحة كريم الشمس والإجازة.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Benzyl salicylate",
+    "https://www.scentree.co/en/Benzyl_salicylate.html"
+   ],
+   [
+    "Science Museum, London: The story of sun cream",
+    "https://blog.sciencemuseum.org.uk/the-story-of-sun-cream/"
+   ],
+   [
+    "Sylvaine Delacourte (perfume creator, formerly Guerlain): The solar facet",
+    "https://www.sylvaine-delacourte.com/en-us/guide/the-solar-facet"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/benzyl-salicylate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "benzyl 2-hydroxybenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "linalool",
   "t": "اللينالول",
   "lat": "Linalool",
@@ -1532,6 +1618,100 @@
    "cr": "",
    "crl": "",
    "sci": "3,7-dimethylocta-1,6-dien-3-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "methyl-anthranilate",
+  "t": "ميثيل أنثرانيلات",
+  "lat": "Methyl anthranilate",
+  "d": "مادة ريحتها عنب حلو وزهر برتقال. تلقاها في الفل والنيرولي وحلاوة العنب، والطيور تهرب منها.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Methyl anthranilate",
+    "https://www.scentree.co/en/Methyl_anthranilate.html"
+   ],
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, no. 1910",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "Nadia Berenstein, historian of flavour (2015): From Neroli to NuGrape: Methyl Anthranilate",
+    "https://nadia-berenstein.squarespace.com/blog/tag/neroli"
+   ],
+   [
+    "Saito et al. (2014), chicken TRPA1 as a target of bird repellents, Molecular Biology and Evolution",
+    "https://doi.org/10.1093/molbev/msu001"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-anthranilate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Methyl 2-aminobenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "terpineol-alpha",
+  "t": "التيربينيول ألفا",
+  "lat": "Alpha-terpineol",
+  "d": "مادة ريحتها ليلك وصنوبر، تلقاها في زيت الهيل واللافندر، وكانت أساس روائح الليلك في الصابون.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Terpineol",
+    "https://www.scentree.co/en/Terpineol.html"
+   ],
+   [
+    "Ernest J. Parry (1922), The Chemistry of Essential Oils and Artificial Perfumes, 4th ed., vol. 2 (PDF)",
+    "https://cdn.shopify.com/s/files/1/1221/4102/files/the_chemistry_of_essential_oils_and_artificial_perfumes_ii_1.pdf"
+   ],
+   [
+    "PerfumersWorld (seller): Alpha Terpineol",
+    "https://www.perfumersworld.com/view.php?pro_id=3KL00430"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/terpineol-alpha.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "limonene",
+  "t": "الليمونين",
+  "lat": "Limonene",
+  "d": "أكثر مادة في زيت قشر البرتقال والليمون، تعطي بداية العطر انتعاش، ومو هي سر ريحة الليمون.",
+  "src": [
+   [
+    "ScenTree (perfumery database): D-Limonene",
+    "https://www.scentree.co/en/D-Limonene.html"
+   ],
+   [
+    "Kvittingen, Sjursnes and Schmid (2021), Limonene in Citrus, Journal of Chemical Education",
+    "https://doi.org/10.1021/acs.jchemed.1c00363"
+   ],
+   [
+    "Merriam-Webster Dictionary: limonene",
+    "https://www.merriam-webster.com/dictionary/limonene"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/limonene.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-methyl-4-prop-1-en-2-ylcyclohexene",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1599,6 +1779,96 @@
   }
  },
  {
+  "id": "eugenol",
+  "t": "الأوجينول",
+  "lat": "Eugenol",
+  "d": "المادة اللي تعطي القرنفل ريحته، وزمان صنعوا منها الفانيلين.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Eugenol",
+    "https://www.scentree.co/en/Eugenol.html"
+   ],
+   [
+    "Kamatou, Vermaak and Viljoen (2012), Eugenol, a review, Molecules",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268661/"
+   ],
+   [
+    "Spektrum der Wissenschaft (science magazine): a short history of vanillin",
+    "https://www.spektrum.de/kolumne/kleine-geschichte-eines-unwiderstehlichen-dufts-aus-dem-reagenzglas/2256635"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/eugenol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-Methoxy-4-(prop-2-en-1-yl)phenol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "isoeugenol",
+  "t": "الأيزوأوجينول",
+  "lat": "Isoeugenol",
+  "d": "توأم مادة القرنفل. ريحته بهار حلو يميل للكارنيشن، وتلقاه في الزنجبيل الطري وزهر البتونيا.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Isoeugenol",
+    "https://www.scentree.co/en/Isoeugenol.html"
+   ],
+   [
+    "Schaller and Schieberle (2020), Comparison of the Key Aroma Compounds in Fresh, Raw Ginger and Roasted Ginger, Journal of Agricultural and Food Chemistry (abstract)",
+    "https://doi.org/10.1021/acs.jafc.0c06731"
+   ],
+   [
+    "Koeduka et al. (2008), The multiple phenylpropene synthases in both Clarkia breweri and Petunia hybrida, The Plant Journal (abstract)",
+    "https://doi.org/10.1111/j.1365-313x.2008.03412.x"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/isoeugenol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-Methoxy-4-(prop-1-en-1-yl)phenol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "citronellol",
+  "t": "السيترونيلول",
+  "lat": "Citronellol",
+  "d": "مادة ريحتها ورد، موجودة في دهن الورد الطائفي، ولقوها في غدد الكايمن قريب التمساح.",
+  "src": [
+   [
+    "ScenTree (perfumery database): dl-Citronellol",
+    "https://www.scentree.co/en/dl-Citronellol.html"
+   ],
+   [
+    "The composition of Taif rose oil, Journal of Essential Oil Research 25 (2013) (abstract)",
+    "https://avesis.anadolu.edu.tr/yayin/90fc24a3-b3c9-45ef-86c4-71db278cae53/the-composition-of-taif-rose-oil"
+   ],
+   [
+    "McDaniel, Dunn and Weldon (1998), Citronellol and citronellyl esters from the paracloacal glands of the broad-snouted caiman, Zeitschrift für Naturforschung C",
+    "https://www.degruyterbrill.com/document/doi/10.1515/znc-1998-9-1026/pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citronellol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-Dimethyloct-6-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "phenethyl-alcohol",
   "t": "كحول الفينيل إيثيل",
   "lat": "Phenethyl alcohol",
@@ -1633,6 +1903,40 @@
   }
  },
  {
+  "id": "cinnamyl-alcohol",
+  "t": "كحول السيناميل",
+  "lat": "Cinnamyl alcohol",
+  "d": "مادة اسمها من القرفة، وريحتها بلسم وعسل ولمحة هياسنت، وتدخل في الخلطات اللي تقلّد زهرة الهياسنت.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cinnamic alcohol",
+    "https://www.scentree.co/en/Cinnamic_alcohol.html"
+   ],
+   [
+    "John Wright (2016), Flavor Bites: Cinnamyl Alcohol, Perfumer & Flavorist",
+    "https://www.perfumerflavorist.com/flavor/beverage/article/21856196/flavor-bites-cinnamyl-alcohol"
+   ],
+   [
+    "Gildemeister and Hoffmann (1910), Die ätherischen Öle, vol. 1, p. 390 (German)",
+    "https://www.archive.org/download/DieAetherischenOeleBand11910-TheVolatileOils/DieAetherischenOeleBand11910-TheVolatileOils_text.pdf"
+   ],
+   [
+    "Anonis (1985), Hyacinth in Perfumery, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8540.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cinnamyl-alcohol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-Phenylprop-2-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "benzyl-acetate",
   "t": "أسيتات البنزيل",
   "lat": "Benzyl acetate",
@@ -1660,6 +1964,40 @@
    "cr": "",
    "crl": "",
    "sci": "Benzyl ethanoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "benzyl-alcohol",
+  "t": "كحول البنزيل",
+  "lat": "Benzyl alcohol",
+  "d": "مادة ريحتها خفيفة من مواد زهر الفل، وإذا عتقت طلعت منها ريحة لوز مر.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Benzyl alcohol",
+    "https://www.scentree.co/en/Benzyl_alcohol.html"
+   ],
+   [
+    "Hermitage Oils (seller): Benzyl Alcohol Natural Isolate",
+    "https://hermitageoils.com/product/benzyl-alcohol-natural-isolate/"
+   ],
+   [
+    "Edris, Chizzola and Franz (2008), volatile aroma compounds of Jasminum sambac flowers grown in Egypt, European Food Research and Technology (abstract)",
+    "https://doi.org/10.1007/s00217-007-0623-y"
+   ],
+   [
+    "Merriam-Webster: benzoin, word history",
+    "https://www.merriam-webster.com/dictionary/benzoin"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/benzyl-alcohol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Phenylmethanol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1878,6 +2216,58 @@
    "sci": "Cananga odorata",
    "part": "الزهر",
    "origin": "من جنوب الهند الصينية إلى كوينزلاند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cananga",
+  "t": "الكانانغا",
+  "lat": "Cananga",
+  "d": "زهر أصفر من شجرة استوائية قريبة من الإيلنغ، يتقطر منه في جاوة زيت زهري ثقيل أوله خشب وجلد.",
+  "src": [
+   [
+    "PROSEA (Plant Resources of South-East Asia) 19: Cananga odorata",
+    "https://prosea.prota4u.org/view.aspx?id=654"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960), p. 91: Cananga Oil",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cananga.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cananga odorata (forma macrophylla)",
+   "part": "الزهر",
+   "origin": "جنوب شرق آسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "magnolia",
+  "t": "الماغنوليا",
+  "lat": "Magnolia",
+  "d": "شجرة هجينة زهرها أبيض صغير، يتقطر منه زيت زهري فاكهي فيه خضرة ولمسة بهار.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Magnolia × alba",
+    "https://api.gbif.org/v1/species/207254152"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Magnolia Flower Oil",
+    "https://www.iff.com/scent/lmr-compendium/magnolia-flower-oil/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/magnolia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Magnolia × alba",
+   "part": "الزهر",
+   "origin": "هجين، ومزارعه في جنوب الصين",
    "steps": [],
    "src": []
   }
@@ -2843,6 +3233,36 @@
   }
  },
  {
+  "id": "carnation",
+  "t": "القرنفل الزهري",
+  "lat": "Carnation",
+  "d": "زهرة قطف معروفة أصلها من البلقان، يطلع منها بالمذيب مطلق ريحته عسل وبهار.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Dianthus caryophyllus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:153205-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Carnation Absolute",
+    "https://arctanderonline.com/material/ARC-0081"
+   ],
+   [
+    "IFF, LMR Naturals (fragrance house): Carnation Absolute Egypt",
+    "https://www.iff.com/?p=8825"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/carnation.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Dianthus caryophyllus",
+   "part": "الزهور",
+   "origin": "البلقان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "nutmeg",
   "t": "جوزة الطيب",
   "lat": "Nutmeg",
@@ -3072,6 +3492,36 @@
    "sci": "Cymbopogon flexuosus, C. citratus",
    "part": "الورق",
    "origin": "الهند وجنوب شرق آسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "citral",
+  "t": "السيترال",
+  "lat": "Citral",
+  "d": "مادة ريحتها ليمون حاد، في قشر الليمون وحشيشة الليمون، ومكتوبة على عطور كثيرة ما تتوقع فيها ليمون.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Citral",
+    "https://www.scentree.co/en/Citral.html"
+   ],
+   [
+    "Cotton (2021), Citral, Molecule of the Month, University of Bristol",
+    "https://www.chm.bris.ac.uk/motm/citral/citralh.htm"
+   ],
+   [
+    "Le Labo (perfume house): Classic Collection discovery set, ingredient lists",
+    "https://www.lelabofragrances.com/discovery-set-1050.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citral.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-Dimethylocta-2,6-dienal",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

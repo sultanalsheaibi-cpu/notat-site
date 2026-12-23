@@ -1091,7 +1091,7 @@
     "The Comoros, Madagascar and Indonesia"
    ],
    "kind": "natural",
-   "alt": "ylang ylang ylang-ylang ylangylang ilang ilang ilang-ilang ylang extra yling ylan ylang cananga cananga odorata kananga alang-ilang الإيلنغ إيلنغ ايلنغ الايلنغ إيلنغ إيلنغ ايلنغ ايلنغ يلانغ يلانغ يلانغ ايلانغ ايلانج إيلانج يلانج يلانج يلانق ايلانق ايلنق كانانغا كاننغا زهرة الإيلنغ زيت الإيلنغ زهرة الزهور 8006-81-3 83863-30-3",
+   "alt": "ylang ylang ylang-ylang ylangylang ilang ilang ilang-ilang ylang extra yling ylan ylang alang-ilang الإيلنغ إيلنغ ايلنغ الايلنغ إيلنغ إيلنغ ايلنغ ايلنغ يلانغ يلانغ يلانغ ايلانغ ايلانج إيلانج يلانج يلانج يلانق ايلانق ايلنق زهرة الإيلنغ زيت الإيلنغ زهرة الزهور 8006-81-3",
    "film": []
   },
   "rose-damask": {
@@ -2831,6 +2831,326 @@
      "حبوب التونكا"
     ]
    ]
+  },
+  "citronellol": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "citronellol citronelol citronnellol citronellool citronelole beta-citronellol β-citronellol dl-citronellol l-citronellol laevo citronellol rhodinol pure cephrol elenol dihydrogeraniol 106-22-9 7540-51-4 1117-61-9 26489-01-0 3,7-dimethyloct-6-en-1-ol 3,7-dimethyl-6-octen-1-ol سيترونيلول السيترونيلول سترونيلول السترونيلول سيترونيللول السيترونيللول سيترو نيلول ستيرونيلول سيترونلول",
+   "film": []
+  },
+  "limonene": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "press",
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "limonene d-limonene l-limonene dl-limonene limonen lemonene limonine dipentene carvene citrene cinene cajeputene kautschin p-mentha-1,8-diene 5989-27-5 5989-54-8 138-86-3 ليمونين الليمونين لمونين اللمونين ليمونيين ليمونن د-ليمونين دي ليمونين دايبنتين",
+   "film": []
+  },
+  "citral": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "citral citrale sitral geranial neral geranialdehyde citralia lemarome lemarome n lemsyn hesperitraal alpha-citral beta-citral 3,7-dimethyl-2,6-octadienal 3,7-dimethylocta-2,6-dienal 5392-40-5 141-27-5 106-26-3 цитраль シトラール 柠檬醛 سیترال سائٹرل سيترال السيترال سترال السترال ستيرال جيرانيال الجيرانيال نيرال النيرال",
+   "film": []
+  },
+  "terpineol-alpha": {
+   "fam": [
+    "floral",
+    "woody"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "alpha-terpineol terpineol a-terpineol α-terpineol terpinol terpeniol terpineole p-menth-1-en-8-ol terpilenol lilacine lindenol liliol 98-55-5 8000-41-7 تيربينيول التيربينيول تربينيول التربينيول تيربينول التيربينول تربينول التربينول ألفا تيربينول ألفا تربينول تيربنيول تربنيول",
+   "film": []
+  },
+  "rose-centifolia": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent",
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "فرنسا وتونس",
+    "France and Tunisia"
+   ],
+   "kind": "natural",
+   "alt": "centifolia rose rosa centifolia centifollia may rose rose de mai cabbage rose provence rose hundred petal rose great holland rose rosa centofoglie grasse rose rose de mai absolute ورد مئوي الورد المئوي ورد مايو وردة مايو ورود مايو وردة المئة بتلة سنتيفوليا السنتيفوليا ورد سنتيفوليا روز دو ماي روز دي ماي ورد غراس",
+   "film": []
+  },
+  "eugenol": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "eugenol eugenole eugénol eugenolo eugenoli yugenol eugenal allylguaiacol 4-allylguaiacol 4-allyl-2-methoxyphenol 97-53-0 эвгенол евгенол यूजेनॉल 丁香油酚 オイゲノール 유제놀 اوژنول یوجینول أوجينول الأوجينول اوجينول الاوجينول يوجينول اليوجينول ايوجينول يوجنول اوجنول مادة القرنفل",
+   "film": []
+  },
+  "isoeugenol": {
+   "fam": [
+    "spice",
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "isoeugenol iso-eugenol iso eugenol isoeugenole isoeugénol isoeugenolo isoeugenal trans-isoeugenol 4-propenylguaiacol 2-methoxy-4-(1-propenyl)phenol 97-54-1 5932-68-3 5912-86-7 إيزويوجينول الإيزويوجينول ايزويوجينول ايزو يوجينول الأيزوأوجينول أيزوأوجينول ايزو اوجينول ايزواوجينول الايزواوجينول أيزويوجينول",
+   "film": []
+  },
+  "magnolia": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "easia"
+   ],
+   "land": [
+    "غوانغشي وفوجيان في جنوب الصين",
+    "Guangxi and Fujian, southern China"
+   ],
+   "kind": "natural",
+   "alt": "magnolia magnolia flower oil magnolia alba michelia alba michelia x alba white champaca white chempaka cempaka putih chempaka puteh chempak bailan bai lan 白兰 白兰花 缅桂花 magnolya magnollia ماغنوليا الماغنوليا مغنوليا المغنوليا مغنولية المغنولية ماغنولية ماقنوليا مقنوليا ميشيليا البا",
+   "film": []
+  },
+  "cinnamyl-alcohol": {
+   "fam": [
+    "balsamic",
+    "floral",
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "cinnamyl alcohol cinnamic alcohol cinamyl alcohol cinammyl alcohol cinnamil alcohol styrone styryl alcohol styryl carbinol 3-phenylallyl alcohol 3-phenyl-2-propen-1-ol phenylallylic alcohol alcool cinnamique zimtalkohol zimtalcohol 104-54-1 كحول السيناميل كحول سيناميل كحول السناميل كحول السيناميك ستايرون",
+   "film": []
+  },
+  "benzyl-alcohol": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "benzyl alcohol benzylalcohol benzil alcohol benzyl alchohol phenylmethanol benzenemethanol phenylcarbinol alcool benzylique alcohol bencilico alcohol bencílico alcol benzilico benzylalkohol benzil alkol 100-51-6 E1519 كحول البنزيل كحول بنزيلي الكحول البنزيلي كحول بنزيل بنزيل الكحول بنزايل الكحول بنزیل الکل بینزائل الکحل बेन्जाइल अल्कोहल",
+   "film": []
+  },
+  "benzyl-benzoate": {
+   "fam": [
+    "balsamic",
+    "floral"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "benzyl benzoate benzylbenzoate benzyl benzoat benzil benzoate benzoate de benzyle benzoate de phénylméthyle phenylmethyl benzoate benzoic acid benzyl ester 120-51-4 fixative musk solvent بنزوات البنزيل بنزوات بنزيل بنزوات الفينيل ميثيل مثبت عطور مذيب المسك",
+   "film": []
+  },
+  "benzyl-salicylate": {
+   "fam": [
+    "floral",
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "benzyl salicylate benzylsalicylate benzyl salycilate benzyl salicilate salicylate de benzyle salicylsaeurebenzylester benzyl 2-hydroxybenzoate benzyl ortho-hydroxybenzoate phenylmethyl 2-hydroxybenzoate 118-58-1 solar note sun cream smell ساليسيلات البنزيل بنزيل ساليسيلات ساليسيلات بنزيل سالسيلات البنزيل بنزيل 2-هيدروكسي بنزوات نوتة شمسية ريحة كريم الشمس ريحة واقي الشمس",
+   "film": []
+  },
+  "methyl-anthranilate": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "methyl anthranilate methyl 2-aminobenzoate methyl aminobenzoate methylanthranilate methyl antranilate methyl anthranylate methyl anthranilat anthranilate de methyle anthranilate de méthyle 134-20-3 ميثيل أنثرانيلات ميثيل انثرانيلات أنثرانيلات الميثيل انثرانيلات الميثيل ميثيل أنثرانيليت ميثيل انثرانيليت ميثيل 2-أمينوبنزوات ريحة العنب عنب كونكورد concord grape grape smell",
+   "film": []
+  },
+  "carnation": {
+   "fam": [
+    "floral",
+    "spice"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa"
+   ],
+   "land": [
+    "مصر",
+    "Egypt"
+   ],
+   "kind": "natural",
+   "alt": "carnation carnations clove pink dianthus caryophyllus oeillet œillet nelke gartennelke karanfil gvozdika میخک カーネーション قرنفل زهري القرنفل الزهري زهرة القرنفل قرنفل شائع",
+   "film": []
+  },
+  "cananga": {
+   "fam": [
+    "floral",
+    "woody"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "seasia"
+   ],
+   "land": [
+    "جاوة في إندونيسيا",
+    "Java, Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "cananga cananga oil java cananga cananga java kananga kenanga chenanga canangah cananga odorata macrophylla canangium odoratum selanga lalingiran sepalen kadatngan kradangnga كانانغا الكانانغا كاننغا كانانجا الكانانجا كانانقا الكانانقا كنانغا كينانغا زيت الكانانغا زهرة الكانانغا 68606-83-7 93686-30-7",
+   "film": []
   }
  }
 }
