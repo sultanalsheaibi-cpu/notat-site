@@ -1,0 +1,40 @@
+name: Deploy NOTAT staging
+on:
+  push:
+    branches: [cloudflare]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: notat-staging-deploy
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: github.repository == 'sultanalsheaibi-cpu/notat-site' && github.ref == 'refs/heads/cloudflare'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    environment: notat-staging
+    env:
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Stage the public assets and validate without credentials
+        run: |
+          python3 .github/scripts/stage-cloudflare.py "$RUNNER_TEMP/notat-stage"
+          cd "$RUNNER_TEMP/notat-stage"
+          npx --yes wrangler@4.177.0 deploy --dry-run --outdir "$RUNNER_TEMP/notat-dry-run"
+      - name: Deploy the verified staging bundle
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          NPM_CONFIG_OFFLINE: 'true'
+        run: |
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN"
+          cd "$RUNNER_TEMP/notat-stage"
+          npx --yes wrangler@4.177.0 deploy --message "GitHub Actions $GITHUB_SHA"
