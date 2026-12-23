@@ -1242,5 +1242,40 @@
     "key": "cham_scr"
    }
   ]
+ },
+ "mimosa": {
+  "hook": [
+   "نص طن تقريبًا من الأغصان والزهر عشان يطلع كيلو واحد من مطلق الميموزا الفرنسي.",
+   "It takes close to half a tonne of branches and flowers to make one kilo of French mimosa absolute.",
+   "mim_ifff"
+  ],
+  "near": [
+   "شم السنط الذهبي إذا أزهر في الرياض، من مارس إلى أبريل: أخت الميموزا، زهره أصفر وريحته زكية.",
+   "Smell the golden wattle when it flowers in Riyadh, March to April: a sister of mimosa, yellow and fragrant.",
+   "mim_gold"
+  ],
+  "myth": [
+   "تحسب الميموزا هي النبتة اللي تقفل ورقها إذا لمستها؟ لا، هذيك Mimosa pudica، وزهرها وردي أو ليلكي.",
+   "Think mimosa is the plant that folds when touched? No, that is Mimosa pudica, and its flowers are pink or lilac.",
+   "mim_pud"
+  ],
+  "clues": [
+   [
+    "خلاصتي مليانة شمع، وتجمد في غرفتك",
+    "My extract is full of wax and sets solid in your room",
+    "mim_sc"
+   ],
+   [
+    "أهل جنوب فرنسا فتّحوني بالموية الدافية والبخار",
+    "In the south of France they open me with warm water and steam",
+    "mim_mand"
+   ],
+   [
+    "كرات صفراء ريحتها بودرة وعسل",
+    "Yellow balls that smell of powder and honey",
+    "mim_ifff"
+   ]
+  ],
+  "pair": null
  }
 }

@@ -1,0 +1,126 @@
+{
+ "id": "mimosa",
+ "src": [
+  [
+   "Premiere Peau (perfume house): Mimosa absolute",
+   "https://premierepeau.com/pages/glossary-terms/mimosa-absolute"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Mimosa Absolute France",
+   "https://www.iff.com/?p=8883"
+  ],
+  [
+   "dsm-firmenich (perfume house): Mimosa IG Grasse Abs",
+   "https://studio.dsm-firmenich.com/product/mimosa-ig-grasse-abs-pe-960024"
+  ],
+  [
+   "The Good Scents Company: Mimosa absolute France",
+   "https://www.thegoodscentscompany.com/data/ab1018951.html"
+  ],
+  [
+   "Perriot et al. (2010), French mimosa absolute oil, J. Agric. Food Chem. (abstract)",
+   "https://pherobase.com/literature/data/details/S/23123"
+  ],
+  [
+   "Latinovic et al. (2022), floral scent of 17 species, Frontiers in Ecology and Evolution",
+   "https://www.doi.org/10.3389/fevo.2022.795122"
+  ],
+  [
+   "Bois de Jasmin (perfume blog, 2013): Mimosa, Cassie, and Honeyed Almonds",
+   "https://boisdejasmin.com/?p=15310"
+  ],
+  [
+   "Albert Vieille (supplier): Mimosa Absolute Morocco, technical sheet",
+   "https://cdn.shopify.com/s/files/1/0501/2629/1112/files/MIMOSA_ABSOLUTE_P_N-AV-TECHNICAL_SHEET.pdf"
+  ],
+  [
+   "ScenTree (perfumery database): Mimosa absolute",
+   "https://www.scentree.co/en/Mimosa_absolute.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "مطلق الزهر والأغصان، بالمذيبات",
+  "Absolute of the flowers and branches, solvent extracted"
+ ],
+ "layers": {
+  "top": [
+   "أول شمّة خضرة مائية، فيها ورق بنفسج وطرف فاكهة، عند دار Premiere Peau. [1]",
+   "The first sniff is a watery green, with violet leaf and a hint of fruit, says the house Premiere Peau. [1]"
+  ],
+  "heart": [
+   "العسل يطلع بعد كم ساعة، وتصير الريحة زهرية وحلوة، والخضرة ناعمة. [1]",
+   "Honey arrives after a few hours; the smell turns floral and sweet, and the green side is soft. [1]"
+  ],
+  "base": [
+   "آخر ما يبقى، بعد أيام: بودرة وريحة شمع، والعسل لسه وراهم. [1] ودار dsm-firmenich تلقى في مطلق غراس لمسة خشبية قريبة من اللوز. [3]",
+   "What is left days later is powder and wax, with the honey still behind them. [1] The house dsm-firmenich finds a slight woody, almond-like touch in the Grasse absolute. [3]"
+  ]
+ },
+ "lasting": [
+  "المطلق لحاله تثبت ريحته 400 ساعة، يعني فوق أسبوعين، على كلام The Good Scents Company. الموقع ما يذكر طريقة القياس. [4]",
+  "The undiluted absolute keeps its smell for 400 hours, over two weeks, according to The Good Scents Company, which does not state how it was measured. [4]"
+ ],
+ "part": {
+  "t": [
+   "الزهر والأغصان",
+   "Flowers and branches"
+  ],
+  "d": [
+   "الاستخلاص من الزهر والأغصان مع بعض، [3] وIFF تقول الأغصان الرفيعة والزهر. [2] وما لقينا دراسة تحدد مكان الريحة داخل الزهرة.",
+   "The extract is made from flowers and branches together; [3] IFF says twigs and flowers. [2] We found no study that places the scent within the flower."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألدهيد الأنيس (الأنيسالدهيد)",
+    "Anisaldehyde (4-methoxybenzaldehyde)"
+   ],
+   "f": "C8H8O2",
+   "smiles": "COc1ccc(C=O)cc1",
+   "d": [
+    "صنّاع العطور يستخدمونه لريحة قريبة من الميموزا، حسب مدونة Bois de Jasmin. [7] وباحثين لقوه في ريحة زهر 4 من 5 أنواع أكاسيا أسترالية. [6] وكميته في المطلق قليلة: 0.015٪ في نشرة مورّد لمطلق مغربي. [8]",
+    "Perfumers use it for a mimosa-like smell, says the blog Bois de Jasmin. [7] Researchers found it in the flower scent of 4 out of 5 Australian acacias. [6] There is little of it in the absolute: 0.015% on a supplier's sheet for a Moroccan one. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,94.7 L 48.2,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.5,128.0 L 102.0,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 102.0,119.6 L 133.8,154.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 133.8,154.6 L 180.0,144.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 136.3,146.8 L 174.5,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 180.0,144.6 L 194.5,99.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 194.5,99.6 L 240.7,89.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 240.7,89.5 L 264.9,116.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 238.2,97.3 L 259.7,121.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 194.5,99.6 L 162.7,64.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 186.5,101.3 L 160.2,72.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 162.7,64.6 L 116.4,74.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-2' d='M 116.4,74.6 L 102.0,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-2' d='M 121.9,80.7 L 110.0,117.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 132.2,152.9 L 133.8,154.6 L 136.1,154.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.7,145.1 L 180.0,144.6 L 180.8,142.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.4,90.0 L 240.7,89.5 L 241.9,90.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 164.2,66.3 L 162.7,64.6 L 160.3,65.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 118.7,74.1 L 116.4,74.6 L 115.7,76.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 49.7 129.7\nQ 49.7 126.5, 51.2 124.7\nQ 52.8 122.9, 55.8 122.9\nQ 58.8 122.9, 60.4 124.7\nQ 61.9 126.5, 61.9 129.7\nQ 61.9 133.0, 60.3 134.8\nQ 58.7 136.7, 55.8 136.7\nQ 52.9 136.7, 51.2 134.8\nQ 49.7 133.0, 49.7 129.7\nM 55.8 135.1\nQ 57.8 135.1, 58.9 133.8\nQ 60.1 132.4, 60.1 129.7\nQ 60.1 127.1, 58.9 125.8\nQ 57.8 124.4, 55.8 124.4\nQ 53.8 124.4, 52.6 125.7\nQ 51.5 127.1, 51.5 129.7\nQ 51.5 132.4, 52.6 133.8\nQ 53.8 135.1, 55.8 135.1\n' fill='currentColor'/>\n<path class='atom-7' d='M 263.7 127.0\nQ 263.7 123.7, 265.3 121.9\nQ 266.9 120.1, 269.9 120.1\nQ 272.8 120.1, 274.4 121.9\nQ 276.0 123.7, 276.0 127.0\nQ 276.0 130.2, 274.4 132.1\nQ 272.8 133.9, 269.9 133.9\nQ 266.9 133.9, 265.3 132.1\nQ 263.7 130.2, 263.7 127.0\nM 269.9 132.4\nQ 271.9 132.4, 273.0 131.0\nQ 274.1 129.6, 274.1 127.0\nQ 274.1 124.3, 273.0 123.0\nQ 271.9 121.7, 269.9 121.7\nQ 267.8 121.7, 266.7 123.0\nQ 265.6 124.3, 265.6 127.0\nQ 265.6 129.7, 266.7 131.0\nQ 267.8 132.4, 269.9 132.4\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الهيبتاديسين",
+    "(Z)-Heptadec-8-ene"
+   ],
+   "f": "C17H34",
+   "smiles": "CCCCCCCC/C=C\\CCCCCCC",
+   "d": [
+    "من أكثر المواد المتطايرة، يعني اللي تتبخر، في المطلق الفرنسي: 6٪ منه في دراسة من 2010. [5] الرقم يقيس الكمية، مو قوة الريحة.",
+    "One of the most abundant volatile compounds in the French absolute: 6% of it in a 2010 study. [5] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,136.4 L 45.0,137.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 45.0,137.5 L 56.4,119.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 56.4,119.8 L 77.4,120.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 77.4,120.9 L 88.8,103.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 88.8,103.2 L 109.8,104.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 109.8,104.3 L 121.3,86.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 121.3,86.6 L 142.3,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 142.3,87.7 L 153.7,70.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 153.7,70.0 L 174.7,71.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 155.3,73.3 L 172.7,74.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 174.7,71.1 L 184.3,89.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 184.3,89.8 L 205.3,90.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 205.3,90.9 L 214.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 214.8,109.6 L 235.8,110.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 235.8,110.7 L 245.4,129.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 245.4,129.4 L 266.4,130.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-15 atom-16' d='M 266.4,130.4 L 276.0,149.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 43.9,137.4 L 45.0,137.5 L 45.6,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 55.8,120.7 L 56.4,119.8 L 57.5,119.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 76.4,120.8 L 77.4,120.9 L 78.0,120.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 88.3,104.1 L 88.8,103.2 L 89.9,103.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 108.8,104.2 L 109.8,104.3 L 110.4,103.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 120.7,87.5 L 121.3,86.6 L 122.3,86.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.2,87.6 L 142.3,87.7 L 142.8,86.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 153.1,70.9 L 153.7,70.0 L 154.7,70.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 173.6,71.0 L 174.7,71.1 L 175.2,72.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 183.8,88.9 L 184.3,89.8 L 185.3,89.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 204.2,90.8 L 205.3,90.9 L 205.7,91.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.4,108.7 L 214.8,109.6 L 215.9,109.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 234.8,110.6 L 235.8,110.7 L 236.3,111.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.9,128.4 L 245.4,129.4 L 246.5,129.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 265.4,130.4 L 266.4,130.4 L 266.9,131.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "في 2010 باحثين فصلوا ريحة المطلق بالأجهزة وشمّوها، ولقوا 57 ريحة، وعرفوا المواد اللي ورا 37 منها. [5] قرينا الملخص بس، فما نعرف أيها أقوى.",
+  "In 2010 researchers separated the smell of the absolute with instruments and sniffed it, found 57 odours and identified the compounds behind 37. [5] We could read only the abstract, so we do not know which is strongest."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو الشجرة ولا الباقة. ما لقينا معيار باسم مطلق الميموزا عند IFRA، لكن فيه مواد لها حدود.\nالمواد اللي يذكرها موقع ScenTree في المطلق [9] وحدودها عند IFRA من العطر الجاهز كله: ألدهيد الأنيس 1.4٪، وكحول الأنيس 0.21٪، وكحول البنزيل 2.5٪، والبنزالدهيد 0.25٪، والأوجينول 2.5٪، وساليسيلات البنزيل 7.3٪، وبنزوات البنزيل 4.8٪. [10]\nوفي الاتحاد الأوروبي، هالمواد كلها إلا ألدهيد الأنيس، ومعها اللينالول اللي تذكره نشرة المورّد، [8] لازم تنكتب على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [11] ونفس المواد في قائمة المواد المقيّدة عند الهيئة السعودية. [12]\nونشرة المورّد تذكر كمية ضئيلة من 7-ميثوكسي كومارين: 0.01٪ من المطلق. [8] وممنوع ينضاف الميثوكسي كومارين لحاله كمادة عطرية عند IFRA، [10] والاتحاد الأوروبي، [11] وهيئة الغذاء والدواء السعودية. [13] وIFRA تقبل اللي يجي منه طبيعي مع الخلاصات إذا ما زاد عن 0.01٪ من المنتج الجاهز. [10]",
+  "These lines concern perfume and cosmetics, not the tree or a bunch of flowers. We found no standard under the name of mimosa absolute at IFRA, but it contains compounds that have limits.\nThe compounds ScenTree lists in the absolute, [9] with their IFRA limits as a share of the whole finished perfume: anisaldehyde 1.4%, anisyl alcohol 0.21%, benzyl alcohol 2.5%, benzaldehyde 0.25%, eugenol 2.5%, benzyl salicylate 7.3%, benzyl benzoate 4.8%. [10]\nIn the EU all of these except anisaldehyde, plus linalool, which the supplier's sheet lists, [8] must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [11] The same compounds are on the Saudi authority's list of restricted substances. [12]\nThe supplier's sheet lists a trace of 7-methoxycoumarin, 0.01% of the absolute. [8] As a fragrance ingredient added on its own, 7-methoxycoumarin is prohibited by IFRA, [10] the EU [11] and the Saudi Food and Drug Authority. [13] IFRA accepts what comes naturally with extracts up to 0.01% of the finished product. [10]"
+ ]
+}

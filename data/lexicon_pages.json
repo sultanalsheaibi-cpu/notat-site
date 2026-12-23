@@ -2896,6 +2896,74 @@
   "cham_scr": [
    "ScenTree (perfumery database): Chamomile roman oil",
    "https://www.scentree.co/en/Chamomile_roman_oil.html"
+  ],
+  "mim_kew": [
+   "Kew, Plants of the World Online: Acacia dealbata",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:470130-1"
+  ],
+  "mim_law": [
+   "Arabic dictionaries on the root brm (al-Sihah, Lisan al-Arab), Hawramani's Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%d8%a8%d8%b1%d9%85/"
+  ],
+  "mim_aca": [
+   "Saudipedia (Saudi Ministry of Media): Acacia trees in Saudi Arabia",
+   "https://saudipedia.com/شجرة-الأكاسيا-في-السعودية"
+  ],
+  "mim_gold": [
+   "Saudipedia (Saudi Ministry of Media): Golden wattle, Acacia pycnantha",
+   "https://saudipedia.com/شجيرة-السنط-الذهبي"
+  ],
+  "mim_pmc": [
+   "Australian Government (PM&C): Australian floral emblem",
+   "https://pmc.gov.au/government/australian-national-symbols/australian-floral-emblem"
+  ],
+  "mim_mand": [
+   "Mandelieu-La Napoule tourist office: Mandelieu, capitale du mimosa 2024 (PDF)",
+   "https://www.mandelieu-tourisme.com/wp-content/uploads/2023/08/Mandelieu-Capitale-du-Mimosa-2024.pdf"
+  ],
+  "mim_uni": [
+   "Bossard, Floriculture, Encyclopædia Universalis",
+   "https://www.universalis.fr/encyclopedie/horticulture-ornementale/2-floriculture/"
+  ],
+  "mim_route": [
+   "Route du Mimosa: press kit 2026 (PDF)",
+   "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/74/73/35604810/Route%20du%20Mimosa%20-%20Dossier%20de%20Presse%202026%20-.pdf"
+  ],
+  "mim_dsm": [
+   "dsm-firmenich (perfume house): Mimosa IG Grasse Abs",
+   "https://studio.dsm-firmenich.com/product/mimosa-ig-grasse-abs-pe-960024"
+  ],
+  "mim_sc": [
+   "ScenTree (perfumery database): Mimosa absolute",
+   "https://www.scentree.co/en/Mimosa_absolute.html"
+  ],
+  "mim_per": [
+   "Perriot et al. (2010), French mimosa absolute oil, J. Agric. Food Chem. (abstract)",
+   "https://pherobase.com/literature/data/details/S/23123"
+  ],
+  "mim_bdj": [
+   "Bois de Jasmin (perfume blog, 2013): Mimosa, Cassie, and Honeyed Almonds",
+   "https://boisdejasmin.com/?p=15310"
+  ],
+  "mim_post": [
+   "Il Post (March 2025): why mimosa is given on 8 March",
+   "https://www.ilpost.it/2025/03/08/tradizione-mimosa-8-marzo-giornata-donna/"
+  ],
+  "mim_pud": [
+   "Kew, Plants of the World Online: Mimosa pudica",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:313242-2/general-information"
+  ],
+  "mim_anb": [
+   "Saudipedia (Saudi Ministry of Media): Acacia farnesiana",
+   "https://saudipedia.com/ar/أزهار-الطلح-الأنباري"
+  ],
+  "mim_pp": [
+   "Premiere Peau (perfume house): Mimosa absolute",
+   "https://premierepeau.com/pages/glossary-terms/mimosa-absolute"
+  ],
+  "mim_ifff": [
+   "IFF, LMR Compendium (perfume house): Mimosa Absolute France",
+   "https://www.iff.com/?p=8883"
   ]
  },
  "oud": {
@@ -13642,6 +13710,168 @@
      "From the lexicon",
      "Coumarin",
      "lexicon/coumarin"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "mimosa": {
+  "srcs": [
+   "mim_kew",
+   "mim_law",
+   "mim_aca",
+   "mim_gold",
+   "mim_pmc",
+   "mim_mand",
+   "mim_uni",
+   "mim_route",
+   "mim_dsm",
+   "mim_sc",
+   "mim_per",
+   "mim_bdj",
+   "mim_post",
+   "mim_pud",
+   "mim_anb",
+   "mim_pp",
+   "mim_ifff"
+  ],
+  "origin": [
+   "جنوب شرق أستراليا [mim_kew]",
+   "South-east Australia [mim_kew]"
+  ],
+  "ar": {
+   "title": "الميموزا: زهرة فتّحوها بالبخار | معجم نوتات",
+   "desc": "الميموزا كرات صفراء ريحتها بودرة وعسل. وش قرايبها في برّنا، وكيف تعلّموا يفتّحونها بالبخار، ووش يطلع من نص طن أغصان وزهر.",
+   "alt": "أغصان ميموزا عليها زهر أصفر مثل الكرات الصغيرة",
+   "short": "الميموزا اللي في العطور شجرة أكاسيا اسمها العلمي Acacia dealbata، وموطنها جنوب شرق أستراليا. [mim_kew] زهرها كرات صفراء صغيرة، وفي فرنسا تزهر من آخر نوفمبر إلى مارس. [mim_sc] ومن الزهر والأغصان يطلّعون خلاصة قوية بالمذيبات اسمها المطلق، [mim_dsm] ريحتها زهرية خضراء، فيها بودرة وعسل ولمسة يانسون. [mim_ifff]",
+   "scent": "زهري أخضر وبودري، فيه عسل ولمسة يانسون [mim_ifff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "قرايبها في برّنا",
+     [
+      "الزهر الأصفر على شجر السَّلَم في برّنا له اسم عند العرب من زمان: البَرَمة. بعض القواميس القديمة تقول إنها الزهرة، وبعضها يعدّها ثمر. [mim_law]",
+      "والجوهري، صاحب معجم الصحاح، يقول إن ريحة برمة السلم أطيب من غيرها. [mim_law] والسلم من أشجار الأكاسيا المنتشرة في الجزيرة العربية، [mim_aca] والميموزا أكاسيا مثله، بس موطنها أستراليا. [mim_kew]",
+      "وللميموزا أخت أسترالية مزروعة في الرياض: السنط الذهبي، زهره أصفر لامع وريحته زكية، ويزهر من مارس إلى أبريل. [mim_gold] والسنط الذهبي هو الزهرة الوطنية لأستراليا من 1988. [mim_pmc]"
+     ]
+    ],
+    [
+     "زهرة تفتّحت في المطبخ",
+     [
+      "مشكلة الميموزا إنها تذبل بسرعة، فما كان لها قيمة كبيرة عند محلات الورد. وحوالي 1882، في جنوب فرنسا، صارت أغصانها تزهر داخل مطابخ وغرف غسيل كثيرة، وأكثر من واحد قال إنه صاحب الاكتشاف. [mim_mand]",
+      "بعدها سوّوا ورش لهالشغلة: يحطون الأغصان في موية دافية، ثم بخار، ثم ينشفونها ويغلفونها. وصار الزهر يقعد 8 أيام وأكثر. [mim_mand]",
+      "والسر إن الكرات تكون جاهزة أصلًا، والدفا يخليها تفتح بس. [mim_uni]"
+     ]
+    ],
+    [
+     "من الغصن لقارورة العطر",
+     [
+      "في منطقة غراس، بلدة العطور في فرنسا، يقطفون الميموزا باليد في فبراير، خلال ثلاث أسابيع تقريبًا. الواحد يجمع من 200 إلى 250 كيلو في اليوم، والكيلو من المطلق يحتاج قرابة 450 كيلو زهر وأغصان. [mim_dsm] يعني تعب يوم كامل يطلّع قرابة نص كيلو.",
+      "وما ياخذون الزهر لحاله. جزء من الورق والخشب يدخل معه، [mim_sc] وكاتبة مدونة Bois de Jasmin تقول عشان كذا تطلع في ريحته خضرة وبهار. [mim_bdj]",
+      "والمطلق مليان شمع، ويجمد في حرارة الغرفة. [mim_sc] ومع هذا دخل في أكثر من 80 عطر، حسب دراسة من 2010. [mim_per]"
+     ]
+    ],
+    [
+     "رخيصة في الباقة، وفي العطر قصة ثانية",
+     [
+      "في إيطاليا يهدون غصن ميموزا للنساء يوم 8 مارس. اقترحته ثلاث نساء عام 1946 لأنه رخيص، ويزهر آخر الشتا، وتلقاه في الحقول. وكان فيه اقتراح ثاني، البنفسج، واعترضوا عليه لأنه غالي وصعب تلقاه. [mim_post]",
+      "وفي العطر العكس: مدونة Bois de Jasmin تعدّ الميموزا من أغلى المواد الخام. [mim_bdj] ومطلق منطقة غراس صار له اليوم مؤشر جغرافي، يعني اسم محمي مربوط بمكانه. [mim_dsm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الميموزا هي النبتة اللي تقفل ورقها إذا لمستها؟",
+     "لا. هذي نبتة ثانية اسمها العلمي Mimosa pudica، زهرها وردي أو ليلكي، وموطنها من المكسيك إلى أمريكا المدارية. [mim_pud] وميموزا العطور أكاسيا من أستراليا. [mim_kew]"
+    ],
+    [
+     "وش الفرق بين الميموزا والكاسي، المادة العطرية القريبة منها؟",
+     "الكاسي من شجرة ثانية، Acacia farnesiana، [mim_sc] وعندنا تنزرع للظل والزينة ومن أسمائها العنبر والفتنة. [mim_anb] وهذا غير عنبر العطور. ودار العطور Premiere Peau تقول إن مطلق الميموزا أحلى من مطلق الكاسي وأقل بهار. [mim_pp]"
+    ],
+    [
+     "كيف أطوّل عمر باقة الميموزا؟",
+     "مزهرية نظيفة وموية دافية، واهرس طرف الغصن بشويش عشان يشرب. [mim_route]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "العسل",
+     "lexicon/honey"
+    ],
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Mimosa: The Flower Opened With Steam | Notat",
+   "desc": "Mimosa is a yellow pompom that smells of powder and honey. Its cousins in Arabia, how steam opens it, and what half a tonne of branches yields.",
+   "alt": "Mimosa branches covered in small yellow pompom flowers",
+   "short": "The mimosa of perfumery is an acacia tree, Acacia dealbata, native to south-east Australia. [mim_kew] Its flowers are small yellow balls, and in France they open from late November to March. [mim_sc] Flowers and branches together give a strong solvent extract called the absolute, [mim_dsm] which smells floral and green, with powder, honey and a touch of aniseed. [mim_ifff]",
+   "scent": "Floral, green and powdery, with honey and a touch of aniseed [mim_ifff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Its cousins in the Arabian wild",
+     [
+      "The yellow bloom on the salam tree of the Arabian wild has an old Arabic name: barama. Some of the early dictionaries call it the flower, others count it as the fruit. [mim_law]",
+      "Al-Jawhari, author of the dictionary al-Sihah, says the barama of the salam smells better than any other. [mim_law] Salam is one of the acacias found across Arabia, [mim_aca] and mimosa is an acacia too, only its home is Australia. [mim_kew]",
+      "Mimosa has a fellow Australian growing in Riyadh: the golden wattle, with bright yellow, fragrant flowers from March to April. [mim_gold] The golden wattle has been Australia's national flower since 1988. [mim_pmc]"
+     ]
+    ],
+    [
+     "The flower that opened in the kitchen",
+     [
+      "Mimosa wilts fast, so florists had little use for it. Then, around 1882 in the south of France, its branches began to flower in many kitchens and laundry rooms, and more than one person claimed the discovery. [mim_mand]",
+      "Special workshops followed. The branches went into lukewarm water, then steam, and were dried and wrapped. The flowers now lasted 8 days or more. [mim_mand]",
+      "The secret is that the little balls are ready to open anyway; the warmth only sets them off. [mim_uni]"
+     ]
+    ],
+    [
+     "From the branch to the bottle",
+     [
+      "Around Grasse, the French perfume town, mimosa is picked by hand in February, over about three weeks. One person gathers 200 to 250 kg a day, and a kilo of absolute takes about 450 kg of flowers and branches. [mim_dsm] So a full day's work gives roughly half a kilo.",
+      "It is not the flowers alone. Some leaf and wood goes in with them, [mim_sc] and the writer of the blog Bois de Jasmin links the green, spicy side of the smell to that. [mim_bdj]",
+      "The absolute is full of wax and sets solid at room temperature. [mim_sc] Even so, a 2010 study says it is used in over 80 perfumes. [mim_per]"
+     ]
+    ],
+    [
+     "Cheap in a bunch, another story in perfume",
+     [
+      "In Italy women are given a sprig of mimosa on 8 March. Three women proposed it in 1946 because it was cheap, flowered at the end of winter and could be found in the fields. Violets had been suggested too, and were opposed as expensive and hard to find. [mim_post]",
+      "In perfume it is the other way round: the blog Bois de Jasmin counts mimosa among the most expensive raw materials. [mim_bdj] The absolute of the Grasse area now has a geographical indication, a protected name tied to its place. [mim_dsm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is mimosa the plant that folds its leaves when touched?",
+     "No. That is another plant, Mimosa pudica, with pink or lilac flowers, native from Mexico to tropical America. [mim_pud] The mimosa of perfumery is an acacia from Australia. [mim_kew]"
+    ],
+    [
+     "How does mimosa differ from cassie, a perfume material close to it?",
+     "Cassie comes from another tree, Acacia farnesiana, [mim_sc] which is planted for shade and ornament in Saudi Arabia, where its names include al-anbar and al-fitna. [mim_anb] This is not the ambergris of perfumery. The perfume house Premiere Peau says mimosa absolute is sweeter than cassie absolute and less spicy. [mim_pp]"
+    ],
+    [
+     "How do I make a bunch of mimosa last?",
+     "Use a clean vase and lukewarm water, and lightly crush the ends of the stems so they can drink. [mim_route]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Honey",
+     "lexicon/honey"
+    ],
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
     ]
    ]
   },

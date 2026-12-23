@@ -1083,6 +1083,32 @@
   }
  },
  {
+  "id": "mimosa",
+  "t": "Mimosa",
+  "lat": "الميموزا",
+  "d": "An Australian acacia with yellow pompom flowers, giving an absolute that smells of powder and honey.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Acacia dealbata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:470130-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Mimosa Absolute France",
+    "https://www.iff.com/?p=8883"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mimosa.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acacia dealbata",
+   "part": "Flowers and branches",
+   "origin": "South-east Australia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "tuberose",
   "t": "Tuberose",
   "lat": "التوبيروز",

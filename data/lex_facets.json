@@ -1205,6 +1205,31 @@
    "kind": "natural",
    "alt": "chamomile camomile chamomille camomille chamomille romaine manzanilla matricaria anthemis nobilis chamaemelum بابونج البابونج بابونق بابونك اقحوان أقحوان ابو حدرية أبو حدرية ابو زهيرة كاموميل",
    "film": []
+  },
+  "mimosa": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "africa",
+    "sasia"
+   ],
+   "land": [
+    "فرنسا والمغرب والهند",
+    "France, Morocco and India"
+   ],
+   "kind": "natural",
+   "alt": "mimosa mimoza mymosa silver wattle acacia dealbata acacia decurrens acacia blossom ميموزا الميموزا ميموسا ميموزه مموزا اكاسيا أكاسيا سنط فضي زهرة الميموزا",
+   "film": []
   }
  }
 }

@@ -1083,6 +1083,32 @@
   }
  },
  {
+  "id": "mimosa",
+  "t": "الميموزا",
+  "lat": "Mimosa",
+  "d": "شجرة أكاسيا أسترالية زهرها كرات صفراء، يستخرجون منها مطلق ريحته بودرة وعسل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Acacia dealbata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:470130-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Mimosa Absolute France",
+    "https://www.iff.com/?p=8883"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mimosa.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acacia dealbata",
+   "part": "الزهر والأغصان",
+   "origin": "جنوب شرق أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "tuberose",
   "t": "التوبيروز",
   "lat": "Tuberose",
