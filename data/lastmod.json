@@ -208,19 +208,19 @@
 "2026-12-23"
 ],
 "ingredients|ar": [
-"4f9edef1ff3578dad22b1a6e0cb4b778",
+"4c4c79ccc077d52c6020a567adaa5460",
 "2026-12-23"
 ],
 "ingredients|en": [
-"7e3dc37126a969780166d8d104f88013",
+"3cca38779948aa0e684ea427b85a5f53",
 "2026-12-23"
 ],
 "ingredients|es": [
-"992da71cd432e5b777bd1690f1ae1323",
+"e697c47e722130a342b0d1b344d287f6",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"e196763929fc81b5168139e7c5d296c4",
+"d22bfcf2ffb92c33893db91258801933",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -1327,22 +1327,6 @@
 "31779ef29c7364d4c0b85c884ddb0090",
 "2026-12-23"
 ],
-"lexicon/mahaleb|ar": [
-"8d93be7e01872f43a57da2f4c1a7035d",
-"2026-12-23"
-],
-"lexicon/mahaleb|en": [
-"3128e95e74d071af405e0fe134f1afbb",
-"2026-12-23"
-],
-"lexicon/mahaleb|es": [
-"de0a47eab570e4295bc7ecda960f45ec",
-"2026-12-23"
-],
-"lexicon/mahaleb|fr": [
-"ae59f499baa1696ef22b4c7b73a12b1e",
-"2026-12-23"
-],
 "lexicon/mandarin|ar": [
 "392fa1b05297d65e316363a6fa85b824",
 "2026-12-23"
@@ -1944,11 +1928,11 @@
 "2026-12-23"
 ],
 "lexicon/seaweed|es": [
-"dbb0420b3d507fa4d7f954f87aa94fc4",
+"954c4ed5fc49c7a9c6b577528786538a",
 "2026-12-23"
 ],
 "lexicon/seaweed|fr": [
-"0d7d8d509c6cac21cc3e3fb2655ae62d",
+"ae1d585da2bbd14dbbbf2051662fa2a5",
 "2026-12-23"
 ],
 "lexicon/sillage|ar": [
@@ -2176,19 +2160,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"ba19a27ffce432cc27b1b1662f6b246c",
+"fccb7808b98c4e4c9722dbf91eea6b93",
 "2026-12-23"
 ],
 "lexicon|en": [
-"7462b79861cd90e429fafaa51e1b5dd0",
+"58b0bf66bd3ea8072ef5f6c934afc2ee",
 "2026-12-23"
 ],
 "lexicon|es": [
-"a6022aff7b5dfbde83d1434d0dcc3e6b",
+"b2150831a4447afefc36b2fe710477b3",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"293e037023fd56c45ccfb86bfb303a44",
+"c57c6ae90616ead243a85f52a78c57c5",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -2400,19 +2384,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"bc640a9ad0c92ce48271a9a2cbb7107e",
+"32dfa3787a4ec6a87e10b6fe3f447abe",
 "2026-12-23"
 ],
 "news|en": [
-"915d0e7d7d353f49b1b49dcd40e18082",
+"64820b349427b9b331c1efad568123ad",
 "2026-12-23"
 ],
 "news|es": [
-"eea79423707b8ae41391b8a04fec77ef",
+"eec447f943a71cbd9f2e4b32fa313f45",
 "2026-12-23"
 ],
 "news|fr": [
-"9c5e87bbebbdd490fccfe957e39d3066",
+"91f47dbb61ac2fed4b09cb25d585a940",
 "2026-12-23"
 ],
 "oud-index|ar": [

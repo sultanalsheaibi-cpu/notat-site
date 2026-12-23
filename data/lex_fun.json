@@ -4046,50 +4046,6 @@
   ],
   "pair": null
  },
- "mahaleb": {
-  "hook": [
-   "كتاب عطور عمره أكثر من ألف سنة فيه وصفة ثياب معطّرة بالمحلب، ومكتوب تحتها: صبغ نساء بني أمية.",
-   "A perfume book over a thousand years old scents cloth with mahlab, with a note: this was the dye of Umayyad women.",
-   "mah_rag"
-  ],
-  "near": [
-   "في «المَشطة»، عجينة المحلب والقرنفل اللي تتوزع على شعر المرأة في عسير قبل الضفاير.",
-   "In Asir's mashta, a paste of mahlab and cloves spread through a woman's hair before braiding.",
-   "mah_wat"
-  ],
-  "myth": [
-   "تنطقه المِحلب بكسر الميم؟ هذا إناء الحليب. الحبة العطرية اسمها المَحلب بالفتح.",
-   "Do you say mihlab, with an i? That is the milk pail. The scented seed is mahlab, with an a.",
-   "mah_taj"
-  ],
-  "clues": [
-   [
-    "خشب شجرتي صار عيدان غليون ريحتها طيبة",
-    "The wood of my tree became sweet-smelling pipe stems",
-    "mah_dul"
-   ],
-   [
-    "ريحتي لوز وفانيلا، وأنا لا لوز ولا فانيلا",
-    "I smell of almond and vanilla, and am neither",
-    "mah_ocl"
-   ],
-   [
-    "يعجنوني مع القرنفل لضفاير عسير",
-    "I am kneaded with cloves for the braids of Asir",
-    "mah_wat"
-   ]
-  ],
-  "pair": [
-   {
-    "id": "saffron",
-    "why": [
-     "يجتمعون في وصفات الثياب المعطّرة في كتاب التميمي",
-     "They meet in the scented cloth recipes of al-Tamimi's book"
-    ],
-    "key": "mah_rag"
-   }
-  ]
- },
  "ethylene-brassylate": {
   "hook": [
    "قبل ما يطلّع فريق النايلون أول خيط له، كان عنده مسك من صنعه، وهو الأخ الأكبر لهالمسك.",

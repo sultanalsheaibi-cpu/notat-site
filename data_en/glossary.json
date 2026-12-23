@@ -2489,36 +2489,6 @@
   }
  },
  {
-  "id": "mahaleb",
-  "t": "Mahlab",
-  "lat": "المحلب",
-  "d": "The kernel of a wild cherry, smelling of almond and vanilla, long used to scent hair and cloth.",
-  "src": [
-   [
-    "Kew, Plants of the World Online: Prunus mahaleb",
-    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729931-1"
-   ],
-   [
-    "Yilmaz and Karatas (2023), Evaluation of the sensory properties, volatile aroma compounds and functional food potentials of cold-press produced mahaleb (Prunus mahaleb L.) seed oil, OCL 30, 19",
-    "https://www.ocl-journal.org/10.1051/ocl/2023018"
-   ],
-   [
-    "Farag et al. (2021), Profiling of Primary Metabolites and Volatile Determinants in Mahlab Cherry (Prunus mahaleb L.) Seeds in the Context of Its Different Varieties and Roasting as Analyzed Using Chemometric Tools, Foods 10, 728",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066072/"
-   ]
-  ],
-  "card": {
-   "img": "assets/lex/mahaleb.jpg",
-   "cr": "",
-   "crl": "",
-   "sci": "Prunus mahaleb",
-   "part": "Kernel",
-   "origin": "Europe to Central Asia and northern Pakistan, and Morocco",
-   "steps": [],
-   "src": []
-  }
- },
- {
   "id": "fennel",
   "t": "Fennel",
   "lat": "الشمر",
