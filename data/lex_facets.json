@@ -1230,6 +1230,72 @@
    "kind": "natural",
    "alt": "mimosa mimoza mymosa silver wattle acacia dealbata acacia decurrens acacia blossom ميموزا الميموزا ميموسا ميموزه مموزا اكاسيا أكاسيا سنط فضي زهرة الميموزا",
    "film": []
+  },
+  "cassie": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "med"
+   ],
+   "land": [
+    "مصر وجنوب فرنسا",
+    "Egypt and southern France"
+   ],
+   "kind": "natural",
+   "alt": "cassie cassie absolute casie cassi acacia farnesiana vachellia farnesiana sweet acacia huisache cassier كاسي الكاسي كاسيه الفتنة فتنة فتنه الطلح الأنباري طلح انباري شجرة العنبر سنط عنبر",
+   "film": []
+  },
+  "osmanthus": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "easia"
+   ],
+   "land": [
+    "الصين",
+    "China"
+   ],
+   "kind": "natural",
+   "alt": "osmanthus osmanthe osmantus osmanthus fragrans sweet osmanthus sweet olive tea olive fragrant olive guihua gui hua kinmokusei أوسمانثوس الأوسمانثوس اوسمانثوس أوسمانتوس اوسمانتوس أوسمانثس اوزمانثوس الزيتون الحلو زيتون عطري كينموكوسي",
+   "film": []
+  },
+  "ambroxan": {
+   "fam": [
+    "woody",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ambroxan ambroxane ambrox ambroxide ambrofix cetalox ambermor ambroxen ambroxin ambrox super molecule 02 6790-58-5 3738-00-9 أمبروكسان الأمبروكسان امبروكسان الامبروكسان امبروكسين أمبروكسايد امبروكسيد أمبروكس امبروكس عنبر صناعي عنبر مصنع سيتالوكس امبروفيكس",
+   "film": []
   }
  }
 }

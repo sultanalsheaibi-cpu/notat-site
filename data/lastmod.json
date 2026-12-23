@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"544cdfb227c2cc6f81afb5f6359164d3",
+"2058474b6c9944e36458ea40488d852b",
 "2026-12-23"
 ],
 "index|en": [
-"714f386221d8b9c990678d0e3de57561",
+"06cf8fcb63d455df5fed2f7f77a37bcb",
 "2026-12-23"
 ],
 "index|es": [
-"1fd27a0bc5fd60b8fa9399ad55826632",
+"deb35f4bd00b89b8872bfefd4a08a9c5",
 "2026-12-23"
 ],
 "index|fr": [
-"f9c33bb3fcbc68545a744cb6ce35e778",
+"0a34f64b3131cf77138e1f3a46cd11c7",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"0add44477fec6a779511068e0f91dd9f",
+"c6bd0234bd74cf7712879f74c8191beb",
 "2026-12-23"
 ],
 "ingredients|en": [
-"f66acda08c17722a435bb2a04831be34",
+"5acd189b53b84bee4add5bc76bb28d50",
 "2026-12-23"
 ],
 "ingredients|es": [
-"9e3dcb88a9ac008da8b755fe8e183331",
+"cd8c4f4534767c646155c55ede1e5ffc",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"1cd96b10b1c762935ee362968aaab859",
+"7d1df4111381dc12a9ca8cb2516fb960",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -269,6 +269,22 @@
 ],
 "lexicon/ambergris|fr": [
 "b7bf2b235c00ef0436714385369a834b",
+"2026-12-23"
+],
+"lexicon/ambroxan|ar": [
+"50257b550f2646cc2e0a1c7e52d6f4db",
+"2026-12-23"
+],
+"lexicon/ambroxan|en": [
+"ba131cce94f297ac2c1000b89cdaece0",
+"2026-12-23"
+],
+"lexicon/ambroxan|es": [
+"806e19c39792b4b84add7370e23971d9",
+"2026-12-23"
+],
+"lexicon/ambroxan|fr": [
+"244aca9c6399e2077f0f5cee77b55d7e",
 "2026-12-23"
 ],
 "lexicon/basil|ar": [
@@ -352,19 +368,35 @@
 "2026-12-23"
 ],
 "lexicon/cashmeran|ar": [
-"55c830851140771f1e205907242edd37",
+"f1b99bb5c2c70acbf6a52c07abe38610",
 "2026-12-23"
 ],
 "lexicon/cashmeran|en": [
-"0a7dd0a1201cba343af34d4d1411a9c7",
+"6b46329e2c5e8b32eeecc40c54226caa",
 "2026-12-23"
 ],
 "lexicon/cashmeran|es": [
-"31cdcfe4ea7b742ed8dadbf04d3f4462",
+"b34b1c9dc9c354d9a9622583470eafd7",
 "2026-12-23"
 ],
 "lexicon/cashmeran|fr": [
-"84d39e206b36c1fb317dd53f18af1554",
+"8ba42502ea0fe8cd485bb5e4cb59eae2",
+"2026-12-23"
+],
+"lexicon/cassie|ar": [
+"74ff8b6ab6863d26ef35fbdc23fdf972",
+"2026-12-23"
+],
+"lexicon/cassie|en": [
+"2d980562edfb49eed4eba5f6dc842165",
+"2026-12-23"
+],
+"lexicon/cassie|es": [
+"f10f19209dc90836874b36a16484919b",
+"2026-12-23"
+],
+"lexicon/cassie|fr": [
+"993d483599d797b8102e8aa3274186b8",
 "2026-12-23"
 ],
 "lexicon/chamomile|ar": [
@@ -728,11 +760,11 @@
 "2026-12-23"
 ],
 "lexicon/mimosa|es": [
-"7053db0897b45417801b703d91cb6597",
+"01f8a31edd3de3ee159a01c4d14d53ef",
 "2026-12-23"
 ],
 "lexicon/mimosa|fr": [
-"70ecbb4dc69a3540c3c0b7a6732746c1",
+"6052d447bdada1a000f9a65ee82f0b77",
 "2026-12-23"
 ],
 "lexicon/mukhallat|ar": [
@@ -861,6 +893,22 @@
 ],
 "lexicon/orange|fr": [
 "e788d2ccbfa3c3084f2c0c33b3eb507d",
+"2026-12-23"
+],
+"lexicon/osmanthus|ar": [
+"e6e0b54c80c03e5e4e22d10051266f6e",
+"2026-12-23"
+],
+"lexicon/osmanthus|en": [
+"42c6ff1a53e6d55f7eb9d684eb6fdfff",
+"2026-12-23"
+],
+"lexicon/osmanthus|es": [
+"e1d2a2310ec5c155b362322a57943b60",
+"2026-12-23"
+],
+"lexicon/osmanthus|fr": [
+"ab64b3b9e44292f7831f750b906e75ab",
 "2026-12-23"
 ],
 "lexicon/oud-oil|ar": [
@@ -1168,19 +1216,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"2dba52dfb32f476ab9b8cfbf45ec9fad",
+"38f9a23d11b4fbe9763bd760a6cc896f",
 "2026-12-23"
 ],
 "lexicon|en": [
-"21cc96d34b21dcfad79bd39c1aca9c53",
+"8b9ee4e1e0dc87f1d16bf9ee1a0a0ca8",
 "2026-12-23"
 ],
 "lexicon|es": [
-"9605b7323fa5099d292321df78103be8",
+"5f6064bfa153a39f188c42dabb50b683",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"74cb8d21dee12972a52520381c7a7ddf",
+"572f59d5e81432dbcc4032c5de66638c",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1392,19 +1440,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"a63314de0ea14cca6e52d5e1f336f9e5",
+"3f31e6b0bb4ed8f21657d449705f6a8f",
 "2026-12-23"
 ],
 "news|en": [
-"8d8379bea8e604986e6e6700120607f2",
+"931bf04c949df3ddc35d0fce7f048419",
 "2026-12-23"
 ],
 "news|es": [
-"9e142d458db190e825804f0262e2b226",
+"ab2cd1627848e9cc08115a1797840034",
 "2026-12-23"
 ],
 "news|fr": [
-"7b5580e8e7651902f0dbc5563e39dcb7",
+"885a8e6c262572d2696741a415bd67f5",
 "2026-12-23"
 ],
 "oud-index|ar": [

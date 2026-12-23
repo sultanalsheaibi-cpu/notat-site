@@ -375,6 +375,36 @@
   }
  },
  {
+  "id": "ambroxan",
+  "t": "الأمبروكسان",
+  "lat": "Ambroxan",
+  "d": "مادة مصنّعة ريحتها دافية، خشب وعنبر ومسك. هي أهم مادة في ريحة العنبر، ويصنعونها اليوم من المريمية المتصلبة أو من السكر.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ambroxan",
+    "https://www.scentree.co/en/Ambroxan%C2%AE.html"
+   ],
+   [
+    "Eichhorn et al. (Givaudan chemists, 2024), Sustainable (–)-Ambrox Production, CHIMIA 78, 468",
+    "https://www.chimia.ch/chimia/article/download/2024_468/2024_468/23673"
+   ],
+   [
+    "Kao (the maker): Ambroxan",
+    "https://chemical.kao.com/global/fragrances-and-aromas/products/ambroxan/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ambroxan.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(3aR,5aS,9aS,9bR)-3a,6,6,9a-tetramethyldodecahydronaphtho[2,1-b]furan",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "musk",
   "t": "المسك",
   "lat": "Musk",
@@ -1057,6 +1087,32 @@
   }
  },
  {
+  "id": "osmanthus",
+  "t": "الأوسمانثوس",
+  "lat": "Osmanthus",
+  "d": "شجرة آسيوية من عايلة الزيتون، زهرها صغير وريحته مشمش مجفف، ويستخرجون منه مطلق.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Osmanthus fragrans",
+    "https://powo.science.kew.org/taxon/610878-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Osmanthus Absolute",
+    "https://www.iff.com/?p=8914"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/osmanthus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Osmanthus fragrans",
+   "part": "الزهر",
+   "origin": "من الهملايا إلى الهند الصينية وجنوب اليابان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ylang",
   "t": "الإيلنغ",
   "lat": "Ylang-ylang",
@@ -1130,6 +1186,32 @@
    "sci": "Polianthes tuberosa",
    "part": "الزهر",
    "origin": "الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cassie",
+  "t": "الكاسي",
+  "lat": "Cassie",
+  "d": "خلاصة زهر أصفر من شجرة شوكية أصلها من الأمريكتين، ريحتها قريبة من الميموزا وأعمق منها.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Vachellia farnesiana",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1099713-2"
+   ],
+   [
+    "ScenTree (perfumery database): Cassie absolute",
+    "https://www.scentree.co/en/Cassie_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cassie.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Vachellia farnesiana",
+   "part": "الزهر",
+   "origin": "أمريكا الاستوائية وشبه الاستوائية",
    "steps": [],
    "src": []
   }

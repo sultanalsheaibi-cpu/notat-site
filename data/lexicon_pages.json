@@ -1506,16 +1506,16 @@
    "https://www.alwatan.com.sa/article/1157787"
   ],
   "cas_pp": [
-   "Premiere Peau (perfume house): Cashmere",
-   "https://premierepeau.com/pages/glossary-terms/cashmere"
+   "Première Peau (perfume house): Cassie absolute",
+   "https://premierepeau.com/pages/glossary-terms/cassie-absolute"
   ],
   "cas_cv": [
    "ChemistryViews (2015): New Pleasures for the Nose",
    "https://www.chemistryviews.org/details/ezine/7395751/New_Pleasures_for_the_Nose/"
   ],
   "cas_st": [
-   "ScenTree (perfumery database): Cashmeran",
-   "https://www.scentree.co/en/Cashmeran%C2%AE.html"
+   "ScenTree (perfumery database): Cassie absolute",
+   "https://www.scentree.co/en/Cassie_absolute.html"
   ],
   "cas_tgsc": [
    "The Good Scents Company: musk indanone (quotes IFF and Scent and Chemistry)",
@@ -1526,15 +1526,15 @@
    "https://patents.google.com/patent/US3773836A/en"
   ],
   "cas_iff": [
-   "IFF (the maker): Cashmeran",
-   "https://www.iff.com/scent/ingredients-compendium/cashmeran/"
+   "IFF LMR (supplier): Cassie absolute, Egypt",
+   "https://www.iff.com/?p=8828"
   ],
   "cas_phys": [
    "Phys.org / Wiley (2015): new Cashmeran odorants",
    "https://phys.org/news/2015-01-enantioselective-synthesis-cashmeran-odorants.html"
   ],
   "cas_pie": [
-   "Piesse, The Art of Perfumery (19th century): Patchouly",
+   "Piesse, The Art of Perfumery (1857): Cassie",
    "https://www.gutenberg.org/files/16378/16378-h/16378-h.htm"
   ],
   "cas_nic": [
@@ -2964,6 +2964,206 @@
   "mim_ifff": [
    "IFF, LMR Compendium (perfume house): Mimosa Absolute France",
    "https://www.iff.com/?p=8883"
+  ],
+  "cas_sp": [
+   "Saudipedia (Saudi Ministry of Media): Al-Talh Al-Anbari flowers, Acacia farnesiana (in Arabic)",
+   "https://saudipedia.com/ar/أزهار-الطلح-الأنباري"
+  ],
+  "cas_kew": [
+   "Kew, Plants of the World Online: Vachellia farnesiana",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1099713-2"
+  ],
+  "cas_an": [
+   "Anonis (1987/88), Cassie (Acacia) in Perfumery, Perfumer & Flavorist 12",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8743.pdf"
+  ],
+  "cas_pro": [
+   "PROSEA, Plant Resources of South-East Asia: Acacia farnesiana",
+   "https://prosea.prota4u.org/view.aspx?id=651"
+  ],
+  "cas_np": [
+   "Native Plant Society of Texas (2020): Unearthly fragrance, cat-scratching thorns",
+   "https://www.npsot.org/?p=20989"
+  ],
+  "cas_ask": [
+   "Askinson, Perfumes and Their Preparation (1892): Cassie",
+   "https://www.gutenberg.org/files/55735/55735-h/55735-h.htm"
+  ],
+  "cas_bell": [
+   "Bell et al. (2017), how Acacia farnesiana spread around the tropics, Royal Society Open Science",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5414274"
+  ],
+  "cas_flu": [
+   "Flückiger (1885), The Essential Oil Industry in Grasse, American Journal of Pharmacy",
+   "https://www.henriettes-herb.com/eclectic/journals/ajp/ajp1885/03-ess-oil-ind.html"
+  ],
+  "cas_gil": [
+   "Gildemeister and Hoffmann, The Volatile Oils, vol. 2: Oil of Cassie Flowers",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/351-Oil-Of-Cassie-Flowers-From-Acacia-Farnesiana.html"
+  ],
+  "cas_dsm": [
+   "dsm-firmenich (supplier): Cassie Egypt absolute",
+   "https://studio.dsm-firmenich.com/product/cassie-egypt-abs-pe-920941"
+  ],
+  "cas_bj": [
+   "Bois de Jasmin (perfume blog, 2013): Mimosa, Cassie, and Honeyed Almonds",
+   "https://boisdejasmin.com/?p=15310"
+  ],
+  "cas_fm": [
+   "Frédéric Malle (perfume house): Une Fleur de Cassie",
+   "https://www.fredericmalle.com/fr-e-na/product/19566/49915/parfums/une-fleur-de-cassie/par-dominique-ropion"
+  ],
+  "osm_kew": [
+   "Kew, Plants of the World Online: Osmanthus fragrans",
+   "https://powo.science.kew.org/taxon/610878-1"
+  ],
+  "osm_ppo": [
+   "Premiere Peau (perfume house), Arabic glossary: Osmanthus",
+   "https://premierepeau.com/ar/pages/glossary-terms/osmanthus"
+  ],
+  "osm_iff": [
+   "IFF, LMR Compendium (perfume house): Osmanthus Absolute",
+   "https://www.iff.com/?p=8914"
+  ],
+  "osm_dsm": [
+   "dsm-firmenich (perfume house): Osmanthus Abs",
+   "https://studio.dsm-firmenich.com/product/osmanthus-abs-pe-969340"
+  ],
+  "osm_saud": [
+   "Saudipedia: كم عدد أشجار الزيتون في منطقة الجوف؟",
+   "https://saudipedia.com/article/10651/%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9/%D9%83%D9%85-%D8%B9%D8%AF%D8%AF-%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%81"
+  ],
+  "osm_olive": [
+   "Kew, Plants of the World Online: Olea europaea (olive)",
+   "https://powo.science.kew.org/taxon/610675-1"
+  ],
+  "osm_scg": [
+   "ScenTree (perfumery database): Gamma-Decalactone",
+   "https://www.scentree.co/en/Gamma-Decalactone.html"
+  ],
+  "osm_bio": [
+   "Biolandes (producer of natural extracts): Osmanthus",
+   "https://biolandes.com/en/product/osmanthus/"
+  ],
+  "osm_pp": [
+   "Premiere Peau (perfume house), Arabic glossary: Osmanthus absolute",
+   "https://premierepeau.com/ar/pages/glossary-terms/osmanthus-absolute"
+  ],
+  "osm_bee": [
+   "Science China Press (March 2026): floral fragrance in sweet osmanthus repels pollen feeders",
+   "https://www.eurekalert.org/news-releases/1120921"
+  ],
+  "osm_but": [
+   "Omura, Honda and Hayashi (2000), osmanthus scent and the cabbage butterfly, J. Chemical Ecology (abstract)",
+   "https://agris.fao.org/search/en/records/65dfe1f44c5aef494fe62c65"
+  ],
+  "osm_mq": [
+   "Macquarie University, Downing et al.: Osmanthus fragrans",
+   "https://mq.edu.au/__data/assets/pdf_file/0009/1314945/Osmanthus-fragrans-ed-BA-1-a.pdf"
+  ],
+  "osm_cli": [
+   "CLI (Chinese language school): What does Guilin mean?",
+   "https://studycli.org/guilin/what-does-guilin-mean/"
+  ],
+  "osm_asi": [
+   "Asia Business Daily (July 2026): the Japanese fragrance once called the toilet flower",
+   "https://view.asiae.co.kr/en/article/2026072414164675182"
+  ],
+  "osm_mur": [
+   "Murin-an garden, Japan, staff column (2019), in Japanese",
+   "https://murin-an.jp/?p=11112"
+  ],
+  "osm_fu": [
+   "Fu et al. (2020), flower opening at low temperatures in Osmanthus fragrans, BMC Plant Biology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7367400"
+  ],
+  "osm_clim": [
+   "Wang et al. (2022), osmanthus flowering and climate in China 1973-1996, Frontiers in Plant Science",
+   "https://www.frontiersin.org/articles/10.3389/fpls.2021.716071/full"
+  ],
+  "osm_jae": [
+   "Cell Press (2013), news release on Jaeger et al. in Current Biology",
+   "https://www.eurekalert.org/news-releases/888504"
+  ],
+  "osm_tea": [
+   "Osmanthus Longjing tea scenting study (2024), Foods",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11431753/"
+  ],
+  "amb_sc": [
+   "ScenTree (perfumery database): Ambroxan",
+   "https://www.scentree.co/en/Ambroxan%C2%AE.html"
+  ],
+  "amb_ch": [
+   "Eichhorn et al. (Givaudan chemists, 2024), Sustainable (–)-Ambrox Production, CHIMIA 78, 468",
+   "https://www.chimia.ch/chimia/article/download/2024_468/2024_468/23673"
+  ],
+  "amb_kao": [
+   "Kao (the maker): Ambroxan",
+   "https://chemical.kao.com/global/fragrances-and-aromas/products/ambroxan/"
+  ],
+  "amb_kl": [
+   "Kao (the maker): Ambroxan leaflet",
+   "https://cdn.kaochemicals-eu.com/common/project/docs/kao-ambroxan-leaflet.pdf?download=1"
+  ],
+  "amb_os": [
+   "Our State magazine (2016): Clary Sage's Smell of Success",
+   "https://www.ourstate.com/clary-sages-smell-success"
+  ],
+  "amb_cc": [
+   "Carolina Country magazine (2018): A Local Crop's Prized Compound",
+   "https://www.carolinacountry.com/carolina-stories/a-local-crop-s-prized-compound"
+  ],
+  "amb_nc": [
+   "NC Field & Family (2017): The Age of Sage",
+   "https://ncfieldfamily.org/farm/the-age-of-sage/"
+  ],
+  "amb_pl": [
+   "Caissard et al. (2012), Extracellular Localization of Sclareol in Clary Sage, PLoS ONE 7",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3484996/"
+  ],
+  "amb_kw": [
+   "Kew, Plants of the World Online: Salvia sclarea",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457210-1"
+  ],
+  "amb_pa": [
+   "US patent 3,060,172 (R. J. Reynolds Tobacco, 1962), recovering sclareol from clary sage",
+   "https://patents.google.com/patent/US3060172"
+  ],
+  "amb_aj": [
+   "الجزيرة نت (2021): صيادون يمنيون يعثرون على عنبر (Al Jazeera, in Arabic)",
+   "https://www.aljazeera.net/misc/2021/6/7/صيادون-يمنيون-يعثرون-على-عنبر-قيمته-1-5"
+  ],
+  "amb_md": [
+   "The Moodie Davitt Report (trade press): Not A Perfume by Juliette Has a Gun",
+   "https://moodiedavittreport.com/?p=358259"
+  ],
+  "amb_es": [
+   "Escentric Molecules (the perfume house): Molecule 02",
+   "https://escentric.com/en-de/products/molecule-02-30ml-refill"
+  ],
+  "amb_di": [
+   "Dior (the perfume house): the Sauvage range",
+   "https://dior.com/en_int/beauty/fragrance/dlp-discover-the-sauvage-universe.html"
+  ],
+  "amb_rc": [
+   "Takase et al. (Kao and Duke University, 2025), An odorant receptor for a key odor constituent of ambergris, Communications Biology 8, 792",
+   "https://doi.org/10.1038/s42003-025-08229-y"
+  ],
+  "amb_ce": [
+   "dsm-firmenich (the maker): Cetalox",
+   "https://studio.dsm-firmenich.com/product/cetaloxr-pe-922560"
+  ],
+  "amb_ds": [
+   "dsm-firmenich (the maker): Ambrox Super Neo",
+   "https://studio.dsm-firmenich.com/product/ambroxr-super-neo-pe-909100"
+  ],
+  "amb_cb": [
+   "ChEBI: ambroxan (CHEBI:78307)",
+   "https://www.ebi.ac.uk/chebi/CHEBI:78307"
+  ],
+  "amb_c21": [
+   "Bombrun and Compton (Givaudan, 2021), Fragrance Molecules Need Chemical Biology, CHIMIA 75, 1082",
+   "https://chimia.ch/chimia/article/download/2021_1082/45/10612"
   ]
  },
  "oud": {
@@ -13872,6 +14072,648 @@
      "From the lexicon",
      "Iris",
      "lexicon/iris"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "cassie": {
+  "srcs": [
+   "cas_sp",
+   "cas_kew",
+   "cas_an",
+   "cas_iff",
+   "cas_st",
+   "cas_pro",
+   "cas_np",
+   "cas_ask",
+   "cas_pie",
+   "cas_bell",
+   "cas_pp",
+   "cas_flu",
+   "cas_gil",
+   "cas_dsm",
+   "cas_bj",
+   "cas_fm"
+  ],
+  "origin": [
+   "أمريكا الاستوائية وشبه الاستوائية [cas_kew]",
+   "Tropical and subtropical America [cas_kew]"
+  ],
+  "ar": {
+   "title": "الكاسي: ريحة من شجرة اسمها الفتنة | معجم نوتات",
+   "desc": "شجرة شوكية تنزرع عندنا ونسميها العنبر والفتنة، وزهرها الأصفر يدخل في العطور. وش ريحته، ووش يفرقه عن الكاسيا وعن الميموزا.",
+   "alt": "زهر الكاسي: كرات صفراء صغيرة على غصنها",
+   "short": "الكاسي خلاصة عطرية ثقيلة من زهر شجرة شوكية، اسمها العلمي Vachellia farnesiana. [cas_st] أصلها من الأمريكتين، [cas_kew] وفي السعودية تسمى الطلح الأنباري والعنبر والفتنة. [cas_sp] زهرها كرات صفراء صغيرة، [cas_an] وريحة خلاصته زهر وعسل وبودرة، [cas_iff] قريبة من الميموزا بس أعمق وأثقل، وفيها شي من ريحة الجلد المدبوغ. [cas_st]",
+   "scent": "زهر وعسل وبودرة، ومعها خضرة وجلد مدبوغ [cas_iff][cas_st]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "شجرة عندنا، ولها ثلاث أسامي",
+     [
+      "في مشتل مطار الملك خالد بالرياض يزرعون شجرة لها ثلاث أسامي: الطلح الأنباري، والعنبر، والفتنة. [cas_sp] وصانع العطر يعرف زهرها باسم رابع: الكاسي. [cas_st] ليش سموها الفتنة؟ ما لقينا جواب موثوق.",
+      "تزهّر في الربيع، وزهرها أصفر فاتح ومعروف بريحته الحلوة. [cas_sp] وكل كرة صفراء تشوفها عليها مو زهرة وحدة. فيها 50 إلى 60 زهرة صغيرة متلاصقة. [cas_pro]",
+      "والعنبر هنا اسم شجرة، [cas_sp] مو العنبر اللي يجي من البحر. وهي ضيفة علينا: أصلها من الأمريكتين، ومنها تكساس، ووصلت السعودية بعدين، حسب سجل حديقة كيو البريطانية. [cas_kew]",
+      "وريحتها ممكن توصل للشارع. في مقال نشرته جمعية النباتات في تكساس، يقول الكاتب إن الشجر كان كثير لدرجة إنه يشمه وهو مار بالسيارة. [cas_np]"
+     ]
+    ],
+    [
+     "لخبطة في الاسم، ولخبطة في الزيت",
+     [
+      "كاسي وكاسيا: الاسمين قريبين، والريحة غير تمامًا. الكاسي زهر، والكاسيا قرفة صينية. واللي يزيدها لخبطة إن الفرنسيين كانوا يسمون الثنتين Cassie. [cas_ask] وسبتيموس بيس نبّه عليها في كتابه «فن العطور»، طبعة 1857: اللي ما عنده خبرة ينتبه لا يخلط بينهم. [cas_pie]",
+      "والزيت له قصة ثانية. في 1892 كتب جورج أسكنسون، وهو صاحب مصنع عطور، إن فيه زيت ينباع باسم «زيت الكاسي»، ويدخل فيه زهر البلاك كرنت، ثمرة سوداء صغيرة. والسبب إن ريحة الزهرتين قريبة. [cas_ask] واليوم موقع ScenTree ينبّه إن الكاسي ممكن تنضاف له خلطة ريحتها بلاك كرنت. [cas_st] يعني سالفة البلاك كرنت مع الكاسي لها أكثر من 100 سنة."
+     ]
+    ],
+    [
+     "من حديقة كاردينال إلى حقول مصر",
+     [
+      "في 1611 نبتت في روما بذور جاية من سانتو دومينغو، في البحر الكاريبي. [cas_bell] كانت في حديقة الكاردينال أودواردو فارنيزي، ومن اسمه جا اسم الشجرة العلمي: farnesiana. [cas_bell][cas_st]",
+      "واسم فارنيزي وصل لمختبرات العطور بعد: مادة الفارنيسول تسمّت على هالشجرة لأنهم لقوها في خلاصة زهرها، حسب دار العطور Première Peau. [cas_pp]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1625",
+        "توبياس ألديني يوصف الشجرة وهي في حديقة فارنيزي، وكان من أول اللي وصفوا بالتفصيل أكاسيا جاية من الأمريكتين. [cas_bell]"
+       ],
+       [
+        "1825",
+        "تبدأ زراعتها للعطور في جنوب فرنسا، وبعدها تنتشر بين كان وغراس. [cas_flu]"
+       ],
+       [
+        "1911",
+        "في هالسنين كانت فرنسا والجزائر تجمع 150 ألف كيلو زهر في السنة، حسب كتاب «الزيوت الطيّارة». [cas_gil]"
+       ],
+       [
+        "1987",
+        "دانوتا أنونيس، كيميائية وصانعة عطور، تكتب إن إنتاجها نزل في جنوب فرنسا، وإنها صارت تنزرع في مصر والجزائر والمغرب. [cas_an]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "شوكها يحرس، وزهرها ينقطف باليد",
+     [
+      "شوكة هالشجرة ممكن توصل 5 سنتي. [cas_pro] وفي مصر استفادوا منها: يزرعونها سور حول الحقول عشان يحميها. [cas_dsm] والزهر ينقطف باليد، [cas_dsm] وما يقطفونه وهو مبلول. [cas_pro]",
+      "والتقطير ما يستاهل معه، لأن الزيت اللي فيه قليل مرة. [cas_flu] فكانوا زمان يحطونه في شحم دافي يشرب ريحته، ثم يشيلون الذابل ويحطون زهر جديد، 8 إلى 10 مرات. [cas_pie] واليوم يسحبون الريحة بمذيب ثم ينقّونها بالكحول. وكيلو الخلاصة الواحد يبي تقريبًا 500 كيلو من الزهر والورق، حسب شركة IFF. [cas_iff]",
+      "والمفاجأة في اللون: الزهر أصفر، والخلاصة مو صفراء. خلاصة زمان، اللي سحبوها من الشحم بالكحول، وصفها بيس بإن لونها أخضر حلو. [cas_pie] وخلاصة اليوم بنية، [cas_st] ومايلة شوي للأخضر حسب Première Peau. [cas_pp]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين الكاسي والميموزا؟",
+     "شجرتين قرايب، وتلقى اسم أكاسيا على الثنتين، مثل ما تكتب مدونة العطور Bois de Jasmin. [cas_bj] تعرفهم من الشوك: شجرة الكاسي فيها شوك، وشجرة الميموزا ما فيها. وفي الشم الكاسي أخضر وأعمق وأثقل، والبودرة في الميموزا أكثر شوي. [cas_st]"
+    ],
+    [
+     "هل ينفع أزرع شجرته في الحوش؟",
+     "تمشي في أي تربة تقريبًا وتبي موية كثيرة في الصيف. بس احسب المساحة: طولها من 4 إلى 6 متر، وعرضها من 6 إلى 8. [cas_sp] وانتبه لشوكها. [cas_pro]"
+    ],
+    [
+     "وين ألقاه في العطور؟",
+     "ابحث عن كلمة <bdi dir=\"ltr\">Cassie</bdi> في وصف العطر، مو <bdi dir=\"ltr\">Cassia</bdi>. دار Frédéric Malle عندها عطر على اسمه، Une Fleur de Cassie، وتحط الكاسي في قلبه مع الميموزا. [cas_fm]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "العنبر",
+     "lexicon/ambergris"
+    ],
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ],
+    [
+     "من المعجم",
+     "الكادي",
+     "lexicon/kadi"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Cassie: Scent of a Tree Called Fitna | Notat",
+   "desc": "A thorny tree grown in Saudi Arabia, where it is called anbar and fitna, gives perfumery its cassie. Its smell, and how it differs from cassia and mimosa.",
+   "alt": "Cassie flowers: small yellow balls on their branch",
+   "short": "Cassie is a dense scented extract of the flowers of a thorny tree, Vachellia farnesiana. [cas_st] The tree comes from the Americas, [cas_kew] and in Saudi Arabia it is called talh anbari, anbar and fitna. [cas_sp] Its flowers are small yellow balls, [cas_an] and their extract smells of flowers, honey and powder, [cas_iff] close to mimosa but deeper and heavier, with a leathery note. [cas_st]",
+   "scent": "Flowers, honey and powder, with something green and leathery [cas_iff][cas_st]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A tree at home here, with three names",
+     [
+      "The nursery at King Khalid airport in Riyadh grows a tree with three names: talh anbari, anbar and fitna. [cas_sp] Perfumers know its flowers by a fourth: cassie. [cas_st] Why fitna, an Arabic word for allure? We found no reliable answer.",
+      "It blooms pale yellow in spring, and the flowers are known for their sweet smell. [cas_sp] Each yellow ball you see on it is not one flower. It is 50 to 60 tiny flowers packed together. [cas_pro]",
+      "Anbar, the Arabic word for ambergris, is here the name of a tree, [cas_sp] not the ambergris that comes from the sea. And the tree is a guest: it is native to the Americas, Texas included, and reached Saudi Arabia later, according to Kew. [cas_kew]",
+      "The smell can reach the road. An article from the Native Plant Society of Texas says there were so many trees that its writer caught the scent just driving past. [cas_np]"
+     ]
+    ],
+    [
+     "A mix-up in the name, another in the oil",
+     [
+      "Cassie and cassia: the names are close, the smells nothing alike. Cassie is a flower; cassia is Chinese cinnamon. To make it worse, the French once called both of them Cassie. [cas_ask] Septimus Piesse gave a warning in the 1857 edition of The Art of Perfumery: if you are new to this, do not mix them up. [cas_pie]",
+      "The oil has a story of its own. In 1892 George Askinson, a perfume manufacturer, wrote of an oil sold as “oil of cassie” that was prepared with the flowers of blackcurrant, a small dark berry, because the two flowers smell alike. [cas_ask] Today ScenTree warns that cassie may be altered with a blackcurrant-scented blend. [cas_st] Blackcurrant has been shadowing cassie for more than 100 years."
+     ]
+    ],
+    [
+     "From a cardinal's garden to the fields of Egypt",
+     [
+      "In 1611 seeds from Santo Domingo, in the Caribbean, sprouted in Rome. [cas_bell] They were in the garden of Cardinal Odoardo Farnese, and his name lives on in the tree's scientific one: farnesiana. [cas_bell][cas_st]",
+      "The Farnese name reached the perfume laboratory too: the compound farnesol was named after this tree because it was found in the essence of its flowers, says the perfume house Première Peau. [cas_pp]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1625",
+        "Tobias Aldini describes the tree in the Farnese garden, one of the first detailed accounts of an acacia from the Americas. [cas_bell]"
+       ],
+       [
+        "1825",
+        "Growing it for perfume begins in southern France, and later spreads between Cannes and Grasse. [cas_flu]"
+       ],
+       [
+        "1911",
+        "In these years France and Algeria gathered 150 thousand kilos of flowers a year, says the book The Volatile Oils. [cas_gil]"
+       ],
+       [
+        "1987",
+        "Danuta Anonis, a chemist and perfumer, writes that production has fallen in southern France and that the tree is now grown in Egypt, Algeria and Morocco. [cas_an]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Thorns on guard, flowers picked by hand",
+     [
+      "A thorn on this tree can reach 5 centimetres. [cas_pro] Egypt has put them to use: the trees are planted as a hedge to protect the fields. [cas_dsm] The flowers are picked by hand, [cas_dsm] and never while they are wet. [cas_pro]",
+      "Distilling is hardly worth it, because the flowers hold so little oil. [cas_flu] So in the old days they went into warm fat, which drank up the smell; the spent flowers were taken out and fresh ones added, 8 to 10 times. [cas_pie] Today a solvent draws out the scent and alcohol purifies it. Each kilo of extract takes about 500 kilos of flowers and leaves, according to the supplier IFF. [cas_iff]",
+      "The surprise is the colour: the flowers are yellow, the extract is not. The old one, drawn out of the fat with alcohol, was a beautiful green in Piesse's words. [cas_pie] Today's is brown, [cas_st] with a greenish tinge according to Première Peau. [cas_pp]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How does cassie differ from mimosa?",
+     "They are related trees, and you will find the name acacia on both, as in the perfume blog Bois de Jasmin. [cas_bj] Thorns tell them apart: cassie has them, mimosa does not. On the nose cassie is greener, deeper and heavier, while mimosa is slightly more powdery. [cas_st]"
+    ],
+    [
+     "Can I grow the tree in my yard?",
+     "It manages in almost any soil and wants plenty of water in summer. Allow for its size, though: 4 to 6 metres tall and 6 to 8 wide. [cas_sp] And mind the thorns. [cas_pro]"
+    ],
+    [
+     "Where can I find it in perfume?",
+     "Look for the word <bdi dir=\"ltr\">Cassie</bdi>, not <bdi dir=\"ltr\">Cassia</bdi>, in a perfume's description. The house Frédéric Malle has a perfume named after it, Une Fleur de Cassie, with cassie at its heart beside mimosa. [cas_fm]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Ambergris",
+     "lexicon/ambergris"
+    ],
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
+    ],
+    [
+     "From the lexicon",
+     "Kadi",
+     "lexicon/kadi"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "osmanthus": {
+  "srcs": [
+   "osm_kew",
+   "osm_ppo",
+   "osm_iff",
+   "osm_dsm",
+   "osm_saud",
+   "osm_olive",
+   "osm_scg",
+   "osm_bio",
+   "osm_pp",
+   "osm_bee",
+   "osm_but",
+   "osm_mq",
+   "osm_cli",
+   "osm_asi",
+   "osm_mur",
+   "osm_fu",
+   "osm_clim",
+   "osm_jae",
+   "osm_tea"
+  ],
+  "origin": [
+   "من الهملايا إلى الهند الصينية وجنوب اليابان [osm_kew]",
+   "From the Himalaya to Indo-China and southern Japan [osm_kew]"
+  ],
+  "ar": {
+   "title": "الأوسمانثوس: زهرة ريحتها مشمش | معجم نوتات",
+   "desc": "الأوسمانثوس زهرة صينية صغيرة من عايلة الزيتون، ريحتها مشمش. ليه يبعد عنها النحل، وكم زهرة يحتاج الكيلو، وكيف كانت معطر دورات المياه في اليابان.",
+   "alt": "زهر أوسمانثوس صغير على غصن بورق أخضر",
+   "short": "الأوسمانثوس شجيرة أو شجرة من عايلة الزيتون، اسمها العلمي Osmanthus fragrans، وموطنها من الهملايا إلى الهند الصينية وجنوب اليابان. [osm_kew] زهرتها صغيرة وريحتها قوية. [osm_ppo] وأهل العطور يطلّعون منها بالمذيبات خلاصة مركّزة اسمها المطلق، [osm_iff] ريحتها مشمش مجفف وزهر أبيض، وتحتهم لمسة جلد مدبوغ. [osm_dsm]",
+   "scent": "مشمش مجفف وزهر أبيض، وتحتهم جلد مدبوغ [osm_dsm]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "من أهل الزيتون، وريحتها مشمش",
+     [
+      "في الجوف قرابة 18 مليون شجرة زيتون. [osm_saud] والزيتون [osm_olive] له أخت في الصين من نفس العايلة: الأوسمانثوس، [osm_kew] ومن أسمائها «الزيتون الحلو». [osm_ppo]",
+      "بس ريحتها تاخذك لمكان ثاني: مشمش مجفف، وشوي شاي. [osm_iff] والمشمش هنا مو مجرد تشبيه. فيها مادة اسمها غاما ديكالاكتون، وهي نفسها من المواد اللي تعطي المشمش والخوخ ريحتهم. [osm_scg]"
+     ]
+    ],
+    [
+     "21 مليون زهرة في كيلو واحد",
+     [
+      "في سبتمبر وأكتوبر المزارعين في الصين يضربون الشجر عشان ينزل الزهر، [osm_bio] بعصي طويلة. [osm_pp] والكيلو الواحد من المطلق يحتاج قرابة 21 مليون زهرة، يعني 930 كيلو زهر، حسب شركة العطور dsm-firmenich. [osm_dsm] وشركة IFF قريبة منها: 1000 كيلو. [osm_iff] أما دار العطور Premiere Peau فتقول 3000 كيلو، [osm_pp] وما نعرف سبب الفرق.",
+      "والزهر يذبل بسرعة، فيحطونه كم أسبوع في موية مالحة. [osm_pp] يعني مثل ما نحفظ الزيتون. ودار Premiere Peau تقول إنه يتخمّر فيها، ومن هنا تطلع لمسة الجلد المدبوغ في العطر. [osm_ppo]"
+     ]
+    ],
+    [
+     "ريحة قوية، والنحل ما يبيها",
+     [
+      "تتوقع زهرة بهالريحة تكون مليانة نحل. لكن باحثين في الصين راقبوها ولقوا النحل يروح للزهور اللي حولها ويتركها. ثم أخذوا مادتين من ريحتها وحطوهم على زهرة ثانية، فتركها النحل هي الثانية. [osm_bee]",
+      "واللي يلقّحها حشرة اسمها التربس، طولها من 1 إلى 2 ملم. ووحدة من المواد اللي تبعد النحل هي نفسها اللي تجذب التربس. [osm_bee] وحتى فراشة الملفوف البيضاء تبعد عنها، ومن اللي يبعدها مادة الخوخ والمشمش نفسها. [osm_but]"
+     ]
+    ],
+    [
+     "شجرة القمر في الصين، ومعطر دورات المياه في اليابان",
+     [
+      "في الأسطورة الصينية فيه شجرة أوسمانثوس ضخمة على القمر. عملاق اسمه وو قانغ محكوم عليه يقطعها، وكل ما ضربها رجعت مثل ما كانت، فيقعد يقطع للأبد. [osm_mq] ومدينة غويلين معنى اسمها «غابة الأوسمانثوس». [osm_cli]",
+      "وفي اليابان لها قصة ثانية. كانوا يزرعونها جنب دورات المياه القديمة عشان تغطي الريحة، لين صار من أسمائها «زهرة دورة المياه». وفي 1978 نزل معطر دورات مياه بريحتها، وبقت أشهر ريحة لهالمعطرات 20 سنة. واليوم رجعت عند الشباب هناك في العطور وكريمات اليد. [osm_asi]",
+      "وأوسمانثوس الحدايق في اليابان ما يثمر. والسبب، حسب موظفي حديقة مورين آن اليابانية، إن اللي وصل من الصين قديم كان الشجر الذكر بس. [osm_mur]"
+     ]
+    ],
+    [
+     "البرد يساعدها تتفتح",
+     [
+      "أربع درجات تفرق مع هالزهرة. باحثين جربوا صنف منها: عند 19 درجة قربت البراعم من التفتح خلال 6 أيام، وعند 23 درجة وقفت مكانها. [osm_fu]",
+      "وعشان كذا الدفا الزايد ممكن يأخرها. هذا اللي توقعته دراسة على خمس مناطق في الصين إذا ارتفعت الحرارة مع تغيّر المناخ. [osm_clim]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل كل الناس يشمون الأوسمانثوس بنفس الشكل؟",
+     "يمكن لا. من مواده البيتا أيونون، [osm_bee] وهي مادة ناس يشمونها زهر، وناس شمّهم لها أضعف يقولون ريحتها حامضة أو حادة. والسبب جين مسؤول عن مستقبل شم في الأنف، حسب دراسة فحصت قرابة 200 شخص. الدراسة على المادة لحالها، مو على الزهرة. [osm_jae]"
+    ],
+    [
+     "كيف ياخذ الشاي ريحة الأوسمانثوس؟",
+     "يخلطون الزهر مع الشاي ويتركونه يشرب الريحة. في دراسة على شاي لونغ جينغ الأخضر، كانت نسبة الزهر 15٪ والمدة 16 ساعة. بعدها يغربلون الزهر، وينشف الشاي على حرارة 80 درجة. [osm_tea]"
+    ],
+    [
+     "وش معنى اسم أوسمانثوس؟",
+     "كلمتين يونانيتين: osma يعني ريحة، وanthos يعني زهرة. [osm_pp]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الشاي",
+     "lexicon/tea"
+    ],
+    [
+     "من المعجم",
+     "الفل",
+     "lexicon/sambac"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Osmanthus: The Flower That Smells of Apricot | Notat",
+   "desc": "Osmanthus is a tiny Chinese flower of the olive family that smells of apricot. Why bees avoid it, and how it became Japan's toilet freshener.",
+   "alt": "Small osmanthus flowers on a branch with green leaves",
+   "short": "Osmanthus is a shrub or tree of the olive family, Osmanthus fragrans, native from the Himalaya to Indo-China and southern Japan. [osm_kew] Its flower is small and strongly scented. [osm_ppo] Perfumers use solvents to draw from it a concentrated extract called the absolute, [osm_iff] which smells of dried apricot and white flowers over a touch of leather. [osm_dsm]",
+   "scent": "Dried apricot and white flowers over leather [osm_dsm]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A cousin of the olive that smells of apricot",
+     [
+      "Al-Jouf, in northern Saudi Arabia, has about 18 million olive trees. [osm_saud] The olive [osm_olive] has a relative in China from the same family: osmanthus, [osm_kew] also known as sweet olive. [osm_ppo]",
+      "Its smell takes you elsewhere: dried apricot, and a little tea. [osm_iff] The apricot is more than a comparison. The flower holds a compound called gamma-decalactone, one of those that give apricots and peaches their own smell. [osm_scg]"
+     ]
+    ],
+    [
+     "21 million flowers in one kilo",
+     [
+      "In September and October farmers in China beat the trees to bring down the blossom, [osm_bio] using long poles. [osm_pp] One kilo of absolute takes about 21 million flowers, or 930 kilos of them, according to the perfume company dsm-firmenich. [osm_dsm] The company IFF is close: 1000 kilos. [osm_iff] The perfume house Premiere Peau says 3000 kilos, [osm_pp] and we do not know why they differ.",
+      "The flowers wilt fast, so they are kept in salt water for a few weeks, [osm_pp] much as we keep olives. Premiere Peau says they ferment there, and that this is where the leathery touch in perfume comes from. [osm_ppo]"
+     ]
+    ],
+    [
+     "A strong scent that bees do not want",
+     [
+      "You would expect a flower this fragrant to be full of bees. Researchers in China watched it and found honeybees visiting the flowers around it and leaving it alone. They then put two compounds from its scent on another flower, and the bees left that one too. [osm_bee]",
+      "It is pollinated by thrips, insects 1 to 2 mm long. One of the compounds that keep bees away is the very one that draws the thrips in. [osm_bee] The white cabbage butterfly stays away too, and one of the things that repels it is that very peach and apricot compound. [osm_but]"
+     ]
+    ],
+    [
+     "A tree on the moon in China, a toilet freshener in Japan",
+     [
+      "In Chinese legend a giant osmanthus tree grows on the moon. A giant named Wu Gang is sentenced to cut it down, and each time he strikes, it recovers, so he goes on cutting for ever. [osm_mq] The name of the city of Guilin means “forest of osmanthus”. [osm_cli]",
+      "In Japan it has another story. People planted it beside old-style toilets to cover the smell, until one of its names was “toilet flower”. In 1978 a toilet freshener with its scent came out, and for 20 years it was the best-known smell of such fresheners. Today it is back among young people there, in perfumes and hand creams. [osm_asi]",
+      "Garden osmanthus in Japan bears no fruit. The reason, say the staff of Murin-an, a Japanese garden, is that only male trees were brought from China long ago. [osm_mur]"
+     ]
+    ],
+    [
+     "Cool weather helps it open",
+     [
+      "Four degrees make a difference to this flower. Researchers tested one cultivar: at 19 degrees the buds moved closer to opening within 6 days; at 23 degrees they stayed where they were. [osm_fu]",
+      "So too much warmth might delay it. That is what a study of five places in China expects if temperatures rise with climate change. [osm_clim]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does everyone smell osmanthus the same way?",
+     "Perhaps not. One of its compounds is beta-ionone, [osm_bee] which some people smell as floral, while people who are less sensitive to it call it sour or pungent. The cause is the gene for a smell receptor in the nose, according to a study that tested nearly 200 people. It tested the compound itself, not the flower. [osm_jae]"
+    ],
+    [
+     "How does tea take on the scent of osmanthus?",
+     "The flowers are mixed with the tea and left until it soaks up the smell. In a study of green Longjing tea, flowers were used at 15% for 16 hours. They are then sieved out and the tea is dried at 80 degrees. [osm_tea]"
+    ],
+    [
+     "What does the name osmanthus mean?",
+     "Two Greek words: osma, smell, and anthos, flower. [osm_pp]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Tea",
+     "lexicon/tea"
+    ],
+    [
+     "From the lexicon",
+     "Sambac jasmine",
+     "lexicon/sambac"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "ambroxan": {
+  "srcs": [
+   "amb_sc",
+   "amb_ch",
+   "amb_kao",
+   "amb_kl",
+   "amb_os",
+   "amb_cc",
+   "amb_nc",
+   "amb_pl",
+   "amb_kw",
+   "amb_pa",
+   "amb_aj",
+   "amb_md",
+   "amb_es",
+   "amb_di",
+   "amb_rc",
+   "amb_ce",
+   "amb_ds",
+   "amb_cb",
+   "amb_c21"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">(3aR,5aS,9aS,9bR)-3a,6,6,9a-tetramethyldodecahydronaphtho[2,1-b]furan</bdi> [amb_cb]",
+    "(3aR,5aS,9aS,9bR)-3a,6,6,9a-tetramethyldodecahydronaphtho[2,1-b]furan [amb_cb]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">6790-58-5</bdi> [amb_sc]",
+    "6790-58-5 [amb_sc]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₁₆H₂₈O</bdi> [amb_cb]",
+    "C₁₆H₂₈O [amb_cb]"
+   ],
+   [
+    "الاسم التجاري وصاحبه",
+    "Trade name and owner",
+    "<bdi dir=\"ltr\">Ambroxan®</bdi>، شركة Kao اليابانية [amb_kao]",
+    "Ambroxan®, the Japanese company Kao [amb_kao]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "رقائق بيضاء [amb_kl]",
+    "White flakes [amb_kl]"
+   ],
+   [
+    "كيف يُصنع",
+    "How it is made",
+    "من السكلاريول اللي في المريمية المتصلبة، أو من قصب السكر [amb_sc]",
+    "From the sclareol in clary sage, or from sugar cane [amb_sc]"
+   ]
+  ],
+  "ar": {
+   "title": "الأمبروكسان: بديل العنبر ونبتة شركة الدخان | معجم نوتات",
+   "desc": "مادة ريحتها دافية ونظيفة، وممكن تبدأ من حقل يقول واحد من مزارعينه إن ريحته جوارب وسخة. كيف وصل بديل العنبر من شركة دخان إلى غسيلك وعطرك.",
+   "alt": "بلورات بيضاء من الأمبروكسان وجنبها قطعة صغيرة من العنبر",
+   "short": "الأمبروكسان مادة مصنّعة ريحتها دافية: خشب ومسك ولمسة عنبر. [amb_ch] وهي أهم شي في ريحة العنبر الخام، الكنز اللي يطلع من الحوت. [amb_ch] بس اليوم يصنعونها من نبتة قريبة من الميرمية، أو من السكر. [amb_sc] وتلقاها في العطور وفي منتجات البيت مثل صابون الغسيل، [amb_kao][amb_cc] لأن ريحتها تثبت وتطوّل. [amb_sc]",
+   "scent": "خشب وعنبر، ومعها تبغ ومسك ودفء ترابي، بوصف كيميائيين من Givaudan [amb_ch]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة الغسيل اللي تبقى في الدولاب",
+     [
+      "تفتح دولابك بعد أسبوع، ولسه في الملابس ريحة الغسيل. في أمريكا هذا مقصود. تقول مجلة Our State إن شركات الصابون اشترطت على نفسها إن الريحة تقعد 14 يوم بعد ما تدخل الملابس الدولاب. [amb_os]",
+      "والسبب مضحك. شالوا من الصابون مادة تضر الأنهار، اسمها الفوسفات، وحطوا مكانها إنزيمات. فصار الغسيل النظيف ريحته جوارب وسخة، وبدوا يعطّرون الصابون عشان يغطونها. [amb_os] والأمبروكسان من المواد اللي تنفع هنا: شركة Kao اليابانية، وهي تصنعه، تقول إنه يدخل في منتجات البيت وفي العطور الفاخرة. [amb_kao]",
+      "وكيميائيين من Givaudan، وهي شركة ثانية تصنعه، يقولون إنه في قرابة 30٪ من كل التركيبات العطرية في العالم. [amb_ch] يعني ممكن تكون لابسه الحين وما تدري."
+     ]
+    ],
+    [
+     "ريحة الحقل: جوارب ولا فلوس؟",
+     [
+      "في ولاية كارولاينا الشمالية بأمريكا حقول بيضا وبنفسجية من نبتة اسمها المريمية المتصلبة، [amb_os] وهي بنت عم الميرمية. [amb_kw] شكلها حلو، بس الريحة قصة ثانية. واحد من المزارعين وصفها لمجلة Our State بغرفة قطوتها ما تعرف مكان الرمل، أو بجوارب وسخة. [amb_os]",
+      "وتنقل مجلة Carolina Country عن المزارعين إن فيه مسافرين للبحر يعجبهم شكل الزهر، فياخذون منه باقة في السيارة، ثم يرمونها قبل ما يوصلون من قوة الريحة. [amb_cc] وعند أهل المنطقة نكتة: وش ريحتها؟ فلوس! [amb_os] ومع هذا فيه ناس يحبون ريحتها ويشوفونها زهرية. [amb_nc]",
+      "الكنز في الكأس الأخضر اللي حول الزهرة: بلورات دقيقة من مادة اسمها السكلاريول. [amb_pl] وفي موسم الحصاد ممكن توصل المصنع 400 شاحنة منها في يوم واحد. [amb_os] وبعدها يتحول السكلاريول بالكيمياء إلى أمبروكسان. [amb_sc]"
+     ]
+    ],
+    [
+     "زرعوها للدخان، ونجحت في العطر",
+     [
+      "تقول مجلة Our State إن شركة الدخان الأمريكية R. J. Reynolds خافت في بداية الستينات من نقص نوع من التبغ اسمه الشرقي. فأرسلت علماء نبات يدورون العالم على بديل، ولقوه في المريمية المتصلبة. [amb_os] زرعوها وبنوا لها مصنع، لكن النقص ما صار، وانقفل المصنع بعد سنوات قليلة. [amb_os]",
+      "وعام 1972 منعت أمريكا استخدام العنبر، فزاد الطلب على البديل. وفي السبعينات طلبت شركة ألمانية من شركة الدخان تزرع النبتة من جديد، [amb_os] عشان تاخذ منها مادة الأمبروكسان الخام. [amb_cc] وبعد العطور، وصلت المادة لصابون الغسيل والمنعم. [amb_cc]",
+      "والمزارعين استفادوا. مايك باريش كان عايش على التبغ، ولما تركه عوّضته هالنبتة، وقال إنه فرح مرة لما طلع من التبغ. بس في 2018 قال إن المساحة المزروعة نقصت لأول مرة من 30 سنة، والمصنع يقول إن المحصول صار أكثر من الحاجة. [amb_cc]"
+     ]
+    ],
+    [
+     "من بطن الحوت إلى قصب السكر",
+     [
+      "عام 2021 لقى صيادين يمنيين حوت ميت يطفو في خليج عدن، وجثته ريحتها كريهة وقوية. فتحوه، ولقوا في بطنه 127 كيلو عنبر تساوي ثروة. [amb_aj] وحتى هالكنز ما تطلع ريحته الحلوة على طول: فيه مادة بدون ريحة، تتأكسد مع الوقت ويطلع منها الأمبروكسان. [amb_ch]",
+      "واليوم فيه طريق ثالث غير الحوت والحقل: خميرة تتغذى على السكر، ثم إنزيم يكمّل الشغل، وتنزل المادة بلورات جاهزة. [amb_ch] وتقدّر Givaudan إن الكيلو بهالطريقة ياخذ أرض أقل 100 مرة من طريقة المريمية. [amb_ch] وdsm-firmenich تقول إن عندها نسخة من تخمير قصب السكر. [amb_ds]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1950",
+        "أول تصنيع منشور لنفس المادة من السكلاريول. [amb_ch]"
+       ],
+       [
+        "1962",
+        "شركة R. J. Reynolds تاخذ براءة اختراع لطريقة تستخرج السكلاريول، وهدفها إضافات للتبغ. وكانت طالبتها من 1959، يعني شغلها على النبتة بدا قبل الستينات. [amb_pa]"
+       ],
+       [
+        "السبعينات",
+        "اسم Ambroxan ينزل السوق. [amb_kl]"
+       ],
+       [
+        "2016",
+        "كيميائيين Givaudan ينشرون طريقة السكر والإنزيم. [amb_ch]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "مو كل أنف يشمه مثل الثاني",
+     [
+      "فيه عطور ما فيها إلا هو. دار Juliette Has a Gun سوّت عطر من نوتة وحدة وسمّته Not A Perfume، يعني «مو عطر». ومؤسسها رومانو ريتشي يسمّيه عطر ثلاثي الأبعاد: تحط أنفك عليه ما تشمه، بس تحس إن له حجم حولك. [amb_md] وعطر Molecule 02 أمبروكسان وكحول وشوية ماء وبس. [amb_es] ويمكن إنك شميته في عطر Sauvage، لأن دار ديور تقول إنه من المكونات اللي يقوم عليها العطر. [amb_di]",
+      "وعام 2025 لقى باحثين من شركة Kao وجامعة ديوك «مستقبِل شم» في الأنف يستجيب له، يعني مثل قفل صغير مفتاحه هالريحة. جرّبوا المادة في اليابان على 31 شخص. اللي ما يشتغل عندهم هالمستقبِل أغلبهم شمّوها، لكنها عجبتهم أقل. [amb_rc] واثنين ما شمّوها أبد حتى بأقوى تركيز. [amb_rc] فإذا صاحبك يمدح ريحة وأنت ما تلقى فيها شي، ممكن يكون الفرق في الأنف مو في الذوق."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين الأمبروكسان والعنبر؟",
+     "العنبر كتلة تتكوّن في أمعاء حوت العنبر، والأمبروكسان مادة وحدة من ريحته. [amb_ch] وفي العطور ما يستخلصونه من الحوت، يصنعونه. [amb_sc]"
+    ],
+    [
+     "Ambroxan وAmbrox وAmbrofix وCetalox، نفس الشي؟",
+     "قريبة جدًا من بعض: أسماء شركات لنفس المادة. [amb_sc] Ambroxan من Kao، [amb_kao] وAmbrofix من Givaudan ومصدره السكر، [amb_ch] وAmbrox [amb_ds] وCetalox [amb_ce] من dsm-firmenich. والفرق إن الجزيء له شكلين متعاكسين، مثل يدك اليمين واليسار. وأغلب العطور تستخدم شكل واحد منهم، والنوع اللي اسمه Ambrox DL فيه الاثنين. [amb_sc]"
+    ],
+    [
+     "الأمبروكسان طبيعي ولا مصنّع؟",
+     "موجود في الطبيعة داخل العنبر، لكن اللي في عطرك مصنّع، وبدايته نبتة أو سكر. [amb_sc] وكيميائيين Givaudan يقولون عن مادتهم إن الطريقتين تعطي نفس الريحة. [amb_c21]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "العنبر",
+     "lexicon/ambergris"
+    ],
+    [
+     "من المعجم",
+     "التوباكو",
+     "lexicon/tobacco"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Ambroxan: A Tobacco Firm's Plant, a Whale's Scent | Notat",
+   "desc": "It smells warm and clean, yet may start in a field one farmer compares to dirty socks. How this ambergris substitute went from a tobacco firm to your wash.",
+   "alt": "White crystals of Ambroxan beside a small piece of ambergris",
+   "short": "Ambroxan is a synthetic with a warm smell of wood, amber and musk. [amb_ch] It is the main part of the smell of raw ambergris, the treasure that comes from the whale. [amb_ch] Today, though, it is made from a plant related to sage, or from sugar. [amb_sc] It goes into perfumes and household products such as laundry detergent, [amb_kao][amb_cc] because its smell lasts. [amb_sc]",
+   "scent": "Wood and amber, with tobacco, musk and an earthy warmth, say Givaudan chemists [amb_ch]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The laundry smell that stays in the wardrobe",
+     [
+      "You open your wardrobe after a week and the clothes still smell of the wash. In America that is on purpose. Detergent companies, says Our State magazine, set themselves a standard: the scent should last 14 days after the clothes go into the closet. [amb_os]",
+      "The reason is funny. They took phosphates, which harm rivers, out of the detergent and put enzymes in their place. Clean laundry then smelled of dirty socks, so they began to scent the detergent to cover it. [amb_os] Ambroxan is one of the materials that suits this job: the Japanese company Kao, which makes it, says it goes into household products as well as luxury perfumes. [amb_kao]",
+      "Chemists at Givaudan, another company that makes it, say it is in about 30% of all fragrance creations in the world. [amb_ch] So you may be wearing it right now without knowing."
+     ]
+    ],
+    [
+     "The smell of the field: socks or money?",
+     [
+      "In the American state of North Carolina there are white and purple fields of a plant called clary sage, [amb_os] a cousin of kitchen sage. [amb_kw] They look lovely, but the smell is another story. One of the farmers described it to Our State magazine as a room whose cat has never found the litter tray, or as dirty socks. [amb_os]",
+      "Farmers, says Carolina Country magazine, tell of travellers to the coast who love the look of the flowers and take a bunch along in the car, then get rid of it before they arrive because the smell is so strong. [amb_cc] The locals have a joke: what does it smell of? Money! [amb_os] Still, some people like the smell and find it floral. [amb_nc]",
+      "The treasure is in the green cup around the flower: tiny crystals of a substance called sclareol. [amb_pl] In harvest season as many as 400 truckloads can reach the factory in a single day. [amb_os] Chemistry then turns the sclareol into Ambroxan. [amb_sc]"
+     ]
+    ],
+    [
+     "Planted for cigarettes, a success in perfume",
+     [
+      "Our State magazine says the American tobacco company R. J. Reynolds feared, in the early sixties, a shortage of a kind of tobacco called Oriental. It sent botanists around the world to look for a stand-in, and they found it in clary sage. [amb_os] They planted it and built a factory for it, but the shortage never came, and the factory closed after a few years. [amb_os]",
+      "In 1972 America banned the use of ambergris, which raised demand for a substitute. In the seventies a German company asked the tobacco company to grow the plant again, [amb_os] for the raw material of Ambroxan. [amb_cc] After perfume, the material reached detergent and fabric softener too. [amb_cc]",
+      "The farmers gained too. Mike Parrish used to live off tobacco, and when he left it this plant made up for it. He said he was very happy to be out of tobacco. But in 2018 he said the planted area had shrunk for the first time in 30 years, and the factory said the harvest had become more than was needed. [amb_cc]"
+     ]
+    ],
+    [
+     "From the whale's belly to sugar cane",
+     [
+      "In 2021 Yemeni fishermen found a dead whale floating in the Gulf of Aden, its carcass giving off a strong, foul smell. They cut it open and found 127 kilos of ambergris in its belly, worth a fortune. [amb_aj] Even this treasure does not give off its lovely smell right away: it holds a substance with no smell, which oxidises over time and turns into Ambroxan. [amb_ch]",
+      "Today there is a third way besides the whale and the field: yeast feeds on sugar, then an enzyme finishes the job, and the material drops out as ready crystals. [amb_ch] Givaudan estimates that a kilo made this way needs 100 times less land than the clary sage route. [amb_ch] And dsm-firmenich says it has a version made by fermenting sugar cane. [amb_ds]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1950",
+        "First published synthesis of the same substance from sclareol. [amb_ch]"
+       ],
+       [
+        "1962",
+        "R. J. Reynolds is granted a patent on a way to extract sclareol, with tobacco additives in mind. It had applied in 1959, so its work on the plant began before the sixties. [amb_pa]"
+       ],
+       [
+        "The seventies",
+        "The name Ambroxan reaches the market. [amb_kl]"
+       ],
+       [
+        "2016",
+        "Givaudan chemists publish the sugar and enzyme route. [amb_ch]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Not every nose smells it the same way",
+     [
+      "Some perfumes contain nothing else. The house Juliette Has a Gun made a perfume from a single note and called it Not A Perfume. Its founder Romano Ricci calls it a perfume in three dimensions: with your nose right on it you miss it, yet it has volume around you. [amb_md] The perfume Molecule 02 is Ambroxan, alcohol and a little water, and that is all. [amb_es] You may have smelled it in Sauvage, as the house of Dior says it is one of the materials the perfume rests on. [amb_di]",
+      "In 2025 researchers from the company Kao and Duke University found a “smell receptor” in the nose that responds to it, like a tiny lock that this smell opens. They tried the material in Japan on 31 people. Most of those whose receptor does not work could still smell it, but they liked it less. [amb_rc] Two people could not smell it at all, even at the strongest dose. [amb_rc] So if a friend praises a smell and you find nothing in it, the difference may be in the nose, not in taste."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is the difference between Ambroxan and ambergris?",
+     "Ambergris is a mass that forms in the gut of the sperm whale, and Ambroxan is a single substance from its smell. [amb_ch] For perfume it is not extracted from the whale; it is made. [amb_sc]"
+    ],
+    [
+     "Ambroxan, Ambrox, Ambrofix and Cetalox: are they the same?",
+     "They are very close: company names for the same material. [amb_sc] Ambroxan is from Kao, [amb_kao] Ambrofix is from Givaudan and starts from sugar, [amb_ch] and Ambrox [amb_ds] and Cetalox [amb_ce] are from dsm-firmenich. The difference is that the molecule has two opposite forms, like your right and left hands. Perfumes mostly use one of them, and the type called Ambrox DL holds both. [amb_sc]"
+    ],
+    [
+     "Is Ambroxan natural or synthetic?",
+     "It exists in nature inside ambergris, but what is in your perfume is synthetic, and it starts from a plant or from sugar. [amb_sc] Givaudan chemists say of their own material that both routes give the same smell. [amb_c21]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Ambergris",
+     "lexicon/ambergris"
+    ],
+    [
+     "From the lexicon",
+     "Tobacco",
+     "lexicon/tobacco"
     ]
    ]
   },

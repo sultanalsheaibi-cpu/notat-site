@@ -394,5 +394,32 @@
    "كرات صفراء، ريحتي بودرة وعسل",
    "Yellow balls that smell of powder and honey"
   ]
+ },
+ {
+  "id": "cassie",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهري أصفر، وشجرتي كلها شوك",
+   "Yellow flowers on a tree full of thorns"
+  ]
+ },
+ {
+  "id": "osmanthus",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرة صغيرة ريحتها مشمش، والنحل يتركها",
+   "A tiny apricot-scented flower that bees avoid"
+  ]
+ },
+ {
+  "id": "ambroxan",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "زرعوا نبتتي للدخان، وصرت بديل كنز الحوت",
+   "Grown for cigarettes, I replaced a whale's treasure"
+  ]
  }
 ]

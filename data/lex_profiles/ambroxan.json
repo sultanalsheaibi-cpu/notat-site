@@ -1,0 +1,98 @@
+{
+ "id": "ambroxan",
+ "src": [
+  [
+   "ScenTree (perfumery database): Ambroxan",
+   "https://www.scentree.co/en/Ambroxan%C2%AE.html"
+  ],
+  [
+   "Eichhorn et al. (Givaudan chemists, 2024), Sustainable (–)-Ambrox Production, CHIMIA 78, 468",
+   "https://www.chimia.ch/chimia/article/download/2024_468/2024_468/23673"
+  ],
+  [
+   "Kao (the maker): Ambroxan",
+   "https://chemical.kao.com/global/fragrances-and-aromas/products/ambroxan/"
+  ],
+  [
+   "Première Peau (perfume house): Ambroxan, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/ambroxan"
+  ],
+  [
+   "ChEBI: ambroxan (CHEBI:78307)",
+   "https://www.ebi.ac.uk/chebi/CHEBI:78307"
+  ],
+  [
+   "PCW (seller): Amberxan (Ambroxan)",
+   "https://directpcw.com/en/products/ambro-1"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Takase et al. (Kao and Duke University, 2025), An odorant receptor for a key odor constituent of ambergris, Communications Biology 8, 792",
+   "https://doi.org/10.1038/s42003-025-08229-y"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: بلورات أو رقائق بيضاء",
+  "The synthetic material itself: white crystals or flakes"
+ ],
+ "layers": null,
+ "lasting": [
+  "طويل جدًا. دار Première Peau تكتب 400 ساعة على ورقة الشم لمحلول مخفف 10٪، يعني قرابة 17 يوم. [4] وشركة Kao اللي تصنعه تكتب شهر، وما تشرح كيف قاسته. [3] وهالأرقام عن المادة، مو عن عطر على جلدك.",
+  "Very long. The perfume house Première Peau gives 400 hours on a smelling strip for a 10% solution, about 17 days. [4] Kao, the company that makes it, gives a month and does not explain how it was measured. [3] These figures are about the material, not about a perfume on your skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الأمبروكسايد (الأمبروكسان)",
+    "Ambroxide (Ambroxan)"
+   ],
+   "f": "C16H28O",
+   "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+   "d": [
+    "ريحته خشبية عنبرية، ومعها تبغ ومسك ولمسة حيوانية ودفء ترابي، بوصف كيميائيين من Givaudan. [2] وPremière Peau تتبعت ريحته مع الوقت: في البداية خضراء وفيها صنوبر وملوحة خفيفة، وبعد ساعات خشب ناشف فيه حلاوة، وبعد أيام دفا العنبر والمسك. [4]",
+    "It smells woody and ambery, with tobacco, musk, an animal touch and an earthy warmth, say Givaudan chemists. [2] Première Peau followed the smell over time: green at first, with pine and a light saltiness, then dry sweetish wood after a few hours, then the warmth of ambergris and musk after days. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-1 atom-0' d='M 150.2,84.9 L 150.7,84.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 147.9,81.8 L 148.9,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 145.6,78.8 L 147.0,77.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 143.4,75.7 L 145.2,74.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 141.1,72.6 L 143.4,71.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 138.8,69.6 L 141.6,67.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 136.5,66.5 L 139.7,64.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 134.2,63.5 L 137.9,61.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 131.9,60.4 L 136.1,57.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 129.6,57.4 L 134.3,54.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 127.3,54.3 L 132.4,51.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 125.0,51.3 L 130.6,47.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 122.7,48.2 L 128.8,44.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 152.5,87.9 L 175.2,43.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 175.2,43.9 L 224.7,41.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 224.7,41.6 L 251.4,83.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 251.4,83.2 L 228.7,127.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 228.7,127.2 L 179.3,129.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 179.3,129.6 L 156.6,173.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 156.6,173.6 L 107.1,175.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 107.1,175.9 L 80.4,134.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 80.4,134.3 L 103.1,90.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 103.1,90.3 L 68.2,55.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 68.2,55.1 L 24.0,77.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 24.0,77.3 L 30.2,117.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 78.5,137.6 L 78.0,137.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 76.6,140.9 L 75.7,140.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 74.8,144.3 L 73.4,143.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 72.9,147.6 L 71.1,146.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 71.1,150.9 L 68.8,149.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 69.2,154.3 L 66.4,152.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 67.3,157.6 L 64.1,155.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 65.5,160.9 L 61.8,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 63.6,164.3 L 59.5,161.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 61.8,167.6 L 57.1,164.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 59.9,171.0 L 54.8,167.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 58.1,174.3 L 52.5,170.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 56.2,177.6 L 50.2,173.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-5 atom-15' d='M 228.7,127.2 L 222.4,176.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-5 atom-16' d='M 228.7,127.2 L 276.0,142.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-6 atom-1' d='M 179.3,129.6 L 152.5,87.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-1' d='M 103.1,90.3 L 152.5,87.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-13 atom-9' d='M 39.5,127.6 L 80.4,134.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-19 atom-6 atom-17' d='M 179.3,129.6 L 186.0,108.8 L 192.4,112.1 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-20 atom-10 atom-18' d='M 103.1,90.3 L 107.7,68.4 L 114.4,71.0 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 174.1,46.1 L 175.2,43.9 L 177.7,43.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 222.2,41.7 L 224.7,41.6 L 226.0,43.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 250.1,81.2 L 251.4,83.2 L 250.3,85.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.7,171.4 L 156.6,173.6 L 154.1,173.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 109.6,175.8 L 107.1,175.9 L 105.8,173.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 70.0,56.8 L 68.2,55.1 L 66.0,56.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 26.2,76.2 L 24.0,77.3 L 24.3,79.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-13' d='M 25.1 126.3\nQ 25.1 122.9, 26.7 121.1\nQ 28.4 119.2, 31.5 119.2\nQ 34.6 119.2, 36.3 121.1\nQ 37.9 122.9, 37.9 126.3\nQ 37.9 129.7, 36.3 131.7\nQ 34.6 133.6, 31.5 133.6\nQ 28.4 133.6, 26.7 131.7\nQ 25.1 129.7, 25.1 126.3\nM 31.5 132.0\nQ 33.6 132.0, 34.8 130.6\nQ 36.0 129.1, 36.0 126.3\nQ 36.0 123.6, 34.8 122.2\nQ 33.6 120.8, 31.5 120.8\nQ 29.4 120.8, 28.2 122.2\nQ 27.0 123.5, 27.0 126.3\nQ 27.0 129.1, 28.2 130.6\nQ 29.4 132.0, 31.5 132.0\n' fill='currentColor'/>\n<path class='atom-17' d='M 188.9 93.2\nL 190.8 93.2\nL 190.8 99.2\nL 198.0 99.2\nL 198.0 93.2\nL 199.9 93.2\nL 199.9 107.3\nL 198.0 107.3\nL 198.0 100.8\nL 190.8 100.8\nL 190.8 107.3\nL 188.9 107.3\nL 188.9 93.2\n' fill='currentColor'/>\n<path class='atom-18' d='M 109.6 52.5\nL 111.5 52.5\nL 111.5 58.5\nL 118.6 58.5\nL 118.6 52.5\nL 120.5 52.5\nL 120.5 66.5\nL 118.6 66.5\nL 118.6 60.0\nL 111.5 60.0\nL 111.5 66.5\nL 109.6 66.5\nL 109.6 52.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الأنف يلقطه بكمية صغيرة جدًا: 0.3 جزء في المليار حسب ScenTree. [1] ومو كل الناس يشمونه بنفس الشكل. [11] ورسمة الجزيء من سجل ChEBI، وهو قاعدة بيانات أوروبية للمركّبات. [5]",
+  "The nose picks it up in a tiny amount: 0.3 parts per billion, says ScenTree. [1] And not everyone smells it the same way. [11] The drawing of the molecule follows the record in ChEBI, a European database of compounds. [5]"
+ ],
+ "price": {
+  "fig": "€915",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "PCW (بلورات من الصين / crystals from China)"
+  ],
+  "basis": [
+   "المادة المصنّعة في عبوة كيلو، شامل الضريبة، من محل PCW باسم AMBERXAN. نقاوتها 99٪ أو أكثر، والصفحة ما توضّح هل هي الشكل الواحد من الجزيء أو الخليط. [6] هذا سعر محل يبيع بالقطعة ويعرضه كطلب مسبق، مو سعر المصانع. [6]",
+   "The synthetic material in a 1 kg pack, tax included, from the shop PCW under the name AMBERXAN. Its purity is 99% or more, and the page does not make clear whether it is the single form of the molecule or the mix. [6] This is a retail price offered as a pre-order, not a factory price. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. ما لقينا اسم الأمبروكسان في اللي قدرنا نقراه من قوائم المواد المقيّدة [9] والمحظورة [10] عند هيئة الغذاء والدواء السعودية.\nقرينا القائمتين يوم 22 ديسمبر 2026، وفيه صفحتين من قائمة المحظور ما انفتحت. [10]\nوما لقينا له معيار في التعديل 51 من IFRA، [7] وScenTree تقول نفس الشي. [1]\nوما لقيناه في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [8]\nالمادة الخام اللي يصنعونه منها، السكلاريول، شي ثاني ولها قواعدها: مواصفة نقاوة عند IFRA، [7] واسمها في قائمة المقيّد السعودية. [9] وفي أوروبا ينكتب اسمها على العبوة إذا زادت عن 0.001٪ في منتج يبقى على الجلد، أو 0.01٪ في منتج ينغسل. [8]",
+  "These lines concern perfume and cosmetics. In what we could read, we did not find Ambroxan by name on the Saudi Food and Drug Authority's lists of restricted [9] and prohibited substances. [10]\nWe read both lists on 22 December 2026, and two pages of the prohibited list would not open. [10]\nWe found no standard for it in the 51st Amendment of IFRA, [7] and ScenTree says the same. [1]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [8]\nSclareol, the raw material it is made from, is another matter and has its own rules: a purity specification at IFRA, [7] and its name is on the Saudi restricted list. [9] In Europe its name goes on the pack above 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. [8]"
+ ]
+}

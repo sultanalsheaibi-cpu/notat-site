@@ -1277,5 +1277,136 @@
    ]
   ],
   "pair": null
+ },
+ "cassie": {
+  "hook": [
+   "فيه شجرة شوكية تنزرع عندنا اسمها الفتنة، ومن زهرها الأصفر يطلع الكاسي اللي في العطور.",
+   "A thorny tree grown in Saudi Arabia is called fitna, and its yellow flowers are the cassie found in perfumes.",
+   "cas_sp"
+  ],
+  "near": [
+   "إذا شفت في الربيع شجرة شوكية عليها كرات صفراء فاتحة، قرّب وشم. يمكن تكون الفتنة.",
+   "If you see a thorny tree covered in pale yellow balls in spring, lean in and smell. It may be fitna.",
+   "cas_sp"
+  ],
+  "myth": [
+   "تحسب الكاسي نوع من القرفة؟ لا، القرفة الصينية اسمها كاسيا، والكاسي زهر.",
+   "Think cassie is a kind of cinnamon? No, Chinese cinnamon is cassia; cassie is a flower.",
+   "cas_ask"
+  ],
+  "clues": [
+   [
+    "زهري أصفر، وخلاصتي زمان كانت خضراء",
+    "My flowers are yellow, yet my old extract was green",
+    "cas_pie"
+   ],
+   [
+    "ريحتي تشبه الميموزا، بس أثقل، وشجرتي فيها شوك",
+    "I smell like mimosa, only heavier, and my tree has thorns",
+    "cas_st"
+   ],
+   [
+    "لي ثلاث أسامي في السعودية، واحد منها العنبر",
+    "I have three names in Saudi Arabia, and one of them is anbar",
+    "cas_sp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "iris",
+    "why": [
+     "الكيميائية أنونيس تقول إن الكاسي يركب زين مع الإيرون، وهو من مواد ريحة الإيريس",
+     "The chemist Anonis says cassie sits well with irone, one of the compounds behind the smell of iris"
+    ],
+    "key": "cas_an"
+   }
+  ]
+ },
+ "osmanthus": {
+  "hook": [
+   "كيلو واحد من خلاصة الأوسمانثوس يحتاج قرابة 21 مليون زهرة، حسب شركة العطور dsm-firmenich.",
+   "One kilo of osmanthus absolute takes about 21 million flowers, says the perfume company dsm-firmenich.",
+   "osm_dsm"
+  ],
+  "near": [
+   "افتح علبة مشمش مجفف جنب كوب شاي. شركة العطور IFF تلقى الريحتين في خلاصة الأوسمانثوس.",
+   "Open a box of dried apricots beside a cup of tea. The perfume company IFF finds both smells in osmanthus absolute.",
+   "osm_iff"
+  ],
+  "myth": [
+   "تحسب الريحة القوية تجيب النحل؟ مو دايمًا. النحل يترك زهر الأوسمانثوس ويروح للي حوله.",
+   "Think a strong scent brings bees? Not always. Honeybees skip osmanthus and visit the flowers around it.",
+   "osm_bee"
+  ],
+  "clues": [
+   [
+    "في الأسطورة أنا على القمر، وكل ما ضربني العملاق رجعت",
+    "In legend I stand on the moon and heal after every blow",
+    "osm_mq"
+   ],
+   [
+    "كنت معطر دورات المياه في اليابان",
+    "I was once the smell of Japan's toilet fresheners",
+    "osm_asi"
+   ],
+   [
+    "زهرة صغيرة ريحتها مشمش مجفف",
+    "A tiny flower that smells of dried apricot",
+    "osm_dsm"
+   ]
+  ],
+  "pair": null
+ },
+ "ambroxan": {
+  "hook": [
+   "ريحة دافية ونظيفة في عطرك، وممكن بدت من حقل يقول واحد من مزارعينه إن ريحته جوارب وسخة.",
+   "A clean, warm smell in your perfume may have begun in a field that one farmer compares to dirty socks.",
+   "amb_os"
+  ],
+  "near": [
+   "في صابون الغسيل ومنعم الملابس، وفي عطور كثيرة.",
+   "In laundry detergent and fabric softener, and in many perfumes.",
+   "amb_cc"
+  ],
+  "myth": [
+   "تحسب الأمبروكسان يستخرجونه من الحوت؟ لا، يصنعونه من نبتة قريبة من الميرمية، أو من السكر.",
+   "Think Ambroxan is extracted from whales? No, it is made from a plant related to sage, or from sugar.",
+   "amb_sc"
+  ],
+  "clues": [
+   [
+    "النبتة اللي أجي منها زرعتها شركة دخان",
+    "The plant I come from was grown by a tobacco company",
+    "amb_os"
+   ],
+   [
+    "واحد سوّى مني عطر يقول: تحط أنفك عليه ما تشمه، بس تحس له حجم",
+    "A man who bottled me says: with your nose on it you miss it, yet it has volume",
+    "amb_md"
+   ],
+   [
+    "مادة بيضاء ريحتها خشبية عنبرية، وصرت بديل كنز الحوت",
+    "A white solid with a woody, ambery smell, and I replaced the whale's treasure",
+    "amb_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "ديور جمعته مع برغموت كالابريا في عطر Sauvage",
+     "Dior joined it with Calabrian bergamot in Sauvage"
+    ],
+    "key": "amb_di"
+   },
+   {
+    "id": "vanilla",
+    "why": [
+     "وديور خلطته مع فانيلا فيها لمسة دخان في Sauvage أو دو بارفان",
+     "Dior blends it with a smoky vanilla in Sauvage eau de parfum"
+    ],
+    "key": "amb_di"
+   }
+  ]
  }
 }
