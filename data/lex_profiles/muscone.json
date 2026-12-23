@@ -1,0 +1,83 @@
+{
+ "id": "muscone",
+ "src": [
+  [
+   "dsm-firmenich (maker): MUSCONE, product 962195",
+   "https://studio.dsm-firmenich.com/product/muscone-pe-962195"
+  ],
+  [
+   "Première Peau (perfume house): Muscone",
+   "https://premierepeau.com/pages/glossary-terms/muscone"
+  ],
+  [
+   "Première Peau (perfume house): l-Muscone",
+   "https://premierepeau.com/pages/glossary-terms/l-muscone"
+  ],
+  [
+   "ChEBI: Muscone (CHEBI:167860)",
+   "https://www.ebi.ac.uk/chebi/CHEBI:167860"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA, 52nd Amendment end of consultation letter, 31 August 2026",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "ScenTree: Muscone",
+   "https://www.scentree.co/en/Muscone%C2%AE.html"
+  ],
+  [
+   "Species+ (UNEP-WCMC and CITES): Moschus, the musk deer",
+   "https://speciesplus.net/api/v1/taxon_concepts/1558"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "يثبت مدة طويلة: 400 ساعة للمادة بدون تخفيف حسب دار العطور Première Peau، يعني قرابة 17 يوم. الدار ما ذكرت طريقة القياس، والرقم عن المادة لحالها، مو عن عطر على جلدك. [2]",
+  "Very long: 400 hours for the undiluted material, says the perfume house Première Peau, about 17 days. The house does not give its method, and the figure is for the material alone, not for a perfume on your skin. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الموسكون",
+    "Muscone"
+   ],
+   "f": "C16H30O",
+   "smiles": "C[C@@H]1CCCCCCCCCCCCC(=O)C1",
+   "d": [
+    "ريحته مسك ناعم وحلو، وفيه بودرة ودفا حيواني يذكّر بالمسك الطبيعي، حسب الشركة اللي تصنعه dsm-firmenich. [1] ودار العطور Première Peau تصفه مع الوقت: في البداية ناعم وحلو وفيه بودرة، وبعد ساعات يبان المسك ومعه لمسة دهنية، وبعد أيام يبقى الطابع الحيواني. [2]",
+    "It smells of soft, sweet musk with powder and an animal warmth that recalls natural musk, says its maker dsm-firmenich. [1] The perfume house Première Peau follows it over time: soft, sweet and powdery at first, then the musk comes forward with a fatty touch after some hours, and the animal side remains after days. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-1 atom-0' d='M 82.6,147.2 L 48.6,165.5 L 46.3,160.2 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-1 atom-1 atom-2' d='M 82.6,147.2 L 105.2,178.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.2,178.3 L 138.5,197.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.5,197.6 L 176.8,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 176.8,201.6 L 213.3,189.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 213.3,189.7 L 241.9,164.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 241.9,164.0 L 257.6,128.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 257.6,128.8 L 257.6,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 257.6,90.4 L 241.9,55.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 241.9,55.2 L 213.3,29.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 213.3,29.5 L 176.8,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 176.8,17.6 L 138.5,21.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 138.5,21.6 L 105.2,40.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 105.2,40.9 L 82.6,72.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 84.3,69.6 L 54.9,56.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 82.0,74.9 L 52.5,61.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-14 atom-16' d='M 82.6,72.0 L 74.6,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-1' d='M 74.6,109.6 L 82.6,147.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 83.7,148.8 L 82.6,147.2 L 82.2,145.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 104.1,176.8 L 105.2,178.3 L 106.8,179.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.8,196.6 L 138.5,197.6 L 140.4,197.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 174.8,201.4 L 176.8,201.6 L 178.6,201.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 211.5,190.3 L 213.3,189.7 L 214.8,188.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.5,165.3 L 241.9,164.0 L 242.7,162.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 256.8,130.6 L 257.6,128.8 L 257.6,126.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 257.6,92.3 L 257.6,90.4 L 256.8,88.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.7,57.0 L 241.9,55.2 L 240.5,53.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.8,30.8 L 213.3,29.5 L 211.5,28.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.6,18.2 L 176.8,17.6 L 174.8,17.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 140.4,21.4 L 138.5,21.6 L 136.8,22.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.8,39.9 L 105.2,40.9 L 104.1,42.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 83.7,70.4 L 82.6,72.0 L 82.2,73.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 75.0,107.7 L 74.6,109.6 L 75.0,111.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 42.4 56.4\nQ 42.4 53.7, 43.7 52.3\nQ 45.0 50.8, 47.4 50.8\nQ 49.8 50.8, 51.1 52.3\nQ 52.4 53.7, 52.4 56.4\nQ 52.4 59.0, 51.1 60.5\nQ 49.8 62.0, 47.4 62.0\nQ 45.0 62.0, 43.7 60.5\nQ 42.4 59.0, 42.4 56.4\nM 47.4 60.8\nQ 49.1 60.8, 50.0 59.7\nQ 50.9 58.5, 50.9 56.4\nQ 50.9 54.2, 50.0 53.1\nQ 49.1 52.1, 47.4 52.1\nQ 45.8 52.1, 44.9 53.1\nQ 44.0 54.2, 44.0 56.4\nQ 44.0 58.6, 44.9 59.7\nQ 45.8 60.8, 47.4 60.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "للجزيء نسختين متعاكستين، مثل اليد اليمين واليد اليسار. والرسمة للنسخة اللي في الطبيعة، حسب سجل ChEBI، وهو قاعدة بيانات أوروبية للمركّبات. [4] وفي مقارنة نُشرت سنة 1989 وتنقلها Première Peau، طلعت النسخة الطبيعية أغنى وأقوى ريحة من الثانية. [3]",
+  "The molecule has two forms, like a right hand and a left. The drawing shows the one found in nature, from the record in ChEBI, a European database of compounds. [4] In a comparison published in 1989 and reported by Première Peau, the natural form came out richer and stronger than its mirror image. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "هالسطور تخص العطور ومستحضرات التجميل: ما لقينا الموسكون في ملاحق أوروبا، ولا في قوائم الممنوع والمقيّد السعودية، إلا إن صفحتين من قائمة المحظور ما فتحت معنا. [7] [8] [9] والمادة الصافية قبل التخفيف مضرّة بالكائنات اللي تعيش في الموية. [10]\nIFRA: ما لقينا له معيار في التعديل 51، [5] ولا اسمه ولا رقمه في رسالة التعديل 52 (31 أغسطس 2026). [6] وانتبه من التشابه: Isomuscone (أو Cyclohexadecanone) مادة ثانية، والحد المسموح منها 4.3٪ من العطر الجاهز اللي ينرش على الجلد (الفئة 4). [5]\nالسعودية: بحثنا بالاسم ورقم CAS في قوائم هيئة الغذاء والدواء مثل ما قريناها يوم 22 ديسمبر 2026، وفيه صفحتين من قائمة المحظور ما فتحت معنا. [8] [9]\nأوروبا: بحثنا في النص الموحّد بتاريخ 1 مايو 2026 بالاسم والرقم. [7]\nالتصنيف: ScenTree تكتب للمادة الصافية H410، يعني سمّية عالية جدًا للكائنات المائية وتأثيرها يطوّل. [10] والشركة الصانعة تقول إنه يتحلل في الطبيعة بسهولة. [1] التصنيف يتكلم عن ضرر المادة الصافية على كائنات الموية، والشركة تتكلم عن تحللها، وما لقينا شي يوفّق بين الكلامين.\nCITES: الموسكون المصنّع مو من حيوان، فما تنطبق عليه. أما المسك الطبيعي، فكل أيائل المسك تحت الاتفاقية. [11]",
+  "These lines concern perfume and cosmetics: we did not find muscone in the EU annexes, or in the Saudi prohibited and restricted lists, though two pages of the prohibited list would not open. [7] [8] [9] The pure material, before dilution, harms life in water. [10]\nIFRA: we found no standard for it in the 51st Amendment, [5] nor its name or number in the 52nd Amendment letter (31 August 2026). [6] Mind the similar name: Isomuscone (or Cyclohexadecanone) is another material, limited to 4.3% of a finished perfume sprayed on the skin (category 4). [5]\nSaudi Arabia: we searched the Food and Drug Authority lists, as read on 22 December 2026, by name and CAS number; two pages of the prohibited list would not open. [8] [9]\nEurope: we searched the consolidated text of 1 May 2026 by name and number. [7]\nClassification: ScenTree gives the pure material H410, very toxic to aquatic life with long lasting effects. [10] The maker says it breaks down readily in nature. [1] The classification is about the harm the pure material does to life in water, and the company is speaking of how it breaks down; we found nothing that reconciles the two.\nCITES: synthetic muscone does not come from an animal, so it does not apply. As for natural musk, every musk deer is under the convention. [11]"
+ ]
+}

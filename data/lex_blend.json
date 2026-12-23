@@ -711,15 +711,6 @@
   ]
  },
  {
-  "id": "cedar-virginia",
-  "layer": "base",
-  "c": "",
-  "d": [
-   "ريحتي في براية القلم، واسمي مو حق شجرتي",
-   "I smell like pencils, under a borrowed name"
-  ]
- },
- {
   "id": "damascone-beta",
   "layer": "heart",
   "c": "",
@@ -735,6 +726,105 @@
   "d": [
    "أطلع في ماء الورد وفي الخبز بعد",
    "Found in rose water and in bread"
+  ]
+ },
+ {
+  "id": "cypress",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أصد الريح، وريحتي أولها صنوبر وآخرها حلاوة",
+   "Blocks the wind; opens piney, ends sweet"
+  ]
+ },
+ {
+  "id": "juniper",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أخضر ثم أزرق، وما أستوي من أول سنة",
+   "Green, then blue; never ripe in year one"
+  ]
+ },
+ {
+  "id": "cedar-virginia",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ريحتي في براية القلم، واسمي مو حق شجرتي",
+   "I smell like pencils, under a borrowed name"
+  ]
+ },
+ {
+  "id": "guaiac",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشب استخدموا زيته في غش زيت الورد",
+   "A wood whose oil once faked rose oil"
+  ]
+ },
+ {
+  "id": "spikenard",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "فتشوني في السفن خوفًا من سم معي",
+   "They searched me aboard ships for hidden poison"
+  ]
+ },
+ {
+  "id": "costus",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "جذر جبلي، وفي ريحته شي من التيس",
+   "A mountain root with a hint of goat"
+  ]
+ },
+ {
+  "id": "birch-tar",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أبدأ دخان، وأنتهي جلد مدبوغ حلو",
+   "I start as smoke, I end as leather"
+  ]
+ },
+ {
+  "id": "myrrh",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "اسمي من طعمي، وفي زيتي ريحة مشروم",
+   "Named for my taste, my oil recalls mushroom"
+  ]
+ },
+ {
+  "id": "elemi",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "راتنج فلبيني ريحته ليمون وفلفل",
+   "A Philippine resin smelling of lemon and pepper"
+  ]
+ },
+ {
+  "id": "heliotropin",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "كانوا يصنعوني من الفلفل، وريحتي فانيلا ولوز",
+   "Once made from pepper, I smell of vanilla"
+  ]
+ },
+ {
+  "id": "muscone",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "فيني حلقة حسبها الكيميائيين مستحيلة",
+   "I hold a ring chemists thought impossible"
   ]
  }
 ]

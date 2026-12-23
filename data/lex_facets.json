@@ -2082,7 +2082,7 @@
     "United States"
    ],
    "kind": "natural",
-   "alt": "virginia cedar virginian cedar cedarwood virginia cedar wood red cedar redcedar eastern red cedar pencil cedar juniperus virginiana sidar seder ارز أرز الارز الأرز الفرجيني ارز فرجينيا أرز فرجينيا خشب الارز خشب الأرز سيدر سيدار عرعر فرجيني الأرز الأحمر ارز احمر خشب اقلام الرصاص",
+   "alt": "virginia cedar virginian cedar cedarwood virginia cedar wood red cedar redcedar eastern red cedar pencil cedar juniperus virginiana sidar seder ارز أرز الارز خشب الأرز الأمريكي خشب الارز الامريكي أرز أمريكي ارز امريكي الأرز الفرجيني ارز فرجينيا أرز فرجينيا خشب الارز خشب الأرز سيدر سيدار عرعر فرجيني الأرز الأحمر ارز احمر خشب اقلام الرصاص",
    "film": []
   },
   "phenethyl-alcohol": {
@@ -2102,6 +2102,235 @@
    ],
    "kind": "molecule",
    "alt": "phenethyl alcohol phenylethyl alcohol phenyl ethyl alcohol pea 2-phenylethanol phenylethanol 2-phenethyl alcohol benzyl carbinol phenethylol phenetyl alcohol phenylethil alcohol rose alcohol 60-12-8 كحول الفينيل إيثيل كحول فينيل إيثيل كحول الفينيل ايثيل فينيل إيثانول فينيل ايثانول فينيل إيثيل الكحول كحول فنيل ايثيل كحول الورد فينيثيل",
+   "film": []
+  },
+  "cypress": {
+   "fam": [
+    "woody",
+    "balsamic"
+   ],
+   "role": [
+    "top",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا وإسبانيا",
+    "France and Spain"
+   ],
+   "kind": "natural",
+   "alt": "cypress cyprus cypres cyprès cipresso cypress oil italian cypress mediterranean cypress cupressus sempervirens sarv سرو السرو صرو الصرو ثرو سرول شجر السرو شجرة السرو سرو عمودي سرو إيطالي سرو ايطالي زيت السرو سايبرس",
+   "film": []
+  },
+  "juniper": {
+   "fam": [
+    "woody",
+    "spice"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "بلغاريا ومقدونيا والبوسنة",
+    "Bulgaria, Macedonia and Bosnia"
+   ],
+   "kind": "natural",
+   "alt": "juniper juniper berry juniperberry junipr juniperus communis juniperus procera genevrier baie de genievre enebro arar عرعر العرعر حب العرعر ثمر العرعر توت العرعر جونيبر جنيبر عرعار 8002-68-4",
+   "film": []
+  },
+  "guaiac": {
+   "fam": [
+    "woody",
+    "smoky"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "الأرجنتين وباراغواي",
+    "Argentina and Paraguay"
+   ],
+   "kind": "natural",
+   "alt": "guaiac guaiacwood guaiac wood gaiac gaiacwood gayac guayacan guaiacum bulnesia sarmientoi gonopterodendron plectrocarpa palo santo lignum vitae غاياك الغاياك غواياك جاياك قاياك غاياكوم خشب الغاياك خشب الجاياك بالو سانتو بالوسانتو",
+   "film": []
+  },
+  "spikenard": {
+   "fam": [
+    "woody",
+    "earthy",
+    "spice",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "easia"
+   ],
+   "land": [
+    "نيبال والهند والصين",
+    "Nepal, India and China"
+   ],
+   "kind": "natural",
+   "alt": "spikenard spike nard nard nardus jatamansi jatamanshi jatamamsi nardostachys jatamansi nardostachys grandiflora nardostachys chinensis indian spikenard himalayan nard gansong sunbul sumbul sunbula balchar السنبل الهندي سنبل هندي السنبل سنبل عشبة السنبلة السنبلة سنبلة الناردين ناردين نارد جاتامانسي جاتامانشي",
+   "film": []
+  },
+  "costus": {
+   "fam": [
+    "woody",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "sasia",
+    "easia"
+   ],
+   "land": [
+    "الهند والصين",
+    "India and China"
+   ],
+   "kind": "natural",
+   "alt": "costus costus root kuth kut putchuk saussurea costus saussurea lappa aucklandia costus dolomiaea costus mu xiang qust kust القسط قسط القسط الهندي قسط هندي القسط البحري قسط بحري الكست كست كسط العود الهندي عود هندي كوستوس كوستس",
+   "film": []
+  },
+  "birch-tar": {
+   "fam": [
+    "smoky",
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "فنلندا وألمانيا والسويد وروسيا",
+    "Finland, Germany, Sweden and Russia"
+   ],
+   "kind": "natural",
+   "alt": "birch tar birch tar oil birchtar rectified birch betula pendula pubescens white birch oleum rusci degot russian leather russia leather cuir de russie bouleau goudron 8001-88-5 قطران البتولا بتولا البتولا قطران شجر البتولا بيرش تار زيت البتولا جلد روسي الجلد الروسي دخان",
+   "film": []
+  },
+  "myrrh": {
+   "fam": [
+    "balsamic",
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent",
+    "raw"
+   ],
+   "reg": [
+    "africa",
+    "arabia"
+   ],
+   "land": [
+    "الصومال وإثيوبيا وجنوب الجزيرة العربية",
+    "Somalia, Ethiopia and southern Arabia"
+   ],
+   "kind": "natural",
+   "alt": "myrrh myrrhe mirra mirrh myrh mur murr commiphora myrrha commiphora molmol gum myrrh heerabol مر المر المرّ المره المرة مره صمغ المر مر حجازي مر بخور بخور المر مره بخور ميرر مير",
+   "film": []
+  },
+  "elemi": {
+   "fam": [
+    "balsamic",
+    "citrus",
+    "spice"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "seasia"
+   ],
+   "land": [
+    "الفلبين",
+    "The Philippines"
+   ],
+   "kind": "natural",
+   "alt": "elemi manila elemi elemi oil elemi resin gum elemi elemy elmi canarium luzonicum canarium commune pili sahing brea blanca 8023-89-0 إيليمي الإيليمي ايليمي الايليمي إليمي اليمي الإليمي إلمي ايلمي اللامي لامي لبان الفقير صمغ الإيليمي راتنج الإيليمي",
+   "film": []
+  },
+  "heliotropin": {
+   "fam": [
+    "gourmand",
+    "balsamic",
+    "floral"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "heliotropin heliotropine heliotrope piperonal piperonyl aldehyde 3,4-methylenedioxybenzaldehyde heliotropinum cherry pie 120-57-0 هيليوتروبين الهليوتروبين هليوتروبين هيليوتروبين هيليوتروب الهيليوتروب هليوتروب هيلوتروب بيبرونال بيبيرونال رقيب الشمس بودرة بودري فرنش فانيلا",
+   "film": []
+  },
+  "muscone": {
+   "fam": [
+    "musk",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "muscone muskone moschus ketone muscone laevo l-muscone 3-methylcyclopentadecanone methyl exaltone 541-91-3 10403-00-6 الموسكون موسكون المسكون مسكون موسكن الموسكوني موسكون مصنع مسك طبيعي ريحة المسك مسك الأيل مسك الغزال المسك الداري مسك دارين",
    "film": []
   }
  }

@@ -1,0 +1,122 @@
+{
+ "id": "birch-tar",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Birch Tar",
+   "https://arctanderonline.com/material/ARC-0054"
+  ],
+  [
+   "Première Peau (perfume house) glossary: Birch tar",
+   "https://premierepeau.com/pages/glossary-terms/birch-tar"
+  ],
+  [
+   "The Good Scents Company: Birch tar oil rectified",
+   "https://www.thegoodscentscompany.com/data/es1001911.html"
+  ],
+  [
+   "Fraterworks (seller): Birch Tar Oil, Rectified",
+   "https://fraterworks.com/products/birch-tar-extra-oil-rectified"
+  ],
+  [
+   "British Pharmaceutical Codex (1911): Oleum Rusci, Birch Tar Oil, at Henriette's Herbal",
+   "https://www.henriettes-herb.com/eclectic/bpc1911/betula_oleu.html"
+  ],
+  [
+   "Identification of the Key Aroma Compounds in Condensed Hardwood Smoke, Molecules (2025)",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11820000/fullTextXML"
+  ],
+  [
+   "Production method of the Königsaue birch tar documents cumulative culture in Neanderthals, Archaeological and Anthropological Sciences (2023)",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10202989/fullTextXML"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "ScenTree (perfumery database): Birch tar oil (rectified)",
+   "https://www.scentree.co/en/Birch_tar_oil_(rectified).html"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "الزيت المنقّى من قطران قشر البتولا",
+  "Rectified oil of birch bark tar"
+ ],
+ "layers": {
+  "top": [
+   "Arctander يوصفها قوية ونفّاذة وتنتشر بعيد: قطران ودخان وخشب محروق. [1]",
+   "Arctander describes it as sharp, with a smell that carries far: tar, smoke and charred wood. [1]"
+  ],
+  "heart": [
+   "لما يخف الدخان الأول تطلع على ورقة الشم ريحة حلوة وزيتية، وهذي اللي يدوّرها صانع العطر إذا سوّى ريحة جلد مدبوغ. [1]",
+   "Once the first smoke fades, a sweet, oily smell appears on the blotter, the part perfumers prize for leather notes. [1]"
+  ],
+  "base": [
+   "بعد أيام، دار العطور Première Peau توصفها جلد مدبوغ كثيف، ومعه خشب ولمسة حيوانية وباقي دخان. [2]",
+   "After some days, the perfume house Première Peau describes dense leather with wood, an animal touch and lingering smoke. [2]"
+  ]
+ },
+ "lasting": [
+  "متجر Fraterworks يقول إنه يثبت على ورقة الشم أكثر من يوم. [4] وموقع The Good Scents Company، وهو قاعدة بيانات للمواد العطرية، يوصّل الرقم إلى 400 ساعة للزيت بدون تخفيف، وما يوضح كيف قاسه. [3]",
+  "The seller Fraterworks says it lasts more than a day on a smelling strip. [4] The Good Scents Company, a database of fragrance materials, goes as high as 400 hours for the undiluted oil, without saying how it was measured. [3]"
+ ],
+ "part": {
+  "t": [
+   "قشر الشجرة",
+   "The bark"
+  ],
+  "d": [
+   "القطران ما يسيل من الشجرة لحاله، يطلع من القشر إذا تسخّن أو احترق. وله أكثر من طريقة: تسخين تحت الأرض بهوا قليل، أو يتكثف على حجر جنب القشر وهو يحترق. [7]",
+   "The tar does not ooze from the tree on its own; it comes from bark that is heated or burnt. There is more than one way: heating underground with little air, or letting it condense on a stone beside burning bark. [7]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الغواياكول",
+    "Guaiacol"
+   ],
+   "f": "C7H8O2",
+   "smiles": "COC1=CC=CC=C1O",
+   "d": [
+    "مرجع الصيدلة البريطاني (Codex) لعام 1911 يقول إن أغلب الزيت المنقّى غواياكول وكريسول. [5] وفي دراسة من 2025 شمّوا فيها مواد دخان الخشب وحدة وحدة، كان الغواياكول من أقواها، ووصفوه بالقرنفل والفانيلا. [6]",
+    "The British Pharmaceutical Codex of 1911 says the rectified oil is mostly guaiacol and cresol. [5] In a 2025 study that smelled the compounds of wood smoke one by one, guaiacol was among the strongest, described as clove and vanilla. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 58.9,125.7 L 90.6,150.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 107.2,154.0 L 146.3,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 146.3,138.5 L 186.3,170.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 154.5,135.2 L 187.6,161.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 186.3,170.1 L 233.7,151.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 233.7,151.3 L 241.1,100.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.8,145.8 L 232.9,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 241.1,100.8 L 201.1,69.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 201.1,69.2 L 153.7,88.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 199.8,77.9 L 160.6,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 153.7,88.0 L 122.0,63.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-2' d='M 153.7,88.0 L 146.3,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 184.3,168.5 L 186.3,170.1 L 188.7,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 231.3,152.2 L 233.7,151.3 L 234.1,148.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.7,103.3 L 241.1,100.8 L 239.1,99.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.1,70.8 L 201.1,69.2 L 198.7,70.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 92.3 157.4\nQ 92.3 153.9, 94.0 152.0\nQ 95.7 150.0, 98.9 150.0\nQ 102.1 150.0, 103.8 152.0\nQ 105.6 153.9, 105.6 157.4\nQ 105.6 160.9, 103.8 162.9\nQ 102.1 164.9, 98.9 164.9\nQ 95.7 164.9, 94.0 162.9\nQ 92.3 160.9, 92.3 157.4\nM 98.9 163.2\nQ 101.1 163.2, 102.3 161.8\nQ 103.5 160.3, 103.5 157.4\nQ 103.5 154.5, 102.3 153.1\nQ 101.1 151.7, 98.9 151.7\nQ 96.7 151.7, 95.5 153.1\nQ 94.3 154.5, 94.3 157.4\nQ 94.3 160.3, 95.5 161.8\nQ 96.7 163.2, 98.9 163.2\n' fill='currentColor'/>\n<path class='atom-8' d='M 92.8 49.3\nL 94.7 49.3\nL 94.7 55.4\nL 102.1 55.4\nL 102.1 49.3\nL 104.1 49.3\nL 104.1 63.7\nL 102.1 63.7\nL 102.1 57.0\nL 94.7 57.0\nL 94.7 63.7\nL 92.8 63.7\nL 92.8 49.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 107.0 56.4\nQ 107.0 53.0, 108.8 51.0\nQ 110.5 49.1, 113.7 49.1\nQ 116.9 49.1, 118.6 51.0\nQ 120.3 53.0, 120.3 56.4\nQ 120.3 60.0, 118.6 62.0\nQ 116.8 63.9, 113.7 63.9\nQ 110.5 63.9, 108.8 62.0\nQ 107.0 60.0, 107.0 56.4\nM 113.7 62.3\nQ 115.9 62.3, 117.1 60.8\nQ 118.3 59.3, 118.3 56.4\nQ 118.3 53.6, 117.1 52.2\nQ 115.9 50.7, 113.7 50.7\nQ 111.5 50.7, 110.3 52.2\nQ 109.1 53.6, 109.1 56.4\nQ 109.1 59.4, 110.3 60.8\nQ 111.5 62.3, 113.7 62.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكريوسول",
+    "Creosol (4-methylguaiacol)"
+   ],
+   "f": "C8H10O2",
+   "smiles": "CC1=CC(OC)=C(O)C=C1",
+   "d": [
+    "اسمه قريب من الكريسول، بس هو مادة ثانية، وكميته في الزيت المنقّى أقل. [5] وفي نفس دراسة الدخان كان هو كذلك من الروائح القوية، ووصفوه بالتحميص والفانيلا والرماد. [6]",
+    "Its name is close to cresol, but it is a different compound, and there is less of it in the rectified oil. [5] In the same smoke study it was a strong odour too: toasted, vanilla, ashy. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 58.9,163.7 L 99.0,132.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 99.0,132.2 L 146.4,151.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 105.9,126.7 L 145.1,142.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 146.4,151.1 L 186.4,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 186.4,119.6 L 225.5,135.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 235.1,147.7 L 241.1,189.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-3 atom-6' d='M 186.4,119.6 L 179.1,69.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-3 atom-6' d='M 178.2,116.3 L 172.2,74.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 179.1,69.1 L 210.9,44.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 179.1,69.1 L 131.8,50.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 131.8,50.2 L 91.7,81.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 133.0,58.9 L 99.9,85.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-1' d='M 91.7,81.7 L 99.0,132.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 144.0,150.2 L 146.4,151.1 L 148.4,149.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 134.2,51.1 L 131.8,50.2 L 129.8,51.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 93.7,80.1 L 91.7,81.7 L 92.1,84.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-4' d='M 227.2 138.5\nQ 227.2 135.1, 228.9 133.1\nQ 230.6 131.2, 233.8 131.2\nQ 237.0 131.2, 238.7 133.1\nQ 240.4 135.1, 240.4 138.5\nQ 240.4 142.0, 238.7 144.0\nQ 236.9 146.0, 233.8 146.0\nQ 230.6 146.0, 228.9 144.0\nQ 227.2 142.1, 227.2 138.5\nM 233.8 144.4\nQ 236.0 144.4, 237.2 142.9\nQ 238.4 141.4, 238.4 138.5\nQ 238.4 135.7, 237.2 134.3\nQ 236.0 132.8, 233.8 132.8\nQ 231.6 132.8, 230.4 134.2\nQ 229.2 135.7, 229.2 138.5\nQ 229.2 141.4, 230.4 142.9\nQ 231.6 144.4, 233.8 144.4\n' fill='currentColor'/>\n<path class='atom-7' d='M 212.6 37.6\nQ 212.6 34.1, 214.3 32.2\nQ 216.0 30.2, 219.2 30.2\nQ 222.4 30.2, 224.1 32.2\nQ 225.8 34.1, 225.8 37.6\nQ 225.8 41.1, 224.1 43.1\nQ 222.4 45.1, 219.2 45.1\nQ 216.0 45.1, 214.3 43.1\nQ 212.6 41.1, 212.6 37.6\nM 219.2 43.4\nQ 221.4 43.4, 222.6 42.0\nQ 223.8 40.5, 223.8 37.6\nQ 223.8 34.7, 222.6 33.3\nQ 221.4 31.9, 219.2 31.9\nQ 217.0 31.9, 215.8 33.3\nQ 214.6 34.7, 214.6 37.6\nQ 214.6 40.5, 215.8 42.0\nQ 217.0 43.4, 219.2 43.4\n' fill='currentColor'/>\n<path class='atom-7' d='M 228.1 30.4\nL 230.1 30.4\nL 230.1 36.5\nL 237.4 36.5\nL 237.4 30.4\nL 239.4 30.4\nL 239.4 44.8\nL 237.4 44.8\nL 237.4 38.2\nL 230.1 38.2\nL 230.1 44.8\nL 228.1 44.8\nL 228.1 30.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم على زيت البتولا نفسه، فاعتمدنا على دراسة لدخان أخشاب ثانية. [6] والمادتين من عايلة الفينولات، وArctander يقول إن ريحة الجلد الحلوة على الأغلب جاية من مواد ثانية ما هي فينولات. [1]",
+  "We found no smelling study of birch tar oil itself, so we relied on a study of smoke from other hardwoods. [6] Both molecules are phenols, and Arctander holds that the sweet leather smell most likely comes from the non-phenolic part. [1]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. القطران الخام ممنوع في العطور عند IFRA، والمسموح الزيت المنقّى بس. [8] وحتى المنقّى، إذا ما انخفف، يهيّج البشرة ويهيّج العين بقوة ويضر لو انبلع، حسب قاعدة بيانات العطور ScenTree. [9]\nIFRA (معيار 2013، وباقي في التعديل 51): مجموع البنزوبيرين و1,2-بنزأنثراسين ما يتعدى 1 جزء في المليار من المنتج النهائي. ويدخل في الحساب زيوت الكاد والميعة والأوبوبوناكس المنقّاة إذا كانت معه. والسبب إن هالمواد ممكن تسبب السرطان. [8]\nحدود بعض مواده في العطر الجاهز كله (الفئة 4 عند IFRA، يعني العطور): الكريسول 0.0050٪، والكريوسول 0.047٪، و2-ميثيل-2-بنتينال 0.0077٪. [8] وتقدير ScenTree لنسبتها في الزيت نفسه: الكريسول 1.8٪، و2-ميثيل-2-بنتينال 0.05٪. [9]\nعبارات الخطر عند ScenTree: يضر لو انبلع (H302)، يهيّج البشرة (H315)، يهيّج العين بقوة (H319)، يضر الكائنات المائية وضرره يستمر (H412)، وممكن يسبب حساسية (EUH208). [9]\nمرجع 1911 يذكر الكاتيكول في القطران، وآثار فينول على الأغلب في الزيت المنقّى، [5] وScenTree تذكر ساليسيلات الميثيل من مكوّنات الزيت. [9]\nالاتحاد الأوروبي: ما لقينا القطران باسمه في اللائحة. لكن يمنع إضافة البنزوبيرين والبنزأنثراسين والفينول والكاتيكول، ويسمح بأثر بسيط منها إذا ما كان مقصود وما ينفع تفاديه. وساليسيلات الميثيل حدها 0.6٪ في العطور الكحولية، وتنكتب على العبوة إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل، وما تدخل في مستحضرات الأطفال تحت 6 سنين إلا معجون الأسنان. [10]\nهيئة الغذاء والدواء السعودية: ما لقينا القطران باسمه في القوائم اللي انفتحت لنا، وهذا ما يعني إنه مسموح. والمواد الأربع الممنوعة أوروبيًا موجودة في قائمة الممنوع عندها، [11] وساليسيلات الميثيل في المقيّد. [12]",
+  "These lines concern perfume and cosmetics. Crude birch tar is banned in fragrance by IFRA, and only the rectified oil is allowed. [8] Even that oil, undiluted, irritates the skin, seriously irritates the eyes and is harmful if swallowed, according to the perfumery database ScenTree. [9]\nIFRA (2013 standard, still in the 51st Amendment): benzopyrene and 1,2-benzanthracene together must not exceed 1 part per billion of the final product. Rectified cade, styrax and opoponax oils count towards this when used with it. The reason is that these substances may cause cancer. [8]\nLimits on some of its compounds in the whole finished perfume (IFRA category 4, fine fragrance): cresol 0.0050%, creosol 0.047% and 2-methyl-2-pentenal 0.0077%. [8] ScenTree's indicative share in the oil itself: cresol 1.8%, 2-methyl-2-pentenal 0.05%. [9]\nHazard statements on ScenTree: harmful if swallowed (H302), irritates skin (H315), seriously irritates eyes (H319), harmful to aquatic life with lasting effects (H412), and may cause an allergic reaction (EUH208). [9]\nThe 1911 reference names catechol in the tar and probable traces of phenol in the rectified oil, [5] and ScenTree lists methyl salicylate among the oil's components. [9]\nEuropean Union: we did not find the tar by name in the regulation. It bans adding benzopyrene, benzanthracene, phenol and catechol, and tolerates a small unintended trace that cannot be avoided. Methyl salicylate is limited to 0.6% in alcohol-based perfumes, and must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products; it is not for preparations for children under 6, except in toothpaste. [10]\nSaudi Food and Drug Authority: we did not find the tar by name in the lists that opened for us, which does not mean it is allowed. The four substances banned in Europe are on its prohibited list too, [11] and methyl salicylate is on the restricted one. [12]"
+ ]
+}

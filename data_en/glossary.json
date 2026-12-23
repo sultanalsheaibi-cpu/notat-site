@@ -308,6 +308,32 @@
   }
  },
  {
+  "id": "costus",
+  "t": "Costus",
+  "lat": "القسط",
+  "d": "An aromatic root from the Himalaya that the Arabs burned as incense. Its oil is now banned in perfume.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Dolomiaea costus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77210782-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Costus Oil",
+    "https://arctanderonline.com/material/ARC-0134"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/costus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Dolomiaea costus (Saussurea costus)",
+   "part": "Root",
+   "origin": "Northern Pakistan to China and northern Vietnam",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ambergris",
   "t": "Ambergris",
   "lat": "العنبر",
@@ -552,6 +578,36 @@
   }
  },
  {
+  "id": "muscone",
+  "t": "Muscone",
+  "lat": "الموسكون",
+  "d": "The major odorant of natural deer musk, soft and sweet with an animal warmth. What perfumers buy today is made in a laboratory.",
+  "src": [
+   [
+    "Sato-Akuhara et al. (2016), Ligand Specificity and Evolution of Mammalian Musk Odor Receptors, Journal of Neuroscience 36, 4482",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601836/"
+   ],
+   [
+    "Simon Cotton (2010), Muscone (and other musks), Molecule of the Month, University of Bristol (school of chemistry)",
+    "https://www.chm.bris.ac.uk/motm/muscone/musconec.htm"
+   ],
+   [
+    "dsm-firmenich (maker): MUSCONE, product 962195",
+    "https://studio.dsm-firmenich.com/product/muscone-pe-962195"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/muscone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-methylcyclopentadecan-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cashmeran",
   "t": "Cashmeran",
   "lat": "الكشمير",
@@ -627,6 +683,40 @@
    "cr": "",
    "crl": "",
    "sci": "4-hydroxy-3-methoxybenzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "heliotropin",
+  "t": "Heliotropin",
+  "lat": "الهيليوتروبين",
+  "d": "White crystals smelling of vanilla, almond and powder; they dominate most commercial French vanilla flavours and occur in black pepper.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Heliotropin",
+    "https://www.scentree.co/en/Heliotropin.html"
+   ],
+   [
+    "The Perfume Society (UK): Heliotrope",
+    "https://perfumesociety.org/ingredients-post/heliotrope/"
+   ],
+   [
+    "Wright (2015), Piperonal in Flavors, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2015/06/pf.PF_40_06_018_02.pdf"
+   ],
+   [
+    "Piperonal synthase from black pepper (Piper nigrum) synthesizes a phenolic aroma compound, piperonal, as a CoA-independent catalysis (2022)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8948145/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/heliotropin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Piperonal",
    "part": "",
    "origin": "",
    "steps": [],
@@ -951,6 +1041,32 @@
    "sci": "Nicotiana tabacum",
    "part": "Leaves",
    "origin": "Bolivia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "birch-tar",
+  "t": "Birch tar",
+  "lat": "قطران البتولا",
+  "d": "A dark liquid drawn from birch bark by heat; its rectified oil gives perfume a smoky leather smell.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Birch Tar",
+    "https://arctanderonline.com/material/ARC-0054"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Betula pendula",
+    "https://api.gbif.org/v1/species/206774307/distributions?limit=200"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/birch-tar.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Betula pendula, Betula pubescens",
+   "part": "Bark",
+   "origin": "Europe and Asia",
    "steps": [],
    "src": []
   }
@@ -1583,6 +1699,32 @@
   }
  },
  {
+  "id": "myrrh",
+  "t": "Myrrh",
+  "lat": "المر",
+  "d": "Fragrant gum of a thorny shrub of southern Arabia and East Africa, distilled into a warm, spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Commiphora myrrha",
+    "https://powo.science.kew.org/taxon/127741-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrrh Oil",
+    "https://arctanderonline.com/material/ARC-0336"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/myrrh.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Commiphora myrrha",
+   "part": "Gum",
+   "origin": "Southern Arabia and East Africa",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "sandal",
   "t": "Sandalwood",
   "lat": "الصندل",
@@ -1607,7 +1749,7 @@
  {
   "id": "cedar-virginia",
   "t": "Virginia cedar",
-  "lat": "الأرز الفرجيني",
+  "lat": "خشب الأرز الأمريكي",
   "d": "An American tree called cedar that is really a juniper; its red wood gives an oil that smells of pencil shavings.",
   "src": [
    [
@@ -1626,6 +1768,58 @@
    "sci": "Juniperus virginiana",
    "part": "Heartwood",
    "origin": "Eastern North America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "guaiac",
+  "t": "Guaiac wood",
+  "lat": "خشب الغاياك",
+  "d": "Wood of a South American tree, distilled into a woody oil with a rose smell.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Guaiacwood Oil",
+    "https://arctanderonline.com/material/ARC-0208"
+   ],
+   [
+    "Luns et al. (2021), Effect of essential oils against acaricide-susceptible and acaricide-resistant Rhipicephalus ticks, Experimental & Applied Acarology",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8041689/fullTextXML"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/guaiac.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Bulnesia sarmientoi",
+   "part": "Heartwood",
+   "origin": "Argentina and Paraguay",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cypress",
+  "t": "Cypress",
+  "lat": "السرو",
+  "d": "An evergreen tree of the eastern Mediterranean and Iran whose leaves and twigs give a pine-like oil.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Cupressus sempervirens",
+    "https://www.gbif.org/species/2684030"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cypress Oil",
+    "https://arctanderonline.com/material/ARC-0147"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cypress.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cupressus sempervirens",
+   "part": "Leaves and small twigs",
+   "origin": "Eastern Mediterranean and Iran",
    "steps": [],
    "src": []
   }
@@ -2439,6 +2633,62 @@
   }
  },
  {
+  "id": "elemi",
+  "t": "Elemi",
+  "lat": "الإيليمي",
+  "d": "Resin of a Philippine tree of the frankincense family, distilled into a lemony, peppery oil.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Elemi",
+    "https://arctanderonline.com/material/ARC-0157"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Canarium luzonicum",
+    "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Canarium%20luzonicum"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/elemi.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Canarium luzonicum",
+   "part": "Trunk resin",
+   "origin": "The Philippines",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "juniper",
+  "t": "Juniper",
+  "lat": "العرعر",
+  "d": "Oil distilled from the berries of common juniper, a shrub of the cypress family. Fresh and woody, with resin and pine.",
+  "src": [
+   [
+    "Kew World Checklist of Vascular Plants, at GBIF: Juniperus communis",
+    "https://www.gbif.org/species/206941360"
+   ],
+   [
+    "EFSA (2023), juniper oil and tincture from the berries of Juniperus communis, EFSA Journal",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116538/"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Juniperberry Oil",
+    "https://arctanderonline.com/material/ARC-0240"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/juniper.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus communis",
+   "part": "Berry (a fleshy cone)",
+   "origin": "Cold and temperate Northern Hemisphere",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "eucalyptus",
   "t": "Eucalyptus",
   "lat": "اليوكالبتوس",
@@ -2702,6 +2952,32 @@
    "sci": "Chrysopogon zizanioides",
    "part": "Roots",
    "origin": "North-east India to Indochina, grown in Haiti",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "spikenard",
+  "t": "Spikenard",
+  "lat": "السنبل الهندي",
+  "d": "A wild Himalayan plant whose rhizome and roots give a heavy, sweet, woody and spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Nardostachys jatamansi",
+    "https://powo.science.kew.org/taxon/859418-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spikenard Oil",
+    "https://arctanderonline.com/material/ARC-0462"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spikenard.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nardostachys jatamansi",
+   "part": "Rhizome and roots",
+   "origin": "Himalaya to west and central China and northern Myanmar",
    "steps": [],
    "src": []
   }

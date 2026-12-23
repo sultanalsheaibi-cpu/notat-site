@@ -1,0 +1,134 @@
+{
+ "id": "juniper",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Juniperberry Oil",
+   "https://arctanderonline.com/material/ARC-0240"
+  ],
+  [
+   "ScenTree (perfumery database): Juniper berry oil",
+   "https://www.scentree.co/en/Juniper_berry_oil.html"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Juniper Berry Oil",
+   "https://premierepeau.com/pages/glossary-terms/juniper-berry-oil"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Juniper",
+   "https://premierepeau.com/pages/glossary-terms/juniper"
+  ],
+  [
+   "Flückiger and Hanbury, Pharmacographia (1879): Fructus Juniperi, p. 624-626",
+   "https://www.gutenberg.org/files/67691/old/67691-h/67691-h.htm"
+  ],
+  [
+   "EFSA (2023), juniper oil and tincture from the berries of Juniperus communis, EFSA Journal",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116538/"
+  ],
+  [
+   "Eden Botanicals (seller): price list, 19 November 2026",
+   "https://www.edenbotanicals.com/media/essential-oil-catalog.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Species+ (CITES listings): search for Juniperus",
+   "https://www.speciesplus.net/api/v1/auto_complete_taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Juniperus&visibility=speciesplus"
+  ]
+ ],
+ "form": [
+  "زيت الثمر المقطّر بالبخار من العرعر الشائع",
+  "Steam-distilled oil of common juniper berries"
+ ],
+ "layers": {
+  "top": [
+   "دار Première Peau توصفها: منعشة، فيها حدة التربنتين (سائل يخففون فيه الدهان)، ومعها إبر التنوب، وهو شجر من عايلة الصنوبر. [3]",
+   "The house Première Peau describes it as fresh, with the sharpness of turpentine, the liquid used to thin paint, and with needles of fir, a tree of the pine family. [3]"
+  ],
+  "heart": [
+   "بعد كم ساعة تصير خشبية وناشفة، فيها فلفل ومعها نفحة خضرا. [3]",
+   "A few hours on it turns woody and dry, with pepper and a green hint. [3]"
+  ],
+  "base": [
+   "بعد كم يوم يبقى الخشب ومعه ريحة بلسمية، يعني حلاوة دافية مثل صمغ الشجر. [3] ونفهم إن هالوصف على ورقة التجربة، مو على الجلد.",
+   "After a few days wood is left with a balsamic smell, a warm sweetness like tree gum. [3] We take this to mean on a test strip, not on skin."
+  ]
+ },
+ "lasting": [
+  "تثبت على الجلد من ساعتين إلى 4 ساعات، وأطول على ورقة التجربة، حسب Première Peau. [4]",
+  "2 to 4 hours on skin and longer on a test strip, at Première Peau. [4]"
+ ],
+ "part": {
+  "t": [
+   "الثمر، وهو كوز طري",
+   "The berry, a fleshy cone"
+  ],
+  "d": [
+   "الزيت في قنوات كبيرة داخل اللب، تحت القشرة الرقيقة. [5]",
+   "The oil sits in large ducts in the flesh, under the thin skin. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا بينين",
+    "alpha-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "أكثر مادة في الزيت: متوسطها 41.0٪ في 5 دفعات من الزيت. [6] ودار Première Peau تقول إنها هي ومواد من عايلتها تقرّب الريحة شوي من التربنتين. [3]",
+    "The most abundant compound in the oil, averaging 41.0% in 5 batches of oil. [6] The house Première Peau says that it and related compounds bring the smell slightly towards turpentine. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "ميرسين",
+    "Myrcene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC(=CCCC(=C)C=C)C",
+   "d": [
+    "الثاني في الكمية: متوسطه 10.6٪ في نفس الدفعات. [6] الرقم يقيس الكمية، مو قوة الريحة.",
+    "Second in quantity, averaging 10.6% in the same batches. [6] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,93.7 L 66.5,111.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 66.5,111.7 L 103.3,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 73.8,114.9 L 104.3,91.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 103.3,84.0 L 145.8,102.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 145.8,102.0 L 182.7,74.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 182.7,74.2 L 225.2,92.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 225.7,96.2 L 264.1,67.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 221.5,90.6 L 259.9,61.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 225.2,92.2 L 230.8,138.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 230.8,138.0 L 273.3,156.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 237.2,133.2 L 276.0,149.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-1 atom-9' d='M 66.5,111.7 L 72.1,157.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 101.5,85.3 L 103.3,84.0 L 105.5,84.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.7,101.1 L 145.8,102.0 L 147.7,100.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 180.8,75.6 L 182.7,74.2 L 184.8,75.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 223.0,91.3 L 225.2,92.2 L 225.4,94.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.5,135.7 L 230.8,138.0 L 232.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أي مادة هي اللي تعطي العرعر ريحته، فاخترنا الأكثر كمية. وArctander، خبير المواد العطرية، يوصف الزيت كله بأنه منعش ودافي مع بعض، فيه بلسم وحلاوة خشب وإبر صنوبر. [1]",
+  "We found no study that shows which compound gives juniper its smell, so we chose the most abundant ones. Arctander, an expert on perfume materials, describes the oil as a whole as fresh and warm at once, balsamic, woody-sweet and like pine needles. [1]"
+ ],
+ "price": {
+  "fig": "$506.50",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو سعر الثمر. معلن لعبوة كيلو عند متجر Eden Botanicals، وهو زيت عضوي من بلغاريا، بالدولار الأمريكي، والضريبة مو مذكورة. تاريخ القائمة 19 نوفمبر 2026. [7]",
+   "The price of the oil, not the berries. List price of a 1 kg pack at Eden Botanicals, organic oil from Bulgaria, in US dollars; tax is not mentioned. The list is dated 19 November 2026. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن الزيت الصافي، مو العطر الجاهز: يهيّج الجلد والعين وممكن يسبب حساسية، وإذا انبلع ودخل مجرى التنفس ممكن يقتل، حسب ScenTree. [2] وفيه نوع عرعر ثاني اسمه Juniperus sabina، زيته ممنوع في العطور عند IFRA. [8]\nهالأسطر تخص العطور ومستحضرات التجميل. وScenTree يكتب بعد إن الزيت سائل قابل للاشتعال وسام للحياة المائية. [2] وهيئة سلامة الأغذية الأوروبية تعتبره مهيّجًا للجلد والعين، ومسببًا للحساسية في الجلد والتنفس، وكلامها عن الزيت المركّز كمضاف علف. [6]\nزيت العرعر الشائع ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن فيه ليمونين، من 2 إلى 8٪ من الزيت، [2] ولينالول أقل من 0.1٪. [6] وعليهم مواصفة نقاوة بسبب حساسية الجلد: قيمة البيروكسيد أقل من 20 مليمول في اللتر. [8]\nوالاتحاد الأوروبي يطلب كتابة مواد من اللي في الزيت على الملصق، إذا زادت عن 0.001٪ في منتج يبقى على البشرة أو 0.01٪ في منتج ينغسل: البينين والليمونين والكاريوفيلين وألفا تربينين والتربينولين والتربينيول واللينالول. وقيمة البيروكسيد أقل من 10 مليمول في اللتر للبينين والكارين والتربينين (ألفا وغاما) والتربينولين، وأقل من 20 لليمونين. والمنتجات اللي ما تطابق شرط البينين الجديد مسموح تبقى في السوق لين 31 يوليو 2028. وزيت Juniperus sabina ممنوع. وزيت خشب أرز فرجينيا، اللي يطلع من عرعر ثاني، ينكتب اسمه على الملصق بنفس النسبتين. [9]\nوكل هالمواد، ومعها زيت خشب أرز فرجينيا، في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، [10] وزيت Juniperus sabina في قائمة المحظورة. [11]\nوبحثنا باسم الجنس Juniperus في قاعدة Species+ يوم 23 ديسمبر 2026، وما لقيناه في ملاحق CITES. [12]",
+  "This is about the neat oil, not finished perfume: it irritates skin and eyes and may cause allergy, and may be fatal if swallowed and drawn into the airways, according to ScenTree. [2] A different juniper, Juniperus sabina, gives an oil banned from perfume by IFRA. [8]\nThese lines concern perfume and cosmetics. ScenTree also lists the oil as a flammable liquid and toxic to aquatic life. [2] The European Food Safety Authority treats it as an irritant to skin and eyes and a cause of skin and respiratory allergy; its opinion is on the concentrated oil as a feed additive. [6]\nWe did not find common juniper oil by name in the IFRA Standards, 51st Amendment. It does contain limonene, 2 to 8% of the oil, [2] and less than 0.1% linalool. [6] Both have a purity specification because of skin allergy: a peroxide value below 20 millimoles per litre. [8]\nThe EU requires some compounds found in the oil to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products: pinene, limonene, caryophyllene, alpha-terpinene, terpinolene, terpineol and linalool. The peroxide value must be below 10 millimoles per litre for pinene, carene, terpinene (alpha and gamma) and terpinolene, and below 20 for limonene. Products that do not meet the new pinene rule may stay on the market until 31 July 2028. The oil of Juniperus sabina is prohibited. Virginia cedarwood oil, which comes from another juniper, must be named on the label at the same two levels. [9]\nAll these compounds, and Virginia cedarwood oil, are on the Saudi Food and Drug Authority's list of restricted substances, [10] and the oil of Juniperus sabina is on its prohibited list. [11]\nWe searched the genus name Juniperus in the Species+ database on 23 December 2026 and did not find it in the appendices of CITES. [12]"
+ ]
+}

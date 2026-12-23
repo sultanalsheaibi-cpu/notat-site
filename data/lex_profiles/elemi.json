@@ -1,0 +1,144 @@
+{
+ "id": "elemi",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Elemi Oil",
+   "https://arctanderonline.com/material/ARC-0158"
+  ],
+  [
+   "dsm-firmenich (perfume house): Elemi Philippines EO",
+   "https://studio.dsm-firmenich.com/product/elemi-philippines-eo-pe-939853"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Elemi oil (in Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/elemi-oil"
+  ],
+  [
+   "The Good Scents Company: Canarium luzonicum gum",
+   "https://thegoodscentscompany.com/data/rs1019541.html"
+  ],
+  [
+   "PROSEA, Plant Resources of South-East Asia: Canarium luzonicum",
+   "https://plantuse.plantnet.org/en/Canarium_luzonicum_(PROSEA)"
+  ],
+  [
+   "Key aroma-active terpenes in Brazilian seasonings (2026), npj Science of Food",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12887069/fullTextXML"
+  ],
+  [
+   "ScenTree (perfumery database): Elemi oil",
+   "https://www.scentree.co/en/Elemi_oil.html"
+  ],
+  [
+   "Eden Botanicals (seller): Elemi EO",
+   "https://www.edenbotanicals.com/elemi.html"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Elemi",
+   "https://premierepeau.com/pages/glossary-terms/elemi"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من الراتنج",
+  "Steam-distilled oil of the resin"
+ ],
+ "layers": {
+  "top": [
+   "خفيف ومنعش، ليمون وفلفل، على وصف خبير العطور Arctander. [1] ودار dsm-firmenich تشم في بدايته لمسة خضراء، يعني مثل ورق النبات. [2]",
+   "Light and fresh, lemon and pepper, in the words of the perfume expert Arctander. [1] The house dsm-firmenich finds a green touch at the start, like plant leaves. [2]"
+  ],
+  "heart": [
+   "بعد ساعات يصير بهاري أكثر، ومعه خضرة وخشب، حسب دار Première Peau. [3]",
+   "After some hours it turns spicier, with green and woody sides, according to the house Première Peau. [3]"
+  ],
+  "base": [
+   "ينشف على ريحة بلسمية، يعني دافية وحلوة شوي، ومعها خشب فيه خضرة وبهار حلو. [1] ودار dsm-firmenich تقول إن آخره يذكّر باللبان والفلفل الوردي. [2]",
+   "It dries down balsamic, meaning warm and a little sweet, with greenish wood and sweet spice. [1] dsm-firmenich says its base recalls frankincense and pink pepper. [2]"
+  ]
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "قشر الجذع من داخل",
+   "The inner bark of the trunk"
+  ],
+  "d": [
+   "الراتنج يطلع من الطبقة الداخلية من قشر الجذع إذا انجرحت. [5]",
+   "The resin seeps from the inner layer of the trunk's bark when it is cut. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "المادة اللي تعطيه ريحة الليمون والبرتقال. [6] وهي أكثر شي في الزيت: من 40 إلى 72٪ حسب ScenTree. [7]",
+    "It smells of lemon and orange. [6] It is also the most abundant: 40 to 72% of the oil, according to ScenTree. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 266.4,108.6 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 215.4,108.6 L 189.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.6,108.6 L 185.5,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 189.9,64.5 L 138.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.9,64.5 L 113.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.4,108.6 L 138.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,152.8 L 189.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 113.4,108.6 L 62.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.2,104.8 L 33.6,150.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.8,108.6 L 40.2,154.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 62.4,108.6 L 36.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 189.9,152.8 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 191.2,66.7 L 189.9,64.5 L 187.4,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.5,64.5 L 138.9,64.5 L 137.6,66.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.6,150.6 L 138.9,152.8 L 141.5,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.4,152.8 L 189.9,152.8 L 191.2,150.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 65.0,108.6 L 62.4,108.6 L 61.1,106.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا فيلاندرين",
+    "alpha-Phellandrene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(C=C1)C(C)C",
+   "d": [
+    "ريحته تربنتين ونعناع وبهار. وأنفك يلقطه من سدس الكمية اللي يحتاجها من الليمونين تقريبًا. [6] ونسبته من 10 إلى 24٪. [7]",
+    "It smells of turpentine, mint and spice, and the nose needs only about a sixth as much of it as of limonene. [6] It makes up 10 to 24%. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 264.8,109.6 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 213.8,109.6 L 188.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 204.9,109.6 L 183.8,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 188.2,65.4 L 137.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.2,65.4 L 111.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 111.8,109.6 L 137.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 137.2,153.8 L 188.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 141.7,146.1 L 183.8,146.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 111.8,109.6 L 60.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.8,109.6 L 35.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 60.8,109.6 L 35.3,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 188.2,153.8 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 189.5,67.6 L 188.2,65.4 L 185.7,65.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.8,65.4 L 137.2,65.4 L 136.0,67.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.0,151.6 L 137.2,153.8 L 139.8,153.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.7,153.8 L 188.2,153.8 L 189.5,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "الإيليمول",
+    "Elemol"
+   ],
+   "f": "C15H26O",
+   "smiles": "C=C[C@]1(C)CC[C@@H](C(C)(C)O)C[C@H]1C(=C)C",
+   "d": [
+    "ريحته خضراء وخشبية. [6] والإيليمي هو المصدر الطبيعي الرئيسي له. ونسبته تتغير كثير: من 1 إلى 25٪. [7]",
+    "It smells green and woody. [6] Elemi is its main natural source. Its share varies widely: 1 to 25%. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,152.1 L 58.8,128.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 27.5,157.3 L 59.3,135.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.8,128.7 L 96.5,147.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 94.5,150.4 L 94.0,150.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 92.5,153.6 L 91.5,153.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 90.4,156.9 L 89.1,155.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 88.4,160.1 L 86.6,158.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 86.4,163.4 L 84.1,161.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 84.4,166.6 L 81.6,164.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 82.4,169.9 L 79.1,167.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 80.4,173.1 L 76.7,170.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 78.3,176.4 L 74.2,173.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 76.3,179.6 L 71.7,176.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 74.3,182.9 L 69.2,179.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 96.5,147.1 L 125.6,177.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 125.6,177.4 L 166.3,167.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 166.3,167.3 L 177.9,127.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 181.7,126.4 L 181.6,125.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 185.5,125.8 L 185.2,124.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 189.3,125.2 L 188.8,123.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 193.1,124.6 L 192.4,122.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.8,124.0 L 196.1,120.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 200.6,123.4 L 199.7,119.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 204.4,122.7 L 203.3,118.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 208.2,122.1 L 206.9,117.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 211.9,121.5 L 210.6,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 215.7,120.9 L 214.2,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 218.7,116.9 L 208.6,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 218.7,116.9 L 228.7,157.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 218.7,116.9 L 252.6,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-11' d='M 177.9,127.0 L 148.9,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 148.9,96.8 L 108.1,106.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 105.7,103.9 L 105.3,104.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 103.3,100.9 L 102.4,101.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 100.9,97.9 L 99.5,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 98.5,95.0 L 96.7,96.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 96.1,92.0 L 93.8,94.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 93.6,89.1 L 90.9,91.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 91.2,86.1 L 88.1,89.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 88.8,83.1 L 85.2,86.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 86.4,80.2 L 82.3,84.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 84.0,77.2 L 79.4,81.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 80.1,73.1 L 37.6,83.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 81.6,79.2 L 39.1,89.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 79.1,76.6 L 90.7,36.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-12 atom-2' d='M 108.1,106.8 L 96.5,147.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 57.1,129.9 L 58.8,128.7 L 60.7,129.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 124.1,175.9 L 125.6,177.4 L 127.6,176.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 164.3,167.8 L 166.3,167.3 L 166.9,165.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.4,129.0 L 177.9,127.0 L 176.5,125.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 150.3,98.3 L 148.9,96.8 L 146.8,97.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.2,106.3 L 108.1,106.8 L 107.6,108.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 253.9 106.9\nQ 253.9 104.0, 255.4 102.5\nQ 256.8 100.9, 259.4 100.9\nQ 262.0 100.9, 263.4 102.5\nQ 264.9 104.0, 264.9 106.9\nQ 264.9 109.8, 263.4 111.4\nQ 262.0 113.1, 259.4 113.1\nQ 256.8 113.1, 255.4 111.4\nQ 253.9 109.8, 253.9 106.9\nM 259.4 111.7\nQ 261.2 111.7, 262.2 110.5\nQ 263.2 109.3, 263.2 106.9\nQ 263.2 104.6, 262.2 103.4\nQ 261.2 102.2, 259.4 102.2\nQ 257.6 102.2, 256.6 103.4\nQ 255.6 104.6, 255.6 106.9\nQ 255.6 109.3, 256.6 110.5\nQ 257.6 111.7, 259.4 111.7\n' fill='currentColor'/>\n<path class='atom-10' d='M 266.7 101.0\nL 268.3 101.0\nL 268.3 106.0\nL 274.4 106.0\nL 274.4 101.0\nL 276.0 101.0\nL 276.0 112.9\nL 274.4 112.9\nL 274.4 107.4\nL 268.3 107.4\nL 268.3 112.9\nL 266.7 112.9\nL 266.7 101.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة على زيت الإيليمي نفسه، فاخترنا المواد من كميتها ومن وصف ريحة كل وحدة لحالها. [6] وArctander كتب في 1960 إن الفيلاندرين هو الأكثر في الزيت، [1] وScenTree تقول إنه الليمونين. [7]",
+  "We found no instrument-and-nose study of elemi oil itself, so the compounds were chosen by quantity and by how each smells on its own. [6] In 1960 Arctander named phellandrene as the main one, [1] while ScenTree says it is limonene. [7]"
+ ],
+ "price": {
+  "fig": "$356",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو الراتنج. من متجر Eden Botanicals الأمريكي بالدولار، والزيت من الفلبين، والصفحة ما تذكر الضريبة. [8]",
+   "The price of the oil, not of the resin. Eden Botanicals, a US seller, in dollars; the oil is from the Philippines and the page does not mention tax. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن الزيت في العطور ومستحضرات التجميل، مو عن البخور. الزيت الصافي، قبل ما يتخفف، يهيّج الجلد وممكن يسبب حساسية، وإذا انبلع ودخل مجرى التنفس ممكن يقتل، حسب موقع المواد العطرية ScenTree. [7]\nوScenTree تكتب عليه كذلك تصنيفين: مشتبه إنه يسبب عيوب وراثية، ومشتبه إنه يسبب سرطان، وما توضّح من أي مادة فيه. وتصنّفه سام جدًا للكائنات اللي تعيش في الموية، وسائل قابل للاشتعال. [7] وArctander يحذّر إن تسخين الزيت ممكن يسبب انفجار. [1]\nالإيليمي ما لقيناه باسمه ولا برقمه في معايير IFRA، التعديل 51. لكن الليمونين اللي فيه له مواصفة نقاوة تشمل الزيوت الغنية فيه: قيمة البيروكسيد، يعني علامة الأكسدة، أقل من 20 مليمول في اللتر، لأن الليمونين المتأكسد يسبب حساسية. [10] وThe Good Scents Company تذكر ميثيل يوجينول لين 0.07٪ في صفحتها عن صمغ الإيليمي، مو الزيت، [4] وحد IFRA له 0.011٪ من العطر الجاهز اللي ينرش على الجلد (الفئة 4). [10] وفي أوروبا 0.01٪ للعطر (fine fragrance) و0.004٪ لماء التواليت، وأقل في منتجات ثانية. [11]\nوفي الزيت كذلك بينين وتربينولين وألفا تربينين وبيتا كاريوفيلين. [9] والاتحاد الأوروبي يطلب كتابة هالأربع ومعها الليمونين والتربينيول على الملصق إذا زادوا عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وقيمة البيروكسيد في المادة الخام نفسها، مو في المنتج الجاهز، لازم تكون أقل من 20 مليمول في اللتر لليمونين، وأقل من 10 للبينين والتربينولين وألفا تربينين. والمنتجات اللي ما تطابق الشروط الجديدة كان آخر موعد لنزولها السوق 31 يوليو 2026، وتقدر تبقى فيه لين 31 يوليو 2028. [11]\nوكل هالمواد في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12]",
+  "These lines concern the oil in perfume and cosmetics, not incense. The neat, undiluted oil irritates the skin, may cause an allergy, and may be fatal if swallowed and drawn into the airways, according to the fragrance materials site ScenTree. [7]\nScenTree gives it two more classifications: suspected of causing genetic defects and suspected of causing cancer, without saying which compound is behind them. It is also classed as very toxic to aquatic life and as a flammable liquid. [7] Arctander warns that heating the oil can cause an explosion. [1]\nWe did not find elemi by name or number in the IFRA Standards, 51st Amendment. The limonene in it does have a purity specification, which covers oils rich in it: a peroxide value, a sign of oxidation, below 20 millimoles per litre, because oxidised limonene causes skin allergy. [10] The Good Scents Company reports methyl eugenol, up to 0.07%, on its page about elemi gum rather than the oil, [4] and IFRA's limit for it is 0.011% of the finished perfume applied to skin (category 4). [10] In Europe it is 0.01% for fine fragrance and 0.004% for eau de toilette, and lower in some other products. [11]\nThe oil also holds pinene, terpinolene, alpha-terpinene and beta-caryophyllene. [9] The EU requires these four, with limonene and terpineol, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. The peroxide value of the raw substance itself, not of the finished product, must be below 20 millimoles per litre for limonene, and below 10 for pinene, terpinolene and alpha-terpinene. Products that do not meet the new conditions could enter the market until 31 July 2026 and may stay on it until 31 July 2028. [11]\nAll of these compounds are on the Saudi Food and Drug Authority's list of restricted substances. [12]"
+ ]
+}

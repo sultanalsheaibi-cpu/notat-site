@@ -1,0 +1,115 @@
+{
+ "id": "pine",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Pinus Sylvestris Oil",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  [
+   "ScenTree (perfumery database): Scotch pine oil",
+   "https://www.scentree.co/en/Scotch_pine_oil.html"
+  ],
+  [
+   "Schreiner, Bauer and Buettner (2018), the smell of Scots pine wood, Scientific Reports",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5974339/"
+  ],
+  [
+   "Allenspach et al. (2020), composition of Scots pine oil, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411901/"
+  ],
+  [
+   "Essential Oils Direct (seller, UK): Pine Needle Essential Oil, Pinus sylvestris, 1 kilo",
+   "https://www.essentialoilsdirect.co.uk/products/pine-needle-scotch-essential-oil-pinus-sylvestris-1-kilo"
+  ],
+  [
+   "IFRA Standards, 51st Amendment (full text)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics (in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الأغصان والإبر المقطّر من الصنوبر البري",
+  "Distilled branch and needle oil of Scots pine"
+ ],
+ "layers": {
+  "top": [
+   "منعش، وفيه حلاوة مميزة، وأركتاندر يشوفها أهم شي في الزيت، ومعها ريحة صنوبر قوية تذكّر بالتربنتين. [1] وموقع ScenTree يقرّبه من الليمون الأخضر. [2]",
+   "Fresh, with a peculiar sweetness that Arctander counts as the main feature of the oil, alongside a strong pine smell that recalls turpentine. [1] ScenTree places it close to lime. [2]"
+  ],
+  "heart": null,
+  "base": [
+   "تروح ريحته بسرعة، وأركتاندر يقول إن آخره عادي وما يلفت. [1]",
+   "It dries down quickly, to an end Arctander finds uninteresting. [1]"
+  ]
+ },
+ "lasting": [
+  "أقل من يوم على ورقة الشم: أركتاندر يقول نادرًا تبقى له ريحة بعد 24 ساعة. [1] وهذا على الورق، مو على الجلد.",
+  "Less than a day on a smelling strip: Arctander says there is rarely any smell left after 24 hours. [1] That is on paper, not on skin."
+ ],
+ "part": {
+  "t": [
+   "الأغصان بإبرها، والخشب",
+   "Needled branches, and the wood"
+  ],
+  "d": [
+   "زيت العطور من الأغصان والإبر. [2] والريحة موجودة مع الراتنج في قنوات رفيعة داخل الشجرة، [4] والخشب فيه هالقنوات كذلك. [3]",
+   "Perfumery oil comes from the branches and needles. [2] The scent sits with the resin in fine canals inside the tree, [4] and the wood has these canals too. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "من 30 إلى 40٪ من الزيت عند ScenTree، [2] وفي دراسة على زيوت من شجر مختلف نزل إلى 4.8٪ ووصل 65.3٪. [4] وفي خشب الصنوبر البري طلع من أقوى المواد في فحص الشم، والباحثين يربطون فيه ريحة الراتنج. [3]",
+    "30 to 40% of the oil at ScenTree, [2] though a study of oils from different trees found from 4.8% up to 65.3%. [4] In the wood of Scots pine it was among the strongest compounds in a sniffing test, and the researchers link the resin smell to it. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "الفانيلين",
+    "Vanillin"
+   ],
+   "f": "C8H8O3",
+   "smiles": "COC1=C(C=CC(=C1)C=O)O",
+   "d": [
+    "هالدليل من الخشب، مو من الزيت: من أقوى المواد في نشارة ثلاث شجرات، وريحته فانيلا. [3]",
+    "This evidence is from the wood, not the oil: among the strongest compounds in shavings from three trees, and it smells of vanilla. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 254.1,189.7 L 253.6,148.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 245.2,134.1 L 209.0,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 209.0,113.8 L 208.4,62.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 201.3,109.5 L 200.8,67.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 208.4,62.8 L 163.9,37.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 163.9,37.9 L 120.0,63.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.0,46.7 L 127.8,68.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 120.0,63.9 L 120.7,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 120.7,114.9 L 165.2,139.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 128.3,110.4 L 165.1,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 120.7,114.9 L 76.8,141.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 76.8,141.0 L 40.7,120.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 76.7,132.1 L 44.4,114.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-3 atom-10' d='M 208.4,62.8 L 243.9,41.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-2' d='M 165.2,139.9 L 209.0,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 166.1,39.1 L 163.9,37.9 L 161.7,39.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.2,62.6 L 120.0,63.9 L 120.1,66.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 162.9,138.6 L 165.2,139.9 L 167.4,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 79.0,139.7 L 76.8,141.0 L 75.0,140.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 246.9 138.8\nQ 246.9 135.3, 248.6 133.4\nQ 250.3 131.4, 253.5 131.4\nQ 256.7 131.4, 258.4 133.4\nQ 260.1 135.3, 260.1 138.8\nQ 260.1 142.3, 258.4 144.3\nQ 256.7 146.3, 253.5 146.3\nQ 250.3 146.3, 248.6 144.3\nQ 246.9 142.3, 246.9 138.8\nM 253.5 144.6\nQ 255.7 144.6, 256.9 143.2\nQ 258.1 141.7, 258.1 138.8\nQ 258.1 136.0, 256.9 134.5\nQ 255.7 133.1, 253.5 133.1\nQ 251.3 133.1, 250.1 134.5\nQ 248.9 135.9, 248.9 138.8\nQ 248.9 141.7, 250.1 143.2\nQ 251.3 144.6, 253.5 144.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 27.6 112.7\nQ 27.6 109.3, 29.3 107.3\nQ 31.0 105.4, 34.2 105.4\nQ 37.4 105.4, 39.1 107.3\nQ 40.9 109.3, 40.9 112.7\nQ 40.9 116.2, 39.1 118.2\nQ 37.4 120.2, 34.2 120.2\nQ 31.0 120.2, 29.3 118.2\nQ 27.6 116.3, 27.6 112.7\nM 34.2 118.6\nQ 36.4 118.6, 37.6 117.1\nQ 38.8 115.6, 38.8 112.7\nQ 38.8 109.9, 37.6 108.5\nQ 36.4 107.0, 34.2 107.0\nQ 32.0 107.0, 30.8 108.4\nQ 29.6 109.9, 29.6 112.7\nQ 29.6 115.6, 30.8 117.1\nQ 32.0 118.6, 34.2 118.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 245.6 36.8\nQ 245.6 33.3, 247.3 31.4\nQ 249.0 29.5, 252.2 29.5\nQ 255.4 29.5, 257.1 31.4\nQ 258.8 33.3, 258.8 36.8\nQ 258.8 40.3, 257.1 42.3\nQ 255.4 44.3, 252.2 44.3\nQ 249.0 44.3, 247.3 42.3\nQ 245.6 40.3, 245.6 36.8\nM 252.2 42.7\nQ 254.4 42.7, 255.6 41.2\nQ 256.8 39.7, 256.8 36.8\nQ 256.8 34.0, 255.6 32.5\nQ 254.4 31.1, 252.2 31.1\nQ 250.0 31.1, 248.8 32.5\nQ 247.6 33.9, 247.6 36.8\nQ 247.6 39.7, 248.8 41.2\nQ 250.0 42.7, 252.2 42.7\n' fill='currentColor'/>\n<path class='atom-10' d='M 261.1 29.6\nL 263.1 29.6\nL 263.1 35.8\nL 270.4 35.8\nL 270.4 29.6\nL 272.4 29.6\nL 272.4 44.1\nL 270.4 44.1\nL 270.4 37.4\nL 263.1 37.4\nL 263.1 44.1\nL 261.1 44.1\nL 261.1 29.6\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم على زيت الإبر نفسه، فدليل الشم هنا من الخشب. والزيت يختلف من شجرة لشجرة: في 36 زيت مقطّر في دراسة، كان الألفا بينين هو الأكثر في 19، والكارين في 14. [4]",
+  "We found no sniffing study of the needle oil itself, so the smell evidence here is from the wood. The oil also differs from tree to tree: of 36 oils distilled for one study, α-pinene led in 19 and carene in 14. [4]"
+ ],
+ "price": {
+  "fig": "£73.55",
+  "unit": [
+   "للكيلو، سعر تجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو الخشب. عبوة كيلو من زيت إبر الصنوبر البري، من فرنسا، عند متجر Essential Oils Direct البريطاني. والصفحة ما توضّح هل الضريبة داخلة. [5]",
+   "This is the price of the oil, not of the wood. A 1 kg pack of Scots pine needle oil from France, at the British shop Essential Oils Direct. The page does not make clear whether tax is included. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "الزيت الصافي يشتعل، [5] ولو انبلع ودخل مجرى التنفس ممكن يقتل، وممكن يسبب حساسية للجلد. [2]\nيبدأ خطر اشتعاله من 31 درجة مئوية، حسب بيانات المورّد Essential Oils Direct. [5] وتحذير الابتلاع والحساسية من صفحة الزيت في موقع ScenTree، وفيها إنه يضر الكائنات المائية ضرر كبير وطويل. [2]\nنقاوة الزيت: إذا تأكسد من الهوا زادت فرصة الحساسية. عشان كذا الرابطة الدولية للعطور (IFRA) تطلب في زيوت عايلة الصنوبر ومادة الكارين قيمة بيروكسيد، وهي مقياس الأكسدة، أقل من 10 مليمول في اللتر. [6] والاتحاد الأوروبي حاط نفس الحد لزيت الصنوبر البري بالاسم، وللكارين والبينين والتيربينولين وألفا تيربينين، أما الليمونين فحده 20. [7] والزيت والكارين في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [8]\nالملصق في أوروبا: لازم تنكتب البينين والليمونين واللينالول وأسيتات الليناليل والتيربينيول والتيربينولين وألفا تيربينين وبيتا كاريوفيلين واليوجينول والكارفون، إذا زادت أي مادة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [7] وكلها مذكورة في كشف الحساسية عند المتجر. [5] ومنتجات قديمة بدون بعض هالأسماء تقدر تبقى في السوق الأوروبي لين 31 يوليو 2028. [7]\nالكمية: IFRA تحدد في العطر الجاهز اللي ينحط على الجلد 2.5٪ لليوجينول، و1.5٪ للونجيفولين، و0.59٪ للكارفون، ولباقي المنتجات حدود ثانية. [6] وفي زيوت الصنوبر البري اللي نشرت دراسة أرقامها، ما تعدى اللونجيفولين 0.3٪. [4] واليوجينول والكارفون ما لقينا نسبتهم.\nوهذي شروط نقاوة وملصق وكمية، مو منع للزيت. والكلام عن الزيت، مو عن المُطلَق.",
+  "The pure oil is flammable, [5] may be fatal if swallowed and drawn into the airways, and may cause a skin allergy. [2]\nIts flash point, where the risk of fire begins, is 31 °C by the data of the supplier, Essential Oils Direct. [5] The swallowing and allergy warnings are from the oil's page on ScenTree, which adds that it does serious and lasting harm to aquatic life. [2]\nPurity: oil that has oxidised in air is more likely to cause an allergy. So the International Fragrance Association (IFRA) asks for a peroxide value, a measure of oxidation, below 10 millimoles per litre in oils of the pine family and in carene. [6] The EU sets the same limit for Scots pine oil by name, and for carene, pinene, terpinolene and alpha-terpinene; for limonene it is 20. [7] The oil and carene are on the Saudi Food and Drug Authority's list of restricted substances. [8]\nLabels in Europe: pinene, limonene, linalool, linalyl acetate, terpineol, terpinolene, alpha-terpinene, beta-caryophyllene, eugenol and carvone must each be named above 0.001% in a leave-on product, or 0.01% in a rinse-off product. [7] All are in the shop's allergen declaration. [5] Older products without some of these names may stay on the EU market until 31 July 2028. [7]\nQuantity: in a finished perfume applied to the skin IFRA allows up to 2.5% eugenol, 1.5% longifolene and 0.59% carvone, with other limits for other products. [6] In the Scots pine oils whose figures one study printed, longifolene did not pass 0.3%. [4] We found no figures for eugenol or carvone.\nThese are conditions of purity, labelling and quantity, not a ban. They concern the oil, not the absolute."
+ ]
+}
