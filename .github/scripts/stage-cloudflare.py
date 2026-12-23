@@ -9,7 +9,7 @@ import tarfile
 
 MEDIA = {'.jpg', '.webp', '.png', '.woff2', '.ttf', '.pdf'}
 PAGE_DIRS = {'bulletin', 'en', 'es', 'films', 'fr', 'lexicon', 'lisan', 'lodore', 'news', 'podcast'}
-ROOT_FILES = {'_headers', 'robots.txt', 'llms.txt', 'sitemap.xml', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'icon-192.png', *(f'search-{x}.json' for x in ('ar', 'en', 'es', 'fr'))}
+ROOT_FILES = {'_headers', '540a7d405e126c51d324716c190e79bb.txt', 'robots.txt', 'llms.txt', 'sitemap.xml', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'icon-192.png', *(f'search-{x}.json' for x in ('ar', 'en', 'es', 'fr'))}
 DRAFTS = {'lexicon-draft.html', 'en/lexicon-draft.html'}
 RUNTIME = {'assets/search.js', 'assets/data/notat-oud-index-2026-12-20.csv'}
 REQUIRED = {'index.html', 'en/index.html', 'fr/index.html', 'es/index.html', 'lisan/index.html', 'lexicon/kadi.html', 'worker/index.js', *ROOT_FILES, *RUNTIME}
