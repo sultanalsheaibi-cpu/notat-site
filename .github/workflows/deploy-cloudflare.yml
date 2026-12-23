@@ -2,6 +2,7 @@ name: Deploy NOTAT staging
 on:
   push:
     branches: [cloudflare]
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:

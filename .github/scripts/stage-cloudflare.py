@@ -8,7 +8,7 @@ import sys
 import tarfile
 
 MEDIA = {'.jpg', '.webp', '.png', '.woff2', '.ttf', '.pdf'}
-PAGE_DIRS = {'bulletin', 'en', 'es', 'films', 'fr', 'lexicon', 'lisan', 'lodore', 'news', 'podcast', 'press', 'rosemen'}
+PRIVATE_DIRS = {'src', 'data', 'data_en', 'worker', 'node_modules'}
 ROOT_FILES = {'_headers', '540a7d405e126c51d324716c190e79bb.txt', 'robots.txt', 'llms.txt', 'sitemap.xml', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'icon-192.png', *(f'search-{x}.json' for x in ('ar', 'en', 'es', 'fr'))}
 DRAFTS = {'lexicon-draft.html', 'en/lexicon-draft.html'}
 RUNTIME = {'assets/search.js', 'assets/data/notat-oud-index-2026-12-20.csv'}
@@ -21,11 +21,11 @@ def should_copy(name):
         return False
     if len(p.parts) == 1:
         return p.suffix == '.html' or name in ROOT_FILES
-    if p.parts[0] in PAGE_DIRS:
-        return p.suffix == '.html'
+    if p.parts[0] in PRIVATE_DIRS:
+        return False
     if p.parts[0] == 'assets':
         return p.suffix in MEDIA or name in RUNTIME
-    return False
+    return p.suffix == '.html'
 
 
 def write_new(root, name, content):
