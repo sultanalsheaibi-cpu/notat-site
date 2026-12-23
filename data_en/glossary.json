@@ -975,6 +975,58 @@
   }
  },
  {
+  "id": "ylang",
+  "t": "Ylang-ylang",
+  "lat": "الإيلنغ",
+  "d": "Yellow flowers of a tropical tree, distilled into an oil that smells floral, fruity and sweet.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cananga odorata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72580-1"
+   ],
+   [
+    "Robertet (perfume house): Huile essentielle ylang ylang",
+    "https://matieres-premieres.robertet.com/fr/huile-essentielle-ylang-ylang"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ylang.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cananga odorata",
+   "part": "Flowers",
+   "origin": "Southern Indo-China to Queensland",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tuberose",
+  "t": "Tuberose",
+  "lat": "التوبيروز",
+  "d": "A white flower from Mexico whose scent is strongest at night. Its absolute is warm and sweet, with spice and a touch of coconut.",
+  "src": [
+   [
+    "IFF, LMR Naturals (perfume house): Tuberose Absolute India",
+    "https://www.iff.com/scent/lmr-compendium/tuberose-abs-india-traceable/"
+   ],
+   [
+    "Kew, Plants of the World Online: Polianthes tuberosa",
+    "https://powo.science.kew.org/taxon/318009-2"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tuberose.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Polianthes tuberosa",
+   "part": "Flowers",
+   "origin": "India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "luban",
   "t": "Frankincense",
   "lat": "اللبان",

@@ -944,5 +944,84 @@
     "key": "em_per"
    }
   ]
+ },
+ "tuberose": {
+  "hook": [
+   "عام 1689 كانوا يتركون قصر تريانون في فرساي كل مسا، والسبب ريحة هالزهرة.",
+   "In 1689 people left the Trianon palace at Versailles every evening because of this flower's scent.",
+   "tub_ver"
+  ],
+  "near": [
+   "في أطواق العرسان في كيرالا بالهند، زهر أبيض طويل منظوم.",
+   "In the garlands of newlyweds in Kerala, India: long white flowers on a string.",
+   "tub_man"
+  ],
+  "myth": [
+   "تحسب tuberose من الورد؟ الاسم من «درنة» تحت التراب، والزهرة من عايلة الهليون.",
+   "Think tuberose is a rose? The name comes from the tuber under the soil, and the flower is in the asparagus family.",
+   "tub_mw"
+  ],
+  "clues": [
+   [
+    "سمّوني زمان زهرة العظم",
+    "Long ago they called me bone flower",
+    "tub_nah"
+   ],
+   [
+    "بيضاء، وأقوى ما تكون ريحتي بالليل",
+    "I am white, and my scent is strongest at night",
+    "tub_mai"
+   ],
+   [
+    "آخر اسمي بالإنجليزي وردة، وأنا مو وردة",
+    "My English name ends in a rose, yet I am not one",
+    "tub_mw"
+   ]
+  ],
+  "pair": null
+ },
+ "ylang": {
+  "hook": [
+   "أكثر من نص إيلنغ العالم يجي من بلد عربي: جزر القمر.",
+   "More than half the world's ylang comes from an Arab country: the Comoros.",
+   "yla_eu"
+  ],
+  "near": [
+   "في شانيل رقم 5. مدير أبحاث العطور في الدار قال عام 2015 إن فيه زيت إيلنغ.",
+   "In Chanel N°5. The house's director of perfume research said in 2015 that it holds ylang oil.",
+   "yla_afp"
+  ],
+  "myth": [
+   "تحسب اسمه يعني «زهرة الزهور»؟ مرجع نباتات فلبيني يقول إنها ترجمة غلط، وأصله «البرية».",
+   "Think its name means \"flower of flowers\"? A Philippine plant reference calls that a mistranslation; the root means \"wilderness\".",
+   "yla_stu"
+  ],
+  "clues": [
+   [
+    "دخلت في وصفة قديمة لزيت شعر اسمه مكاسر",
+    "I went into an old recipe for a hair oil called Macassar",
+    "yla_flu"
+   ],
+   [
+    "درجتي «إكسترا» ريحتها قريبة من الموز",
+    "My Extra grade comes close to banana",
+    "yla_sc"
+   ],
+   [
+    "زهرتي صفرا، وإذا استوت صار قلبها أحمر",
+    "My flower is yellow, and its heart turns red when ripe",
+    "yla_ben"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "شانيل تذكر الاثنين مع بعض في تركيبة جديدة من رقم 5.",
+     "Chanel names the two together in a new composition of N°5."
+    ],
+    "key": "yla_chanel"
+   }
+  ]
  }
 }

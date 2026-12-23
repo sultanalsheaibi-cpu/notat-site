@@ -322,5 +322,23 @@
    "أبيض اللون، بس الحديد يخليني أحمر",
    "I am white, but iron turns me red"
   ]
+ },
+ {
+  "id": "tuberose",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "بيضاء وريحتها طلّعت ناس من قصرهم",
+   "White, and its scent emptied a palace"
+  ]
+ },
+ {
+  "id": "ylang",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرة صفرا قلبها أحمر، وفيها شي من الموز",
+   "A yellow flower, red at heart, faintly banana"
+  ]
  }
 ]

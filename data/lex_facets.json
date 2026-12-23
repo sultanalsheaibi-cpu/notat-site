@@ -1047,6 +1047,52 @@
    "kind": "molecule",
    "alt": "ethyl maltol ethylmaltol etyl maltol ethyl malthol 4940-11-8 2-ethyl-3-hydroxypyran-4-one cotton candy candy floss burnt sugar caramel strawberry jam barbe a papa إيثيل مالتول ايثيل مالتول الايثيل مالتول اثيل مالتول إثيل مالتول ايثايل مالتول غزل البنات شعر البنات حلاوة قطن سكر محروق كراميل مربى فراولة",
    "film": []
+  },
+  "tuberose": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "sasia",
+    "med"
+   ],
+   "land": [
+    "الهند وفرنسا",
+    "India and France"
+   ],
+   "kind": "natural",
+   "alt": "tuberose tuberoze tuberrose tube rose tuberosa tuberose absolute polianthes polianthes tuberosa agave amica tubereuse tubéreuse nardo rajnigandha rajanigandha omixochitl misk al rum misk al layl توبيروز التوبيروز تيوبروز التيوبروز تيوبيروز توبروز التوبروز تيبروز توبروس مسك الروم مسك الليل زنبق توبيروز مطلق التوبيروز راجنيغاندا 8024-05-3",
+   "film": []
+  },
+  "ylang": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "seasia"
+   ],
+   "land": [
+    "جزر القمر ومدغشقر وإندونيسيا",
+    "The Comoros, Madagascar and Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "ylang ylang ylang-ylang ylangylang ilang ilang ilang-ilang ylang extra yling ylan ylang cananga cananga odorata kananga alang-ilang الإيلنغ إيلنغ ايلنغ الايلنغ إيلنغ إيلنغ ايلنغ ايلنغ يلانغ يلانغ يلانغ ايلانغ ايلانج إيلانج يلانج يلانج يلانق ايلانق ايلنق كانانغا كاننغا زهرة الإيلنغ زيت الإيلنغ زهرة الزهور 8006-81-3 83863-30-3",
+   "film": []
   }
  }
 }

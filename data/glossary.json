@@ -975,6 +975,58 @@
   }
  },
  {
+  "id": "ylang",
+  "t": "الإيلنغ",
+  "lat": "Ylang-ylang",
+  "d": "زهر أصفر من شجرة استوائية، يتقطر منه زيت ريحته زهرية وفاكهية وحلوة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cananga odorata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72580-1"
+   ],
+   [
+    "Robertet (perfume house): Huile essentielle ylang ylang",
+    "https://matieres-premieres.robertet.com/fr/huile-essentielle-ylang-ylang"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ylang.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cananga odorata",
+   "part": "الزهر",
+   "origin": "من جنوب الهند الصينية إلى كوينزلاند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tuberose",
+  "t": "التوبيروز",
+  "lat": "Tuberose",
+  "d": "زهرة بيضاء من المكسيك تقوى ريحتها بالليل. مطلقها دافي وحلو، وفيه بهار ولمسة جوز هند.",
+  "src": [
+   [
+    "IFF, LMR Naturals (perfume house): Tuberose Absolute India",
+    "https://www.iff.com/scent/lmr-compendium/tuberose-abs-india-traceable/"
+   ],
+   [
+    "Kew, Plants of the World Online: Polianthes tuberosa",
+    "https://powo.science.kew.org/taxon/318009-2"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tuberose.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Polianthes tuberosa",
+   "part": "الزهر",
+   "origin": "الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "luban",
   "t": "اللبان",
   "lat": "Frankincense",

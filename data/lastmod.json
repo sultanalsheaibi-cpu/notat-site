@@ -208,19 +208,19 @@
 "2026-12-23"
 ],
 "ingredients|ar": [
-"239f65e8bc0ff6f8affca96bd2a3464e",
+"3ce0c405126ccc4c859b267d95ba2d57",
 "2026-12-23"
 ],
 "ingredients|en": [
-"ae4acabd0f054fb84ad8856a6c389741",
+"a453ec0157ba3e8f919dd1b3b0b87800",
 "2026-12-23"
 ],
 "ingredients|es": [
-"603ff4440addee96ffe18ed1d5aba044",
+"39bb3419c442c59bc33a981893db9a24",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"44f8dfd5d14dfce3d145bc60efd90b3e",
+"79fc03d52dbd685b4ee43098c0c8a5d7",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -440,11 +440,11 @@
 "2026-12-23"
 ],
 "lexicon/ethyl-maltol|es": [
-"7e1b304903830b94efc3dbe9d8ddbf2f",
+"999a79ec355c2eab558fcd0befc9a524",
 "2026-12-23"
 ],
 "lexicon/ethyl-maltol|fr": [
-"8d4080348ec5fa0ba92abefc45499dc0",
+"ff10e664725193e8813ab2bb98d8aee8",
 "2026-12-23"
 ],
 "lexicon/families|ar": [
@@ -975,6 +975,22 @@
 "f3a7b3203cea4adac0057670958db0ba",
 "2026-12-23"
 ],
+"lexicon/tuberose|ar": [
+"93e788e4f946a7b5fcd4340c2252d66d",
+"2026-12-23"
+],
+"lexicon/tuberose|en": [
+"6d50092020d3c9add00a3b3941e75baa",
+"2026-12-23"
+],
+"lexicon/tuberose|es": [
+"22c45ae302faa912dbdf11a61918ba8f",
+"2026-12-23"
+],
+"lexicon/tuberose|fr": [
+"f4a8621856399eaa3ca8d43c3a4d861f",
+"2026-12-23"
+],
 "lexicon/vanilla|ar": [
 "9a4365b279c8393af519059d40ebb167",
 "2026-12-22"
@@ -1023,6 +1039,22 @@
 "f507318126261aa78dd94433db6f3544",
 "2026-12-22"
 ],
+"lexicon/ylang|ar": [
+"96b72ade9bc3ef70c358267b2f06990e",
+"2026-12-23"
+],
+"lexicon/ylang|en": [
+"27c3d2a0e54bfb895de1d111a435eceb",
+"2026-12-23"
+],
+"lexicon/ylang|es": [
+"20a1b412d23ee28319e029775d3c9299",
+"2026-12-23"
+],
+"lexicon/ylang|fr": [
+"8bbfe5e15886900ad4e4c3d2ff869fcf",
+"2026-12-23"
+],
 "lexicon/yuzu|ar": [
 "8dee677a3d578b5b1d730c1a0ae7b436",
 "2026-12-23"
@@ -1040,19 +1072,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"f963cc5d3dbd999ff22ec5fa607773c8",
+"957f80d6add4f86c1325dcf5dcd826ca",
 "2026-12-23"
 ],
 "lexicon|en": [
-"e869cda07629d163c1bf8d828357c43c",
+"9a08f591d3265f61a789349dad5bffe7",
 "2026-12-23"
 ],
 "lexicon|es": [
-"258a56d9e3916263ab717227b53670af",
+"ce16262b474a71f8d53af82d98b3af09",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"5c8f21b77c554fa2d45236879599fbaa",
+"1df2557f4e520f17811ba71e34c4066f",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1264,19 +1296,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"524e0c8d5eeb3c041e32969307c58b10",
+"5fcd4a6676f94c373aafc54b69fbc20d",
 "2026-12-23"
 ],
 "news|en": [
-"1ea2380afc1c42d4f994108ddd9d81e3",
+"73a79bd2f5e15a59a294ecedca67850f",
 "2026-12-23"
 ],
 "news|es": [
-"3473e27d4bb184acf511798ba51ab761",
+"bc94061eff2c9f4233660c1fadc01852",
 "2026-12-23"
 ],
 "news|fr": [
-"d50c8f73ddbac31d32c6baf8c4743570",
+"539a285a6bf92c517fc2b70cb52229d5",
 "2026-12-23"
 ],
 "oud-index|ar": [
