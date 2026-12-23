@@ -405,6 +405,36 @@
   }
  },
  {
+  "id": "calone",
+  "t": "Calone",
+  "lat": "الكالون",
+  "d": "A synthetic material that smells of the sea and fresh air, also called watermelon ketone. Its maker says it launched the marine perfume wave of the nineties.",
+  "src": [
+   [
+    "dsm-firmenich (the maker): Calone",
+    "https://studio.dsm-firmenich.com/product/caloner-pe-918970"
+   ],
+   [
+    "ScenTree (perfumery database): Calone",
+    "https://www.scentree.co/en/Calone%C2%AE.html"
+   ],
+   [
+    "Riad et al. (2021), Occurrence of Marine Ingredients in Fragrance, Chemistry 3(4), 1437-1463",
+    "https://www2.mdpi.com/2624-8549/3/4/103"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/calone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "7-methyl-1,5-benzodioxepin-3-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "musk",
   "t": "Musk",
   "lat": "المسك",
@@ -983,6 +1013,32 @@
   }
  },
  {
+  "id": "palmarosa",
+  "t": "Palmarosa",
+  "lat": "البالماروزا",
+  "d": "An oil distilled from an Indian grass, with a sweet rose smell and a green side.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cymbopogon martini",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396962-1"
+   ],
+   [
+    "ScenTree (perfumery database): Palmarosa oil",
+    "https://www.scentree.co/en/Palmarosa_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/palmarosa.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cymbopogon martini",
+   "part": "The flowering grass: flower heads and leaves",
+   "origin": "India and its neighbours",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "jasmine",
   "t": "Jasmine",
   "lat": "الياسمين",
@@ -1032,6 +1088,36 @@
    "cr": "",
    "crl": "",
    "sci": "methyl 2-(3-oxo-2-pentylcyclopentyl)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "linalool",
+  "t": "Linalool",
+  "lat": "اللينالول",
+  "d": "A fresh floral compound in lavender, jasmine and coriander seed, and one of the most used materials in perfumery.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Linalool",
+    "https://www.scentree.co/en/Linalool.html"
+   ],
+   [
+    "Simon Cotton, Molecule of the Month, University of Bristol (2013): Linalool",
+    "https://www.chm.bris.ac.uk/motm/linalool/linaloolh.htm"
+   ],
+   [
+    "Merriam-Webster Dictionary: linalool",
+    "https://www.merriam-webster.com/dictionary/linalool"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/linalool.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-dimethylocta-1,6-dien-3-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1783,6 +1869,84 @@
   }
  },
  {
+  "id": "citronella",
+  "t": "Citronella",
+  "lat": "السترونيلا",
+  "d": "A tall grass from South and South-East Asia whose leaves are distilled into an oil that joins lemon, greenery and rose.",
+  "src": [
+   [
+    "Naturalis, Grasses of Africa: Cymbopogon winterianus",
+    "https://grasses-africa.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=54470"
+   ],
+   [
+    "ScenTree (perfumery database): Citronella oil (Java type)",
+    "https://www.scentree.co/en/Citronella_oil_(Java_type).html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citronella.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cymbopogon winterianus / Cymbopogon nardus",
+   "part": "Leaves",
+   "origin": "Indonesia and Sri Lanka",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lemongrass",
+  "t": "Lemongrass",
+  "lat": "حشيشة الليمون",
+  "d": "A tall grass native to India and South-East Asia, whose leaves are distilled into a lemon-scented oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cymbopogon flexuosus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396927-1"
+   ],
+   [
+    "ScenTree (perfumery database): Lemongrass East Indian oil",
+    "https://www.scentree.co/en/Lemongrass_East_Indian_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lemongrass.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cymbopogon flexuosus, C. citratus",
+   "part": "Leaves",
+   "origin": "India and South-East Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "marjoram",
+  "t": "Marjoram",
+  "lat": "البردقوش",
+  "d": "A herb of the mint family, distilled into a green, minty, sweet oil with a spicy side.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Origanum majorana",
+    "https://powo.science.kew.org/taxon/453303-1"
+   ],
+   [
+    "Première Peau (perfume house): Marjoram",
+    "https://premierepeau.com/pages/glossary-terms/marjoram"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/marjoram.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Origanum majorana",
+   "part": "Leaves and flowering tops",
+   "origin": "Cyprus and southern Türkiye",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "rosemary",
   "t": "Rosemary",
   "lat": "إكليل الجبل",
@@ -1809,6 +1973,84 @@
   }
  },
  {
+  "id": "eucalyptus",
+  "t": "Eucalyptus",
+  "lat": "اليوكالبتوس",
+  "d": "An Australian tree of the myrtle family whose leaves give a cool, piercing, herbal oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Eucalyptus globulus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592965-1"
+   ],
+   [
+    "ScenTree (perfumery database): Eucalyptus globulus oil",
+    "https://www.scentree.co/en/Eucalyptus_globulus_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/eucalyptus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Eucalyptus globulus",
+   "part": "Leaves",
+   "origin": "South-eastern Australia and Tasmania",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "artemisia",
+  "t": "Shih (Armoise)",
+  "lat": "الشيح",
+  "d": "A shrub of the chamomile family; its twigs, distilled in Morocco, give a herbal oil with camphor and a minty coolness.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia herba-alba",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179584-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Armoise Oil Pure",
+    "https://www.iff.com/?p=8808"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/artemisia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia herba-alba",
+   "part": "Stems and twigs",
+   "origin": "Spain, north-west Africa and the Canary Islands",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "sage",
+  "t": "Sage",
+  "lat": "المرمية",
+  "d": "A small European shrub of the mint family; its leaves are distilled into a herbal, camphor-like oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Salvia officinalis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456833-1"
+   ],
+   [
+    "ScenTree (perfumery database): Sage officinale oil",
+    "https://www.scentree.co/en/Sage_officinale_flower_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sage.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Salvia officinalis",
+   "part": "Leaves",
+   "origin": "South-west Germany to southern Europe",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "lavender",
   "t": "Lavender",
   "lat": "اللافندر (الخزامى)",
@@ -1830,6 +2072,36 @@
    "sci": "Lavandula angustifolia",
    "part": "Flowering stems",
    "origin": "France, Italy and Spain",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "clary-sage",
+  "t": "Clary sage",
+  "lat": "القصعين",
+  "d": "An aromatic plant of the mint family; its flowering stems give a herbal oil with tea and amber.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Salvia sclarea",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457210-1"
+   ],
+   [
+    "Première Peau (perfume house): Clary Sage",
+    "https://premierepeau.com/pages/glossary-terms/clary-sage"
+   ],
+   [
+    "Givaudan (fragrance house): Clary Sage Oil France",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/clary-sage-oil-france"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/clary-sage.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Salvia sclarea",
+   "part": "Flowering stems",
+   "origin": "The Mediterranean to the western Himalaya",
    "steps": [],
    "src": []
   }

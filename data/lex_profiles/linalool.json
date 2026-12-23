@@ -1,0 +1,95 @@
+{
+ "id": "linalool",
+ "src": [
+  [
+   "ScenTree (perfumery database): Linalool",
+   "https://www.scentree.co/en/Linalool.html"
+  ],
+  [
+   "Simon Cotton, Molecule of the Month, University of Bristol (2013): Linalool",
+   "https://www.chm.bris.ac.uk/motm/linalool/linaloolh.htm"
+  ],
+  [
+   "Elsharif et al. (2015), smell of linalool and its relatives, Frontiers in Chemistry",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594031"
+  ],
+  [
+   "PerfumersWorld (seller): Linalool Synthetic",
+   "https://www.perfumersworld.com/view.php?pro_id=3LL00278"
+  ],
+  [
+   "Première Peau (perfume house): Linalool, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/linalool"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Linalool",
+   "https://shop.perfumersapprentice.com/p-6148-linalool.aspx"
+  ],
+  [
+   "Vigon (seller): Linalool Synthetic",
+   "https://www.vigon.com/product/linalool-synthetic/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة، وأغلب المستخدم خليط من نسختين متعاكستين",
+  "A liquid of a single compound, mostly used as a mix of its two mirror forms"
+ ],
+ "layers": null,
+ "lasting": [
+  "10 ساعات على شريط الشم (ورقة يغمسونها في العطر ويشمونها) عند البائع PerfumersWorld، [4] و12 ساعة عند دار العطور Première Peau. [5] وما لقينا رقم على الجلد.",
+  "10 hours on a smelling strip (paper dipped in the scent) at the seller PerfumersWorld, [4] and 12 hours at the perfume house Première Peau. [5] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "في اختبار على 8 مشاركين مدرّبين، أكثرهم وصفوه بالحمضيات والزهور، وبعضهم قال صابون. [3] ScenTree تحطه مع الزهور المنعشة القريبة من الورد. [1] ومن نسختيه، نسخة اللافندر أقرب للخشب، ونسخة الكزبرة أحلى وفيها حمضيات. [2]",
+    "In a test with 8 trained panellists, most described it as citrus-like and flowery, and some said soapy. [3] ScenTree files it with fresh, rosy flowers. [1] Of its two forms, the lavender one is woodier and the coriander one sweeter, with citrus. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ريحته قوية: يكفي 3.2 نانوغرام منه في لتر هوا عشان ينشم، في المتوسط. وهو أقوى من كل المشتقات اللي قارنوها معه في نفس الدراسة. [3]",
+  "It is potent: on average 3.2 nanograms in a litre of air is enough to smell it, less than for any of the derivatives compared with it in the same study. [3]"
+ ],
+ "price": {
+  "fig": "$95 / $265",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Perfumer's Apprentice",
+   "Vigon"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة عند بائعين أمريكيين: Perfumer's Apprentice بـ95 دولار، [6] وما يذكر هو طبيعي أو مصنّع، وVigon بـ265 دولار للمصنّع. [7] الاثنين ما يذكرون الضريبة. والكيلو عند Vigon ينزل إلى 75 دولار إذا أخذت عبوة 5 كيلو. [7]",
+   "A single 1 kg pack from two US sellers: Perfumer's Apprentice, $95, [6] without saying whether it is natural or synthetic; Vigon, $265 for the synthetic. [7] Neither mentions tax. At Vigon the kilo drops to $75 in a 5 kg pack. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. أوروبا تعتبر اللينالول من مسببات حساسية العطور وتلزم الشركات تكتب اسمه على العبوة، [8] والسائل الصافي قبل ما يتخفف في العطر يهيّج الجلد والعين حسب ScenTree. [1]\nفي الاتحاد الأوروبي لازم ينكتب اسمه إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8] المطلوب كتابة الاسم، وهذا مو حد أعلى للكمية. [8]\nمعيار IFRA له مواصفة نقاوة، مو نسبة قصوى: رقم البيروكسيد (مقياس للمواد اللي تطلع من تفاعله مع الهوا) المطلوب يكون أقل من 20 ملي مول في اللتر. ويشمل المواد الطبيعية الغنية فيه. [10]\nوهو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والنسخة اللي عندنا من القائمة ما توضّح نوع القيد. [9]",
+  "These lines concern perfume and cosmetics. Europe counts linalool as a fragrance allergen and requires its name on the pack; [8] ScenTree notes that the pure liquid, before it is diluted in a perfume, irritates skin and eyes. [1]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. [8] This is a rule about naming it, not a maximum amount. [8]\nThe IFRA standard is a purity specification, not a maximum level: the peroxide value (a measure of what forms when it reacts with air) should stay under 20 millimoles per litre. It also covers natural materials rich in linalool. [10]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; our copy of the list does not show the kind of restriction. [9]"
+ ]
+}

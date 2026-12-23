@@ -1,0 +1,126 @@
+{
+ "id": "palmarosa",
+ "src": [
+  [
+   "Première Peau (perfume house): Palmarosa",
+   "https://premierepeau.com/pages/glossary-terms/palmarosa"
+  ],
+  [
+   "ScenTree (perfumery database): Palmarosa oil",
+   "https://www.scentree.co/en/Palmarosa_oil.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): palmarosa oil",
+   "https://arctanderonline.com/material/ARC-0390"
+  ],
+  [
+   "ICAR-DMAPR, India (2014): Cultivation of Palmarosa",
+   "https://www.dmapr.org.in/Publications/bulletine/Palmarosa16-1-15.pdf"
+  ],
+  [
+   "ScenTree (perfumery database): Geraniol",
+   "https://www.scentree.co/en/Geraniol.html"
+  ],
+  [
+   "Sharma et al. (2009), Plant Growth Regulation: geranyl acetate in palmarosa",
+   "https://link.springer.com/article/10.1007/s10725-008-9328-x"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Palmarosa Essential Oil",
+   "https://www.newdirections.com.au/1-kg-Palmarosa-Essential-Oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر من عشبة البالماروزا المزهرة",
+  "Oil distilled from the flowering palmarosa grass"
+ ],
+ "layers": {
+  "top": null,
+  "heart": [
+   "بعد ساعات: زهر وجيرانيوم، ومعهم حلاوة ورد، حسب دار العطور Première Peau. [1] وموقع ScenTree يصنّفه نوتة قلب، يعني يطلع بعد أول ريحة تشمها. [2]",
+   "After a few hours: flowers and geranium with a sweet rosy tone, says the perfume house Première Peau. [1] ScenTree classes it as a heart note, the part that follows the first impression. [2]"
+  ],
+  "base": [
+   "بعد أيام تبقى حلاوة تشبه الورد. [1]",
+   "After a few days a sweet rose smell remains. [1]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا مدة محددة. بس آركتاندر، صاحب مرجع عن مواد العطور من 1960، يقول إنه يثبت في الصابون أكثر بكثير من الجيرانيول التجاري. [3]",
+  "We found no exact duration. Arctander, in his 1960 reference book, says it holds in soap far better than commercial geraniol. [3]"
+ ],
+ "part": {
+  "t": [
+   "السنابل المزهرة، ثم الورق",
+   "The flower heads, then the leaves"
+  ],
+  "d": [
+   "كل أجزاء العشبة فيها زيت: أكثره في السنابل المزهرة، وأقله في الساق. [4]",
+   "Every part of the grass holds oil: most of it in the flower heads, least in the stem. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الجيرانيول",
+    "Geraniol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCC/C(=C/CO)/C)C",
+   "d": [
+    "هو أغلب الزيت، من 70 إلى 85٪ حسب معهد النباتات العطرية الهندي. [4] ريحته ورد منعش، ويدخل في تركيبات الورد والجيرانيوم. [5]",
+    "It makes up most of the oil: 70 to 85%, says India's institute for aromatic plants. [4] It smells of fresh rose and goes into rose and geranium accords. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,138.2 L 53.2,119.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.2,119.9 L 83.6,136.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.2,116.7 L 83.4,130.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 83.6,136.0 L 112.8,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 112.8,117.7 L 143.2,133.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 143.2,133.8 L 172.4,115.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 172.4,115.5 L 202.8,131.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 177.4,112.3 L 202.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 202.8,131.6 L 231.9,113.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 231.9,113.3 L 256.8,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 172.4,115.5 L 171.1,81.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 53.2,119.9 L 51.9,85.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 82.1,135.1 L 83.6,136.0 L 85.1,135.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 111.3,118.6 L 112.8,117.7 L 114.3,118.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.7,133.0 L 143.2,133.8 L 144.6,132.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 201.3,130.8 L 202.8,131.6 L 204.2,130.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.5,114.2 L 231.9,113.3 L 233.2,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 257.9 129.4\nQ 257.9 127.0, 259.1 125.7\nQ 260.2 124.4, 262.4 124.4\nQ 264.5 124.4, 265.7 125.7\nQ 266.9 127.0, 266.9 129.4\nQ 266.9 131.8, 265.7 133.1\nQ 264.5 134.4, 262.4 134.4\nQ 260.2 134.4, 259.1 133.1\nQ 257.9 131.8, 257.9 129.4\nM 262.4 133.3\nQ 263.9 133.3, 264.7 132.3\nQ 265.5 131.3, 265.5 129.4\nQ 265.5 127.5, 264.7 126.5\nQ 263.9 125.5, 262.4 125.5\nQ 260.9 125.5, 260.1 126.5\nQ 259.3 127.5, 259.3 129.4\nQ 259.3 131.4, 260.1 132.3\nQ 260.9 133.3, 262.4 133.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 268.4 124.5\nL 269.7 124.5\nL 269.7 128.7\nL 274.7 128.7\nL 274.7 124.5\nL 276.0 124.5\nL 276.0 134.3\nL 274.7 134.3\nL 274.7 129.8\nL 269.7 129.8\nL 269.7 134.3\nL 268.4 134.3\nL 268.4 124.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "أسيتات الجيرانيل",
+    "Geranyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "O(C(=O)C)C/C=C(\\C)/CC/C=C(\\C)/C",
+   "d": [
+    "ثاني أكثر مادة: من 8 إلى 12٪. [4] يربطه باحثين هنود بلمسة الفاكهة الطازجة في الزيت، ولقوا أعلى تركيز له في الزهر قبل ما يفتح. [6]",
+    "Second by quantity: 8 to 12%. [4] Indian researchers link it to the oil's fresh fruity note, and found its highest concentration in flowers that had not yet opened. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 69.7,90.5 L 49.2,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 47.0,101.0 L 47.0,126.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 51.4,101.0 L 51.4,126.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 49.2,102.3 L 24.0,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-0 atom-4' d='M 79.1,90.5 L 99.6,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 99.6,102.3 L 124.8,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 124.8,87.7 L 150.0,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 124.8,92.8 L 145.6,104.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 150.0,102.3 L 150.0,131.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 150.0,102.3 L 175.2,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 175.2,87.7 L 200.4,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 200.4,102.3 L 225.6,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 225.6,87.7 L 250.8,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 225.6,92.8 L 246.4,104.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 250.8,102.3 L 276.0,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 250.8,102.3 L 250.8,131.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 50.2,101.7 L 49.2,102.3 L 47.9,101.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 98.6,101.7 L 99.6,102.3 L 100.9,101.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 123.5,88.4 L 124.8,87.7 L 126.1,88.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 173.9,88.4 L 175.2,87.7 L 176.5,88.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.1,101.5 L 200.4,102.3 L 201.7,101.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 224.3,88.4 L 225.6,87.7 L 226.9,88.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 70.6 87.7\nQ 70.6 85.8, 71.6 84.7\nQ 72.6 83.5, 74.4 83.5\nQ 76.2 83.5, 77.2 84.7\nQ 78.2 85.8, 78.2 87.7\nQ 78.2 89.7, 77.2 90.9\nQ 76.2 92.0, 74.4 92.0\nQ 72.6 92.0, 71.6 90.9\nQ 70.6 89.7, 70.6 87.7\nM 74.4 91.1\nQ 75.7 91.1, 76.3 90.2\nQ 77.0 89.4, 77.0 87.7\nQ 77.0 86.1, 76.3 85.3\nQ 75.7 84.5, 74.4 84.5\nQ 73.1 84.5, 72.5 85.3\nQ 71.8 86.1, 71.8 87.7\nQ 71.8 89.4, 72.5 90.2\nQ 73.1 91.1, 74.4 91.1\n' fill='currentColor'/>\n<path class='atom-2' d='M 45.4 131.4\nQ 45.4 129.4, 46.4 128.3\nQ 47.4 127.2, 49.2 127.2\nQ 51.0 127.2, 52.0 128.3\nQ 53.0 129.4, 53.0 131.4\nQ 53.0 133.4, 52.0 134.5\nQ 51.0 135.7, 49.2 135.7\nQ 47.4 135.7, 46.4 134.5\nQ 45.4 133.4, 45.4 131.4\nM 49.2 134.7\nQ 50.5 134.7, 51.1 133.9\nQ 51.8 133.0, 51.8 131.4\nQ 51.8 129.8, 51.1 129.0\nQ 50.5 128.1, 49.2 128.1\nQ 47.9 128.1, 47.3 128.9\nQ 46.6 129.8, 46.6 131.4\nQ 46.6 133.0, 47.3 133.9\nQ 47.9 134.7, 49.2 134.7\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تقيس بالأجهزة أي مادة في زيت البالماروزا ريحتها أقوى، فالأرقام للكمية، مو لقوة الريحة. [4]",
+  "We found no study that measures which compound in palmarosa oil smells strongest, so the figures show quantity, not smell strength. [4]"
+ ],
+ "price": {
+  "fig": "AU$137.50",
+  "by": [
+   "New Directions Australia (زراعة عادية / conventional)"
+  ],
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو العشبة. زيت هندي بعبوة كيلو، بالدولار الأسترالي ومعه الضريبة. [7]",
+   "The price of the oil, not the grass. A 1 kg pack of Indian oil, in Australian dollars, tax included. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومنتجات التجميل. الزيت الصافي يهيّج الجلد، وممكن يسبب حساسية وضرر شديد للعين، حسب تصنيف ScenTree، فلا تحطه على بشرتك وهو صافي. [2]\nما لقينا معيار باسم الزيت نفسه في IFRA، التعديل 51. لكن موادّه لها حدود لنسبتها في العطر الجاهز، في الفئة 4 (العطور): الجيرانيول 4.7٪، والفارنيسول 1.2٪، والسيترال 0.60٪. وللينالول والفارنيسول شروط نقاوة. [8]\nفي الاتحاد الأوروبي ما لقينا اسم الزيت في الملاحق. لكن الجيرانيول وأسيتات الجيرانيل واللينالول والفارنيسول والسيترال تنكتب على الملصق إذا زادت أي وحدة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وأسيتات الجيرانيل انضافت متأخر، والمنتجات القديمة لها مهلة إلى 31 يوليو 2028. [9]\nوهالمواد الخمس موجودة في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، وما لقينا فيها اسم الزيت نفسه. [10]",
+  "This concerns perfume and cosmetics. The undiluted oil irritates skin and can cause an allergy and serious eye damage, by ScenTree's classification, so do not put it on your skin neat. [2]\nWe found no standard under the oil's own name in the 51st Amendment of IFRA. Its compounds do have limits, counted in the whole finished perfume, for category 4 (perfumes): geraniol 4.7%, farnesol 1.2% and citral 0.60%. Linalool and farnesol also have purity rules. [8]\nWe did not find the oil's name in the EU annexes. But geraniol, geranyl acetate, linalool, farnesol and citral must each be named on the label above 0.001% in leave-on products or 0.01% in rinse-off ones. Geranyl acetate was added later, and older products have until 31 July 2028. [9]\nThose five compounds are on the Saudi Food and Drug Authority's list of restricted substances; we did not find the oil itself there. [10]"
+ ]
+}

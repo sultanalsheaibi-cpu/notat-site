@@ -475,5 +475,95 @@
    "دخلت الغسالة قبل ما أدخل قوارير العطور",
    "In your wash before your perfume bottle"
   ]
+ },
+ {
+  "id": "sage",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "وحدة من مواد ريحتي لقبها ألدهيد الخيار",
+   "Part of my smell is nicknamed cucumber aldehyde"
+  ]
+ },
+ {
+  "id": "clary-sage",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ريحتي الطازجة تلصق في ثوبك وتختفي من زيتي",
+   "My fresh smell clings, then leaves my oil"
+  ]
+ },
+ {
+  "id": "artemisia",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحته طيبة وطعمه مر، ومنه تنصنع المكانس",
+   "Smells good, tastes bitter, once made into brooms"
+  ]
+ },
+ {
+  "id": "marjoram",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي القديم معناه أذن الفأر",
+   "My old name means mouse's ear"
+  ]
+ },
+ {
+  "id": "lemongrass",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي ليمون، ومن زيتي بدأت قصة بنفسج",
+   "I smell of lemon yet led to violet"
+  ]
+ },
+ {
+  "id": "citronella",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "عطّرت صابون العسل وأنا عشبة",
+   "I scented honey soap, yet I am grass"
+  ]
+ },
+ {
+  "id": "palmarosa",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ريحتي ورد، بس أنا عشب طويل",
+   "I smell of rose, but I am grass"
+  ]
+ },
+ {
+  "id": "eucalyptus",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "شجرة أسترالية نسمّيها كافور، وهي مو كافور",
+   "An Australian tree, called camphor but not camphor"
+  ]
+ },
+ {
+  "id": "calone",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بديت نكهة حبحب، وصرت بحر في العطور",
+   "I began as watermelon, then became the sea"
+  ]
+ },
+ {
+  "id": "linalool",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي جاي من خشب العود، وأنا مو عود",
+   "Named after oud wood, but I'm not oud"
+  ]
  }
 ]

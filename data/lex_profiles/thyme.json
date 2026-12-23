@@ -1,0 +1,155 @@
+{
+ "id": "thyme",
+ "src": [
+  [
+   "Première Peau (perfume house): Thyme Oil",
+   "https://premierepeau.com/pages/glossary-terms/thyme-oil"
+  ],
+  [
+   "ScenTree (perfumery database): Thyme oil (red)",
+   "https://www.scentree.co/en/Thyme_oil_(red).html"
+  ],
+  [
+   "Eden Botanicals (seller): Thyme ct Thymol, Organic",
+   "https://www.edenbotanicals.com/thyme-ct-thymol-organic.html"
+  ],
+  [
+   "Flückiger and Hanbury, Pharmacographia (1879): Garden Thyme, p. 487",
+   "https://gutenberg.org/files/67691/old/67691-h/67691-h.htm"
+  ],
+  [
+   "Modenesi (1983), oil glands of Thymus vulgaris",
+   "https://iris.unige.it/handle/11567/381904"
+  ],
+  [
+   "Raal et al. (2024), thyme oils from different regions of Europe, Proceedings of the Estonian Academy of Sciences",
+   "https://kirj.ee/wp-content/plugins/kirj/pub/proc-4-2024-332-344_20241003145431.pdf"
+  ],
+  [
+   "Sato et al. (2008), aroma of fresh and heated thyme, Journal of Cookery Science of Japan",
+   "https://www.jstage.jst.go.jp/article/cookeryscience1995/41/2/41_111/_article/-char/en"
+  ],
+  [
+   "Sonmezdag et al. (2016), aroma of wild thyme (Thymus serpyllum), Journal of Food Science and Technology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4926906"
+  ],
+  [
+   "Essential oil of Thymus vulgaris from the Saudi market (2017), Asian Pacific Journal of Tropical Biomedicine",
+   "https://doaj.org/article/c57e859b462a4c0ab761beb73a9be608"
+  ],
+  [
+   "Bristol Botanicals (seller): Thyme Red essential oil",
+   "https://bristolbotanicals.co.uk/pr-1258"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الزعتر الأحمر المقطّر من Thymus vulgaris",
+  "Distilled red thyme oil, from Thymus vulgaris"
+ ],
+ "layers": {
+  "top": [
+   "ريحة عشب أخضر قوية ومنعشة، وتفوح بسرعة، حسب دار العطور Première Peau. [1]",
+   "A powerful, fresh green herb that spreads quickly, according to the perfume house Première Peau. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة تهدا الخضرة ويبقى العشب. [1] وفي موقع ScenTree ريحته عشبية فيها لمسة جلد مدبوغ، ومكانه في قلب العطر، اللي تشمه بعد ما تهدا أول رشة. [2]",
+   "After a few hours it settles and the herb remains. [1] The database ScenTree files its smell under herbal, with a touch of leather, and places it in the heart of a perfume, what you smell once the first spray has settled. [2]"
+  ],
+  "base": [
+   "بعد كم يوم تبقى ريحة تشبه الثيمول، [1] المادة اللي ريحتها ريحة الزعتر نفسه. [8]",
+   "After a few days what stays is close to thymol, [1] the compound that smells of thyme itself. [8]"
+  ]
+ },
+ "lasting": [
+  "ريحة الزيت الصافي تبقى قرابة أسبوع، 172 ساعة حسب Première Peau، وما ذكروا وين جربوها. [1]",
+  "The undiluted oil keeps its smell for about a week, 172 hours according to Première Peau, which does not say what it was tested on. [1]"
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "الورقة طولها قرابة 6 ملم، وعليها نقط تلمع، هي غدد صغيرة فيها الزيت. [4] ولما تنضج الغدة ينفتح فيها شق على شكل هلال ويطلع منه الزيت. [5]",
+   "A leaf is about 6 mm long and dotted with shining specks, tiny glands that hold the oil. [4] When a gland matures, a crescent-shaped pore opens in it and lets the oil out. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الثيمول",
+    "Thymol"
+   ],
+   "f": "C10H14O",
+   "smiles": "Cc1ccc(C(C)C)c(O)c1",
+   "d": [
+    "المادة اللي ريحتها ريحة الزعتر نفسه، [8] وأكثر مادة في الزيت الأحمر: من 70 إلى 80٪ عند ScenTree. [2] وفي دراسة على 22 عينة زعتر من أوروبا كان متوسطها 49.1٪. [6]",
+    "The compound that smells of thyme itself, [8] and the most abundant in the red oil: 70 to 80% according to ScenTree. [2] In a study of 22 thyme samples from Europe it averaged 49.1%. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 265.8,94.5 L 214.9,91.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 214.9,91.6 L 191.9,46.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 191.9,46.1 L 141.0,43.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 187.1,53.5 L 145.0,51.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 141.0,43.3 L 113.0,85.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.0,85.9 L 62.1,83.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 62.1,83.1 L 39.1,37.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 62.1,83.1 L 34.2,125.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 113.0,85.9 L 136.0,131.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 121.9,86.4 L 140.9,124.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 136.0,131.5 L 114.0,165.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 136.0,131.5 L 187.0,134.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-1' d='M 187.0,134.3 L 214.9,91.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-1' d='M 183.0,126.4 L 206.1,91.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 193.0,48.4 L 191.9,46.1 L 189.4,46.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.5,43.4 L 141.0,43.3 L 139.6,45.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 184.4,134.2 L 187.0,134.3 L 188.4,132.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 87.2 167.0\nL 89.2 167.0\nL 89.2 173.1\nL 96.6 173.1\nL 96.6 167.0\nL 98.5 167.0\nL 98.5 181.4\nL 96.6 181.4\nL 96.6 174.8\nL 89.2 174.8\nL 89.2 181.4\nL 87.2 181.4\nL 87.2 167.0\n' fill='currentColor'/>\n<path class='atom-9' d='M 101.5 174.2\nQ 101.5 170.7, 103.2 168.8\nQ 104.9 166.8, 108.1 166.8\nQ 111.3 166.8, 113.0 168.8\nQ 114.7 170.7, 114.7 174.2\nQ 114.7 177.7, 113.0 179.7\nQ 111.3 181.7, 108.1 181.7\nQ 104.9 181.7, 103.2 179.7\nQ 101.5 177.7, 101.5 174.2\nM 108.1 180.0\nQ 110.3 180.0, 111.5 178.6\nQ 112.7 177.1, 112.7 174.2\nQ 112.7 171.3, 111.5 169.9\nQ 110.3 168.5, 108.1 168.5\nQ 105.9 168.5, 104.7 169.9\nQ 103.5 171.3, 103.5 174.2\nQ 103.5 177.1, 104.7 178.6\nQ 105.9 180.0, 108.1 180.0\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا بينين",
+    "alpha-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "في اختبار شم بالأجهزة على زعتر طازج، طلعت هي ومادة ثانية اسمها ألفا ثوجين أقوى ريحتين. [7] وريحتها خشبية فيها خضرة. [8]",
+    "When fresh thyme was tested by nose and instrument together, this and another compound, alpha-thujene, came out as the two strongest smells. [7] It smells woody and green. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "جا بعد البينين والثوجين في نفس الاختبار، وقبل الثيمول. [7] ونسبته في الزيت الأحمر من 1 إلى 5٪. [2]",
+    "It came after pinene and thujene in the same test, and ahead of thymol. [7] It makes up 1 to 5% of the red oil. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "اختبار الشم كان على الزعتر الطازج، مو على الزيت. [7] ووصف ريحة البينين والثيمول مأخوذ من دراسة على نوع قريب اسمه Thymus serpyllum. [8]",
+  "The smell test was run on fresh thyme, not on the oil. [7] The smell words for pinene and thymol come from a study of a related species, Thymus serpyllum. [8]"
+ ],
+ "price": {
+  "fig": "$595 / £156.83",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (عضوي، إسبانيا / organic, Spain)",
+   "Bristol Botanicals (زيت أحمر / red oil)"
+  ],
+  "basis": [
+   "هذا سعر كيلو الزيت، مو العشبة، من متجرين، وكل واحد يبيع زيت غير الثاني. Eden Botanicals: زيت عضوي بالدولار، ممكن يكون من نوع قريب اسمه Thymus zygis، والصفحة ما تذكر الضريبة. [3] Bristol Botanicals: زيت أحمر بالجنيه الإسترليني، والسعر شامل الضريبة، وبدونها £130.69. [10]",
+   "The price of a kilo of the oil, not the herb, at two shops that sell two different oils. Eden Botanicals: an organic oil in US dollars, which may come from a close relative, Thymus zygis; the page does not mention tax. [3] Bristol Botanicals: a red oil in pounds sterling, VAT included; without it the price is £130.69. [10]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو الزعتر اللي في الأكل. والزيت الصافي يحرق الجلد والعين، وممكن يسبب حساسية، وخطر إذا انبلع، حسب تصنيف الخطورة في صفحة ScenTree. [2]\nزيت الزعتر، والثيمول والكارفاكرول والبارا سيمين اللي فيه، ما لقيناهم في معايير IFRA، التعديل 51، [11] ولا في ملاحق اللائحة الأوروبية، نسخة 1 مايو 2026، [12] ولا في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [13]\nلكن فيه لينالول وغاما تربينين، [2] وفي زيت عشبة من السوق السعودي لقوا بينين وكاريوفيلين. [9] والأربع في القائمة السعودية المقيّدة. [13] واللائحة الأوروبية تطلب كتابة اللينالول والبينين والبيتا كاريوفيلين على الملصق إذا زاد الواحد منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل، والمنتجات اللي نزلت السوق لين 31 يوليو 2026 وما تلتزم بشرط البينين والكاريوفيلين تقدر تنباع لين 31 يوليو 2028. [12]\nوعلى بعضها شرط أكسدة، يعني قيمة البيروكسيد: أقل من 20 مليمول في اللتر للينالول والزيوت اللي فيها كمية كبيرة منه عند IFRA، [11] وأقل من 10 لمادة غاما تربينين ومادة البينين في اللائحة الأوروبية. [12]",
+  "These lines concern perfume and cosmetics, not the thyme in your food. The undiluted oil burns skin and eyes, may cause an allergy and is dangerous if swallowed, according to the hazard classification on ScenTree's page. [2]\nWe did not find thyme oil, or the thymol, carvacrol and para-cymene in it, in the IFRA Standards, 51st Amendment, [11] in the annexes of the EU Regulation, version of 1 May 2026, [12] or in the Saudi Food and Drug Authority's list of restricted substances. [13]\nIt does contain linalool and gamma-terpinene, [2] and the oil of a herb from the Saudi market was found to hold pinene and caryophyllene. [9] All four are on the Saudi restricted list. [13] The EU Regulation requires linalool, pinene and beta-caryophyllene to be named on the label when any of them exceeds 0.001% in leave-on products or 0.01% in rinse-off products; products placed on the market by 31 July 2026 that do not meet the rule for pinene and caryophyllene may be sold until 31 July 2028. [12]\nSome carry an oxidation condition, a peroxide value: below 20 millimoles per litre for linalool and oils that hold a substantial amount of it, from IFRA, [11] and below 10 for the substances gamma-terpinene and pinene in the EU Regulation. [12]"
+ ]
+}

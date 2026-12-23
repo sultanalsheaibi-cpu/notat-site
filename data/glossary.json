@@ -378,7 +378,7 @@
   "id": "ambroxan",
   "t": "الأمبروكسان",
   "lat": "Ambroxan",
-  "d": "مادة مصنّعة ريحتها دافية، خشب وعنبر ومسك. هي أهم مادة في ريحة العنبر، ويصنعونها اليوم من المريمية المتصلبة أو من السكر.",
+  "d": "مادة مصنّعة ريحتها دافية، خشب وعنبر ومسك. هي أهم مادة في ريحة العنبر، ويصنعونها اليوم من القصعين أو من السكر.",
   "src": [
    [
     "ScenTree (perfumery database): Ambroxan",
@@ -398,6 +398,36 @@
    "cr": "",
    "crl": "",
    "sci": "(3aR,5aS,9aS,9bR)-3a,6,6,9a-tetramethyldodecahydronaphtho[2,1-b]furan",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "calone",
+  "t": "الكالون",
+  "lat": "Calone",
+  "d": "مادة مصنّعة ريحتها بحر وهوا منعش، ويسمونها كيتون البطيخ، وهي اللي أطلقت موجة العطور البحرية في التسعينات حسب الشركة اللي تصنعها.",
+  "src": [
+   [
+    "dsm-firmenich (the maker): Calone",
+    "https://studio.dsm-firmenich.com/product/caloner-pe-918970"
+   ],
+   [
+    "ScenTree (perfumery database): Calone",
+    "https://www.scentree.co/en/Calone%C2%AE.html"
+   ],
+   [
+    "Riad et al. (2021), Occurrence of Marine Ingredients in Fragrance, Chemistry 3(4), 1437-1463",
+    "https://www2.mdpi.com/2624-8549/3/4/103"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/calone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "7-methyl-1,5-benzodioxepin-3-one",
    "part": "",
    "origin": "",
    "steps": [],
@@ -983,6 +1013,32 @@
   }
  },
  {
+  "id": "palmarosa",
+  "t": "البالماروزا",
+  "lat": "Palmarosa",
+  "d": "زيت يتقطر من عشب هندي، ريحته ورد حلو ووراه خضرة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cymbopogon martini",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396962-1"
+   ],
+   [
+    "ScenTree (perfumery database): Palmarosa oil",
+    "https://www.scentree.co/en/Palmarosa_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/palmarosa.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cymbopogon martini",
+   "part": "العشبة المزهرة: السنابل والورق",
+   "origin": "الهند وجيرانها",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "jasmine",
   "t": "الياسمين",
   "lat": "Jasmine",
@@ -1032,6 +1088,36 @@
    "cr": "",
    "crl": "",
    "sci": "methyl 2-(3-oxo-2-pentylcyclopentyl)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "linalool",
+  "t": "اللينالول",
+  "lat": "Linalool",
+  "d": "مادة زهرية منعشة في اللافندر والفل وحبوب الكزبرة، ومن أكثر المواد استخدامًا في العطور.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Linalool",
+    "https://www.scentree.co/en/Linalool.html"
+   ],
+   [
+    "Simon Cotton, Molecule of the Month, University of Bristol (2013): Linalool",
+    "https://www.chm.bris.ac.uk/motm/linalool/linaloolh.htm"
+   ],
+   [
+    "Merriam-Webster Dictionary: linalool",
+    "https://www.merriam-webster.com/dictionary/linalool"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/linalool.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-dimethylocta-1,6-dien-3-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1783,6 +1869,84 @@
   }
  },
  {
+  "id": "citronella",
+  "t": "السترونيلا",
+  "lat": "Citronella",
+  "d": "عشبة طويلة من جنوب آسيا وجنوب شرقها، يتقطّر من ورقها زيت يجمع الليمون والخضرة والورد.",
+  "src": [
+   [
+    "Naturalis, Grasses of Africa: Cymbopogon winterianus",
+    "https://grasses-africa.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=54470"
+   ],
+   [
+    "ScenTree (perfumery database): Citronella oil (Java type)",
+    "https://www.scentree.co/en/Citronella_oil_(Java_type).html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citronella.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cymbopogon winterianus / Cymbopogon nardus",
+   "part": "الورق",
+   "origin": "إندونيسيا وسريلانكا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lemongrass",
+  "t": "حشيشة الليمون",
+  "lat": "Lemongrass",
+  "d": "عشبة طويلة موطنها الهند وجنوب شرق آسيا، يتقطّر من ورقها زيت ريحته ليمون.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cymbopogon flexuosus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396927-1"
+   ],
+   [
+    "ScenTree (perfumery database): Lemongrass East Indian oil",
+    "https://www.scentree.co/en/Lemongrass_East_Indian_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lemongrass.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cymbopogon flexuosus, C. citratus",
+   "part": "الورق",
+   "origin": "الهند وجنوب شرق آسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "marjoram",
+  "t": "البردقوش",
+  "lat": "Marjoram",
+  "d": "عشبة من عائلة النعناع، يتقطر منها زيت أخضر نعناعي حلو فيه بهار.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Origanum majorana",
+    "https://powo.science.kew.org/taxon/453303-1"
+   ],
+   [
+    "Première Peau (perfume house): Marjoram",
+    "https://premierepeau.com/pages/glossary-terms/marjoram"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/marjoram.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Origanum majorana",
+   "part": "الورق والقمم المزهرة",
+   "origin": "قبرص وجنوب تركيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "rosemary",
   "t": "إكليل الجبل",
   "lat": "Rosemary",
@@ -1809,6 +1973,84 @@
   }
  },
  {
+  "id": "eucalyptus",
+  "t": "اليوكالبتوس",
+  "lat": "Eucalyptus",
+  "d": "شجرة أسترالية من عايلة الآس، يتقطر من ورقها زيت عشبي نفّاذ وبارد.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Eucalyptus globulus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592965-1"
+   ],
+   [
+    "ScenTree (perfumery database): Eucalyptus globulus oil",
+    "https://www.scentree.co/en/Eucalyptus_globulus_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/eucalyptus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Eucalyptus globulus",
+   "part": "الورق",
+   "origin": "جنوب شرق أستراليا وتسمانيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "artemisia",
+  "t": "الشيح",
+  "lat": "Armoise",
+  "d": "شجيرة من عائلة البابونج، يتقطر من غصونها في المغرب زيت عشبي فيه كافور وبرودة نعناع.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia herba-alba",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179584-1"
+   ],
+   [
+    "IFF, LMR Compendium (perfume house): Armoise Oil Pure",
+    "https://www.iff.com/?p=8808"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/artemisia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia herba-alba",
+   "part": "السيقان والغصون",
+   "origin": "إسبانيا وشمال غرب أفريقيا وجزر الكناري",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "sage",
+  "t": "المرمية",
+  "lat": "Sage",
+  "d": "شجيرة أوروبية صغيرة من عائلة النعناع، يتقطر من ورقها زيت عشبي كافوري.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Salvia officinalis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456833-1"
+   ],
+   [
+    "ScenTree (perfumery database): Sage officinale oil",
+    "https://www.scentree.co/en/Sage_officinale_flower_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sage.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Salvia officinalis",
+   "part": "الورق",
+   "origin": "من جنوب غرب ألمانيا إلى جنوب أوروبا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "lavender",
   "t": "اللافندر",
   "lat": "Lavender",
@@ -1830,6 +2072,36 @@
    "sci": "Lavandula angustifolia",
    "part": "السيقان المزهرة",
    "origin": "فرنسا وإيطاليا وإسبانيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "clary-sage",
+  "t": "القصعين",
+  "lat": "Clary sage",
+  "d": "نبات عطري من عائلة النعناع، يتقطر من سيقانه المزهرة زيت عشبي فيه شاي وعنبر.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Salvia sclarea",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457210-1"
+   ],
+   [
+    "Première Peau (perfume house): Clary Sage",
+    "https://premierepeau.com/pages/glossary-terms/clary-sage"
+   ],
+   [
+    "Givaudan (fragrance house): Clary Sage Oil France",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/clary-sage-oil-france"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/clary-sage.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Salvia sclarea",
+   "part": "السيقان المزهرة",
+   "origin": "من المتوسط إلى غرب الهملايا",
    "steps": [],
    "src": []
   }

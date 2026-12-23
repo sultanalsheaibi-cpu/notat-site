@@ -1,0 +1,138 @@
+{
+ "id": "eucalyptus",
+ "src": [
+  [
+   "Premiere Peau (perfume house): Eucalyptus",
+   "https://premierepeau.com/pages/glossary-terms/eucalyptus"
+  ],
+  [
+   "Arctander (1960): Eucalyptus Polybractea Oil, where he compares it with globulus oil",
+   "https://arctanderonline.com/material/ARC-0170"
+  ],
+  [
+   "The Good Scents Company: Eucalyptus globulus oil",
+   "https://www.thegoodscentscompany.com/data/es1002861.html"
+  ],
+  [
+   "ScenTree (perfumery database): Eucalyptus globulus oil",
+   "https://www.scentree.co/en/Eucalyptus_globulus_oil.html"
+  ],
+  [
+   "ScenTree (perfumery database): Eucalyptol",
+   "https://www.scentree.co/en/Eucalyptol.html"
+  ],
+  [
+   "Goodger et al. (2010), Isolation of intact sub-dermal secretory cavities from Eucalyptus, Plant Methods 6:20",
+   "https://link.springer.com/article/10.1186/1746-4811-6-20"
+  ],
+  [
+   "Simon Cotton, Isoprene and terpenes, University of Bristol",
+   "https://www.chm.bris.ac.uk/motm/isoprene/isoprenev.htm"
+  ],
+  [
+   "Essential Oils Direct (seller, UK): Eucalyptus globulus, 1 kilo",
+   "https://www.essentialoilsdirect.co.uk/products/eucalyptus-essential-oil-eucalyptus-globulus-1-kilo"
+  ],
+  [
+   "Eden Botanicals (seller, US): Eucalyptus, Blue Gum",
+   "https://www.edenbotanicals.com/eucalyptus-blue-gum.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment (full text)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics (in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت ورق اليوكالبتوس الأزرق المقطّر",
+  "Distilled leaf oil of blue gum eucalyptus"
+ ],
+ "layers": {
+  "top": [
+   "نفّاذ وبارد من أول شمة، قريب من الكافور، ومعه حدّة منعشة، عند دار Premiere Peau. [1]",
+   "Premiere Peau, a perfume house, finds it piercing and close to camphor from the first sniff, with a fresh, sharp edge. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة تميل ريحته للأعشاب والدوا، وفيها خضرة ولمسة ليمون، عند نفس الدار. [1]",
+   "After a few hours the same house finds it herbal and medicinal, with green and lemony sides. [1]"
+  ],
+  "base": [
+   "Arctander يوصف آخره بأنه خشبي حلو وثقيل، ويذكّره بريحة البوية. [2]",
+   "Arctander describes the end as woody-sweet and heavy, and it reminds him of paint. [2]"
+  ]
+ },
+ "lasting": [
+  "قصير: أقل من 4 ساعات للزيت الصافي عند The Good Scents Company. [3] ودار Premiere Peau تكتب نفس الرقم، ومع كذا توصف ريحة خشبية حلوة بعد أيام. [1] والاثنين ما يركبون، فخذ الرقم على إنه عمر الريحة القوية.",
+  "Short: under 4 hours for the pure oil at The Good Scents Company. [3] Premiere Peau gives the same figure, yet it also describes a woody-sweet smell after days. [1] The two do not fit together, so read the figure as the life of the strong smell."
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "الزيت مخزّن في جيوب صغيرة تحت سطح الورقة، وهالجيوب تميّز شجر اليوكالبتوس كله. [6] عشان كذا تطلع الريحة لما تفرك الورقة.",
+   "The oil is stored in small cavities under the surface of the leaf, a feature typical of the eucalyptus genus. [6] That is why the smell comes out when you rub a leaf."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اليوكالبتول (السينيول)",
+    "Eucalyptol (1,8-cineole)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "أكثر مادة في الزيت: 65٪ أو أكثر عند ScenTree. [4] ريحته عشبية مثلّجة، والأنف يلقطه من كميات صغيرة جدًا. [5]",
+    "The most abundant compound in the oil: 65% or more at ScenTree. [4] It smells herbal and icy, and the nose picks it up in tiny amounts. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "الثاني في الكمية: من 10 إلى 22٪. [4] والبينين من المواد اللي تعطي الصنوبر ريحته. [7]",
+    "Second in quantity: 10 to 22%. [4] Pinene is one of the compounds behind the smell of pine. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة على زيت اليوكالبتوس الأزرق، فاخترنا أكثر مادتين موجودتين فيه.",
+  "We found no GC-olfactometry study of blue gum oil, so these are its two most abundant compounds."
+ ],
+ "price": {
+  "fig": "£36.74 / $139.50",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Essential Oils Direct (من الصين / from China)",
+   "Eden Botanicals (من أستراليا / from Australia)"
+  ],
+  "basis": [
+   "سعر الزيت، مو الورق. عبوة الكيلو بـ36.74 جنيه إسترليني عند Essential Oils Direct، [8] وبـ139.50 دولار أمريكي عند Eden Botanicals. [9] هذولي متجرين والزيت من بلدين، مو سعر واحد محوّل. وما توضّح أي صفحة منهم هل الضريبة داخلة.",
+   "The price of the oil, not of the leaves. The kilo pack is 36.74 pounds sterling at Essential Oils Direct, [8] and 139.50 US dollars at Eden Botanicals. [9] These are two shops and oils from two countries, not one price converted. Neither page makes clear whether tax is included."
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص الزيت في العطور ومستحضرات التجميل. الزيت الصافي يشتعل، ويهيّج الجلد وممكن يسبب له حساسية، وخطير جدًا إذا انبلع، حسب تصنيف الخطورة في موقع ScenTree. [4]\nوفي نفس التصنيف إنه سام للأحياء المائية. [4] وزيت اليوكالبتوس الأزرق ما لقيناه باسمه ولا برقمه في معايير IFRA، التعديل 51. [10] لكن فيه ليمونين، من 1 إلى 8٪ عند ScenTree. [4] وIFRA تطلب في المواد الطبيعية الغنية بالليمونين قيمة بيروكسيد (مقياس الأكسدة) أقل من 20 مليمول في اللتر. [10]\nوالاتحاد الأوروبي يطلب كتابة اسم الزيت نفسه على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [11] ونفس الشرط على البينين والليمونين والتيربينيول والتيربينولين، [11] وكلها مذكورة في كشف الحساسية لزيت Essential Oils Direct. [8] وقيمة البيروكسيد عند الاتحاد الأوروبي أقل من 10 للبينين والتيربينولين، وأقل من 20 لليمونين. [11]\nوالزيت والمواد الأربع كلها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12] وهذي شروط ملصق ونقاوة، مو منع.",
+  "These lines concern the oil in perfume and cosmetics. The pure oil is flammable, irritates the skin and may cause an allergy, and is very dangerous if swallowed, by the hazard classification on ScenTree. [4]\nThe same classification says it is toxic to aquatic life. [4] We did not find blue gum eucalyptus oil by name or number in the IFRA Standards, 51st Amendment. [10] It does contain limonene, 1 to 8% at ScenTree. [4] For natural materials rich in limonene IFRA asks for a peroxide value (a measure of oxidation) below 20 millimoles per litre. [10]\nThe EU requires the oil itself to be named on the label above 0.001% in a leave-on product, or 0.01% in a rinse-off product. [11] The same rule covers pinene, limonene, terpineol and terpinolene, [11] all of them listed in the allergen declaration for the Essential Oils Direct oil. [8] The EU peroxide value is below 10 for pinene and terpinolene, and below 20 for limonene. [11]\nThe oil and all four compounds are on the Saudi Food and Drug Authority's list of restricted substances. [12] These are labelling and purity conditions, not a ban."
+ ]
+}
