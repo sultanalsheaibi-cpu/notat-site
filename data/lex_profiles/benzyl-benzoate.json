@@ -1,0 +1,84 @@
+{
+ "id": "benzyl-benzoate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Benzyl benzoate",
+   "https://www.scentree.co/en/Benzyl_benzoate.html"
+  ],
+  [
+   "Première Peau (perfume house): Benzyl benzoate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/benzyl-benzoate"
+  ],
+  [
+   "Fraterworks (seller): Benzyl benzoate",
+   "https://fraterworks.com/products/benzyl-benzoate"
+  ],
+  [
+   "Vigon (seller): Benzyl Benzoate",
+   "https://www.vigon.com/product/benzyl-benzoate/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: Benzyl benzoate, hazard classifications",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/2345"
+  ],
+  [
+   "NITE (Japan), GHS classification of benzyl benzoate",
+   "https://www.chem-info.nite.go.jp/chem/english/ghs/25-jniosh-2045e.html"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة",
+  "A liquid made of one compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "322 ساعة على ورقة الشم، يعني فوق 13 يوم، حسب دار العطور Première Peau. [2] والبائع Fraterworks يكتب أكثر من 300 ساعة. [3] هذا للمادة الصافية: ريحتها ضعيفة من البداية، بس تبقى أيام. وما لقينا رقم على البشرة.",
+  "322 hours on a smelling strip, or more than 13 days, according to the perfume house Première Peau. [2] The seller Fraterworks writes over 300 hours. [3] That is for the pure material: its smell is weak from the start, but it stays for days. We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "بنزوات البنزيل",
+    "Benzyl benzoate"
+   ],
+   "f": "C14H12O2",
+   "smiles": "O=C(OCc1ccccc1)c1ccccc1",
+   "d": [
+    "ريحتها ضعيفة من أولها لآخرها، حسب دار Première Peau. أول ما تشمها حلوة وفيها عشب وزهر وفاكهة. بعد كم ساعة تصير دافية وفيها شي من اللوز. وبعد أيام تبقى ريحة بلسمية زيتية. [2] وموقع ScenTree يقول إنها تذكّر بالياسمين. [1]",
+    "The perfume house Première Peau describes a smell that is weak throughout. At first it is sweet, with herbs, flowers and fruit. After a few hours it turns warm, with a hint of almond. After days a balsamic, oily smell remains. [2] ScenTree says it brings jasmine to mind. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 114.6,155.5 L 115.2,124.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 120.0,155.6 L 120.6,124.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 117.9,125.7 L 143.7,111.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 155.6,111.7 L 180.7,126.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 180.7,126.9 L 212.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 212.5,109.3 L 243.6,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 218.0,106.3 L 243.7,121.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 243.6,128.0 L 275.3,110.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 275.3,110.5 L 276.0,74.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 269.9,107.3 L 270.5,77.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 276.0,74.2 L 244.9,55.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 244.9,55.5 L 213.2,73.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 244.8,61.8 L 218.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 117.9,125.7 L 86.8,106.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 86.8,106.9 L 87.5,70.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 81.4,103.7 L 82.0,73.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 87.5,70.6 L 56.4,51.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 56.4,51.9 L 24.7,69.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 56.3,58.2 L 30.1,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 24.7,69.5 L 24.0,105.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 24.0,105.7 L 55.1,124.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 29.5,102.7 L 55.2,118.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-9 atom-4' d='M 213.2,73.0 L 212.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-15 atom-10' d='M 55.1,124.5 L 86.8,106.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 119.2,124.9 L 117.9,125.7 L 116.3,124.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 179.5,126.1 L 180.7,126.9 L 182.3,126.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.0,127.1 L 243.6,128.0 L 245.1,127.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 273.7,111.4 L 275.3,110.5 L 275.3,108.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 276.0,76.0 L 276.0,74.2 L 274.4,73.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 246.5,56.4 L 244.9,55.5 L 243.3,56.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.8,72.2 L 213.2,73.0 L 213.1,74.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 87.5,72.5 L 87.5,70.6 L 86.0,69.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.0,52.9 L 56.4,51.9 L 54.9,52.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 26.3,68.6 L 24.7,69.5 L 24.7,71.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.0,103.9 L 24.0,105.7 L 25.6,106.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 53.5,123.5 L 55.1,124.5 L 56.7,123.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 112.5 162.0\nQ 112.5 159.5, 113.7 158.1\nQ 114.9 156.7, 117.2 156.7\nQ 119.5 156.7, 120.7 158.1\nQ 121.9 159.5, 121.9 162.0\nQ 121.9 164.5, 120.7 165.9\nQ 119.5 167.3, 117.2 167.3\nQ 114.9 167.3, 113.7 165.9\nQ 112.5 164.5, 112.5 162.0\nM 117.2 166.1\nQ 118.8 166.1, 119.6 165.1\nQ 120.5 164.0, 120.5 162.0\nQ 120.5 159.9, 119.6 158.9\nQ 118.8 157.9, 117.2 157.9\nQ 115.6 157.9, 114.8 158.9\nQ 113.9 159.9, 113.9 162.0\nQ 113.9 164.0, 114.8 165.1\nQ 115.6 166.1, 117.2 166.1\n' fill='currentColor'/>\n<path class='atom-2' d='M 144.9 108.1\nQ 144.9 105.7, 146.2 104.3\nQ 147.4 102.9, 149.7 102.9\nQ 151.9 102.9, 153.2 104.3\nQ 154.4 105.7, 154.4 108.1\nQ 154.4 110.6, 153.1 112.1\nQ 151.9 113.5, 149.7 113.5\nQ 147.4 113.5, 146.2 112.1\nQ 144.9 110.7, 144.9 108.1\nM 149.7 112.3\nQ 151.2 112.3, 152.1 111.3\nQ 152.9 110.2, 152.9 108.1\nQ 152.9 106.1, 152.1 105.1\nQ 151.2 104.1, 149.7 104.1\nQ 148.1 104.1, 147.2 105.1\nQ 146.4 106.1, 146.4 108.1\nQ 146.4 110.2, 147.2 111.3\nQ 148.1 112.3, 149.7 112.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": null,
+ "price": {
+  "fig": "$252",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة عند البائع الأمريكي Vigon، وما يذكر الضريبة. العبوة الصغيرة أغلى بكثير: في عبوة 10 كيلو يصير الكيلو بـ29 دولار عند نفس البائع. [4]",
+   "A single 1 kg pack from the US seller Vigon, which does not mention tax. The small pack costs far more: in a 10 kg pack the same seller asks $29 a kilo. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. المادة ممكن تسبب حساسية لبعض الناس، عشان كذا أوروبا تلزم الشركات تكتب اسمها على العبوة، والمادة الصافية تضر إذا انبلعت. [1][5]\nفي الاتحاد الأوروبي لازم ينكتب اسمها إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [5]\nالتعديل 51 من IFRA يقول ما تزيد عن 4.8٪ من العطر الجاهز اللي ينرش على البشرة (الفئة 4). والسبب حساسية الجلد، وضررها لو امتصها الجسم بكثرة. وباقي المنتجات لها حدود ثانية، أقلها 0.07٪. [6]\nويدخل في الحد الكمية اللي تجي مع الزيوت الطبيعية مثل الإيلنغ وبلسم البيرو. [1]\nوهي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والقائمة اللي قريناها ما توضّح نوع القيد. [7]\nالمادة الصافية قبل التخفيف: ضارة إذا انبلعت (H302)، وسامة للكائنات المائية وأثرها يطول (H411). هذا التصنيف الأوروبي الرسمي، وقرابة 21٪ من بلاغات الشركات الأوروبية تضيف إنها سامة جدًا للكائنات المائية (H400). [8]\nوتصنيف ياباني يضيف: ممكن تضر الجهاز العصبي من تعرّض واحد (H371). [9]",
+  "These lines concern perfume and cosmetics. This material can cause allergy in some people, so Europe makes companies name it on the pack, and the pure material is harmful if swallowed. [1][5]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. [5]\nIFRA's 51st Amendment limits it to 4.8% of a finished perfume sprayed on skin (category 4). The reasons are skin allergy and the harm it could do if the body absorbs too much. Other products have other limits, the lowest 0.07%. [6]\nThe amount that comes with natural oils such as ylang-ylang and Peru balsam counts towards the limit. [1]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; the list as we read it does not show the kind of restriction. [7]\nThe pure material, before dilution, is harmful if swallowed (H302) and toxic to water life with lasting effects (H411). That is the official European classification; about 21% of European company reports add that it is very toxic to water life (H400). [8]\nA Japanese classification adds that it may damage the nervous system after a single exposure (H371). [9]"
+ ]
+}

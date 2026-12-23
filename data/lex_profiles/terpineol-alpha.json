@@ -1,0 +1,95 @@
+{
+ "id": "terpineol-alpha",
+ "src": [
+  [
+   "ScenTree (perfumery database): Terpineol",
+   "https://www.scentree.co/en/Terpineol.html"
+  ],
+  [
+   "PerfumersWorld (seller): Alpha Terpineol",
+   "https://www.perfumersworld.com/view.php?pro_id=3KL00430"
+  ],
+  [
+   "The Good Scents Company (reference database): alpha-Terpineol",
+   "https://thegoodscentscompany.com/data/rw1011251.html"
+  ],
+  [
+   "John C. Leffingwell, Chirality and Odour Perception: the alpha-terpineols",
+   "http://www.leffingwell.com/chirality/alpha-terpineol.htm"
+  ],
+  [
+   "Plotto et al. (2004), odour thresholds in orange juice, Flavour and Fragrance Journal (PDF)",
+   "https://diverdi.colostate.edu/C431/experiments/gas%20chromatography%20and%20the%20smelloscope/references/flavour_fragr_j_2004_v19_p491.pdf"
+  ],
+  [
+   "Vigon (seller): Terpineol FR",
+   "https://www.vigon.com/product/terpineol-fr/"
+  ],
+  [
+   "Vigon (seller): Terpineol Alpha Natural",
+   "https://www.vigon.com/product/terpineol-alpha-natural/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ]
+ ],
+ "form": [
+  "مادة وحدة، والتجاري منها خليط سائل من تيربينيولات متقاربة",
+  "A single compound; the commercial grade is a liquid mix of closely related terpineols"
+ ],
+ "layers": null,
+ "lasting": [
+  "20 ساعة عند The Good Scents Company، [3] و25 ساعة على شريط الشم (ورقة يغمسونها في العطر ويشمونها) عند البائع PerfumersWorld. [2] وما لقينا رقم على الجلد.",
+  "20 hours at The Good Scents Company, [3] and 25 hours on a smelling strip (paper dipped in the scent) at the seller PerfumersWorld. [2] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "التيربينيول ألفا",
+    "Alpha-terpineol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1=CCC(CC1)C(C)(C)O",
+   "d": [
+    "ليلك حلو فيه شوية حدّة، ومعه صنوبر منعش ولمحة تذكّرك بالمطهّر. هذا وصف البائع PerfumersWorld. [2] وScenTree تحطه مع روائح الصنوبر، وتقول إنه من الروائح اللي تطلع أول ما ترش العطر. [1] وله نسختين: وحدة ليلك ثقيل، والثانية صنوبر وقطران. [4]",
+    "Sweet, slightly harsh lilac with fresh pine and a hint of antiseptic, as the seller PerfumersWorld describes it. [2] ScenTree files it with the conifers and says it belongs to the opening of a perfume. [1] It has two forms: one is heavy lilac, the other conifer and tar. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,109.6 L 229.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 229.4,109.6 L 206.1,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 221.3,109.6 L 202.1,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 206.1,69.3 L 159.5,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 159.5,69.3 L 136.3,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 136.3,109.6 L 159.5,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 159.5,149.9 L 206.1,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 136.3,109.6 L 89.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 89.7,109.6 L 89.7,156.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 89.7,109.6 L 89.7,63.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 89.7,109.6 L 50.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-1' d='M 206.1,149.9 L 229.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 207.3,71.3 L 206.1,69.3 L 203.8,69.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 161.9,69.3 L 159.5,69.3 L 158.4,71.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.4,147.9 L 159.5,149.9 L 161.9,149.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.8,149.9 L 206.1,149.9 L 207.3,147.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 24.0 103.1\nL 25.8 103.1\nL 25.8 108.7\nL 32.5 108.7\nL 32.5 103.1\nL 34.3 103.1\nL 34.3 116.3\nL 32.5 116.3\nL 32.5 110.2\nL 25.8 110.2\nL 25.8 116.3\nL 24.0 116.3\nL 24.0 103.1\n' fill='currentColor'/>\n<path class='atom-10' d='M 37.0 109.6\nQ 37.0 106.5, 38.6 104.7\nQ 40.2 102.9, 43.1 102.9\nQ 46.0 102.9, 47.6 104.7\nQ 49.1 106.5, 49.1 109.6\nQ 49.1 112.8, 47.6 114.7\nQ 46.0 116.5, 43.1 116.5\nQ 40.2 116.5, 38.6 114.7\nQ 37.0 112.9, 37.0 109.6\nM 43.1 115.0\nQ 45.1 115.0, 46.2 113.6\nQ 47.3 112.3, 47.3 109.6\nQ 47.3 107.0, 46.2 105.7\nQ 45.1 104.4, 43.1 104.4\nQ 41.1 104.4, 40.0 105.7\nQ 38.9 107.0, 38.9 109.6\nQ 38.9 112.3, 40.0 113.6\nQ 41.1 115.0, 43.1 115.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "في تجربة على عصير برتقال، كانت ريحته أضعف بكثير من اللينالول، وهو مادة زهرية مشهورة في العطور: الناس ما شمّوا التيربينيول إلا لما وصل 25.9 ملغ في اللتر، واللينالول كفاه 0.113 ملغ. [5]",
+  "In a test in orange juice it was far weaker than linalool, a floral compound well known in perfumery: people smelled terpineol only once it reached 25.9 mg per litre, while 0.113 mg of linalool was enough. [5]"
+ ],
+ "price": {
+  "fig": "$269 / $275",
+  "unit": [
+   "للكيلو، عبوة كيلو وحدة",
+   "per kilo, 1 kg pack"
+  ],
+  "by": [
+   "Vigon (الخليط، مو مصنّف طبيعي / mix, not classed as natural)",
+   "Vigon (ألفا الطبيعي / natural alpha)"
+  ],
+  "basis": [
+   "هذا سعر المادة لصنّاع العطور، مو سعر عطر. عبوة الكيلو عند بائع أمريكي واحد: 269 دولار للخليط، [6] و275 دولار لألفا الطبيعي. [7] موقع البائع ما يذكر الضريبة. وفي عبوة 5 كيلو ينزل الكيلو إلى 79 دولار للخليط [6] و85 دولار للطبيعي. [7]",
+   "This is the price of the material for perfumers, not of a perfume. A 1 kg pack at a single US seller: $269 for the mix, [6] and $275 for natural alpha. [7] The seller's site does not mention tax. In a 5 kg pack the kilo drops to $79 for the mix [6] and $85 for the natural. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "في العطور ومستحضرات التجميل، أوروبا تعتبره من مسببات الحساسية وتطلب كتابة اسمه على العبوة، فتقدر تشوفه في قائمة المكونات. [8] أما المادة الخام عند صنّاع العطور فمصنّفة إنها تهيّج البشرة والعين، حسب ScenTree. [1]\nفي الاتحاد الأوروبي ينكتب اسمه إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. هذا شرط كتابة الاسم، مو حد أعلى للكمية. والمنتجات القديمة اللي نزلت السوق قبل 31 يوليو 2026 بدون اسمه، مسموح تنباع لين 31 يوليو 2028. [8]\nما لقينا له معيار باسمه ولا برقمه في تعديل IFRA رقم 51. [10]\nالبائع Vigon يكتب على ألفا الطبيعي «يسبب تهيج شديد للعين»، [7] وعلى الخليط يكتب إنه يضر الكائنات اللي تعيش في الموية وضرره يطوّل. [6]\nوهو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والنسخة اللي عندنا من القائمة ما توضّح نوع القيد. [9]",
+  "In perfume and cosmetics, Europe counts it as an allergen and requires its name on the pack, so you can look for it in the ingredient list. [8] The raw material itself, as perfumers handle it, is classed as irritating to skin and eyes, according to ScenTree. [1]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. This is a rule about naming it, not a maximum amount. Older products placed on the market before 31 July 2026 without its name may be sold until 31 July 2028. [8]\nWe found no standard under its name or number in IFRA's 51st Amendment. [10]\nThe seller Vigon marks natural alpha \"causes serious eye irritation\", [7] and the mix as harmful to aquatic life with long-lasting effects. [6]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; our copy of the list does not show the kind of restriction. [9]"
+ ]
+}

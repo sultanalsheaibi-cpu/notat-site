@@ -4494,5 +4494,683 @@
     "key": "ton_abs"
    }
   ]
+ },
+ "citronellol": {
+  "hook": [
+   "الكايمن، قريب التمساح، يطلّع من غدده مادة موجودة في دهن الورد.",
+   "The caiman, a cousin of the crocodile, has a compound in its glands that is also found in rose oil.",
+   "cil_ca"
+  ],
+  "near": [
+   "اقلب علبة الصابون أو منظّف البيت ودوّر على كلمة CITRONELLOL. يستخدمونه فيها لأنه ثابت.",
+   "Turn over a soap pack or a household cleaner and look for CITRONELLOL. It is used there because it is stable.",
+   "cil_st"
+  ],
+  "myth": [
+   "تحسب إن الأكثر في دهن الورد هو سر ريحته؟ السيترونيلول 38٪ من دهن بلغاري، ونصيبه المحسوب من ريحته 4.3٪.",
+   "Think the most abundant compound makes the rose? Citronellol was 38% of a Bulgarian oil, but a calculated 4.3% of its smell.",
+   "cil_br"
+  ],
+  "clues": [
+   [
+    "باحثين لقوني في غدد كايمن وسمّوني ياكارول",
+    "Researchers found me in caiman glands and named me yacarol",
+    "cil_ca"
+   ],
+   [
+    "شمّوا نسختيّ الثنتين، و20 شخص كمجموعة ما فرّقوا بينهم",
+    "They smelled both my versions; as a group, 20 people could not tell them apart",
+    "cil_hu"
+   ],
+   [
+    "اسمي من الليمون وريحتي ورد",
+    "My name comes from citrus and I smell of rose",
+    "cil_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose-damask",
+    "why": [
+     "موقع ScenTree يقول إنه يدخل في تركيب ريحة الورد.",
+     "ScenTree says it is used to rebuild the smell of rose."
+    ],
+    "key": "cil_st"
+   }
+  ]
+ },
+ "limonene": {
+  "hook": [
+   "الليمونين اللي نعرفه من قشر البرتقال، يطلع خليط من نسختيه إذا سخّنوا كفرات سيارات قديمة.",
+   "Limonene, known from orange peel, comes out of old car tyres as a mix of its two forms when they are heated.",
+   "lmo_ty"
+  ],
+  "near": [
+   "اقرا مكوّنات الشامبو عندك: 4 من 6 أنواع من سوق الرياض مكتوب فيها Limonene.",
+   "Read your shampoo's ingredients: 4 out of 6 from the Riyadh market list Limonene.",
+   "lmo_ks"
+  ],
+  "myth": [
+   "تحسب الليمونين هو سر ريحة الليمون؟ فيه مادة ثانية كميتها قليلة لها دور أكبر، اسمها السترال.",
+   "Think limonene is the secret of lemon's smell? It has more to do with a minor compound called citral.",
+   "lmo_kv"
+  ],
+  "clues": [
+   [
+    "في كتاب من 1910 كانوا يطلعوني من المطاط",
+    "In a book from 1910 they got me out of rubber",
+    "lmo_gi"
+   ],
+   [
+    "إذا طوّلت في العطر ممكن ألمّح للنعناع",
+    "Leave me long in a perfume and I may hint at mint",
+    "lmo_st"
+   ],
+   [
+    "اسمي من ثمرة صفرا حامضة، وتلقاني في قشور الحمضيات",
+    "I am named after a sour yellow fruit, and live in citrus peel",
+    "lmo_ty"
+   ]
+  ],
+  "pair": null
+ },
+ "citral": {
+  "hook": [
+   "علبة تجارب من Le Labo فيها 17 عطر، والسيترال مكتوب في مكوّنات 15 منها، حتى عطر الورد.",
+   "A Le Labo discovery set holds 17 perfumes, and citral is listed in 15 of them, even the rose.",
+   "ctl_ll"
+  ],
+  "near": [
+   "حبة أترج في الشتا، أو ليمونة في مطبخك. السيترال موجود في زيت الثنتين.",
+   "A citron in winter, or a lemon in your kitchen. The oil of both holds citral.",
+   "ctl_st"
+  ],
+  "myth": [
+   "تحسب إن السيترال أول ما لقوه كان في الليمون، عشان اسمه؟ لا، كان في زيت شجرة ثانية.",
+   "Think citral was first found in lemon because it is named after it? It was first found in the oil of another tree.",
+   "ctl_gi"
+  ],
+  "clues": [
+   [
+    "شب حريق في مصنع ينتجني، فما قدرت مصانع فيتامين أ تشتغل",
+    "Fire broke out in a factory that makes me, and vitamin A factories could not start",
+    "ctl_f7"
+   ],
+   [
+    "فراشة تنشر ريحتي من غدد في جناحها",
+    "A butterfly spreads my scent from glands in its wings",
+    "ctl_bf"
+   ],
+   [
+    "ريحتي ليمون حاد، وفي قارورتي جزيئين مو واحد",
+    "I smell of sharp lemon, and my bottle holds two molecules, not one",
+    "ctl_br"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ginger",
+    "why": [
+     "موقع ScenTree يقول إن السيترال يعطي ريحة الزنجبيل لمسة منعشة",
+     "ScenTree says citral brings a fresh touch to the smell of ginger"
+    ],
+    "key": "ctl_st"
+   }
+  ]
+ },
+ "terpineol-alpha": {
+  "hook": [
+   "كثير من ريحة الليلك في صابون زمان بدايتها شجر صنوبر، مو الزهرة.",
+   "Much of the lilac smell in old soaps began with pine trees, not with the flower.",
+   "ter_pr"
+  ],
+  "near": [
+   "شم منظف أو منتج للبيت ريحته صنوبر. التيربينيول ينستخدم كثير في هالمنتجات.",
+   "Smell a pine-scented cleaner or home product. Terpineol is widely used in them.",
+   "ter_st"
+  ],
+  "myth": [
+   "تحسب ليلك العطر لازم يطلع من زهرته؟ كثير من عطور اليوم تستخدم ليلك مصنّع.",
+   "Think the lilac in a perfume must come from the flower? Many of today's perfumes use a synthetic one.",
+   "ter_ps"
+  ],
+  "clues": [
+   [
+    "لي نسختين: وحدة ريحتها زهر، والثانية غليون مطفي",
+    "I have two forms: one smells of flowers, the other of a cold pipe",
+    "ter_lf"
+   ],
+   [
+    "أصلي من الصنوبر، وريحتي ليلك",
+    "I start as pine and smell of lilac",
+    "ter_pr"
+   ],
+   [
+    "تلقاني في زيت الهيل، واسمي قريب من التربنتين",
+    "I am in cardamom oil, and my name sounds like turpentine",
+    "ter_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ylang",
+    "why": [
+     "كتاب باري يقول إنهم يركبون مع بعض مرة زين",
+     "Parry's book says the two go very well together"
+    ],
+    "key": "ter_pr"
+   },
+   {
+    "id": "sandal",
+    "why": [
+     "من الروائح اللي نصح باري بخلطها معه",
+     "One of the scents Parry advised blending with it"
+    ],
+    "key": "ter_pr"
+   }
+  ]
+ },
+ "rose-centifolia": {
+  "hook": [
+   "قارورة صغيرة من أركز عطر لشانيل رقم 5 ما فيها إلا ريحة 12 وردة على الأكثر، حسب تقرير من 2018.",
+   "A small bottle of Chanel No 5's most concentrated perfume holds the scent of just 12 roses at most, says a 2018 report.",
+   "cen_cgtn"
+  ],
+  "near": [
+   "جرّب Miss Dior Eau de Parfum في المحل. ديور تقول إن في قلبه مُطلَق الورد المئوي.",
+   "Try Miss Dior Eau de Parfum in a shop. Dior says centifolia rose absolute is at its heart.",
+   "cen_dior"
+  ],
+  "myth": [
+   "تحسب ورد مايو طول عمره الأغلى؟ في 1960 كان مُطلَقه بأقل من نصف سعر البلغاري.",
+   "Think May rose was always the costliest? In 1960 its absolute cost less than half the Bulgarian one.",
+   "cen_arca"
+  ],
+  "clues": [
+   [
+    "لي أخت على رقبتها الخضرا شعيرات ريحتها صنوبر",
+    "I have a sister whose green neck has hairs that smell of pine",
+    "cen_moss"
+   ],
+   [
+    "لي لقب بالإنجليزي على اسم نوع خضار",
+    "My English nickname is a vegetable",
+    "cen_hrg"
+   ],
+   [
+    "بتلاتي مئة على اسمي، وموسمي أسابيع قليلة في السنة",
+    "A hundred petals by name, and only a few weeks of season a year",
+    "cen_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "أركتاندر يقول إن مُطلَق الورد المئوي يركب زين مع الياسمين.",
+     "Arctander says centifolia absolute blends well with jasmine."
+    ],
+    "key": "cen_arca"
+   }
+  ]
+ },
+ "eugenol": {
+  "hook": [
+   "زمان كانوا يصنعون الفانيلين، مادة ريحة الفانيلا، من مادة القرنفل.",
+   "Vanillin, the compound behind the smell of vanilla, was once made from the compound in cloves.",
+   "eug_sp"
+  ],
+  "near": [
+   "حبة قرنفل من علبة البهارات: اكسرها وشمها، أكثر ريحتها أوجينول.",
+   "A clove from the spice tin: break it and smell. Most of its scent is eugenol.",
+   "eug_st"
+  ],
+  "myth": [
+   "تحسب إن كلمة EUGENOL على العلبة معناها ريحة قرنفل؟ مو لازم، ممكن تكون كمية صغيرة جاية مع زيت الورد أو الياسمين.",
+   "Think EUGENOL on the box means a clove scent? Not necessarily: it may be a small amount that came with rose or jasmine oil.",
+   "eug_st"
+  ],
+  "clues": [
+   [
+    "نحل ملوّن يجمعني ويخزنني في رجوله",
+    "Colourful bees collect me and store me in their legs",
+    "eug_ob"
+   ],
+   [
+    "زمان صنعوا مني الفانيلين",
+    "Vanillin was once made out of me",
+    "eug_sp"
+   ],
+   [
+    "ريحتي تستقبلك في عيادة الأسنان",
+    "My smell greets you at the dental clinic",
+    "eug_ro"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "موقع ScenTree يقول إنه يدخل في نوتات الورد، ويعطي الزهور لمسة بهار وفانيلا",
+     "ScenTree says it is used in rose notes and gives flowers a touch of spice and vanilla"
+    ],
+    "key": "eug_st"
+   }
+  ]
+ },
+ "isoeugenol": {
+  "hook": [
+   "إذا ولّعت الحطب، يطلع مع دخانه مادة يستخدمونها في العطور.",
+   "Light a wood fire and its smoke carries a material that goes into perfumes.",
+   "iso_nm"
+  ],
+  "near": [
+   "الزنجبيل الطري: اقطعه وشمّه، الأيزوأوجينول من المواد اللي تبني ريحته.",
+   "Fresh ginger: cut it and smell. Isoeugenol is one of the materials that build its scent.",
+   "iso_gq"
+  ],
+  "myth": [
+   "تحسب ريحة الكارنيشن في العطر جاية من الزهرة نفسها؟ الغالب لا، مستخلصها قليل ويخيّب الأمل، فيركّبونها.",
+   "Think the carnation in a perfume comes from the flower? Mostly not: its extract is scarce and disappointing, so the smell is built.",
+   "iso_de"
+  ],
+  "clues": [
+   [
+    "نوع من البتونيا البرية ما يقدر ينتجني، لأن جين واحد فيه عطلان",
+    "One kind of wild petunia cannot make me, because one of its genes is broken",
+    "iso_ax"
+   ],
+   [
+    "تشمني في الزنجبيل الطري وما تدري عني",
+    "You smell me in fresh ginger without knowing it",
+    "iso_gin"
+   ],
+   [
+    "أنا توأم مادة القرنفل، بس أميل للكارنيشن",
+    "I am the twin of clove's compound, but I lean towards carnation",
+    "iso_tg"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "eugenol",
+    "why": [
+     "موقع ScenTree يقول إنهم كثير ينحطون مع بعض، في نوتات الكارنيشن والبهارات",
+     "ScenTree says the two are often used together, in carnation and spicy notes"
+    ],
+    "key": "iso_st"
+   }
+  ]
+ },
+ "magnolia": {
+  "hook": [
+   "شجر زيت الماغنوليا طوله من 10 إلى 15 متر، ويطلعون له على سقالات خيزران ويقطفون زهره باليد، زهرة زهرة.",
+   "Magnolia oil trees stand 10 to 15 metres tall; pickers climb bamboo scaffolding and take the flowers by hand, one by one.",
+   "mag_del"
+  ],
+  "near": [
+   "شم تفاحة وتخيّل معها ورق شجر أخضر: هذا جزء من وصف دار IFF لزيت أوراق الشجرة.",
+   "Smell an apple and picture green leaves with it: that is part of how IFF describes the oil of this tree's leaves.",
+   "mag_leaf"
+  ],
+  "myth": [
+   "تحسب زيت الماغنوليا من الزهرة الكبيرة اللي في الحدائق؟ لا، من شجرة ثانية زهرتها أصغر.",
+   "Think magnolia oil comes from the big garden flower? No, from another tree with a smaller bloom.",
+   "mag_del"
+  ],
+  "clues": [
+   [
+    "ريحتي تقوى بالليل، وتبقى فيني حتى بعد ما يقطفوني",
+    "My scent grows after dark, and stays with me even once I am picked",
+    "mag_np"
+   ],
+   [
+    "في شنغهاي يربطوني بسلك رفيع ويشبكوني في الملابس",
+    "In Shanghai they bind me with thin wire and pin me to clothes",
+    "mag_sd"
+   ],
+   [
+    "زهرة بيضا، واسمي على اسم عالم نبات فرنسي",
+    "I am a white flower, named after a French botanist",
+    "mag_mar"
+   ]
+  ],
+  "pair": null
+ },
+ "cinnamyl-alcohol": {
+  "hook": [
+   "اسمه من القرفة، وكتاب ألماني من 1910 يقول إن ريحته مثل زهرة الهياسنت.",
+   "Its name comes from cinnamon, yet a German book of 1910 says it smells like hyacinth.",
+   "cal_gi"
+  ],
+  "near": [
+   "اقلب علبة عطرك ودوّر على Cinnamyl alcohol بين المكونات. أوروبا تلزمهم يكتبونه إذا زاد عن نسبة صغيرة.",
+   "Turn over your perfume box and look for Cinnamyl alcohol: Europe requires it to be named above a small level.",
+   "cal_eu"
+  ],
+  "myth": [
+   "تحسب اسمه يعني ريحة قرفة؟ خبير نكهات يقول إن لمحة القرفة ممكن تظهر فيه إذا انخزن غلط.",
+   "Think the name means a cinnamon smell? A flavourist says the cinnamon hint can appear when it is badly stored.",
+   "cal_wr"
+  ],
+  "clues": [
+   [
+    "كنت محبوس داخل بلورات ما لها ريحة",
+    "I was locked in crystals that had no smell",
+    "cal_ph"
+   ],
+   [
+    "ممكن أصير سائل لحالي في صيف السعودية بدون مكيف",
+    "I can turn liquid by myself in a Saudi summer without air conditioning",
+    "cal_nc"
+   ],
+   [
+    "اسمي من بهار، وريحتي بلسم وعسل ولمحة هياسنت",
+    "Named after a spice, I smell of balsam, honey and a hint of hyacinth",
+    "cal_wr"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "phenethyl-alcohol",
+    "why": [
+     "كتاب أركتاندر، المرجع المعروف في مواد العطور، يقول إنه يتركب بشكل ممتاز مع كحول الفينيل إيثيل أبو ريحة الورد",
+     "Arctander, a standard reference on perfume materials, says it blends excellently with rose-scented phenethyl alcohol"
+    ],
+    "key": "cal_tg"
+   }
+  ]
+ },
+ "benzyl-alcohol": {
+  "hook": [
+   "كلمة benzyl على علبة عطرك فيها أثر من بخور نعرفه: «لبان جاوي».",
+   "The word benzyl on your perfume box carries a trace of an incense name: the Arabic luban jawi.",
+   "bal_mb"
+  ],
+  "near": [
+   "في الفل: كحول البنزيل من المواد الرئيسية في خلاصة فل مصري.",
+   "In sambac: benzyl alcohol is one of the main materials in an extract of Egyptian flowers.",
+   "bal_eg"
+  ],
+  "myth": [
+   "تحسب كحول البنزيل هو نفسه الإيثانول؟ لا. الكحولات عايلة كبيرة، وأسماؤها وأثرها يختلف.",
+   "Think benzyl alcohol is the same as ethanol? No. Alcohols are a large family, with different names and effects.",
+   "bal_fd"
+  ],
+  "clues": [
+   [
+    "أنا أكبر جزء في خلطة تنجذب لها صغار الجرذان",
+    "I am the largest part of a blend that draws newborn rats",
+    "bal_ra"
+   ],
+   [
+    "ريحتي خفيفة وأنا جديد، وإذا عتقت صارت لوز مر",
+    "Fresh, I smell very mild; aged, I smell of bitter almond",
+    "bal_he"
+   ],
+   [
+    "مخزّن في برعم الفل، مربوط بسكر",
+    "Stored in the sambac bud, tied to a sugar",
+    "bal_bu"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "يدخل مرات في تركيبات ريحة الزهور البيضا",
+     "Sometimes used in white flower accords"
+    ],
+    "key": "bal_st"
+   }
+  ]
+ },
+ "benzyl-benzoate": {
+  "hook": [
+   "كلمة «بنزوات» على علبة عطرك أصلها عربي: من «لبان جاوي»، اسم البخور.",
+   "The word \"benzoate\" on your perfume box goes back to Arabic: luban jawi, the name of an incense.",
+   "bben_mw"
+  ],
+  "near": [
+   "افتح مكوّنات Miss Dior Eau de Toilette في موقع ديور السعودي: اسمها مكتوب هناك.",
+   "Open the ingredients of Miss Dior Eau de Toilette on Dior's Saudi site: it is listed there.",
+   "bben_di"
+  ],
+  "myth": [
+   "تحسب كل زيت اسمه صندل من الصندل؟ زيت معطّر فحصوه طلع أغلبه بنزوات البنزيل، ومكتوب على العلبة.",
+   "Think every oil called sandalwood comes from sandalwood? A scented oil that was tested was mostly benzyl benzoate, and the pack said so.",
+   "bben_sn"
+  ],
+  "clues": [
+   [
+    "نبتة الرز تصنعني ضد بيض حشرة",
+    "A rice plant produces me against an insect's eggs",
+    "bben_ri"
+   ],
+   [
+    "ريحتي ضعيفة، بس أطوّل ريحة غيري",
+    "My smell is weak, but I make others last",
+    "bben_jp"
+   ],
+   [
+    "نصف اسمي جاي من البخور الجاوي",
+    "Half my name comes from jawi incense",
+    "bben_mw"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "يستخدمونها في تركيبات الياسمين والزهور البيضا",
+     "It is used in jasmine and other white-flower accords"
+    ],
+    "key": "bben_st"
+   },
+   {
+    "id": "galaxolide",
+    "why": [
+     "الجالاكسولايد ثخين، ويخففونه فيها عشان يسهل استخدامه",
+     "Galaxolide is thick, and is thinned with it to make it easier to use"
+    ],
+    "key": "bben_st"
+   }
+  ]
+ },
+ "benzyl-salicylate": {
+  "hook": [
+   "تقول صانعة العطور Sylvaine Delacourte: شالوا ساليسيلات البنزيل من زيت شمس مشهور، فنزلت المبيعات، ورجّعوها عشان ريحتها.",
+   "Perfume creator Sylvaine Delacourte says a famous sun oil dropped benzyl salicylate, sales fell, and it came back for its smell.",
+   "bsal_sd"
+  ],
+  "near": [
+   "اقلب علبة عطر Coco من شانيل: اسمها أول مادة بعد الكحول والعطر والموية.",
+   "Turn over a box of Chanel's Coco: it is the first material after alcohol, perfume and water.",
+   "bsal_cc"
+  ],
+  "myth": [
+   "تحسب إنها بدون ريحة لأنك ما شمّيتها؟ ممكن خشمك ما يلقطها، وبعض صنّاع العطور مثلك.",
+   "Think it has no smell because you caught nothing? Your nose may just miss it, as some perfumers' noses do.",
+   "bsal_pp"
+  ],
+  "clues": [
+   [
+    "تلقى شوي من ريحتي في زهرة العود",
+    "A little of my smell is in the oud flower",
+    "bsal_aq"
+   ],
+   [
+    "ناس يقولون ريحتي مسك، وناس ما يشمّون شي",
+    "Some smell musk in me, others smell nothing",
+    "bsal_pp"
+   ],
+   [
+    "ريحتي تذكّرك بكريم الشمس والبحر",
+    "I remind you of sun cream and the sea",
+    "bsal_sd"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ylang",
+    "why": [
+     "أوضح زهرة في «الريحة الشمسية» اللي أساسها هالمادة",
+     "Ylang-ylang is the flower that best shows the \"solar\" smell built on this material"
+    ],
+    "key": "bsal_sd"
+   },
+   {
+    "id": "tuberose",
+    "why": [
+     "زهرة بيضا يحطونها مع هالمادة عشان يطلعون «ريحة شمسية»",
+     "A white flower used with this material to build a \"solar\" smell"
+    ],
+    "key": "bsal_sd"
+   }
+  ]
+ },
+ "methyl-anthranilate": {
+  "hook": [
+   "ريحة حلاوة العنب لقوها أول في زهر البرتقال، وبعدها بسنين لقوها في العنب.",
+   "The smell of grape sweets was first found in orange blossom, and only years later in grapes.",
+   "mea_ipm"
+  ],
+  "near": [
+   "افتح حلاوة عنب بنفسجية من النوع الأمريكي وشمّها: ريحتها قريبة منها كثير.",
+   "Unwrap a purple American-style grape sweet and smell it: it comes very close.",
+   "mea_nb"
+  ],
+  "myth": [
+   "تحسب ريحة حلاوة العنب ما لها أصل في العنب؟ عنب الكونكورد ريحته كذا فعلًا.",
+   "Think the smell of grape sweets has nothing to do with grapes? Concord grapes really do smell like that.",
+   "mea_fox"
+  ],
+  "clues": [
+   [
+    "يرشّوني ضباب عند المطارات عشان الطيور تبعد",
+    "I am sprayed as fog at airports so that birds keep away",
+    "mea_epa"
+   ],
+   [
+    "حسبوني غش في عصير العنب، لين لقوني فيه طبيعي",
+    "They took me for fraud in grape juice, until they found me there naturally",
+    "mea_nb"
+   ],
+   [
+    "عطّارين يحطوني لما يبون فراولة برية أو زهر برتقال",
+    "Perfumers reach for me when they want wild strawberry or orange blossom",
+    "mea_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "orange-blossom",
+    "why": [
+     "تدخل في تركيب ريحة زهر البرتقال",
+     "Used to build orange blossom scents"
+    ],
+    "key": "mea_st"
+   },
+   {
+    "id": "petitgrain",
+    "why": [
+     "ينحطون مع بعض كثير في ريحة زهر البرتقال",
+     "Often used together in orange blossom scents"
+    ],
+    "key": "mea_ar"
+   }
+  ]
+ },
+ "carnation": {
+  "hook": [
+   "غرام واحد من مطلق القرنفل وراه قرابة 2.5 كيلو زهر.",
+   "One gram of carnation absolute takes about 2.5 kilos of flowers.",
+   "cna_iff"
+  ],
+  "near": [
+   "مر على محل الورد وقرّب من القرنفل: إذا لقيته فاكهي مو بهاري، فأغلب اللي ينباع في اليابان كذلك.",
+   "At the flower shop, lean in to a carnation: if it is fruity rather than spicy, so are most cut varieties in Japan.",
+   "cna_jt"
+  ],
+  "myth": [
+   "تحسب مسمار الشاي من هالزهرة؟ لا، هو برعم شجرة ثانية، والاسم بس مشترك.",
+   "Think the clove in tea comes from this flower? No, it is the bud of another plant, a tree; only the name is shared.",
+   "cna_dw"
+  ],
+  "clues": [
+   [
+    "كتاب من 1857 قال إني في العطور بالاسم بس",
+    "A book of 1857 said I was in perfumes in name only",
+    "cna_pie"
+   ],
+   [
+    "صنف مني قاسوه، وطلّع ريحة أكثر في الظلام",
+    "They measured one of my varieties: it gave more scent in the dark",
+    "cna_jn"
+   ],
+   [
+    "زهرة اسمي على اسم بهار تحطه في شايك",
+    "A flower that shares its name with a spice you put in tea",
+    "cna_dw"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ylang",
+    "why": [
+     "Arctander يقول إن الإيلنغ يركب زين مع مطلق القرنفل.",
+     "Arctander lists ylang-ylang among the materials that sit well with carnation absolute."
+    ],
+    "key": "cna_arc"
+   },
+   {
+    "id": "rose",
+    "why": [
+     "Arctander يقول إن مطلق القرنفل ممكن يعطي الورد لمسة مميزة.",
+     "Arctander says carnation absolute can give rose an interesting touch."
+    ],
+    "key": "cna_arc"
+   }
+  ]
+ },
+ "cananga": {
+  "hook": [
+   "في جنوب كاليمنتان بإندونيسيا يعلّقون عقود الياسمين والكانانغا على أعمدة المسجد عشان تطيب ريحته.",
+   "In South Kalimantan, Indonesia, strands of jasmine and cananga are hung on mosque pillars to make the mosque smell good.",
+   "can_ugm"
+  ],
+  "near": null,
+  "myth": [
+   "تحسب Cananga في سطر المكونات تعني زيت الكانانغا أكيد؟ لا، ممكن تكون إيلنغ. الاسم الأوروبي واحد للاثنين.",
+   "Think Cananga in the ingredients line must mean cananga oil? No, it may be ylang. The European name covers both.",
+   "can_eu"
+  ],
+  "clues": [
+   [
+    "أول ريحتي خشب وجلد، وتحتها زهر منعش",
+    "I open on wood and leather, with fresh flowers underneath",
+    "can_arc"
+   ],
+   [
+    "مكاني بين الملابس وعلى السرير، وفي شعر النساء",
+    "You find me among the clothes, on the bed and in women's hair",
+    "can_pro"
+   ],
+   [
+    "قريبي الإيلنغ مشهور، وزهري أكبر من زهره",
+    "My relative ylang is famous, but my flowers are larger",
+    "can_ben"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "birch-tar",
+    "why": [
+     "أركتاندر يذكر الاثنين مع بعض لنفحة الجلد في عطور الرجال.",
+     "Arctander names the two together for the leathery note in men's scents."
+    ],
+    "key": "can_arc"
+   }
+  ]
  }
 }
