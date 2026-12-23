@@ -432,6 +432,32 @@
   }
  },
  {
+  "id": "iso-e-super",
+  "t": "آيزو إي سوبر",
+  "lat": "Iso E Super",
+  "d": "مادة مصنّعة ريحتها خشبية عنبرية، واسمها علامة تجارية لشركة IFF.",
+  "src": [
+   [
+    "IFF (the maker): Iso E Super",
+    "https://www.iff.com/scent/ingredients-compendium/iso-e-super/"
+   ],
+   [
+    "ScenTree (perfumery database): Iso E Super",
+    "https://www.scentree.co/en/Iso_E_Super%C2%AE.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/iso-e-super.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tetramethyl acetyloctahydronaphthalenes",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "اللادن",
   "lat": "Labdanum",
@@ -811,6 +837,32 @@
   }
  },
  {
+  "id": "kadi",
+  "t": "الكادي",
+  "lat": "Kewra",
+  "d": "شجرة طلعها المذكّر ريحته حلوة قريبة من الورد، وينلبس في الأفراح ويتقطر منه عطر الكيورا.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pandanus odorifer",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:671284-1"
+   ],
+   [
+    "Ganjam Kewda Development Trust: application to register Ganjam Kewda Flower as a geographical indication, India",
+    "https://www.origin-gi.com/wp-content/uploads/2017/01/148-ganjam-kewda-flower.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/kadi.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pandanus odorifer",
+   "part": "الطلع المذكّر",
+   "origin": "آسيا المدارية وشبه المدارية وجزيرة ألدابرا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "iris",
   "t": "الإيريس",
   "lat": "Iris (Orris)",
@@ -1054,6 +1106,32 @@
    "origin": "جنوب غرب الهند",
    "steps": [],
    "src": []
+  }
+ },
+ {
+  "id": "coffee",
+  "t": "القهوة",
+  "lat": "Coffee",
+  "d": "حبوب البن بعد الحمس، ينسحب منها مطلق ومستخلص للعطور، وفيهم ريحة جلد وخشب.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Coffea arabica",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:747038-1"
+   ],
+   [
+    "ScenTree (perfumery database): Coffee absolute (robusta)",
+    "https://www.scentree.co/en/Coffee_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/coffee.jpg",
+   "cr": "",
+   "crl": "",
+   "steps": [],
+   "src": [],
+   "sci": "Coffea arabica",
+   "part": "الحبوب المحموسة",
+   "origin": "إثيوبيا وجنوب السودان وشمال كينيا"
   }
  },
  {

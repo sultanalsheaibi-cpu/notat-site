@@ -1,0 +1,97 @@
+{
+ "id": "iso-e-super",
+ "src": [
+  [
+   "IFF (the maker): Iso E Super",
+   "https://www.iff.com/scent/ingredients-compendium/iso-e-super/"
+  ],
+  [
+   "The Good Scents Company: Iso E Super",
+   "https://www.thegoodscentscompany.com/data/rw1020612.html"
+  ],
+  [
+   "Erman et al. (2016), Perfumer & Flavorist: The Composition of Iso E Super",
+   "https://www.perfumerflavorist.com/fragrance/ingredients/article/21860577/the-composition-of-iso-e-super"
+  ],
+  [
+   "Gautschi, Bajgrowicz & Kraft (Givaudan, 2001), Chimia 55",
+   "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Iso E Super (IFF)",
+   "https://shop.perfumersapprentice.com/p-6120-iso-e-super-iff.aspx"
+  ],
+  [
+   "Vigon (seller): Anthamber (Iso E Super)",
+   "https://www.vigon.com/product/anthamber-iso-e-super/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Stepanyuk & Kirschning (2019), Beilstein Journal of Organic Chemistry 15, 252",
+   "https://beilstein-journals.org/bjoc/articles/15/252"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: خليط جزيئات لها نفس الذرات وترتيبها مختلف، تسمى متماكبات",
+  "The synthetic material itself: a mixture of isomers, molecules with the same atoms arranged differently"
+ ],
+ "layers": null,
+ "lasting": [
+  "IFF، الشركة صاحبة الاسم، تقول إن ريحته تثبت أكثر من 48 ساعة. [1] وموقع The Good Scents Company يكتب 172 ساعة للمادة بدون تخفيف. [2] وما وضّحوا على وش انقاس: ورق ولا جلد.",
+  "IFF, the owner of the name, says the smell lasts more than 48 hours. [1] The Good Scents Company gives 172 hours for the undiluted material. [2] Neither says what it was measured on, paper or skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الجزيء الأساسي في آيزو إي سوبر",
+    "Main molecule of Iso E Super"
+   ],
+   "f": "C16H26O",
+   "smiles": "CC1CC2=C(CC1(C)C(=O)C)C(CCC2)(C)C",
+   "d": [
+    "عادة من 40 إلى 60٪ من الخليط، وريحته ضعيفة. [3] وفي اختبار يفصل المواد بجهاز ويشمها خبير وحدة وحدة، طلع شبه بدون ريحة. [4] رسمناه لأنه الأكثر كمية، مو لأنه الأقوى.",
+    "Usually 40 to 60% of the mixture, with a weak smell. [3] In a test that separates the materials by machine so a person can smell them one by one (GC-olfactometry), it was almost odourless. [4] It is drawn because it is the most abundant, not the strongest."
+   ]
+  }
+ ],
+ "molnote": [
+  "الريحة تجي أغلبها من جزيء ثاني نسبته قرابة 5٪، وريحته أقوى من الأساسي بـ100,000 مرة. [3] فشوي منه يكفي. [4] وما رسمنا الثاني لأننا ما لقينا شكله في قاعدة بيانات.",
+  "Most of the smell comes from a second molecule at about 5%, 100,000 times stronger than the main one. [3] A trace of it is enough. [4] We have not drawn the second, as we did not find its structure in a database."
+ ],
+ "price": {
+  "fig": "$95 / $285",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Perfumer's Apprentice (من IFF / from IFF)",
+   "Vigon (باسم Anthamber / sold as Anthamber)"
+  ],
+  "basis": [
+   "سعر عبوة كيلو بالدولار من محلين. Perfumer's Apprentice يبيع اللي من IFF، [5] وVigon يبيعه باسم Anthamber وما يضمن توفره. [6] والاثنين ما يذكرون الضريبة.",
+   "In US dollars, from two shops, for a 1 kg pack. Perfumer's Apprentice sells the IFF material, [5] Vigon sells it as Anthamber and does not guarantee availability. [6] Neither mentions tax."
+  ],
+  "trade": [
+   "السعر ينزل مع الكمية: 44 دولار للكيلو عند Vigon إذا كانت العبوة 200 كيلو. [6]",
+   "The price falls with quantity: $44 per kilo at Vigon in a 200 kg pack. [6]"
+  ],
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. أوروبا تعدّ المادة من مسببات حساسية العطور، وتطلب اسمها على العبوة. [8]\nمنظمة IFRA تحط لها حد أعلى، لأن كثرتها ممكن تحسس الجلد وتضر الجسم: 20٪ من العطر الجاهز (الفئة 4 عندهم). [7] ونسبة 100٪ في Molecule 01 من زيت العطر قبل ما يتخفف بالكحول، [10] وما لقينا نسبته بعد التخفيف. فلا تقارنها بهالحد مباشرة.\nوفي الاتحاد الأوروبي ينكتب اسمها إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8]\nوهي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [9]",
+  "These lines concern perfume and cosmetics. Europe counts the material as a fragrance allergen and requires its name on the pack. [8]\nIFRA limits it because larger amounts may sensitise the skin and harm the body: 20% of the finished perfume (its category 4). [7] The 100% in Molecule 01 is a share of the perfume oil before it is diluted in alcohol, [10] and we did not find the share after dilution. So the two cannot be compared directly.\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. [8]\nIt is on the Saudi Food and Drug Authority's list of restricted substances. [9]"
+ ]
+}

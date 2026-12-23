@@ -401,5 +401,137 @@
     "key": "cas_phys"
    }
   ]
+ },
+ "kadi": {
+  "hook": [
+   "شجر الكادي ذكر وأنثى، والعطر من طلع الذكر. طلع الأنثى بدون ريحة.",
+   "Kadi trees are male or female, and the perfume comes from the male spike. The female spike is odourless.",
+   "kad_gi"
+  ],
+  "near": [
+   "إذا شميت برياني هندي فيه ريحة زهر، ممكن يكون ماء الكيورا، وهو ماء الكادي.",
+   "If an Indian biryani smells of flowers, it may be kewra water, which is kadi water.",
+   "kad_anu"
+  ],
+  "myth": [
+   "تحسب كل زيت مكتوب عليه كادي طبيعي؟ في دراسة من 2004 حللوا عينة من سوق في الهند، وقالوا إنها صناعية أو مخلوطة.",
+   "Think every oil labelled kewra is natural? A 2004 study analysed one sample from an Indian market and called it synthetic or reconstituted.",
+   "kad_raina"
+  ],
+  "clues": [
+   [
+    "سلطان في الهند سمّاني المسك الرطب",
+    "An emperor in India called me moist musk",
+    "kad_bab"
+   ],
+   [
+    "ما ينقطف طلعي إلا الفجر أو الغروب",
+    "I am picked only at dawn or sunset",
+    "kad_sabq"
+   ],
+   [
+    "أزيّن العروس وأعطّر المجالس في جازان",
+    "I adorn the bride and scent the majlis in Jazan",
+    "kad_sabq"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "في الهند يحبسون بخار الكادي في زيت يشيل الريحة، مثل زيت الصندل",
+     "In India kadi vapour is caught in a base oil, sandalwood among them"
+    ],
+    "key": "kad_raina"
+   }
+  ]
+ },
+ "coffee": {
+  "hook": [
+   "حبة البن الخضرا ريحتها أقرب للبازلاء. النار هي اللي تطلّع القهوة منها.",
+   "A green coffee bean smells closer to peas. It takes fire to bring the coffee out.",
+   "cof_sch"
+  ],
+  "near": [
+   "دار Robertet تشبّه مستخلص القهوة عندها بريحة البن المطحون قبل الموية. اطحن بن وجرّبها.",
+   "The house Robertet likens its coffee extract to ground coffee before the water. Grind some and try it.",
+   "cof_rob"
+  ],
+  "myth": [
+   "تحسب حبوب القهوة في محل العطور ترجّع لك الشم؟ تجربة على 63 طالب ما أثبتت إنها أحسن من الهوا العادي.",
+   "Think the coffee beans in a perfume shop reset your nose? A test on 63 students did not show they beat plain air.",
+   "cof_nose"
+  ],
+  "clues": [
+   [
+    "ريحتي قبل النار خضرة وتراب",
+    "Before the fire I smell of greenery and earth",
+    "cof_sch"
+   ],
+   [
+    "بعض محلات العطور تحطني قدامك بين عطر وعطر",
+    "Some perfume shops put me in front of you between one scent and the next",
+    "cof_nose"
+   ],
+   [
+    "الهيل شريكي في الدلة",
+    "Cardamom is my partner in the dallah",
+    "cof_saud"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "cardamom",
+    "why": [
+     "ScenTree تقول إن مستخلص العربيكا يركب مع الهيل بشكل ممتاز في العطر، مثل ما يركبون في الدلة.",
+     "ScenTree says arabica extract works wonderfully with cardamom in perfume, just as the two do in the coffee pot."
+    ],
+    "key": "cof_ara"
+   }
+  ]
+ },
+ "iso-e-super": {
+  "hook": [
+   "الجزيء الأساسي في هالمادة شبه بدون ريحة. أغلب ريحتها من شائبة نسبتها قرابة 5٪.",
+   "The main molecule in this material has almost no smell. Most of its scent comes from an impurity of about 5%.",
+   "iso_ch"
+  ],
+  "near": [
+   "يمكن شميتها في معطر الجو أو منظف الغسيل أو منتجات العناية بالسيارة.",
+   "You may have smelled it in an air freshener, a laundry product or car care.",
+   "iso_au"
+  ],
+  "myth": [
+   "تحسب الريحة راحت لأنك ما عدت تشمها؟ يمكن أنفك تعوّد. في تجربة على ريحة ثانية، ناس عاشوا معها أسبوعين وضعف شمهم لها.",
+   "Think a smell has gone because you no longer notice it? Your nose may have adapted. In a test with another odour, people who lived with it for two weeks smelled it less.",
+   "iso_dw"
+  ],
+  "clues": [
+   [
+    "بدايتي من سائل يطلع مع صناعة الورق",
+    "I begin with a liquid left over from paper-making",
+    "iso_bj"
+   ],
+   [
+    "أختفي من أنفك، وبعد شوي أرجع",
+    "I vanish from your nose, then come back",
+    "iso_faq"
+   ],
+   [
+    "خشب ناعم مثل المخمل، وأنا من مختبر شركة",
+    "Wood as smooth as velvet, from a company's laboratory",
+    "iso_iff"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "صانع العطر ماكس غافاري خلط النسخة الأقدم منها مع الورد، وقال إن الخلطة طلعت أنثوية جدًا",
+     "Perfumer Max Gavarry found the earlier version very feminine when blended with rose"
+    ],
+    "key": "iso_ed"
+   }
+  ]
  }
 }

@@ -214,5 +214,32 @@
    "اسمي من شال الشتا، وما فيني خيط صوف",
    "Named after winter wool, without a single thread"
   ]
+ },
+ {
+  "id": "coffee",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ما يعرفون ريحتي إلا بعد النار",
+   "Nobody knows my smell until the fire"
+  ]
+ },
+ {
+  "id": "iso-e-super",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشب مخملي من المختبر، يختفي ويرجع",
+   "Velvety wood from a lab, comes and goes"
+  ]
+ },
+ {
+  "id": "kadi",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "شجرة تشبه النخلة، وعطرها من الشجرة الذكر",
+   "A palm-like tree with scented male flowers only"
+  ]
  }
 ]

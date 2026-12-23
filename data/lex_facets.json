@@ -781,6 +781,72 @@
    "kind": "molecule",
    "alt": "cashmeran cashmere cashmere wood cashmir kashmir kashmeran casmeran cachemire bois de cachemire musk indanone DPMI 33704-61-9 كشمير الكشمير كشميران الكشميران كاشمير كاشميران كشميري خشب الكشمير خشب كشمير كشمير وود",
    "film": []
+  },
+  "kadi": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "arabia"
+   ],
+   "land": [
+    "الهند والسعودية",
+    "India and Saudi Arabia"
+   ],
+   "kind": "natural",
+   "alt": "kadi kadhi kadhy kaadi cadi kewra kewda keora kewara kevda ketaki pandanus screwpine screw pine pandanus odorifer pandanus odoratissimus كادي الكادي كاذي الكاذي كيذا كيذاه كيورا الكيورا باندانوس عطر الكادي ماء الكادي زيت الكادي",
+   "film": []
+  },
+  "coffee": {
+   "fam": [
+    "gourmand",
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "arabia",
+    "seasia"
+   ],
+   "land": [
+    "إثيوبيا واليمن وجنوب السعودية وإندونيسيا",
+    "Ethiopia, Yemen, southern Saudi Arabia and Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "coffee cofee coffe cafe café kahwa qahwa gahwa coffea arabica robusta khawlani mocha espresso قهوة القهوة قهوه القهوه كوفي بن البن بن خولاني عربيكا روبوستا موكا اسبريسو",
+   "film": []
+  },
+  "iso-e-super": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "iso e super isoe super iso-e-super iso e supper isoesuper iso super isocyclemone OTNE molecule 01 molecule 1 موليكيول موليكيول 01 آيزو إي سوبر ايزو اي سوبر أيزو إي سوبر ايزو إي سوبر إيزو إي سوبر إيزو سوبر ايزو سوبر ايسو اي سوبر Tetramethyl acetyloctahydronaphthalenes 54464-57-2 54464-59-4 68155-66-8 68155-67-9",
+   "film": []
   }
  }
 }

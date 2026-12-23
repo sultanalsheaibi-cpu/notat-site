@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"1b923e7b37f7bd73b9052364b4509c59",
+"aefa7b0b6233f622ecefb784f9ba19d1",
 "2026-12-23"
 ],
 "index|en": [
-"842ba98009c6a841598b388a446d0982",
+"b73a6ebb2df68e9fda3aea973be42524",
 "2026-12-23"
 ],
 "index|es": [
-"8b5a7e0cca49179224d1f91d91c8d0ae",
+"7d595e8ce8a4cca79c7d002d5621b8ff",
 "2026-12-23"
 ],
 "index|fr": [
-"a6348f376b165e25f9792fc17cac9789",
+"b5fd38049c66d734f4f7cf3cdd8ed234",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"b1940f4188e0120a28b38e9fb68373be",
+"89193bc8b3629ceb3c4ef2641302372c",
 "2026-12-23"
 ],
 "ingredients|en": [
-"1eac63a61c7dfa66bde6f838bdba0cff",
+"995135c842ac05d7e6b2e3308cdc0cbb",
 "2026-12-23"
 ],
 "ingredients|es": [
-"992b1420d095788cff0d746e552821aa",
+"36babf96a6c6c3ae87c218f3bd057cf9",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"1aeef6c7db4db947f6a6c2a64c3cf1f4",
+"749c9434ad1eb44ec1ce6afecfd9cfc3",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -344,11 +344,11 @@
 "2026-12-23"
 ],
 "lexicon/cashmeran|es": [
-"abea598056d3c58d7c39e6e272a4f00b",
+"31cdcfe4ea7b742ed8dadbf04d3f4462",
 "2026-12-23"
 ],
 "lexicon/cashmeran|fr": [
-"2e690a29c0f66463cb2111490394d05c",
+"84d39e206b36c1fb317dd53f18af1554",
 "2026-12-23"
 ],
 "lexicon/chypre|ar": [
@@ -366,6 +366,22 @@
 "lexicon/chypre|fr": [
 "4f3c4218dc4aeb65b0bd845127909881",
 "2026-12-22"
+],
+"lexicon/coffee|ar": [
+"3654565a6e92b79f033d08cdd4f83f2a",
+"2026-12-23"
+],
+"lexicon/coffee|en": [
+"d7242e1488e3a48a367c5f6b8509c964",
+"2026-12-23"
+],
+"lexicon/coffee|es": [
+"0f94d5ad314ad9506409b8fec58e7ba9",
+"2026-12-23"
+],
+"lexicon/coffee|fr": [
+"fca0f33adf0a9b7a375d3d615853f56d",
+"2026-12-23"
 ],
 "lexicon/concentration|ar": [
 "a4b9782fa824401cee0f1bc609390b4d",
@@ -463,6 +479,22 @@
 "2389e32db6316640b4b793d3bed6c4c3",
 "2026-12-23"
 ],
+"lexicon/iso-e-super|ar": [
+"322ce4382f8d5ff1f3959399de02fcc8",
+"2026-12-23"
+],
+"lexicon/iso-e-super|en": [
+"4abb20d3095718a7a33a314d0e90085f",
+"2026-12-23"
+],
+"lexicon/iso-e-super|es": [
+"e97326908274e69b4f61a9266c6d32d0",
+"2026-12-23"
+],
+"lexicon/iso-e-super|fr": [
+"4c8d0574557570a22eb47a48e4a6bf57",
+"2026-12-23"
+],
 "lexicon/jasmine|ar": [
 "3d64984c3f07c235f91c6c850d84a555",
 "2026-12-23"
@@ -477,6 +509,22 @@
 ],
 "lexicon/jasmine|fr": [
 "f29f21121b5ba3a65860c9bbe18db635",
+"2026-12-23"
+],
+"lexicon/kadi|ar": [
+"4e46044c3d2315b788ce27e9fdf7f642",
+"2026-12-23"
+],
+"lexicon/kadi|en": [
+"f2d5bdf05d1dcd149e6a14d98fabe2b2",
+"2026-12-23"
+],
+"lexicon/kadi|es": [
+"1312a6d7a6e1b77800d1e71bc215edb6",
+"2026-12-23"
+],
+"lexicon/kadi|fr": [
+"d4d49cc2a1db9e8783d971f25b9e7b5f",
 "2026-12-23"
 ],
 "lexicon/labdanum|ar": [
@@ -848,19 +896,19 @@
 "2026-12-22"
 ],
 "lexicon|ar": [
-"6fc21fd311db7d32a6d950891798dc8b",
+"cb753a8220989a35f400d97a23bf07c1",
 "2026-12-23"
 ],
 "lexicon|en": [
-"cebd1bde9d034186596000b54b0d9e02",
+"3e1ca5224fbce8989e99a3361e3b5147",
 "2026-12-23"
 ],
 "lexicon|es": [
-"5353f4c9bd8106cc203679c769ea1312",
+"c7dda2127adf23a00d015ad6cb88e1f5",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"f0bff3ac0e9abdbe71790b262ce0ca09",
+"8a6548678fe87a8ae5c05112501b0610",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1072,19 +1120,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"3feea11043bca085da2d9426986aa8d0",
+"701a6c3c7c4acc318b22c67a0ba7de5b",
 "2026-12-23"
 ],
 "news|en": [
-"5d2d49622fa66e7f669610dc143e0e20",
+"f3e9d98db7dd21fc1eafc252a4c70303",
 "2026-12-23"
 ],
 "news|es": [
-"59047d645910785dfc6fcdd2a1831c3b",
+"924b0b76667fe2705ec3cf20b598fba8",
 "2026-12-23"
 ],
 "news|fr": [
-"002370e9b6c314638f84ebf89a761517",
+"471356fd18acf8fd537b54c34e1bcfc8",
 "2026-12-23"
 ],
 "oud-index|ar": [

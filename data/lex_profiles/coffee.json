@@ -1,0 +1,140 @@
+{
+ "id": "coffee",
+ "src": [
+  [
+   "Premiere Peau (perfume house): Coffee absolute",
+   "https://premierepeau.com/pages/glossary-terms/coffee-absolute"
+  ],
+  [
+   "ScenTree (perfumery database): Coffee arabica roasted, CO2 extract",
+   "https://www.scentree.co/en/Coffee_arabica_roasted_SFE.html"
+  ],
+  [
+   "Scheidig, Czerny and Schieberle (2007), key odorants of raw coffee beans, J. Agric. Food Chem.",
+   "https://portal.fis.leibniz-lsb.tum.de/en/publications/changes-in-key-odorants-of-raw-coffee-beans-during-storage-under--3/"
+  ],
+  [
+   "Chen et al. (2025), key aroma-active compounds in commercial coffee, Foods",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12469716"
+  ],
+  [
+   "Schoenauer and Schieberle (2018), structure and odour of mercapto furans, J. Agric. Food Chem.",
+   "https://portal.fis.tum.de/en/publications/structure-odor-correlations-in-homologous-series-of-mercapto-fura/"
+  ],
+  [
+   "Hermitage Oils (seller): Coffee Absolute Signature Gold",
+   "https://hermitageoils.com/?p=24250"
+  ],
+  [
+   "Eden Botanicals (seller): Coffee Bean CO2, Organic",
+   "https://www.edenbotanicals.com/coffee-bean-co2-organic.html"
+  ],
+  [
+   "ScenTree (perfumery database): Coffee absolute (robusta)",
+   "https://www.scentree.co/en/Coffee_absolute.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Mayer, Czerny and Grosch (2000), character impact aroma compounds of a coffee beverage, Eur. Food Res. Technol.",
+   "https://link.springer.com/doi/10.1007/s002170000169"
+  ]
+ ],
+ "form": [
+  "مطلق حبوب القهوة المحموسة، يعني خلاصتها بالمذيبات",
+  "Absolute of roasted coffee beans, extracted with solvents"
+ ],
+ "layers": {
+  "top": [
+   "دار العطور Premiere Peau تقول: أول ما تشمه حب قهوة مجروش توّه، وفيه خضرة. [1]",
+   "At first, says the perfume house Premiere Peau, it is coffee beans just crushed, with something green. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة يصير دافي ومحموس، ويطلع فيه شوكولاتة وشي محروق. [1]",
+   "A few hours later it is warm and roasted, with chocolate and something burnt. [1]"
+  ],
+  "base": [
+   "بعد كم يوم يبقى خشب ناشف، ومعه حبوب وشي يشبه الفانيليا. [1]",
+   "After some days a dry wood remains, with cereal and a hint like vanilla. [1]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم بالساعات. Premiere Peau توصف ريحة المطلق بعد أيام، [1] وScenTree تحط مستخلص العربيكا في القاعدة. [2]",
+  "We found no figure in hours. Premiere Peau still describes the absolute after some days, [1] and ScenTree places the arabica extract in the base. [2]"
+ ],
+ "part": {
+  "t": [
+   "الحبة بعد الحمس",
+   "The bean, once roasted"
+  ],
+  "d": [
+   "الحبة الخضرا ريحتها خضرة وتراب. [3] وريحة القهوة اللي نعرفها تطلع مع الحمس.",
+   "The green bean smells green and earthy. [3] The coffee smell we know comes with roasting."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "2-فورفوريل ثيول",
+    "2-Furfurylthiol"
+   ],
+   "f": "C5H6OS",
+   "smiles": "SCc1ccco1",
+   "d": [
+    "من أهم مواد ريحة البن المحموس والمطحون، وريحتها قهوة حتى لو كميتها قليلة جدًا. باحثين صنعوا 46 مادة تشبهها، و4 بس طلعت ريحتها قهوة. [5]",
+    "A key odorant of roasted and ground coffee, coffee-like even in tiny amounts. Researchers made 46 compounds like it, and only 4 also smelled of coffee. [5]"
+   ]
+  },
+  {
+   "n": [
+    "2-إيزوبروبيل-3-ميثوكسي بيرازين",
+    "2-Isopropyl-3-methoxypyrazine"
+   ],
+   "f": "C8H12N2O",
+   "smiles": null,
+   "d": [
+    "هذي ريحة الحبة قبل النار: بازلاء وتراب. من أقوى المواد في الحبة الخضرا بدراسة الشم. [3]",
+    "The smell of the bean before the fire: peas and earth. Among the strongest compounds in green beans in a sniffing study. [3]"
+   ]
+  }
+ ],
+ "molnote": [
+  "دراسة على 4 قهوات عربيكا طلع في مقدمتها مواد ريحتها لوز وخشب وكراميل، وما ذكرت 2-فورفوريل ثيول. [4] ودراسة ثانية تعدّه من المواد اللي تعطي القهوة المشروبة ريحتها. [13]",
+  "A study of 4 arabica coffees put almond, wood and caramel smells first and did not list 2-furfurylthiol. [4] Another counts it among the compounds behind the smell of the brew. [13]"
+ ],
+ "price": {
+  "fig": "€7,500 / $800.50",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Hermitage Oils (مطلق / absolute)",
+   "Eden Botanicals (مستخلص CO2 / CO2 extract)"
+  ],
+  "basis": [
+   "سعر خلاصة العطر، مو البن، وكل سعر لمادة مختلفة. المطلق €7,500 عند Hermitage Oils، من أسعار الجملة وبدون الضريبة. [6] والمستخلص بغاز الكربون $800.50 عند Eden Botanicals، وما ذكر الضريبة. [7]",
+   "The price of the perfumery extract, not of coffee beans, and each figure is for a different material. The absolute is €7,500 at Hermitage Oils, from its wholesale list, VAT excluded. [6] The CO2 extract is $800.50 at Eden Botanicals, which does not mention tax. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو القهوة اللي تشربها. وIFRA راجعت خلاصات القهوة لأن فيها آثار بسيطة من مادة ما يسمحون بإضافتها للعطور، وقالت إن هالكمية ما تقلق على المستهلك. [9]\nالمادة هي كحول الفورفوريل: ممنوع ينضاف كمادة عطرية في IFRA، [9] ومحظور في الملحق الثاني الأوروبي، [10] وفي قائمة المحظورات عند هيئة الغذاء والدواء السعودية. [11]\nوالقهوة نفسها ما لقينا لها معيار باسمها في IFRA، التعديل 51، [9] وهذا اللي تقوله ScenTree عن المطلق. [8]\nومن أقوى مواد ريحة القهوة مادتين لهم حد: [4] الفورفورال 0.001٪، والفورانيول 0.25٪ من العطر الجاهز في IFRA (الفئة 4، العطور). [9] والفورفورال حده 0.001٪ في الاتحاد الأوروبي، [10] وهو في قائمة المواد المقيّدة عند الهيئة السعودية. [12] وما لقينا قياس لكميتهم في مطلق القهوة.",
+  "These lines concern perfume and cosmetics, not the coffee you drink. IFRA reviewed coffee extracts because they hold traces of a substance it does not allow to be added to perfume, and said that amount is of no concern for consumers. [9]\nThe substance is furfuryl alcohol: it may not be added as a fragrance ingredient under IFRA, [9] it is banned in Annex II of the EU regulation, [10] and it is on the Saudi Food and Drug Authority's prohibited list. [11]\nFor coffee itself we found no standard by name in the IFRA Standards, 51st Amendment, [9] and ScenTree says the same of the absolute. [8]\nTwo of the strongest compounds in coffee's smell do have limits: [4] furfural at 0.001% and furaneol at 0.25% of the finished perfume under IFRA (category 4, fine fragrance). [9] The EU limit for furfural is 0.001%, [10] and it is on the Saudi authority's restricted list. [12] We found no measurement of either in coffee absolute."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kadi",
+ "src": [
+  [
+   "Premiere Peau (perfume house): Kewra",
+   "https://premierepeau.com/pages/glossary-terms/kewra"
+  ],
+  [
+   "Ganjam Kewda Development Trust: application to register Ganjam Kewda Flower as a geographical indication, India",
+   "https://www.origin-gi.com/wp-content/uploads/2017/01/148-ganjam-kewda-flower.pdf"
+  ],
+  [
+   "Raina et al. (2004), essential oil composition of kewda from India, Flavour and Fragrance Journal",
+   "https://staff.cimap.res.in/PublicationFiles/Flavour_Fragr._J._19_434.pdf"
+  ],
+  [
+   "Brink & Jansen (2003), Pandanus, PROSEA Plant Resources of South-East Asia 17",
+   "https://prosea.prota4u.org/view.aspx?id=6551"
+  ],
+  [
+   "Anuja Paris (perfume house): Kewra (pandanus) in perfume",
+   "https://www.anuja-paris.com/en/pandanus-kewra-parfum-huile-essentielle/"
+  ],
+  [
+   "Hermitage Oils (seller): Kewra Essential Oil",
+   "https://hermitageoils.com/product/kewra-essential-oil-pandanus/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "الزيت المقطّر من طلع الكادي المذكّر، ويسمونه في الهند كيورا",
+  "Oil distilled from the male flower spikes of kadi, called kewra or kewda in India"
+ ],
+ "layers": {
+  "top": [
+   "حادة وتنتشر بقوة أول ما تفتحها، عند دار العطور Premiere Peau. [1]",
+   "Sharp and very far-reaching at first, according to the perfume house Premiere Peau. [1]"
+  ],
+  "heart": [
+   "بعد ساعات تصير حلوة، فيها ورد وفاكهة. [1] ودار Anuja Paris تشم معها خضرة وشي يذكّرها بزهرة الهياسنث. [5]",
+   "After a few hours it turns sweet, with rose and fruit. [1] The house Anuja Paris also finds something green that recalls hyacinth. [5]"
+  ],
+  "base": [
+   "بعد أيام تبقى حلاوة عسلية رطبة، عند نفس الدار Premiere Peau. [1]",
+   "After some days a damp, honeyed sweetness remains, says Premiere Peau. [1]"
+  ]
+ },
+ "lasting": [
+  "3 ساعات على البشرة و8 على شريط الورق، من تجربة شخص واحد منشورة عند البائع Hermitage Oils. [6]",
+  "3 hours on skin and 8 on a paper strip, from one person's trial published by the seller Hermitage Oils. [6]"
+ ],
+ "part": {
+  "t": [
+   "أغلفة الطلع المذكّر",
+   "Sheaths of the male flower spike"
+  ],
+  "d": [
+   "الريحة تطلع من الأغلفة البيضا الطرية اللي تغطي الزهور المذكّرة، [3] ومن أسديتها، يعني أعضاء اللقاح فيها. [2]",
+   "The scent comes from the tender white sheaths covering the male flowers, [3] and from their stamens, the parts that carry the pollen. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "إيثر فينيل إيثيل الميثيل (إيثر الكيورا)",
+    "2-Phenylethyl methyl ether (kewda ether)"
+   ],
+   "f": "C9H12O",
+   "smiles": "COCCc1ccccc1",
+   "d": [
+    "المادة اللي ينسبون لها أغلب ريحة الكادي الحلوة. كانت 37.7٪ من زيت قطّره باحثين هنود. [3] ومرجع نباتات جنوب شرق آسيا PROSEA يذكر من 66 إلى 85٪. [4]",
+    "The compound credited with most of kadi's sweet smell. It was 37.7% of an oil distilled by Indian researchers. [3] PROSEA, a handbook of South-East Asian plants, gives 66 to 85%. [4]"
+   ]
+  },
+  {
+   "n": [
+    "تربينين-4-أول",
+    "Terpinen-4-ol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1=CCC(CC1)(C(C)C)O",
+   "d": [
+    "الثانية في الكمية: 18.6٪ من نفس الزيت. والباحثين يقولون إنها تضيف كثير لريحة الكادي المميزة. [3]",
+    "Second by quantity, at 18.6% of the same oil. The researchers say it adds a lot to kadi's particular smell. [3]"
+   ]
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة على الكادي. دور كل مادة في الريحة هنا من كلام الباحثين، مو من اختبار شم.",
+  "We found no GC-olfactometry study of kadi. The role of each compound is the researchers' statement, not the result of a smelling test."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر عن الكادي في العطور والكريمات، مو في الأكل. وزيته داخله مواد مسموحة للشركات بشروط.\nزيت الكادي ما لقيناه باسمه في معايير IFRA، التعديل 51، [7] ولا في ملاحق اللائحة الأوروبية 1223/2009، نسخة 1 مايو 2026، [8] ولا في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [9]\nالألفا تربينيول: كان 8.3٪ من زيت قطّره باحثين هنود. [3] في الاتحاد الأوروبي لازم ينذكر التربينيول على العبوة إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8] وهو في قائمة المواد المقيّدة السعودية، يعني المسموحة بشروط. [9]\nالجيرانيول: كان 1.2٪ من نفس الزيت. [3] وIFRA تسمح فيه لين 4.7٪ من العطر الجاهز كله. الحد ينحسب من العطر، مو من الزيت. وحدود الكريمات أقل: 1.2٪ في لوشن الجسم و0.78٪ في كريم الوجه. [7] وله نفس شرط العبوة الأوروبي، [8] وهو في القائمة السعودية. [9]",
+  "These lines are about kadi in perfumes and creams, not in food. The oil contains compounds that companies may use only under conditions.\nWe did not find kadi oil by name in the IFRA Standards, 51st Amendment, [7] in the annexes of EU Regulation 1223/2009, version of 1 May 2026, [8] or in the Saudi Food and Drug Authority's list of restricted substances. [9]\nAlpha-terpineol: 8.3% of an oil distilled by Indian researchers. [3] In the EU, terpineol must be named on the pack above 0.001% in leave-on products or 0.01% in rinse-off ones. [8] It is on the Saudi list of restricted substances, those allowed under conditions. [9]\nGeraniol: 1.2% of the same oil. [3] IFRA allows it up to 4.7% of the whole finished perfume. The limit is counted on the perfume, not on the oil. Limits for creams are lower: 1.2% in body lotion and 0.78% in face cream. [7] The same EU pack rule applies, [8] and it is on the Saudi list. [9]"
+ ]
+}
