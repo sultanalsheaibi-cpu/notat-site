@@ -1,0 +1,114 @@
+{
+ "id": "violet-leaf",
+ "src": [
+  [
+   "Eden Botanicals (seller): Violet Leaf Absolute",
+   "https://www.edenbotanicals.com/violet-leaf-absolute.html"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Violet Leaf Absolute Egypt",
+   "https://www.iff.com/scent/lmr-compendium/violet-leaf-absolute-egypt/"
+  ],
+  [
+   "ScenTree (perfumery database): Violet leaf absolute",
+   "https://www.scentree.co/en/Violet_leaf_absolute.html"
+  ],
+  [
+   "The Good Scents Company: Violet leaf absolute Egypt",
+   "https://www.thegoodscentscompany.com/data/ab1101311.html"
+  ],
+  [
+   "Saint-Lary et al. (2014), violet leaf absolutes from France and Egypt, Chemistry & Biodiversity (abstract)",
+   "https://www.sigmaaldrich.com/CZ/en/tech-docs/paper/567111"
+  ],
+  [
+   "ScenTree (perfumery database): (2E,6Z)-Nonadienal",
+   "https://www.scentree.co/en/(2E,6Z)-Nonadienal.html"
+  ],
+  [
+   "ScenTree (perfumery database): (2E,6Z)-Nonadienol",
+   "https://www.scentree.co/en/(2E,6Z)-Nonadienol.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment (full text)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مطلق ورق البنفسج، يستخلصونه بالمذيبات ثم ينقّونه بالكحول",
+  "Violet leaf absolute, extracted with solvents and refined with alcohol"
+ ],
+ "layers": {
+  "top": [
+   "ريحة قوية وباردة، مثل ورق أخضر مبلول ومفروك، حسب البائع Eden Botanicals. [1]",
+   "Cool and powerful, like wet, crushed green leaves, according to the seller Eden Botanicals. [1]"
+  ],
+  "heart": [
+   "ScenTree تحط المطلق في قلب العطر. [3] ودار العطور IFF توصف ريحته بشكل عام: ورق أخضر وزهور ولمسة موية، ويذكّر بالميموزا. [2]",
+   "ScenTree places the absolute in the heart of a perfume. [3] The perfume house IFF describes it as a whole: green leaves, flowers and a touch of water, recalling mimosa. [2]"
+  ],
+  "base": [
+   "تدفى الريحة ويطلع فيها طحلب وجلد مدبوغ، حسب IFF. [2] وEden تقول إنها تهدأ وتصير ترابية وعشبية. [1]",
+   "It warms into moss and leather, according to IFF. [2] Eden says it goes quiet, earthy and grassy. [1]"
+  ]
+ },
+ "lasting": [
+  "قرابة 400 ساعة للمطلق الصافي، حسب موقع The Good Scents Company، وطريقة القياس مو مذكورة. [4]",
+  "About 400 hours for the pure absolute, according to The Good Scents Company, which does not state how it was measured. [4]"
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "المطلق يُستخلص من الورق، [5] والزهر ما يعطي شي يُذكر. [3] وما لقينا دراسة تحدد مكان الريحة داخل الورقة.",
+   "The absolute is extracted from the leaves; [5] the flowers give next to nothing. [3] We found no study showing where in the leaf the smell sits."
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "نوناديينال (ألدهيد ورق البنفسج)",
+    "(2E,6Z)-Nonadienal (violet leaf aldehyde)"
+   ],
+   "f": "C9H14O",
+   "smiles": "CC/C=C\\CC/C=C/C=O",
+   "d": [
+    "من أهم المواد المسؤولة عن ريحة المطلق، وريحته خيار وورق بنفسج. وقوي لدرجة إن الأنف يلقطه لو كان جزء واحد من كل مليار تقريبًا. [6]",
+    "One of the main compounds behind the smell of the absolute, with a scent of cucumber and violet leaf. So strong that the nose catches it at around one part in a billion. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,81.3 L 243.3,92.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 243.3,92.6 L 236.8,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 236.8,126.6 L 204.1,137.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 232.2,122.7 L 205.2,132.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 204.1,137.9 L 178.0,115.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 178.0,115.2 L 145.3,126.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 145.3,126.5 L 119.1,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 119.1,103.9 L 86.5,115.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 118.0,109.7 L 88.2,120.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 86.5,115.2 L 60.3,92.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 60.3,92.5 L 33.3,101.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 59.2,98.4 L 35.0,106.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 245.0,92.1 L 243.3,92.6 L 243.0,94.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.1,124.9 L 236.8,126.6 L 235.1,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 205.7,137.3 L 204.1,137.9 L 202.8,136.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 179.3,116.4 L 178.0,115.2 L 176.3,115.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 146.9,126.0 L 145.3,126.5 L 144.0,125.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 120.4,105.0 L 119.1,103.9 L 117.5,104.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 88.1,114.6 L 86.5,115.2 L 85.2,114.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 61.6,93.6 L 60.3,92.5 L 59.0,93.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 24.0 106.3\nQ 24.0 103.9, 25.2 102.6\nQ 26.3 101.3, 28.5 101.3\nQ 30.7 101.3, 31.8 102.6\nQ 33.0 103.9, 33.0 106.3\nQ 33.0 108.7, 31.8 110.0\nQ 30.6 111.4, 28.5 111.4\nQ 26.3 111.4, 25.2 110.0\nQ 24.0 108.7, 24.0 106.3\nM 28.5 110.3\nQ 30.0 110.3, 30.8 109.3\nQ 31.6 108.3, 31.6 106.3\nQ 31.6 104.4, 30.8 103.4\nQ 30.0 102.4, 28.5 102.4\nQ 27.0 102.4, 26.2 103.4\nQ 25.4 104.4, 25.4 106.3\nQ 25.4 108.3, 26.2 109.3\nQ 27.0 110.3, 28.5 110.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "نوناديينول (كحول ورق البنفسج)",
+    "(2E,6Z)-Nonadienol (violet leaf alcohol)"
+   ],
+   "f": "C9H16O",
+   "smiles": "CC/C=C\\CC/C=C/CO",
+   "d": [
+    "له نصيب في الريحة الخضراء الدهنية، وهو أنعم من الأول وأقرب للزهور. [7] وفي دراسة قارنت مطلق فرنسي ومصري، طلع خاص بالعيّنة الفرنسية. [5]",
+    "It has a share in the green, fatty smell, and is softer and more floral than the first. [7] In a study comparing French and Egyptian absolutes it was specific to the French sample. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,82.5 L 244.6,93.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 244.6,93.3 L 238.3,125.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 238.3,125.9 L 207.0,136.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 234.0,122.1 L 208.0,131.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 207.0,136.7 L 181.9,115.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 181.9,115.0 L 150.5,125.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 150.5,125.8 L 125.4,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 125.4,104.1 L 94.1,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 124.3,109.7 L 95.7,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 94.1,114.9 L 69.0,93.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 69.0,93.2 L 43.0,102.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 246.2,92.8 L 244.6,93.3 L 244.3,94.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.6,124.3 L 238.3,125.9 L 236.8,126.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 208.5,136.2 L 207.0,136.7 L 205.7,135.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 183.1,116.1 L 181.9,115.0 L 180.3,115.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 152.1,125.3 L 150.5,125.8 L 149.3,124.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 126.7,105.2 L 125.4,104.1 L 123.9,104.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 95.6,114.4 L 94.1,114.9 L 92.8,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 70.2,94.3 L 69.0,93.2 L 67.7,93.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 24.0 99.4\nL 25.3 99.4\nL 25.3 103.4\nL 30.1 103.4\nL 30.1 99.4\nL 31.4 99.4\nL 31.4 108.8\nL 30.1 108.8\nL 30.1 104.5\nL 25.3 104.5\nL 25.3 108.8\nL 24.0 108.8\nL 24.0 99.4\n' fill='currentColor'/>\n<path class='atom-9' d='M 33.3 104.1\nQ 33.3 101.8, 34.4 100.6\nQ 35.5 99.3, 37.6 99.3\nQ 39.7 99.3, 40.8 100.6\nQ 41.9 101.8, 41.9 104.1\nQ 41.9 106.4, 40.8 107.7\nQ 39.7 108.9, 37.6 108.9\nQ 35.5 108.9, 34.4 107.7\nQ 33.3 106.4, 33.3 104.1\nM 37.6 107.9\nQ 39.0 107.9, 39.8 106.9\nQ 40.6 106.0, 40.6 104.1\nQ 40.6 102.2, 39.8 101.3\nQ 39.0 100.4, 37.6 100.4\nQ 36.2 100.4, 35.4 101.3\nQ 34.6 102.2, 34.6 104.1\nQ 34.6 106.0, 35.4 106.9\nQ 36.2 107.9, 37.6 107.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "نفس الدراسة لقت في المطلق 70 مادة، وعيّنات مصر لها مواد تميّزها مثل أكسيد الورد. [5]",
+  "The same study identified 70 compounds in the absolutes; the Egyptian samples had markers of their own, such as rose oxide. [5]"
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور والكريمات. والمطلق الصافي ممكن يهيّج الجلد، حسب قاعدة بيانات العطور ScenTree. [3]\nمطلق ورق البنفسج نفسه ما لقيناه باسمه في معايير IFRA، [8] ولا في اللائحة الأوروبية، [9] ولا في قائمة المواد المقيّدة السعودية. [10] بس بعض المواد اللي داخله لها حدود.\nومن أهم مواد ريحته النوناديينال، وتذكر ScenTree إنه وهو صافي ممكن يسبب حساسية في الجلد. [6]\nالهكسينال: ScenTree تعطيه رقم إرشادي 0.02٪ من المطلق. [3] وحد IFRA له 0.0077٪ من العطر الجاهز، [8] والحد الأوروبي 0.002٪ من المنتج الجاهز لنوع منه اسمه ترانس-2-هكسينال. [9]\nكحول البنزيل: ScenTree تعطيه رقم إرشادي 0.1٪ من المطلق، [3] وحد IFRA له 2.5٪ من العطر الجاهز. [8] وهو واللينالول [2] ينكتب اسمهم على العبوة في أوروبا إذا زاد الواحد منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9] واللينالول له عند IFRA شرط على الأكسدة: قيمة البيروكسيد أقل من 20 مليمول في اللتر. [8]\nوالبديل المصنّع فوليون، واسمه الكيميائي ميثيل هبتين كربونات، حدّه عند IFRA 0.047٪ من العطر الجاهز، [8] وفي أوروبا 0.01٪ إذا انحط لحاله، وينكتب اسمه على العبوة بنفس الشرط. [9] وإذا اجتمع في نفس العطر مع قريبه ميثيل أوكتين كربونات، ينحسبون مع بعض ضمن نفس الحد. [8] [9]\nوترانس-2-هكسينال وكحول البنزيل واللينالول وفوليون كلها في قائمة المواد المقيّدة السعودية. [10]",
+  "These lines concern perfumes and creams. The pure absolute may irritate the skin, according to the perfumery database ScenTree. [3]\nWe did not find violet leaf absolute by name in the standards of IFRA, [8] in the EU regulation, [9] or on the Saudi list of restricted substances. [10] Some of its compounds do have limits.\nOne of its main smell compounds, nonadienal, is listed by ScenTree as a possible cause of allergic skin reaction in pure form. [6]\nHexenal: ScenTree gives an indicative 0.02% of the absolute. [3] IFRA's limit is 0.0077% of the finished perfume, [8] and the EU limit is 0.002% of the finished product for one form of it, trans-2-hexenal. [9]\nBenzyl alcohol: ScenTree gives an indicative 0.1% of the absolute, [3] and IFRA's limit is 2.5% of the finished perfume. [8] It and linalool [2] must be named on the pack in the EU when either exceeds 0.001% in a leave-on product or 0.01% in a rinse-off one. [9] IFRA also sets an oxidation condition for linalool: a peroxide value below 20 millimoles per litre. [8]\nThe synthetic stand-in Folione, chemically methyl heptine carbonate, is limited by IFRA to 0.047% of the finished perfume, [8] and in the EU to 0.01% when used alone, with the same labelling rule. [9] When it is used in a perfume with its relative methyl octine carbonate, the two are counted together under the same limit. [8] [9]\nTrans-2-hexenal, benzyl alcohol, linalool and Folione are all on the Saudi list of restricted substances. [10]"
+ ]
+}

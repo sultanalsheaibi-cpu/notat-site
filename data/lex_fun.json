@@ -2092,5 +2092,241 @@
     "key": "lin_br"
    }
   ]
+ },
+ "tarragon": {
+  "hook": [
+   "حسب حدائق كيو البريطانية، السعودية من موطن الطرخون الأصلي، وفرنسا لا!",
+   "According to Kew Gardens, tarragon is native to Saudi Arabia, and not to France!",
+   "tar_kew"
+  ],
+  "near": [
+   "تخيّل كوب يانسون ومعه ورقة كرفس خضرا. هذي أقرب صورة لوصف Arctander لريحة زيت الطرخون.",
+   "Picture a cup of anise tea with a green celery leaf beside it. That is close to how Arctander describes tarragon oil.",
+   "tar_arc"
+  ],
+  "myth": [
+   "تحسب إن أي بذور طرخون بتعطيك ريحة اليانسون القوية؟ غالبًا تطلع لك الروسي، وهو أضعف بكثير.",
+   "Think any tarragon seeds will give you that strong aniseed smell? They usually grow into the Russian kind, which is far weaker.",
+   "tar_usu"
+  ],
+  "clues": [
+   [
+    "كتبوا إني أطلع من بذرة كتان مدفونة داخل فجلة",
+    "They wrote that I grow from a flax seed buried in a radish",
+    "tar_ahpa"
+   ],
+   [
+    "في كتاب عربي قديم كنت أنحط على السفرة جنب النعناع",
+    "In an old Arabic book I was set on the table beside mint",
+    "tar_mas"
+   ],
+   [
+    "من جنس الشيح، بس ريحتي يانسون حلو",
+    "I share a genus with shih, yet I smell of sweet aniseed",
+    "tar_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "Arctander يقول إن زيت الطرخون يركب زين مع اللافندر",
+     "Arctander says tarragon oil blends well with lavender"
+    ],
+    "key": "tar_arc"
+   }
+  ]
+ },
+ "galbanum": {
+  "hook": [
+   "زيت القنة اللي في العطور فيه نفس المادة اللي ورا ريحة الفلفل الرومي الأخضر.",
+   "The galbanum oil in perfumes holds the same compound that is behind the smell of green bell pepper.",
+   "gal_zv"
+  ],
+  "near": [
+   "قصّ فلفل رومي أخضر وشمه: هذي وحدة من أهم مواد خضرة القنة.",
+   "Cut a green bell pepper and smell it: that is one of the compounds that matter most in galbanum's greenness.",
+   "gal_zv"
+  ],
+  "myth": [
+   "تحسب إنه كل ما زادت الجروح زاد الصمغ؟ في تجربة إيرانية ثلاث جروح أعطت أكثر من خمسة.",
+   "Think more cuts mean more gum? In an Iranian trial three cuts gave more than five.",
+   "gal_lar"
+  ],
+  "clues": [
+   [
+    "أطلع أبيض مثل الحليب، ثم أصفرّ في الهوا",
+    "I come out white as milk, then turn yellow in the air",
+    "gal_buh"
+   ],
+   [
+    "ألصق الأحجار الكريمة، وأدخل في العطور",
+    "I glue gemstones, and I go into perfumes",
+    "gal_ira"
+   ],
+   [
+    "أنا والحلتيت أولاد عم، من جنس نباتي واحد",
+    "Asafoetida and I are cousins, from one plant genus",
+    "gal_ira"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "iris",
+    "why": [
+     "شانيل تجمع خضرة القنة مع نعومة الإيريس في N°19",
+     "Chanel sets green galbanum against soft iris in N°19"
+    ],
+    "key": "gal_cha"
+   }
+  ]
+ },
+ "violet-leaf": {
+  "hook": [
+   "ريحة الخيار المقطّع وريحة ورق البنفسج فيهم نفس المادة، ومن أسمائها: ألدهيد الخيار وألدهيد ورق البنفسج.",
+   "Sliced cucumber and violet leaf share one compound; among its names are cucumber aldehyde and violet leaf aldehyde.",
+   "vio_nda"
+  ],
+  "near": [
+   "قطّع خيارة وشمّها على طول: هاللمسة الخضراء تتكوّن خلال ثواني من القطع.",
+   "Slice a cucumber and smell it at once: that green touch forms within seconds of the cut.",
+   "vio_usda"
+  ],
+  "myth": [
+   "تحسب البنفسج في العطر من الزهرة؟ الطبيعي اليوم من الورق، لأن الزهر ما يطلع منه شي يُذكر، حسب ScenTree.",
+   "Think the violet in perfume comes from the flower? Today the natural one is from the leaf, because almost nothing comes out of the flower, says ScenTree.",
+   "vio_sc"
+  ],
+  "clues": [
+   [
+    "يقولون عن زهرتي إنها صامتة",
+    "They say my flower is mute",
+    "vio_sc"
+   ],
+   [
+    "بعد القص يخلّوني يوم كامل لين تكتمل ريحتي",
+    "Once cut, I am left a whole day until my smell develops",
+    "vio_dsme"
+   ],
+   [
+    "ريحتي خضراء ومائية، وتذكّرك بصحن السلطة",
+    "I smell green and watery, and remind you of the salad bowl",
+    "vio_rob"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "tuberose",
+    "why": [
+     "يضيف للتوبيروز لمسة خضراء، حسب ScenTree",
+     "It gives tuberose a green side, says ScenTree"
+    ],
+    "key": "vio_sc"
+   },
+   {
+    "id": "narcissus",
+    "why": [
+     "dsm-firmenich تقول إنه يمشي حلو مع النرجس",
+     "dsm-firmenich says it blends very well with narcissus"
+    ],
+    "key": "vio_dsme"
+   }
+  ]
+ },
+ "cinnamon": {
+  "hook": [
+   "هيرودوت اليوناني حكى إن العرب يجمعون القرفة من أعشاش الطيور، بعد ما ينكسر العش من ثقل اللحم.",
+   "The Greek historian Herodotus wrote that Arabs gathered cinnamon from birds' nests that broke under the weight of meat.",
+   "cin_her"
+  ],
+  "near": [
+   "إذا انصبت لك قهوة جنوبية فاتحة اللون، شمها قبل ما تشربها. ممكن تلقى القرفة فيها.",
+   "If you are poured a light-coloured southern Saudi coffee, smell it before you drink. You may find cinnamon in it.",
+   "cin_saud"
+  ],
+  "myth": [
+   "تحسب قرفتك من سريلانكا؟ الأقرب لا. في 2024، ثلاث أرباع المبلغ اللي استوردت به السعودية القرفة راح للصين.",
+   "Think your cinnamon is from Sri Lanka? Probably not. Three quarters of Saudi cinnamon imports by value in 2024 came from China.",
+   "cin_oec"
+  ],
+  "clues": [
+   [
+    "حلوة وناشفة في نفس الوقت، وأنتهي مثل بودرة دافية",
+    "I am sweet and dry at once, and I end like warm powder",
+    "cin_arc"
+   ],
+   [
+    "قالوا إن الطيور تبني مني أعشاشها",
+    "They said birds built nests out of me",
+    "cin_her"
+   ],
+   [
+    "أنقشر من الغصن، وفي دقايق ألتف على نفسي",
+    "I am peeled off a branch and curl up within minutes",
+    "cin_aj"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "Arctander يقول إن خلطهم معروف ومستخدم كثير في العطور",
+     "Arctander calls the pairing well known and often used in perfumery"
+    ],
+    "key": "cin_arc"
+   }
+  ]
+ },
+ "clove": {
+  "hook": [
+   "حبة القرنفل زهرة ما لحقت تفتح: راسها المدوّر بتلات ملفوفة على بعض.",
+   "A clove is a flower that never got to open: its round head is petals folded over one another.",
+   "clo_pha"
+  ],
+  "near": [
+   "عيادة الأسنان: مادة اليوجينول اللي تعطي القرنفل ريحته تدخل في حشوات الأسنان المؤقتة.",
+   "The dental clinic: eugenol, the compound that gives clove its smell, goes into temporary fillings.",
+   "clo_kam"
+  ],
+  "myth": [
+   "تحسب القرنفل البهار من ورد القرنفل (الكارنيشن)؟ لا، البهار برعم شجرة استوائية، والورد نبتة ثانية. بس يتشابهون في الريحة أحيانًا.",
+   "Think the spice comes from the carnation, which shares its Arabic name? No: one is a tropical tree's bud, the other a garden flower. They do sometimes smell alike.",
+   "clo_car"
+  ],
+  "clues": [
+   [
+    "وزراء الصين كانوا يحطّوني في أفواههم قبل ما يكلمون الإمبراطور",
+    "Chinese ministers kept me in their mouths before speaking to the emperor",
+    "clo_cur"
+   ],
+   [
+    "ريحتي تزعج اللي يخاف من طبيب الأسنان",
+    "My smell unsettles people who fear the dentist",
+    "clo_rob"
+   ],
+   [
+    "شكلي مسمار، وأنا زهرة ما فتحت",
+    "I look like a nail, but I am a closed flower",
+    "clo_pha"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "القرنفل واللافندر أساس رونديليتيا، خلطة عطرية مشهورة",
+     "Clove and lavender form the base of Rondeletia, a famous blend"
+    ],
+    "key": "clo_arc"
+   },
+   {
+    "id": "ylang",
+    "why": [
+     "Arctander يقول إن ريحتهم تنسجم مع بعض",
+     "Arctander says the two blend very well"
+    ],
+    "key": "clo_arc"
+   }
+  ]
  }
 }

@@ -1,0 +1,126 @@
+{
+ "id": "clove",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Clove Bud Oil",
+   "https://arctanderonline.com/material/ARC-0123"
+  ],
+  [
+   "Première Peau (perfume house): Clove",
+   "https://premierepeau.com/pages/glossary-terms/clove"
+  ],
+  [
+   "Flückiger & Hanbury, Pharmacographia (1879): Caryophylli, p. 280",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  [
+   "ScenTree (perfumery database): Clove bud oil",
+   "https://www.scentree.co/en/Clove_bud_oil.html"
+  ],
+  [
+   "Qiang et al. (2025), aroma-active compounds in cloves, Food Chemistry (abstract)",
+   "https://doi.org/10.1016/j.foodchem.2024.140704"
+  ],
+  [
+   "Eden Botanicals (seller): Clove Bud Organic EO",
+   "https://www.edenbotanicals.com/clove-bud-organic.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PROSEA (Plant Resources of South-East Asia): Syzygium aromaticum",
+   "https://plantuse.plantnet.org/en/Syzygium_aromaticum_(PROSEA)"
+  ]
+ ],
+ "form": [
+  "زيت براعم القرنفل المجففة، مقطّر",
+  "Distilled oil of the dried clove buds"
+ ],
+ "layers": {
+  "top": [
+   "فاكهي ومنعش، ومعه لمسة حموضة خفيفة مثل الخل. هذا كلام خبير العطور Arctander، ومثله دار العطور Première Peau. [1][2]",
+   "Fruity and fresh with a light vinegar-like sharpness, says the fragrance expert Arctander, and the perfume house Première Peau says much the same. [1][2]"
+  ],
+  "heart": [
+   "بعد ساعات تطلع ريحة بهار قوية، حلوة ودافية، حسب الدار نفسها. [2]",
+   "After some hours a full, sweet, warm spice, according to the same house. [2]"
+  ],
+  "base": [
+   "بعد أيام تبقى ريحة دافية، فيها خشب خفيف ولمسة بلسمية تشبه الصمغ العطري، حسب الدار نفسها. [2]",
+   "After some days warmth remains, with light wood and a balsamic touch, like fragrant resin, according to the same house. [2]"
+  ]
+ },
+ "lasting": [
+  "ثباته ممتاز حسب Première Peau، بدون رقم بالساعات. [2]",
+  "Première Peau calls its staying power excellent, without a figure in hours. [2]"
+ ],
+ "part": {
+  "t": [
+   "برعم الزهرة",
+   "The flower bud"
+  ],
+  "d": [
+   "الزيت في خلايا كثيرة تحت القشرة مباشرة. لو تقص شريحة وحدة من أسفل الحبة وتشوفها بالمجهر، تلقى فيها حوالي 200 خلية زيت. [3]",
+   "The oil sits in many cells just under the skin. One slice through the lower part of the clove, under a microscope, shows about 200 oil cells. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اليوجينول",
+    "Eugenol"
+   ],
+   "f": "C10H12O2",
+   "smiles": "COc1cc(CC=C)ccc1O",
+   "d": [
+    "المادة اللي تعطي القرنفل ريحته: من 75 إلى 87٪ من الزيت حسب موقع ScenTree، [4] ومن 70 إلى 90٪ حسب PROSEA، مرجع نباتات جنوب شرق آسيا. [10] وباحثين طبخوا لحم بقر بالقرنفل، وفصلوا روائحه وشمّوها وحدة وحدة، وطلع اليوجينول من الروائح اللي تفرق فيه. [5]",
+    "The compound that gives clove its smell: 75 to 87% of the oil according to ScenTree, [4] 70 to 90% according to PROSEA, a reference work on South-East Asian plants. [10] Researchers separated the odours of beef stewed with clove and smelled them one by one; eugenol was among those that mattered. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 104.8,183.5 L 88.1,154.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 88.1,138.9 L 105.3,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.3,109.6 L 147.9,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 147.9,109.9 L 169.5,73.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.3,103.4 L 162.1,73.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 169.5,73.0 L 212.2,73.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 212.2,73.3 L 233.3,110.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 233.3,110.4 L 276.0,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 237.0,104.0 L 276.0,104.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 169.5,73.0 L 148.4,35.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 148.4,35.9 L 105.7,35.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 144.7,42.3 L 109.4,42.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 105.7,35.7 L 84.2,72.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 84.2,72.5 L 48.4,72.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-2' d='M 84.2,72.5 L 105.3,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-2' d='M 91.5,72.6 L 109.0,103.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 145.8,109.8 L 147.9,109.9 L 149.0,108.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 210.0,73.3 L 212.2,73.3 L 213.2,75.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 232.2,108.5 L 233.3,110.4 L 235.4,110.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.4,37.8 L 148.4,35.9 L 146.3,35.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 107.8,35.7 L 105.7,35.7 L 104.6,37.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 78.2 146.5\nQ 78.2 143.6, 79.6 141.9\nQ 81.0 140.3, 83.7 140.3\nQ 86.4 140.3, 87.8 141.9\nQ 89.3 143.6, 89.3 146.5\nQ 89.3 149.4, 87.8 151.1\nQ 86.4 152.7, 83.7 152.7\nQ 81.0 152.7, 79.6 151.1\nQ 78.2 149.4, 78.2 146.5\nM 83.7 151.4\nQ 85.6 151.4, 86.5 150.1\nQ 87.5 148.9, 87.5 146.5\nQ 87.5 144.1, 86.5 142.9\nQ 85.6 141.7, 83.7 141.7\nQ 81.9 141.7, 80.9 142.9\nQ 79.9 144.1, 79.9 146.5\nQ 79.9 148.9, 80.9 150.1\nQ 81.9 151.4, 83.7 151.4\n' fill='currentColor'/>\n<path class='atom-11' d='M 24.0 66.3\nL 25.6 66.3\nL 25.6 71.4\nL 31.8 71.4\nL 31.8 66.3\nL 33.5 66.3\nL 33.5 78.4\nL 31.8 78.4\nL 31.8 72.8\nL 25.6 72.8\nL 25.6 78.4\nL 24.0 78.4\nL 24.0 66.3\n' fill='currentColor'/>\n<path class='atom-11' d='M 35.9 72.3\nQ 35.9 69.4, 37.4 67.8\nQ 38.8 66.1, 41.5 66.1\nQ 44.2 66.1, 45.6 67.8\nQ 47.0 69.4, 47.0 72.3\nQ 47.0 75.2, 45.6 76.9\nQ 44.1 78.6, 41.5 78.6\nQ 38.8 78.6, 37.4 76.9\nQ 35.9 75.2, 35.9 72.3\nM 41.5 77.2\nQ 43.3 77.2, 44.3 76.0\nQ 45.3 74.7, 45.3 72.3\nQ 45.3 69.9, 44.3 68.7\nQ 43.3 67.5, 41.5 67.5\nQ 39.6 67.5, 38.6 68.7\nQ 37.6 69.9, 37.6 72.3\nQ 37.6 74.7, 38.6 76.0\nQ 39.6 77.2, 41.5 77.2\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "أسيتات اليوجينيل",
+    "Eugenyl acetate"
+   ],
+   "f": "C12H14O3",
+   "smiles": "CC(=O)Oc1ccc(CC=C)cc1OC",
+   "d": [
+    "من 8 إلى 15٪ من الزيت حسب ScenTree. [4] وArctander يقول إن لها دور في ريحة زيت البراعم اللي تميّزه. [1]",
+    "8 to 15% of the oil according to ScenTree. [4] Arctander says it is partly behind the particular smell of bud oil. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,66.0 L 240.0,65.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 243.1,65.7 L 228.3,39.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 238.4,68.4 L 223.6,42.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 240.0,65.7 L 225.5,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 215.9,96.7 L 185.8,96.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 185.8,96.5 L 168.0,65.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 168.0,65.2 L 132.0,65.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 164.9,70.6 L 135.1,70.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 132.0,65.0 L 113.8,96.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 113.8,96.0 L 77.8,95.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 77.8,95.8 L 60.0,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 60.0,64.5 L 24.0,64.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 56.9,69.9 L 24.0,69.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-11' d='M 113.8,96.0 L 131.6,127.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-11' d='M 120.0,96.1 L 134.7,122.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 131.6,127.3 L 167.6,127.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 167.6,127.6 L 181.8,152.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 181.6,165.4 L 167.2,189.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-12 atom-4' d='M 167.6,127.6 L 185.8,96.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-12 atom-4' d='M 164.5,122.2 L 179.6,96.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 241.8,65.7 L 240.0,65.7 L 239.3,67.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.9,66.8 L 168.0,65.2 L 166.2,65.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 133.8,65.0 L 132.0,65.0 L 131.1,66.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 79.6,95.8 L 77.8,95.8 L 76.9,94.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 60.9,66.1 L 60.0,64.5 L 58.2,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 130.7,125.8 L 131.6,127.3 L 133.4,127.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 217.5 34.5\nQ 217.5 32.0, 218.8 30.6\nQ 220.0 29.3, 222.2 29.3\nQ 224.5 29.3, 225.7 30.6\nQ 226.9 32.0, 226.9 34.5\nQ 226.9 36.9, 225.7 38.3\nQ 224.5 39.7, 222.2 39.7\nQ 220.0 39.7, 218.8 38.3\nQ 217.5 37.0, 217.5 34.5\nM 222.2 38.6\nQ 223.8 38.6, 224.6 37.6\nQ 225.5 36.5, 225.5 34.5\nQ 225.5 32.5, 224.6 31.5\nQ 223.8 30.4, 222.2 30.4\nQ 220.7 30.4, 219.8 31.4\nQ 219.0 32.4, 219.0 34.5\nQ 219.0 36.5, 219.8 37.6\nQ 220.7 38.6, 222.2 38.6\n' fill='currentColor'/>\n<path class='atom-3' d='M 217.1 96.8\nQ 217.1 94.4, 218.3 93.0\nQ 219.5 91.6, 221.8 91.6\nQ 224.1 91.6, 225.3 93.0\nQ 226.5 94.4, 226.5 96.8\nQ 226.5 99.3, 225.3 100.7\nQ 224.0 102.1, 221.8 102.1\nQ 219.5 102.1, 218.3 100.7\nQ 217.1 99.3, 217.1 96.8\nM 221.8 100.9\nQ 223.3 100.9, 224.2 99.9\nQ 225.0 98.8, 225.0 96.8\nQ 225.0 94.8, 224.2 93.8\nQ 223.3 92.8, 221.8 92.8\nQ 220.2 92.8, 219.4 93.8\nQ 218.6 94.8, 218.6 96.8\nQ 218.6 98.9, 219.4 99.9\nQ 220.2 100.9, 221.8 100.9\n' fill='currentColor'/>\n<path class='atom-13' d='M 180.7 158.9\nQ 180.7 156.5, 181.9 155.1\nQ 183.1 153.7, 185.4 153.7\nQ 187.6 153.7, 188.8 155.1\nQ 190.1 156.5, 190.1 158.9\nQ 190.1 161.4, 188.8 162.8\nQ 187.6 164.2, 185.4 164.2\nQ 183.1 164.2, 181.9 162.8\nQ 180.7 161.4, 180.7 158.9\nM 185.4 163.0\nQ 186.9 163.0, 187.8 162.0\nQ 188.6 160.9, 188.6 158.9\nQ 188.6 156.9, 187.8 155.9\nQ 186.9 154.9, 185.4 154.9\nQ 183.8 154.9, 183.0 155.9\nQ 182.1 156.9, 182.1 158.9\nQ 182.1 161.0, 183.0 162.0\nQ 183.8 163.0, 185.4 163.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة فصلت روائح زيت القرنفل نفسه وشمّتها وحدة وحدة. وArctander ينبّه إن جودة الزيت ما تنعرف من نسبة اليوجينول بس، لأن فيه مواد بكميات ضئيلة جدًا هي اللي تعطيه لمسته الفاكهية. [1]",
+  "We found no study that separated and smelled the odours of clove oil itself one by one. Arctander warns that the eugenol share alone does not tell you the quality, as tiny amounts of other compounds give the oil its fruity touch. [1]"
+ ],
+ "price": {
+  "fig": "$268",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو سعر حبوب القرنفل. معلن لعبوة كيلو من زيت البراعم العضوي عند Eden Botanicals، والصفحة ما تذكر الضريبة. [6]",
+   "The price of the oil, not of the spice. List price of a 1 kg pack of organic bud oil at Eden Botanicals; the page does not mention tax. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر عن العطور ومستحضرات التجميل، مو عن القرنفل اللي في قهوتك. الزيت الصافي خطير لو انبلع، وممكن يقتل لو دخل مجرى التنفس، ويسبب حساسية للجلد ويهيّج العين، حسب تصنيف موقع ScenTree. [4]\nزيت القرنفل ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن اليوجينول اللي فيه له حد: 2.5٪ من العطر الجاهز كله، واللي يجي من زيت القرنفل محسوب من هالحد. [7]\nالأيزويوجينول، وتذكره ScenTree في الزيت، [4] حده 0.11٪ عند IFRA، [7] و0.02٪ في الاتحاد الأوروبي. [8] والميثيل يوجينول، وظهر كآثار في تحليل زيت من مدغشقر، [10] حده 0.011٪ عند IFRA، [7] و0.01٪ في العطر المركّز في الاتحاد الأوروبي، وأقل بكثير في باقي المنتجات. [8] وكل هالنسب من المنتج الجاهز.\nالاتحاد الأوروبي يذكر زيت القرنفل باسمه بين مسببات حساسية العطور، ومعه اليوجينول وأسيتات اليوجينيل والبيتا كاريوفيلين. تنكتب على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والمنتجات القديمة مسموح تنباع بدون الأسماء الثلاثة الجديدة (الزيت نفسه وأسيتات اليوجينيل والبيتا كاريوفيلين) لين 31 يوليو 2028. [8]\nوزيت القرنفل وهالمواد كلها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، يعني مسموحة بشروط. [9]",
+  "These lines concern perfume and cosmetics, not the clove in your coffee. The undiluted oil is dangerous if swallowed and may be fatal if it enters the airways; it can also cause a skin allergy and irritate the eyes, by the ScenTree classification. [4]\nWe did not find clove oil by name in the IFRA Standards, 51st Amendment. The eugenol in it does have a limit: 2.5% of the whole finished perfume, and eugenol that comes from clove oil counts towards it. [7]\nIsoeugenol, which ScenTree lists in the oil, [4] is limited to 0.11% by IFRA [7] and 0.02% in the EU. [8] Methyl eugenol, found as a trace in one analysis of a Madagascan oil, [10] is limited to 0.011% by IFRA [7] and 0.01% in fine fragrance in the EU, and far less in other products. [8] All these are shares of the finished product.\nThe EU names clove oil itself among fragrance allergens, along with eugenol, eugenyl acetate and beta-caryophyllene. They must be on the label above 0.001% in leave-on products or 0.01% in rinse-off products. Older products may stay on sale without the three newly added names (the oil itself, eugenyl acetate and beta-caryophyllene) until 31 July 2028. [8]\nClove oil and all these compounds are on the Saudi Food and Drug Authority's list of restricted substances, meaning allowed under conditions. [9]"
+ ]
+}

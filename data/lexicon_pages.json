@@ -4244,6 +4244,370 @@
   "lin_eu": [
    "EU Regulation 1223/2009, consolidated 1 May 2026",
    "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  "tar_kew": [
+   "Kew, Plants of the World Online: Artemisia dracunculus",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307848-2"
+  ],
+  "tar_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Estragon Oil",
+   "https://arctanderonline.com/material/ARC-0160"
+  ],
+  "tar_sc": [
+   "ScenTree (perfumery database): Tarragon oil",
+   "https://www.scentree.co/en/Tarragon_oil.html"
+  ],
+  "tar_mas": [
+   "Ibn Fadl Allah al-Umari, Masalik al-Absar, vol. 21, p. 171 (in Arabic)",
+   "https://shamela.ws/book/30188/419"
+  ],
+  "tar_mis": [
+   "Al-Fayyumi, Al-Misbah al-Munir, entry طرخ, at the Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%d8%b7%d8%b1%d8%ae/"
+  ],
+  "tar_giv": [
+   "Givaudan (perfume house): Tarragon Oil Hungary",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/tarragon-oil-hungary"
+  ],
+  "tar_usu": [
+   "Utah State University Extension: French Tarragon in the Garden",
+   "https://extension.usu.edu/yardandgarden/research/french-tarragon-in-the-garden.php"
+  ],
+  "tar_ahpa": [
+   "Touwaide & Appetiti (2024), Herbs in History: Tarragon, AHPA",
+   "https://www.ahpa.org/herbs_in_history_tarragon"
+  ],
+  "tar_rev": [
+   "Ekiert et al. (2021), Artemisia dracunculus: a review, Frontiers in Pharmacology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8076785/"
+  ],
+  "tar_ger": [
+   "Gerard's Herbal, part 2, chapter 11: Of Tarragon",
+   "https://www.exclassics.com/herbal/herbalv20012.htm"
+  ],
+  "tar_pp": [
+   "Premiere Peau (perfume house): Tarragon",
+   "https://premierepeau.com/pages/glossary-terms/tarragon"
+  ],
+  "tar_zel": [
+   "Zeller & Rychlik (2006), odorants of anise and tarragon, Flavour and Fragrance Journal 22 (abstract)",
+   "https://doi.org/10.1002/ffj.1765"
+  ],
+  "tar_vio": [
+   "EurekAlert (1 August 2013), news release on how people smell beta-ionone",
+   "https://www.eurekalert.org/news-releases/888504"
+  ],
+  "tar_clo": [
+   "Essential oils of Algerian Artemisia, odour activity values (PMC10930757)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10930757/"
+  ],
+  "tar_the": [
+   "Arabhosseini (2005), drying tarragon, PhD thesis, Wageningen University",
+   "https://edepot.wur.nl/23177"
+  ],
+  "tar_her": [
+   "Hermès (perfume house): Equipage",
+   "https://www.hermes.com/us/en/product/equipage-eau-de-toilette-V107405V0/"
+  ],
+  "tar_rab": [
+   "Rabanne (perfume house): Paco Rabanne Pour Homme",
+   "https://www.rabanne.com/us/en_US/fragrance/p/paco-rabanne-pour-homme--000000000065051929"
+  ],
+  "tar_gvy": [
+   "Givenchy (perfume house): Gentleman Original",
+   "https://www.givenchybeauty.com/en/cz/p/gentleman-original-F10100020.html"
+  ],
+  "tar_shar": [
+   "Sharbatly Club (seller, Jeddah): fresh tarragon",
+   "https://www.sharbatly.club/products/terragon-leaves-generic-generic-generic-sharbatly-club-100-gm-pack-production"
+  ],
+  "gal_kew": [
+   "Kew, Plants of the World Online: Ferula gummosa",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842298-1"
+  ],
+  "gal_rob": [
+   "Robertet (perfume house): Galbanum oil",
+   "https://matieres-premieres.robertet.com/galbanum-oil"
+  ],
+  "gal_sc": [
+   "ScenTree (perfumery database): Galbanum oil",
+   "https://www.scentree.co/en/Galbanum_oil.html"
+  ],
+  "gal_pat": [
+   "Buttery et al., US patent 3,630,750 (filed 1969), 2-methoxy-3-isobutylpyrazine",
+   "https://patents.google.com/patent/US3630750"
+  ],
+  "gal_zv": [
+   "Zviely (2012), Galbanum Green Notes, Perfumer & Flavorist 37",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/12/pf.PF_37_01_046_04.pdf"
+  ],
+  "gal_uc": [
+   "University of California, Davis, Waterhouse Lab: Pyrazines",
+   "https://waterhouse.ucdavis.edu/node/586"
+  ],
+  "gal_miy": [
+   "Miyazawa et al. (2009), Novel key aroma components of galbanum oil, J. Agric. Food Chem. (abstract)",
+   "https://pesquisa.bvsalud.org/bvsms/resource/pt/mdl-19173603"
+  ],
+  "gal_buh": [
+   "Buhse, On the Galbanum Plant (1852 journal notice)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10306795/"
+  ],
+  "gal_pp": [
+   "Première Peau (perfume house), glossary: Galbanum",
+   "https://premierepeau.com/pages/glossary-terms/galbanum"
+  ],
+  "gal_lar": [
+   "Incision trial on Ferula gummosa roots from the Lar valley, Iranian Journal of Medicinal and Aromatic Plants (abstract)",
+   "https://ijmapr.areeo.ac.ir/article_115314.html?lang=en"
+  ],
+  "gal_mono": [
+   "Ammarellou and Mozaffarian (2017), Iranian Journal of Botany",
+   "https://ijb.areeo.ac.ir/article_111921_9333a42229661bb95bd7db8cf639ba91.pdf"
+  ],
+  "gal_ara": [
+   "Lebling and Pepperdine, Natural Remedies of Arabia, Saudi Aramco World (2006)",
+   "https://archive.aramcoworld.com/issue/200605/natural.remedies.of.arabia.htm"
+  ],
+  "gal_ira": [
+   "Alam, Galbanum, Encyclopaedia Iranica",
+   "https://iranicaonline.org/articles/galbanum-"
+  ],
+  "gal_dsm": [
+   "dsm-firmenich (perfume house): Galbanum EO rect",
+   "https://studio.dsm-firmenich.com/product/galbanum-eo-rect-pe-944375"
+  ],
+  "gal_kewg": [
+   "Kew, Plants of the World Online: the genus Ferula",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30105171-2"
+  ],
+  "gal_lis": [
+   "Lisan al-Arab, Taj al-Arus and al-Sihah, root qnn, at the Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/قنن/"
+  ],
+  "gal_bdj": [
+   "Bois de Jasmin (perfume blog): Balmain Vent Vert, a review (2007)",
+   "https://boisdejasmin.com/?p=628"
+  ],
+  "gal_cha": [
+   "Chanel (perfume house): N°19 Eau de Parfum",
+   "https://www.chanel.com/gb/fragrance/p/119530/n19-eau-de-parfum-spray/"
+  ],
+  "gal_val": [
+   "Valizadeh et al. (2026), Journal of Medicinal Plants and By-products",
+   "https://jmpb.areeo.ac.ir/article_135421_e8c051741802acc8a879dd4d1065e044.pdf"
+  ],
+  "vio_kew": [
+   "Kew, Plants of the World Online: Viola odorata",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868828-1"
+  ],
+  "vio_sc": [
+   "ScenTree (perfumery database): Violet leaf absolute",
+   "https://www.scentree.co/en/Violet_leaf_absolute.html"
+  ],
+  "vio_rob": [
+   "Robertet (perfume house): Violet leaves Egypt absolute",
+   "https://matieres-premieres.robertet.com/violet-leaves-egypt-absolute"
+  ],
+  "vio_dsme": [
+   "dsm-firmenich (perfume house): Violet Leaf Egypt absolute",
+   "https://studio.dsm-firmenich.com/product/violet-leaf-egypt-abs-cert-pe-991725"
+  ],
+  "vio_usda": [
+   "Palma-Harris, McFeeters & Fleming (2001), fresh cucumber flavour, J. Agric. Food Chem. (USDA copy)",
+   "https://ars.usda.gov/ARSUserFiles/60701000/Pickle%20Pubs/p296.pdf"
+  ],
+  "vio_nda": [
+   "ScenTree (perfumery database): (2E,6Z)-Nonadienal",
+   "https://www.scentree.co/en/(2E,6Z)-Nonadienal.html"
+  ],
+  "vio_nist": [
+   "NIST Chemistry WebBook: 2,6-Nonadienal, (E,Z)-",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C557482&Mask=4"
+  ],
+  "vio_ajp": [
+   "Flückiger (1885), The Essential Oil Industry in Grasse, American Journal of Pharmacy",
+   "https://www.henriettes-herb.com/eclectic/journals/ajp/ajp1885/03-ess-oil-ind.html"
+  ],
+  "vio_dsmg": [
+   "dsm-firmenich (perfume house): Violet absolute, Pays de Grasse",
+   "https://studio.dsm-firmenich.com/product/violet-ig-grasse-abs-pe-991521"
+  ],
+  "vio_new": [
+   "Newman (Durham University), Spotlight on: Violets",
+   "https://eatlikeasultan.com/spotlight-on-violets/"
+  ],
+  "vio_bag": [
+   "عبد اللطيف البغدادي، الإفادة والاعتبار، ص 16 (المكتبة الشاملة)",
+   "https://shamela.ws/book/37031/11"
+  ],
+  "vio_bag2": [
+   "عبد اللطيف البغدادي، الإفادة والاعتبار، ص 17 (المكتبة الشاملة)",
+   "https://shamela.ws/book/37031/12"
+  ],
+  "vio_cin": [
+   "Kew, Plants of the World Online: Viola cinerea",
+   "https://powo.science.kew.org/taxon/867900-1"
+  ],
+  "vio_sto": [
+   "Kew, Plants of the World Online: Viola stocksii",
+   "https://powo.science.kew.org/taxon/869304-1"
+  ],
+  "vio_lfa": [
+   "La France Agricole (2022): Tourrettes-sur-Loup, capitale de la violette",
+   "https://www.lafranceagricole.fr/la-tete-ailleurs/article/768696/tourrettessurloup-capitale-de-la-violette"
+  ],
+  "vio_bas": [
+   "Bastide aux Violettes museum booklet (2010), Tourrettes-sur-Loup",
+   "https://tourrettessurloup.com/media/pdf/2010_bastide_aux_violettes.pdf"
+  ],
+  "vio_mhc": [
+   "Première Peau (perfume house): Methyl 2-octynoate (Violet Leaf)",
+   "https://premierepeau.com/pages/glossary-terms/methyl-2-octynoate-violet-leaf"
+  ],
+  "vio_ppl": [
+   "Première Peau (perfume house): Violet Leaf Absolute",
+   "https://premierepeau.com/pages/glossary-terms/violet-leaf-absolute"
+  ],
+  "vio_tem": [
+   "Diptyque (perfume house): Tempo eau de parfum",
+   "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tempo-tempop75cv1"
+  ],
+  "vio_ppv": [
+   "Première Peau (perfume house): البنفسج",
+   "https://premierepeau.com/ar/pages/glossary-terms/violet"
+  ],
+  "vio_alh": [
+   "Patronato de la Alhambra y Generalife: The violet",
+   "https://www.alhambra-patronato.es/en?p=25308"
+  ],
+  "cin_kew": [
+   "Kew, Plants of the World Online: Cinnamomum verum",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463752-1"
+  ],
+  "cin_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ceylon Cinnamon Bark Oil",
+   "https://arctanderonline.com/material/ARC-0113"
+  ],
+  "cin_arcl": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cinnamon Leaf Oil",
+   "https://arctanderonline.com/material/ARC-0114"
+  ],
+  "cin_saud": [
+   "Saudipedia (Saudi Ministry of Media): Saudi coffee (in Arabic)",
+   "https://saudipedia.com/القهوة-السعودية"
+  ],
+  "cin_burt": [
+   "Richard Burton, Personal Narrative of a Pilgrimage to Al-Madinah and Meccah, vol. 2, p. 16 and 116",
+   "https://www.gutenberg.org/cache/epub/4658/pg4658.txt"
+  ],
+  "cin_her": [
+   "Herodotus, The History, book 3, chapter 111 (Macaulay translation)",
+   "https://www.gutenberg.org/cache/epub/2707/pg2707.txt"
+  ],
+  "cin_pli": [
+   "Pliny, The Natural History, book 12, chapter 42 (Bostock and Riley translation)",
+   "https://www.gutenberg.org/cache/epub/59131/pg59131.txt"
+  ],
+  "cin_tenn": [
+   "J. E. Tennent, Ceylon (1859), quoting Ibn Battuta",
+   "https://www.gutenberg.org/cache/epub/13552/pg13552.txt"
+  ],
+  "cin_lis": [
+   "The Arabic Lexicon: root قرف in Lisan al-Arab and al-Muhit fi al-Lugha (in Arabic)",
+   "https://arabiclexicon.hawramani.com/قرف/"
+  ],
+  "cin_oec": [
+   "OEC (trade data, 2024): Cinnamon in Saudi Arabia",
+   "https://oec.world/en/profile/bilateral-product/cinnamon/reporter/sau"
+  ],
+  "cin_aj": [
+   "Al Jazeera (October 2021): Harvesting 'true cinnamon'",
+   "https://www.aljazeera.com/features/2021/10/18/harvesting-true-cinnamon-the-story-of-the-ceylon-spice"
+  ],
+  "cin_wipo": [
+   "WIPO (October 2022): Savour Route Pure Ceylon Cinnamon",
+   "https://www.wipo.int/ar/web/ip-advantage/w/stories/savour-route-pure-ceylon-cinnamon"
+  ],
+  "cin_dip": [
+   "Diptyque (perfume house): L'Eau eau de toilette (in French)",
+   "https://diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-eau100v2"
+  ],
+  "cin_bfr": [
+   "BfR, German Federal Institute for Risk Assessment: FAQ on cinnamon types",
+   "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/"
+  ],
+  "cin_wei": [
+   "Wei et al. (2026), aroma compounds of Ceylon and Chinese cinnamon, Food Research International (abstract)",
+   "https://europepmc.org/article/MED/42859034"
+  ],
+  "clo_gen": [
+   "Ouadi et al. (2022), The clove genome, Communications Biology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271057/"
+  ],
+  "clo_pro": [
+   "PROSEA (Plant Resources of South-East Asia): Syzygium aromaticum",
+   "https://plantuse.plantnet.org/en/Syzygium_aromaticum_(PROSEA)"
+  ],
+  "clo_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Clove Bud Oil",
+   "https://arctanderonline.com/material/ARC-0123"
+  ],
+  "clo_saud": [
+   "Saudipedia (Saudi Ministry of Media): Saudi Coffee",
+   "https://saudipedia.com/en/saudi-coffee"
+  ],
+  "clo_bur": [
+   "Burckhardt, Travels in Arabia (1829), p. 35",
+   "https://www.gutenberg.org/cache/epub/9457/pg9457.txt"
+  ],
+  "clo_rob": [
+   "Robin et al. (1999), Basic emotions evoked by eugenol odor, Chemical Senses 24, 327",
+   "https://doi.org/10.1093/chemse/24.3.327"
+  ],
+  "clo_kam": [
+   "Kamatou, Vermaak & Viljoen (2012), Eugenol, a review, Molecules 17, 6953",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268661/"
+  ],
+  "clo_pha": [
+   "Flückiger & Hanbury, Pharmacographia (1879): Caryophylli, p. 280",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "clo_lis": [
+   "Ibn Manzur, Lisan al-Arab, and Dozy's Supplement: قرنفل",
+   "https://arabiclexicon.hawramani.com/قرنفل/"
+  ],
+  "clo_zaw": [
+   "Diwan of Imru' al-Qays with commentary, verse 8 of the Mu'allaqa, OpenITI text",
+   "https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001ImruQaysIbnHujr/0001ImruQaysIbnHujr.Diwan/0001ImruQaysIbnHujr.Diwan.Shamela0027112-ara1"
+  ],
+  "clo_car": [
+   "Wang et al. (2025), Studies on the mother flower carnation, Horticulture Research",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12258143/"
+  ],
+  "clo_cur": [
+   "Wang et al. (2023), Earliest curry in Southeast Asia, Science Advances",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361603/"
+  ],
+  "clo_pem": [
+   "Redhead et al. (2023), a clove village in Pemba, Phil. Trans. R. Soc. B",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10291434/"
+  ],
+  "clo_mig": [
+   "de Haas & Frankema (2025), Comparative Migration Studies",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12098490/"
+  ],
+  "clo_shi": [
+   "Larsson & Foley (2023), The king's spice cabinet, PLoS ONE",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879437/"
+  ],
+  "clo_pie": [
+   "Piesse, The Art of Perfumery (1857): Rondeletia",
+   "https://gutenberg.org/cache/epub/16378/pg16378.txt"
+  ],
+  "clo_leaf": [
+   "Arctander (1960): Clove Leaf Oil",
+   "https://arctanderonline.com/material/ARC-0124"
   ]
  },
  "oud": {
@@ -18944,6 +19308,958 @@
      "From the lexicon",
      "Arabian jasmine",
      "lexicon/sambac"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "tarragon": {
+  "srcs": [
+   "tar_kew",
+   "tar_arc",
+   "tar_sc",
+   "tar_mas",
+   "tar_mis",
+   "tar_giv",
+   "tar_usu",
+   "tar_ahpa",
+   "tar_rev",
+   "tar_ger",
+   "tar_pp",
+   "tar_zel",
+   "tar_vio",
+   "tar_clo",
+   "tar_the",
+   "tar_her",
+   "tar_rab",
+   "tar_gvy",
+   "tar_shar"
+  ],
+  "origin": [
+   "من المناطق المعتدلة في نصف الكرة الشمالي لين جبال المناطق الاستوائية [tar_kew]",
+   "From the temperate Northern Hemisphere to the mountains of the tropics [tar_kew]"
+  ],
+  "ar": {
+   "title": "الطرخون: جار النعناع وقريب الشيح | معجم نوتات",
+   "desc": "الطرخون عشبة سفرة ريحتها يانسون وخضرة. حسب حدائق كيو موطنه يشمل السعودية، مو فرنسا. وانحكى زمان إنه يطلع من بذرة كتان.",
+   "alt": "غصون طرخون خضراء بأوراق طويلة ورفيعة",
+   "short": "الطرخون عشبة معمّرة اسمها العلمي Artemisia dracunculus، وموطنها يمتد من المناطق المعتدلة في نصف الكرة الشمالي لين جبال المناطق الاستوائية. [tar_kew] وهي من نفس جنس الشيح، [tar_sc] لكن زيتها حلو، عكس أغلب زيوت هالجنس. [tar_arc] وأكثر استخدامه في العطور الرجالية، يعطيها بداية منعشة. [tar_sc]",
+   "scent": "حلو مثل اليانسون، وفيه خضرة وبهار ولمسة كرفس [tar_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "جار النعناع على السفرة",
+     [
+      "إذا تعرف الشيح، فالطرخون من نفس جنسه. [tar_sc] بس ريحته غير تمامًا: يانسون حلو، ومعه خضرة وشوي كرفس. [tar_arc]",
+      "وهو ضيف قديم على سفرتنا العربية. في موسوعة «مسالك الأبصار» ينقل ابن فضل الله العمري كلام كاتب اسمه علي بن محمد، يقول إن الطرخون من بقول المائدة، يعني الورق الأخضر اللي ينحط مع الأكل، ويقدمونه جنب النعناع. ويقول إنه يطيّب ريحة الفم، وإن الموية بعده تصير ألذ. [tar_mas]",
+      "وحتى اسمه مسافر. قاموس «المصباح المنير» يقول إن كلمة طرخون دخلت العربي من لغة ثانية. [tar_mis] وتقول دار Givaudan إن اسمه الإنجليزي tarragon يُعتقد إنه جاي من الكلمة العربية. [tar_giv]"
+     ]
+    ],
+    [
+     "اسمه فرنسي، وموطنه أوسع",
+     [
+      "أشهر أصنافه الطرخون الفرنسي، وهذا الصنف جاي من فرنسا، حسب مراجعة علمية. [tar_rev] لكن النبتة نفسها أوسع من كذا. حدائق كيو البريطانية، وهي مرجع عالمي في أسماء النباتات، تقول إن الطرخون انجلب لفرنسا من برّا، وتعدّ بلاد كثيرة من موطنه الأصلي، منها السعودية واليمن وعمان. [tar_kew] وما لقينا مصدر محلي يقول وين ينبت عندنا.",
+      "والصنف الفرنسي فيه شي غريب: نادرًا ما يزهر، وبالكاد يطلع له بذور. فاللي يبي يزرعه ياخذ غصن من نبتة ثانية أو يقسم جذورها. وأخوه الروسي ينزرع من البذور، بس نكهته أضعف بكثير. [tar_usu]"
+     ]
+    ],
+    [
+     "بذرة كتان داخل فجلة",
+     [
+      "عام 1536 كتب الفرنسي جان رويل حكاية سمعها عن المزارعين: حط بذرة كتان داخل فجلة، وادفنها، ويطلع لك طرخون. [tar_ahpa] وسبب الحكاية إن ورقه يشبه ورق الكتان، حسب مراجعة علمية. [tar_rev]",
+      "الطبيب الإيطالي ماتيولي ما صدّق. النسخة اللي وصلته كانت ببصلة بدل الفجلة، فجرّبها بنفسه وكتب إن ما صار شي. [tar_ahpa] وبعده كتب الإنجليزي جيرارد إنها من الحكايات الغريبة اللي ما تستاهل تنكتب، ثم كتبها. [tar_ger]"
+     ]
+    ],
+    [
+     "وش اللي تشمه في الورقة؟",
+     [
+      "الغالب في الزيت مادة اسمها الإستراغول، وهي اللي تجيب ريحة اليانسون. [tar_pp] بس لما باحثين حللوا الورقة نفسها، طلع أقوى أثر في ريحتها لمادتين كميتهم أقل: البيتا أيونون واليوجينول. يعني الإستراغول هو الأكثر، بس مو الأقوى. [tar_zel] والبيتا أيونون موجودة بكثرة في زهر البنفسج، [tar_vio] واليوجينول ريحته قرنفل. [tar_clo]",
+      "وإذا نشفت الورق راح جزء كبير من ريحته. في تجربة على الصنف الفرنسي ضاع 63٪ من الزيت لما نشفوا الورق بهوا حرارته 45 درجة مئوية. [tar_the] فإذا زاد عندك، نشرة من جامعة ولاية يوتا الأمريكية تقول افرمه وجمّده في كيس مقفل زين. [tar_usu]"
+     ]
+    ],
+    [
+     "ثلاثة عطور رجالية في خمس سنين",
+     [
+      "عام 1970 ابتكر Guy Robert عطر Equipage، أول عطر رجالي من Hermès، والدار تقول إنه خشبي وعطري، وتذكر الطرخون من مواده الأساسية مع البردقوش والصندل. [tar_her] وبعده Paco Rabanne Pour Homme في 1973، وبدايته لافندر مع طرخون. [tar_rab] ثم Gentleman من Givenchy في 1975، وبدايته طرخون مع قرفة. [tar_gvy]",
+      "ومن وين يجي الزيت؟ دار Givaudan تجيبه من المجر، وتقول إن الحصاد في يونيو، وممكن مرة ثانية في سبتمبر، وبعدها يتقطر بالبخار. [tar_giv] وصانع العطر ما يحتاج منه إلا شوي. وفي 1960 كتب خبير المواد العطرية Arctander إن غشه منتشر جدًا: يضيفون له إستراغول صناعي أو مستخرج من زيت الصنوبر، فتصير ريحته نظيفة زيادة عن اللزوم وتروح منها ريحة العشب. [tar_arc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وين ألقى الطرخون في السعودية؟",
+     "لقينا متجر شربتلي في جدة يعرض ربطة طرخون طازج من كينيا، لكنها كانت خالصة يوم 23 ديسمبر 2026. [tar_shar] وإذا لقيته، ادعك ورقة وشمها: الفرنسي نكهة اليانسون فيه واضحة، والروسي أخف بكثير. [tar_usu]"
+    ],
+    [
+     "ينفع أزرعه في البيت؟",
+     "ينفع في أصيص، وابدأ بشتلة أو غصن، لأن البذور غالبًا تطلع لك الروسي. يحب الشمس والتربة اللي ما تحبس الموية. وإذا صيفك يعدّي 32 درجة، الظل الجزئي يساعده يعيش. هذا كلام نشرة أمريكية من جامعة ولاية يوتا، [tar_usu] وما لقينا موعد زراعة خاص بمدننا."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الريحان: زيت ثاني فيه إستراغول",
+     "lexicon/basil"
+    ],
+    [
+     "من المعجم",
+     "اللافندر: رفيقه في العطر",
+     "lexicon/lavender"
+    ],
+    [
+     "من المعجم",
+     "النعناع: جاره على السفرة",
+     "lexicon/mint"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Tarragon: Mint's Neighbour at the Table | Notat",
+   "desc": "A table herb that smells of aniseed and green leaves. Kew counts Saudi Arabia as native ground, not France. An old tale grew it from flax.",
+   "alt": "Green tarragon sprigs with long, narrow leaves",
+   "short": "Tarragon, Artemisia dracunculus, is a perennial herb, native from the temperate Northern Hemisphere to the mountains of the tropics. [tar_kew] It belongs to the same genus as shih, the desert wormwood, [tar_sc] yet its oil is sweet, unlike most oils of this genus. [tar_arc] It is used mainly in men's perfumes, where it gives a fresh opening. [tar_sc]",
+   "scent": "Sweet like aniseed, green and spicy, with a touch of celery [tar_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Mint's neighbour at the table",
+     [
+      "If you know shih, the desert wormwood, tarragon belongs to the same genus. [tar_sc] Its smell is quite different, though: sweet aniseed, with green leaves and a little celery. [tar_arc]",
+      "It is an old guest at the Arab table. In the encyclopaedia Masalik al-Absar, Ibn Fadl Allah al-Umari quotes a writer named Ali ibn Muhammad, who counts it among the greens set out with a meal and served beside mint. He adds that it sweetens the breath, and that water tastes better after it. [tar_mas]",
+      "Its name has travelled as well. The dictionary Al-Misbah al-Munir says the word tarkhun came into Arabic from another language. [tar_mis] The perfume house Givaudan says the English tarragon is thought to come from the Arabic word. [tar_giv]"
+     ]
+    ],
+    [
+     "A French name, a wider home",
+     [
+      "The best-known variety is French tarragon, and that variety comes from France, according to a scientific review. [tar_rev] The plant itself has a wider home. Kew Gardens, a world reference for plant names, says tarragon was brought into France from elsewhere, and counts many countries as its native home, among them Saudi Arabia, Yemen and Oman. [tar_kew] We found no local source that says where it grows in the Kingdom.",
+      "The French variety has an oddity: it seldom flowers and sets almost no seed. To grow it you take a cutting from another plant or divide its roots. Its Russian brother does grow from seed, but its flavour is far weaker. [tar_usu]"
+     ]
+    ],
+    [
+     "A flax seed inside a radish",
+     [
+      "In 1536 the Frenchman Jean Ruel wrote down a tale told of farmers: put a flax seed inside a radish, bury it, and up comes tarragon. [tar_ahpa] The tale arose because its leaves look like those of flax, according to a scientific review. [tar_rev]",
+      "The Italian physician Mattioli did not believe it. He had heard it with an onion in place of the radish, tried it himself, and wrote that nothing happened. [tar_ahpa] After him the Englishman Gerard called it one of the strange tales hardly worth writing down, and then wrote it down. [tar_ger]"
+     ]
+    ],
+    [
+     "What are you smelling in the leaf?",
+     [
+      "Most of the oil is a compound called estragole, which brings the aniseed smell. [tar_pp] But when researchers analysed the leaf itself, the strongest effect on its smell came from two compounds present in smaller amounts, beta-ionone and eugenol. Estragole is the most plentiful, then, but not the strongest. [tar_zel] Beta-ionone is plentiful in violets, [tar_vio] and eugenol smells of cloves. [tar_clo]",
+      "Dry the leaves and much of the smell goes. In a trial on the French variety, 63% of the oil was lost when the leaves were dried in air at 45 degrees Celsius. [tar_the] If you have too much, a leaflet from Utah State University in the United States says to chop it and freeze it in a tightly sealed bag. [tar_usu]"
+     ]
+    ],
+    [
+     "Three men's perfumes in five years",
+     [
+      "In 1970 Guy Robert created Equipage, the first men's perfume from Hermès, and the house describes it as fragrant and woody, with tarragon among its main materials beside marjoram and sandalwood. [tar_her] Paco Rabanne Pour Homme followed in 1973, opening on lavender with tarragon. [tar_rab] Then came Gentleman by Givenchy in 1975, opening on tarragon with cinnamon. [tar_gvy]",
+      "Where does the oil come from? The perfume house Givaudan sources its oil from Hungary, and says the harvest is in June, with a second possible in September, followed by steam distillation. [tar_giv] A perfumer needs only a little of it. In 1960 Arctander, an expert on perfume materials, wrote that faking it was extremely common: estragole made synthetically or taken from pine oil is added, so the smell turns too clean and loses its herbal side. [tar_arc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Where can I find tarragon in Saudi Arabia?",
+     "We found the Sharbatly shop in Jeddah listing a bunch of fresh tarragon from Kenya, though it was sold out on 23 December 2026. [tar_shar] When you do find some, rub a leaf and smell it: the French has a clear aniseed character, the Russian is much fainter. [tar_usu]"
+    ],
+    [
+     "Can I grow it at home?",
+     "Yes, in a pot. Start with a young plant or a cutting, because seeds usually give you the Russian one. It likes sun and soil that does not hold water. If your summer passes 32 degrees, partial shade helps it survive. This comes from an American leaflet by Utah State University, [tar_usu] and we found no planting calendar for Saudi cities."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Basil: another oil with estragole",
+     "lexicon/basil"
+    ],
+    [
+     "From the lexicon",
+     "Lavender: its partner in perfume",
+     "lexicon/lavender"
+    ],
+    [
+     "From the lexicon",
+     "Mint: its neighbour at the table",
+     "lexicon/mint"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "galbanum": {
+  "srcs": [
+   "gal_kew",
+   "gal_rob",
+   "gal_sc",
+   "gal_pat",
+   "gal_zv",
+   "gal_uc",
+   "gal_miy",
+   "gal_buh",
+   "gal_pp",
+   "gal_lar",
+   "gal_mono",
+   "gal_ara",
+   "gal_ira",
+   "gal_dsm",
+   "gal_kewg",
+   "gal_lis",
+   "gal_bdj",
+   "gal_cha",
+   "gal_val"
+  ],
+  "origin": [
+   "من تركمانستان إلى شمال ووسط إيران [gal_kew]",
+   "Turkmenistan to northern and central Iran [gal_kew]"
+  ],
+  "ar": {
+   "title": "القنة: صمغ ريحته خضراء | معجم نوتات",
+   "desc": "القنة أو الجالبانوم: صمغ من إيران، وريحته خضراء مرّة. وش علاقته بالفلفل الرومي والحلتيت، ووين تشمه في العطور.",
+   "alt": "القنة، صمغ نبتة Ferula gummosa",
+   "short": "القِنّة، واسمها في العطور الجالبانوم، صمغ عطري يطلع من نبتة اسمها العلمي Ferula gummosa، وموطنها من تركمانستان إلى شمال ووسط إيران. [gal_kew] يقطّرون الصمغ بالبخار، ويطلع منه زيت ريحته خضراء ومرّة وترابية. [gal_rob] وريحته قوية جدًا، وصنّاع العطور يحطون منه كمية قليلة. [gal_sc]",
+   "scent": "أخضر مرّ وترابي، وفيه لمسة خشب [gal_rob]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة تعرفها من المطبخ",
+     [
+      "قصّ حبة فلفل رومي خضراء، اللي نسميه بعد الفلفل البارد، وقرّبها من أنفك. في 1969 قدّم باحثين من وزارة الزراعة الأمريكية براءة اختراع لاستعمال المادة اللي ورا هالريحة في نكهات الأكل. [gal_pat] والمادة نفسها موجودة في زيت القنة، والكيميائي Zviely يعدّها من أهم مادتين في خضرتها. [gal_zv]",
+      "كميتها في الزيت قليلة، بس أنفك يلقطها بسهولة: يكفي منها 2 نانوغرام تقريبًا في لتر موية عشان تشمها. [gal_uc] يعني بحسابنا، غرام واحد يكفي عشان تنشم ريحته في 500 مليون لتر موية.",
+      "والغريب إن أغلب الزيت ما له دور يذكر في الريحة اللي تميّز القنة. هذا اللي لقاه باحثين شمّوا مواد الزيت وحدة وحدة. [gal_miy]"
+     ]
+    ],
+    [
+     "حليب يطلع من الساق",
+     [
+      "في يونيو 1848 كان الباحث Buhse على سفوح جبل دماوند في إيران، ولقى نبتة من نفس الجنس يطلع منها سايل أبيض مثل الحليب ويلصق شوي. أهل المكان يجمعونه بدون ما يجرحون النبتة، لأنه يطلع لحاله من أسفل الساق، ثم يجمد ويصفرّ في الهوا. وBuhse نفسه ما كان متأكد وش نوعها بالضبط، وقال إن قنة التجارة ما تنجمع من هالمكان. [gal_buh]",
+      "أما دار Première Peau فتقول إن الصمغ ينجمع من جرح في راس الجذر بعد ما ينكشف عنه التراب. [gal_pp] وفي تجربة إيرانية نقلوا جذور من وادي لار إلى مزرعة أبحاث وجرحوها: ثلاث جروح أعطت أكثر صمغ، وخمسة أعطت الأقل. [gal_lar] يعني زيادة الجروح هناك ما زادت الصمغ.",
+      "والنبتة طويلة البال: من 5 إلى 7 سنين ورق بس، ثم تزهر مرة وحدة في عمرها وتموت. [gal_mono]"
+     ]
+    ],
+    [
+     "بنت عم الحلتيت",
+     [
+      "مجلة أرامكو وورلد كتبت في 2006 إن الحلتيت لسه له مكان في بيوت سعودية، وإنه ينباع في محلات الأعشاب في المنطقة، وريحته كبريتية. [gal_ara] هو والقنة من نفس الجنس، Ferula، بس كل واحد من نوع. [gal_ira] وفي ريحة القنة بعد شي من الثوم، حسب دار dsm-firmenich. [gal_dsm] وفي السعودية نباتات برية من نفس الجنس، حسب Kew. [gal_kewg]",
+      "واسم القنة قديم في العربي. لسان العرب والصحاح وتاج العروس كلهم يذكرونها، ومعها اسمها الفارسي «بيرزذ» بفروق بسيطة في الكتابة. [gal_lis] واسمها المعتاد بالفارسي «باريجه». [gal_ira]",
+      "ولها شغلة ما تخطر على البال: شوي منها يدخل في المجوهرات، يسوّون منه لاصق بدون لون للأحجار الكريمة. [gal_ira] وهي كذلك من مكوّنات بخور قديم مذكور في سفر الخروج من التوراة، [gal_ira] بس ما لقينا مصدر عن استعمالها بخور عندنا."
+     ]
+    ],
+    [
+     "من فنت فير إلى رقم 19",
+     [
+      "في 1947 طلع عطر Vent Vert من بالمان، ومعنى اسمه «الريح الخضراء»، وركّبته صانعة العطور جيرمين سيلييه. ومدونة Bois de Jasmin تحكي إن نسخة 1990 خففت ريحة القنة القوية اللي في الأصل. [gal_bdj]",
+      "وإذا تبي تشمها اليوم في محل عطور، اطلب Chanel N°19. الدار نفسها تقول إنه توازن بين خضرة القنة ونعومة الإيريس البودرية. [gal_cha]",
+      "وتلقاها كذلك بكمية قليلة في العطور الزهرية والخشبية، وفي عايلتين معروفة من العطور: الشيبر والفوجير. [gal_sc]"
+     ]
+    ],
+    [
+     "صمغ من البر، ونبتته تتناقص",
+     [
+      "نبتة القنة قاعدة تتناقص في مراعي كثيرة في إيران، لأن الناس يجمعونها بدون تنظيم، حسب دراسة من 2026. [gal_val]",
+      "وتعويضها يبي صبر. باحثين زرعوا بذورها في بيت محمي، وفي المتوسط عاش منها أقل من الثلث. [gal_val] والنبتة ما تطلّع بذورها إلا مرة وحدة، وبعد سنين. [gal_mono]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل القنة هي الحلتيت؟",
+     "لا. الاثنين صمغ من جنس Ferula، لكن الحلتيت من نوع اسمه Ferula assa-foetida، والقنة من Ferula gummosa. [gal_ira] الحلتيت مشهور في الأكل وريحته كبريتية، [gal_ara] والقنة ريحتها خضراء ومرّة. [gal_rob]"
+    ],
+    [
+     "كيف أعرف ريحة القنة وأنا ما عندي منها؟",
+     "ابدأ بالفلفل الرومي الأخضر، ففيه مادة من أهم مواد خضرتها. [gal_zv] وبعدها جرّب عطر شركته نفسها تقول إن فيه قنة، مثل Chanel N°19. [gal_cha] أما الصمغ الخام، فما لقينا مصدر يقول وين ينباع في السعودية."
+    ],
+    [
+     "وش الفرق بين زيت القنة وصمغها؟",
+     "الصمغ هو اللي ينزل من النبتة وينشف. والزيت يتقطّر منه، ويطلع من كل 100 كيلو صمغ من 18 إلى 24 كيلو زيت، حسب dsm-firmenich. [gal_dsm] وفيه بعد خلاصة يستخرجونها من الصمغ بالمذيبات، اسمها الرزينويد. [gal_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ],
+    [
+     "من المعجم",
+     "الشيبر",
+     "lexicon/chypre"
+    ],
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Galbanum: The Gum That Smells Green | Notat",
+   "desc": "Galbanum is a gum from Iran with a bitter green smell. Its link to bell pepper and asafoetida, and where to smell it in perfume.",
+   "alt": "Galbanum, the gum of Ferula gummosa",
+   "short": "Galbanum is a fragrant gum from Ferula gummosa, a plant native from Turkmenistan to northern and central Iran. [gal_kew] The gum is steam distilled, giving an oil that smells green, bitter and earthy. [gal_rob] The smell is intense, and perfumers use it in small amounts. [gal_sc]",
+   "scent": "Green, bitter and earthy, with a touch of wood [gal_rob]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell you know from the kitchen",
+     [
+      "Cut a green bell pepper and hold it to your nose. In 1969 researchers at the US Department of Agriculture filed a patent on using the compound behind that smell as a food flavouring. [gal_pat] The same compound is found in galbanum oil, and the chemist Zviely counts it among the two that matter most to its greenness. [gal_zv]",
+      "There is little of it in the oil, but your nose finds it easily: in water, about 2 nanograms per litre are enough. [gal_uc] By our calculation, one gram is enough to be smelled in 500 million litres of water.",
+      "Oddly, the largest part of the oil hardly contributes to the distinct galbanum smell. That is what researchers found when they smelled the oil compound by compound. [gal_miy]"
+     ]
+    ],
+    [
+     "Milk from the stalk",
+     [
+      "In June 1848 the researcher Buhse was on the slopes of Mount Damavand in Iran, where he found a plant of the same genus giving out a liquid white as milk and slightly sticky. Local people gathered it without cutting the plant, since it came out by itself low on the stalk, then hardened and yellowed in the air. Buhse himself was unsure exactly which species it was, and noted that the galbanum of commerce was not collected there. [gal_buh]",
+      "The perfume house Première Peau, for its part, says the gum is gathered from a cut at the top of the root, once the soil is cleared away. [gal_pp] In an Iranian trial on roots from the Lar valley, replanted at a research farm, three cuts gave the most gum and five the least. [gal_lar] There, more cuts did not mean more gum.",
+      "The plant takes its time: 5 to 7 years of nothing but leaves, then it flowers once in its life and dies. [gal_mono]"
+     ]
+    ],
+    [
+     "A cousin of asafoetida",
+     [
+      "In 2006 Saudi Aramco World wrote that asafoetida, hiltit in Arabic, still had its place in Saudi homes, was sold in the region's herb shops and smelled sulphurous. [gal_ara] It and galbanum belong to the same genus, Ferula, but to different species. [gal_ira] Galbanum smells a little of garlic too, according to the house dsm-firmenich. [gal_dsm] The genus itself has wild plants in Saudi Arabia, according to Kew. [gal_kewg]",
+      "The Arabic name, qinna, is old. Lisan al-Arab, al-Sihah and Taj al-Arus, three classical dictionaries, all record it along with its Persian name, birzadh, spelled with small differences. [gal_lis] Its usual Persian name is barije. [gal_ira]",
+      "It also has a job few would guess: a little of it goes into jewellery, made into a colourless glue for gemstones. [gal_ira] It was also part of an ancient incense named in the Book of Exodus, [gal_ira] though we found no source on burning it as incense in Saudi Arabia."
+     ]
+    ],
+    [
+     "From Vent Vert to N°19",
+     [
+      "In 1947 Balmain brought out Vent Vert, meaning green wind, composed by the perfumer Germaine Cellier. The blog Bois de Jasmin recalls that the 1990 version softened the galbanum punch of the original. [gal_bdj]",
+      "To smell it in a perfume shop today, ask for Chanel N°19. The house itself describes a balance between green galbanum and soft, powdery iris. [gal_cha]",
+      "It also turns up, in small amounts, in floral and woody scents and in two well-known perfume families, chypre and fougère. [gal_sc]"
+     ]
+    ],
+    [
+     "A wild gum whose plant is dwindling",
+     [
+      "The galbanum plant is declining in many rangelands of Iran because it is gathered without control, according to a 2026 study. [gal_val]",
+      "Replacing it takes patience. Researchers sowed its seeds in a greenhouse, and on average less than a third survived. [gal_val] And the plant sets seed only once, after years. [gal_mono]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is galbanum the same as asafoetida?",
+     "No. Both are gums from the genus Ferula, but asafoetida comes from Ferula assa-foetida and galbanum from Ferula gummosa. [gal_ira] Asafoetida is known from cooking and smells sulphurous; [gal_ara] galbanum smells green and bitter. [gal_rob]"
+    ],
+    [
+     "How can I get to know the smell if I have no galbanum?",
+     "Start with a green bell pepper: it holds one of the compounds that matter most to galbanum's greenness. [gal_zv] Then try a perfume whose own house names it, such as Chanel N°19. [gal_cha] As for the raw gum, we found no source saying where it is sold in Saudi Arabia."
+    ],
+    [
+     "What is the difference between galbanum oil and the gum?",
+     "The gum is what comes out of the plant and dries. The oil is distilled from it: 100 kg of gum give 18 to 24 kg of oil, according to dsm-firmenich. [gal_dsm] There is also an extract made with solvents, called the resinoid. [gal_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
+    ],
+    [
+     "From the lexicon",
+     "Chypre",
+     "lexicon/chypre"
+    ],
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "violet-leaf": {
+  "srcs": [
+   "vio_kew",
+   "vio_sc",
+   "vio_rob",
+   "vio_dsme",
+   "vio_usda",
+   "vio_nda",
+   "vio_nist",
+   "vio_ajp",
+   "vio_dsmg",
+   "vio_new",
+   "vio_bag",
+   "vio_bag2",
+   "vio_cin",
+   "vio_sto",
+   "vio_lfa",
+   "vio_bas",
+   "vio_mhc",
+   "vio_ppl",
+   "vio_tem",
+   "vio_ppv",
+   "vio_alh"
+  ],
+  "origin": [
+   "من أوروبا إلى إيران وشمال غرب أفريقيا [vio_kew]",
+   "Europe to Iran and north-west Africa [vio_kew]"
+  ],
+  "ar": {
+   "title": "ورق البنفسج: ريحة خيار في عطرك | معجم نوتات",
+   "desc": "الزهرة هي المشهورة، والعطر ياخذ الورقة. ليش ريحة ورق البنفسج تشبه الخيار، ووش قال البغدادي عن بنفسج مصر، وفي أي عطر تلقاه.",
+   "alt": "أوراق بنفسج خضراء",
+   "short": "ورق البنفسج هو ورق نبتة البنفسج العطري، واسمها العلمي Viola odorata. موطنها من أوروبا إلى إيران وشمال غرب أفريقيا. [vio_kew] صنّاع العطور ياخذون الورق ويتركون الزهر، ويستخلصون منه بالمذيبات مادة ينقّونها بالكحول، واسمها المطلق. [vio_sc] ريحته خضراء مائية تشبه الخيار، [vio_rob] وأغلبه اليوم من مصر. [vio_dsme]",
+   "scent": "أخضر مائي، وفيه خيار [vio_rob]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "قطّع خيارة وشمّها",
+     [
+      "وأنت تقطّع خيارة للسلطة، قرّبها من خشمك. الريحة الخضراء اللي تطلع ما كانت جاهزة داخلها: تتكوّن خلال ثواني من القطع. وأهم مادة فيها اسمها نوناديينال. [vio_usda]",
+      "هالمادة نفسها من أهم المواد اللي تعطي ورق البنفسج ريحته. [vio_nda] ومن أسمائها عند الكيميائيين: «ألدهيد الخيار» و«ألدهيد ورق البنفسج». [vio_nist]"
+     ]
+    ],
+    [
+     "الزهرة مشهورة، والشغل على الورقة",
+     [
+      "قاعدة بيانات العطور ScenTree تقول إن زهر البنفسج «صامت»: تستخلصه وما يطلع منه شي يُذكر. فالورق هو اللي يدخل المصنع، وتقول إن ريحة الورق غير ريحة الزهر. [vio_sc] ودار العطور dsm-firmenich تلقى في الورق خضرة قوية، ومعها لمسة زهرية تذكّر بباقة بنفسج. [vio_dsme]",
+      "ومع قلة اللي يعطيه الزهر، زمان ما كانوا يتركونه. في ثمانينات القرن التاسع عشر كتب الأستاذ الجامعي Flückiger عن زيارته لغراس، مدينة العطور في فرنسا. شاف في المصنع كيس كبير من آخر زهر البنفسج في الموسم، وصل قبل ساعة بس. وكانوا وقتها ياخذون ريحة الزهور بالشحم. [vio_ajp] ومع بداية الستينات كان مستخلص الزهر الطبيعي اختفى تقريبًا، حسب دار العطور Première Peau. [vio_ppv]",
+      "اليوم يقصّون الورق باليد أو بالمنجل، ويستخلصونه بمذيب، فتطلع عجينة لونها أخضر غامق. وبعدها يشيلون منها الشمع بالكحول، ويطلع المطلق. [vio_sc] كيلو المطلق الفرنسي يحتاج قرابة 2600 كيلو ورق، والعامل يحصد 750 كيلو في اليوم، حسب dsm-firmenich. [vio_dsmg] حسبناها: كل كيلو وراه ثلاثة أيام ونص من شغل عامل، في الحصاد بس."
+     ]
+    ],
+    [
+     "مصر: من عتاب البغدادي إلى الصدارة",
+     [
+      "في القرن الثاني عشر عاش طبيب من بغداد اسمه عبد اللطيف البغدادي. [vio_new] زار مصر وكتب: «والبنفسج بمصر عطر جدا، لكن لا يحسنون اتخاذ دهنه ولا معجونه». [vio_bag] [vio_bag2] يعني الزهر ريحته قوية، بس أهل مصر وقتها ما يعرفون يسوّون منه دهن زين.",
+      "واليوم تغيّر الحال، بس الشغل هالمرة على الورق: قرابة 90٪ من مستخلص ورق البنفسج يجي من مصر، حسب dsm-firmenich. النبتة تنزرع في الدلتا تحت ظل النخل وشجر البرتقال، بين القاهرة والإسكندرية. ومن مايو يقصّونه أربع قصّات، بين الوحدة والثانية قرابة 70 يوم. والورق المقصوص ما يدخل المصنع على طول: يرتاح 24 ساعة لين تكتمل ريحته. [vio_dsme]"
+     ]
+    ],
+    [
+     "عندنا بنفسج بري",
+     [
+      "البنفسج العطري نفسه ما هو من نباتات السعودية، حسب حدائق كيو البريطانية. [vio_kew] بس له قرايب من هنا: نوعين من نفس الجنس، اسمهم Viola cinerea [vio_cin] وViola stocksii، [vio_sto] وكيو تقول إن السعودية من موطنهم الأصلي. ريحتهم؟ ما لقينا مصدر يوصفها."
+     ]
+    ],
+    [
+     "قرية فرنسية، ومادة من المختبر",
+     [
+      "قرية Tourrettes-sur-Loup في جنوب فرنسا قريبة من غراس وتعيش على البنفسج. في الستينات كانت 70 عائلة تعيش منه، وفي 2022 بقى ثلاثة منتجين بس. واحد منهم، مارسيل كوينتان، قال وقتها إنهم يقصّون الورق في مايو لمصانع غراس. [vio_lfa]",
+      "لكن الكمية قلّت. متحف البنفسج في القرية يقول إن المواد المصنّعة قضت تقريبًا على حصاد الورق. [vio_bas] ومن المواد المصنّعة اللي تقلّد ريحته وحدة اسمها فوليون: شوي منها يعطي ريحة ورق بنفسج وخيار. [vio_mhc]",
+      "والورق الفرنسي أغلى بكثير من المصري، على الأقل في 2012. دار Première Peau تنقل عن رسالة دكتوراه إن كيلو المطلق وقتها كان بقرابة 1000 يورو للمصري، و9000 يورو للفرنسي من منطقة غراس. [vio_ppl]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "في أي عطر ألقى ورق البنفسج؟",
+     "في عطر Tempo من Diptyque مثلًا، مع الباتشولي. وانتبه: الدار تكتب في قائمة النوتات «بنفسج» بس، وفي وصف العطر تقول إنه ورق البنفسج. [vio_tem]"
+    ],
+    [
+     "مكتوب على العطر «بنفسج». هل هو الورق أو الزهر؟",
+     "احكم من الريحة. الزهر ريحته حلوة، ويركّبونها من مواد اسمها الأيونونات مع غيرها. [vio_ppv] والورق أخضر ومائي وفيه خيار. [vio_rob]"
+    ],
+    [
+     "أقدر أزرعه في السعودية؟",
+     "ما لقينا دليل زراعة سعودي له. لكن نعرف وش يحب: جو معتدل، [vio_kew] ومكان رطب ومظلل. وفي حدائق قصر الحمراء في إسبانيا يزهر من آخر نوفمبر إلى أول مارس. [vio_alh] فإذا بتجرّب، ابدأ في الشتا وفي الظل، وهذا اجتهاد منا."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ],
+    [
+     "من المعجم",
+     "التوبيروز",
+     "lexicon/tuberose"
+    ],
+    [
+     "من المعجم",
+     "النرجس",
+     "lexicon/narcissus"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Violet Leaf: The Cucumber in Your Perfume | Notat",
+   "desc": "The flower is famous, but perfumery takes the leaf. Why violet leaf smells of cucumber, what al-Baghdadi said of Egypt's violets, and where to smell it.",
+   "alt": "Green violet leaves",
+   "short": "Violet leaf is the leaf of the sweet violet, Viola odorata, native from Europe to Iran and north-west Africa. [vio_kew] Perfumers take the leaves and leave the flowers, extract them with solvents, then refine the extract with alcohol into what is called the absolute. [vio_sc] It smells green and watery, like cucumber, [vio_rob] and most of it now comes from Egypt. [vio_dsme]",
+   "scent": "Green and watery, with cucumber [vio_rob]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Slice a cucumber and smell it",
+     [
+      "Next time you slice a cucumber for a salad, bring it to your nose. That green smell was not sitting ready inside: it forms within seconds of the cut. The compound that matters most in it is called nonadienal. [vio_usda]",
+      "The same compound is one of the main ones behind the smell of violet leaf. [vio_nda] Among the names chemists give it are cucumber aldehyde and violet leaf aldehyde. [vio_nist]"
+     ]
+    ],
+    [
+     "The flower is famous, the leaf does the work",
+     [
+      "The perfumery database ScenTree calls violet flowers mute: extract them and almost nothing comes out. So it is the leaves that go to the factory, and it says they do not smell like the flowers. [vio_sc] The perfume house dsm-firmenich does find, under the strong green, a floral touch that recalls a bunch of violets. [vio_dsme]",
+      "Little as the flowers give, people did not always leave them. In the 1880s Professor Flückiger wrote about his visit to Grasse, the French perfume town. At the factory he saw a large sack of the season's last violets, delivered only an hour before. In those days the scent of flowers was drawn out with fat. [vio_ajp] By the early 1960s true violet flower extract had all but vanished, says the perfume house Première Peau. [vio_ppv]",
+      "Today the leaves are cut by hand or with a sickle and extracted with a solvent, which gives a dark green paste. Alcohol then clears out the waxes, and what is left is the absolute. [vio_sc] A kilo of the French absolute takes about 2600 kg of leaves, and one worker harvests 750 kg a day, says dsm-firmenich. [vio_dsmg] We did the sum: behind every kilo are three and a half days of one worker's labour, for the harvest alone."
+     ]
+    ],
+    [
+     "Egypt: from al-Baghdadi's complaint to the lead",
+     [
+      "In the 12th century there lived a physician from Baghdad, Abd al-Latif al-Baghdadi. [vio_new] He visited Egypt and wrote that its violets were very fragrant, but that people there were not good at making the oil or the paste from them. [vio_bag] [vio_bag2] The flowers smelled strong, in other words, yet nobody was turning them into a decent oil.",
+      "Things have changed, this time with the leaf: about 90% of violet leaf extract comes from Egypt, according to dsm-firmenich. Date palms and orange trees shade the plants on Delta farms between Cairo and Alexandria. From May there are four cuts, some 70 days apart. The cut leaves do not go straight into the factory: they rest for 24 hours until their smell is complete. [vio_dsme]"
+     ]
+    ],
+    [
+     "Arabia has wild violets",
+     [
+      "The sweet violet itself is not a Saudi plant, according to Kew Gardens in Britain. [vio_kew] But it has relatives here: two species of the same genus, Viola cinerea [vio_cin] and Viola stocksii, [vio_sto] whose native range at Kew includes Saudi Arabia. Their smell? We found no source that describes it."
+     ]
+    ],
+    [
+     "A French village and a laboratory material",
+     [
+      "Tourrettes-sur-Loup, a village in the south of France near Grasse, lives off its violets. In the 1960s 70 families made a living from them; by 2022 only three growers were left. One of them, Marcel Quentin, said at the time that they cut the leaves in May for the Grasse factories. [vio_lfa]",
+      "But there is far less of it. The village's violet museum says synthetic materials all but ended the leaf harvest. [vio_bas] One synthetic that imitates it is called Folione: a trace gives a smell of violet leaf and cucumber. [vio_mhc]",
+      "French leaf cost far more than Egyptian, at least in 2012. The house Première Peau, citing a doctoral thesis, says a kilo of absolute then sold for about 1000 euros if Egyptian, and 9000 euros if French, from the Grasse area. [vio_ppl]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which perfume has violet leaf in it?",
+     "Tempo by Diptyque, for one, alongside patchouli. Note that the house lists only violet among the notes; it is the description that says violet leaf. [vio_tem]"
+    ],
+    [
+     "The perfume says violet. Is that the leaf or the flower?",
+     "Go by the smell. The flower smells sweet, and is built from materials called ionones, with others. [vio_ppv] The leaf is green and watery, with cucumber. [vio_rob]"
+    ],
+    [
+     "Can I grow it in Saudi Arabia?",
+     "We found no Saudi growing guide for it. We do know what it likes: a temperate climate, [vio_kew] and a moist, shaded spot. In the gardens of the Alhambra in Spain it flowers from the end of November to the beginning of March. [vio_alh] So if you try, start in winter and in the shade; that is our own suggestion."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
+    ],
+    [
+     "From the lexicon",
+     "Tuberose",
+     "lexicon/tuberose"
+    ],
+    [
+     "From the lexicon",
+     "Narcissus",
+     "lexicon/narcissus"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "cinnamon": {
+  "srcs": [
+   "cin_kew",
+   "cin_arc",
+   "cin_arcl",
+   "cin_saud",
+   "cin_burt",
+   "cin_her",
+   "cin_pli",
+   "cin_tenn",
+   "cin_lis",
+   "cin_oec",
+   "cin_aj",
+   "cin_wipo",
+   "cin_dip",
+   "cin_bfr",
+   "cin_wei"
+  ],
+  "origin": [
+   "سريلانكا [cin_kew]",
+   "Sri Lanka [cin_kew]"
+  ],
+  "ar": {
+   "title": "القرفة: قشرة صارت عطر | معجم نوتات",
+   "desc": "حكوا إن الطيور تجمعها، وابن بطوطة لقاها أكوام على الشاطئ. وش معنى اسم القرفة، وكيف تلتف أعوادها، وكيف تعرف السيلانية من الصينية.",
+   "alt": "أعواد قرفة",
+   "short": "القرفة هي القشرة الداخلية لشجرة من عايلة الغار، اسمها العلمي Cinnamomum verum، وموطنها سريلانكا. [cin_kew] يقشرونها فتلتف على نفسها، وينشفونها أعواد. [cin_aj] ويتقطر منها زيت أصفر ريحته حلوة وبهارية ودافية، وآخرها ناشف كأنه بودرة. [cin_arc] وهي غير القرفة الصينية، اللي عودها طبقة سميكة بدل طبقات رقيقة. [cin_bfr]",
+   "scent": "بهار حلو ودافي، ينتهي ناشف كأنه بودرة [cin_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "من دلة الجنوب إلى العطر",
+     [
+      "قهوة جنوب المملكة لونها فاتح وإضافاتها كثيرة. مع البن والهيل يحطون فيها زنجبيل وقرفة وشمر وقرنفل وزعفران. [cin_saud]",
+      "والأقرب إن أغلب القرفة عندنا مو من سريلانكا. في 2024، ثلاث أرباع المبلغ اللي استوردت به السعودية القرفة راح للصين، ولسريلانكا قرابة 3٪ بس. [cin_oec]",
+      "والقرفة كانت من عطور الحجاز. الرحالة الإنجليزي ريتشارد بيرتون وصل المدينة المنورة عام 1853، وكتب إن نساءها يحبون العطور القوية، وعدّ منها المسك والعنبر والعود وعطر الورد ودهن الياسمين وخلاصة القرفة. [cin_burt]"
+     ]
+    ],
+    [
+     "حكاية الطيور اللي تجمع القرفة",
+     [
+      "هيرودوت، المؤرخ اليوناني القديم، نقل حكاية غريبة: طيور كبيرة تجيب أعواد القرفة وتحطها في أعشاش على جبال ما يقدر أحد يتسلقها. والعرب، على كلامه، يتركون قطع لحم كبيرة قريب من الأعشاش. الطيور تشيل اللحم لفوق، والعش ينكسر من الثقل، ويجي العرب يجمعون القرفة من الأرض. [cin_her]",
+      "بعده كتب الروماني بليني إن هالحكايات مخترعة عشان يرتفع السعر. [cin_pli]",
+      "وابن بطوطة شاف شي ثاني. نزل في القرن الرابع عشر على ساحل سيلان، يعني سريلانكا اليوم، ولقى خشب القرفة أكوام على الشاطئ جابته السيول. وتجار مليبار، في الهند، ياخذون الخشب بدون ثمن، بس يهدون ملك البلد كم قطعة ثياب. [cin_tenn]"
+     ]
+    ],
+    [
+     "اسمها يعني قشرة",
+     [
+      "في لسان العرب، القرفة هي القشرة، وقرف الشجرة قشرها. وفي معجم أقدم، «المحيط في اللغة» للصاحب بن عباد، القرفة «ضرب من الطيب»، يعني نوع من العطر. [cin_lis]",
+      "وتجهيز القرفة كله تقشير. ينقعون الأغصان في الموية عشان يسهل تقشيرها، ويكشطون القشرة الخارجية، ثم يدلكون الغصن بقضيب نحاس حتى تنفك القشرة الداخلية. [cin_wipo]",
+      "والقشرة ما يلفّها أحد. تلتف لحالها خلال دقايق في الظل. ويحشون اللفّة بقطع قشر صغيرة، حتى تصير عود واحد طوله متر تقريبًا. [cin_aj]"
+     ]
+    ],
+    [
+     "أغلى عود يربّح مقشّره أقل",
+     [
+      "كل ما كان العود أرفع صار أغلى. والأرفع اسمه «ألبا»، وعرضه 6 ملم. [cin_aj]",
+      "مقشّر قرفة في سريلانكا، خبرته 43 سنة، قال للجزيرة عام 2021 إنه يقشّر في اليوم كيلو واحد بس من ألبا، وأجرته عليه 21.5 دولار. ومن النوع الأقل درجة يقشّر قرابة 5 كيلو، وأجرة الكيلو 12.5 دولار. يعني أجرته في يوم ألبا قرابة ثلث أجرته في يوم النوع الثاني. [cin_aj]",
+      "وصاحب الشركة اللي يشتغل فيها يقول إن المقشّرين المتمرسين صاروا قليلين، لأن الشباب يفضلون شغل المكاتب. [cin_aj]"
+     ]
+    ],
+    [
+     "في العطر، شوي منها يكفي",
+     [
+      "خبير المواد العطرية Arctander، في كتابه من عام 1960، يقول إن أقل من 1٪ من زيتها في التركيبة يعطي دفا وحلاوة، ويخلي الريحة تنتشر بقوة. ويقول إن خلطها مع اللبان معروف ومستخدم كثير. [cin_arc]",
+      "ودار Diptyque الفرنسية حطت القرفة في أول عطر خفيف لها (أو دو تواليت)، واسمه L'Eau، عام 1968، ومعها الجيرانيوم والقرنفل والزنجبيل. [cin_dip]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "كيف أعرف القرفة السيلانية من الصينية؟",
+     "شف طرف العود. السيلانية، يعني قرفة سريلانكا، طبقات رقيقة كثيرة ملفوفة داخل بعض، مثل سيجار مقصوص. والصينية، واسمها الكاسيا، طبقة سميكة ملفوفة. [cin_bfr] وتجي هي الثانية من فيتنام وإندونيسيا. [cin_aj] أما المطحونة فصعب تفرّقها بعينك، إلا إذا مكتوب على العلبة إنها سيلانية. [cin_bfr]"
+    ],
+    [
+     "هل ريحتهم تختلف؟",
+     "إيه. دراسة من 2026 قارنت قرفة سيلانية بنوعين من الصين: السيلانية طلعت أحلى وأقرب للحمضيات والزهور، وواحد من الصينيين كان بهاره أقوى، والثاني فيه برودة. [cin_wei]"
+    ],
+    [
+     "زيت ورق القرفة مثل زيت قشرتها؟",
+     "لا، مع إنهم من نفس الشجرة. زيت الورق أخشن وقريب من ريحة القرنفل، وما فيه غنى زيت القشرة. [cin_arcl]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "الهيل",
+     "lexicon/cardamom"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Cinnamon: The Bark That Became Perfume | Notat",
+   "desc": "Birds were said to gather it, and Ibn Battuta found it in heaps on a beach. What its Arabic name means and how to tell Ceylon from Chinese.",
+   "alt": "Cinnamon sticks",
+   "short": "Cinnamon is the inner bark of a tree of the laurel family, Cinnamomum verum, native to Sri Lanka. [cin_kew] It is peeled, curls up on itself and is dried into sticks. [cin_aj] Its yellow oil is sweet, spicy and warm, ending dry and powdery. [cin_arc] Chinese cinnamon is different: its stick is one thick layer, not many fine ones. [cin_bfr]",
+   "scent": "A sweet, warm spice that ends dry and powdery [cin_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "From the southern coffee pot to perfume",
+     [
+      "Coffee in the south of Saudi Arabia is light in colour and full of spices. Along with coffee beans and cardamom it takes ginger, cinnamon, fennel, cloves and saffron. [cin_saud]",
+      "Most cinnamon in the country is probably not from Sri Lanka. In 2024, three quarters of the value of Saudi cinnamon imports came from China, and only about 3% from Sri Lanka. [cin_oec]",
+      "Cinnamon was also a perfume in the Hijaz. The English traveller Richard Burton reached Madinah in 1853 and wrote that its women loved strong perfumes, among them musk, ambergris, oud, attar of rose, jasmine oil and extract of cinnamon. [cin_burt]"
+     ]
+    ],
+    [
+     "The tale of the birds that gather cinnamon",
+     [
+      "Herodotus, the ancient Greek historian, passed on a strange tale: large birds carry cinnamon sticks to nests on mountains no one can climb. The Arabs, he says, leave big pieces of meat nearby. The birds carry the meat up, the nest breaks under the weight, and the Arabs pick the cinnamon up from the ground. [cin_her]",
+      "Later the Roman writer Pliny said such tales were made up to raise the price. [cin_pli]",
+      "Ibn Battuta saw something else. In the fourteenth century he landed on the coast of Ceylon, today's Sri Lanka, and found cinnamon wood in heaps on the shore, washed down by torrents. Merchants from Malabar, in India, carried it off for free, giving the local king only some clothes as a present. [cin_tenn]"
+     ]
+    ],
+    [
+     "Its Arabic name means bark",
+     [
+      "In Lisan al-Arab, the great Arabic dictionary, qirfa is a peel, and the qirf of a tree is its bark. An older dictionary, al-Muhit fi al-Lugha by al-Sahib ibn Abbad, calls qirfa “a kind of perfume”. [cin_lis]",
+      "Making cinnamon is all peeling. Branches are soaked in water to make peeling easier, the outer bark is scraped off, and the branch is rubbed with a brass rod until the inner bark comes loose. [cin_wipo]",
+      "Nobody rolls the bark. Left in the shade, it curls by itself within minutes. It is stuffed with small pieces of the same bark until it makes one stick about a metre long. [cin_aj]"
+     ]
+    ],
+    [
+     "The dearest stick earns its peeler less",
+     [
+      "The thinner the stick, the higher its price. The thinnest is called Alba and measures 6 mm across. [cin_aj]",
+      "A Sri Lankan peeler with 43 years of experience told Al Jazeera in 2021 that in a full day he peels just one kilo of Alba, which earns him $21.5. Of a lower grade he peels about 5 kilos, at $12.5 a kilo. So a day of Alba earns him about a third of a day on the other. [cin_aj]",
+      "The owner of the company he works for says skilled peelers have become hard to find, because young people prefer office work. [cin_aj]"
+     ]
+    ],
+    [
+     "In perfume, a little is enough",
+     [
+      "Arctander, an expert on perfume materials, says in his 1960 book that less than 1% of its oil in a composition brings warmth and sweetness and makes the smell spread strongly. Pairing it with frankincense, he adds, is well known and often done. [cin_arc]",
+      "The French house Diptyque used cinnamon in its first eau de toilette, L'Eau, in 1968, with geranium, clove and ginger. [cin_dip]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do I tell Ceylon cinnamon from Chinese?",
+     "Look at the end of the stick. Ceylon, meaning Sri Lankan, is many fine layers rolled inside one another, like a cut cigar. Chinese, also called cassia, is one thick layer, rolled. [cin_bfr] It comes from Vietnam and Indonesia too. [cin_aj] Once ground, they are hard to tell apart unless the pack says Ceylon. [cin_bfr]"
+    ],
+    [
+     "Do they smell different?",
+     "Yes. A 2026 study compared Ceylon cinnamon with two kinds from China: Ceylon came out sweeter and closer to citrus and flowers, one Chinese kind was spicier, and the other had a coolness. [cin_wei]"
+    ],
+    [
+     "Is cinnamon leaf oil the same as bark oil?",
+     "No, though both come from one tree. The leaf oil is harsher, close to clove, and lacks the richness of the bark oil. [cin_arcl]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Cardamom",
+     "lexicon/cardamom"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "clove": {
+  "srcs": [
+   "clo_gen",
+   "clo_pro",
+   "clo_arc",
+   "clo_saud",
+   "clo_bur",
+   "clo_rob",
+   "clo_kam",
+   "clo_pha",
+   "clo_lis",
+   "clo_zaw",
+   "clo_car",
+   "clo_cur",
+   "clo_pem",
+   "clo_mig",
+   "clo_shi",
+   "clo_pie",
+   "clo_leaf"
+  ],
+  "origin": [
+   "جزر الملوك، شرق إندونيسيا [clo_gen]",
+   "Maluku Islands, eastern Indonesia [clo_gen]"
+  ],
+  "ar": {
+   "title": "القرنفل: زهرة ما لحقت تفتح | معجم نوتات",
+   "desc": "مسمار القرنفل زهرة انقطفت قبل ما تفتح. ليش يذكّر بعض الناس بعيادة الأسنان، ووين جا في شعر امرئ القيس، وكيف وصل زنجبار.",
+   "alt": "براعم قرنفل بنية مجففة",
+   "short": "القرنفل برعم زهرة، ينقطف قبل ما يفتح وينشف في الشمس. شجرته دائمة الخضرة اسمها العلمي Syzygium aromaticum، وأصلها من جزر الملوك في شرق إندونيسيا. [clo_gen] ويطلّعون من براعمه الناشفة زيت حار وحلو، أوله فاكهي ومنعش. [clo_arc] يدخل في عطور الورد والكارنيشن والعطور الشرقية، ويعطيها دفا وعمق. [clo_arc]",
+   "scent": "بهار حلو، أوله فاكهي ومنعش [clo_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة من الدلة، وريحة من عيادة الأسنان",
+     [
+      "يمكن تعرف القرنفل من فنجال القهوة. ينضاف للقهوة السعودية مع الزعفران، وفي الجنوب يجي معه الزنجبيل والقرفة والكراويا. [clo_saud]",
+      "والعادة قديمة. الرحالة بوركهارت كتب عن الحجاز قبل قرابة 200 سنة إن القهوة في البيوت نادر تنشرب بدون هيل أو قرنفل. [clo_bur]",
+      "وفيه ناس تذكّرهم ريحته بشي ثاني: كرسي طبيب الأسنان. مادة اليوجينول، اللي تعطي القرنفل ريحته، تدخل في حشوات الأسنان المؤقتة. [clo_kam] باحثين خلّوا مجموعتين يشمّونها: اللي يخافون من طبيب الأسنان قالوا ريحتها مزعجة، وردة فعل أجسامهم كانت في الغالب خوف وغضب وقرف. واللي ما يخافون قالوا ريحتها حلوة. [clo_rob]"
+     ]
+    ],
+    [
+     "مسمار؟ لا، زهرة مقفولة",
+     [
+      "شف حبة القرنفل زين. الراس المدوّر بتلات ملفوفة على بعض، والأسنان الأربعة حوله هي الكاس اللي يحضنها. [clo_pha]",
+      "البرعم ياخذ من 6 إلى 8 شهور على الشجرة، ووقت قطفه المناسب أيام قليلة. القاطف يطلع الشجرة بسلة وحبل، ويرجع لنفس الشجرة من 3 إلى 8 مرات في الموسم. [clo_pro] وإذا نشف البرعم بقى ثلث وزنه. [clo_pro]",
+      "وعندك تجربة في البيت: اضغط الحبة بظفرك. الحبة الزينة يطلع زيتها على طول، والضعيفة تكون أنحف ولونها باهت. وخذه حب، لأن المطحون كانوا يخلطونه زمان بعيدان الشجرة، وهي أقل زيت. [clo_pha]"
+     ]
+    ],
+    [
+     "وش كان يقصد امرؤ القيس؟",
+     [
+      "في معلقته يقول امرؤ القيس عن حبيبتين: «إذا قامتا تضوّع المسك منهما، نسيم الصبا جاءت بريّا القرنفل». يعني إذا قامت الثنتين فاحت منهم ريحة المسك، مثل هوا الشرق إذا مرّ على قرنفل وجاب ريحته. [clo_zaw]",
+      "بس أي قرنفل؟ «لسان العرب» يقول إنه شجر هندي، مو من نبات أرض العرب، ويستشهد بهالبيت نفسه. وقاموس «محيط المحيط» يقول لا، يقصد ورد القرنفل اللي يكثر في بساتين الشام، أحمر أو أبيض، واسمه اليوم الكارنيشن. [clo_lis] ما نقدر نحكم بينهم.",
+      "وفيه شي يقرّب بينهم: بعض أصناف الكارنيشن فيها اليوجينول نفسه، فتطلع ريحتها قريبة من البهار. لكن أغلب أصناف اليوم راحت منها هالريحة. [clo_car]"
+     ]
+    ],
+    [
+     "من جزر صغيرة إلى زنجبار",
+     [
+      "مرجع من 1879 ينقل إن شجرته أصلها من خمس جزر صغيرة بس. ولما سيطر عليها الهولنديين في القرن السابع عشر قلعوا الشجر من جزره الأصلية، وكانوا يرسلون حملات تدوّر أي شتلة طلعت لحالها، عشان يبقى البيع في يدهم. [clo_pha]",
+      "وفي 1770 قدر الفرنسي بوافر يهرّب الشجرة إلى موريشيوس. [clo_pha] أما زنجبار فدخلها القرنفل في 1822 على يد السلطنة العمانية، حسب دراسة عن أهل جزيرة بمبا. [clo_pem] ومرجع 1879 يقول إنه وصلها قبل، في آخر القرن الثامن عشر. [clo_pha]",
+      "وللقصة وجه ثاني: مزارع القرنفل على ساحل شرق أفريقيا اشتغل فيها ناس مستعبدين. [clo_mig]",
+      "وفي قرية من قرى بمبا درسوها باحثين، الناس يعتمدون كثير على القرنفل، وسعره في طلوع من 2010. ونكتتهم اليوم: القرنفل يخلّي حتى الكلاب أغنياء. [clo_pem]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "حوالي سنة 200م",
+        "كتاب صيني يذكر إن وزراء الإمبراطور يحطّون القرنفل في أفواههم قبل ما يكلمونه، عشان تطيب ريحتها. [clo_cur]"
+       ],
+       [
+        "بين سنة 900 و1100م",
+        "حبة قرنفل متفحّمة بقت في ميناء مانتاي القديم في سريلانكا. [clo_cur]"
+       ],
+       [
+        "سنة 1495م",
+        "سفينة ملك الدنمارك تغرق ومعها قرنفل، ولقوه الباحثين في حطامها. [clo_shi]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وين يروح القرنفل؟",
+     [
+      "أغلبه ما يروح للقدور ولا للعطور. مرجع عن نباتات جنوب شرق آسيا، أرقامه من آخر التسعينات، يقول إن أكثر من 90٪ منه يدخل في سجاير إندونيسية ينخلط تبغها بالقرنفل، اسمها كريتك. والاسم من صوت الطقطقة وهي تحترق. [clo_pro]",
+      "وفي العطور له خلطة مشهورة من القرن التاسع عشر اسمها رونديليتيا، أساسها قرنفل مع لافندر. [clo_pie] وإذا بغى صانع العطر ريحة الكارنيشن ركّبها بالقرنفل ومواد ثانية. ويعطي ريحة الورد عمق. [clo_arc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش العطور اللي فيها مادة القرنفل؟",
+     "مراجعة علمية من 2012 تذكر عطرين من إيف سان لوران فيهم اليوجينول، المادة اللي تعطي القرنفل ريحته: أوبيوم وكوروس. وجود المادة ما يعني إن ريحة القرنفل واضحة فيهم. [clo_kam]"
+    ],
+    [
+     "وش الفرق بين زيت البراعم وزيت ورق الشجرة؟",
+     "زيت البراعم أحلى، وفيه لمسة فاكهية. [clo_arc] وزيت الورق الخام أخشن وأنشف، وفيه ريحة تشبه الخبز المحروق، وأغلبه يروح للمصانع عشان ياخذون منه اليوجينول. [clo_leaf]"
+    ],
+    [
+     "هل ينزرع القرنفل في السعودية؟",
+     "جوّ أغلب مناطقنا صعب عليه. شجرته تحتاج أكثر من 1500 ملم مطر في السنة، وتتعب من العطش، وأغلب زراعتها في جزر حارة. [clo_pro]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الهيل",
+     "lexicon/cardamom"
+    ],
+    [
+     "من المعجم",
+     "اللافندر",
+     "lexicon/lavender"
+    ],
+    [
+     "من المعجم",
+     "القهوة",
+     "lexicon/coffee"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Clove: A Flower That Never Opened | Notat",
+   "desc": "A clove is a flower picked before it opens. Why it reminds some people of the dentist, where it sits in old Arabic poetry, and how it reached Zanzibar.",
+   "alt": "Dried brown clove buds",
+   "short": "A clove is a closed flower bud, picked before it opens and dried in the sun. Its evergreen tree, Syzygium aromaticum, comes from the Maluku Islands in eastern Indonesia. [clo_gen] The dried buds are distilled into a hot, sweet oil with a fruity, fresh start. [clo_arc] It adds warmth and depth to rose, carnation and oriental perfumes. [clo_arc]",
+   "scent": "A sweet spice with a fruity, fresh start [clo_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell from the coffee pot, and from the dentist",
+     [
+      "You may know clove from a cup of coffee. It goes into Saudi coffee with saffron, and in the south it is joined by ginger, cinnamon and caraway. [clo_saud]",
+      "The habit is old. The traveller Burckhardt wrote of the Hejaz some 200 years ago that coffee in homes was rarely drunk without cardamom or cloves. [clo_bur]",
+      "For some people the smell recalls something else: the dentist's chair. Eugenol, the compound that gives clove its smell, goes into temporary dental fillings. [clo_kam] Researchers had two groups smell it. Those afraid of the dentist found it unpleasant, and their bodies reacted mostly with fear, anger and disgust. Those who were not afraid found it pleasant. [clo_rob]"
+     ]
+    ],
+    [
+     "A nail? No, a closed flower",
+     [
+      "Look closely at a clove. The round head is petals folded over one another, and the four teeth around it are the cup that holds them. [clo_pha]",
+      "The bud takes 6 to 8 months on the tree, and the right moment to pick it lasts only a few days. The picker climbs with a basket and rope, and returns to the same tree 3 to 8 times a season. [clo_pro] Once dry, the bud keeps a third of its weight. [clo_pro]",
+      "Here is a test for home: press a clove with your nail. A good one gives up its oil at once; a poor one is thinner and duller. Buy it whole, since ground clove used to be mixed with the tree's stalks, which hold less oil. [clo_pha]"
+     ]
+    ],
+    [
+     "What did Imru' al-Qays mean?",
+     [
+      "In his famous ode the pre-Islamic poet Imru' al-Qays says of two women he loved that when they rise, musk spreads from them like an east breeze carrying the scent of qaranful, the Arabic word for clove. [clo_zaw]",
+      "But which qaranful? The classical dictionary Lisan al-Arab says an Indian tree, not a plant of Arab lands, and quotes this very verse. The dictionary Muhit al-Muhit says no, he means the garden flower common in the Levant, red or white: the carnation. [clo_lis] We cannot settle it.",
+      "One thing does bring them close: some carnations contain eugenol too, so they smell close to the spice. Most of today's varieties have lost that scent. [clo_car]"
+     ]
+    ],
+    [
+     "From small islands to Zanzibar",
+     [
+      "A reference book of 1879 reports that the tree was native to just five small islands. When the Dutch took control of them in the 17th century they uprooted the trees on their home islands, and sent out parties to look for any seedling that had come up by itself, so that the trade stayed in their hands. [clo_pha]",
+      "In 1770 the Frenchman Poivre managed to slip the tree out to Mauritius. [clo_pha] Clove came to Zanzibar in 1822 through the Omani Sultanate, according to a study of people on the island of Pemba. [clo_pem] The 1879 book puts its arrival earlier, at the end of the 18th century. [clo_pha]",
+      "The story has another side: enslaved people worked the clove plantations of the East African coast. [clo_mig]",
+      "In a Pemba village that researchers studied, people rely heavily on cloves, whose price has climbed since 2010. Their joke today: cloves can make even dogs rich. [clo_pem]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "About 200 CE",
+        "A Chinese book says the emperor's ministers sucked cloves before speaking to him, to sweeten their breath. [clo_cur]"
+       ],
+       [
+        "900 to 1100 CE",
+        "A charred clove was left behind in the old port of Mantai in Sri Lanka. [clo_cur]"
+       ],
+       [
+        "1495",
+        "The King of Denmark's ship sinks with cloves on board; researchers found them in the wreck. [clo_shi]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Where do the cloves go?",
+     [
+      "Most of it does not go to kitchens or perfume. A reference work on South-East Asian plants, with figures from the late 1990s, says more than 90% goes into Indonesian cigarettes called kretek, whose tobacco is mixed with clove. The name comes from the crackle as they burn. [clo_pro]",
+      "Perfumery has a famous blend from the 19th century called Rondeletia, built on clove and lavender. [clo_pie] When perfumers want the smell of carnation they build it from clove and other materials. It also gives rose more depth. [clo_arc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which perfumes contain the clove compound?",
+     "A scientific review of 2012 names two by Yves Saint Laurent that contain eugenol, the compound that gives clove its smell: Opium and Kouros. That does not mean clove stands out in them. [clo_kam]"
+    ],
+    [
+     "How do bud oil and leaf oil differ?",
+     "Bud oil is sweeter, with a fruity touch. [clo_arc] Crude leaf oil is harsher and drier, with something of burnt bread, and most of it goes to factories that extract eugenol from it. [clo_leaf]"
+    ],
+    [
+     "Can clove be grown in Saudi Arabia?",
+     "Most of the country is a hard climate for it. The tree needs more than 1500 mm of rain a year, copes badly with drought, and is mostly grown on hot islands. [clo_pro]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Cardamom",
+     "lexicon/cardamom"
+    ],
+    [
+     "From the lexicon",
+     "Lavender",
+     "lexicon/lavender"
+    ],
+    [
+     "From the lexicon",
+     "Coffee",
+     "lexicon/coffee"
     ]
    ]
   },

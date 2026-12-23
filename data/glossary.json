@@ -1765,6 +1765,58 @@
   }
  },
  {
+  "id": "cinnamon",
+  "t": "القرفة",
+  "lat": "Cinnamon",
+  "d": "القشرة الداخلية لشجرة من عايلة الغار، يتقطر منها زيت بهاري حلو ودافي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cinnamomum verum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463752-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ceylon Cinnamon Bark Oil",
+    "https://arctanderonline.com/material/ARC-0113"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cinnamon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cinnamomum verum",
+   "part": "القشرة الداخلية",
+   "origin": "سريلانكا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "clove",
+  "t": "القرنفل",
+  "lat": "Clove",
+  "d": "براعم زهر مجففة من شجرة موطنها جزر الملوك في إندونيسيا، يتقطر منها زيت بهاري حلو.",
+  "src": [
+   [
+    "Ouadi et al. (2022), The clove genome, Communications Biology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271057/"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Clove Bud Oil",
+    "https://arctanderonline.com/material/ARC-0123"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/clove.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Syzygium aromaticum",
+   "part": "برعم الزهرة",
+   "origin": "جزر الملوك، شرق إندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coffee",
   "t": "القهوة",
   "lat": "Coffee",
@@ -1838,6 +1890,32 @@
    "sci": "Ocimum basilicum",
    "part": "القمم المزهرة والأوراق",
    "origin": "آسيا المدارية وشبه المدارية لين شمال أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tarragon",
+  "t": "الطرخون",
+  "lat": "Tarragon",
+  "d": "عشبة من جنس الشيح، يتقطر منها زيت حلو يشبه اليانسون وفيه خضرة ولمسة كرفس.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia dracunculus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307848-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Estragon Oil",
+    "https://arctanderonline.com/material/ARC-0160"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tarragon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia dracunculus",
+   "part": "الورق والسيقان",
+   "origin": "المناطق المعتدلة في نصف الكرة الشمالي لين جبال المناطق الاستوائية",
    "steps": [],
    "src": []
   }
@@ -1968,6 +2046,36 @@
    "sci": "Salvia rosmarinus",
    "part": "الأغصان المورقة",
    "origin": "حوض البحر المتوسط",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "galbanum",
+  "t": "القنة (الجالبانوم)",
+  "lat": "Galbanum",
+  "d": "صمغ عطري من نبتة برية في إيران، ويتقطّر منه زيت ريحته خضراء ومرّة وترابية.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ferula gummosa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842298-1"
+   ],
+   [
+    "Robertet (perfume house): Galbanum oil",
+    "https://matieres-premieres.robertet.com/galbanum-oil"
+   ],
+   [
+    "ScenTree (perfumery database): Galbanum oil",
+    "https://www.scentree.co/en/Galbanum_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/galbanum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ferula gummosa",
+   "part": "الصمغ اللي داخل الساق والجذر",
+   "origin": "من تركمانستان إلى شمال ووسط إيران",
    "steps": [],
    "src": []
   }
@@ -2158,6 +2266,32 @@
    "sci": "Helichrysum italicum",
    "part": "القمم المزهرة",
    "origin": "بلدان حول البحر المتوسط",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "violet-leaf",
+  "t": "ورق البنفسج",
+  "lat": "Violet leaf",
+  "d": "ورق نبتة البنفسج العطري، تُستخرج منه خلاصة خضراء ريحتها مائية تشبه الخيار.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Viola odorata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868828-1"
+   ],
+   [
+    "ScenTree (perfumery database): Violet leaf absolute",
+    "https://www.scentree.co/en/Violet_leaf_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/violet-leaf.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Viola odorata",
+   "part": "الورق",
+   "origin": "من أوروبا إلى إيران وشمال غرب أفريقيا",
    "steps": [],
    "src": []
   }

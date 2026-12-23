@@ -208,19 +208,19 @@
 "2026-12-23"
 ],
 "ingredients|ar": [
-"5f7b82589bfb64346289687020e463b2",
+"36e6ef95a0b04ffccc311509c6f6380b",
 "2026-12-23"
 ],
 "ingredients|en": [
-"b9752eae05f4fc4d574fbc6c0ce526cd",
+"a864af73f41801b058ed655602780d32",
 "2026-12-23"
 ],
 "ingredients|es": [
-"2597a5a5a5a04af2231826c42268633b",
+"c060778900143cbdde32106a51eda0c7",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"20c5d8c1ecc8442c31cf6207a10d27ac",
+"8d19d7e6e99d60d9ab5bf41a20ebc3a6",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -463,6 +463,22 @@
 "4f3c4218dc4aeb65b0bd845127909881",
 "2026-12-22"
 ],
+"lexicon/cinnamon|ar": [
+"a85a2758bf05cbc65c10c2d75c875af6",
+"2026-12-23"
+],
+"lexicon/cinnamon|en": [
+"686a687c6a6b257eca88f6dd9cb7614c",
+"2026-12-23"
+],
+"lexicon/cinnamon|es": [
+"12e06c4ad6dd5dc65117e540333e6ffb",
+"2026-12-23"
+],
+"lexicon/cinnamon|fr": [
+"abaac24b6e00508acb1253cd1b33e216",
+"2026-12-23"
+],
 "lexicon/citronella|ar": [
 "951b754405162e1559a6a25dc6151597",
 "2026-12-23"
@@ -493,6 +509,22 @@
 ],
 "lexicon/clary-sage|fr": [
 "8c9ee9a4c42d3958b112e7fdc9415074",
+"2026-12-23"
+],
+"lexicon/clove|ar": [
+"dc997a91957e18646e7a0f1bacc90ecd",
+"2026-12-23"
+],
+"lexicon/clove|en": [
+"eb054763cc72d382f5a44c2589ddf249",
+"2026-12-23"
+],
+"lexicon/clove|es": [
+"e1c23a954a3d9ff48664689f3ffd6e69",
+"2026-12-23"
+],
+"lexicon/clove|fr": [
+"d88b4a8cf589400782dd828d5c73260f",
 "2026-12-23"
 ],
 "lexicon/coffee|ar": [
@@ -621,6 +653,22 @@
 ],
 "lexicon/galaxolide|fr": [
 "daba96e27183d91c82e7d17c9f0abfe6",
+"2026-12-23"
+],
+"lexicon/galbanum|ar": [
+"9018f75cd3e0f782361176a8c85e9b40",
+"2026-12-23"
+],
+"lexicon/galbanum|en": [
+"144ad54d7c344101cd644d95feb82d50",
+"2026-12-23"
+],
+"lexicon/galbanum|es": [
+"c7c1d63c359905b9a481c0429a10ec7b",
+"2026-12-23"
+],
+"lexicon/galbanum|fr": [
+"19d6d202882da53ce21e66a69e905f75",
 "2026-12-23"
 ],
 "lexicon/geranium|ar": [
@@ -872,11 +920,11 @@
 "2026-12-23"
 ],
 "lexicon/linalool|es": [
-"500096aa06e32f776929b559fcbe05d7",
+"7ed9aa44edb9718485940737f1492587",
 "2026-12-23"
 ],
 "lexicon/linalool|fr": [
-"520572370f28a04fa63b43ab208748dc",
+"7a25a14035ea4cf358af5bd9659218a7",
 "2026-12-23"
 ],
 "lexicon/luban|ar": [
@@ -1343,6 +1391,22 @@
 "20c664acfb9538b83cd1b692efcc74e9",
 "2026-12-23"
 ],
+"lexicon/tarragon|ar": [
+"edc536ba44fc2173991c7ceb91046540",
+"2026-12-23"
+],
+"lexicon/tarragon|en": [
+"80e4d8e760a4860791a02c2cd3f007b2",
+"2026-12-23"
+],
+"lexicon/tarragon|es": [
+"eb66501a8937ac537818b4dd91ac3986",
+"2026-12-23"
+],
+"lexicon/tarragon|fr": [
+"d17f3d21a4c60cdfee76a8593efc8714",
+"2026-12-23"
+],
 "lexicon/tea|ar": [
 "caf871e7cf5bbbd0a4b1c702cabb8669",
 "2026-12-23"
@@ -1439,6 +1503,22 @@
 "f507318126261aa78dd94433db6f3544",
 "2026-12-22"
 ],
+"lexicon/violet-leaf|ar": [
+"9110314d93be16fdf53dcf685959102f",
+"2026-12-23"
+],
+"lexicon/violet-leaf|en": [
+"b39b5dfbb3a933897a5f1dcdebd43183",
+"2026-12-23"
+],
+"lexicon/violet-leaf|es": [
+"96dbaa5190bceaebea304e43fd6af41a",
+"2026-12-23"
+],
+"lexicon/violet-leaf|fr": [
+"902ca0dfbf79d950426d5d75dff6ca27",
+"2026-12-23"
+],
 "lexicon/ylang|ar": [
 "96b72ade9bc3ef70c358267b2f06990e",
 "2026-12-23"
@@ -1472,19 +1552,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"1a4b26b8613aceed1bfd6e24b199bcd7",
+"4d06c46c8385b0f03bdbd2d01cc470bb",
 "2026-12-23"
 ],
 "lexicon|en": [
-"2bf131cd6d35869890fe17150a5e5494",
+"f28d55b6cb1b378fc142c0b8541b73f4",
 "2026-12-23"
 ],
 "lexicon|es": [
-"8afcc98910527ffbc9951a368857843d",
+"0a64cf67f2cfab998709e71e033801ef",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"a8ba8fbf7992116ef51928f7e57ebe5e",
+"3d94375006cb4b0570d2aa01494cfb98",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1696,19 +1776,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"5621dc56171db552ad84a07c6a1d9f27",
+"71fb79619c45ea2e39e26efb72561ebd",
 "2026-12-23"
 ],
 "news|en": [
-"01c17c8aa8efbdcc8e79c787a8008372",
+"aacd6d5dc9f4c87e8496c908276688df",
 "2026-12-23"
 ],
 "news|es": [
-"39a2389205a1bfda10900de3b9d17e74",
+"6ea5a0704d5d14326d472d296aa31b30",
 "2026-12-23"
 ],
 "news|fr": [
-"daf35ef7a7046701bfd14ab5e0bdee19",
+"3df7f4caccbe2d96ed8062542f1291ca",
 "2026-12-23"
 ],
 "oud-index|ar": [

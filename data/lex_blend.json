@@ -565,5 +565,50 @@
    "اسمي جاي من خشب العود، وأنا مو عود",
    "Named after oud wood, but I'm not oud"
   ]
+ },
+ {
+  "id": "tarragon",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "قالوا إني أنبت من بذرة كتان في فجلة",
+   "They said I sprout from flax in radish"
+  ]
+ },
+ {
+  "id": "galbanum",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "صمغ ريحته خضراء، ويلصق الأحجار الكريمة",
+   "A green-smelling gum that also glues gemstones"
+  ]
+ },
+ {
+  "id": "violet-leaf",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرتي مشهورة، والعطر ياخذ مني شي ثاني",
+   "My flower is famous; perfume takes something else"
+  ]
+ },
+ {
+  "id": "cinnamon",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "قالوا إن الطيور تبني مني أعشاشها",
+   "They said birds built nests out of me"
+  ]
+ },
+ {
+  "id": "clove",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرة انقطفت قبل ما تفتح",
+   "A flower picked before it could open"
+  ]
  }
 ]
