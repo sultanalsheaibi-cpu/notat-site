@@ -8,6 +8,7 @@ import sys
 import tarfile
 
 MEDIA = {'.jpg', '.webp', '.png', '.woff2', '.ttf', '.pdf'}
+ROOT_TYPES = MEDIA | {'.html', '.txt', '.xml', '.json', '.svg', '.ico'}
 PRIVATE_DIRS = {'src', 'data', 'data_en', 'worker', 'node_modules'}
 ROOT_FILES = {'_headers', '540a7d405e126c51d324716c190e79bb.txt', 'robots.txt', 'llms.txt', 'sitemap.xml', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'icon-192.png', *(f'search-{x}.json' for x in ('ar', 'en', 'es', 'fr'))}
 DRAFTS = {'lexicon-draft.html', 'en/lexicon-draft.html'}
@@ -20,11 +21,11 @@ def should_copy(name):
     if any(part.startswith('.') for part in p.parts) or name in DRAFTS:
         return False
     if len(p.parts) == 1:
-        return p.suffix == '.html' or name in ROOT_FILES
+        return p.suffix in ROOT_TYPES or name in ROOT_FILES
     if p.parts[0] in PRIVATE_DIRS:
         return False
     if p.parts[0] == 'assets':
-        return p.suffix in MEDIA or name in RUNTIME
+        return True
     return p.suffix == '.html'
 
 
