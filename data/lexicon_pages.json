@@ -7180,6 +7180,90 @@
   "ebr_em": [
    "Emter et al. (2024), The trilogy of human musk receptors, Chemical Senses",
    "https://doi.org/10.1093/chemse/bjae015"
+  ],
+  "tol_gre": [
+   "Greenish, A Text Book of Materia Medica: Balsam of Tolu",
+   "https://chestofbooks.com/health/materia-medica-drugs/Textbook-Materia-Medica/Balsam-Of-Tolu-Balsamum-Tolutanum.html"
+  ],
+  "tol_kew": [
+   "Kew, Plants of the World Online: Myroxylon balsamum (read through GBIF)",
+   "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Myroxylon%20balsamum"
+  ],
+  "tol_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tolu Balsam, pp. 444-446",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  "tol_mec": [
+   "Alanazi et al. (2026), Commiphora gileadensis: A Comparative Review, Pharmaceuticals",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13028649/fullTextXML"
+  ],
+  "tol_lis": [
+   "Lisan al-Arab, entry بشم (The Arabic Lexicon)",
+   "https://arabiclexicon.hawramani.com/%D8%A8%D8%B4%D9%85/"
+  ],
+  "tol_pha": [
+   "Flückiger and Hanbury, Pharmacographia (1879): Balsamum Tolutanum",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "tol_sc": [
+   "ScenTree (perfumery database): Tolu balsam resinoid",
+   "https://www.scentree.co/en/Tolu_balsam_resinoid.html"
+  ],
+  "tol_cw": [
+   "Brian Clegg, Toluene, Chemistry World podcast (Royal Society of Chemistry)",
+   "https://www.chemistryworld.com/podcasts/toluene/9127.article"
+  ],
+  "tol_pp": [
+   "Première Peau (perfume house), glossary: Tolu Balsam",
+   "https://premierepeau.com/pages/glossary-terms/tolu-balsam"
+  ],
+  "tol_ff": [
+   "Ffern (perfume house), ingredients: Tolu balsam",
+   "https://ffern.co/ingredients/tolu-balsam"
+  ],
+  "tol_si": [
+   "Smithsonian, National Museum of American History: Colgan's Violet Chips Tin",
+   "https://si.edu/object/colgans-violet-chips-tin%3Anmah_1379421"
+  ],
+  "tol_fit": [
+   "Discover Indiana (public history): Fitch's Tolu Chewing Gum Factory",
+   "https://publichistory.iupui.edu/items/show/595"
+  ],
+  "tol_wb": [
+   "WBKR (Kentucky radio station): flavored chewing gum was invented in Kentucky",
+   "https://wbkr.com/flavored-chewing-gum-invented-ky/"
+  ],
+  "tol_iu": [
+   "IUCN Red List status of Myroxylon balsamum (read through GBIF)",
+   "https://api.gbif.org/v1/species/5357190/iucnRedListCategory"
+  ],
+  "tol_pie": [
+   "Piesse, The Art of Perfumery (1857): Indian, or Yellow Pastils",
+   "https://www.gutenberg.org/cache/epub/16378/pg16378.txt"
+  ],
+  "tol_con": [
+   "Herrero-Jáuregui et al. (2013), Assessing the extent of \"conflict of use\" in multipurpose tropical forest trees: a regional view, Journal of Environmental Management (abstract)",
+   "https://doi.org/10.1016/j.jenvman.2013.08.044"
+  ],
+  "tol_boe": [
+   "Boelens, de Rijke and Haring (1981/82), Studies of some balsamics in perfumery, Perfumer & Flavorist 6",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/04/pf.8152.pdf"
+  ],
+  "tol_oj": [
+   "Ormonde Jayne (perfume house): Tolu Eau de Parfum",
+   "https://ormondejayne.com/en-us/products/tolu-1"
+  ],
+  "tol_sep": [
+   "Sephora Saudi Arabia (seller): Kilian Old Fashioned (in Arabic)",
+   "https://www.sephora.me/sa-ar/p/old-fashioned-eau-de-parfum/P10059630"
+  ],
+  "tol_kin": [
+   "King's American Dispensatory (1898): Balsamum Tolutanum",
+   "https://henriettes-herb.com/eclectic/kings/toluifera-bals.html"
+  ],
+  "tol_hol": [
+   "Holyart (seller): Tolu balsam 1 kg",
+   "https://www.holyart.co.uk/consumable-material-consumables/incenses/tolu-balsam-1-kg"
   ]
  },
  "oud": {
@@ -30601,6 +30685,198 @@
      "From the lexicon",
      "Ambrette",
      "lexicon/ambrette"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "tolu-balsam": {
+  "srcs": [
+   "tol_gre",
+   "tol_kew",
+   "tol_arc",
+   "tol_mec",
+   "tol_lis",
+   "tol_pha",
+   "tol_sc",
+   "tol_cw",
+   "tol_pp",
+   "tol_ff",
+   "tol_si",
+   "tol_fit",
+   "tol_wb",
+   "tol_iu",
+   "tol_pie",
+   "tol_con",
+   "tol_boe",
+   "tol_oj",
+   "tol_sep",
+   "tol_kin",
+   "tol_hol"
+  ],
+  "origin": [
+   "من المكسيك إلى أمريكا الجنوبية [tol_kew]",
+   "From Mexico to South America [tol_kew]"
+  ],
+  "ar": {
+   "title": "بلسم التولو: ريحة حلوة من جرح شجرة | معجم نوتات",
+   "desc": "بلسم التولو راتنج عطري من كولومبيا، ريحته قرفة وفانيلا. مين قارنه ببلسم مكة، ووش علاقته بمذيب البوية والعلك، وفرقه عن بلسم البيرو.",
+   "alt": "قطع من بلسم التولو، راتنج بني ذهبي",
+   "short": "بلسم التولو راتنج، يعني عصارة شجر لزجة تقسى مع الوقت. يطلع من جذع شجرة Myroxylon balsamum إذا انجرح، ويصير قطع بنية. [tol_gre] وأصل الشجرة من المكسيك لين أمريكا الجنوبية. [tol_kew] واسمه من بلدة تولو في كولومبيا. [tol_gre] ريحته حلوة وفيها قرفة ولمسة فانيلا، وصنّاع العطور يستعملونه عشان تثبت الريحة أكثر. [tol_arc]",
+   "scent": "حلو وبلسمي، فيه قرفة ولمسة فانيلا [tol_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "بلسم قارنوه ببلسم مكة",
+     [
+      "بلسم هنا مو بلسم الشعر، هو عصارة شجر ريحتها طيبة. وأول كلام منشور عن بلسم التولو كتبه الطبيب الإسباني Monardes في 1574. قال إن الإسبان يشترونه بسعر غالي، ويشوفونه ما يقل عن بلسم مكة المشهور. [tol_pha]",
+      "و«بلسم مكة» من أسماء البشام، وهو شجر ينبت في منطقة مكة، [tol_mec] وفي لسان العرب إن ريحته طيبة ويتسوّكون فيه. [tol_lis]",
+      "الاثنين اسمهم بلسم، بس الشجرتين مختلفتين. التولو من نفس عايلة الحلبة وحبوب التونكا، [tol_sc] والبشام من عايلة ثانية. [tol_mec]"
+     ]
+    ],
+    [
+     "اسمه وصل لمذيب البوية",
+     [
+      "التولوين مذيب ريحته نفّاذة، يدخل في البويات والأحبار والغراء. واسمه مأخوذ من بلسم التولو. [tol_cw]",
+      "في 1841 سخّن الكيميائي Deville البلسم لين طلع منه هالسايل. [tol_pp] وفيه كيميائي سبقه ولقاه في زيت الصنوبر سنة 1837، لكن الاسم اللي ثبت هو اسم التولو. [tol_cw]",
+      "واليوم أغلب التولوين يطلع مع صناعة بنزين السيارات، مو من الشجر. [tol_cw] يعني إذا قريت Tolu على عطر، فالمقصود البلسم، مو المذيب."
+     ]
+    ],
+    [
+     "جرح مثل حرف V وتحته كوب",
+     [
+      "قشرة الجذع ما فيها قنوات للبلسم. والغالب إن الشجرة تسوي قنوات جديدة في خشبها بعد ما تنجرح. كذا يقول Greenish في كتابه عن المواد النباتية. [tol_gre]",
+      "وبعد 1860 بكم سنة راح John Weir، وهو جامع نباتات لجمعية البستنة الملكية في لندن، لغابة على نهر ماغدالينا في كولومبيا وشاف الشغل بعينه. العمال يجرحون القشرة جرحين مايلين يلتقون مثل حرف V، ويثبّتون تحتهم كوب من القرع الناشف. والجذع الواحد ممكن يكون عليه 20 كوب. [tol_pha]",
+      "ويمر العامل على الشجر كل فترة، ويفضّي الأكواب في أكياس جلد على ظهر حمار. وكانوا يجمعونه 8 شهور في السنة على الأقل، ومع الوقت تتعب الشجرة ويخف ورقها. [tol_pha]",
+      "ودار Ffern للعطور تقول إن بلسمها اليوم تجمعه عوايل في شمال كولومبيا من شجر بري، بجروح صغيرة. [tol_ff]"
+     ]
+    ],
+    [
+     "من العلك إلى البخور",
+     [
+      "قبل أكثر من مية سنة كان فيه علك بنكهة التولو. صاحب صيدلية أمريكي اسمه John Colgan كان يخلط التولو مع سكر بودرة، ويستعمله نكهة لعلك سمّاه Taffy Tolu. [tol_wb] وباعه في معرض شيكاغو العالمي سنة 1893. [tol_si] وأمريكي ثاني اسمه Fitch فتح مصنع علك بالتولو. [tol_fit]",
+      "وفي كتاب عطور من 1857 وصفة أقراص بخور: رطل صندل مطحون، ورطل ونصف جاوي، وربع رطل تولو، ومعها زيوت صندل وقرفة صينية وقرنفل. [tol_pie]"
+     ]
+    ],
+    [
+     "خشب ولا بلسم؟",
+     [
+      "الشجرة مطلوبة مرتين: لخشبها ولبلسمها. ودراسة من 2013 راجعت 336 نوع من شجر الخشب في خمس دول، منها كولومبيا والبيرو. وطلعت شجرة التولو من أكثر أربع أشجار يتعارض فيها طلب الخشب مع فوايدها الثانية. [tol_con] يعني إذا قطعوها عشان الخشب، راح البلسم.",
+      "والبلسم يبي صبر. موقع ScenTree لمواد العطور يقول إن الجمع يبدأ وعمر الشجرة من 20 إلى 30 سنة، لما يصير جذعها عريض. [tol_sc] والخبر الزين إن القائمة الحمراء العالمية للأنواع المهددة تصنّفها «غير مهددة». [tol_iu]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين بلسم التولو وبلسم البيرو؟",
+     "النوع واحد عند علماء النبات، وله صنفين: واحد يعطي التولو وواحد يعطي بلسم البيرو. [tol_sc] وحسب كتاب من 1960، التولو اللي ينباع كله تقريبًا من كولومبيا، [tol_arc] وبلسم البيرو أغلبه من السلفادور، مو من البيرو. [tol_boe] وفي الريحة، البيرو أقرب للكراميل وفيه لمسة حيوانية أكثر. [tol_sc]"
+    ],
+    [
+     "في أي عطر أشم التولو؟",
+     "في عطر اسمه Tolu من دار Ormonde Jayne، ومعه لبان البخور وعنبر وحبوب التونكا. والدار تقول إنه أول عطر مبني على التولو، وإن العطور قبله كان فيها منه كمية صغيرة بس. [tol_oj] وفي السعودية، موقع سيفورا يذكر بلسم التولو في مكونات عطر Old Fashioned من Kilian. [tol_sep]"
+    ],
+    [
+     "هل يستعملونه بخور؟",
+     "متجر Holyart يبيعه بالكيلو في قسم البخور، [tol_hol] وكتاب أمريكي من 1898 يقول إن ريحته طيبة لما ينحرق. [tol_kin] وما لقينا دراسة عن دخانه، ولا لقينا محل في السعودية يبيعه باسمه. وإذا تبي ريحة تشبهه، شمّ الجاوي: كتاب Pharmacographia، وهو مرجع إنجليزي من 1879، يشبّه التولو بالجاوي والفانيلا. [tol_pha]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الجاوي",
+     "lexicon/benzoin"
+    ],
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Tolu Balsam: A Sweet Smell from a Cut Tree | Notat",
+   "desc": "Tolu balsam is a scented resin from Colombia. Who compared it with Mecca's balsam, its link to paint solvent and gum, and how it differs from Peru balsam.",
+   "alt": "Pieces of tolu balsam, a golden brown resin",
+   "short": "Tolu balsam is a resin, a tree sap that hardens. It runs from the cut trunk of Myroxylon balsamum and turns into brown lumps. [tol_gre] The tree is native from Mexico to South America. [tol_kew] The name comes from Tolú, a town on Colombia's coast. [tol_gre] It smells sweet, of cinnamon and a little vanilla, and helps a perfume last. [tol_arc]",
+   "scent": "Sweet and balsamic, with cinnamon and a touch of vanilla [tol_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The balsam compared with Mecca's",
+     [
+      "Balsam here is not hair conditioner; it is a sweet-smelling tree sap. The first published account of tolu balsam is by the Spanish physician Monardes, in 1574. The Spaniards, he said, paid a high price for it and thought it as good as the famous balsam of Mecca. [tol_pha]",
+      "'Balm of Makkah' is one name for bisham, a tree that grows in the Makkah region, [tol_mec] and the classical dictionary Lisan al-Arab says it smells sweet and is used for tooth sticks. [tol_lis]",
+      "Both are balsams, but the trees differ. Tolu belongs to the same family as fenugreek and tonka beans; [tol_sc] bisham belongs to another. [tol_mec]"
+     ]
+    ],
+    [
+     "Its name reached the paint tin",
+     [
+      "Toluene is a sharp-smelling solvent found in paints, inks and glues. It takes its name from tolu balsam. [tol_cw]",
+      "In 1841 the chemist Deville heated the balsam until this liquid came out of it. [tol_pp] Another chemist had already found it in pine oil, in 1837. The name that stayed, though, was tolu's. [tol_cw]",
+      "Today most toluene comes from making petrol, not from trees. [tol_cw] So when a perfume says tolu, it means the balsam, not the solvent."
+     ]
+    ],
+    [
+     "A V-shaped cut with a cup below",
+     [
+      "The bark of the trunk has no ducts to release balsam. The tree probably forms new ones in its wood after it is cut, according to Greenish's textbook on plant materials. [tol_gre]",
+      "A few years after 1860 John Weir, plant collector for the Royal Horticultural Society in London, went to a forest by the Magdalena river in Colombia and saw the work for himself. Two sloping cuts are made in the bark, meeting like a letter V, and a cup of dried gourd is fixed below. One trunk can carry 20 cups. [tol_pha]",
+      "The gatherer goes round the trees from time to time and empties the cups into hide bags on a donkey's back. Gathering went on for at least 8 months of the year, and in time the tree wore out and its leaves thinned. [tol_pha]",
+      "Today the perfume house Ffern says families in northern Colombia gather its balsam from wild trees, with small cuts. [tol_ff]"
+     ]
+    ],
+    [
+     "From chewing gum to incense",
+     [
+      "More than a century ago there was gum flavoured with tolu. The American John Colgan, who owned a pharmacy, mixed tolu with powdered sugar and used it to flavour a gum he called Taffy Tolu. [tol_wb] He sold it at the Chicago World's Fair in 1893. [tol_si] Another American, Fitch, opened a factory for gum based on tolu. [tol_fit]",
+      "A perfumery book of 1857 has a recipe for incense pastilles: one pound of powdered sandalwood, a pound and a half of benzoin and a quarter of a pound of tolu, with oils of sandalwood, cassia and clove. [tol_pie]"
+     ]
+    ],
+    [
+     "Wood or balsam?",
+     [
+      "The tree is wanted twice over: for its wood and for its balsam. A 2013 study reviewed 336 kinds of timber tree in five countries, Colombia and Peru among them. The tolu tree came out as one of the four where demand for timber clashes most with the tree's other uses. [tol_con] Fell the tree for its wood, in other words, and the balsam is gone.",
+      "The balsam takes patience. ScenTree, a site on perfume materials, says gathering starts when the tree is 20 to 30 years old and its trunk has widened. [tol_sc] The good news is that the IUCN Red List of threatened species rates it 'least concern'. [tol_iu]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How does tolu balsam differ from Peru balsam?",
+     "Botanists count one species with two varieties: one gives tolu, the other Peru balsam. [tol_sc] According to a book of 1960 practically all tolu on sale comes from Colombia, [tol_arc] while most Peru balsam is from El Salvador, not Peru. [tol_boe] In smell, Peru balsam is closer to caramel and has more of an animal touch. [tol_sc]"
+    ],
+    [
+     "Which perfume can I smell tolu in?",
+     "In one called Tolu, by the house Ormonde Jayne, with frankincense, amber and tonka bean beside it. The house says it was the first perfume built around tolu, which until then had gone in by small amounts. [tol_oj] In Saudi Arabia, Sephora's site lists tolu balsam in the notes of Old Fashioned by Kilian. [tol_sep]"
+    ],
+    [
+     "Is it used as incense?",
+     "The shop Holyart sells it by the kilo in its incense section, [tol_hol] and an American book of 1898 says it smells pleasant when burned. [tol_kin] We found no study of its smoke, and no shop in Saudi Arabia selling it by name. For a similar smell, try benzoin (jawi): Pharmacographia, an English reference of 1879, likens tolu to benzoin and vanilla. [tol_pha]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Benzoin",
+     "lexicon/benzoin"
+    ],
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
     ]
    ]
   },

@@ -959,6 +959,32 @@
   }
  },
  {
+  "id": "tolu-balsam",
+  "t": "Tolu balsam",
+  "lat": "بلسم التولو",
+  "d": "A scented tree resin from Colombia that smells sweet, of cinnamon and vanilla.",
+  "src": [
+   [
+    "Greenish, A Text Book of Materia Medica: Balsam of Tolu",
+    "https://chestofbooks.com/health/materia-medica-drugs/Textbook-Materia-Medica/Balsam-Of-Tolu-Balsamum-Tolutanum.html"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tolu Balsam, pp. 444-446",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tolu-balsam.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myroxylon balsamum",
+   "part": "Trunk sap (balsam)",
+   "origin": "From Mexico to South America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "styrax",
   "t": "Styrax (storax)",
   "lat": "الميعة",

@@ -4124,5 +4124,57 @@
    ]
   ],
   "pair": null
+ },
+ "tolu-balsam": {
+  "hook": [
+   "التولوين، مذيب البويات، أخذ اسمه من بلسم عطري ريحته فانيلا وقرفة.",
+   "Toluene, the paint solvent, is named after a scented balsam that smells of vanilla and cinnamon.",
+   "tol_cw"
+  ],
+  "near": [
+   "شمّ قطعة جاوي: كتاب من القرن التاسع عشر يشبّه ريحة التولو بالجاوي والفانيلا.",
+   "Smell a piece of benzoin: a nineteenth-century book likens tolu to benzoin and vanilla.",
+   "tol_pha"
+  ],
+  "myth": [
+   "تحسب بلسم البيرو، أخو التولو، من البيرو؟ لا، أغلبه من السلفادور.",
+   "Think Peru balsam, tolu's sibling, comes from Peru? No, mostly from El Salvador.",
+   "tol_boe"
+  ],
+  "clues": [
+   [
+    "مذيب البوية أخذ اسمه مني، وريحتي أحلى منه",
+    "A paint solvent took its name from me, and I smell sweeter",
+    "tol_cw"
+   ],
+   [
+    "ما أطلع من الشجرة إلا إذا انجرح جذعها",
+    "I come out of the tree only when its trunk is cut",
+    "tol_gre"
+   ],
+   [
+    "بلسم ريحته فانيلا وقرفة، قارنوه ببلسم مكة",
+    "A balsam of vanilla and cinnamon, once compared with Mecca's",
+    "tol_pha"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "دار Ormonde Jayne تجمع التولو مع لبان البخور في عطرها Tolu",
+     "Ormonde Jayne sets tolu with frankincense in its perfume Tolu"
+    ],
+    "key": "tol_oj"
+   },
+   {
+    "id": "tuberose",
+    "why": [
+     "Arctander يقول إن زيت التولو يعطي نتيجة ممتازة مع التوبيروز",
+     "Arctander says tolu oil works very well with tuberose"
+    ],
+    "key": "tol_arc"
+   }
+  ]
  }
 }
