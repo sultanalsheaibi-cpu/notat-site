@@ -2704,5 +2704,292 @@
     "key": "mio_st"
    }
   ]
+ },
+ "fennel": {
+  "hook": [
+   "اسم الماراثون جاي من سهل يوناني، والظاهر إن السهل تسمّى على الشمر اللي ينبت فيه!",
+   "The marathon is named after a Greek plain, which was probably called after the fennel growing there!",
+   "fen_trud"
+  ],
+  "near": [
+   "قهوة الجنوب ممكن يكون فيها شمر. شمّها ودوّر فيها على حلاوة قريبة من اليانسون.",
+   "Coffee in the Saudi south may hold fennel. Smell it and look for a sweetness close to aniseed.",
+   "fen_saud"
+  ],
+  "myth": [
+   "تحسب حبة الشمر بذرة؟ هي ثمرة كاملة من نصفين متلاصقين.",
+   "Think a fennel seed is a seed? It is a whole fruit, made of two halves pressed together.",
+   "fen_hao"
+  ],
+  "clues": [
+   [
+    "حكوا إن الثعبان يمسح عيونه بنبتتي عشان يشوف",
+    "They said the snake wipes its eyes on my plant to see",
+    "fen_pli"
+   ],
+   [
+    "إذا نشّفوني في الظل أبقى أخضر، وفي الشمس أصير أصفر",
+    "Dried in shade I stay green, in the sun I yellow",
+    "fen_icar"
+   ],
+   [
+    "ريحتي يانسون حلو، ومعه لمسة نعناع وكافور",
+    "I smell of sweet aniseed with a touch of mint and camphor",
+    "fen_gco"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "fougere",
+    "why": [
+     "Arctander يقول إن زيت الشمر الحلو يدخل في عطور الفوجير.",
+     "Arctander says sweet fennel oil goes into fougère perfumes."
+    ],
+    "key": "fen_arc"
+   }
+  ]
+ },
+ "carrot-seed": {
+  "hook": [
+   "بذرة الجزر القديمة اللي ما عادت تنبت، يقدرون يقطّرون منها زيت للعطور.",
+   "A carrot seed too old to sprout can still be distilled into perfume oil.",
+   "cs_arc"
+  ],
+  "near": [
+   "عندك عطر إيريس؟ ممكن تكون فيه بذور جزر، لأنها تدعم ريحته وتقلل تكلفته.",
+   "Own an iris perfume? It may hold carrot seed, which supports the iris and saves money.",
+   "cs_sc"
+  ],
+  "myth": [
+   "تحسب زيت بذور الجزر هو زيت الجزر الدهني؟ لا. هذا يتقطّر، وذاك ينعصر أو ينقع.",
+   "Think carrot seed essential oil is the fatty carrot oil? No. One is distilled, the other pressed or steeped.",
+   "cs_eden"
+  ],
+  "clues": [
+   [
+    "أول ريحتي حلو ومنعش، وآخرها تراب مبلول",
+    "I open sweet and fresh and end on wet earth",
+    "cs_arc"
+   ],
+   [
+    "أساعد زبدة الإيريس، وأحيانًا آخذ مكانها",
+    "I help orris butter, and sometimes take its place",
+    "cs_sc"
+   ],
+   [
+    "المطبخ ياخذ جذري، والعطر ياخذ حبوبي",
+    "The kitchen takes my root, perfume takes my seeds",
+    "cs_bio"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "iris",
+    "why": [
+     "يدعم زبدة الإيريس",
+     "It supports orris butter"
+    ],
+    "key": "cs_sc"
+   },
+   {
+    "id": "violet-leaf",
+    "why": [
+     "يقوّي مطلق ورق البنفسج",
+     "It lifts violet leaf absolute"
+    ],
+    "key": "cs_sc"
+   },
+   {
+    "id": "mimosa",
+    "why": [
+     "يقوّي مطلق الميموزا",
+     "It lifts mimosa absolute"
+    ],
+    "key": "cs_sc"
+   }
+  ]
+ },
+ "ambrette": {
+  "hook": [
+   "الرسامة ميريان كتبت قبل 300 سنة إن زهرة حب المسك ما لها ريحة، والمسك في البذور.",
+   "Some 300 years ago the artist Merian wrote that the ambrette flower has no smell; the musk is in the seeds.",
+   "amb_mer"
+  ],
+  "near": [
+   "إذا شميت عطر N°18 من شانيل، فالدار تقول إن فيه حب المسك.",
+   "If you smell Chanel's N°18, the house says there is ambrette seed in it.",
+   "amb_ch"
+  ],
+  "myth": [
+   "تحسب «Musk Ambrette» هو زيت هالبذور؟ لا، هذي مادة مصنّعة ممنوعة في العطور.",
+   "Think \"Musk Ambrette\" is the oil of this seed? No, that is a synthetic, prohibited in perfume.",
+   "amb_ifra"
+  ],
+  "clues": [
+   [
+    "يقولون زهرتي بدون ريحة، وبذوري هي اللي تفوح",
+    "They say my flower has no smell; my seeds do the talking",
+    "amb_mer"
+   ],
+   [
+    "شكّوني البنات في خيوط حرير ولبسوني أساور",
+    "Girls threaded me on silk and wore me as bracelets",
+    "amb_mer"
+   ],
+   [
+    "أنا من جنس البامية، وريحتي مثل مسك الغزال",
+    "I am okra's cousin, yet I smell like deer musk",
+    "amb_usd"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "Arctander يقول إنهم يتماشون مع بعض",
+     "Arctander says the two blend very well"
+    ],
+    "key": "amb_arc"
+   },
+   {
+    "id": "sandal",
+    "why": [
+     "شانيل تجمعهم في وصف N°18",
+     "Chanel pairs them in its N°18"
+    ],
+    "key": "amb_ch"
+   }
+  ]
+ },
+ "damascone-beta": {
+  "hook": [
+   "مادة ريحتها ورد وبرقوق، طلعت للكيميائيين وهم يصنعون مادة ثانية.",
+   "A material that smells of rose and plum turned up while chemists were making a different one.",
+   "dmb_pf"
+  ],
+  "near": [
+   "ممكن تكون في معطّر الجو أو الشمعة المعطّرة اللي في بيتك.",
+   "It may be in the air freshener or scented candle in your home.",
+   "dmb_ni"
+  ],
+  "myth": [
+   "تحسب الداماسكون والداماسكينون اسمين لمادة وحدة؟ لا، والداماسكينون أقوى من البيتا داماسكون بقرابة 10 مرات على خشمك.",
+   "Think damascone and damascenone are two names for one material? No, and to your nose damascenone is roughly 10 times stronger than beta-damascone.",
+   "dmb_pf"
+  ],
+  "clues": [
+   [
+    "حطّوني في العطر بدون تخفيف، والمدير حب العينة",
+    "I went into a perfume sample undiluted, and the boss loved it",
+    "dmb_ps"
+   ],
+   [
+    "أبدأ برقوق وورد، وبعد أيام يبان فيني التبغ",
+    "I start as plum and rose, and after some days show tobacco",
+    "dmb_pp"
+   ],
+   [
+    "اسمي مأخوذ من ورد اسمه من دمشق",
+    "My name comes from a rose named after Damascus",
+    "dmb_br"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ionone-beta",
+    "why": [
+     "مع البيتا أيونون والبرغموت والهيديون تطلع ريحة شاهي",
+     "With beta-ionone, bergamot and Hedione it gives the smell of tea"
+    ],
+    "key": "dmb_io"
+   },
+   {
+    "id": "tobacco",
+    "why": [
+     "ممكن تنضاف كمية بسيطة منها لخلطات التبغ",
+     "A small amount can go into tobacco blends"
+    ],
+    "key": "dmb_ds"
+   }
+  ]
+ },
+ "cedar-virginia": {
+  "hook": [
+   "في جبالنا اللي على البحر الأحمر عرعر اسمه بالإنجليزي «أرز الأقلام الأفريقي».",
+   "A juniper in the Saudi mountains along the Red Sea is called “African pencil cedar” in English.",
+   "cv_pro"
+  ],
+  "near": [
+   "اِبرِ قلم من خشب الأرز وشم نشارته. غالبًا مو من هالشجرة، بس دار Robertet تذكر ريحة القلم في وصف زيتها.",
+   "Sharpen a cedar pencil and smell the shavings. It is most likely not this tree, but the house Robertet lists a pencil note in its oil.",
+   "cv_rob"
+  ],
+  "myth": [
+   "تحسب صندوق خشب الأرز يحمي الصوف طول العمر؟ مفعول زيته يضعف مع السنين، والغطا المحكم هو اللي يحمي.",
+   "Think a cedar chest protects wool for life? Its oil weakens over the years; the tight lid does the protecting.",
+   "cv_csu"
+  ],
+  "clues": [
+   [
+    "نقطة مني كانت توضّح الصورة تحت المجهر",
+    "A drop of me used to sharpen the view under the microscope",
+    "cv_ada"
+   ],
+   [
+    "ناس بدّلوا سورهم القديم مني بسور سلك",
+    "People swapped their old fences of me for wire ones",
+    "cv_ten"
+   ],
+   [
+    "أقلام زمان كانت تطلع ريحتي مع كل برية",
+    "Old pencils gave off my smell at every sharpening",
+    "cv_sct"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "Arctander يقول إنهم يضيفونه لزيت الفيتيفر، عشان الفيتيفر يثبت أكثر وتقل تكلفة الخلطة.",
+     "Arctander says it is added to vetiver oil, to make the vetiver last and to lower the cost of the blend."
+    ],
+    "key": "cv_arc"
+   }
+  ]
+ },
+ "phenethyl-alcohol": {
+  "hook": [
+   "لبابة الخبز فيها لمحة ورد. الخميرة تصنع نفس المادة اللي في ماء الورد.",
+   "Bread crumb holds a hint of rose: yeast makes the same compound that is in rose water.",
+   "pea_br"
+  ],
+  "near": [
+   "افتح رغيف خبز بخميرة وقرّب اللبابة من خشمك، ودوّر على لمحة الورد.",
+   "Open a loaf of yeast bread, bring the crumb to your nose and look for the hint of rose.",
+   "pea_br"
+  ],
+  "myth": [
+   "تحسب كل ما اسمه كحول هو كحول العطر؟ لا، الكحولات عايلة كبيرة، وهذي مادة ثانية غير الإيثانول.",
+   "Think everything called alcohol is perfume alcohol? No, alcohols are a large family, and this one is not ethanol.",
+   "pea_fd"
+  ],
+  "clues": [
+   [
+    "تشمني وما تعرف أي فتحة من خشمك لقطتني",
+    "You smell me but cannot tell which nostril caught me",
+    "pea_no"
+   ],
+   [
+    "الخميرة تصنعني وهي تخمّر العجين",
+    "Yeast makes me while it ferments dough",
+    "pea_br"
+   ],
+   [
+    "أذوب في الموية، فتلقاني في ماء الورد أكثر من دهنه",
+    "I dissolve in water, so rose water keeps more of me than rose oil",
+    "pea_gi"
+   ]
+  ],
+  "pair": null
  }
 }

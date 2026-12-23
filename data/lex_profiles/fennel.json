@@ -1,0 +1,147 @@
+{
+ "id": "fennel",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Sweet Fennel Oil",
+   "https://arctanderonline.com/material/ARC-0178"
+  ],
+  [
+   "ScenTree (perfumery database): Sweet fennel oil",
+   "https://www.scentree.co/en/Sweet_fennel_oil.html"
+  ],
+  [
+   "Premiere Peau (perfume house): Fennel",
+   "https://premierepeau.com/pages/glossary-terms/fennel"
+  ],
+  [
+   "Zeller and Rychlik (2006), odorants of fennel fruits and fennel tea, J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/jf052944j"
+  ],
+  [
+   "Key odorants of fennel and thyme (2005), J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/jf050340+"
+  ],
+  [
+   "Hao et al. (2021), parts of dill and two fennel cultivars, Foods",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8394540/"
+  ],
+  [
+   "Xiao et al. (2017), key odorants of six fennel oils, Journal of Chromatography B (abstract)",
+   "https://doi.org/10.1016/j.jchromb.2017.07.053"
+  ],
+  [
+   "Eden Botanicals (seller, US): price list, 19 November 2026",
+   "https://edenbotanicals.com/media/essential-oil-catalog.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Saudi Food and Drug Authority, news (March 2025): fennel and anise (in Arabic)",
+   "https://www.sfda.gov.sa/ar/news/17734"
+  ]
+ ],
+ "form": [
+  "زيت الشمر الحلو، مقطّر بالبخار من الحبوب المهروسة",
+  "Sweet fennel oil, steam-distilled from the crushed seeds"
+ ],
+ "layers": {
+  "top": [
+   "إذا كان الزيت جديد تشم فيه لمسة فاكهة منعشة، حسب خبير المواد العطرية Arctander. [1] وحسب دار العطور Premiere Peau، أول ما تشمه نعناع وكافور ومعهم لمسة فطر. [3]",
+   "A fresh, fruity touch when the oil is new, according to the materials expert Arctander. [1] The perfume house Premiere Peau finds mint and camphor at first, with a touch of mushroom. [3]"
+  ],
+  "heart": [
+   "حلاوة قوية، وتحتها تراب خفيف وفلفل. هذا وصف Arctander للزيت كله. [1] وعند Premiere Peau يطلع عرق السوس بعد كم ساعة. [3]",
+   "Very sweet, with a little earth and pepper beneath. This is how Arctander describes the oil as a whole. [1] At Premiere Peau liquorice comes out after a few hours. [3]"
+  ],
+  "base": [
+   "ينشف على حلاوة نظيفة، [1] وبعد كم يوم يبقى اليانسون. [3]",
+   "It dries down to a clean sweetness, [1] and after a few days aniseed is what remains. [3]"
+  ]
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "الحبة، وهي ثمرة النبتة",
+   "The seed, which is the plant's fruit"
+  ],
+  "d": [
+   "الزيت داخل قنوات رفيعة في الحبة. باحثين شافوا في كل حبة ست قنوات. [6]",
+   "The oil sits in thin ducts inside the seed. Researchers saw six ducts in each one. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الأنيثول",
+    "Anethole (trans)"
+   ],
+   "f": "C10H12O",
+   "smiles": "C/C=C/c1ccc(OC)cc1",
+   "d": [
+    "أكثر مادة تأثر في ريحة شاهي الشمر، حسب دراسة من 2006. [4] وريحته يانسون وعرق سوس. [5]",
+    "The strongest effect on the smell of fennel tea, according to a study from 2006. [4] It smells of aniseed and liquorice. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,106.9 L 63.4,97.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.4,97.9 L 90.9,127.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.3,104.6 L 86.4,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 90.9,127.6 L 130.3,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 130.3,118.6 L 157.8,148.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 157.8,148.2 L 197.2,139.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 159.8,141.5 L 192.4,134.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 197.2,139.2 L 209.1,100.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 209.1,100.6 L 241.9,93.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 255.1,98.7 L 276.0,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 209.1,100.6 L 181.6,71.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 202.3,102.2 L 179.6,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 181.6,71.0 L 142.2,80.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 142.2,80.0 L 130.3,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 147.0,85.1 L 137.1,117.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 61.4,98.4 L 63.4,97.9 L 64.8,99.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 89.5,126.1 L 90.9,127.6 L 92.9,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.4,146.7 L 157.8,148.2 L 159.8,147.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 195.2,139.7 L 197.2,139.2 L 197.8,137.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 183.0,72.5 L 181.6,71.0 L 179.7,71.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 144.2,79.5 L 142.2,80.0 L 141.6,81.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 243.3 91.7\nQ 243.3 88.9, 244.6 87.4\nQ 246.0 85.8, 248.5 85.8\nQ 251.1 85.8, 252.4 87.4\nQ 253.8 88.9, 253.8 91.7\nQ 253.8 94.4, 252.4 96.0\nQ 251.0 97.6, 248.5 97.6\nQ 246.0 97.6, 244.6 96.0\nQ 243.3 94.5, 243.3 91.7\nM 248.5 96.3\nQ 250.3 96.3, 251.2 95.1\nQ 252.2 94.0, 252.2 91.7\nQ 252.2 89.4, 251.2 88.3\nQ 250.3 87.1, 248.5 87.1\nQ 246.8 87.1, 245.8 88.3\nQ 244.9 89.4, 244.9 91.7\nQ 244.9 94.0, 245.8 95.1\nQ 246.8 96.3, 248.5 96.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الفينكون",
+    "Fenchone"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1(C)C2CCC(C)(C2)C1=O",
+   "d": [
+    "نفس الدراسة تعدّه هو والأنيثول المادتين اللي تعطي الشمر شخصيته. [4] وريحته نعناع وكافور ودفا. [5]",
+    "The same study names it, with anethole, as one of the two compounds that give fennel its character. [4] It smells of mint, camphor and warmth. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 78.2,166.4 L 115.0,131.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 115.0,131.1 L 76.1,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 115.0,131.1 L 146.3,171.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 146.3,171.4 L 195.2,185.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 195.2,185.6 L 223.9,143.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 223.9,143.4 L 192.7,103.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 192.7,103.1 L 206.9,54.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 192.7,103.1 L 144.7,120.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 192.7,103.1 L 143.7,88.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 148.2,90.2 L 133.3,48.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 141.0,92.8 L 126.2,51.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-1' d='M 143.7,88.9 L 115.0,131.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-3' d='M 144.7,120.4 L 146.3,171.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 192.8,184.9 L 195.2,185.6 L 196.7,183.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 222.5,145.5 L 223.9,143.4 L 222.4,141.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.1,119.5 L 144.7,120.4 L 144.8,122.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 146.1,89.6 L 143.7,88.9 L 142.3,91.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 119.8 40.9\nQ 119.8 37.5, 121.5 35.5\nQ 123.2 33.6, 126.4 33.6\nQ 129.6 33.6, 131.4 35.5\nQ 133.1 37.5, 133.1 40.9\nQ 133.1 44.4, 131.3 46.4\nQ 129.6 48.4, 126.4 48.4\nQ 123.3 48.4, 121.5 46.4\nQ 119.8 44.5, 119.8 40.9\nM 126.4 46.8\nQ 128.6 46.8, 129.8 45.3\nQ 131.0 43.8, 131.0 40.9\nQ 131.0 38.1, 129.8 36.7\nQ 128.6 35.2, 126.4 35.2\nQ 124.2 35.2, 123.0 36.7\nQ 121.8 38.1, 121.8 40.9\nQ 121.8 43.9, 123.0 45.3\nQ 124.2 46.8, 126.4 46.8\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الإستراغول (ميثيل شافيكول)",
+    "Estragole (methyl chavicol)"
+   ],
+   "f": "C10H12O",
+   "smiles": "COc1ccc(CC=C)cc1",
+   "d": [
+    "ريحته يانسون وعرق سوس وحلاوة، وطلع قوي في دراسة على حبوب الشمر. [5] لكن في تجربة على شاهي الشمر ما كان له أثر على النكهة كلها. [4]",
+    "It smells of aniseed, liquorice and sweetness, and came out strong in a study of fennel seeds. [5] Yet in a sensory test on fennel tea it had no effect on the overall flavour. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,97.9 L 44.9,120.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.1,126.1 L 90.9,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 90.9,118.6 L 118.4,148.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 118.4,148.2 L 157.8,139.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 120.4,141.5 L 153.0,134.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 157.8,139.2 L 169.7,100.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 169.7,100.6 L 209.1,91.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 209.1,91.6 L 236.6,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 236.6,121.3 L 276.0,112.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 238.7,114.6 L 274.7,106.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 169.7,100.6 L 142.2,71.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 162.9,102.2 L 140.2,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 142.2,71.0 L 102.8,80.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-2' d='M 102.8,80.0 L 90.9,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-2' d='M 107.6,85.1 L 97.7,117.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 117.0,146.7 L 118.4,148.2 L 120.3,147.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.8,139.7 L 157.8,139.2 L 158.4,137.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 207.1,92.1 L 209.1,91.6 L 210.5,93.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 235.2,119.8 L 236.6,121.3 L 238.6,120.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.6,72.5 L 142.2,71.0 L 140.2,71.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 104.8,79.5 L 102.8,80.0 L 102.2,81.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 46.2 127.6\nQ 46.2 124.9, 47.6 123.3\nQ 48.9 121.8, 51.5 121.8\nQ 54.0 121.8, 55.4 123.3\nQ 56.7 124.9, 56.7 127.6\nQ 56.7 130.4, 55.4 132.0\nQ 54.0 133.5, 51.5 133.5\nQ 49.0 133.5, 47.6 132.0\nQ 46.2 130.4, 46.2 127.6\nM 51.5 132.2\nQ 53.2 132.2, 54.2 131.1\nQ 55.1 129.9, 55.1 127.6\nQ 55.1 125.4, 54.2 124.2\nQ 53.2 123.1, 51.5 123.1\nQ 49.7 123.1, 48.8 124.2\nQ 47.8 125.3, 47.8 127.6\nQ 47.8 129.9, 48.8 131.1\nQ 49.7 132.2, 51.5 132.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الدراستين على الحبوب والشاهي، وقرينا ملخصاتها بس. وفي دراسة ثالثة على ستة زيوت شمر كان الأنيثول والإستراغول من المواد المؤثرة، والملخص ما ذكر الفينكون. [7]",
+  "Both studies are on the seeds and the tea, and we read only their abstracts. In a third study, on six fennel oils, anethole and estragole were among the compounds that counted, and the abstract does not mention fenchone. [7]"
+ ],
+ "price": {
+  "fig": "$361",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (شمر حلو عضوي / organic sweet fennel)"
+  ],
+  "basis": [
+   "هذا سعر كيلو الزيت، مو الحبوب، بالدولار الأمريكي. وهو زيت شمر حلو عضوي عند متجر Eden Botanicals، حسب قائمتهم في 19 نوفمبر 2026، وما ذكروا الضريبة. [8]",
+   "This is the price of a kilo of the oil, not of the seeds, in US dollars. It is organic sweet fennel oil at the shop Eden Botanicals, from their list of 19 November 2026; tax is not mentioned. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "الزيت المركّز خطير، ممكن يسبب الوفاة لو انبلع ووصل للرئة، وممكن يحسّس الجلد، ويشتبه إنه يسبب السرطان وعيوب جينية، حسب موقع ScenTree. [2] أما الشمر كعشبة، فهيئة الغذاء والدواء حذّرت من استخدامه في الحمل والرضاعة ولمن عنده حساسية. [12]\nهالتفاصيل تخص الزيت في العطور ومستحضرات التجميل، مو الأكل.\nعبارات الخطر للزيت المركّز عند ScenTree: H304 (ممكن يقتل لو انبلع ودخل مجرى التنفس)، وH315 (يهيّج الجلد)، وH317 (ممكن يحسّس الجلد)، وH341 (يشتبه إنه يسبب عيوب جينية)، وH351 (يشتبه إنه يسبب السرطان)، وH411 (سام للأحياء المائية). [2]\nIFRA، التعديل 51: زيت الشمر ما لقيناه باسمه ولا برقمه 8006-84-6. لكن فيه الإستراغول، وأقصى حد له 0.014٪ من العطر الجاهز (الفئة 4، العطور). [9] وجدول ScenTree يعطي الإستراغول 3٪ أو أكثر من الزيت. [2] فعند 3٪ ما يتعدى الزيت بحسابنا قرابة 0.47٪ من العطر الجاهز، وكل ما زاد الإستراغول نزل الحد. والنسبة تختلف كثير: في دراسة وصل 86.56٪ في زيت صنف قصير من الشمر، [6] وعندها ينزل الحد إلى قرابة 0.016٪. فالحساب يكون على شهادة تحليل الدفعة.\nوالأنيسالدهيد حده 1.4٪ من العطر الجاهز، والكارفون 0.59٪، والليمونين واللينالول لهم مواصفة نقاوة. [9]\nالاتحاد الأوروبي، نسخة 1 مايو 2026: الشمر والإستراغول والفينكون ما لقيناهم في الملاحق. الأنيثول والليمونين والبينين تنكتب أسماؤهم على العبوة إذا زادوا عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. ونفس الشرط على اللينالول والكافور والكارفون والفانيلين والكاريوفيلين. [10] وهالخمسة طلعت في دراسات على حبوب الشمر أو الشاهي أو الزيت. [4] [7]\nوشرط الأنيثول والبينين والكافور والكارفون والفانيلين والكاريوفيلين جديد، فالمنتجات اللي نزلت السوق قبل 31 يوليو 2026 تنباع بدونه لين 31 يوليو 2028. ورقم البيروكسيد (مقياس الأكسدة) أقل من 20 مليمول في اللتر لليمونين، وأقل من 10 للبينين. [10]\nهيئة الغذاء والدواء السعودية: الأنيثول والليمونين والبينين واللينالول والكافور والكارفون والفانيلين والكاريوفيلين في قائمة المواد المقيّدة. والشمر والإستراغول والفينكون ما لقيناهم في الصفحات اللي قريناها يوم 22 ديسمبر 2026، وفيه صفحتين من قائمة الممنوع ما انفتحت لنا. [11]\nCITES: بحثنا عن جنس الشمر في قاعدة Species+ يوم 23 ديسمبر 2026 وما لقيناه.",
+  "The concentrated oil is dangerous: it may be fatal if swallowed and drawn into the lungs, may cause skin allergy, and is suspected of causing cancer and genetic defects, according to ScenTree. [2] As for fennel as a herb, the Saudi Food and Drug Authority has warned against using it in pregnancy, when breastfeeding and for people with allergies. [12]\nThese details concern the oil in perfume and cosmetics, not food.\nScenTree's hazard statements for the concentrated oil: H304 (may be fatal if swallowed and enters airways), H315 (irritates skin), H317 (may cause skin allergy), H341 (suspected of causing genetic defects), H351 (suspected of causing cancer) and H411 (toxic to aquatic life). [2]\nIFRA, 51st Amendment: we did not find fennel oil by name or by its number 8006-84-6. It does contain estragole, which is limited to 0.014% of the finished perfume (category 4, fine fragrance). [9] ScenTree's table gives estragole as 3% of the oil or more. [2] At 3%, by our own calculation, the oil cannot pass roughly 0.47% of the finished perfume, and the more estragole, the lower that ceiling. The share varies widely: in one study it reached 86.56% in the oil of a dwarf fennel, [6] which brings the ceiling down to roughly 0.016%. So the sum must be done on the certificate of the batch.\nAnisaldehyde is limited to 1.4% of the finished perfume and carvone to 0.59%, while limonene and linalool have a purity specification. [9]\nEuropean Union, version of 1 May 2026: we did not find fennel, estragole or fenchone in the annexes. Anethole, limonene and pinene must be named on the pack above 0.001% in leave-on products or 0.01% in rinse-off products. The same rule covers linalool, camphor, carvone, vanillin and caryophyllene. [10] Those five turned up in studies of fennel seeds, tea or oil. [4] [7]\nThe rule for anethole, pinene, camphor, carvone, vanillin and caryophyllene is new, so products placed on the market before 31 July 2026 may be sold without it until 31 July 2028. The peroxide value (a measure of oxidation) must be below 20 millimoles per litre for limonene and below 10 for pinene. [10]\nSaudi Food and Drug Authority: anethole, limonene, pinene, linalool, camphor, carvone, vanillin and caryophyllene are on the restricted list. We did not find fennel, estragole or fenchone in the pages we read on 22 December 2026, and two pages of the prohibited list did not open for us. [11]\nCITES: we searched the Species+ database for the fennel genus on 23 December 2026 and did not find it."
+ ]
+}

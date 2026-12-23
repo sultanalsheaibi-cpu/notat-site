@@ -1,0 +1,94 @@
+{
+ "id": "ionone-beta",
+ "src": [
+  [
+   "ScenTree (perfumery database): (E)-Beta-ionone",
+   "https://www.scentree.co/en/(E)-Beta-ionone.html"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Beta-Ionone",
+   "https://premierepeau.com/pages/glossary-terms/beta-ionone"
+  ],
+  [
+   "Fraterworks (seller): Ionone Beta",
+   "https://fraterworks.com/products/ionone-beta"
+  ],
+  [
+   "Petroianu (2019), on the chemist Paul Krüger, Pharmazie 74, 443-446",
+   "https://storage.imrpress.com/IMR/hmed/application/10.1691/ph.2019.9013.pdf"
+  ],
+  [
+   "Vigon (seller): Ionone Beta",
+   "https://www.vigon.com/product/ionone-beta/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "ريحتها تبقى على ورقة الشم قرابة 5 أيام: 112 ساعة عند دار Première Peau، [2] وأكثر من 124 ساعة عند متجر Fraterworks. [3]",
+  "On a smelling strip the smell lasts about 5 days: 112 hours according to the perfume house Première Peau, [2] and more than 124 according to the shop Fraterworks. [3]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "البيتا أيونون",
+    "beta-Ionone"
+   ],
+   "f": "C13H20O",
+   "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "d": [
+    "ريحتها بنفسج بودري وفيها لمحة خشب وتراب. [1] أول ما تشمها على الورقة تلقى زهر وفاكهة، وبعد أيام تبقى ريحة خشب قريبة من خشب الأرز. [2] واللي خشمه يلقطها يشمها حتى لو كانت كميتها قليلة جدًا: قرابة 0.1 نانوغرام في لتر الهوا، والنانوغرام جزء من مليار من الغرام. [4]",
+    "It smells of powdery violet with a hint of wood and earth. [1] On a strip it opens floral and fruity, and after some days a cedar-like woody smell remains. [2] Sensitive noses catch even a trace: about 0.1 nanograms in a litre of air, a nanogram being a billionth of a gram. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 141.8,184.2 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 105.3,153.7 L 113.5,106.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 98.9,148.4 L 105.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 113.5,106.7 L 76.9,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 76.9,76.2 L 32.2,92.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 32.2,92.6 L 24.0,139.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 24.0,139.5 L 60.5,170.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-3 atom-7' d='M 76.9,76.2 L 53.0,35.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-3 atom-8' d='M 76.9,76.2 L 113.4,45.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-2 atom-9' d='M 113.5,106.7 L 158.2,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 158.2,90.4 L 194.7,120.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 156.8,98.5 L 190.1,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 194.7,120.9 L 239.5,104.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 242.6,107.2 L 249.7,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 235.6,106.0 L 242.6,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 239.5,104.6 L 276.0,135.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-6 atom-1' d='M 60.5,170.0 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 34.4,91.7 L 32.2,92.6 L 31.8,94.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.4,137.1 L 24.0,139.5 L 25.8,141.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.7,168.5 L 60.5,170.0 L 62.8,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.0,91.2 L 158.2,90.4 L 160.0,91.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 192.9,119.4 L 194.7,120.9 L 197.0,120.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.2,105.4 L 239.5,104.6 L 241.3,106.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 241.5 57.7\nQ 241.5 54.4, 243.1 52.6\nQ 244.7 50.8, 247.6 50.8\nQ 250.6 50.8, 252.2 52.6\nQ 253.8 54.4, 253.8 57.7\nQ 253.8 60.9, 252.2 62.8\nQ 250.6 64.7, 247.6 64.7\nQ 244.7 64.7, 243.1 62.8\nQ 241.5 61.0, 241.5 57.7\nM 247.6 63.1\nQ 249.7 63.1, 250.8 61.8\nQ 251.9 60.4, 251.9 57.7\nQ 251.9 55.0, 250.8 53.7\nQ 249.7 52.3, 247.6 52.3\nQ 245.6 52.3, 244.5 53.7\nQ 243.4 55.0, 243.4 57.7\nQ 243.4 60.4, 244.5 61.8\nQ 245.6 63.1, 247.6 63.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "متجر Fraterworks يوصفها إنها أكثر الأيونونات حلاوة في الريحة، وفيها توت أحمر وشمع عسل. [3]",
+  "The shop Fraterworks describes it as the sweetest of the ionones, with red berries and beeswax. [3]"
+ ],
+ "price": {
+  "fig": "$278",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Vigon"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة في متجر أمريكي لمواد العطور والنكهات، والصفحة ما تذكر الضريبة. وإذا أخذت عبوة 5 كيلو ينزل الكيلو إلى $88. [5]",
+   "A single 1 kg pack from an American seller of fragrance and flavour materials; the page does not mention tax. In a 5 kg pack the price per kilo drops to $88. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. موقع ScenTree ما يعدّها من مسببات الحساسية، [1] وما لقينا لها نسبة قصوى عند IFRA، الجهة الدولية لمواد العطور. [6] لكن المادة المركّزة سامة للكائنات اللي في الموية وضررها يبقى مدة طويلة، حسب ScenTree. [1]\nدوّرنا في تعديل IFRA رقم 51 برقمَي المادة، 79-77-6 و14901-07-6، وما لقينا لها معيار باسمها. [6] لكن عند IFRA شرط نقاوة: السودو أيونون (141-10-6)، وهو المرحلة اللي قبلها في التصنيع، ممنوع كمادة عطرية، ومقبول كشائبة في الأيونونات إلى 2٪. [6] وما لقينا اسم الأيونون في رسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026. [7]\nوما لقينا المادة في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [8] وما لقيناها في قائمة المقيّد [9] ولا قائمة المحظور [10] عند هيئة الغذاء والدواء السعودية، مع إن صفحتين من المحظور ما فتحت معنا. والسودو أيونون ممنوع كمادة عطرية في الاثنين: أوروبا [8] والسعودية. [10]\nوانتبه لمادة ثانية اسمها قريب: الألفا أيزوميثيل أيونون (127-51-5). لها حد عند IFRA ضمن الميثيل أيونون، [6] وهي في قائمة المقيّد السعودية، [9] ولازم تنذكر على العبوة في أوروبا إذا زادت عن 0.001٪ في منتج يبقى على الجلد. [8]",
+  "These lines concern perfume and cosmetics, not food. ScenTree does not class it as an allergen, [1] and we found no maximum for it from IFRA, the international body for perfume materials. [6] The concentrated material, though, is toxic to aquatic life with long lasting effects, says ScenTree. [1]\nWe searched IFRA's 51st Amendment for the material's two CAS numbers, 79-77-6 and 14901-07-6, and found no standard under its name. [6] IFRA does set a purity condition, though: pseudoionone (141-10-6), the stage before it in manufacture, is banned as a fragrance ingredient and accepted as an impurity in ionones up to 2%. [6] We did not find the name ionone in IFRA's letter on the 52nd Amendment, dated 31 August 2026. [7]\nWe did not find the material in the annexes of the EU cosmetics regulation, version of 1 May 2026. [8] Nor did we find it on the Saudi Food and Drug Authority's restricted list [9] or prohibited list [10], though two pages of the prohibited list would not open for us. Pseudoionone is banned as a fragrance ingredient in both Europe [8] and Saudi Arabia. [10]\nMind another material with a similar name: alpha-isomethyl ionone (127-51-5). IFRA limits it under methyl ionone, [6] it is on the Saudi restricted list, [9] and in Europe it must be named on the label above 0.001% in a product left on the skin. [8]"
+ ]
+}

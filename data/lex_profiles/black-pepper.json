@@ -1,0 +1,155 @@
+{
+ "id": "black-pepper",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Black Pepper Oil",
+   "https://arctanderonline.com/material/ARC-0400"
+  ],
+  [
+   "IFF, LMR Compendium (perfume house): Pepper Black Oil Madagascar",
+   "https://www.iff.com/scent/lmr-compendium/pepper-black-oil-madagascar/"
+  ],
+  [
+   "Flückiger and Hanbury (1879), Pharmacographia: Fructus Piperis Nigri",
+   "https://www.gutenberg.org/files/67691/old/67691-h/67691-h.htm"
+  ],
+  [
+   "Wood et al. (2008), From Wine to Pepper: Rotundone, Journal of Agricultural and Food Chemistry",
+   "https://doi.org/10.1021/jf800183k"
+  ],
+  [
+   "Jagella and Grosch (1999), black and white pepper odorants, part I, European Food Research and Technology",
+   "https://link.springer.com/article/10.1007/s002170050449"
+  ],
+  [
+   "Jagella and Grosch (1999), black and white pepper odorants, part II, European Food Research and Technology",
+   "https://link.springer.com/article/10.1007/s002170050450"
+  ],
+  [
+   "ScenTree (perfumery database): Black pepper oil",
+   "https://www.scentree.co/en/Black_pepper_oil.html"
+  ],
+  [
+   "Bristol Botanicals (seller): Black Pepper essential oil",
+   "https://www.bristolbotanicals.co.uk/pr-1212"
+  ],
+  [
+   "Eden Botanicals (seller): price list, Pepper, Black Organic",
+   "https://www.edenbotanicals.com/media/essential-oil-catalog.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Première Peau (perfume house): Black Pepper, glossary",
+   "https://premierepeau.com/pages/glossary-terms/black-pepper"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من حب الفلفل الناشف",
+  "Steam-distilled oil of the dried berries"
+ ],
+ "layers": {
+  "top": [
+   "عطري وحمضي في أوله، عند IFF، وهي شركة عطور. [2]",
+   "Aromatic and citrusy on top, says IFF, a perfume house. [2]"
+  ],
+  "heart": [
+   "Arctander يوصف الزيت كله: منعش، وخشبي ناشف، وفيه دفا البهار، ويذكّر بالفلفل الناشف وبالإليمي، وهو صمغ عطري من شجر. [1]",
+   "Arctander describes the oil as a whole: fresh, dry-woody and warm-spicy, recalling dried pepper and elemi, a fragrant tree resin. [1]"
+  ],
+  "base": [
+   "بعد كم يوم يبقى منه ريحة دافية وترابية، فيها دخان خفيف ولمسة حيوانية، عند دار العطور Première Peau. [13]",
+   "After a few days what remains is warm and earthy, a little smoky and slightly animalic, says the perfume house Première Peau. [13]"
+  ]
+ },
+ "lasting": [
+  "ما لقينا رقم طريقة قياسه واضحة. Arctander يقول إن الزيت الخفيف منه ما يثبت، والثقيل أثبت بس أبعد عن ريحة الفلفل الطبيعية. [1]",
+  "We found no figure with a clear method. Arctander says the light grade does not last, and the heavy grade lasts longer but smells less natural. [1]"
+ ],
+ "part": {
+  "t": [
+   "جدار الثمرة",
+   "The fruit wall"
+  ],
+  "d": [
+   "الزيت قطرات في الطبقة الوسطى تحت القشرة السودا، وخلايا زيت كبيرة في الطبقة اللي بعدها، قبل البذرة. [3]",
+   "Oil sits as drops in the middle layer under the dark skin, and in large oil cells in the next layer in, before the seed. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الروتندون",
+    "Rotundone"
+   ],
+   "f": "C15H22O",
+   "smiles": "CC1CCC(CC2=C1C(=O)CC2C)C(=C)C",
+   "d": [
+    "أول مادة انلقت في حب الفلفل ريحتها فلفل فعلًا، وحسب الدراسة هي أقواها. 8 نانوغرام منها في لتر موية تكفي أغلب اللي جرّبوها عشان يشمونها، والنانوغرام جزء من مليار من الغرام. [4]",
+    "The first compound found in peppercorns that truly smells of pepper, and by the study's reckoning the strongest. In a litre of water 8 nanograms were enough for most of the panel to smell it, a nanogram being a billionth of a gram. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 85.2,200.6 L 117.7,171.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 117.7,171.8 L 157.6,188.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 157.6,188.7 L 195.7,167.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 195.7,167.9 L 203.2,125.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 203.2,125.2 L 174.5,92.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 174.5,92.7 L 131.2,94.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 131.2,94.9 L 105.9,130.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 123.1,94.9 L 103.4,122.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 105.9,130.1 L 64.6,116.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 64.6,112.9 L 34.8,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 68.4,118.2 L 38.6,140.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 64.6,116.9 L 64.3,73.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 64.3,73.6 L 105.5,60.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 105.5,60.0 L 118.7,18.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-4 atom-13' d='M 203.2,125.2 L 244.9,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 247.6,116.0 L 258.8,72.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 241.3,114.4 L 252.5,70.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 244.9,113.4 L 276.0,143.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-7 atom-1' d='M 105.9,130.1 L 117.7,171.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-6' d='M 105.5,60.0 L 131.2,94.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 155.6,187.8 L 157.6,188.7 L 159.5,187.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 193.8,168.9 L 195.7,167.9 L 196.1,165.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 175.9,94.3 L 174.5,92.7 L 172.3,92.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 66.6,117.6 L 64.6,116.9 L 64.6,114.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 64.3,75.8 L 64.3,73.6 L 66.4,72.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.9,114.0 L 244.9,113.4 L 246.5,114.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 24.0 142.7\nQ 24.0 139.7, 25.5 138.1\nQ 26.9 136.4, 29.6 136.4\nQ 32.4 136.4, 33.8 138.1\nQ 35.3 139.7, 35.3 142.7\nQ 35.3 145.7, 33.8 147.4\nQ 32.3 149.0, 29.6 149.0\nQ 26.9 149.0, 25.5 147.4\nQ 24.0 145.7, 24.0 142.7\nM 29.6 147.6\nQ 31.5 147.6, 32.5 146.4\nQ 33.5 145.1, 33.5 142.7\nQ 33.5 140.3, 32.5 139.0\nQ 31.5 137.8, 29.6 137.8\nQ 27.8 137.8, 26.7 139.0\nQ 25.7 140.2, 25.7 142.7\nQ 25.7 145.2, 26.7 146.4\nQ 27.8 147.6, 29.6 147.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "من أقوى الروائح في الفلفل في دراسة شم. [5] ونقصها واحد من أسباب ضعف ريحة الفلفل المطحون بعد 30 يوم. [6]",
+    "Among the strongest odorants of pepper in a smell study. [5] Its loss is one reason ground pepper has weakened after 30 days. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "في نفس دراسة الشم من أقوى الروائح، [5] مع إن نسبته في الزيت قليلة: ما تتعدى 2.5٪ في زيت سيلان (سريلانكا). [7]",
+    "In the same smell study it is among the strongest odorants, [5] though there is little of it: up to 2.5% in the oil from Ceylon (Sri Lanka). [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "دراسة الشم من 1999، قبل اكتشاف الروتندون في 2008، [4] وكانت على الحب مو على الزيت. [5] ومن أكثر المواد كمية في الزيت الليمونين والبيتا كاريوفيلين والبينين. [7]",
+  "The smell study dates from 1999, before rotundone was found in 2008, [4] and looked at the peppercorn, not the oil. [5] Among the most abundant compounds in the oil are limonene, beta-caryophyllene and pinene. [7]"
+ ],
+ "price": {
+  "fig": "£328.81 / $823.50",
+  "by": [
+   "Bristol Botanicals",
+   "Eden Botanicals (عضوي / organic)"
+  ],
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو الحب. Bristol Botanicals بالجنيه الإسترليني بدون الضريبة. [8] وEden Botanicals بالدولار، زيت عضوي من مدغشقر، والقائمة ما تذكر الضريبة. [9]",
+   "The price of the oil, not the peppercorns. Bristol Botanicals in pounds sterling, VAT excluded. [8] Eden Botanicals in US dollars, organic oil from Madagascar; the list does not mention tax. [9]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "الكلام هنا عن الزيت المركّز اللي يشتغل فيه صانع العطر، مو فلفل المطبخ ولا العطر الجاهز. وموقع ScenTree يحذّر اللي يمسك هالزيت من شيئين قبل غيرهم: يهيّج العين بقوة، ويشتعل. [7]\nزيت الفلفل الأسود ما لقيناه باسمه ولا برقمه 8006-82-4 في معايير IFRA، التعديل 51. لكن معيارين فيها يشملون الزيوت الطبيعية الغنية بالليمونين أو اللينالول: لازم يبقى البيروكسيد (اللي يطلع مع الأكسدة) في أقل حد ممكن، لأن نواتج أكسدتهم ممكن تسبب حساسية للجلد. [10]\nوالاتحاد الأوروبي يطلب كتابة الليمونين والبينين واللينالول والبيتا كاريوفيلين على الملصق، إذا زادت الوحدة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وله حد للبيروكسيد: أقل من 20 ملمول في اللتر لليمونين، وأقل من 10 للبينين والدلتا 3 كارين. وهالحد ينحسب على المادة نفسها، مو على المنتج الجاهز. [11]\nوالليمونين والبينين واللينالول والبيتا كاريوفيلين والدلتا 3 كارين كلها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، يعني مسموحة بشروط. [12]\nوموقع ScenTree يصنّف الزيت كذلك شديد السمية للكائنات المائية، وأثره يطول. [7]",
+  "This is about the concentrated oil a perfumer works with, not kitchen pepper or finished perfume. For anyone handling that oil, two of ScenTree's warnings come first: it irritates the eyes seriously, and it is flammable. [7]\nWe did not find black pepper oil by name or by its number 8006-82-4 in the IFRA Standards, 51st Amendment. Two standards do cover natural oils rich in limonene or linalool: peroxides, which form on oxidation, must be kept as low as practical, because their oxidation products can sensitise skin. [10]\nThe EU requires limonene, pinene, linalool and beta-caryophyllene to be named on the label when any one exceeds 0.001% in leave-on products or 0.01% in rinse-off products. It also limits peroxides: under 20 mmol per litre for limonene, under 10 for pinene and delta-3-carene. That limit applies to the substance itself, not the finished product. [11]\nLimonene, pinene, linalool, beta-caryophyllene and delta-3-carene are all on the Saudi Food and Drug Authority's list of restricted substances, meaning allowed under conditions. [12]\nScenTree also classes the oil as very toxic to aquatic life, with long-lasting effects. [7]"
+ ]
+}

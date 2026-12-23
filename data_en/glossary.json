@@ -496,6 +496,32 @@
   }
  },
  {
+  "id": "ambrette",
+  "t": "Ambrette",
+  "lat": "حب المسك (الأمبريت)",
+  "d": "Seeds of an okra relative native to tropical Asia, distilled into an oil that smells of musk and flowers.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Abelmoschus moschatus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558023-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ambrette Seed Oil",
+    "https://arctanderonline.com/material/ARC-0012"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ambrette.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Abelmoschus moschatus",
+   "part": "Seeds",
+   "origin": "Tropical and subtropical Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "galaxolide",
   "t": "Galaxolide",
   "lat": "الجالاكسولايد",
@@ -1155,6 +1181,40 @@
   }
  },
  {
+  "id": "phenethyl-alcohol",
+  "t": "Phenethyl alcohol",
+  "lat": "كحول الفينيل إيثيل",
+  "d": "A soft rose-smelling compound found in rose water and bread crumb, and among the most used materials in soap fragrances.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Phenyl ethyl alcohol",
+    "https://www.scentree.co/en/Phenyl_ethyl_alcohol.html"
+   ],
+   [
+    "Clark (1990), An Aroma Chemical Profile: Phenethyl Alcohol, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9043.pdf"
+   ],
+   [
+    "Belz et al. (2017), Sodium Chloride and Its Influence on the Aroma Profile of Yeasted Bread, Foods",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5575641"
+   ],
+   [
+    "Fenn (1989), Aroma Chemical Usage Trends in Modern Perfumery, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/phenethyl-alcohol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-Phenylethanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "kadi",
   "t": "Kadi (Kewra)",
   "lat": "الكادي",
@@ -1228,6 +1288,36 @@
    "sci": "Iris pallida",
    "part": "Rhizome",
    "origin": "Italy and the north-west Balkans",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "damascone-beta",
+  "t": "Beta-Damascone",
+  "lat": "البيتا داماسكون",
+  "d": "A material that smells of rose and plum with a note of stored apples. It turned up in the hunt for the secret of rose oil and became known through the perfume Poison.",
+  "src": [
+   [
+    "ScenTree (perfumery database): (E/Z)-Beta-damascone",
+    "https://www.scentree.co/en/(E_Z)-Beta-damascone%C2%AE.html"
+   ],
+   [
+    "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/damascone-beta.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(E)-1-(2,6,6-trimethylcyclohexen-1-yl)but-2-en-1-one",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
@@ -1510,6 +1600,32 @@
    "sci": "Santalum album",
    "part": "Heartwood",
    "origin": "India and Indonesia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cedar-virginia",
+  "t": "Virginia cedar",
+  "lat": "الأرز الفرجيني",
+  "d": "An American tree called cedar that is really a juniper; its red wood gives an oil that smells of pencil shavings.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Juniperus virginiana",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132551-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Virginia Cedarwood Oil",
+    "https://arctanderonline.com/material/ARC-0097"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-virginia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus virginiana",
+   "part": "Heartwood",
+   "origin": "Eastern North America",
    "steps": [],
    "src": []
   }
@@ -1846,6 +1962,32 @@
    "sci": "Elettaria cardamomum",
    "part": "Seeds",
    "origin": "South-western India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "fennel",
+  "t": "Fennel",
+  "lat": "الشمر",
+  "d": "A plant of the carrot family whose seeds give a very sweet oil with a touch of earth and pepper.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Foeniculum vulgare",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842680-1/general-information"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Sweet Fennel Oil",
+    "https://arctanderonline.com/material/ARC-0178"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/fennel.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Foeniculum vulgare",
+   "part": "Seeds (fruits)",
+   "origin": "The Mediterranean to Ethiopia and western Nepal",
    "steps": [],
    "src": []
   }
@@ -2508,6 +2650,36 @@
    "sci": "Viola odorata",
    "part": "Leaves",
    "origin": "Europe to Iran and north-west Africa",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "carrot-seed",
+  "t": "Carrot Seed",
+  "lat": "بذور الجزر",
+  "d": "Seeds of the carrot plant, distilled into a woody, earthy oil that supports iris in perfume.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Daucus carota",
+    "https://powo.science.kew.org/taxon/841063-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Carrot Seed Oil",
+    "https://arctanderonline.com/material/ARC-0083"
+   ],
+   [
+    "ScenTree (perfumery database): Carrot seed oil",
+    "https://www.scentree.co/en/Carrot_seed_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/carrot-seed.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Daucus carota",
+   "part": "Seeds",
+   "origin": "Europe and North Africa to southern China",
    "steps": [],
    "src": []
   }
