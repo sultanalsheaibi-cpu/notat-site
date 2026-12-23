@@ -2336,6 +2336,70 @@
   "yuz_ahw": [
    "Ahwal (Saudi news site, January 2025): the citrus festival in Al-Hariq (in Arabic)",
    "https://ahwal.sa/archives/176989"
+  ],
+  "em_sc": [
+   "ScenTree (perfumery database): Ethyl maltol",
+   "https://www.scentree.co/en/Ethyl_maltol.html"
+  ],
+  "em_im": [
+   "IMSc fragrance chemicals database (FCCP): Ethyl maltol",
+   "https://cb.imsc.res.in/fccp/chemical/eJaFhpFqZ25x"
+  ],
+  "em_bei": [
+   "Plangger et al. (2025), a new route from maltol to ethylmaltol, Beilstein Journal of Organic Chemistry",
+   "https://beilstein-journals.org/bjoc/articles/21/212"
+  ],
+  "em_pp": [
+   "Première Peau (perfume house): Ethyl maltol, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/ethyl-maltol"
+  ],
+  "em_pat": [
+   "US patent 3,376,317 (Pfizer, 1968): 2-ethylpyromeconic acid as aroma and flavor component (PDF)",
+   "https://patentimages.storage.googleapis.com/a7/32/8f/bee0834a031879/US3376317.pdf"
+  ],
+  "em_od": [
+   "Odeuropa, Encyclopedia of Smell History and Heritage (2023): Gourmand",
+   "https://encyclopedia.odeuropa.eu/items/show/25"
+  ],
+  "em_sm": [
+   "Smithsonian Magazine (2016): cotton candy at the 1904 World's Fair",
+   "https://www.smithsonianmag.com/smart-news/people-worlds-fair-paid-half-admission-box-cotton-candy-180961332/"
+  ],
+  "em_ng": [
+   "National Geographic (2016): The Sticky-Sweet History of Cotton Candy",
+   "https://www.nationalgeographic.com/culture/article/the-sticky-sweet-history-of-cotton-candy"
+  ],
+  "em_ppm": [
+   "Première Peau (perfume house): Maltol, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/maltol"
+  ],
+  "em_vs": [
+   "Vogue Scandinavia: 30 years of Angel, interview with Olivier Cresp",
+   "https://fallback.www.voguescandinavia.com/articles/angel-by-tierry-mugler-30-years-of-the-creation-of-a-liquid-legend"
+  ],
+  "em_per": [
+   "Persolaise (2014): interview with perfumer Olivier Cresp",
+   "https://persolaise.com/2014/10/if-olivier-cresp-is-fed-up-with-talking.html"
+  ],
+  "em_olj": [
+   "L'Orient Today: Angel by Thierry Mugler, the story of a perfume",
+   "https://today.lorientlejour.com/article/1543790/angel-by-thierry-mugler-the-story-of-a-perfume.html"
+  ],
+  "em_ste": [
+   "Stevenson, Prescott & Boakes (1999), Confusing Tastes and Smells, Chemical Senses",
+   "https://researchers.mq.edu.au/en/publications/confusing-tastes-and-smells-how-odours-can-influence-the-percepti/"
+  ],
+  "em_rifm": [
+   "Api et al. (2025), RIFM safety assessment of ethyl maltol, Food and Chemical Toxicology",
+   "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/4940-11-8.pdf"
+  ],
+  "em_irn": [
+   "Iranian Journal of Pharmaceutical Sciences (2007): ethyl maltol and iron",
+   "https://ojs2.sbmu.ac.ir/index.php/ijps/article/view/40351"
+  ],
+  "em_eu": [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
   ]
  },
  "oud": {
@@ -11548,6 +11612,220 @@
      "From the lexicon",
      "Bitter orange, the tree itself",
      "lexicon/bitter-orange"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "ethyl-maltol": {
+  "srcs": [
+   "em_sc",
+   "em_im",
+   "em_bei",
+   "em_pp",
+   "em_pat",
+   "em_od",
+   "em_sm",
+   "em_ng",
+   "em_ppm",
+   "em_vs",
+   "em_per",
+   "em_olj",
+   "em_ste",
+   "em_rifm",
+   "em_irn",
+   "em_eu"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">2-ethyl-3-hydroxypyran-4-one</bdi> [em_sc]",
+    "2-ethyl-3-hydroxypyran-4-one [em_sc]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">4940-11-8</bdi> [em_im]",
+    "4940-11-8 [em_im]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₇H₈O₃</bdi> [em_im]",
+    "C₇H₈O₃ [em_im]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "مادة بيضاء صلبة تذوب عند 90 درجة مئوية [em_sc]",
+    "A white solid that melts at 90°C [em_sc]"
+   ],
+   [
+    "كيف يُصنع",
+    "How it is made",
+    "بتفاعلات كيميائية، يدخل فيها الكلور وحمض قوي [em_sc]",
+    "By chemical synthesis, using chlorine and a strong acid [em_sc]"
+   ]
+  ],
+  "ar": {
+   "title": "الإيثيل مالتول: غزل البنات في العطر | معجم نوتات",
+   "desc": "من وين تجي ريحة غزل البنات في العطور؟ مادة بيضاء اسمها الإيثيل مالتول. قصتها من براءة اختراع في الستينات إلى عطر Angel، وليه تحمرّ مع الحديد.",
+   "alt": "بودرة بيضاء من الإيثيل مالتول وجنبها غزل بنات أبيض",
+   "short": "الإيثيل مالتول مادة بيضاء مصنّعة، [em_bei] ريحتها غزل بنات ومربى فراولة وسكر محروق. [em_pp] وله قريب طبيعي في لحاء بعض الشجر اسمه المالتول، [em_bei] بس هو أقوى منه 6 مرات تقريبًا، حسب براءة اختراعه. [em_pat] صانعي العطور يستخدمونه في عطور الحلى والفواكه المطبوخة، [em_sc] وهو اللي عطى عطر Angel ريحة غزل البنات عام 1992. [em_od]",
+   "scent": "فراولة ومربى في الأول، ثم سكر محروق، حسب Première Peau [em_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة تعرفها من غزل البنات",
+     [
+      "تخيّل مكينة غزل البنات وهي تدور: السكر يذوب فوق، ويطلع خيوط من ثقوب صغيرة. [em_sm] وإذا شميت ريحة قريبة منها في عطر، ممكن يكون وراها مادة بيضاء مصنّعة اسمها الإيثيل مالتول. [em_sc][em_pp]",
+      "وقليلها يكفي. في براءة اختراع من عام 1968 حطوا جزء واحد منه في كل 100,000 جزء من مذيب العطر، ورشّوه في المكان. كتبوا إن الريحة اللي طلعت «تشبه غزل البنات». [em_pat]",
+      "وغزل البنات نفسه له قصة: مكينته اخترعها طبيب أسنان أمريكي مع صانع حلويات عام 1897. [em_ng] وفي معرض عام 1904 باعوا منه أكثر من 65,000 علبة، والعلبة بنص سعر تذكرة الدخول. [em_sm]"
+     ]
+    ],
+    [
+     "أقوى من قريبه الطبيعي",
+     [
+      "المالتول قريبه الطبيعي. تلقاه في لحاء شجر اللاركس، وهو من فصيلة الصنوبر، [em_bei] وفي الشعير المحموس. وحتى الخبز وهو يستوي في الفرن يتكوّن فيه مالتول. [em_ppm]",
+      "الفرق بين الجزيئين طرف صغير واحد بس. [em_ppm] وفي الستينات سجّل كيميائيين من شركة Pfizer براءة اختراع للإيثيل مالتول، وكتبوا إن ريحته تشبه المالتول بس أحلى، وأقوى 6 مرات تقريبًا. [em_pat]",
+      "الاثنين ريحتهم حلوة، بس المالتول يميل للكراميل، والإيثيل مالتول يميل للفاكهة أكثر. [em_bei]"
+     ]
+    ],
+    [
+     "كيف وصل لعطر Angel",
+     [
+      "صانع العطر أوليفييه كريسب يقول إن المصمم تييري موغلر حكى له عن مطبخ جدته في طفولته، وعن أسواق شعبية كان يشم فيها اللوز والفول السوداني والسكر وغزل البنات. [em_vs] وكريسب كان يعرف الإيثيل مالتول من شغله القديم في نكهات الأكل. [em_per]",
+      "حط منه 50 جزء من كل 10,000، وقال إن هالكمية كثيرة. [em_per] وما وضّح هل يحسبها من خلاصة العطر قبل ما تتخفف بالكحول، أو من العطر الجاهز. وجرّب أكثر من 600 مرة لين رضي موغلر. [em_vs]",
+      "وحط معه الباتشولي والفانيلا. يقول كريسب: شم الثلاثة مع بعض، وتكون شميت أساس العطر. [em_per]",
+      "نزل Angel عام 1992، وأغلب النقاد يعتبرونه بداية العطور اللي ريحتها حلى. [em_od] وواحد من أول الرجال اللي جربوا Angel يتذكر إن أحد مرّ جنبه وهمس: «كيك، كيك!» [em_olj] وبعده جت عطور يمكن هدفها ريحة الحلاوة نفسها، مثل Pink Sugar عام 2003 وPrada Candy عام 2011. [em_od]"
+     ]
+    ],
+    [
+     "خشمك يغشّ لسانك",
+     [
+      "في تجربة من عام 1999 ذاق ناس موية بسكر ومعها ريحة كراميل، فحسوها أحلى. وذاقوا موية حامضة ومعها نفس الريحة، فحسوها أقل حموضة. [em_ste]",
+      "تفسير الباحثين إننا تعوّدنا: شمينا هالريحة قبل مع أكل حلو، فصار الواحد يربطهم ببعض. [em_ste] التجربة كانت على ريحة الكراميل، مو على الإيثيل مالتول. لكن هو بعد ينحط في الآيسكريم والكيك والمشروبات، [em_bei] ويضيفونه في العطور عشان لمسة كراميل. [em_sc]"
+     ]
+    ],
+    [
+     "طريقة جديدة من لحاء الشجر",
+     [
+      "من الطرق المعروفة لصنعه إنهم يبدون من الفورفورال، مادة أصلها من مواد زراعية. وفي 2025 نشر كيميائيين طريق بسيط: ياخذون المالتول اللي يجي من لحاء الشجر، ويحولونه إلى إيثيل مالتول في وعاء واحد. من 10 غرام طلع لهم 5.7 غرام. لين الحين هذي تجربة مختبر، مو مصنع. [em_bei]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الإيثيل مالتول طبيعي؟",
+     "اللي في العطور مصنّع. [em_sc] فيه قاعدة بيانات تذكره في المانجو والخميرة، [em_rifm] بس ScenTree تقول إنه ما يتوفر بشكل طبيعي. [em_sc] الطبيعي المعروف هو قريبه المالتول. [em_bei]"
+    ],
+    [
+     "ليه يحمرّ لونه؟",
+     "لأنه يمسك في الحديد ويكوّن معه مادة حمراء. [em_pp] ودراسة من 2007 استغلت هالتلوّن عشان تقيس كمية الحديد في المحاليل. [em_irn]"
+    ],
+    [
+     "كيف أعرف إن عطري فيه إيثيل مالتول؟",
+     "العبوة غالبًا ما تقول لك. أوروبا تسمح للشركات تكتب كلمة <bdi dir=\"ltr\">parfum</bdi> بدل أسماء مواد الريحة، إلا مواد محددة لازم تنكتب بالاسم، وما لقيناه منها. [em_eu] خشمك يعطيك تلميح بس: ريحة غزل بنات أو مربى فراولة. [em_pp]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفانيلين",
+     "lexicon/vanillin"
+    ],
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ],
+    [
+     "من المعجم",
+     "الفانيلا",
+     "lexicon/vanilla"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Ethyl Maltol: Cotton Candy in Perfume | Notat",
+   "desc": "Where does the cotton candy smell in perfume come from? The story of ethyl maltol, from a sixties patent to Angel, and why iron turns it red.",
+   "alt": "White ethyl maltol powder beside white cotton candy",
+   "short": "Ethyl maltol is a white synthetic compound [em_bei] that smells of cotton candy, strawberry jam and burnt sugar. [em_pp] It has a natural relative in the bark of some trees, maltol, [em_bei] and is about 6 times as strong, according to its patent. [em_pat] Perfumers use it for dessert and cooked-fruit scents, [em_sc] and it gave Angel its cotton candy note in 1992. [em_od]",
+   "scent": "Strawberry and jam at first, then burnt sugar, says Première Peau [em_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell you know from cotton candy",
+     [
+      "Picture a cotton candy machine as it spins: sugar melts at the top and shoots out in threads through tiny holes. [em_sm] When a perfume smells much like it, a white synthetic compound called ethyl maltol may be the reason. [em_sc][em_pp]",
+      "A little goes a long way. In a patent from 1968 one part of it was added to every 100,000 parts of perfume solvent and sprayed into the air. The smell, they wrote, was \"cotton-candy like\". [em_pat]",
+      "Cotton candy has a story of its own: the machine was invented by an American dentist and a confectioner in 1897. [em_ng] At a fair in 1904 they sold more than 65,000 boxes, each at half the price of an entry ticket. [em_sm]"
+     ]
+    ],
+    [
+     "Stronger than its natural relative",
+     [
+      "Maltol is the natural relative. It is found in the bark of larch, a tree of the pine family, [em_bei] and in roasted barley. It even forms in bread while it bakes. [em_ppm]",
+      "The two molecules differ in just one small part. [em_ppm] In the sixties chemists at Pfizer patented ethyl maltol, and wrote that it had a similar smell, only sweeter, and about 6 times as strong. [em_pat]",
+      "Both smell sweet, but maltol leans towards caramel and ethyl maltol more towards fruit. [em_bei]"
+     ]
+    ],
+    [
+     "How it got into Angel",
+     [
+      "The perfumer Olivier Cresp says the designer Thierry Mugler told him about his grandmother's kitchen in his childhood, and about local markets where he smelled almonds, peanuts, sugar and cotton candy. [em_vs] Cresp knew ethyl maltol from his earlier work on food flavours. [em_per]",
+      "He used 50 parts of it in every 10,000, \"which is a lot\", he said. [em_per] He did not say whether that was a share of the concentrate, before alcohol is added, or of the finished perfume. It took more than 600 trials to satisfy Mugler. [em_vs]",
+      "He put patchouli and vanilla with it. Smell the three together, Cresp says, and you already have the core of the perfume. [em_per]",
+      "Angel came out in 1992, and most critics see it as the start of perfumes that smell of dessert. [em_od] One of the first men to try Angel remembers someone passing by and whispering: \"Cake, cake!\" [em_olj] Later came perfumes that may aim to smell like candy itself, such as Pink Sugar in 2003 and Prada Candy in 2011. [em_od]"
+     ]
+    ],
+    [
+     "Your nose fools your tongue",
+     [
+      "In an experiment from 1999 people tasted sugar water with a caramel smell added, and it seemed sweeter to them. Sour water with the same smell seemed less sour. [em_ste]",
+      "The researchers' explanation is habit: we have met that smell before together with sweet food, so we link the two. [em_ste] The test used a caramel smell, not ethyl maltol. But ethyl maltol too goes into ice cream, cakes and drinks, [em_bei] and perfumers add it for a caramel touch. [em_sc]"
+     ]
+    ],
+    [
+     "A new route from tree bark",
+     [
+      "One known way of making it starts from furfural, a substance that comes from agricultural matter. In 2025 chemists published a simple route: take maltol, which comes from tree bark, and turn it into ethyl maltol in a single pot. From 10 grams they got 5.7 grams. So far this is a laboratory trial, not a factory. [em_bei]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is ethyl maltol natural?",
+     "What goes into perfume is synthetic. [em_sc] One database reports it in mango and yeast, [em_rifm] but ScenTree says it is not available in a natural form. [em_sc] The well-known natural one is its relative, maltol. [em_bei]"
+    ],
+    [
+     "Why does it turn red?",
+     "Because it binds to iron and forms a red substance with it. [em_pp] A study from 2007 used this colouring to measure how much iron is in a solution. [em_irn]"
+    ],
+    [
+     "How do I know if my perfume contains ethyl maltol?",
+     "The box will probably not tell you. Europe lets companies write the word parfum in place of the names of the scent materials, except for certain ones that must be named, and we did not find it among those. [em_eu] Your nose can only give you a hint: a smell of cotton candy or strawberry jam. [em_pp]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Vanillin",
+     "lexicon/vanillin"
+    ],
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ],
+    [
+     "From the lexicon",
+     "Vanilla",
+     "lexicon/vanilla"
     ]
    ]
   },

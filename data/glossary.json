@@ -488,6 +488,36 @@
   }
  },
  {
+  "id": "ethyl-maltol",
+  "t": "الإيثيل مالتول",
+  "lat": "Ethyl maltol",
+  "d": "مادة مصنّعة تعطي العطر ريحة غزل البنات ومربى الفراولة، وأقوى من قريبها الطبيعي المالتول.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ethyl maltol",
+    "https://www.scentree.co/en/Ethyl_maltol.html"
+   ],
+   [
+    "Plangger et al. (2025), a new route from maltol to ethylmaltol, Beilstein Journal of Organic Chemistry",
+    "https://beilstein-journals.org/bjoc/articles/21/212"
+   ],
+   [
+    "Première Peau (perfume house): Ethyl maltol, glossary (Arabic)",
+    "https://premierepeau.com/ar/pages/glossary-terms/ethyl-maltol"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ethyl-maltol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-ethyl-3-hydroxypyran-4-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "اللادن",
   "lat": "Labdanum",

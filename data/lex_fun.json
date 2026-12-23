@@ -892,5 +892,57 @@
     "key": "obl_dsm"
    }
   ]
+ },
+ "ethyl-maltol": {
+  "hook": [
+   "جزء واحد منه في كل 100,000 جزء مذيب، ورشّة في المكان، تكفي عشان تشم غزل البنات.",
+   "One part in every 100,000 parts of solvent, sprayed in the air, is enough to smell cotton candy.",
+   "em_pat"
+  ],
+  "near": [
+   "عطر ريحته غزل بنات أو مربى فراولة؟ هذي هي الريحة اللي ينوصف بها الإيثيل مالتول.",
+   "A perfume that smells of cotton candy or strawberry jam? That is how ethyl maltol is described.",
+   "em_pp"
+  ],
+  "myth": [
+   "تحسب العطر الحلو فيه سكر؟ لا، ريحة السكر المحروق ممكن تجي من مادة مصنّعة.",
+   "Think a sweet perfume has sugar in it? No, the burnt sugar smell can come from a synthetic compound.",
+   "em_sc"
+  ],
+  "clues": [
+   [
+    "أنا أبيض، بس الحديد يخليني أحمر",
+    "I am white, but iron turns me red",
+    "em_pp"
+   ],
+   [
+    "قريبي الطبيعي في لحاء الشجر، وأنا أقوى منه",
+    "My natural relative lives in tree bark, and I am stronger",
+    "em_bei"
+   ],
+   [
+    "ريحتي مثل سكر يدور في مكينة ويطلع خيوط",
+    "I smell like sugar spun into threads by a machine",
+    "em_pat"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "أوليفييه كريسب، من صنّاع عطر Angel، جمعهم وقال إنهم مع الفانيلا أساس العطر",
+     "Olivier Cresp, a perfumer behind Angel, put them together and said that with vanilla they are its core"
+    ],
+    "key": "em_per"
+   },
+   {
+    "id": "vanilla",
+    "why": [
+     "الفانيلا هي الثالثة مع الباتشولي والإيثيل مالتول في أساس Angel، على كلام كريسب",
+     "Vanilla joins patchouli and ethyl maltol in the core of Angel, says Cresp"
+    ],
+    "key": "em_per"
+   }
+  ]
  }
 }

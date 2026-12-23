@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"6b4ca1fd0474d1defefd21a2e0d2bee2",
+"544cdfb227c2cc6f81afb5f6359164d3",
 "2026-12-23"
 ],
 "index|en": [
-"60d4f1b286f5a834b53f758e0559bf7e",
+"714f386221d8b9c990678d0e3de57561",
 "2026-12-23"
 ],
 "index|es": [
-"60c73c4bbdd0b46e3c7470f992363c0e",
+"1fd27a0bc5fd60b8fa9399ad55826632",
 "2026-12-23"
 ],
 "index|fr": [
-"d22202a2acc545d1ae40e2206054c331",
+"f9c33bb3fcbc68545a744cb6ce35e778",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"2f92d9e6c6d6b66dda538adb6c1793ac",
+"239f65e8bc0ff6f8affca96bd2a3464e",
 "2026-12-23"
 ],
 "ingredients|en": [
-"eb39bf7d15e80ca30a497de3cf78f88c",
+"ae4acabd0f054fb84ad8856a6c389741",
 "2026-12-23"
 ],
 "ingredients|es": [
-"fe5bc51717f2c6e4bb5f15285f95259f",
+"603ff4440addee96ffe18ed1d5aba044",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"47ac916af6fe144c11dfb484a8dc85fb",
+"44f8dfd5d14dfce3d145bc60efd90b3e",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -429,6 +429,22 @@
 ],
 "lexicon/coumarin|fr": [
 "4e1d0b6fb2b3896e7ecd65fe5f30f82b",
+"2026-12-23"
+],
+"lexicon/ethyl-maltol|ar": [
+"d5a9d05d40407c80378a5e277f301c7e",
+"2026-12-23"
+],
+"lexicon/ethyl-maltol|en": [
+"dbb6ed150b682e97af85812ed3f24fee",
+"2026-12-23"
+],
+"lexicon/ethyl-maltol|es": [
+"7e1b304903830b94efc3dbe9d8ddbf2f",
+"2026-12-23"
+],
+"lexicon/ethyl-maltol|fr": [
+"8d4080348ec5fa0ba92abefc45499dc0",
 "2026-12-23"
 ],
 "lexicon/families|ar": [
@@ -760,11 +776,11 @@
 "2026-12-23"
 ],
 "lexicon/orange-blossom|es": [
-"3a88ec3bc3749e14e517a64958610bae",
+"a587f982e533c9f3321e304e55c76a52",
 "2026-12-23"
 ],
 "lexicon/orange-blossom|fr": [
-"038e61586107b2fe965b4d1375f10ed8",
+"a87124c2f61a057f320a5feeb563a59b",
 "2026-12-23"
 ],
 "lexicon/orange|ar": [
@@ -1024,19 +1040,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"4bb8ab96a6b1fd5ab30f8c46884ca677",
+"f963cc5d3dbd999ff22ec5fa607773c8",
 "2026-12-23"
 ],
 "lexicon|en": [
-"f1d49ab68ef061f435e84ff0b8215a62",
+"e869cda07629d163c1bf8d828357c43c",
 "2026-12-23"
 ],
 "lexicon|es": [
-"f54b8bf7c7e8e3c5327454c1d5062ace",
+"258a56d9e3916263ab717227b53670af",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"08b305655e9c27234e8218dc6eb7e7e9",
+"5c8f21b77c554fa2d45236879599fbaa",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1248,19 +1264,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"51dedd3b29a631883aeab08b760b9f51",
+"524e0c8d5eeb3c041e32969307c58b10",
 "2026-12-23"
 ],
 "news|en": [
-"2dc42163d29debbbfa066cbdb124ef08",
+"1ea2380afc1c42d4f994108ddd9d81e3",
 "2026-12-23"
 ],
 "news|es": [
-"21c48b5a4a0f9421ea531511c71d7273",
+"3473e27d4bb184acf511798ba51ab761",
 "2026-12-23"
 ],
 "news|fr": [
-"bee9d9b11b1bf1b375394c525c51462d",
+"d50c8f73ddbac31d32c6baf8c4743570",
 "2026-12-23"
 ],
 "oud-index|ar": [
