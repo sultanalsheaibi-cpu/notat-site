@@ -1023,5 +1023,93 @@
     "key": "yla_chanel"
    }
   ]
+ },
+ "rose-damask": {
+  "hook": [
+   "ورا كيلو واحد من دهن الورد مليون وردة تقريبًا أو أكثر، على تقديرنا.",
+   "Behind a single kilo of rose oil there are about a million roses or more, by our estimate.",
+   "ros_giv"
+  ],
+  "near": [
+   "افتح قارورة ماء ورد مقطّر في المطبخ وشمّها. ماء الورد أصله من بتلات الورد الدمشقي، حسب هيئة الغذاء والدواء.",
+   "Open a bottle of distilled rose water in the kitchen and smell it. Rose water comes from damask rose petals, says the Saudi Food and Drug Authority.",
+   "ros_sfda"
+  ],
+  "myth": [
+   "تحسب إن دهن الورد إذا تجمد فهو أصلي؟ مو شرط، فيه ناس يضيفون شمع للمغشوش عشان يتجمد مثله.",
+   "Think rose oil must be genuine if it turns solid? Not always: some add wax so fakes turn solid too.",
+   "ros_ppb"
+  ],
+  "clues": [
+   [
+    "أم زوجة إمبراطور لقتني طافية على وجه صحن",
+    "An emperor's mother-in-law found me floating on a dish",
+    "ros_aram"
+   ],
+   [
+    "مويتي فيها عسل، ودهني فيه ليمون",
+    "My water has honey in it, my oil has lemon",
+    "ros_scw"
+   ],
+   [
+    "مويتي تنحط في الحلى والعصير",
+    "My water goes into sweets and drinks",
+    "ros_sfda"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "ScenTree تقول إن مطلق الورد كثير ما يجي مع نوتات الياسمين.",
+     "ScenTree says rose absolute often goes with jasmine notes."
+    ],
+    "key": "ros_scab"
+   }
+  ]
+ },
+ "geranium": {
+  "hook": [
+   "يعرفون وقت قصّه من ريحته: يفركون ورقة، إذا طلعت ليمون يصبرون، وإذا طلعت ورد يقصّون.",
+   "They know when to cut it by smell: crush a leaf, wait if it smells of lemon, cut if it smells of rose.",
+   "ger_tis"
+  ],
+  "near": [
+   "إذا عندك عطرة في البيت، افرك ورقة وشمها: ليمون ولا ورد؟ سعوديبيديا تقول ليمون.",
+   "If you have etra at home, rub a leaf and smell it: lemon or rose? Saudipedia says lemon.",
+   "ger_spc"
+  ],
+  "myth": [
+   "تحسب زيت الجيرانيوم من زهره؟ لا، من ورقه وسيقانه.",
+   "Think geranium oil comes from its flowers? No, from its leaves and stems.",
+   "ger_sc"
+  ],
+  "clues": [
+   [
+    "كنت أطلع بالأطنان من جزيرة، واليوم بالكيلوات",
+    "An island once made me by the tonne, now by the kilo",
+    "ger_ira"
+   ],
+   [
+    "في الطريقة القديمة يدعسوني برجولهم قبل ما أتقطّر",
+    "In the old method I am trodden down by foot before distilling",
+    "ger_cir"
+   ],
+   [
+    "ريحتي ورد، بس أنا ورقة",
+    "I smell of rose, but I am a leaf",
+    "ger_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "صنّاع العطور يبنون فيه نوتة الورد، حسب ScenTree.",
+     "Perfumers use it to build rose notes, says ScenTree."
+    ],
+    "key": "ger_sc"
+   }
+  ]
  }
 }

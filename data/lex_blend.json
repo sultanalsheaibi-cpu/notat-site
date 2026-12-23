@@ -340,5 +340,23 @@
    "زهرة صفرا قلبها أحمر، وفيها شي من الموز",
    "A yellow flower, red at heart, faintly banana"
   ]
+ },
+ {
+  "id": "rose-damask",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ريحة مويتي غير ريحة دهني",
+   "My water smells different from my oil"
+  ]
+ },
+ {
+  "id": "geranium",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ريحتي ورد، بس أنا ورقة مو زهرة",
+   "I smell of rose, yet I'm a leaf"
+  ]
  }
 ]

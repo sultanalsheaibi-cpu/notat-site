@@ -2540,6 +2540,150 @@
   "yla_ba": [
    "ScenTree (perfumery database): Benzyl acetate",
    "https://www.scentree.co/en/Benzyl_acetate.html"
+  ],
+  "ros_aram": [
+   "Hayward (1997), The Roses of Taif, Aramco World",
+   "https://archive.aramcoworld.com/issue/199706/the.roses.of.taif.htm"
+  ],
+  "ros_kew": [
+   "Kew, Plants of the World Online: Rosa × damascena",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2968261-4"
+  ],
+  "ros_scw": [
+   "ScenTree (perfumery database): Rose water oil (damascena)",
+   "https://www.scentree.co/en/Rose_water_oil_(damascena).html"
+  ],
+  "ros_scab": [
+   "ScenTree (perfumery database): Rose absolute (damascena)",
+   "https://www.scentree.co/en/Rose_absolute_(damascena).html"
+  ],
+  "ros_ppb": [
+   "Premiere Peau (perfume house), 2026: Rose otto vs rose absolute",
+   "https://premierepeau.com/blogs/news/rose-otto-vs-rose-absolute"
+  ],
+  "ros_ppg": [
+   "Premiere Peau (perfume house), glossary: Rose",
+   "https://premierepeau.com/pages/glossary-terms/rose"
+  ],
+  "ros_sfda": [
+   "Sabq (September 2023): the Saudi Food and Drug Authority on rose water and orange flower water (in Arabic)",
+   "https://sabq.org/article/1D5JjQP"
+  ],
+  "ros_ira": [
+   "Aubaile-Sallenave (1987), ʿAṭr, Encyclopaedia Iranica",
+   "https://www.iranicaonline.org/articles/atr-perfume/"
+  ],
+  "ros_eden": [
+   "Eden Botanicals (seller): Rose Otto, Bulgaria, Organic",
+   "https://edenbotanicals.com/rose-otto-bulgaria-organic.html"
+  ],
+  "ros_giv": [
+   "Givaudan (perfume house): Rose Absolute Türkiye",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/rose-absolute-turkiye"
+  ],
+  "ros_dsm": [
+   "dsm-firmenich (perfume house): Rose Turkish Absolute",
+   "https://studio.dsm-firmenich.com/product/rose-turkish-abs-pe-979352"
+  ],
+  "ros_bnt": [
+   "Bulgarian National Television (May 2026): rose growers on harvest and prices",
+   "https://bntnews.bg/news/rose-growers-complain-of-poor-harvest-lack-of-labour-and-low-farm-gate-prices-1394131news.html"
+  ],
+  "ros_iff": [
+   "IFF, LMR Compendium (perfume house): Rose Oil Isparta For Life",
+   "https://www.iff.com/scent/lmr-compendium/rose-oil-isparta-for-life/"
+  ],
+  "ros_cui": [
+   "Cui et al. (2022), origin of edible roses in China, Horticulture Research",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8788372"
+  ],
+  "ros_bab": [
+   "Babaei et al. (2007), Damask rose accessions from Iran, BMC Plant Biology",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1832195/"
+  ],
+  "ros_new": [
+   "Newman (2022), Rose water, Eat Like a Sultan (on medieval Arabic books)",
+   "https://eatlikeasultan.com/spotlight-on-rose-water-%D9%85%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%88%D8%B1%D8%AF-ma-al-ward/"
+  ],
+  "ros_une": [
+   "UNESCO (2019): the Damascene rose in Al-Mrah",
+   "https://ich.unesco.org/en/RL/practices-and-craftsmanship-associated-with-the-damascene-rose-in-al-mrah-01369"
+  ],
+  "ros_star": [
+   "Xinhua, in The Star (June 2025): Syria's Damask rose under climate stress",
+   "https://www.thestar.com.my/news/world/2025/06/17/feature-syria039s-damask-rose-wilts-under-climate-stress-farmers-cling-to-heritage"
+  ],
+  "ros_amer": [
+   "Amer et al. (2016), Rosa x damascena growing in Taif, International Journal of Plant Biology",
+   "https://journals.pagepress.org/pb/article/download/6307/6259"
+  ],
+  "ros_jur": [
+   "The Arabic Lexicon: the entry jur in Yaqut and Taj al-Arus (in Arabic)",
+   "https://arabiclexicon.hawramani.com/%D8%AC%D9%88%D8%B1/"
+  ],
+  "ger_taif": [
+   "Saudipedia (Saudi Ministry of Media): aromatic plants of Taif, in Arabic",
+   "https://saudipedia.com/ar/النباتات-العطرية-في-الطائف"
+  ],
+  "ger_mad": [
+   "Saudipedia: Madinah mint, in Arabic",
+   "https://saudipedia.com/ar/نعناع-المدينة-المنورة"
+  ],
+  "ger_spc": [
+   "Saudipedia: Pelargonium crispum (العطرة), in Arabic",
+   "https://saudipedia.com/ar/نبات-إبرة-الراعي-الليموني-العطرة"
+  ],
+  "ger_arn": [
+   "Arab News, republished by Eurasia Review: a Madinah tea maker",
+   "https://www.eurasiareview.com/?p=233596"
+  ],
+  "ger_kew": [
+   "Kew, Plants of the World Online: Pelargonium graveolens",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376259-1"
+  ],
+  "ger_sc": [
+   "ScenTree (perfumery database): Geranium oil",
+   "https://www.scentree.co/en/Geranium_oil.html"
+  ],
+  "ger_dsm": [
+   "dsm-firmenich (perfume house): Geranium Egypt",
+   "https://studio.dsm-firmenich.com/product/geranium-egypt-eo-pe-945686"
+  ],
+  "ger_tis": [
+   "Tisserand Institute, republishing IFEAT and ITC (2015): geranium oil history and cultivation",
+   "https://tisserandinstitute.org/geranium-oil-history-cultivation/"
+  ],
+  "ger_cir": [
+   "Demarne, IRAT/CIRAD (c. 1990): distilling rose geranium in Réunion, in French",
+   "https://open-library.cirad.fr/files/4/812__Distiller_le_Geranium_rosat_a_la_Reunion.pdf"
+  ],
+  "ger_ira": [
+   "IRAT memoir (c. 1981): intensifying rose geranium in Réunion, in French",
+   "https://open-library.cirad.fr/files/4/822__Peut-on_intensifier_la_cuture_du_Geranium_rosat.pdf"
+  ],
+  "ger_daf": [
+   "French Ministry of Agriculture, Réunion (January 2026): aromatic plants sector, in French",
+   "https://daaf.reunion.agriculture.gouv.fr/IMG/pdf/202601_filiere_papam_2026.pdf"
+  ],
+  "ger_cbi": [
+   "CBI (Dutch import promotion agency): rose geranium oil",
+   "https://cbi.eu/market-information/natural-ingredients-cosmetics/rose-geranium-oil"
+  ],
+  "ger_abc": [
+   "Mykhailenko, Botanical Adulterants Prevention Program (June 2024): rose oil",
+   "https://umb.herbalgram.org/media/swpjd2yl/bapp-babs-roseoil-062024-final.pdf"
+  ],
+  "ger_pp": [
+   "Première Peau (perfume house): Geranium",
+   "https://premierepeau.com/pages/glossary-terms/geranium"
+  ],
+  "ger_ber": [
+   "Bergman et al. (2019), Journal of Experimental Botany: Pelargonium graveolens",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6913739"
+  ],
+  "ger_rob": [
+   "Robertet (perfume house): Geranium China oil",
+   "https://matieres-premieres.robertet.com/geranium-china-oil"
   ]
  },
  "oud": {
@@ -12327,6 +12471,360 @@
      "From the lexicon",
      "Jasmine",
      "lexicon/jasmine"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "rose-damask": {
+  "srcs": [
+   "ros_aram",
+   "ros_kew",
+   "ros_scw",
+   "ros_scab",
+   "ros_ppb",
+   "ros_ppg",
+   "ros_sfda",
+   "ros_ira",
+   "ros_eden",
+   "ros_giv",
+   "ros_dsm",
+   "ros_bnt",
+   "ros_iff",
+   "ros_cui",
+   "ros_bab",
+   "ros_new",
+   "ros_une",
+   "ros_star",
+   "ros_amer",
+   "ros_jur"
+  ],
+  "origin": [
+   "هجين أصله من الشرق الأوسط، [ros_cui] ومن بلدان زراعته تركيا [ros_giv] وبلغاريا [ros_bnt] وسوريا [ros_une]",
+   "A hybrid of Middle Eastern origin; [ros_cui] growing countries include Turkey, [ros_giv] Bulgaria [ros_bnt] and Syria [ros_une]"
+  ],
+  "ar": {
+   "title": "الورد الدمشقي: دهن يذوب في كفك | معجم نوتات",
+   "desc": "من بتلاته ماء الورد اللي في الحلويات. ليش يتجمد دهنه في الغرفة الباردة، وهل هو من دمشق فعلًا، وكم وردة ورا كيلو واحد من الدهن.",
+   "alt": "وردة دمشقية وردية مع برعم وورق أخضر",
+   "short": "الورد الدمشقي، واسمه العلمي Rosa × damascena، وردة لونها وردي وريحتها قوية. [ros_aram] هي هجين، يعني ناتجة من أكثر من نوع ورد. [ros_kew] يطلع منها للعطور ثلاث مواد: الدهن وماء الورد بالتقطير، [ros_scw] والمُطلق، وهو خلاصة يسحبونها بمذيب وينقّونها بالكحول. [ros_scab] والورد الطائفي واحد من أصنافها. [ros_aram]",
+   "scent": "ريحة ورد دافية، أولها ليمون، [ros_ppb] وبعدها عسل ولمسة بهار [ros_ppg]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ماء الورد اللي في حلوياتك",
+     [
+      "ماء الورد اللي ينحط في الحلويات والعصير له علاقة بهالوردة. هيئة الغذاء والدواء شرحت في 2023 إن ماء الورد هو اللي يبقى بعد ما يتقطر الزيت من بتلات الورد الدمشقي. [ros_sfda]",
+      "ماء الورد والدهن يطلعون من نفس القدر، بس ريحتهم تختلف: في ماء الورد عسل وفاكهة أكثر، والدهن أقرب لليمون وأنعش. [ros_scw] من أهم الأسباب مادة من ريحة الورد اسمها كحول الفينيل إيثيل. تذوب في الموية بسهولة، فتروح مع ماء الورد وما يبقى في الدهن إلا شوي. [ros_ppb]"
+     ]
+    ],
+    [
+     "دهن يطفو ويتجمد",
+     [
+      "الإمبراطور جهانكير، اللي حكم الهند، كتب في مذكراته حكاية عن دهن الورد. أم نور جهان، زوجته، صبّت ماء ورد حار في الصحون، ولاحظت طبقة طافية فوقه. جمعتها شوي شوي، وطلعت دهن ورد. يقول إن قطرة منه في الكف تعطّر مجلس كامل، وإنه أهدى أم زوجته عقد لؤلؤ على اكتشافها. [ros_aram] والموسوعة الإيرانية تحط تاريخ الحكاية في 1611 أو 1612. [ros_ira]",
+      "وفي الدهن شمع طبيعي، فممكن تلقاه متجمد في غرفة باردة. دار العطور Premiere Peau تقول إنه على 18 درجة يصير بلورات شفافة، ويذوب إذا مسكته في كفك. [ros_ppb] ومتجر الزيوت Eden Botanicals يقول إن هذا ما يغيّر جودته. [ros_eden]"
+     ]
+    ],
+    [
+     "قبل الساعة 10، وأطنان من الزهر",
+     [
+      "في إسبارتا، ولاية في تركيا، يقطفون الورد باليد بدري الصبح في مايو ويونيو. يمسكون البتلات من قاعدة الوردة بأطراف الأصابع ويسحبونها بخفة، وعلى طول تروح للتقطير. [ros_giv] والسبب إن الصبح يحفظ مواد الريحة. [ros_dsm] وفي بلغاريا يخلصون القطف قرابة الساعة 10 الصبح، والموسم كله قرابة 20 يوم. [ros_bnt]",
+      "كيلو الدهن من إسبارتا ياخذ قرابة 4,000 كيلو زهر، على كلام دار العطور IFF. [ros_iff] وكيلو المطلق ما يحتاج إلا 800 كيلو، يعني 250,000 وردة، على كلام دار Givaudan. [ros_giv] لو حسبنا من الرقمين، ورا كيلو الدهن قرابة 1,250,000 وردة. هذا تقديرنا، ويقارب أرقام مجلة أرامكو وورلد عن الطائف. [ros_aram]"
+     ]
+    ],
+    [
+     "هل هي من دمشق؟",
+     [
+      "اسمها يقول كذا، بس ما فيه إثبات قاطع. دراسة وراثية من 2022 تقول إن أصلها من الشرق الأوسط ووراها ثلاثة أنواع من الورد، وتنقل عن بحث قبلها إنها نشأت في إيران. [ros_cui] وحدائق كيو البريطانية تحسبهم نوعين بس. [ros_kew] وفي دراسة ثانية فحصوا 40 وردة دمشقية من أنحاء إيران، وطلعت 27 منها متطابقة وراثيًا مع وردة بلغاريا. [ros_bab] يعني أغلبها نسخة وحدة موجودة في البلدين.",
+      "ومع هذا، لدمشق تاريخ مع ماء الورد. الجغرافي شمس الدين الدمشقي، وهو من أهلها وتوفي عام 1327، كتب إن ماء وردها كان يوصل للحجاز واليمن والحبشة والهند والصين، حسب الباحث دانيال نيومان. [ros_new]"
+     ]
+    ],
+    [
+     "مزارعين بين الجفاف والسعر",
+     [
+      "في المراح، قرية في ريف دمشق، يطلع المزارعين بدري ويقطفون باليد، وبعد الظهر تجتمع العايلة تفرز الورد. سجلت اليونسكو هالعادات في 2019. [ros_une] وفي 2025 قال المزارع محمد جمال عباس إن ما نزل عليهم من المطر إلا قرابة 20 ملم، وكان يجيهم 125 أو 150. ومع كذا يقول: مستحيل نتركها. [ros_star]",
+      "وفي بلغاريا المشكلة في السعر. في مايو 2026 قال رئيس منظمة منتجي الورد إن أغلب العقود بسعر 2.50 يورو لكيلو الزهر، والتكلفة ممكن توصل 4.80 يورو. [ros_bnt]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الورد الطائفي هو الورد الدمشقي؟",
+     "إيه، الورد الطائفي صنف من الورد الدمشقي ينزرع في مرتفعات الطائف. [ros_aram] وفيه دراسة أولية من 2016 على 5 عينات منه تقول إنه ممكن يكون صنفين، مو صنف واحد. [ros_amer]"
+    ],
+    [
+     "هل الورد الجوري هو الدمشقي؟",
+     "مو أكيد. ياقوت الحموي، صاحب «معجم البلدان»، ينسب الجوري إلى مدينة اسمها جور في فارس، ويقول إنه أحمر صافي. [ros_jur] والدمشقي لونه وردي. [ros_aram] فما نقدر نأكد إن وردة الكتب القديمة هي نفسها."
+    ],
+    [
+     "كيف أعرف إن دهن الورد أصلي؟",
+     "التجمد لحاله ما يكفي، لأن فيه ناس يضيفون شمع للمغشوش عشان يتجمد مثله. والمختبر ما يكتفي بالتجمد: يقيس معه كثافة الدهن، وكيف ينكسر الضوء فيه وكيف يدور. [ros_ppb]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الورد الطائفي، الورد الدمشقي اللي ينزرع عندنا",
+     "lexicon/rose"
+    ],
+    [
+     "من المعجم",
+     "زهر البرتقال، ومنه ماء الزهر جار ماء الورد في المطبخ",
+     "lexicon/orange-blossom"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Damask Rose: An Oil That Melts in Your Palm | Notat",
+   "desc": "Its petals give the rose water in our sweets. Why its oil turns solid in a cool room, whether it is from Damascus, and how many roses make a kilo.",
+   "alt": "A pink damask rose with a bud and green leaves",
+   "short": "The damask rose, Rosa × damascena, is a pink rose with a strong scent. [ros_aram] It is a hybrid, a cross of more than one kind of rose. [ros_kew] It gives perfumery three materials: an oil and rose water, both by distillation, [ros_scw] and an absolute, drawn out with a solvent and purified with alcohol. [ros_scab] Taif rose is one of its varieties. [ros_aram]",
+   "scent": "A warm rose that opens with lemon, [ros_ppb] then honey and a touch of spice [ros_ppg]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The rose water in your sweets",
+     [
+      "The rose water that goes into sweets and drinks is tied to this rose. In 2023 the Saudi Food and Drug Authority explained that rose water is what remains once the oil has been distilled from damask rose petals. [ros_sfda]",
+      "Rose water and the oil come out of the same pot, yet they smell different: rose water has more honey and fruit, while the oil is fresher and closer to lemon. [ros_scw] One of the main reasons is phenylethyl alcohol, a compound in the smell of rose. It dissolves easily in water, so it leaves with the rose water and little stays in the oil. [ros_ppb]"
+     ]
+    ],
+    [
+     "An oil that floats and turns solid",
+     [
+      "Jahangir, an emperor who ruled India, told a story about rose oil in his memoirs. His wife Nur Jahan's mother poured hot rose water into dishes and noticed a film floating on top. She gathered it little by little, and it was rose oil. He wrote that one drop on the palm scents a whole gathering, and that he gave her a string of pearls for the discovery. [ros_aram] The Encyclopaedia Iranica dates it to 1611 or 1612. [ros_ira]",
+      "The oil holds a natural wax, so you may find it solid in a cool room. The perfume house Premiere Peau says that at 18 degrees it turns to clear crystals, and melts when you hold it in your palm. [ros_ppb] The oil shop Eden Botanicals says this does not change its quality. [ros_eden]"
+     ]
+    ],
+    [
+     "Before 10 o'clock, and tonnes of flowers",
+     [
+      "In Isparta, a province of Turkey, roses are picked by hand early in the morning in May and June. The petals are held at the base of the flower with the fingertips and pulled away gently, then go straight to the distillery. [ros_giv] The reason is that the morning preserves the scent compounds. [ros_dsm] In Bulgaria picking ends at about 10 in the morning, and the whole season lasts about 20 days. [ros_bnt]",
+      "A kilo of oil from Isparta takes about 4,000 kilos of flowers, says the perfume house IFF. [ros_iff] A kilo of absolute needs only 800 kilos, or 250,000 roses, says the house Givaudan. [ros_giv] Put the two figures together and there are about 1,250,000 roses behind a kilo of oil. That is our own estimate, and it is close to Aramco World's figures for Taif. [ros_aram]"
+     ]
+    ],
+    [
+     "Is it really from Damascus?",
+     [
+      "The name says so, but there is no firm proof. A genetic study from 2022 gives it a Middle Eastern origin and three parent roses, and cites earlier research placing its birth in Iran. [ros_cui] Kew Gardens in Britain counts only two. [ros_kew] In another study, 40 damask roses from across Iran were tested, and 27 of them were a genetic match for the rose of Bulgaria. [ros_bab] So most of them are one and the same copy, found in both countries.",
+      "Even so, Damascus has a history with rose water. The geographer al-Dimashqi, a native of the city who died in 1327, wrote that its rose water reached the Hejaz, Yemen, Abyssinia, India and China, according to the scholar Daniel Newman. [ros_new]"
+     ]
+    ],
+    [
+     "Growers between drought and price",
+     [
+      "In Al-Mrah, a village in the Damascus countryside, farmers go out early and pick by hand, and in the afternoon the family gathers to sort the roses. UNESCO listed these customs in 2019. [ros_une] In 2025 the farmer Mohammad Jamal Abbas said only about 20 mm of rain had come, where the village used to see 125 or 150. Even so, he says it is impossible to give up. [ros_star]",
+      "In Bulgaria the trouble is the price. In May 2026 the head of the rose producers' organisation said most contracts paid 2.50 euros per kilo of flowers, while costs could reach 4.80 euros. [ros_bnt]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is Taif rose the same as damask rose?",
+     "Yes, Taif rose is a variety of damask rose grown in the Taif highlands. [ros_aram] An early study from 2016, on 5 samples of it, suggests it may be two varieties rather than one. [ros_amer]"
+    ],
+    [
+     "Is the Arabic “jouri” rose the damask rose?",
+     "Not for certain. Yaqut al-Hamawi, author of a famous Arabic dictionary of places, traces the jouri to a town called Jur in Persia, and says it is pure red. [ros_jur] The damask is pink. [ros_aram] So we cannot be sure the rose in the old books is the same one."
+    ],
+    [
+     "How do I know rose oil is genuine?",
+     "Turning solid is not enough on its own, because some people add wax to a faked oil so that it sets the same way. A laboratory does not rely on setting alone: it also measures the oil's density, and how it bends and rotates light. [ros_ppb]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Taif rose, the damask rose grown in Saudi Arabia",
+     "lexicon/rose"
+    ],
+    [
+     "From the lexicon",
+     "Orange blossom, whose water sits next to rose water in the kitchen",
+     "lexicon/orange-blossom"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "geranium": {
+  "srcs": [
+   "ger_taif",
+   "ger_mad",
+   "ger_spc",
+   "ger_arn",
+   "ger_kew",
+   "ger_sc",
+   "ger_dsm",
+   "ger_tis",
+   "ger_cir",
+   "ger_ira",
+   "ger_daf",
+   "ger_cbi",
+   "ger_abc",
+   "ger_pp",
+   "ger_ber",
+   "ger_rob"
+  ],
+  "origin": [
+   "جنوب أفريقيا وزيمبابوي [ger_kew]",
+   "South Africa and Zimbabwe [ger_kew]"
+  ],
+  "ar": {
+   "title": "الجيرانيوم: ورقة ريحتها ورد | معجم نوتات",
+   "desc": "ورقة خضرا ريحتها ورد ونعناع. وش علاقتها بالعطرة اللي في الشاهي، وكيف يعرفون وقت قصّها من ريحتها، وليه تنحط مكان الورد في العطور.",
+   "alt": "نبتة الجيرانيوم العطري بورقها الأخضر، والورق هو اللي يطلع منه الزيت",
+   "short": "الجيرانيوم في العطور زيت ريحته ورد ونعناع، بس ما يجي من زهرة. يقطّرونه من ورق وسيقان نبتة [ger_sc] اسمها العلمي Pelargonium graveolens، وأصلها من جنوب أفريقيا وزيمبابوي. [ger_kew] تلقاه في عطور رجالية كثيرة، [ger_dsm] ومن زمان يستخدمونه بديل عن زيت الورد الغالي. [ger_cbi] وأغلبه اليوم من مصر والصين. [ger_tis]",
+   "scent": "ورد أخضر، ومعه نعناع ولمسة فاكهة [ger_dsm]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "العطرة اللي في الشاهي",
+     [
+      "في الطائف يحطون ورق العطرة في الشاهي. [ger_taif] وفي المدينة المنورة تعدّها سعوديبيديا من أنواع النعناع اللي تنزرع هناك، مع الدوش والحبق. [ger_mad] فهل هي نفسها الجيرانيوم اللي في العطور؟",
+      "قريبته، ومو شرط تكون هي نفسها. وفي صفحة ثانية تعرّف سعوديبيديا العطرة بأنها Pelargonium crispum: نبتة من جنوب أفريقيا تنزرع في الرياض، وإذا لمست ورقها فاحت ريحة ليمون. [ger_spc] وجيرانيوم العطور من نفس الجنس، يعني زي أولاد العم، بس ريحته أقرب للورد. وتقول ScenTree، وهو موقع متخصص في مواد العطور، إن اللي ينزرع للعطور هجين من نوعين من هالجنس. [ger_sc]",
+      "والاسم نفسه يتغيّر من شخص لشخص. صاحبة مشروع شاي من المدينة سمّت العطرة بالإنجليزي «عشبة الليمون»، وهذي نبتة ثانية. [ger_arn] فما نعرف بالضبط أي نبتة في كل كوب."
+     ]
+    ],
+    [
+     "افرك الورقة، وتعرف وقت القص",
+     [
+      "المزارع عنده علامة ما تحتاج جهاز: يفرك ورقة ويشمها. إذا ريحتها ليمون يصبر، وإذا صارت ورد جا وقت القص. [ger_tis]",
+      "والريحة سهل توصل لها: يرجّح الباحثين إنها تتجمع في شعيرات صغيرة على سطح الورقة. [ger_ber] وتقريبًا كل الزيت في أعلى 15 سم من النبتة. [ger_pp]",
+      "وفي مصر يقصّونه مرة وحدة في السنة، في يونيو والنبتة مزهرة. ياخذون كل اللي فوق الأرض، ويتركونه يذبل يوم أو يومين قبل ما يتقطّر. [ger_tis]"
+     ]
+    ],
+    [
+     "يدعسونه برجولهم، ثم يخلّون الزيت يرتاح",
+     [
+      "جزيرة ريونيون، شرق مدغشقر، مشهورة بهالزيت. وفي الطريقة القديمة فيها كانوا يعبّون قدر التقطير بيدينهم، قرابة 300 كيلو من النبتة المقصوصة، ويدعسونها برجولهم لين تنكبس. هالخطوة لحالها 25 دقيقة. [ger_cir]",
+      "والنار كانت حطب، من 60 لين 130 كيلو لكل قدر. وكل هالتعب يطلع منه بين 500 و750 غرام زيت. [ger_cir]",
+      "والغريب إن الزيت الطازج ريحته في البداية مو حلوة، ومن أسبابها مادة فيها كبريت. يهوّونه أو يخلونه يرتاح، وتروح. [ger_pp]"
+     ]
+    ],
+    [
+     "الورقة اللي تقلّد الورد",
+     [
+      "في الجيرانيوم مواد موجودة في زيت الورد نفسه، ومنها الجيرانيول. [ger_abc] وعشان الورد غالي، صاروا يستخدمون الجيرانيوم بداله. [ger_cbi]",
+      "وبعضهم استغله في الغش. تقرير من يونيو 2024 عن غش زيت الورد يحط الجيرانيوم ضمن الزيوت اللي تنخلط معه بدون ما ينذكر. [ger_abc]",
+      "لكن صانع العطر ما يحطه عشان الغش بس. يبني فيه نوتة الورد، ويحطه في العطور الرجالية لأن فيه برودة تشبه الكافور. [ger_sc]"
+     ]
+    ],
+    [
+     "جزيرة كانت الأولى",
+     [
+      "لين السبعينات كانت ريونيون أكثر مكان في العالم يطلّع زيت جيرانيوم الورد. وقبل ما تخلص السبعينات سبقتها مصر. [ger_ira]",
+      "واليوم كل المعروف من إنتاج الجزيرة من الزيوت العطرية 150 كيلو في السنة، حسب وزارة الزراعة الفرنسية في يناير 2026. والهدف يوصلون لطن زيت خلال سنتين، بجيرانيوم ينزرع في الأراضي المنخفضة عشان يقصّونه بالمكينة. [ger_daf]",
+      "ليه نزل الإنتاج؟ التقرير يقول عن النباتات العطرية هناك كلها: القص والتعشيب باليد متعب، والعمالة قليلة، والمردود ما يستاهل. [ger_daf]",
+      "وأغلب زيت الجيرانيوم اليوم من مصر والصين. [ger_tis] والمصري أغلبه من بني سويف، جنوب القاهرة. والعادة ينزرع الثوم بين الجيرانيوم عشان يحميه. [ger_dsm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "ليه اسمه جيرانيوم؟",
+     "تصنيف قديم مشى عليه الناس. في 1753 حط العالم السويدي لينيوس النبتتين تحت اسم واحد: جيرانيوم. وفي 1789 فصلهم عالم فرنسي اسمه ليريتييه، وصار اسم نبتتنا بيلارغونيوم. بس الزيت بقى على اسمه القديم. [ger_pp]"
+    ],
+    [
+     "وش يعني «جيرانيوم بوربون»؟",
+     "بوربون هو الاسم القديم لجزيرة ريونيون. [ger_cbi] وموقع ScenTree يقول إنه أقرب أنواع الجيرانيوم للورد. [ger_sc]"
+    ],
+    [
+     "هل يختلف الجيرانيوم من بلد لبلد؟",
+     "إيه. المصري أخضر وعشبي أكثر، حسب دار العطور dsm-firmenich. [ger_dsm] والصيني فيه فاكهة مثل الليتشي ولمسة معدنية، حسب دار Robertet. [ger_rob]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الورد، الريحة اللي يقلّدها الجيرانيوم",
+     "lexicon/rose"
+    ],
+    [
+     "من المعجم",
+     "الفوجير، عايلة عطور يدخل فيها الجيرانيوم",
+     "lexicon/fougere"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Geranium: The Leaf That Smells of Rose | Notat",
+   "desc": "A green leaf that smells of rose and mint. Its link to a herb in Saudi tea, how growers tell by smell when to cut it, and why it stands in for rose.",
+   "alt": "A scented geranium plant with its green leaves, the part the oil comes from",
+   "short": "Geranium in perfume is an oil that smells of rose and mint, yet it does not come from a flower. It is distilled from the leaves and stems of a plant [ger_sc] named Pelargonium graveolens, native to South Africa and Zimbabwe. [ger_kew] It is in many men's perfumes, [ger_dsm] and has long replaced costly rose oil. [ger_cbi] Most now comes from Egypt and China. [ger_tis]",
+   "scent": "A green rose with mint and a touch of fruit [ger_dsm]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The “etra” in Saudi tea",
+     [
+      "In Taif, people put leaves of a herb called etra in their tea. [ger_taif] In Madinah, Saudipedia counts it among the mints grown there, along with dosh and habaq. [ger_mad] So is it the geranium of perfume?",
+      "It is a relative, not necessarily the same plant. On another page Saudipedia defines etra as Pelargonium crispum, a South African plant grown in Riyadh whose leaves give off a lemon smell when touched. [ger_spc] Perfume geranium belongs to the same genus, like a cousin, but smells closer to rose. ScenTree, a site on perfume materials, says the plant grown for perfume is a hybrid of two species of this genus. [ger_sc]",
+      "The name itself shifts from person to person. The owner of a tea business rooted in Madinah translated etra as lemongrass, which is another plant. [ger_arn] So we do not know exactly which plant is in every cup."
+     ]
+    ],
+    [
+     "Rub a leaf to know when to cut",
+     [
+      "Growers have a sign that needs no instrument: they crush a leaf and smell it. If it smells of lemon they wait; once it turns to rose, it is time to cut. [ger_tis]",
+      "The scent is within easy reach: researchers think it gathers in tiny hairs on the leaf surface. [ger_ber] Nearly all the oil is in the top 15 cm of the plant. [ger_pp]",
+      "In Egypt it is cut once a year, in June, with the plant in flower. Everything above ground is taken and left to wilt for a day or two before distilling. [ger_tis]"
+     ]
+    ],
+    [
+     "Packed down by foot, then the oil is left to rest",
+     [
+      "Réunion, an island east of Madagascar, is known for this oil. In the old method there, about 300 kg of cut plants were loaded into the still by hand and trodden down by foot until packed. That step alone took 25 minutes. [ger_cir]",
+      "The fire was wood, 60 to 130 kg for each load. All that work ended in 500 to 750 g of oil. [ger_cir]",
+      "Oddly, the first whiff of fresh oil is unpleasant, partly because of a sulphur compound in it. The oil is aired or left to rest, and that note goes. [ger_pp]"
+     ]
+    ],
+    [
+     "The leaf that imitates rose",
+     [
+      "Geranium holds compounds that are also in rose oil, geraniol among them. [ger_abc] As rose is expensive, geranium came to be used in its place. [ger_cbi]",
+      "Some used it to cheat. A June 2024 report on rose oil fraud lists geranium among the oils mixed into it without being declared. [ger_abc]",
+      "But perfumers do not add it only to imitate. They build rose notes with it, and put it in men's perfumes for a coolness close to camphor. [ger_sc]"
+     ]
+    ],
+    [
+     "The island that used to lead",
+     [
+      "Until the 1970s Réunion produced more rose geranium oil than anywhere else in the world. Before the decade was out, Egypt had overtaken it. [ger_ira]",
+      "Today the island's known output of essential oils is 150 kg a year in all, said the French agriculture ministry in January 2026. The aim is one tonne of oil within two years, with geranium planted on lower land where machines can cut it. [ger_daf]",
+      "Why did output fall? The report gives these reasons for all the aromatic crops there: cutting and weeding by hand is hard, workers are few and the return is poor. [ger_daf]",
+      "Most geranium oil now comes from Egypt and China. [ger_tis] In Egypt that is mainly Beni Suef, south of Cairo. Garlic is usually planted among the geranium to protect it. [ger_dsm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Why is it called geranium?",
+     "An old classification that stuck. In 1753 the Swedish scientist Linnaeus put both plants under one name, Geranium. In 1789 a French botanist, L'Héritier, separated them, and ours became Pelargonium. The oil kept its old name. [ger_pp]"
+    ],
+    [
+     "What does “Bourbon geranium” mean?",
+     "Bourbon is the old name of the island of Réunion. [ger_cbi] ScenTree calls it the rosiest of the geraniums. [ger_sc]"
+    ],
+    [
+     "Does geranium differ between countries?",
+     "Yes. The Egyptian oil is greener and more herbal, says the perfume house dsm-firmenich. [ger_dsm] The Chinese has a lychee-like fruit and a metallic touch, says the house Robertet. [ger_rob]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Rose, the smell geranium imitates",
+     "lexicon/rose"
+    ],
+    [
+     "From the lexicon",
+     "Fougère, a perfume family that uses geranium",
+     "lexicon/fougere"
     ]
    ]
   },

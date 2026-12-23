@@ -1093,6 +1093,52 @@
    "kind": "natural",
    "alt": "ylang ylang ylang-ylang ylangylang ilang ilang ilang-ilang ylang extra yling ylan ylang cananga cananga odorata kananga alang-ilang الإيلنغ إيلنغ ايلنغ الايلنغ إيلنغ إيلنغ ايلنغ ايلنغ يلانغ يلانغ يلانغ ايلانغ ايلانج إيلانج يلانج يلانج يلانق ايلانق ايلنق كانانغا كاننغا زهرة الإيلنغ زيت الإيلنغ زهرة الزهور 8006-81-3 83863-30-3",
    "film": []
+  },
+  "rose-damask": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "arabia"
+   ],
+   "land": [
+    "تركيا وبلغاريا وسوريا",
+    "Turkey, Bulgaria and Syria"
+   ],
+   "kind": "natural",
+   "alt": "damask rose damascena rose otto rosa damascena bulgarian rose turkish rose rose oil rose water rose absolute ورد دمشقي الورد الشامي ورد شامي ورد بلغاري ورد تركي دهن ورد دهن الورد ماء ورد ماء الورد مطلق الورد ورد محمدي",
+   "film": []
+  },
+  "geranium": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "africa",
+    "easia"
+   ],
+   "land": [
+    "مصر والصين",
+    "Egypt and China"
+   ],
+   "kind": "natural",
+   "alt": "geranium geranuim geraniums jeranium rose geranium geranium bourbon geranium egypt geranium rosat pelargonium graveolens pelargonium asperum pelargonium جيرانيوم الجيرانيوم جيرانيم جرانيوم الجرانيوم غيرانيوم جيرانيوم بوربون جيرانيوم الورد عطرة العطرة العتر عتر إبرة الراعي ابرة الراعي بيلارغونيوم بلارجونيوم 8000-46-2 90082-51-2",
+   "film": []
   }
  }
 }

@@ -871,6 +871,58 @@
   }
  },
  {
+  "id": "rose-damask",
+  "t": "الورد الدمشقي",
+  "lat": "Damask rose",
+  "d": "وردة لونها وردي وريحتها قوية، منها دهن الورد وماء الورد والمطلق.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Rosa × damascena",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2968261-4"
+   ],
+   [
+    "Hayward (1997), The Roses of Taif, Aramco World",
+    "https://archive.aramcoworld.com/issue/199706/the.roses.of.taif.htm"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rose-damask.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Rosa × damascena",
+   "part": "البتلات",
+   "origin": "هجين من الشرق الأوسط",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "geranium",
+  "t": "الجيرانيوم",
+  "lat": "Geranium",
+  "d": "زيت يتقطر من ورق وسيقان نبتة من جنوب أفريقيا، ريحته ورد أخضر ونعناع.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pelargonium graveolens",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376259-1"
+   ],
+   [
+    "ScenTree (perfumery database): Geranium oil",
+    "https://www.scentree.co/en/Geranium_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/geranium.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pelargonium graveolens",
+   "part": "الورق والسيقان",
+   "origin": "جنوب أفريقيا وزيمبابوي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "jasmine",
   "t": "الياسمين",
   "lat": "Jasmine",
