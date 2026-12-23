@@ -1,0 +1,123 @@
+{
+ "id": "carrot-seed",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Carrot Seed Oil",
+   "https://arctanderonline.com/material/ARC-0083"
+  ],
+  [
+   "ScenTree (perfumery database): Carrot seed oil",
+   "https://www.scentree.co/en/Carrot_seed_oil.html"
+  ],
+  [
+   "Kadluczka et al. (2022), Agriculture 12, 2104: fruit anatomy of carrot and its wild relatives",
+   "https://www.mdpi.com/2077-0472/12/12/2104"
+  ],
+  [
+   "Biolandes (maker): Carrot essential oil",
+   "https://www.biolandes.com/en/product/carrot-essential-oil"
+  ],
+  [
+   "Carrot seed essential oil, source of carotol (2016), Industrial Crops and Products (abstract)",
+   "https://doi.org/10.1016/j.indcrop.2016.08.001"
+  ],
+  [
+   "Lawrence (2015), Progress in Essential Oils: Carrot Seed and Leaf Oil, Perfumer & Flavorist 40(6)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2015/06/pf.PF_40_06_056_03.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Carrot Seed EO",
+   "https://www.edenbotanicals.com/carrot-seed.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت البذور الناشفة، مقطّر",
+  "Distilled oil of the dried seeds"
+ ],
+ "layers": {
+  "top": [
+   "حلو ومنعش في أوله، عند Arctander. [1]",
+   "Sweet and fresh at first, says Arctander. [1]"
+  ],
+  "heart": null,
+  "base": [
+   "ثقيل: تراب مبلول، وشي دهني، وبهار خفيف، عند Arctander. [1]",
+   "Heavy: wet earth, something oily and a light spice, says Arctander. [1]"
+  ]
+ },
+ "lasting": [
+  "Arctander يقول إن آخر ريحته يثبت ويطوّل، بدون رقم بالساعات. [1]",
+  "Arctander calls the end of its scent tenacious, without a figure in hours. [1]"
+ ],
+ "part": {
+  "t": [
+   "البذرة",
+   "The seed"
+  ],
+  "d": [
+   "يقطّرون البذور الناشفة. [1] والبذرة نصفين ملتصقين، وفيها قنوات رفيعة تخزّن إفرازات النبتة، مكانها بين الخطوط البارزة وعلى وجه التقاء النصفين. [3]",
+   "The dried seeds are distilled. [1] The seed is two joined halves, with thin secretory canals between the raised ribs and on the face where the halves meet. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكاروتول",
+    "Carotol"
+   ],
+   "f": "C15H26O",
+   "smiles": "CC1=CC[C@]2(CC[C@@H]([C@]2(CC1)O)C(C)C)C",
+   "d": [
+    "أكثر مادة في الزيت: من 30٪ لين 45٪ عند شركة Biolandes، [4] ومن 19٪ لين 33٪ في دراسة على زيوت من الجزر البري. [5] وموقع ScenTree يعطي من 50٪ لين 80٪. [2] الرقم يقيس الكمية، مو قوة الريحة.",
+    "The most abundant compound in the oil: 30% to 45% at the maker Biolandes, [4] and 19% to 33% in a study of wild carrot oils. [5] ScenTree gives 50% to 80%. [2] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,165.2 L 237.2,144.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 237.2,144.2 L 239.2,100.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 230.7,140.8 L 232.4,103.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 239.2,100.2 L 206.0,71.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 206.0,71.1 L 162.6,79.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 162.6,79.0 L 132.1,47.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 132.1,47.1 L 92.4,66.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 92.4,66.2 L 98.2,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 98.2,109.9 L 141.6,117.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 141.6,117.8 L 158.9,158.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 158.9,158.4 L 201.5,170.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-11' d='M 141.6,117.8 L 124.1,145.1 L 118.9,141.0 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-11 atom-7 atom-12' d='M 98.2,109.9 L 67.3,144.2 L 66.3,140.3 L 62.5,139.2 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-12 atom-12 atom-13' d='M 66.3,140.3 L 24.0,127.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 66.3,140.3 L 76.8,183.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-4 atom-15' d='M 162.6,79.0 L 173.1,36.0 L 179.4,38.0 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-15 atom-10 atom-1' d='M 201.5,170.1 L 237.2,144.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-8 atom-4' d='M 141.6,117.8 L 162.6,79.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 239.1,102.4 L 239.2,100.2 L 237.5,98.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 207.6,72.6 L 206.0,71.1 L 203.8,71.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 133.6,48.6 L 132.1,47.1 L 130.1,48.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 94.3,65.2 L 92.4,66.2 L 92.6,68.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 97.9,107.7 L 98.2,109.9 L 100.4,110.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.1,156.3 L 158.9,158.4 L 161.1,159.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.3,169.6 L 201.5,170.1 L 203.2,168.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 64.2,139.7 L 66.3,140.3 L 66.9,142.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-11' d='M 96.0 146.1\nL 97.7 146.1\nL 97.7 151.4\nL 104.1 151.4\nL 104.1 146.1\nL 105.8 146.1\nL 105.8 158.6\nL 104.1 158.6\nL 104.1 152.8\nL 97.7 152.8\nL 97.7 158.6\nL 96.0 158.6\nL 96.0 146.1\n' fill='currentColor'/>\n<path class='atom-11' d='M 108.4 152.3\nQ 108.4 149.3, 109.9 147.6\nQ 111.3 145.9, 114.1 145.9\nQ 116.9 145.9, 118.4 147.6\nQ 119.8 149.3, 119.8 152.3\nQ 119.8 155.3, 118.3 157.1\nQ 116.8 158.8, 114.1 158.8\nQ 111.4 158.8, 109.9 157.1\nQ 108.4 155.3, 108.4 152.3\nM 114.1 157.4\nQ 116.0 157.4, 117.0 156.1\nQ 118.1 154.8, 118.1 152.3\nQ 118.1 149.8, 117.0 148.6\nQ 116.0 147.4, 114.1 147.4\nQ 112.2 147.4, 111.2 148.6\nQ 110.1 149.8, 110.1 152.3\nQ 110.1 154.8, 111.2 156.1\nQ 112.2 157.4, 114.1 157.4\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "من 2٪ لين 12٪ من زيت Biolandes. [4]",
+    "2% to 12% of the Biolandes oil. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة لهالزيت، فذكرنا مواد من الأكثر كمية. وArctander يرجّح إن ريحته المميزة من مواد ثانية فيه، بعضها يقرب من ريحة الأيونون، يعني البنفسج. [1]",
+  "We found no GC-olfactometry study of this oil, so these are among the most abundant. Arctander thinks its character probably comes from other materials in it, some with a smell close to ionone, that is, violet. [1]"
+ ],
+ "price": {
+  "fig": "$269.25",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو البذور. معلن لعبوة كيلو عند Eden Botanicals، من فرنسا، بالدولار الأمريكي. الصفحة ما تذكر الضريبة. [7]",
+   "The price of the oil, not the seeds. List price of a 1 kg pack at Eden Botanicals, from France, in US dollars. The page does not mention tax. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر عن العطور ومستحضرات التجميل، مو عن الجزر اللي في مطبخك. والخطر هنا من الزيت الصافي قبل ما يتخفف: ممكن يقتل لو انبلع ودخل مجرى التنفس، ويضر العين ضرر كبير، ويهيّج الجلد وممكن يسبب له حساسية، حسب تصنيف موقع ScenTree. [2]\nرموز الخطر عند ScenTree: H304 وH315 وH317 وH318، ومعها H411 لأنه سام للحياة في الموية. [2]\nزيت بذور الجزر ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن تحليل زيت تجاري لقى فيه مواد لها حدود: [6] الجيرانيول حده 4.7٪ والكارفون 0.59٪ في العطر اللي ينرش على الجلد، ولباقي المنتجات حدود ثانية، بعضها أقل بكثير. والأسارون ما يتعدى 0.01٪ إذا جا من زيت طبيعي. وكل هالنسب من المنتج الجاهز، مو من الزيت. [8]\nالاتحاد الأوروبي يطلب كتابة سبع مواد لقوها في هالزيت [6] على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل: الليمونين واللينالول والجيرانيول والبينين والبيتا كاريوفيلين وأسيتات الجيرانيل والكارفون. والمنتج اللي نزل السوق قبل نهاية يوليو 2026 يقدر ينباع لين 31 يوليو 2028 وأسماء الأربع الأخيرة مو مكتوبة عليه. [9]\nوعنده شرط للأكسدة: رقم البيروكسيد أقل من 20 لليمونين، وأقل من 10 للبينين والغاما تربينين. [9] وعند IFRA أقل من 20 لليمونين واللينالول، وللزيوت الطبيعية اللي فيها كمية كبيرة منهم، لأن المواد اللي تطلع من الأكسدة تسبب حساسية. [8]\nوهالمواد كلها، ما عدا الأسارون، في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، يعني مسموحة بشروط. [10] والأسارون واسم الزيت نفسه ما لقيناهم فيها.",
+  "These lines concern perfume and cosmetics, not the carrots in your kitchen. The danger here is the neat oil, before dilution: it can kill if it is swallowed and enters the airways, can seriously damage the eyes, and irritates the skin and may cause an allergy, according to the ScenTree classification. [2]\nHazard codes at ScenTree: H304, H315, H317 and H318, plus H411 because it is toxic to life in water. [2]\nWe did not find carrot seed oil by name in the IFRA Standards, 51st Amendment. An analysis of a commercial oil, though, found compounds that have limits: [6] geraniol at 4.7% and carvone at 0.59% in fine fragrance, with other limits, some far lower, in other products. Asarone may not exceed 0.01% when it comes from a natural oil. All these are shares of the finished product, not of the oil. [8]\nThe EU requires seven compounds found in this oil [6] to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products: limonene, linalool, geraniol, pinene, beta-caryophyllene, geranyl acetate and carvone. Products placed on the market by the end of July 2026 may be sold until 31 July 2028 without naming the last four. [9]\nIt also sets an oxidation rule: a peroxide value below 20 for limonene, and below 10 for pinene and gamma-terpinene. [9] IFRA asks for below 20 for limonene and linalool, and for natural oils containing large amounts of them, because the products of oxidation cause allergy. [8]\nAll these compounds except asarone are on the Saudi Food and Drug Authority's list of restricted substances, meaning allowed under conditions. [10] We did not find asarone or the oil itself by name there."
+ ]
+}

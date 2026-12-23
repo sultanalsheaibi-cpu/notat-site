@@ -496,6 +496,32 @@
   }
  },
  {
+  "id": "ambrette",
+  "t": "حب المسك",
+  "lat": "Ambrette",
+  "d": "بذور نبتة من جنس البامية موطنها آسيا الاستوائية، يتقطر منها زيت ريحته مسك وزهر.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Abelmoschus moschatus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558023-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ambrette Seed Oil",
+    "https://arctanderonline.com/material/ARC-0012"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ambrette.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Abelmoschus moschatus",
+   "part": "البذور",
+   "origin": "آسيا الاستوائية وشبه الاستوائية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "galaxolide",
   "t": "الجالاكسولايد",
   "lat": "Galaxolide",
@@ -1155,6 +1181,40 @@
   }
  },
  {
+  "id": "phenethyl-alcohol",
+  "t": "كحول الفينيل إيثيل",
+  "lat": "Phenethyl alcohol",
+  "d": "مادة ريحتها ورد ناعم، في ماء الورد ولبابة الخبز، ومن أكثر المواد استخدامًا في عطور الصابون.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Phenyl ethyl alcohol",
+    "https://www.scentree.co/en/Phenyl_ethyl_alcohol.html"
+   ],
+   [
+    "Clark (1990), An Aroma Chemical Profile: Phenethyl Alcohol, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9043.pdf"
+   ],
+   [
+    "Belz et al. (2017), Sodium Chloride and Its Influence on the Aroma Profile of Yeasted Bread, Foods",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5575641"
+   ],
+   [
+    "Fenn (1989), Aroma Chemical Usage Trends in Modern Perfumery, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/phenethyl-alcohol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-Phenylethanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "kadi",
   "t": "الكادي",
   "lat": "Kewra",
@@ -1228,6 +1288,36 @@
    "sci": "Iris pallida",
    "part": "الجذمور",
    "origin": "إيطاليا وشمال غرب البلقان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "damascone-beta",
+  "t": "البيتا داماسكون",
+  "lat": "Beta-Damascone",
+  "d": "مادة ريحتها ورد وبرقوق وفيها ريحة تفاح مخزّن. طلعت في المختبر وهم يدوّرون سر زيت الورد، واشتهرت في عطر Poison.",
+  "src": [
+   [
+    "ScenTree (perfumery database): (E/Z)-Beta-damascone",
+    "https://www.scentree.co/en/(E_Z)-Beta-damascone%C2%AE.html"
+   ],
+   [
+    "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/damascone-beta.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(E)-1-(2,6,6-trimethylcyclohexen-1-yl)but-2-en-1-one",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
@@ -1510,6 +1600,32 @@
    "sci": "Santalum album",
    "part": "خشب القلب",
    "origin": "الهند وإندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cedar-virginia",
+  "t": "الأرز الفرجيني",
+  "lat": "Virginia cedar",
+  "d": "شجرة أمريكية اسمها أرز وهي عرعر، يتقطر من خشبها الأحمر زيت ريحته مثل براية القلم.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Juniperus virginiana",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132551-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Virginia Cedarwood Oil",
+    "https://arctanderonline.com/material/ARC-0097"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-virginia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus virginiana",
+   "part": "قلب الخشب",
+   "origin": "شرق أمريكا الشمالية",
    "steps": [],
    "src": []
   }
@@ -1846,6 +1962,32 @@
    "sci": "Elettaria cardamomum",
    "part": "البذور",
    "origin": "جنوب غرب الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "fennel",
+  "t": "الشمر",
+  "lat": "Fennel",
+  "d": "نبتة من عايلة الجزر، يتقطر من حبوبها زيت حلو جدًا وفيه لمسة تراب وفلفل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Foeniculum vulgare",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842680-1/general-information"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Sweet Fennel Oil",
+    "https://arctanderonline.com/material/ARC-0178"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/fennel.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Foeniculum vulgare",
+   "part": "الحبوب (الثمر)",
+   "origin": "من البحر المتوسط إلى إثيوبيا وغرب نيبال",
    "steps": [],
    "src": []
   }
@@ -2508,6 +2650,36 @@
    "sci": "Viola odorata",
    "part": "الورق",
    "origin": "من أوروبا إلى إيران وشمال غرب أفريقيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "carrot-seed",
+  "t": "بذور الجزر",
+  "lat": "Carrot Seed",
+  "d": "بذور نبتة الجزر، يتقطر منها زيت ريحته خشب وتراب، يدعم الإيريس في العطور.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Daucus carota",
+    "https://powo.science.kew.org/taxon/841063-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Carrot Seed Oil",
+    "https://arctanderonline.com/material/ARC-0083"
+   ],
+   [
+    "ScenTree (perfumery database): Carrot seed oil",
+    "https://www.scentree.co/en/Carrot_seed_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/carrot-seed.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Daucus carota",
+   "part": "البذور",
+   "origin": "أوروبا وشمال أفريقيا إلى جنوب الصين",
    "steps": [],
    "src": []
   }

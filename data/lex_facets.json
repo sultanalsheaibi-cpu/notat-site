@@ -1968,6 +1968,141 @@
    "kind": "molecule",
    "alt": "methyl ionone methylionone methyl ionon methyl-ionone metyl ionone gamma methyl ionone methyl ionone gamma alpha isomethyl ionone alpha-isomethyl ionone isomethyl ionone alpha iso methyl ionone isoraldeine isoraldeine 70 isoraldeine 95 iraldeine raldeine iralia cetone alpha violet powder violettone 1335-46-2 127-51-5 127-42-4 ميثيل ايونون ميثيل أيونون الميثيل ايونون ميثايل ايونون ميتيل ايونون الفا ايزوميثيل ايونون ألفا آيزوميثيل أيونون ايزورالدين ايراليا بنفسج بودري بودرة بنفسج ريحة البودرة",
    "film": []
+  },
+  "fennel": {
+   "fam": [
+    "spice",
+    "herbal"
+   ],
+   "role": [
+    "heart",
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "sasia"
+   ],
+   "land": [
+    "فرنسا وإيطاليا واليونان والهند",
+    "France, Italy, Greece and India"
+   ],
+   "kind": "natural",
+   "alt": "fennel fennel seed sweet fennel bitter fennel fennal fenel foeniculum vulgare fenouil finocchio hinojo saunf sonf shamar shumar shamra shomar شمر الشمر شمرة الشمرة شومر الشومر شمار الشمار رازيانج الرازيانج بسباس البسباس فينيل بذور الشمر حبة الشمر 8006-84-6 84625-39-8",
+   "film": []
+  },
+  "carrot-seed": {
+   "fam": [
+    "woody",
+    "earthy",
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا",
+    "France"
+   ],
+   "kind": "natural",
+   "alt": "carrot seed carrot seeds carrotseed daucus carota queen anne's lace wild carrot graine de carotte carotte بذور الجزر بذور جزر بذر الجزر زيت بذور الجزر جزر الجزر بري جزر بري",
+   "film": []
+  },
+  "ambrette": {
+   "fam": [
+    "musk",
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas",
+    "seasia",
+    "sasia"
+   ],
+   "land": [
+    "الإكوادور وبيرو والسلفادور",
+    "Ecuador, Peru and El Salvador"
+   ],
+   "kind": "natural",
+   "alt": "ambrette ambrete ambret ambrette seed abelmosk abelmoschus moschatus hibiscus abelmoschus musk mallow musk okra musk seed muskdana graine d'ambrette حب المسك حب مسك أمبريت الأمبريت امبريت أمبريتة أبو المسك مسك نباتي بذور المسك",
+   "film": []
+  },
+  "damascone-beta": {
+   "fam": [
+    "fruit",
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "beta-damascone beta damascone b-damascone damascone beta damascone damascones damaskon damascon rose ketone rose ketones dorinone beta damasione 23726-91-2 35044-68-9 البيتا داماسكون بيتا داماسكون الداماسكون بيتا داماسكون بيتا الداماسكون داماسكون دماسكون الدماسكون دامسكون بيتا دماسكون داماسكونات كيتون الورد كيتونات الورد برقوق ورد وبرقوق",
+   "film": []
+  },
+  "cedar-virginia": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "الولايات المتحدة",
+    "United States"
+   ],
+   "kind": "natural",
+   "alt": "virginia cedar virginian cedar cedarwood virginia cedar wood red cedar redcedar eastern red cedar pencil cedar juniperus virginiana sidar seder ارز أرز الارز الأرز الفرجيني ارز فرجينيا أرز فرجينيا خشب الارز خشب الأرز سيدر سيدار عرعر فرجيني الأرز الأحمر ارز احمر خشب اقلام الرصاص",
+   "film": []
+  },
+  "phenethyl-alcohol": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "phenethyl alcohol phenylethyl alcohol phenyl ethyl alcohol pea 2-phenylethanol phenylethanol 2-phenethyl alcohol benzyl carbinol phenethylol phenetyl alcohol phenylethil alcohol rose alcohol 60-12-8 كحول الفينيل إيثيل كحول فينيل إيثيل كحول الفينيل ايثيل فينيل إيثانول فينيل ايثانول فينيل إيثيل الكحول كحول فنيل ايثيل كحول الورد فينيثيل",
+   "film": []
   }
  }
 }

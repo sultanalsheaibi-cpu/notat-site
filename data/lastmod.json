@@ -192,35 +192,35 @@
 "2026-12-23"
 ],
 "index|ar": [
-"a09dab39ccf53f162b2eba9f6dcb1905",
+"6632f5cd017e80ad36fbfc6cba965e7f",
 "2026-12-23"
 ],
 "index|en": [
-"e7e76ed86bb2080981c8d9521fb02f95",
+"6493231ec230e526a6d025f8f2b60c0b",
 "2026-12-23"
 ],
 "index|es": [
-"c56f30e701bddeecabaa682bb80b1daf",
+"1a26f0203fcf7827851df10dcff73bfe",
 "2026-12-23"
 ],
 "index|fr": [
-"8a8ff5fff7d7cbae81ed84d149dde9da",
+"59c04d81a73c8b8ce25c17300227248b",
 "2026-12-23"
 ],
 "ingredients|ar": [
-"21854c68836ce358e72ddec84bacc77f",
+"0a7097eb8929b8b9a918ec019692d447",
 "2026-12-23"
 ],
 "ingredients|en": [
-"e3dd0050b4d95a9f955f251604fcdb1c",
+"c8b7e44d153b26cb897aa38f8c15a320",
 "2026-12-23"
 ],
 "ingredients|es": [
-"85c4371959b81817608e8ff59fbbca9a",
+"1638b49cb72cf97a23e6ec0f5f6676c2",
 "2026-12-23"
 ],
 "ingredients|fr": [
-"f991124dfd4dbc327d744647abe9f73a",
+"19d93ea771f05c36cf847da7c5a0efbe",
 "2026-12-23"
 ],
 "lexicon/accord|ar": [
@@ -287,20 +287,36 @@
 "b7bf2b235c00ef0436714385369a834b",
 "2026-12-23"
 ],
+"lexicon/ambrette|ar": [
+"a53a387f95942b75a31c9140317f55e8",
+"2026-12-23"
+],
+"lexicon/ambrette|en": [
+"ad2bf9e66f7f723c9440d4e1b0f45c0c",
+"2026-12-23"
+],
+"lexicon/ambrette|es": [
+"ad2f318e37783fb2905c324adc817ef1",
+"2026-12-23"
+],
+"lexicon/ambrette|fr": [
+"c0b2bd242cc0ffb57fd4bdc05dbf815d",
+"2026-12-23"
+],
 "lexicon/ambroxan|ar": [
-"d7e8f130a17b2148b260dc6e5aa93077",
+"97adbe34fb2c94dcb700a15a3e92611f",
 "2026-12-23"
 ],
 "lexicon/ambroxan|en": [
-"ba131cce94f297ac2c1000b89cdaece0",
+"99fe86a05df9da8039418ead6efbc036",
 "2026-12-23"
 ],
 "lexicon/ambroxan|es": [
-"7c2e8cbe76b97922c829346ee276aa9a",
+"79885d8c401b655a134396cfae54a927",
 "2026-12-23"
 ],
 "lexicon/ambroxan|fr": [
-"04331a1382dde6a1b7b22f9971b0ae8f",
+"d95e6b3abe6e2cf4255eabf11d5b8de8",
 "2026-12-23"
 ],
 "lexicon/artemisia|ar": [
@@ -431,6 +447,22 @@
 "4a6dae6a7b6d870bb95870ffa764d537",
 "2026-12-23"
 ],
+"lexicon/carrot-seed|ar": [
+"189081f391650a04e03371e5ab54e1c8",
+"2026-12-23"
+],
+"lexicon/carrot-seed|en": [
+"b72b9dd8d0dcb7a7b0490fbe54344654",
+"2026-12-23"
+],
+"lexicon/carrot-seed|es": [
+"816217137cb37a0efe82f13fbcbcc7a0",
+"2026-12-23"
+],
+"lexicon/carrot-seed|fr": [
+"7d23500da544827be88770458f923cce",
+"2026-12-23"
+],
 "lexicon/cashmeran|ar": [
 "f1b99bb5c2c70acbf6a52c07abe38610",
 "2026-12-23"
@@ -461,6 +493,22 @@
 ],
 "lexicon/cassie|fr": [
 "993d483599d797b8102e8aa3274186b8",
+"2026-12-23"
+],
+"lexicon/cedar-virginia|ar": [
+"1f6e67d003f081ed1eb895f878e1fdd8",
+"2026-12-23"
+],
+"lexicon/cedar-virginia|en": [
+"3e167b008a32c2815996241aad20dac0",
+"2026-12-23"
+],
+"lexicon/cedar-virginia|es": [
+"0eca63f123fea2f160f400b424e52715",
+"2026-12-23"
+],
+"lexicon/cedar-virginia|fr": [
+"fb8d08dac7ba55b0163f197f01088d0e",
 "2026-12-23"
 ],
 "lexicon/chamomile|ar": [
@@ -639,6 +687,22 @@
 "9bf5689dcd432339abfd895ddc010194",
 "2026-12-23"
 ],
+"lexicon/damascone-beta|ar": [
+"4d7bc13759f12ce99391ffb8ebdee874",
+"2026-12-23"
+],
+"lexicon/damascone-beta|en": [
+"79bcdd63165d6ea4e5ab65166f5c348e",
+"2026-12-23"
+],
+"lexicon/damascone-beta|es": [
+"c7d65fc80a925024584368935d307d59",
+"2026-12-23"
+],
+"lexicon/damascone-beta|fr": [
+"32e0a2deb066acf67f6275ab79f61163",
+"2026-12-23"
+],
 "lexicon/ethyl-maltol|ar": [
 "d5a9d05d40407c80378a5e277f301c7e",
 "2026-12-23"
@@ -686,6 +750,22 @@
 "lexicon/families|fr": [
 "dacb5a6943d4e358c83f64ecec844fb0",
 "2026-12-22"
+],
+"lexicon/fennel|ar": [
+"73c7082218d20ddbfe7aaeb1fba14c9e",
+"2026-12-23"
+],
+"lexicon/fennel|en": [
+"5f1336d846ccc410b8742569a5cdad7e",
+"2026-12-23"
+],
+"lexicon/fennel|es": [
+"f28f988154e05e5488ebd174e0b67716",
+"2026-12-23"
+],
+"lexicon/fennel|fr": [
+"b74e38f17de430d1f461c1c1cdbf15eb",
+"2026-12-23"
 ],
 "lexicon/fougere|ar": [
 "c50729e2c27d823fba13eee059fa0c7f",
@@ -1064,11 +1144,11 @@
 "2026-12-23"
 ],
 "lexicon/methyl-ionone|es": [
-"0b7b82f02c40dc7d1963965a0622a059",
+"efb051f461f13005c4ffd4f4eda21e2b",
 "2026-12-23"
 ],
 "lexicon/methyl-ionone|fr": [
-"f3a6d5022d3f37f0b616a8d777a8e048",
+"6919fa0795b57d1e8b76c9e54b757df8",
 "2026-12-23"
 ],
 "lexicon/mimosa|ar": [
@@ -1357,6 +1437,22 @@
 ],
 "lexicon/petitgrain|fr": [
 "9d2a026e0f29fdae3a7ea03efc769dc1",
+"2026-12-23"
+],
+"lexicon/phenethyl-alcohol|ar": [
+"d4769a678c3d6020d75c7225051ebfd2",
+"2026-12-23"
+],
+"lexicon/phenethyl-alcohol|en": [
+"0a423252bc8c33dac9a5d2bd12c2d387",
+"2026-12-23"
+],
+"lexicon/phenethyl-alcohol|es": [
+"e989a6aaa061d92245aa552983f725b2",
+"2026-12-23"
+],
+"lexicon/phenethyl-alcohol|fr": [
+"02fdb239859137d520d8ce30b6bc0a2e",
 "2026-12-23"
 ],
 "lexicon/pink-pepper|ar": [
@@ -1680,19 +1776,19 @@
 "2026-12-23"
 ],
 "lexicon|ar": [
-"868cdd15109924fe0adbbced27daf488",
+"1dc63118fdc9af4fd46443a6c6eb25dc",
 "2026-12-23"
 ],
 "lexicon|en": [
-"34aeb413bf687ef106dc45fabcd2840d",
+"e5c8ecba41f425379d627c837a6df532",
 "2026-12-23"
 ],
 "lexicon|es": [
-"afdc1701445cb5d0c67a1d745385b554",
+"dbc694905ac6a4b55272172e64eb31e0",
 "2026-12-23"
 ],
 "lexicon|fr": [
-"c1431e9955feff5c7032a60616096448",
+"1c281b536edb187be4da9b2d2d3e8c20",
 "2026-12-23"
 ],
 "lisan|ar": [
@@ -1904,19 +2000,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"bb5edf608449baf42b5d31fafdafce7a",
+"c61f5db9d28c2ada09656656d7d54fd2",
 "2026-12-23"
 ],
 "news|en": [
-"c257380284cdd66663797ed602dc1fc5",
+"ea9390e92b598d5d1fd6b0b18154a1d2",
 "2026-12-23"
 ],
 "news|es": [
-"d7650642a516de9c19452906944e27e3",
+"e00c9e603f822b773cffc0cb9fa424c4",
 "2026-12-23"
 ],
 "news|fr": [
-"4c51122f4eb65b178ddcbfc90cf3425e",
+"ee71b182151beb3c058b1823cb4cdeed",
 "2026-12-23"
 ],
 "oud-index|ar": [

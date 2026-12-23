@@ -682,5 +682,59 @@
    "أبدأ ليمون في المصنع، وأطلع بودرة بنفسج",
    "Lemon goes in, violet powder comes out"
   ]
+ },
+ {
+  "id": "fennel",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ينشفوني في الظل عشان أبقى أخضر",
+   "Dried in the shade, I stay green"
+  ]
+ },
+ {
+  "id": "carrot-seed",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "آخر ريحتي تراب مبلول، وأساعد الإيريس",
+   "I end on wet earth and help iris"
+  ]
+ },
+ {
+  "id": "ambrette",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بذوري لبسوها البنات أساور، وريحتها حلوة",
+   "Girls wore my sweet-smelling seeds as bracelets"
+  ]
+ },
+ {
+  "id": "cedar-virginia",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ريحتي في براية القلم، واسمي مو حق شجرتي",
+   "I smell like pencils, under a borrowed name"
+  ]
+ },
+ {
+  "id": "damascone-beta",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "كيميائيين يدوّرون سر الورد، وطلعت لهم بالطريق",
+   "Chemists sought rose's secret and met me first"
+  ]
+ },
+ {
+  "id": "phenethyl-alcohol",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "أطلع في ماء الورد وفي الخبز بعد",
+   "Found in rose water and in bread"
+  ]
  }
 ]
