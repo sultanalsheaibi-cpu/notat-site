@@ -1111,5 +1111,57 @@
     "key": "ger_sc"
    }
   ]
+ },
+ "hedione": {
+  "hook": [
+   "ولد شم ورقة عليها هيديون وقال: ما أشم شي. وبالليل صحّته ريحتها من النوم.",
+   "A boy sniffed a strip of Hedione and said he smelled nothing. That night its scent woke him up.",
+   "hed_lt"
+  ],
+  "near": [
+   "غالبًا في عطرك الحين: أغلب العطور التجارية فيها هيديون، حسب ScenTree.",
+   "Probably in your own perfume: most commercial perfumes contain Hedione, says ScenTree.",
+   "hed_sc"
+  ],
+  "myth": [
+   "تحسب الهيديون يخلي الناس ينجذبون لك؟ دراسة 2021 جرّبته على تقييم الوجوه، وما ثبت له تأثير.",
+   "Think Hedione draws people to you? A 2021 study tried it on ratings of faces and found no proven effect.",
+   "hed_ol"
+  ],
+  "clues": [
+   [
+    "اسمي من كلمة يونانية معناها المتعة",
+    "My name comes from a Greek word for pleasure",
+    "hed_br"
+   ],
+   [
+    "لي أثر صغير في بيالة الشاهي الأسود",
+    "There is a tiny trace of me in black tea",
+    "hed_ri"
+   ],
+   [
+    "مادة مصنّعة، ريحتي ياسمين شفاف ولمسة حمضية",
+    "I am synthetic, and smell of transparent jasmine with a citrus touch",
+    "hed_ds"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "مع البرغموت ومادتين ثانيتين يركّبون منه ريحة شاي",
+     "With bergamot and two other materials it builds a tea scent"
+    ],
+    "key": "hed_sc"
+   },
+   {
+    "id": "jasmine",
+    "why": [
+     "يستخدمونه لما يركّبون ريحة الياسمين",
+     "Perfumers use it when they rebuild the smell of jasmine"
+    ],
+    "key": "hed_sc"
+   }
+  ]
  }
 }

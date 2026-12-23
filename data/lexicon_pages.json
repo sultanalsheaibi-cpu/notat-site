@@ -2684,6 +2684,58 @@
   "ger_rob": [
    "Robertet (perfume house): Geranium China oil",
    "https://matieres-premieres.robertet.com/geranium-china-oil"
+  ],
+  "hed_sc": [
+   "ScenTree (perfumery database): Hedione",
+   "https://www.scentree.co/en/Hedione%C2%AE.html"
+  ],
+  "hed_ds": [
+   "dsm-firmenich (the maker): Hedione",
+   "https://studio.dsm-firmenich.com/product/hedioner-pe-964898"
+  ],
+  "hed_ch": [
+   "Chapuis (Firmenich chemist, 2011), Methyl Jasmonate and Hedione, Perfumer & Flavorist 36(12)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/11/pf.PF_36_12_036_13.pdf"
+  ],
+  "hed_sp": [
+   "Saudipedia: drinks in Saudi Arabia",
+   "https://saudipedia.com/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+  ],
+  "hed_ri": [
+   "Api et al. (2015), RIFM safety assessment of methyl dihydrojasmonate, Food and Chemical Toxicology 82",
+   "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/24851-98-7.pdf"
+  ],
+  "hed_lt": [
+   "Let There Be Light: 50 Years of Hedione (2011), interviews with Firmenich perfumers, Perfumer & Flavorist 36(9)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/08/pf.PF_36_09_024_03.pdf"
+  ],
+  "hed_br": [
+   "Cotton (2025), Hedione, Molecule of the Month, University of Bristol",
+   "https://www.chm.bris.ac.uk/motm/hedione/hedioneh.htm"
+  ],
+  "hed_cw": [
+   "Chemistry World (Royal Society of Chemistry): Hedione, podcast transcript",
+   "https://chemistryworld.com/podcasts/hedione/4010435.article"
+  ],
+  "hed_wa": [
+   "Wallrabenstein et al. (2015), Hedione and brain activity, NeuroImage 113 (abstract)",
+   "https://scholarship.miami.edu/esploro/outputs/journalArticle/The-smelling-of-Hedione-results-in/991031599353402976"
+  ],
+  "hed_ol": [
+   "Oleszkiewicz et al. (2021), Hedione and ratings of faces, Physiology & Behavior 238 (abstract)",
+   "https://pherobase.com/literature/data/details/B/46524"
+  ],
+  "hed_cr": [
+   "Peripheral adaptive filtering in human olfaction (2015), Cortex 73, TU Dresden (abstract)",
+   "https://fis.tu-dresden.de/portal/de/publications/peripheral-adaptive-filtering-in-human-olfaction(291281a4-a610-4af0-a926-96e474b89fc3).html"
+  ],
+  "hed_sm": [
+   "Smithsonian Magazine (2015): the search for human pheromones",
+   "https://www.smithsonianmag.com/smart-news/scientists-have-been-studying-two-fake-human-pheromones-decades-180954567/"
+  ],
+  "hed_pcl": [
+   "PubChemLite: methyl dihydrojasmonate",
+   "https://pubchemlite.lcsb.uni.lu/e/compound/102861"
   ]
  },
  "oud": {
@@ -12825,6 +12877,259 @@
      "From the lexicon",
      "Fougère, a perfume family that uses geranium",
      "lexicon/fougere"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "hedione": {
+  "srcs": [
+   "hed_sc",
+   "hed_ds",
+   "hed_ch",
+   "hed_sp",
+   "hed_ri",
+   "hed_lt",
+   "hed_br",
+   "hed_cw",
+   "hed_wa",
+   "hed_ol",
+   "hed_cr",
+   "hed_sm",
+   "hed_pcl"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">methyl 2-(3-oxo-2-pentylcyclopentyl)acetate</bdi> [hed_pcl]",
+    "methyl 2-(3-oxo-2-pentylcyclopentyl)acetate [hed_pcl]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">24851-98-7</bdi> [hed_sc]",
+    "24851-98-7 [hed_sc]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₁₃H₂₂O₃</bdi> [hed_pcl]",
+    "C₁₃H₂₂O₃ [hed_pcl]"
+   ],
+   [
+    "الاسم التجاري",
+    "Trade name",
+    "الهيديون، من شركة Firmenich (اليوم dsm-firmenich) [hed_ds]",
+    "Hedione, from Firmenich (today dsm-firmenich) [hed_ds]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "سائل بدون لون [hed_sc]",
+    "A colourless liquid [hed_sc]"
+   ],
+   [
+    "كيف يُصنع",
+    "How it is made",
+    "بعدة خطوات كيميائية: مادتين في البداية، وثالثة تنضاف، وآخرها الميثانول [hed_sc]",
+    "In several chemical steps: two starting materials, a third added along the way, and methanol at the end [hed_sc]"
+   ]
+  ],
+  "ar": {
+   "title": "الهيديون: ياسمين خفيف في أغلب العطور | معجم نوتات",
+   "desc": "مادة شمّها ولد وقال «ما أشم شي»، ثم صحّته ريحتها بالليل. قصة الهيديون من دراسة الياسمين إلى عطر Eau Sauvage، وليه فيه ناس ما يشمونه.",
+   "alt": "سائل شفاف من الهيديون وجنبه 3 زهرات ياسمين",
+   "short": "الهيديون مادة عطرية مصنّعة، [hed_sc] ريحتها ياسمين شفاف مع لمسة حمضية منعشة. [hed_ds] طلع أول مرة عام 1958 وهم يدرسون زهر الياسمين. [hed_ch] ريحته لحاله خفيفة، لكنه يخلي العطر يفوح أكثر. [hed_ch] واليوم تلقاه في أغلب العطور التجارية، حسب ScenTree، وهو موقع متخصص في مواد العطور. [hed_sc]",
+   "scent": "ياسمين شفاف وفيه لمسة حمضية منعشة، حسب dsm-firmenich، الشركة اللي تصنعه [hed_ds]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "في بيالة الشاهي أثر منه",
+     [
+      "في الضيافة السعودية الرسمية القهوة أول، وبعدها الشاهي. [hed_sp] وفي الشاهي الأسود أثر صغير جدًا من مادة اسمها التجاري الهيديون. [hed_ri][hed_ch] ونفس المادة لقوا أثرها في خلاصة الياسمين المركّزة، واسمها المطلق. [hed_sc]",
+      "بس اللي في العطور كله مصنّع. [hed_sc] وصنّاع العطور يركّبون منه ريحة شاي: يخلطونه مع زيت البرغموت، وهو من الحمضيات، ومادتين ثانيتين. [hed_sc]"
+     ]
+    ],
+    [
+     "«ما أشم شي»",
+     [
+      "مرة رجع أبو جاك كافالييه للبيت، وهو صانع عطور، ومعه عيّنة هيديون لصانع عطور ثاني. شمّها ولده الصغير جاك على ورقة، وقال: ما أشم شي. [hed_lt]",
+      "قال له أبوه: خلّها عند سريرك. وبنص الليل صحّته ريحة، ولين الصبح والورقة تفوح ياسمين. [hed_lt] كبر جاك وصار صانع عطور معروف، وقال عام 2011 إن الهيديون للعطور مثل الأكسجين للناس. [hed_lt]",
+      "وهذا طبع الهيديون: هادي لحاله، ومع غيره يخلي العطر يوصل لك وتنتبه له. [hed_ch] وحتى أعواد البخور الهندية، بعض خلطاتها ملت الغرفة أكثر لما دخل فيها. [hed_ch]"
+     ]
+    ],
+    [
+     "طلع من مادة أحلى منه",
+     [
+      "في الخمسينات كان كيلو مطلق الياسمين ياخذ قرابة طن من الزهر، ويوصل سعره 20,000 فرنك سويسري. فطلبت شركة Firmenich من الكيميائي إدوار ديمول يعرف وش اللي يعطي الياسمين ريحته. [hed_ch]",
+      "عام 1957 لقى ديمول مادة ريحتها ياسمين عميق، اسمها جاسمونات الميثيل. وعام 1958 طلع منها الهيديون بتفاعل بسيط مع الهيدروجين. [hed_ch]",
+      "صنّاع العطور اللي جرّبوا الثنتين فضّلوا الأولى، وشافوا الهيديون أهدى منها. بس كان أوفر، فمشت الشركة عليه وأرسلت عيّنات لصنّاع عطور معروفين. واحد منهم إدموند رودنيتسكا، وهو اللي كانت له عيّنة أبو جاك، [hed_lt] وسوّى به عطر Eau Sauvage لديور. [hed_ch] أما الاسم فمن كلمة يونانية معناها المتعة. [hed_br][hed_lt]"
+     ]
+    ],
+    [
+     "من 2.5٪ إلى 65٪",
+     [
+      "أول ما نزل كان غالي: كيلوه بقرابة 1,000 فرنك سويسري على كلام Christian Chapuis، وهو كيميائي في Firmenich، [hed_ch] وScenTree تقول 7,500. [hed_sc] وبعدها رخص، [hed_sc] وصار صنّاع العطور يكثرون منه. [hed_ch] ويمكن تعرف عطرين فيهم منه، حسب مقابلات عام 2011: Acqua di Giò من Armani بنسبة 25٪، وLight Blue من Dolce & Gabbana بنسبة 20٪. [hed_lt] والمصادر ما توضّح هل هالنسب من الزيت المركّز أو من العطر الجاهز."
+     ],
+     [
+      "tl",
+      [
+       [
+        "1961",
+        "أول دفعة: 50 كيلو. [hed_lt]"
+       ],
+       [
+        "1966",
+        "عطر Eau Sauvage من ديور، وفيه 2.5٪، [hed_ch] ومقابلات مع صنّاع عطور Firmenich تقول 3٪. [hed_lt]"
+       ],
+       [
+        "1972",
+        "عطر Diorella من ديور، وفيه 8٪. [hed_ch]"
+       ],
+       [
+        "1976",
+        "عطر First من Van Cleef & Arpels، وفيه 18٪. [hed_ch]"
+       ],
+       [
+        "1998",
+        "عطر Odeur 53 من Comme des Garçons، وفيه 65٪. [hed_ch][hed_cw]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "هل يجذب الناس لك؟",
+     [
+      "إعلانات عطور كثيرة لعبت على هالفكرة. [hed_cw] وعام 2015 لقى باحثين إن شمّ الهيديون يحرّك جزء من الدماغ بشكل يختلف بين الرجال والنساء. [hed_wa]",
+      "وعام 2021 جرّبوه على نساء: شمّوه، ثم قيّموا وجوه رجال. ما ثبت إنه خلّى الوجوه أحلى في عيونهم ولا أقرب للقلب. [hed_ol] وكتبت مجلة سميثسونيان عام 2015 إن ما أحد لقى لين وقتها فيرمون جنسي حقيقي عند البشر، يعني مادة يطلعها الجسم وتحرّك الانجذاب. [hed_sm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "ليه ما أشم الهيديون؟",
+     "مو لحالك: في دراسة عام 2021 نص المشاركات تقريبًا بس قدروا يشمونه. [hed_ol] وباحثين فحصوا أكثر من 1,600 شخص يقولون إن كل واحد فينا تقريبًا عنده ريحة معيّنة ما يلتقطها، وتختلف من شخص لشخص. وفي تجربة على 25 شخص، شمّوا الريحة اللي تفوتهم كل يوم 3 شهور، فصاروا يلتقطونها أحسن. والملخص ما يذكر الهيديون بالاسم. [hed_cr] وفوق هذا، ريحة الهيديون نفسها خفيفة. [hed_ch]"
+    ],
+    [
+     "هل الهيديون طبيعي؟",
+     "موجود في الطبيعة كأثر صغير، في الياسمين وبعض الشاي. لكن اللي ينحط في العطور دايم مصنّع. [hed_sc]"
+    ],
+    [
+     "وش الفرق بينه وبين Hedione HC؟",
+     "نفس الجزيء بشكلين. الهيديون العادي عُشره بس من الشكل القوي، وHC ثلاثة أرباعه منه. [hed_sc][hed_ch] بس HC ما يبقى على حاله، ويميل يتحول للشكل الأضعف. [hed_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الياسمين",
+     "lexicon/jasmine"
+    ],
+    [
+     "من المعجم",
+     "البرغموت",
+     "lexicon/bergamot"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Hedione: The Light Jasmine in Most Perfumes | Notat",
+   "desc": "A boy sniffed it and said “I smell nothing”, then its scent woke him at night. The story of Hedione, from jasmine to Eau Sauvage, and why some miss it.",
+   "alt": "Clear liquid Hedione beside 3 jasmine flowers",
+   "short": "Hedione is a synthetic scent material [hed_sc] that smells of transparent jasmine with a fresh citrus touch. [hed_ds] It was first made in 1958, during a study of jasmine flowers. [hed_ch] Alone it is faint, yet it helps a perfume spread and be noticed. [hed_ch] Today it is in most commercial perfumes, says ScenTree, a database of perfume materials. [hed_sc]",
+   "scent": "Transparent jasmine with a fresh citrus touch, says dsm-firmenich, the company that makes it [hed_ds]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "There is a trace of it in your tea",
+     [
+      "In formal Saudi hospitality coffee comes first, then tea. [hed_sp] Black tea holds a tiny trace of a substance whose trade name is Hedione. [hed_ri][hed_ch] A trace of it was also found in the concentrated extract of jasmine, called the absolute. [hed_sc]",
+      "What goes into perfume, though, is all synthetic. [hed_sc] Perfumers use it to build a tea scent: they mix it with the oil of bergamot, a fragrant citrus, and two other materials. [hed_sc]"
+     ]
+    ],
+    [
+     "“I smell nothing”",
+     [
+      "Jacques Cavallier's father, a perfumer, once came home with a sample of Hedione meant for another perfumer. Little Jacques sniffed it on a strip and said: I smell nothing. [hed_lt]",
+      "Keep it by your bed, his father told him. In the middle of the night a smell woke him, and in the morning the strip still gave off jasmine. [hed_lt] Jacques grew up to be a well-known perfumer, and said in 2011 that Hedione is to perfume what oxygen is to people. [hed_lt]",
+      "That is Hedione's nature: quiet alone, but with other materials it carries a perfume to you and makes you notice it. [hed_ch] Even some blends for Indian incense sticks filled the room better once it was added. [hed_ch]"
+     ]
+    ],
+    [
+     "It came from a material people liked more",
+     [
+      "In the fifties a kilo of jasmine absolute took about a ton of flowers and could cost up to 20,000 Swiss francs. So the company Firmenich asked the chemist Edouard Demole to find out what gives jasmine its smell. [hed_ch]",
+      "In 1957 Demole found a substance with a deep jasmine smell, called methyl jasmonate. In 1958 Hedione came out of it, through a simple reaction with hydrogen. [hed_ch]",
+      "The perfumers who tried both preferred the first one and found Hedione quieter. But it was more economical, so the company went with it and sent samples to well-known perfumers. One of them was Edmond Roudnitska, the man Jacques's father had the sample for. [hed_lt] He used it to make Eau Sauvage for Dior. [hed_ch] As for the name, it comes from a Greek word for pleasure. [hed_br][hed_lt]"
+     ]
+    ],
+    [
+     "From 2.5% to 65%",
+     [
+      "It was expensive at first: about 1,000 Swiss francs a kilo according to Christian Chapuis, a chemist at Firmenich, [hed_ch] while ScenTree says 7,500. [hed_sc] Then it got cheaper, [hed_sc] and perfumers used more of it. [hed_ch] You may know two perfumes that use it, according to interviews from 2011: Acqua di Giò by Armani at 25%, and Light Blue by Dolce & Gabbana at 20%. [hed_lt] The sources do not say whether these are shares of the concentrate or of the finished perfume."
+     ],
+     [
+      "tl",
+      [
+       [
+        "1961",
+        "The first batch: 50 kilos. [hed_lt]"
+       ],
+       [
+        "1966",
+        "Eau Sauvage by Dior, with 2.5%, [hed_ch] though interviews with Firmenich perfumers say 3%. [hed_lt]"
+       ],
+       [
+        "1972",
+        "Diorella by Dior, with 8%. [hed_ch]"
+       ],
+       [
+        "1976",
+        "First by Van Cleef & Arpels, with 18%. [hed_ch]"
+       ],
+       [
+        "1998",
+        "Odeur 53 by Comme des Garçons, with 65%. [hed_ch][hed_cw]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Does it draw people to you?",
+     [
+      "Many perfume adverts have played on the idea. [hed_cw] In 2015 researchers found that smelling Hedione stirs part of the brain differently in men and women. [hed_wa]",
+      "In 2021 it was tried on women who smelled it, then rated men's faces. It was not shown to make the faces any more attractive or likeable. [hed_ol] And Smithsonian Magazine wrote in 2015 that nobody had yet found a true human sex pheromone, meaning a substance the body gives off that triggers attraction. [hed_sm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Why can't I smell Hedione?",
+     "You are not alone: in a study from 2021 only about half of the women tested could smell it. [hed_ol] Researchers who tested more than 1,600 people say almost every one of us has some particular smell we cannot pick up, and it differs from person to person. In a trial, 25 people sniffed the smell they were missing every day for 3 months, and got better at picking it up. The abstract does not name Hedione. [hed_cr] Hedione's own smell is also faint. [hed_ch]"
+    ],
+    [
+     "Is Hedione natural?",
+     "It exists in nature as a small trace, in jasmine and some teas. But what goes into perfume is always synthetic. [hed_sc]"
+    ],
+    [
+     "How is it different from Hedione HC?",
+     "It is the same molecule in two forms. Only a tenth of ordinary Hedione is the strong form, while in HC it is three quarters. [hed_sc][hed_ch] But HC does not stay as it is, and tends to turn into the weaker form. [hed_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Jasmine",
+     "lexicon/jasmine"
+    ],
+    [
+     "From the lexicon",
+     "Bergamot",
+     "lexicon/bergamot"
     ]
    ]
   },

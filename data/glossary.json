@@ -949,6 +949,36 @@
   }
  },
  {
+  "id": "hedione",
+  "t": "الهيديون",
+  "lat": "Hedione",
+  "d": "مادة مصنّعة ريحتها ياسمين شفاف مع لمسة حمضية، تخلي العطر ينتشر أكثر، وتلقاها في أغلب العطور التجارية.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Hedione",
+    "https://www.scentree.co/en/Hedione%C2%AE.html"
+   ],
+   [
+    "dsm-firmenich (the maker): Hedione",
+    "https://studio.dsm-firmenich.com/product/hedioner-pe-964898"
+   ],
+   [
+    "Chapuis (Firmenich chemist, 2011), Methyl Jasmonate and Hedione, Perfumer & Flavorist 36(12)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/11/pf.PF_36_12_036_13.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hedione.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "methyl 2-(3-oxo-2-pentylcyclopentyl)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "kadi",
   "t": "الكادي",
   "lat": "Kewra",
