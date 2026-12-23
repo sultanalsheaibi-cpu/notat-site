@@ -1,0 +1,95 @@
+{
+ "id": "javanol",
+ "src": [
+  [
+   "Givaudan (maker): Javanol",
+   "https://www.givaudan.com/fragrance-beauty/eindex/javanol"
+  ],
+  [
+   "Bajgrowicz and Gaillard (Givaudan, 2007), Javanol: Fragrance creation with sandalwood oil substitutes, Perfumer & Flavorist 32",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/12/pf.PF_32_01_032_06.pdf"
+  ],
+  [
+   "ScenTree (perfumery database): Javanol",
+   "https://www.scentree.co/en/Javanol%C2%AE.html"
+  ],
+  [
+   "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55",
+   "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+  ],
+  [
+   "The Good Scents Company (trade database): sandal cyclopropane",
+   "https://thegoodscentscompany.com/data/rw1493091.html"
+  ],
+  [
+   "PubChem record 10561017 (NCBI)",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pccompound&id=10561017&retmode=json"
+  ],
+  [
+   "European Patent EP 4 214 184 B1: Cyclopropanated sandalwood type compounds (Symrise, 2024)",
+   "https://data.epo.org/publication-server/rest/v1.2/patents/EP4214184NWB1/document.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "NextSDS (safety data service): Javanol, hazards notified to ECHA",
+   "https://nextsds.com/substances/198404-98-7"
+  ],
+  [
+   "Scentspiracy (seller): Javanol",
+   "https://www.scentspiracy.com/fragrance-ingredients/p/javanol"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل لزج بدون لون",
+  "The synthetic material itself: a thick, colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "يبقى على ورقة الشم أكثر من شهر، حسب الشركة اللي تصنعه Givaudan. [1] وموقع The Good Scents Company يقول أقل: 400 ساعة وهو صافي بدون تخفيف، يعني قرابة 17 يوم. [5]",
+  "It lasts more than a month on a smelling strip, according to its maker, Givaudan. [1] The Good Scents Company gives a lower figure: 400 hours undiluted, about 17 days. [5]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الجافانول",
+    "Javanol"
+   ],
+   "f": "C15H26O",
+   "smiles": "CC1(CO)CC1CC1CC2CC2(C)C1(C)C",
+   "d": [
+    "ريحته صندل كريمي وفيه ورد، [1] ومعه خشب ناشف ولمسة تشبه جذور الفيتيفر. [2] وموقع ScenTree يقول إن فيه شي من ريحة الزعتر. [3] وخشمك يلقطه حتى لو كميته 0.02 نانوغرام في لتر الهوا، والنانوغرام جزء من مليار من الغرام. [4]",
+    "It smells of creamy sandalwood with some rose, [1] along with dry wood and a touch like vetiver roots. [2] ScenTree finds something thyme-like in it. [3] Very little is enough for your nose: 0.02 nanograms in a litre of air, a nanogram being a billionth of a gram. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,87.6 L 62.0,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 62.0,119.6 L 100.0,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 100.0,87.7 L 93.0,47.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-1 atom-4' d='M 62.0,119.6 L 37.1,162.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 37.1,162.5 L 86.7,162.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 86.7,162.6 L 129.6,187.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 129.6,187.4 L 172.6,162.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 172.6,162.7 L 217.9,182.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 217.9,182.9 L 251.1,146.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 251.1,146.1 L 276.0,103.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 276.0,103.2 L 226.4,103.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 226.4,103.1 L 221.3,53.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 226.4,103.1 L 177.9,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 177.9,113.4 L 128.3,113.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 177.9,113.4 L 172.7,64.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-5 atom-1' d='M 86.7,162.6 L 62.0,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-13 atom-7' d='M 177.9,113.4 L 172.6,162.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-11 atom-9' d='M 226.4,103.1 L 251.1,146.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 98.1,89.3 L 100.0,87.7 L 99.6,85.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 38.3,160.3 L 37.1,162.5 L 39.6,162.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 127.5,186.2 L 129.6,187.4 L 131.8,186.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.6,181.9 L 217.9,182.9 L 219.6,181.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 274.8,105.3 L 276.0,103.2 L 273.5,103.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 85.0 38.9\nQ 85.0 35.5, 86.7 33.7\nQ 88.3 31.8, 91.5 31.8\nQ 94.6 31.8, 96.2 33.7\nQ 97.9 35.5, 97.9 38.9\nQ 97.9 42.3, 96.2 44.3\nQ 94.5 46.2, 91.5 46.2\nQ 88.4 46.2, 86.7 44.3\nQ 85.0 42.4, 85.0 38.9\nM 91.5 44.6\nQ 93.6 44.6, 94.7 43.2\nQ 95.9 41.7, 95.9 38.9\nQ 95.9 36.2, 94.7 34.8\nQ 93.6 33.4, 91.5 33.4\nQ 89.3 33.4, 88.1 34.8\nQ 87.0 36.1, 87.0 38.9\nQ 87.0 41.8, 88.1 43.2\nQ 89.3 44.6, 91.5 44.6\n' fill='currentColor'/>\n<path class='atom-3' d='M 100.1 31.9\nL 102.0 31.9\nL 102.0 37.9\nL 109.2 37.9\nL 109.2 31.9\nL 111.1 31.9\nL 111.1 46.0\nL 109.2 46.0\nL 109.2 39.5\nL 102.0 39.5\nL 102.0 46.0\nL 100.1 46.0\nL 100.1 31.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجافانول اللي ينباع خليط من نسخ متقاربة لنفس المادة، [1] والرسمة تبيّن الشكل المشترك بينها. [6] ورقم 0.02 جاي من بحث كتبوه كيميائيين Givaudan. [4] وشركة Symrise المنافسة قاسته بطريقة ثانية وطلع لها رقم أعلى، [7] قرابة 0.9 نانوغرام في اللتر إذا حوّلناه لنفس الوحدة.",
+  "The Javanol on sale is a mix of closely related forms with one formula, [1] and the drawing shows the skeleton they all share. [6] The 0.02 figure comes from a paper by Givaudan's own chemists. [4] The rival company Symrise measured it another way and got a higher figure, [7] about 0.9 nanograms per litre once we convert it to the same unit."
+ ],
+ "price": null,
+ "safety": [
+  "ما لقينا الجافانول في قوائم المنع والتقييد اللي فتحناها للعطور ومستحضرات التجميل. [8] [10] [11] [12] وأقوى تحذير عليه وهو مركّز إنه سام جدًا للكائنات اللي تعيش في الموية. [3]\nفحصنا أربع قوائم برقمه وباسمه: معايير IFRA في التعديل 51، [8] ولائحة الاتحاد الأوروبي 1223/2009 بنسخة 1 مايو 2026، [10] وقائمتي المقيّد [11] والمحظور [12] عند هيئة الغذاء والدواء السعودية، بس صفحتين من قائمة المحظور ما انفتحت معنا.\nوما لقيناه كذلك في رسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026. [9]\nعبارات الخطر للمادة المركّزة هي H400 وH410، يعني سامة جدًا للكائنات المائية وضررها يستمر فترة طويلة، [3] وهي نفسها اللي بلّغت فيها الشركات الوكالة الأوروبية للمواد الكيميائية. [13]\nأما الجلد فالمصادر تختلف: متجر Scentspiracy يقول إن المادة ممكن تسبب حساسية، ويحيل على تقييمات معهد RIFM بدون ما يحدد تقرير، [14] وThe Good Scents Company تكتب إنه يهيّج الجلد والعين، [5] وScenTree تقول إنه مو من مسببات الحساسية. [3]",
+  "We did not find Javanol on the banned and restricted lists we opened for perfume and cosmetics. [8] [10] [11] [12] The strongest warning on the concentrated material concerns water: it is very toxic to the life in it. [3]\nWe searched four lists by number and by name: the IFRA Standards at Amendment 51, [8] EU Regulation 1223/2009 as of 1 May 2026, [10] and the Saudi Food and Drug Authority's restricted [11] and prohibited [12] lists, though two pages of the prohibited list would not open for us.\nNor did we find it in IFRA's letter on the 52nd Amendment, dated 31 August 2026. [9]\nThe hazard statements for the concentrated material are H400 and H410, meaning very toxic to aquatic life with long lasting effects, [3] and companies have notified the same two to the European Chemicals Agency. [13]\nOn skin the sources differ: the shop Scentspiracy says it may sensitise skin, citing assessments by the institute RIFM without identifying a report, [14] The Good Scents Company lists it as irritating to skin and eyes, [5] and ScenTree says it is not an allergen. [3]"
+ ]
+}

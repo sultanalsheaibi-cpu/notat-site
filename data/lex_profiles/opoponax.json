@@ -1,0 +1,123 @@
+{
+ "id": "opoponax",
+ "src": [
+  [
+   "ScenTree (perfumery database): Opoponax oil",
+   "https://www.scentree.co/en/Opoponax_oil.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Opopanax Oil",
+   "https://arctanderonline.com/material/ARC-0368"
+  ],
+  [
+   "ScenTree (perfumery database): Opoponax resinoid",
+   "https://www.scentree.co/en/Opoponax_resinoid.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Opopanax Resinoid",
+   "https://arctanderonline.com/material/ARC-0369"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Opoponax",
+   "https://premierepeau.com/pages/glossary-terms/opoponax"
+  ],
+  [
+   "Gebrehiwot et al. (2015), Evaluation of the wound healing property of Commiphora guidottii Chiov. ex. Guid., BMC Complementary and Alternative Medicine",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4538748/fullTextXML"
+  ],
+  [
+   "Eden Botanicals (seller): price list, Opopanax - Wild",
+   "https://www.edenbotanicals.com/media/essential-oil-catalog.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=16"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر من الصمغ، ورزينويد (خلاصة ثقيلة بالمذيبات)",
+  "Oil distilled from the gum, and a resinoid (a thick solvent extract)"
+ ],
+ "layers": {
+  "top": null,
+  "heart": [
+   "الزيت المقطّر، وموقع ScenTree يحطه في القلب. [1] وأركتاندر، صاحب كتاب مرجعي عن مواد العطور، يصف الزيت كله بأنه حلو جدًا وبلسمي ودافي وفيه بهار، ومع هذا منعش. ويلقى فيه شي من بقايا النبيذ، وحلاوة تذكّر شوي بريحة الحيوان. [2]",
+   "The distilled oil, which ScenTree places in the heart. [1] Arctander, author of a standard book on perfume materials, describes the oil as a whole as very sweet, balsamic, warm and spicy, yet fresh. He finds a touch of wine dregs in it, and a sweetness that faintly recalls the smell of animals. [2]"
+  ],
+  "base": [
+   "الرزينويد، وScenTree يحطه في القاعدة ويقول إنه يثبّت العطر. [3] وريحته عند أركتاندر دافية وبودرية وبهارية، على طابع العطور الشرقية. [4]",
+   "The resinoid, which ScenTree places in the base and calls a good fixative. [3] For Arctander it is warm, powdery and spicy, in the style of oriental perfumes. [4]"
+  ]
+ },
+ "lasting": [
+  "يثبت وقت طويل جدًا، مثل أثقل نوتات العطر، حسب دار Première Peau. وما تعطي عدد ساعات. [5]",
+  "It lasts a very long time, like the heaviest notes of a perfume, says the house Première Peau. It gives no number of hours. [5]"
+ ],
+ "part": {
+  "t": [
+   "الصمغ اللي يطلع من قشرة الشجرة",
+   "The gum that comes out of the bark"
+  ],
+  "d": [
+   "الزيت العطري من 5 إلى 9٪ بس من وزن الصمغ الخام، حسب أركتاندر. والباقي راتنج وصمغ يذوب في الموية وشوائب. [4] والصمغ نفسه يطلع من شقوق في القشرة، حسب دار Première Peau. [5]",
+   "Essential oil is only 5 to 9% of the raw gum, according to Arctander. The rest is resin, water-soluble gum and impurities. [4] The gum itself comes from cuts in the bark, says Première Peau. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "(Z)-ألفا-بيسابولين",
+    "(Z)-α-Bisabolene"
+   ],
+   "f": "C15H24",
+   "smiles": "CC1=CCC(CC1)/C(C)=C\\CC=C(C)C",
+   "d": [
+    "دار Première Peau تقول إن لها دور خاص في ريحة الأوبوبوناكس المميزة، وكلامها عن صمغ C. erythraea. [5]",
+    "Première Peau says it contributes especially to the typical smell of opoponax, speaking of the gum of C. erythraea. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,195.2 L 47.8,161.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 47.8,161.7 L 88.7,165.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 51.9,155.9 L 85.7,159.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 88.7,165.6 L 112.5,132.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 112.5,132.2 L 95.4,94.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 95.4,94.8 L 54.6,90.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 54.6,90.9 L 30.8,124.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 95.4,94.8 L 119.3,61.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 119.3,61.4 L 102.2,24.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 119.3,61.4 L 160.1,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 122.2,67.8 L 156.0,71.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 160.1,65.3 L 177.2,102.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 177.2,102.6 L 218.1,106.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 218.1,106.5 L 235.1,143.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 213.9,112.3 L 228.0,143.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 235.1,143.9 L 276.0,147.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 235.1,143.9 L 211.3,177.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-6 atom-1' d='M 30.8,124.4 L 47.8,161.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 86.6,165.4 L 88.7,165.6 L 89.9,163.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 111.3,133.8 L 112.5,132.2 L 111.6,130.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 56.6,91.1 L 54.6,90.9 L 53.4,92.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 31.9,122.7 L 30.8,124.4 L 31.6,126.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.1,65.1 L 160.1,65.3 L 161.0,67.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 176.3,100.8 L 177.2,102.6 L 179.2,102.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 216.0,106.3 L 218.1,106.5 L 218.9,108.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا سانتالين",
+    "α-Santalene"
+   ],
+   "f": "C15H24",
+   "smiles": "CC(C)=CCCC1(C)C2CC3C1(C)C3C2",
+   "d": [
+    "الأكثر كمية في زيت فحصته دراسة من 2015، من صمغ جا من شرق إثيوبيا: 19.54٪. [6] يعني هي الأكثر، بس مو شرط ريحتها الأقوى.",
+    "The most abundant in an oil tested by a study from 2015, from gum of eastern Ethiopia: 19.54%. [6] The most plentiful, then, but not necessarily the strongest in smell."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,83.0 L 58.9,114.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.9,114.4 L 49.1,160.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 58.9,114.4 L 103.5,99.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 65.3,120.2 L 101.7,108.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 103.5,99.8 L 138.4,131.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 138.4,131.2 L 183.0,116.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 183.0,116.7 L 236.1,135.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 236.1,135.9 L 173.6,164.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 236.1,135.9 L 232.2,186.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 232.2,186.8 L 276.0,169.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 276.0,169.9 L 273.5,123.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 273.5,123.1 L 261.4,77.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 261.4,77.8 L 273.5,32.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 261.4,77.8 L 228.2,111.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 228.2,111.0 L 202.7,150.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-11 atom-6' d='M 261.4,77.8 L 236.1,135.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-14 atom-8' d='M 202.7,150.3 L 232.2,186.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-13 atom-10' d='M 228.2,111.0 L 273.5,123.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 101.3,100.6 L 103.5,99.8 L 105.3,101.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.6,129.7 L 138.4,131.2 L 140.6,130.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 180.8,117.4 L 183.0,116.7 L 185.7,117.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 273.8,170.8 L 276.0,169.9 L 275.9,167.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.9,148.3 L 202.7,150.3 L 204.1,152.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شمّت مواد الزيت وحدة وحدة بالأجهزة. ودراسة 2015 لقت البيسابولين 2.33٪، بدون ما تحدد أي شكل منه. [6]",
+  "We found no study that smelled the oil's compounds one by one with instruments. The 2015 study found 2.33% bisabolene, without saying which form. [6]"
+ ],
+ "price": {
+  "fig": "$637.25",
+  "unit": [
+   "للكيلو، سعر التجزئة.",
+   "per kilo, retail."
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو الصمغ الخام، عند متجر Eden Botanicals الأمريكي، بالدولار، والقائمة ما تذكر الضريبة. ويقول المتجر إنه مقطّر من صمغ بري من الصومال، ويسمّي الشجرة Commiphora erythraea. [7]",
+   "The price of the oil, not of the raw gum. The figure is in US dollars, from the American shop Eden Botanicals; the list does not mention tax. The seller says it is distilled from wild gum of Somalia and names the tree Commiphora erythraea. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "زيت الأوبوبوناكس الصافي ممكن يكون قاتل إذا انبلع ودخل مجرى التنفس، ويهيّج الجلد وممكن يسبب له حساسية، حسب ScenTree. [1] وبسبب الحساسية، IFRA تحدد كميته في العطر الجاهز. [8]\nهالكلام عن العطور ومستحضرات التجميل. حد IFRA في العطر الجاهز اللي ينرش على الجلد 0.43٪ من كل أشكال الأوبوبوناكس، بسبب حساسية الجلد، ولباقي المنتجات حدود ثانية. وفيه زيت يطلّعونه بتسخين الصمغ الناشف على حرارة عالية جدًا، وهذا لازم يتنقّى، ولازم ما يتعدى مجموع البنزوبيرين والبنزأنثراسين جزء واحد من المليار في المنتج النهائي. [8]\nوالرزينويد مصنّف إنه مضر بالأحياء المائية على المدى الطويل، حسب ScenTree. [3]\nوالاتحاد الأوروبي يحط حد 0.6٪ لزيت ومستخلص شجرة تكتبها Commiphora erythrea var. glabrescens، ومثله للصمغ القديم Opopanax chironium. [9] والاثنين في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، يعني مسموحة بشروط. [10]\nوفي تحليل لزيت من إثيوبيا طلع 0.29٪ من مادة اسمها ميثيل هيبتادينون. [6] لها حد لحالها: 0.047٪ في العطر عند IFRA، [8] و0.002٪ في الاتحاد الأوروبي للمنتجات اللي ما تنحط في الفم، [9] وهي في القائمة السعودية المقيّدة. [10]",
+  "Neat opoponax oil may be fatal if swallowed and drawn into the airways, irritates the skin and may cause skin allergy, according to ScenTree. [1] Because of the allergy risk, IFRA limits it in finished perfume. [8]\nThese lines concern perfume and cosmetics. The IFRA limit in finished perfume sprayed on skin is 0.43% for all forms of opoponax, because of skin allergy; other products have other limits. Some oil is made by heating the dry gum very strongly; it must be purified, and benzopyrene and benzanthracene together must not exceed one part per billion in the final product. [8]\nThe resinoid is classed as harmful to aquatic life in the long term, according to ScenTree. [3]\nThe EU sets a limit of 0.6% for the oil and extract of a tree it writes as Commiphora erythrea var. glabrescens, and the same for the old gum, Opopanax chironium. [9] Both are on the Saudi Food and Drug Authority's list of restricted substances, meaning allowed under conditions. [10]\nOne analysis of an Ethiopian oil found 0.29% of a compound called methyl heptadienone. [6] It has limits of its own: 0.047% in perfume at IFRA, [8] and 0.002% in products other than oral ones in the EU, [9] and it is on the Saudi restricted list. [10]"
+ ]
+}

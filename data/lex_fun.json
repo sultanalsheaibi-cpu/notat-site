@@ -3328,9 +3328,9 @@
    "ele_arc"
   ],
   "myth": [
-   "تحسب الراتنج ما له ريحة إلا إذا انحرق؟ الإيليمي ريحته ليمون وفلفل وهو خام.",
-   "Think a resin has no smell until it burns? Elemi smells of lemon and pepper while still raw.",
-   "ele_arc"
+   "تحسب اللبان اللامي هو الإيليمي؟ لا. اللامي لبان ينعلك، والإيليمي راتنج شجرة ثانية من الفلبين.",
+   "Think luban lami is elemi? No. Lami is a frankincense for chewing; elemi is the resin of another tree, from the Philippines.",
+   "ele_nah"
   ],
   "clues": [
    [
@@ -3454,5 +3454,405 @@
    ]
   ],
   "pair": null
+ },
+ "cypriol": {
+  "hook": [
+   "ريحة العود في عطرك ممكن تجي من جذر هندي، مو من خشب العود.",
+   "The oud in your perfume may come from an Indian root, not from oud wood.",
+   "cyp_fr"
+  ],
+  "near": [
+   "إذا لقيت السعد، قريب السيبريول، في مزرعة، اكسر حبة من درناته السودا وشمها. أبو حنيفة الدينوري قال إن ريحتها طيبة.",
+   "If you find purple nutsedge, cypriol's cousin, on a farm, break its black tuber and smell it. Abu Hanifa al-Dinawari called it sweet-smelling.",
+   "cyp_lex"
+  ],
+  "myth": [
+   "تحسب إن كلمة «عود» على القارورة معناها فيه خشب عود؟ مو دايم. السيبريول يدخل كثير في تقليد ريحته.",
+   "Think the word oud on a bottle means oud wood is inside? Not always. Cypriol is often used to imitate it.",
+   "cyp_fr"
+  ],
+  "clues": [
+   [
+    "أقوى مادة في ريحتي مرّت على خشمك في الفلفل الأسود",
+    "You have smelled my strongest compound before, in black pepper",
+    "cyp_wood"
+   ],
+   [
+    "ريحتي تتلوّن مثل الحرباية: مرة قرفة، ومرة لبان، وأساسها خشب",
+    "My smell changes like a chameleon: now cinnamon, now frankincense, with wood underneath",
+    "cyp_fr"
+   ],
+   [
+    "أنا مو عود، بس أعطي العطر ريحة تشبهه",
+    "I am not oud, but I give a perfume a smell like it",
+    "cyp_fr"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "موقع ScenTree يقول إن السيبريول يعطي النوتات الخشبية مثل الفيتيفر لمسة بهار.",
+     "ScenTree says cypriol brings a spicy effect to woody notes such as vetiver."
+    ],
+    "key": "cyp_sc"
+   }
+  ]
+ },
+ "opoponax": {
+  "hook": [
+   "في 1912 قال طبيب في كتابه عن الصومال إن الأعمى يفرّق بين الأوبوبوناكس والمُر من الريحة بس.",
+   "In 1912 a doctor said in his book on Somaliland that a blind man could tell opoponax from myrrh by smell alone.",
+   "opo_dra"
+  ],
+  "near": [
+   "جرّب عطر Slow Dance من Byredo: الدار ما تذكر في افتتاحيته إلا الأوبوبوناكس.",
+   "Try Slow Dance by Byredo: opoponax is the only thing the house names in its opening.",
+   "opo_byr"
+  ],
+  "myth": [
+   "تحسب الأوبوبوناكس هو الجاوشير اللي في كتب الطب القديمة؟ الاسم الأجنبي واحد، والنبتة ثانية.",
+   "Think opoponax is the jawshir of old medical books? The foreign name is the same, the plant is another.",
+   "opo_pp"
+  ],
+  "clues": [
+   [
+    "شكلي مثل التوفي وفيه قطع لوز",
+    "I look like toffee with bits of almond",
+    "opo_dra"
+   ],
+   [
+    "أخذت اسمي من صمغ ثاني ريحته مزعجة",
+    "I took my name from another gum with a nasty smell",
+    "opo_pp"
+   ],
+   [
+    "يسمّوني المُر الحلو",
+    "They call me sweet myrrh",
+    "opo_bdj"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "labdanum",
+    "why": [
+     "أركتاندر يذكر اللادن من الأشياء اللي تمشي مع زيته",
+     "Arctander names labdanum among the materials that go well with its oil"
+    ],
+    "key": "opo_arc"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "وأركتاندر يذكر الباتشولي كذلك",
+     "Arctander lists patchouli too"
+    ],
+    "key": "opo_arc"
+   }
+  ]
+ },
+ "peru-balsam": {
+  "hook": [
+   "بلسم البيرو يجمعونه بقماش يحطونه على جرح الشجرة، وبعد شهر ونصف يغلون القماش ويعصرونه.",
+   "Peru balsam is gathered with cloth laid on the wounded tree; a month and a half later they boil the cloth and press it.",
+   "per_pf"
+  ],
+  "near": [
+   "افتح علبة قرفة، وحط جنبها فانيلا، وشمهم مع بعض. هذي فكرة قريبة عن ريحته.",
+   "Open a jar of cinnamon next to some vanilla and smell them together. That gives you a fair idea of its scent.",
+   "per_iff"
+  ],
+  "myth": [
+   "تحسب بلسم البيرو من البيرو؟ لا، من السلفادور. البيرو كانت محطة شحن.",
+   "Think Peru balsam is from Peru? No, it is from El Salvador. Peru was a shipping stop.",
+   "per_pha"
+  ],
+  "clues": [
+   [
+    "انسمح لي آخذ مكان بلسم مصر القديم في زيت الكنيسة",
+    "I was allowed to stand in for Egypt's old balsam in church oil",
+    "per_pha"
+   ],
+   [
+    "يجمعوني بخرق قماش، ويغلونها في الموية ويعصرونها",
+    "They gather me with rags, then boil them in water and wring them",
+    "per_pha"
+   ],
+   [
+    "ريحتي فانيلا وقرفة، وأحمل اسم بلد ما أنا منه",
+    "I smell of vanilla and cinnamon, and carry the name of a country I am not from",
+    "per_iff"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "ستيفن أركتاندر، صاحب مرجع عن مواد العطور، يقول إنه ينخلط مع خشب الصندل بشكل ممتاز.",
+     "Steffen Arctander, author of a reference book on perfume materials, says it blends excellently with sandalwood."
+    ],
+    "key": "per_arc"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "Diptyque تجمعه في Benjoin Bohème مع زهرة الصخر (rockrose)، وهي النبتة اللي يطلع منها اللابدنوم.",
+     "Diptyque pairs it in Benjoin Bohème with rockrose, the plant that gives labdanum."
+    ],
+    "key": "per_dip"
+   }
+  ]
+ },
+ "styrax": {
+  "hook": [
+   "أهل بلاد اللبان ملّوا من ريحة طيبهم، فكانوا يحرقون ستوراكس من الشام. كذا يقول بليني.",
+   "The people of the frankincense land grew tired of their own perfumes, so they burned storax from Syria. So says Pliny.",
+   "sty_pli"
+  ],
+  "near": [
+   "جرّب عطر Tonka 25 من Le Labo، الدار تذكر راتنج الستيراكس فيه.",
+   "Try Tonka 25 by Le Labo: the house names styrax resin in it.",
+   "sty_lel"
+  ],
+  "myth": [
+   "تحسب ستيراكس العطور من شجر جنسه Styrax؟ لا، من جنس ثاني اسمه Liquidambar.",
+   "Think the styrax in perfume comes from trees of the genus Styrax? No, it comes from another genus, Liquidambar.",
+   "sty_law"
+  ],
+  "clues": [
+   [
+    "تبدأ ريحتي حادة، وبعدها زهر وبهار",
+    "I open harsh, then turn to flowers and spice",
+    "sty_arco"
+   ],
+   [
+    "يعصرون لحا شجرتي، واللي يبقى منه يصير بخور",
+    "My tree's bark is pressed, and what is left becomes incense",
+    "sty_eko"
+   ],
+   [
+    "اسمي القديم اسم بنت تعرفها، أوله لام",
+    "My old name is a girl's name you know, starting with L",
+    "sty_lub"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ylang",
+    "why": [
+     "أركتاندر يقول إن الإيلنغ يمشي مع زيت الميعة",
+     "Arctander lists ylang-ylang among the materials that blend well with styrax oil"
+    ],
+    "key": "sty_arco"
+   },
+   {
+    "id": "coumarin",
+    "why": [
+     "والكومارين كذلك يمشي مع زيت الميعة، حسب أركتاندر",
+     "Arctander lists coumarin among the materials that blend well with styrax oil"
+    ],
+    "key": "sty_arco"
+   }
+  ]
+ },
+ "mastic": {
+  "hook": [
+   "زمان في خيوس، لو بعت أرضك ما ينباع معها شجر المستكة، لأنه ملك السلطان.",
+   "On old Chios you could sell your land but not the mastic trees on it: they belonged to the sultan.",
+   "mas_pha"
+  ],
+  "near": [
+   "في بيوت الحجاز برمضان، على كاسات الموية المبخّرة.",
+   "In homes in the Hijaz in Ramadan, on water cups scented with its smoke.",
+   "mas_say"
+  ],
+  "myth": [
+   "تحسب المستكة نوع من اللبان؟ لا، شجيرتها من قرايب الفستق.",
+   "Do you think mastic is a kind of frankincense? No, its shrub is related to the pistachio tree.",
+   "mas_bio"
+  ],
+  "clues": [
+   [
+    "حطّني كولومبوس في رسالته مع الذهب والبهارات",
+    "Columbus put me in his letter beside gold and spices",
+    "mas_pha"
+   ],
+   [
+    "يجرحون شجرتي، وينتظروني أنشف على أرض بيضا",
+    "They cut my tree and wait for me to dry on white ground",
+    "mas_icwa"
+   ],
+   [
+    "أنا على الجمر، والكاسات تاخذ ريحتي في رمضان",
+    "I sit on the coals, and Ramadan cups take my scent",
+    "mas_say"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "mimosa",
+    "why": [
+     "خلاصة المستكة تعطي تركيبات الميموزا لمسة من ريحة الغصون الصغيرة، حسب Arctander",
+     "Arctander says mastic resinoid gives mimosa blends a touch of twigs"
+    ],
+    "key": "mas_arc"
+   },
+   {
+    "id": "lavender",
+    "why": [
+     "زيتها يدخل أحيانًا في افتتاحية عطور اللافندر، حسب Arctander",
+     "Arctander says its oil is sometimes used in the opening of lavender scents"
+    ],
+    "key": "mas_arc"
+   }
+  ]
+ },
+ "oakmoss": {
+  "hook": [
+   "أهم مادة في ريحة طحلب البلوط وصفوها في البداية إنها بدون ريحة.",
+   "The main compound in the smell of oakmoss was first described as having no smell.",
+   "oak_jt"
+  ],
+  "near": [
+   "عند العطّار، اسأل عن «الأشنة» بالاسم وشمها. هي أشنة مثله، وما نجزم إنها نفس النوع.",
+   "At a Saudi herbalist, ask for \"ushna\" by name and smell it. It is a lichen too, though we cannot say it is the same species.",
+   "oak_taib"
+  ],
+  "myth": [
+   "تحسبه طحلب؟ لا، هو أشنة: فطر ومعه كائن دقيق من الطحالب، عايشين كأنهم واحد.",
+   "Think it is a moss? No, it is a lichen: a fungus and a microscopic alga living as one.",
+   "oak_st"
+  ],
+  "clues": [
+   [
+    "أتشرّب ريحة اللي جنبي وأحفظها",
+    "I soak up the smell of what is beside me and keep it",
+    "oak_stu"
+   ],
+   [
+    "ريحتي غابة وبحر ومدبغة جلد",
+    "I smell of forest, seashore and tannery",
+    "oak_con"
+   ],
+   [
+    "أنا والبرغموت واللادن نلتقي في عطور الشيبر",
+    "Bergamot, labdanum and I meet in chypre perfumes",
+    "oak_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "يلتقون في عطور الشيبر والفوجير.",
+     "They meet in chypre and fougère perfumes."
+    ],
+    "key": "oak_st"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "شريكه في عطور الشيبر.",
+     "Its partner in chypre perfumes."
+    ],
+    "key": "oak_st"
+   }
+  ]
+ },
+ "javanol": {
+  "hook": [
+   "ريحته صندل، وما فيه ولا نقطة من شجرة الصندل: أصله صنوبر.",
+   "It smells of sandalwood without a drop of the sandalwood tree: it starts from pine.",
+   "jav_pf"
+  ],
+  "near": [
+   "ريحة قلم الرصاص أول ما تبريه: الجافانول يطلّعها إذا انخلط مع مادة ثانية.",
+   "The smell of a freshly sharpened pencil: Javanol gives it when blended with one other material.",
+   "jav_giv"
+  ],
+  "myth": [
+   "تحسب إن كلمة «طبيعي 100٪» على زيت الصندل تضمن لك؟ باحثين فتحوا قارورة عليها هالكلام ولقوا فيها جافانول.",
+   "Think “100% natural” on a sandalwood oil is a guarantee? Researchers opened a bottle that said so and found Javanol inside.",
+   "jav_mo"
+  ],
+  "clues": [
+   [
+    "إذا زادت كميتي يبان فيني ورد وجريب فروت",
+    "Use more of me and rose and grapefruit appear",
+    "jav_em"
+   ],
+   [
+    "كمية مني ما تنشاف، وخشمك يبدأ يلقطني في الغرفة",
+    "An amount of me you cannot see, and your nose starts to notice me in a room",
+    "jav_ch"
+   ],
+   [
+    "ريحتي خشب كريمي، بس أصلي من شجرة غير اللي تشمها فيني",
+    "I smell of a creamy wood but come from a different tree than the one you smell",
+    "jav_pf"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "musk",
+    "why": [
+     "أثر بسيط منه يعطي المسك دفا",
+     "A trace of it makes musk warmer"
+    ],
+    "key": "jav_pf"
+   },
+   {
+    "id": "iris",
+    "why": [
+     "براءة اختراعه تقول إنه يركب زين مع الإيريس",
+     "Its patent says it goes particularly well with iris"
+    ],
+    "key": "jav_pt"
+   }
+  ]
+ },
+ "dihydromyrcenol": {
+  "hook": [
+   "ريحة الغسيل النظيف؟ أقدم براءة اختراع لقيناها لهالمادة قدّمتها شركة دهانات عام 1956.",
+   "The smell of clean laundry? The oldest patent we found for this material was filed by a paint company in 1956.",
+   "dhm_wb"
+  ],
+  "near": [
+   "في رغوة الحلاقة وعطر ما بعد الحلاقة والصابون، حسب موقع ScentXplore.",
+   "In shaving foam, aftershave and soap, says the site ScentXplore.",
+   "dhm_sx"
+  ],
+  "myth": [
+   "تحسب إن النظافة لها ريحة؟ الناقد تشاندلر بر يقول إن النظيف فعلًا ما له ريحة، واللي تشمه عطر.",
+   "Think clean has a smell? The critic Chandler Burr says what is truly clean smells of nothing; you are smelling perfume.",
+   "dhm_gm"
+  ],
+  "clues": [
+   [
+    "أبدأ من سائل ريحته كبريت، يطلع من مصانع الورق",
+    "I begin as a sulphur-smelling liquid from paper mills",
+    "dhm_sy"
+   ],
+   [
+    "تمسخروا على صانع عطر لأنه كثّر مني في عطر واحد",
+    "A perfumer was mocked for putting a huge dose of me in one perfume",
+    "dhm_gm"
+   ],
+   [
+    "يشبّهون ريحتي بالغسيل النظيف",
+    "My smell is likened to clean laundry",
+    "dhm_de"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "يجتمعون في افتتاحية عطر من عايلة الفوجير العطرية، ومعهم البرغموت وإكليل الجبل",
+     "They meet in the opening of an aromatic fougère, with bergamot and rosemary"
+    ],
+    "key": "dhm_pp"
+   }
+  ]
  }
 }

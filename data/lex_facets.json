@@ -2239,7 +2239,7 @@
     "Finland, Germany, Sweden and Russia"
    ],
    "kind": "natural",
-   "alt": "birch tar birch tar oil birchtar rectified birch betula pendula pubescens white birch oleum rusci degot russian leather russia leather cuir de russie bouleau goudron 8001-88-5 قطران البتولا بتولا البتولا قطران شجر البتولا بيرش تار زيت البتولا جلد روسي الجلد الروسي دخان",
+   "alt": "birch tar birch tar oil birchtar rectified birch betula pendula pubescens white birch oleum rusci degot russian leather russia leather cuir de russie bouleau goudron 8001-88-5 قطران البتولا بتولا البتولا قطران شجر البتولا بيرش تار زيت البتولا جلد روسي الجلد الروسي دخان خشب البتولا birch wood birchwood",
    "film": []
   },
   "myrrh": {
@@ -2310,7 +2310,7 @@
     ""
    ],
    "kind": "molecule",
-   "alt": "heliotropin heliotropine heliotrope piperonal piperonyl aldehyde 3,4-methylenedioxybenzaldehyde heliotropinum cherry pie 120-57-0 هيليوتروبين الهليوتروبين هليوتروبين هيليوتروبين هيليوتروب الهيليوتروب هليوتروب هيلوتروب بيبرونال بيبيرونال رقيب الشمس بودرة بودري فرنش فانيلا",
+   "alt": "heliotropin heliotropine heliotrope piperonal piperonyl aldehyde 3,4-methylenedioxybenzaldehyde heliotropinum cherry pie 120-57-0 هيليوتروبين الهليوتروبين هليوتروبين هيليوتروبين هيليوتروب الهيليوتروب هليوتروب هيلوتروب بيبرونال بيبيرونال ألدهيد الفلفل الدهيد الفلفل رقيب الشمس بودرة بودري فرنش فانيلا",
    "film": []
   },
   "muscone": {
@@ -2331,6 +2331,189 @@
    ],
    "kind": "molecule",
    "alt": "muscone muskone moschus ketone muscone laevo l-muscone 3-methylcyclopentadecanone methyl exaltone 541-91-3 10403-00-6 الموسكون موسكون المسكون مسكون موسكن الموسكوني موسكون مصنع مسك طبيعي ريحة المسك مسك الأيل مسك الغزال المسك الداري مسك دارين",
+   "film": []
+  },
+  "cypriol": {
+   "fam": [
+    "woody",
+    "earthy",
+    "smoky"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "الهند",
+    "India"
+   ],
+   "kind": "natural",
+   "alt": "cypriol nagarmotha nagar motha nagarmota cyperus scariosus cyperus rotundus nutgrass nutsedge 68916-60-9 سيبريول سبريول سايبريول سيبرول ناغارموثا ناجارموثا ناقرموثا سعد السعد سعدة سعد كوفي سعادى",
+   "film": []
+  },
+  "opoponax": {
+   "fam": [
+    "balsamic",
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "africa"
+   ],
+   "land": [
+    "الصومال وإثيوبيا",
+    "Somalia and Ethiopia"
+   ],
+   "kind": "natural",
+   "alt": "opoponax opopanax opoponaxe oppoponax opopanaks bisabol bissabol bisabole sweet myrrh scented myrrh perfumed bdellium habak hadi habbak haddi habaghadi hebbakhade commiphora guidottii commiphora erythraea commiphora kataf اوبوبوناكس الاوبوبوناكس أوبوبوناكس الأوبوبوناكس أوبوبانكس اوبوبانكس اوبوباناكس أوبوبوناكس اوبوبونكس اوبوبناكس بيسابول بيزابول المر الحلو مر حلو المر العطري حبق هدي حبك هدي",
+   "film": []
+  },
+  "peru-balsam": {
+   "fam": [
+    "balsamic",
+    "gourmand"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "raw",
+    "solvent",
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "السلفادور",
+    "El Salvador"
+   ],
+   "kind": "natural",
+   "alt": "peru balsam balsam of peru peruvian balsam balsamo del peru baume du perou perubalsam myroxylon pereirae balsamum بلسم البيرو بلسم بيرو بلسم بيروفي بلسم السلفادور بالسم",
+   "film": []
+  },
+  "styrax": {
+   "fam": [
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent",
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "americas"
+   ],
+   "land": [
+    "تركيا وهندوراس",
+    "Turkey and Honduras"
+   ],
+   "kind": "natural",
+   "alt": "styrax storax stirax styrax resinoid liquidambar orientalis styraciflua sweetgum sweet gum sigla sığla levant storax liquid storax ميعة الميعة ميعه الميعه ميعة سائلة ميعة سايلة ميعة يابسة لبنى عسل لبنى ستيراكس ستايركس ستوراكس اصطرك سيغلا",
+   "film": []
+  },
+  "mastic": {
+   "fam": [
+    "balsamic",
+    "woody"
+   ],
+   "role": [
+    "top",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent",
+    "raw"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "جزيرة خيوس في اليونان",
+    "Chios, Greece"
+   ],
+   "kind": "natural",
+   "alt": "mastic mastix mastiha mastika masticha mastich mastique lentisk lentisque lentiscus pistacia lentiscus chios gum مستكة المستكة مستكه المستكه مستكا مستكى مصطكى المصطكى مصطكا مصطكي مسكة مستكة يوناني مستكة يونانية علك الروم علك رومي لبان مستكة بخور المستكة",
+   "film": []
+  },
+  "oakmoss": {
+   "fam": [
+    "earthy",
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "مقدونيا والمغرب",
+    "Macedonia and Morocco"
+   ],
+   "kind": "natural",
+   "alt": "oakmoss oak moss okmoss mousse de chene mousse de chêne evernia prunastri lichen طحلب البلوط طحلب السنديان اوكموس أوك موس موس أشنة اشنة الأشنة شيبة شيبة العجوز حزاز evernyl veramoss",
+   "film": []
+  },
+  "javanol": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "javanol javanol super givaudan sandalwood synthetic sandalwood sandal cyclopropane lokanol 198404-98-7 molecule 04 molecule04 الجافانول جافانول جافنول الجافنول جفانول جافانل يافانول صندل صناعي صندل مصنع صندل كيميائي بديل الصندل ريحة الصندل موليكيول 04",
+   "film": []
+  },
+  "dihydromyrcenol": {
+   "fam": [
+    "citrus",
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "dihydromyrcenol dihydro myrcenol dihidromyrcenol dihydromircenol dhm dhmol 18479-58-8 2,6-dimethyl-7-octen-2-ol floralym lymolene myrcetol clean laundry fresh fabric softener detergent ديهيدروميرسينول الديهيدروميرسينول دايهيدروميرسينول دايهايدروميرسينول ديهيدرو ميرسينول ثنائي هيدروميرسينول ميرسينول ريحة الغسيل ريحة النظافة رائحة الغسيل النظيف منعم الملابس صابون منعش",
    "film": []
   }
  }
