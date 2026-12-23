@@ -1,0 +1,144 @@
+{
+ "id": "chamomile",
+ "src": [
+  [
+   "ScenTree (perfumery database): Chamomile roman oil",
+   "https://www.scentree.co/en/Chamomile_roman_oil.html"
+  ],
+  [
+   "IFF (perfume house): Chamomile Oil Roman LMR",
+   "https://www.iff.com/?p=8830"
+  ],
+  [
+   "ScenTree (perfumery database): Chamomile blue oil",
+   "https://www.scentree.co/en/Chamomile_blue_oil.html"
+  ],
+  [
+   "Robertet (perfume house): Chamomile blue oil",
+   "https://matieres-premieres.robertet.com/chamomile-blue-oil"
+  ],
+  [
+   "Andreucci et al. (2008), glandular hairs and ducts of Matricaria chamomilla, Annales Botanici Fennici",
+   "https://www.sekj.org/PDF/anbf45/anbf45-011.pdf"
+  ],
+  [
+   "Radulović and Mladenović (2026), esters of Roman chamomile oil, Molecules",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12843988/"
+  ],
+  [
+   "Lawrence (2009), Progress in Essential Oils: Roman chamomile, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/03/pf.PF_34_04_054_03.pdf"
+  ],
+  [
+   "RIFM safety assessment (2024): isobutyl angelate",
+   "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/7779-81-9.pdf"
+  ],
+  [
+   "European Medicines Agency (2015): assessment report on Matricaria recutita flower and oil",
+   "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf"
+  ],
+  [
+   "Royal College of Physicians, medicinal garden: Chamaemelum nobile",
+   "https://garden.rcplondon.ac.uk/Plant/Details/280"
+  ],
+  [
+   "Eden Botanicals (seller): Chamomile, Roman",
+   "https://www.edenbotanicals.com/chamomile-roman.html"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Chamomile Roman Essential Oil",
+   "https://www.newdirections.com.au/1-kg-Chamomile-Roman-Essential-Oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الزهور المقطّر، من نوعين: الروماني والأزرق (الألماني)",
+  "Distilled flower oil of two kinds: Roman and blue (German)"
+ ],
+ "layers": {
+  "top": [
+   "هنا يبدأ الروماني، وموقع ScenTree يحطه بين الافتتاحية والقلب. [1] وشركة العطور IFF توصف ريحة الزيت بشكل عام: فاكهي وعشبي، وفيه لمحة عرق سوس وشاهي. [2]",
+   "This is where Roman chamomile starts; the ScenTree site places it between top and heart. [1] The perfume house IFF describes the whole oil as fruity and herbal, with a hint of liquorice and tea. [2]"
+  ],
+  "heart": [
+   "هنا مكان الأزرق عند ScenTree. [3] وشركة العطور Robertet توصف ريحة زيتها المصري بشكل عام: عشبي وبهاري وترابي، قريب من التبغ والكومارين (له صفحة في المعجم). [4]",
+   "ScenTree places blue chamomile here. [3] The perfume house Robertet describes its Egyptian oil as a whole as herbal, spicy and earthy, close to tobacco and coumarin (which has its own page). [4]"
+  ],
+  "base": null
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "زهيرات القلب الأصفر",
+   "The tiny florets of the yellow centre"
+  ],
+  "d": [
+   "الزيت في الألماني داخل شعيرات صغيرة تكثر على الزهيرات. وقاعدة الزهرة فيها قنوات تحمل زيت بعد. [5]",
+   "In German chamomile the oil sits in tiny hairs, plentiful on the florets. The base of the flower head also has ducts that carry oil. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "أنجيلات الأيزوبيوتيل",
+    "Isobutyl angelate"
+   ],
+   "f": "C9H16O2",
+   "smiles": "C/C=C(/C)\\C(=O)OCC(C)C",
+   "d": [
+    "في الروماني. ريحته عشبية طرية وفاكهية. [8] ونسبته تختلف: من 11.9 إلى 13.9٪ في دراسة من 2026، [6] ومن 28.2 إلى 29.8٪ في زيت من إيران. [7]",
+    "In Roman chamomile. It smells fresh, herbal and fruity. [8] The share varies: 11.9 to 13.9% in a 2026 study, [6] and 28.2 to 29.8% in oil from Iran. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,63.6 L 268.7,110.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 268.7,110.7 L 224.3,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 262.3,105.6 L 225.5,119.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 224.3,128.0 L 216.9,175.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 224.3,128.0 L 187.1,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 190.3,100.7 L 196.6,60.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 183.3,99.6 L 189.6,59.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 187.1,98.1 L 150.5,112.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 134.9,109.0 L 105.6,85.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 105.6,85.4 L 61.1,102.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 61.1,102.6 L 24.0,72.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 61.1,102.6 L 53.8,149.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 269.1,108.4 L 268.7,110.7 L 266.5,111.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 189.0,99.6 L 187.1,98.1 L 185.3,98.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 107.0,86.6 L 105.6,85.4 L 103.3,86.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 188.2 51.0\nQ 188.2 47.8, 189.8 46.0\nQ 191.4 44.2, 194.4 44.2\nQ 197.4 44.2, 199.0 46.0\nQ 200.6 47.8, 200.6 51.0\nQ 200.6 54.3, 199.0 56.2\nQ 197.4 58.0, 194.4 58.0\nQ 191.5 58.0, 189.8 56.2\nQ 188.2 54.3, 188.2 51.0\nM 194.4 56.5\nQ 196.5 56.5, 197.6 55.1\nQ 198.7 53.7, 198.7 51.0\nQ 198.7 48.4, 197.6 47.0\nQ 196.5 45.7, 194.4 45.7\nQ 192.4 45.7, 191.3 47.0\nQ 190.1 48.4, 190.1 51.0\nQ 190.1 53.7, 191.3 55.1\nQ 192.4 56.5, 194.4 56.5\n' fill='currentColor'/>\n<path class='atom-6' d='M 136.5 115.3\nQ 136.5 112.1, 138.1 110.3\nQ 139.7 108.5, 142.7 108.5\nQ 145.7 108.5, 147.3 110.3\nQ 148.9 112.1, 148.9 115.3\nQ 148.9 118.6, 147.3 120.5\nQ 145.6 122.3, 142.7 122.3\nQ 139.7 122.3, 138.1 120.5\nQ 136.5 118.6, 136.5 115.3\nM 142.7 120.8\nQ 144.7 120.8, 145.9 119.4\nQ 147.0 118.0, 147.0 115.3\nQ 147.0 112.7, 145.9 111.3\nQ 144.7 110.0, 142.7 110.0\nQ 140.6 110.0, 139.5 111.3\nQ 138.4 112.7, 138.4 115.3\nQ 138.4 118.1, 139.5 119.4\nQ 140.6 120.8, 142.7 120.8\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكامازولين",
+    "Chamazulene"
+   ],
+   "f": "C14H16",
+   "smiles": "CCC1=CC2=C(C=CC2=C(C=C1)C)C",
+   "d": [
+    "في الألماني، وهو اللي يعطي الزيت لونه الأزرق. نسبته من 2 إلى 5٪ في المصري، ومن 5 إلى 22٪ في الهنغاري. [3]",
+    "In German chamomile, and the source of the oil's blue colour. It makes up 2 to 5% of Egyptian oil and 5 to 22% of Hungarian. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 38.0,132.7 L 77.2,151.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 77.2,151.6 L 113.2,127.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 113.2,127.1 L 151.0,148.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 119.2,123.0 L 151.5,141.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 151.0,148.9 L 191.5,133.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 191.5,133.0 L 227.2,158.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 199.2,130.3 L 227.0,150.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 227.2,158.0 L 262.0,131.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 262.0,131.9 L 247.9,90.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 254.3,129.5 L 243.3,97.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 247.9,90.7 L 204.4,91.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 204.4,91.3 L 179.8,55.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 197.2,92.4 L 176.2,61.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 179.8,55.3 L 136.4,52.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 136.4,52.1 L 106.7,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 139.0,58.8 L 113.7,86.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-9 atom-12' d='M 179.8,55.3 L 201.6,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 227.2,158.0 L 227.8,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-11 atom-2' d='M 106.7,84.0 L 113.2,127.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-8 atom-4' d='M 204.4,91.3 L 191.5,133.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 75.3,150.7 L 77.2,151.6 L 79.0,150.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.1,147.8 L 151.0,148.9 L 153.0,148.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.3,133.2 L 262.0,131.9 L 261.3,129.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.6,92.7 L 247.9,90.7 L 245.7,90.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 138.5,52.2 L 136.4,52.1 L 134.9,53.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 108.2,82.4 L 106.7,84.0 L 107.1,86.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أي مادة تعطي ريحة النوعين. اخترنا الأنجيلات لأنها من أكثر المواد في الروماني، والكامازولين عشان اللون، مو الريحة.",
+  "We found no study (GC-olfactometry) showing which compound gives either kind its smell. The angelate is here because it is among the most abundant in the Roman oil, chamazulene for its colour, not its smell."
+ ],
+ "price": {
+  "fig": "$1,689 / AU$2,420",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر زيت الروماني، مو الزهر المجفف. معلن لعبوة كيلو عند Eden Botanicals بالدولار الأمريكي، والزيت من أمريكا، [11] وعند New Directions بالدولار الأسترالي، والزيت من فرنسا. [12] ما لقينا في الصفحتين نص واضح عن الضريبة.",
+   "The price of the Roman oil, not of dried flowers. List price of a 1 kg pack at Eden Botanicals in US dollars, from the USA, [11] and at New Directions in Australian dollars, from France. [12] We found no clear tax wording on either page."
+  ],
+  "trade": null,
+  "date": "2026-12-23",
+  "by": [
+   "Eden Botanicals (USD)",
+   "New Directions (AUD)"
+  ]
+ },
+ "safety": [
+  "هالأسطر عن زيت البابونج في العطور ومستحضرات البشرة، مو عن كوب البابونج. ووكالة الأدوية الأوروبية تنبّه إن الألماني ممكن يحسّس اللي عنده حساسية من نباتات عائلته (النجمية)، وتوصف خطر تحسس الجلد بأنه بسيط. [9]\nكلام الوكالة عن الألماني، وما اطلعنا على تقييم للروماني، وهو من نفس العائلة. [10]\nزيت البابونج ما لقيناه باسمه ولا بأرقامه في معايير IFRA، التعديل 51. لكن البيسابولول، وهو من مواد الزيت الأزرق، [3] له حد 2.4٪ من العطر الجاهز. [13]\nوما لقينا الزيت باسمه في اللائحة الأوروبية 1223/2009. لكن الباينين، وهو من مواد الزيت الروماني، [6] لازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [14]\nوالباينين في قائمة هيئة الغذاء والدواء السعودية للمواد المسموحة بشروط (المقيّدة). [15]",
+  "These lines concern chamomile oil in perfume and skin products, not a cup of chamomile. The European Medicines Agency warns that German chamomile may cause a reaction in people allergic to plants of its family, Asteraceae, and calls the risk of skin sensitisation minor. [9]\nThe agency's words are about German chamomile; we have not checked an assessment of the Roman kind, which is of the same family. [10]\nWe did not find chamomile oil by name or number in the IFRA Standards, 51st Amendment. Bisabolol, one of the compounds in the blue oil, [3] is limited to 2.4% of the finished perfume. [13]\nNor did we find the oil by name in EU Regulation 1223/2009. Pinene, one of the compounds in the Roman oil, [6] must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [14]\nPinene is on the Saudi Food and Drug Authority's list of restricted substances, meaning allowed under conditions. [15]"
+ ]
+}

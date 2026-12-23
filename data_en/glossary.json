@@ -1593,6 +1593,36 @@
   }
  },
  {
+  "id": "chamomile",
+  "t": "Chamomile",
+  "lat": "البابونج",
+  "d": "A white flower with a yellow centre that gives perfumery two oils: fruity Roman and blue German.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Chamaemelum nobile",
+    "https://powo.science.kew.org/taxon/192489-1"
+   ],
+   [
+    "Kew, Plants of the World Online: Matricaria chamomilla",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:154715-2"
+   ],
+   [
+    "ScenTree (perfumery database): Chamomile blue oil",
+    "https://www.scentree.co/en/Chamomile_blue_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/chamomile.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Chamaemelum nobile, Matricaria chamomilla",
+   "part": "Flowers",
+   "origin": "Western Europe and north-west Africa (Roman)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "vetiver",
   "t": "Vetiver",
   "lat": "الفيتيفر",

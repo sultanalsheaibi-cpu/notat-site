@@ -1182,6 +1182,29 @@
    "kind": "natural",
    "alt": "tea black tea green tea red tea oolong the thé vert the noir chai shay shai shahi camellia sinensis thea sinensis keemun darjeeling assam ceylon شاي الشاي شاهي الشاهي شاي أخضر شاي احمر شاهي احمر شاي أسود شاي اسود أولونج كرك جاي تشاي",
    "film": []
+  },
+  "chamomile": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "africa"
+   ],
+   "land": [
+    "فرنسا وإيطاليا ومصر",
+    "France, Italy and Egypt"
+   ],
+   "kind": "natural",
+   "alt": "chamomile camomile chamomille camomille chamomille romaine manzanilla matricaria anthemis nobilis chamaemelum بابونج البابونج بابونق بابونك اقحوان أقحوان ابو حدرية أبو حدرية ابو زهيرة كاموميل",
+   "film": []
   }
  }
 }

@@ -1198,5 +1198,49 @@
    ]
   ],
   "pair": null
+ },
+ "chamomile": {
+  "hook": [
+   "زهرة البابونج الألماني بيضا وصفرا، وزيتها أزرق. اللون يتكوّن وقت التقطير.",
+   "The German chamomile flower is white and yellow, yet its oil is blue. The colour forms during distillation.",
+   "cham_ov"
+  ],
+  "near": [
+   "افتح علبة البابونج المجفف وشمّها قبل الموية الحارة، ودوّر فيها على ريحة التفاح.",
+   "Open the box of dried chamomile and smell it before the hot water, and look for the apple.",
+   "cham_foo"
+  ],
+  "myth": [
+   "تحسب البابونج زهرة وحدة؟ العطور تستخدم نوعين، وعندنا نوع بري ثالث.",
+   "Think chamomile is a single flower? Perfumery uses two kinds, and a third grows wild here.",
+   "cham_ka"
+  ],
+  "clues": [
+   [
+    "امش علي، وتطلع لك ريحة تفاح",
+    "Walk on me and you will smell apple",
+    "cham_gal"
+   ],
+   [
+    "زهرتي بيضا وصفرا، وزيتي أزرق",
+    "My flower is white and yellow, and my oil is blue",
+    "cham_ov"
+   ],
+   [
+    "في البر يسمّوني على اسم الطاقية: أبو حدرية",
+    "In the wild they name me after a cap: Abu Hadriyah",
+    "cham_alq"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "ScenTree يذكر الروماني في نوتات الورد",
+     "ScenTree lists the Roman kind in rose notes"
+    ],
+    "key": "cham_scr"
+   }
+  ]
  }
 }

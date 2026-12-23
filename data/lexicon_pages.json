@@ -2816,6 +2816,86 @@
   "tea_pp": [
    "Premiere Peau (perfume house), glossary: Tea",
    "https://premierepeau.com/pages/glossary-terms/tea"
+  ],
+  "cham_lis": [
+   "Al-Jawhari's Sihah and Lisan al-Arab: entry uqhuwan (Arabic Lexicon)",
+   "https://arabiclexicon.hawramani.com/%D9%82%D8%AD%D8%A7/"
+  ],
+  "cham_kr": [
+   "Kew, Plants of the World Online: Chamaemelum nobile",
+   "https://powo.science.kew.org/taxon/192489-1"
+  ],
+  "cham_kg": [
+   "Kew, Plants of the World Online: Matricaria chamomilla",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:154715-2"
+  ],
+  "cham_scb": [
+   "ScenTree (perfumery database): Chamomile blue oil",
+   "https://www.scentree.co/en/Chamomile_blue_oil.html"
+  ],
+  "cham_iff": [
+   "IFF (perfume house): Chamomile Oil Roman LMR",
+   "https://www.iff.com/?p=8830"
+  ],
+  "cham_rob": [
+   "Robertet (perfume house): Chamomile blue oil",
+   "https://matieres-premieres.robertet.com/chamomile-blue-oil"
+  ],
+  "cham_alq": [
+   "Al-Eqtisadiah (December 2017): Chamomile, Abu Hadriyah, in Arabic",
+   "https://www.aleqt.com/2017/12/08/article_1295581.html"
+  ],
+  "cham_ka": [
+   "Kew, Plants of the World Online: Matricaria aurea",
+   "https://powo.science.kew.org/taxon/231828-1"
+  ],
+  "cham_ksu": [
+   "Khan et al. (2023), oil of Matricaria aurea from Riyadh and Amman, Plants",
+   "https://www.mdpi.com/2223-7747/12/20/3553/htm"
+  ],
+  "cham_ema": [
+   "European Medicines Agency (2015): assessment report on Matricaria recutita flower and oil",
+   "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf"
+  ],
+  "cham_ov": [
+   "Singh et al. (2011), Chamomile: an overview, Pharmacognosy Reviews",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3210003/"
+  ],
+  "cham_ede": [
+   "Eden Botanicals (seller): Chamomile, Roman",
+   "https://www.edenbotanicals.com/chamomile-roman.html"
+  ],
+  "cham_pla": [
+   "Plantura (garden magazine): types of chamomile",
+   "https://plantura.garden/uk/herbs/chamomile/types-of-chamomile"
+  ],
+  "cham_cor": [
+   "Cornell University, Weed Science: chamomiles",
+   "https://cals.cornell.edu/weed-science/weed-profiles/chamomiles"
+  ],
+  "cham_gal": [
+   "Gale Encyclopedia of Alternative Medicine, at Encyclopedia.com: Chamomile",
+   "https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/chamomile"
+  ],
+  "cham_foo": [
+   "Lu et al. (2024), volatiles of chamomile, Foods",
+   "https://mdpi.com/2304-8158/13/12/1865/htm"
+  ],
+  "cham_rhs": [
+   "Royal Horticultural Society: chamomile lawns",
+   "https://www.rhs.org.uk/lawns/chamomile-lawns"
+  ],
+  "cham_iya": [
+   "Ibn Tabataba (d. 933), Iyar al-Shi'r, Al-Khanji edition, at usul.ai",
+   "https://usul.ai/ms/t/ciyar-shicr/23"
+  ],
+  "cham_rad": [
+   "Radulović and Mladenović (2026), esters of Roman chamomile oil, Molecules",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12843988/"
+  ],
+  "cham_scr": [
+   "ScenTree (perfumery database): Chamomile roman oil",
+   "https://www.scentree.co/en/Chamomile_roman_oil.html"
   ]
  },
  "oud": {
@@ -13383,6 +13463,185 @@
      "From the lexicon",
      "Tobacco",
      "lexicon/tobacco"
+    ]
+   ]
+  },
+  "date": "2026-12-23"
+ },
+ "chamomile": {
+  "srcs": [
+   "cham_lis",
+   "cham_kr",
+   "cham_kg",
+   "cham_scb",
+   "cham_iff",
+   "cham_rob",
+   "cham_alq",
+   "cham_ka",
+   "cham_ksu",
+   "cham_ema",
+   "cham_ov",
+   "cham_ede",
+   "cham_pla",
+   "cham_cor",
+   "cham_gal",
+   "cham_foo",
+   "cham_rhs",
+   "cham_iya",
+   "cham_rad",
+   "cham_scr"
+  ],
+  "origin": [
+   "الروماني: غرب أوروبا وشمال غرب أفريقيا [cham_kr]",
+   "Roman: western Europe and north-west Africa [cham_kr]"
+  ],
+  "ar": {
+   "title": "البابونج: زهرة بيضا وزيت أزرق | معجم نوتات",
+   "desc": "من أسماء البابونج عندنا أبو حدرية. ليه زيت الألماني أزرق، وكيف تفرّقه عن الروماني إذا قطعت الزهرة، ومن وين جت ريحة التفاح في اسمه.",
+   "alt": "غصن بابونج زهوره بتلاتها بيضا وقلبها أصفر، وحوله زهور ناشفة",
+   "short": "البابونج زهرة ريحتها طيبة، ورقها أبيض ووسطها أصفر. [cham_lis] وفي العطور منه نوعين: الروماني Chamaemelum nobile، وموطنه غرب أوروبا وشمال غرب أفريقيا، [cham_kr] والألماني Matricaria chamomilla، [cham_kg] وزيته أزرق. [cham_scb] الروماني ريحته فاكهية عشبية، [cham_iff] والألماني المصري عشبي ويميل للتبغ والتراب. [cham_rob] والزيت في الاثنين يتقطر من الزهر نفسه. [cham_iff] [cham_rob]",
+   "scent": "الروماني فاكهي وعشبي، [cham_iff] والأزرق عشبي وترابي [cham_rob]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "أبو حدرية، بابونج بعد المطر",
+     [
+      "إذا نزل المطر كثر البابونج في مناطق من السعودية. ومن أسمائه عندنا: أبو حدرية، وأبو زهيرة. [cham_alq]",
+      "والحدرية هي الطاقية اللي تنلبس على الراس. وحسب جريدة الاقتصادية، يبدو إن الناس شبّهوا الزهرة فيها. وفي المنطقة الشرقية مكان اسمه أبو حدرية، وتقول الجريدة إن اسمه جا من كثرة البابونج فيه. [cham_alq]",
+      "أي نوع بالضبط؟ الجريدة ما ذكرت اسمه العلمي. [cham_alq] بس حدائق Kew النباتية في لندن تسجّل عندنا نوع بري أصلي اسمه Matricaria aurea، [cham_ka] وهو غير النوعين اللي في العطور. باحثين من جامعة الملك سعود قطّروا نبات منه جمعوه في مارس من الرياض، وطلع زيته أصفر فاتح. [cham_ksu]"
+     ]
+    ],
+    [
+     "زهرة بيضا وصفرا، وزيت أزرق",
+     [
+      "أما البابونج الألماني، فقطّره ويطلع لك زيت أزرق. [cham_ema] واللون ما تشوفه في الزهرة، لأنه يتكوّن وقت التقطير. [cham_ov]",
+      "الزهرة فيها مادة اسمها الماتريسين. يمر عليها البخار، فيتحول جزء منها لمادة زرقا اسمها الكامازولين. [cham_ema] والزرقة ممكن ما تدوم: تبهت مع الوقت وتميل للبني. [cham_scb]",
+      "والروماني زيته من شفاف إلى أصفر باهت. وممكن يطلع أول ما يتقطر بزرقة أو خضرة خفيفة، وغالبًا تروح. [cham_ede]"
+     ]
+    ],
+    [
+     "اقطع الزهرة نصين",
+     [
+      "عندك بابونج مجفف في المطبخ؟ جرّب: خذ زهرة سليمة واقطعها من النص. إذا كانت وحدة من هالنوعين، فالقاعدة الفاضية من جوا ألماني، والمليانة روماني. [cham_pla]",
+      "وللبابونج أشباه تغشّ العين. فيه زهرة تشبهه وما لها ريحته، [cham_pla] وفيه نوع ثاني ريحته قوية وكريهة. وجامعة كورنيل تقول إن أحسن طريقة تفرّق بها البابونج عن أشباهه هي الشم. [cham_cor]"
+     ]
+    ],
+    [
+     "تفاحة على الأرض",
+     [
+      "كلمة chamomile أصلها يوناني من كلمتين: «على الأرض» و«تفاحة». والإسبان يسمّونه manzanilla، يعني تفاحة صغيرة. [cham_gal]",
+      "وإذا مشيت على الروماني طلعت منه ريحة تفاح. وفي العصور الوسطى كانوا يفرشونه على أرض البيوت والممرات عشان تطيب ريحتها. [cham_gal] وحتى الألماني فيه دراسة من 2024 تقول إن ريحته تشبه التفاح. [cham_foo]",
+      "واليوم فيه ناس يزرعون الروماني في الحديقة بدل الثيّل، وله صنف قصير ما يزهّر اسمه Treneague. بس لا تلعبون عليه كورة: ما يتحمل إلا مشي خفيف من وقت لوقت. [cham_rhs]"
+     ]
+    ],
+    [
+     "أسنان مثل الأقحوان",
+     [
+      "الجوهري، صاحب معجم الصحاح، يقول إن الأقحوان هو البابونج: نبتة ريحتها طيبة، ورقها أبيض ووسطها أصفر. ولسان العرب يشبّه زهرها الأبيض بثغر الصبية، يعني أسنانها. [cham_lis]",
+      "والشاعر النابغة شبّه أسنان امرأة بأقحوان الصبح بعد المطر: «كالأقحوان غداة غبّ سمائه، جفّت أعاليه وأسفله ندي». يعني فوقه نشف، وتحته باقي مبلول. [cham_iya]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "كم يحتاج كيلو الزيت من البابونج؟",
+     "قرابة 700 كيلو من الروماني، على كلام شركة العطور IFF، وموسمه من يونيو إلى أغسطس في فرنسا وإيطاليا. [cham_iff] وورقة علمية من 2026 تذكر حول 1٪ من وزن الزهر الطري، يعني يكفي قرابة 100 كيلو. [cham_rad] الفرق كبير، وما لقينا له تفسير."
+    ],
+    [
+     "وين نلقى البابونج في العطور؟",
+     "ScenTree، وهو موقع عن مواد العطور، يذكر الروماني في نوتات الورد والتوبيروز والشاهي والعطور الرجالية. [cham_scr] والأزرق في الفوجير (عايلة عطرية لها صفحة هنا) والورد والفواكه المجففة والشاهي. [cham_scb]"
+    ],
+    [
+     "ليه اسمه بابونج روماني؟",
+     "ScenTree يقول إن عالم نبات ألماني اسمه Camerarius سمّاه كذا لأنه كان كثير حول روما عام 1588. [cham_scr] والطريف إنه عند Kew دخل إيطاليا من برا، وموطنه الأصلي يشمل إسبانيا وفرنسا والمغرب. [cham_kr]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفوجير",
+     "lexicon/fougere"
+    ],
+    [
+     "من المعجم",
+     "الكومارين",
+     "lexicon/coumarin"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Chamomile: White Flower, Blue Oil | Notat",
+   "desc": "Abu Hadriyah is one Saudi name for chamomile. Why the German oil is blue, how one cut tells it from Roman, and the apple in its name.",
+   "alt": "A chamomile sprig with white petals and yellow centres, and dried flowers around it",
+   "short": "Chamomile is a sweet-smelling flower with white petals and a yellow centre. [cham_lis] Perfumery knows two kinds: Roman, Chamaemelum nobile, from western Europe and north-west Africa, [cham_kr] and German, Matricaria chamomilla, [cham_kg] whose oil is blue. [cham_scb] Roman smells fruity and herbal; [cham_iff] Egyptian-grown German is herbal, with tobacco-like and earthy notes. [cham_rob] Both oils are distilled from the flowers. [cham_iff] [cham_rob]",
+   "scent": "Roman is fruity and herbal, [cham_iff] blue is herbal and earthy [cham_rob]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Abu Hadriyah, chamomile after rain",
+     [
+      "After the rains, chamomile spreads across parts of Saudi Arabia. Its local names include Abu Hadriyah and Abu Zuhayrah. [cham_alq]",
+      "A hadriyah is the cap worn on the head. The newspaper Al-Eqtisadiah says people seem to have likened the flower to it. A place in the Eastern Province is called Abu Hadriyah, and the paper says the name came from all the chamomile growing there. [cham_alq]",
+      "Which species is it? The paper gives no scientific name. [cham_alq] Kew Gardens in London does list one wild species as native here, Matricaria aurea, [cham_ka] and it is neither of the two used in perfume. Researchers at King Saud University distilled plants gathered in Riyadh in March, and the oil came out light yellow. [cham_ksu]"
+     ]
+    ],
+    [
+     "A white and yellow flower, a blue oil",
+     [
+      "Distil German chamomile, though, and you get a blue oil. [cham_ema] You cannot see that colour in the flower, because it forms during distillation. [cham_ov]",
+      "The flower holds a compound called matricin. As steam passes through, part of it turns into a blue one called chamazulene. [cham_ema] The blue may not last: it can fade with time and turn brownish. [cham_scb]",
+      "Roman oil runs from clear to pale yellow. Fresh from the still it can carry a faint blue or green tint, which usually goes. [cham_ede]"
+     ]
+    ],
+    [
+     "Cut the flower in half",
+     [
+      "Do you have dried chamomile in the kitchen? Try this: take a whole flower and cut it down the middle. If it is one of these two kinds, a hollow base means German and a solid one means Roman. [cham_pla]",
+      "Chamomile has lookalikes that fool the eye. One resembles it but lacks its scent, [cham_pla] and another has a strong, foul smell. Cornell University says the best way to tell chamomile from its lookalikes is by smelling. [cham_cor]"
+     ]
+    ],
+    [
+     "An apple on the ground",
+     [
+      "The word chamomile goes back to two Greek words: “on the ground” and “apple”. In Spanish it is manzanilla, little apple. [cham_gal]",
+      "Walk on Roman chamomile and it gives off a scent of apple. In the Middle Ages it was spread over the floors and passages of houses to make them smell good. [cham_gal] A 2024 study describes German chamomile as apple-like too. [cham_foo]",
+      "Today some people grow Roman chamomile in the garden in place of grass, and one low variety, Treneague, never flowers. Just don't play football on it: it takes only light steps now and then. [cham_rhs]"
+     ]
+    ],
+    [
+     "Teeth likened to a flower",
+     [
+      "Al-Jawhari, author of the Sihah dictionary, says uqhuwan is chamomile: a plant with a pleasant smell, white petals and a yellow centre. Lisan al-Arab compares its white bloom to a young girl's teeth. [cham_lis]",
+      "The poet al-Nabigha likened a woman's teeth to uqhuwan on the morning after rain, its top already dry and its lower part still wet. [cham_iya]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How much chamomile goes into a kilo of oil?",
+     "About 700 kilos of Roman chamomile, according to the perfume house IFF; the crop runs from June to August in France and Italy. [cham_iff] A scientific paper from 2026 gives around 1% of the weight of fresh flowers, which would mean about 100 kilos. [cham_rad] The gap is wide, and we found no explanation for it."
+    ],
+    [
+     "Where does chamomile turn up in perfume?",
+     "ScenTree, a site about perfume materials, lists Roman chamomile in rose, tuberose and tea notes and in men's fragrances. [cham_scr] It lists the blue oil in fougères (a perfume family with its own page here), rose, dried fruit and tea. [cham_scb]"
+    ],
+    [
+     "Why is it called Roman chamomile?",
+     "ScenTree says a German botanist named Camerarius called it that because it was plentiful around Rome in 1588. [cham_scr] Oddly, Kew says the plant was introduced to Italy; its native range includes Spain, France and Morocco. [cham_kr]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Fougère",
+     "lexicon/fougere"
+    ],
+    [
+     "From the lexicon",
+     "Coumarin",
+     "lexicon/coumarin"
     ]
    ]
   },
