@@ -1779,6 +1779,66 @@
   }
  },
  {
+  "id": "geranyl-acetate",
+  "t": "أسيتات الجيرانيل",
+  "lat": "Geranyl acetate",
+  "d": "ريحة ورد حلو معه فاكهة، تنصنع من الجيرانيول وتلقاها في الورد والبالماروزا.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 1430, full text at archive.org",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "ScenTree (perfumery database): Geranyl acetate",
+    "https://www.scentree.co/en/Geranyl_acetate.html"
+   ],
+   [
+    "ChEBI (European Bioinformatics Institute): geranyl acetate",
+    "https://www.ebi.ac.uk/chebi/CHEBI:5331"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/geranyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2E)-3,7-dimethylocta-2,6-dienyl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nerol",
+  "t": "النيرول",
+  "lat": "Nerol",
+  "d": "مادة ريحتها ورد قريب من زهر النارنج، في دهن الورد الطائفي، وهي توأم الجيرانيول.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Nerol",
+    "https://www.scentree.co/en/Nerol.html"
+   ],
+   [
+    "The composition of Taif rose oil, Journal of Essential Oil Research 25 (2013) (abstract)",
+    "https://avesis.anadolu.edu.tr/yayin/90fc24a3-b3c9-45ef-86c4-71db278cae53/the-composition-of-taif-rose-oil"
+   ],
+   [
+    "Gildemeister and Hoffmann, The Volatile Oils, vol. 1: Nerol",
+    "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol1/Nerol.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nerol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2Z)-3,7-Dimethylocta-2,6-dien-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "eugenol",
   "t": "الأوجينول",
   "lat": "Eugenol",
@@ -1862,6 +1922,36 @@
    "cr": "",
    "crl": "",
    "sci": "3,7-Dimethyloct-6-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "citronellal",
+  "t": "السيترونيلال",
+  "lat": "Citronellal",
+  "d": "مادة ريحتها حمضيات خضرا، موجودة في ورق الكفير وزيت السترونيلا، ومنها يصنعون المنثول.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Citronellal",
+    "https://www.scentree.co/en/Citronellal.html"
+   ],
+   [
+    "Dylong et al. (2022), Synthesis of (-)-menthol: industrial routes, Flavour and Fragrance Journal",
+    "https://d-nb.info/1264222858/34"
+   ],
+   [
+    "Michael Raupp, University of Maryland (2020): Citronella ants, Bug of the Week",
+    "https://bugoftheweek.com/blog/2020/1/6/a-surprise-visit-from-my-ants-citronella-ants-lasius-sp"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citronellal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-Dimethyloct-6-enal",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2341,6 +2431,32 @@
   }
  },
  {
+  "id": "champaca",
+  "t": "الشمبكا",
+  "lat": "Champaca",
+  "d": "شجرة من عائلة الماغنوليا، ينستخلص من زهرها الأصفر مُطلَق ريحته زهرية ناشفة ودافية مثل الشاهي الفاخر.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Magnolia champaca",
+    "https://api.gbif.org/v1/species/207255838"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Champaca Absolute",
+    "https://arctanderonline.com/material/ARC-0108"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/champaca.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Magnolia champaca",
+   "part": "الزهر",
+   "origin": "من جنوب الهند إلى جنوب وسط الصين وجزر سوندا الصغرى",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cananga",
   "t": "الكانانغا",
   "lat": "Cananga",
@@ -2419,6 +2535,32 @@
   }
  },
  {
+  "id": "broom",
+  "t": "الوزال",
+  "lat": "Broom (Genet)",
+  "d": "شجيرة متوسطية بزهر أصفر، يستخلصون من زهرها ريحة بين العسل والتبن.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Spartium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:23582-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Broom Absolute",
+    "https://arctanderonline.com/material/ARC-0059"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/broom.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Spartium junceum",
+   "part": "الزهر",
+   "origin": "من جنوب أوروبا لين لبنان وسوريا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "tuberose",
   "t": "التوبيروز",
   "lat": "Tuberose",
@@ -2440,6 +2582,32 @@
    "sci": "Polianthes tuberosa",
    "part": "الزهر",
    "origin": "الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "frangipani",
+  "t": "الياسمين الهندي (الفرانجيباني)",
+  "lat": "Frangipani",
+  "d": "زهر شجرة البلوميريا، أصلها من أمريكا الاستوائية، يستخلصون منه مطلق حلو ريحته زهر أبيض.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Frangipani absolute",
+    "https://www.scentree.co/en/Frangipani_absolute.html"
+   ],
+   [
+    "Marner, Oxford Plants 400: Plumeria rubra",
+    "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/OP/Plumeria"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/frangipani.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Plumeria alba, Plumeria rubra",
+   "part": "الزهر",
+   "origin": "أمريكا الاستوائية",
    "steps": [],
    "src": []
   }
@@ -3171,6 +3339,32 @@
   }
  },
  {
+  "id": "anise",
+  "t": "اليانسون",
+  "lat": "Anise",
+  "d": "حب نبتة من عائلة البقدونس، يتقطر منه زيت ريحته حلوة ونظيفة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pimpinella anisum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:846658-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Anise Oil",
+    "https://arctanderonline.com/material/ARC-0021"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/anise.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pimpinella anisum",
+   "part": "الحب (الثمرة)",
+   "origin": "جنوب شرق تركيا إلى وسط بلاد الشام، وقبرص",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "fennel",
   "t": "الشمر",
   "lat": "Fennel",
@@ -3192,6 +3386,36 @@
    "sci": "Foeniculum vulgare",
    "part": "الحبوب (الثمر)",
    "origin": "من البحر المتوسط إلى إثيوبيا وغرب نيبال",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "dill",
+  "t": "الشبت",
+  "lat": "Dill",
+  "d": "عشبة من عائلة البقدونس، يتقطر من سيقانها وورقها زيت أخضر بهاري، ومن بذورها زيت قريب من الكراوية.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: where dill is native",
+    "https://api.gbif.org/v1/species/206529866/distributions?limit=200"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Dill Seed Oil",
+    "https://arctanderonline.com/material/ARC-0152"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Dill Weed Oil",
+    "https://arctanderonline.com/material/ARC-0153"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/dill.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Anethum graveolens",
+   "part": "السيقان والورق، والبذور",
+   "origin": "من السعودية وعُمان وإيران إلى شمال أفريقيا",
    "steps": [],
    "src": []
   }
@@ -3374,6 +3598,32 @@
    "sci": "Cuminum cyminum",
    "part": "الثمرة الناشفة",
    "origin": "من العراق لين أفغانستان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "caraway",
+  "t": "الكراوية",
+  "lat": "Caraway",
+  "d": "بهار من عايلة البقدونس، يتقطر من حبوبه زيت بهاري ونعناعي عطّر صابون الإنجليز.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Carum carvi",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839677-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Caraway Oil",
+    "https://arctanderonline.com/material/ARC-0079"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/caraway.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Carum carvi",
+   "part": "الحبوب (ثمرة ناشفة)",
+   "origin": "المناطق المعتدلة في أوروبا وآسيا",
    "steps": [],
    "src": []
   }
@@ -3612,6 +3862,32 @@
    "sci": "Ocimum basilicum",
    "part": "القمم المزهرة والأوراق",
    "origin": "آسيا المدارية وشبه المدارية لين شمال أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "thyme",
+  "t": "الزعتر",
+  "lat": "Thyme",
+  "d": "شجيرة صغيرة من عائلة النعناع موطنها جنوب غرب أوروبا، يتقطّر منها زيت عشبي حاد.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Thymus vulgaris",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461765-1"
+   ],
+   [
+    "ScenTree (perfumery database): Thyme oil (red)",
+    "https://www.scentree.co/en/Thyme_oil_(red).html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/thyme.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Thymus vulgaris",
+   "part": "الورق",
+   "origin": "إسبانيا وفرنسا وإيطاليا",
    "steps": [],
    "src": []
   }
@@ -4053,6 +4329,32 @@
   }
  },
  {
+  "id": "wormwood",
+  "t": "الأفسنتين",
+  "lat": "Wormwood",
+  "d": "عشبة رمادية مرّة من جنس الشيح، يتقطر منها زيت عشبي أخضر، ولونه أحيانًا أزرق.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia absinthium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300106-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Wormwood Oil",
+    "https://arctanderonline.com/material/ARC-0517"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/wormwood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia absinthium",
+   "part": "الورق وأطراف الغصون المزهرة",
+   "origin": "أوروبا وشمال أفريقيا وأجزاء من آسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "davana",
   "t": "الدافانا",
   "lat": "Davana",
@@ -4269,6 +4571,32 @@
   }
  },
  {
+  "id": "marigold",
+  "t": "القطيفة",
+  "lat": "Wild marigold",
+  "d": "نبتة برية من أمريكا الجنوبية، يتقطر منها زيت عشبي فاكهي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Tagetes minuta",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252132-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tagetes Absolute and Tagetes Oil",
+    "https://arctanderonline.com/material/ARC-0474"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/marigold.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tagetes minuta",
+   "part": "النبتة المزهرة",
+   "origin": "أمريكا الجنوبية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "immortelle",
   "t": "الإيمورتيل",
   "lat": "Immortelle",
@@ -4351,6 +4679,32 @@
   }
  },
  {
+  "id": "celery-seed",
+  "t": "بذور الكرفس",
+  "lat": "Celery seed",
+  "d": "زيت دافي وحلو فيه بهار، يتقطر من بذور الكرفس، وقليل منه يكفي العطر.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Celery Seed Oil",
+    "https://arctanderonline.com/material/ARC-0101"
+   ],
+   [
+    "ScenTree (perfumery database): Celery seed oil",
+    "https://www.scentree.co/en/Celery_seed_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/celery-seed.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Apium graveolens",
+   "part": "البذور",
+   "origin": "من شمال أفريقيا وأوروبا إلى غرب الهمالايا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "angelica-root",
   "t": "جذر الأنجليكا",
   "lat": "Angelica root",
@@ -4394,6 +4748,32 @@
    "sci": "Chrysopogon zizanioides",
    "part": "الجذور",
    "origin": "من شمال شرق الهند إلى الهند الصينية، ويُزرع في هايتي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "vetiveryl-acetate",
+  "t": "أسيتات الفيتيفيريل",
+  "lat": "Vetiveryl acetate",
+  "d": "مادة نصها طبيعي ونصها مصنّع، من زيت جذور الفيتيفر. ريحتها خشبية حلوة وناشفة، وأنعم من الزيت.",
+  "src": [
+   [
+    "ScenTree: Vetiveryl acetate",
+    "https://www.scentree.co/en/Vetiveryl_acetate.html"
+   ],
+   [
+    "EU Scientific Committee on Consumer Safety (2019), Acetylated Vetiver Oil, SCCS/1599/18",
+    "https://health.ec.europa.eu/publications/fragrance-ingredient-acetylated-vetiver-oil-avo-submission-iii_en"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vetiveryl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acetylated Vetiver Oil",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

@@ -1,0 +1,133 @@
+{
+ "id": "vetiveryl-acetate",
+ "src": [
+  [
+   "Fraterworks: Vetiveryl Acetate 20326",
+   "https://fraterworks.com/products/vetiveryl-acetate-20326"
+  ],
+  [
+   "Première Peau: Vetivert acetate",
+   "https://premierepeau.com/pages/glossary-terms/vetivert-acetate"
+  ],
+  [
+   "EU Scientific Committee on Consumer Safety (2019), Acetylated Vetiver Oil, SCCS/1599/18",
+   "https://health.ec.europa.eu/publications/fragrance-ingredient-acetylated-vetiver-oil-avo-submission-iii_en"
+  ],
+  [
+   "Lipase-catalysed changes in essential oils revealed by GC×GC (2023), open paper",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10184066/"
+  ],
+  [
+   "Tissandié et al. (2018), vetiveryl acetates, Journal of Chromatography A (abstract)",
+   "https://doi.org/10.1016/j.chroma.2018.08.050"
+  ],
+  [
+   "Ouyang et al. (2021), The Smelling Principle of Vetiver Oil, Angewandte Chemie",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7986879/"
+  ],
+  [
+   "NIST Chemistry WebBook: Ziza-6(13)-en-12-yl acetate",
+   "https://webbook.nist.gov/cgi/inchi?ID=R199374&Mask=2000&Units=CAL"
+  ],
+  [
+   "Perfumer's Apprentice: Vetiveryl Acetate",
+   "https://shop.perfumersapprentice.com/p-6245-vetiveryl-acetate.aspx"
+  ],
+  [
+   "DirectPCW: Vetyveryle Acetate",
+   "https://directpcw.com/en/products/vac-1"
+  ],
+  [
+   "ScenTree: Vetiveryl acetate",
+   "https://www.scentree.co/en/Vetiveryl_acetate.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA letter on the 52nd Amendment, 31 August 2026",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "Commission Regulation (EU) 2026/909, official text (Spanish)",
+   "https://www.boe.es/doue/2026/909/L00001-00018.pdf"
+  ]
+ ],
+ "form": [
+  "سائل لزج شوي، بدون لون أو أصفر باهت، من زيت جذور الفيتيفر بعد ما يتفاعل مع حمض الخل أو قريبه",
+  "A slightly thick liquid, colourless to pale yellow, from vetiver root oil reacted with acetic acid or a close relative"
+ ],
+ "layers": null,
+ "lasting": [
+  "طويلة. Fraterworks يقول أكثر من 360 ساعة على شريط الشم، [1] وPremière Peau تقول 357 ساعة وهي مركّزة 100٪. [2] الأول محل يبيعها والثانية دار عطور، وما لقينا رقم على البشرة.",
+  "Long. Fraterworks says more than 360 hours on a blotter; [1] Première Peau says 357 hours at 100% strength. [2] The first is a seller, the second a perfume house; we found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الخوسيميل",
+    "Khusimyl acetate"
+   ],
+   "f": "C17H26O2",
+   "smiles": "C=C1C2CCC(COC(C)=O)C23CCC(C3)C1(C)C",
+   "d": [
+    "من أكثر المواد فيها: معدلها قرابة 14٪ في 18 عينة. [3] اخترناها للكمية مو للريحة، لأن الإسترات الرئيسية اللي تتكوّن في الزيت أغلبها بدون ريحة تقريبًا. والإستر هو اللي يطلع من تفاعل كحول مع حمض. [4]",
+    "One of its most plentiful compounds, averaging about 14% across 18 samples. [3] We chose it for quantity, not smell: most of the main esters formed in the oil are close to odourless. An ester is what forms when an alcohol reacts with an acid. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 40.7,152.7 L 64.8,125.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 44.6,156.2 L 68.7,128.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 65.8,128.3 L 100.0,135.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 100.0,135.2 L 117.7,165.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 117.7,165.3 L 151.8,157.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 151.8,157.7 L 155.1,122.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 155.1,122.9 L 185.2,105.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 185.2,105.2 L 209.9,119.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 221.2,119.0 L 245.6,104.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.6,104.6 L 276.0,121.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 248.2,106.1 L 247.9,75.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 243.0,106.1 L 242.7,76.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-11' d='M 155.1,122.9 L 123.1,109.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 123.1,109.0 L 137.0,77.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 137.0,77.0 L 110.8,53.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 110.8,53.9 L 80.7,71.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 80.7,71.7 L 88.3,105.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-14 atom-16' d='M 80.7,71.7 L 54.7,95.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-17' d='M 54.7,95.2 L 24.0,111.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-16 atom-18' d='M 54.7,95.2 L 32.9,67.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-16 atom-1' d='M 54.7,95.2 L 65.8,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-19 atom-11 atom-2' d='M 123.1,109.0 L 100.0,135.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-20 atom-15 atom-11' d='M 88.3,105.7 L 123.1,109.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 67.5,128.6 L 65.8,128.3 L 65.2,126.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 116.8,163.8 L 117.7,165.3 L 119.4,164.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 150.1,158.1 L 151.8,157.7 L 152.0,155.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 183.6,106.1 L 185.2,105.2 L 186.4,105.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.4,105.3 L 245.6,104.6 L 247.1,105.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.3,78.6 L 137.0,77.0 L 135.6,75.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 112.1,55.1 L 110.8,53.9 L 109.3,54.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 87.9,104.0 L 88.3,105.7 L 90.1,105.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 211.0 122.4\nQ 211.0 120.0, 212.2 118.7\nQ 213.4 117.3, 215.5 117.3\nQ 217.7 117.3, 218.9 118.7\nQ 220.1 120.0, 220.1 122.4\nQ 220.1 124.8, 218.9 126.1\nQ 217.7 127.5, 215.5 127.5\nQ 213.4 127.5, 212.2 126.1\nQ 211.0 124.8, 211.0 122.4\nM 215.5 126.4\nQ 217.1 126.4, 217.9 125.4\nQ 218.7 124.3, 218.7 122.4\nQ 218.7 120.4, 217.9 119.4\nQ 217.1 118.4, 215.5 118.4\nQ 214.0 118.4, 213.2 119.4\nQ 212.4 120.4, 212.4 122.4\nQ 212.4 124.3, 213.2 125.4\nQ 214.0 126.4, 215.5 126.4\n' fill='currentColor'/>\n<path class='atom-10' d='M 240.7 69.7\nQ 240.7 67.3, 241.9 66.0\nQ 243.1 64.7, 245.3 64.7\nQ 247.4 64.7, 248.6 66.0\nQ 249.8 67.3, 249.8 69.7\nQ 249.8 72.1, 248.6 73.5\nQ 247.4 74.8, 245.3 74.8\nQ 243.1 74.8, 241.9 73.5\nQ 240.7 72.1, 240.7 69.7\nM 245.3 73.7\nQ 246.8 73.7, 247.6 72.7\nQ 248.4 71.7, 248.4 69.7\nQ 248.4 67.8, 247.6 66.8\nQ 246.8 65.8, 245.3 65.8\nQ 243.7 65.8, 242.9 66.8\nQ 242.1 67.7, 242.1 69.7\nQ 242.1 71.7, 242.9 72.7\nQ 243.7 73.7, 245.3 73.7\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الخوسيمون",
+    "Khusimone"
+   ],
+   "f": "C14H20O",
+   "smiles": null,
+   "d": [
+    "جاي من زيت الفيتيفر نفسه، وهو من المواد اللي تعطي المادة ريحتها. وبعد التفاعل يبان طابعه أكثر. [5]",
+    "It comes from the vetiver oil itself and is one of the compounds that give the material its smell. Its character shows more after the reaction. [5]"
+   ],
+   "svg": ""
+  },
+  {
+   "n": [
+    "ألفا وبيتا فيتيفون",
+    "alpha- and beta-Vetivone"
+   ],
+   "f": "C15H22O",
+   "smiles": null,
+   "d": [
+    "المادتين اللي منهم لمحة الجريب فروت في زيت الفيتيفر، ومعهم النوتكاتون. [6] ويبقون في الأسيتات ويبان طابعهم. [5]",
+    "The pair behind the grapefruit touch in vetiver oil, together with nootkatone. [6] They stay in the acetate, where their character comes through. [5]"
+   ],
+   "svg": ""
+  }
+ ],
+ "molnote": [
+  "المادة خليط، فالرسمة لجزيء واحد منها بس. [3] ورسمناه مسطح لأن شكله الفراغي ما تأكد عندنا، والصيغة وترتيب الذرات من NIST. [7]",
+  "The material is a mixture, so the drawing shows only one of its molecules. [3] It is drawn flat because we could not confirm its spatial form; the formula and atom order follow NIST. [7]"
+ ],
+ "price": {
+  "fig": "$468 / €1,780",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو واحد عند بائعين. Perfumer's Apprentice بـ468 دولار، وما يذكر الضريبة. [8] وDirectPCW بـ1,780 يورو شامل الضريبة، والطلب عنده مسبق ويقول إنه ينشحن في يناير. [9] الفرق كبير، والصفحتين ما يوضحون الجودة.",
+   "List price of a 1 kg pack from two sellers. Perfumer's Apprentice, $468, tax not mentioned; [8] DirectPCW, €1,780 including tax, on pre-order and said to ship in January. [9] The gap is wide, and neither page states the grade."
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "Perfumer's Apprentice",
+   "DirectPCW"
+  ]
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: المادة وهي مركّزة ممكن تهيّج الجلد والعين وتسبب حساسية، [10] فلها نسبة صغيرة محددة في المنتج الجاهز. واللجنة العلمية الأوروبية تعتبرها آمنة ضمن هالنسب إذا انضاف لها 1٪ ألفا توكوفيرول، وهو مضاد أكسدة. [3]\nحد IFRA 0.9٪ من العطر الجاهز، بسبب حساسية الجلد وأثرها على الجسم بشكل عام. [11] ورسالتها في 31 أغسطس 2026 تقترح نفس الإضافة كشرط وقت التصنيع. [12]\nولائحة الاتحاد الأوروبي 2026/909 تحط نفس الحد للعطور، و0.05٪ للمكياج ومزيلات العرق، و0.1٪ لباقي اللي يبقى على البشرة، و0.2٪ للي ينغسل، وتشترط يكون في المادة الخام 1٪ ألفا توكوفيرول. المنتج المخالف ما ينزل السوق من 1 يناير 2027، وما ينباع من 1 يوليو 2028. [13]",
+  "These lines concern perfume and cosmetics: in concentrated form the material may irritate skin and eyes and cause allergy, [10] so only a small set share is allowed in the finished product. The EU scientific committee considers it safe within those shares when 1% alpha-tocopherol, an antioxidant, is added. [3]\nThe limit set by IFRA is 0.9% of the finished perfume, because of skin allergy and effects on the body as a whole. [11] Its letter of 31 August 2026 proposes the same addition as a condition at production. [12]\nEU Regulation 2026/909 sets the same limit for perfumes, 0.05% for make-up and deodorants, 0.1% for other leave-on products and 0.2% for rinse-off ones, and requires the raw material to contain 1% alpha-tocopherol. Non-compliant products may not be placed on the market from 1 January 2027, nor sold from 1 July 2028. [13]"
+ ]
+}

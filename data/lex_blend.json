@@ -1294,5 +1294,131 @@
    "خنفسا ترشني، وتلقاني في ريحة الليتشي",
    "A beetle sprays me; lychee carries me"
   ]
+ },
+ {
+  "id": "nerol",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ملح يمسك توأمي ويتركني",
+   "A salt grips my twin and leaves me"
+  ]
+ },
+ {
+  "id": "citronellal",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "نمل أصفر ينادي ربعه بريحتي",
+   "Yellow ants use me to call for help"
+  ]
+ },
+ {
+  "id": "geranyl-acetate",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ذكر ذبابة الفاكهة يتعطّر فيني",
+   "The male fruit fly wears me as perfume"
+  ]
+ },
+ {
+  "id": "champaca",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرة صفراء تنلبس عقود في أعراس تعز",
+   "A yellow flower worn in necklaces at weddings in Taiz"
+  ]
+ },
+ {
+  "id": "frangipani",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "أوعد الفراش بالرحيق، وما عندي رحيق",
+   "I promise moths nectar and have none"
+  ]
+ },
+ {
+  "id": "broom",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "زهري أصفر، وأغصاني صارت مكانس وقماش",
+   "Yellow flowers; my stems became cloth"
+  ]
+ },
+ {
+  "id": "marigold",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "خففني كثير، وتلقى التفاح في ريحتي",
+   "Dilute me heavily and you will find apple"
+  ]
+ },
+ {
+  "id": "anise",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي نبّهت سوّاق القطار إن محركه حمى",
+   "My smell told train drivers something was overheating"
+  ]
+ },
+ {
+  "id": "thyme",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "سمكة نهرية أخذت اسمها من ريحتي",
+   "A river fish was named after my smell"
+  ]
+ },
+ {
+  "id": "vetiveryl-acetate",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "نصها من جذر عشبة ونصها من المصنع",
+   "Half grass root, half factory"
+  ]
+ },
+ {
+  "id": "wormwood",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "عشبة رمادية، وزيتي أزرق في جازان",
+   "Grey herb, blue oil in Jazan"
+  ]
+ },
+ {
+  "id": "dill",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "بذوري عند العطار اسمها على عين حشرة",
+   "My seeds are named after an insect's eye"
+  ]
+ },
+ {
+  "id": "celery-seed",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "دافية مثل الشوربة، وقليلي يكفي العطر",
+   "Warm as soup, and a trace is enough"
+  ]
+ },
+ {
+  "id": "caraway",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "توأمي نعناع، وريحتي عطّرت الصابون",
+   "My twin is mint; I scented soap"
+  ]
  }
 ]

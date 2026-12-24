@@ -1779,6 +1779,66 @@
   }
  },
  {
+  "id": "geranyl-acetate",
+  "t": "Geranyl acetate",
+  "lat": "أسيتات الجيرانيل",
+  "d": "A sweet rose smell with fruit, made from geraniol and found in rose and palmarosa.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 1430, full text at archive.org",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "ScenTree (perfumery database): Geranyl acetate",
+    "https://www.scentree.co/en/Geranyl_acetate.html"
+   ],
+   [
+    "ChEBI (European Bioinformatics Institute): geranyl acetate",
+    "https://www.ebi.ac.uk/chebi/CHEBI:5331"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/geranyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2E)-3,7-dimethylocta-2,6-dienyl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nerol",
+  "t": "Nerol",
+  "lat": "النيرول",
+  "d": "A compound that smells of rose close to orange blossom, found in Taif rose oil: the twin of geraniol.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Nerol",
+    "https://www.scentree.co/en/Nerol.html"
+   ],
+   [
+    "The composition of Taif rose oil, Journal of Essential Oil Research 25 (2013) (abstract)",
+    "https://avesis.anadolu.edu.tr/yayin/90fc24a3-b3c9-45ef-86c4-71db278cae53/the-composition-of-taif-rose-oil"
+   ],
+   [
+    "Gildemeister and Hoffmann, The Volatile Oils, vol. 1: Nerol",
+    "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol1/Nerol.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nerol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2Z)-3,7-Dimethylocta-2,6-dien-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "eugenol",
   "t": "Eugenol",
   "lat": "الأوجينول",
@@ -1862,6 +1922,36 @@
    "cr": "",
    "crl": "",
    "sci": "3,7-Dimethyloct-6-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "citronellal",
+  "t": "Citronellal",
+  "lat": "السيترونيلال",
+  "d": "A compound with a green lemon smell, found in makrut lime leaves and citronella oil, from which menthol is made.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Citronellal",
+    "https://www.scentree.co/en/Citronellal.html"
+   ],
+   [
+    "Dylong et al. (2022), Synthesis of (-)-menthol: industrial routes, Flavour and Fragrance Journal",
+    "https://d-nb.info/1264222858/34"
+   ],
+   [
+    "Michael Raupp, University of Maryland (2020): Citronella ants, Bug of the Week",
+    "https://bugoftheweek.com/blog/2020/1/6/a-surprise-visit-from-my-ants-citronella-ants-lasius-sp"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citronellal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-Dimethyloct-6-enal",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2341,6 +2431,32 @@
   }
  },
  {
+  "id": "champaca",
+  "t": "Champaca",
+  "lat": "الشمبكا",
+  "d": "A tree of the magnolia family whose yellow flowers give an absolute that is dry, floral and warm like fine tea.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Magnolia champaca",
+    "https://api.gbif.org/v1/species/207255838"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Champaca Absolute",
+    "https://arctanderonline.com/material/ARC-0108"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/champaca.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Magnolia champaca",
+   "part": "The flowers",
+   "origin": "Southern India to south-central China and the Lesser Sunda Islands",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cananga",
   "t": "Cananga",
   "lat": "الكانانغا",
@@ -2419,6 +2535,32 @@
   }
  },
  {
+  "id": "broom",
+  "t": "Broom",
+  "lat": "الوزال",
+  "d": "A Mediterranean shrub whose yellow flowers give an extract between honey and hay.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Spartium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:23582-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Broom Absolute",
+    "https://arctanderonline.com/material/ARC-0059"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/broom.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Spartium junceum",
+   "part": "Flowers",
+   "origin": "Southern Europe to Lebanon and Syria",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "tuberose",
   "t": "Tuberose",
   "lat": "التوبيروز",
@@ -2440,6 +2582,32 @@
    "sci": "Polianthes tuberosa",
    "part": "Flowers",
    "origin": "India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "frangipani",
+  "t": "Frangipani",
+  "lat": "الياسمين الهندي",
+  "d": "Flowers of the plumeria tree, native to tropical America, extracted into a sweet white-floral absolute.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Frangipani absolute",
+    "https://www.scentree.co/en/Frangipani_absolute.html"
+   ],
+   [
+    "Marner, Oxford Plants 400: Plumeria rubra",
+    "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/OP/Plumeria"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/frangipani.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Plumeria alba, Plumeria rubra",
+   "part": "Flowers",
+   "origin": "Tropical America",
    "steps": [],
    "src": []
   }
@@ -3171,6 +3339,32 @@
   }
  },
  {
+  "id": "anise",
+  "t": "Anise",
+  "lat": "اليانسون",
+  "d": "Seeds of a parsley-family plant, distilled into a sweet, clean-smelling oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pimpinella anisum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:846658-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Anise Oil",
+    "https://arctanderonline.com/material/ARC-0021"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/anise.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pimpinella anisum",
+   "part": "Seeds (fruit)",
+   "origin": "South-east Türkiye to the central Levant, and Cyprus",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "fennel",
   "t": "Fennel",
   "lat": "الشمر",
@@ -3192,6 +3386,36 @@
    "sci": "Foeniculum vulgare",
    "part": "Seeds (fruits)",
    "origin": "The Mediterranean to Ethiopia and western Nepal",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "dill",
+  "t": "Dill",
+  "lat": "الشبت",
+  "d": "A herb of the parsley family. Its stalks and leaves give a green, spicy oil, and its seeds one close to caraway.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: where dill is native",
+    "https://api.gbif.org/v1/species/206529866/distributions?limit=200"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Dill Seed Oil",
+    "https://arctanderonline.com/material/ARC-0152"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Dill Weed Oil",
+    "https://arctanderonline.com/material/ARC-0153"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/dill.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Anethum graveolens",
+   "part": "Stalks and leaves, and the seeds",
+   "origin": "Saudi Arabia, Oman and Iran to North Africa",
    "steps": [],
    "src": []
   }
@@ -3374,6 +3598,32 @@
    "sci": "Cuminum cyminum",
    "part": "Dried fruit",
    "origin": "Iraq to Afghanistan",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "caraway",
+  "t": "Caraway",
+  "lat": "الكراوية",
+  "d": "A parsley-family spice whose seeds give a spicy, minty oil that once scented English soap.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Carum carvi",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839677-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Caraway Oil",
+    "https://arctanderonline.com/material/ARC-0079"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/caraway.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Carum carvi",
+   "part": "Seeds (dried fruit)",
+   "origin": "Temperate Europe and Asia",
    "steps": [],
    "src": []
   }
@@ -3612,6 +3862,32 @@
    "sci": "Ocimum basilicum",
    "part": "Flowering tops and leaves",
    "origin": "Tropical and subtropical Asia to northern Australia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "thyme",
+  "t": "Thyme",
+  "lat": "الزعتر",
+  "d": "A small shrub of the mint family from south-west Europe, distilled into a sharp, herbal oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Thymus vulgaris",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461765-1"
+   ],
+   [
+    "ScenTree (perfumery database): Thyme oil (red)",
+    "https://www.scentree.co/en/Thyme_oil_(red).html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/thyme.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Thymus vulgaris",
+   "part": "Leaves",
+   "origin": "Spain, France and Italy",
    "steps": [],
    "src": []
   }
@@ -4053,6 +4329,32 @@
   }
  },
  {
+  "id": "wormwood",
+  "t": "Wormwood",
+  "lat": "الأفسنتين",
+  "d": "A bitter grey herb of the genus Artemisia, distilled into a green herbal oil that is sometimes blue.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia absinthium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300106-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Wormwood Oil",
+    "https://arctanderonline.com/material/ARC-0517"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/wormwood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia absinthium",
+   "part": "Leaves and flowering tops",
+   "origin": "Europe, North Africa and parts of Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "davana",
   "t": "Davana",
   "lat": "الدافانا",
@@ -4269,6 +4571,32 @@
   }
  },
  {
+  "id": "marigold",
+  "t": "Wild marigold",
+  "lat": "القطيفة",
+  "d": "A wild plant from South America, distilled into a herbal, fruity oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Tagetes minuta",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252132-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tagetes Absolute and Tagetes Oil",
+    "https://arctanderonline.com/material/ARC-0474"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/marigold.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tagetes minuta",
+   "part": "Flowering plant",
+   "origin": "South America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "immortelle",
   "t": "Immortelle",
   "lat": "الإيمورتيل",
@@ -4351,6 +4679,32 @@
   }
  },
  {
+  "id": "celery-seed",
+  "t": "Celery seed",
+  "lat": "بذور الكرفس",
+  "d": "A warm, sweet, spicy oil distilled from celery seeds; a trace is enough in a perfume.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Celery Seed Oil",
+    "https://arctanderonline.com/material/ARC-0101"
+   ],
+   [
+    "ScenTree (perfumery database): Celery seed oil",
+    "https://www.scentree.co/en/Celery_seed_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/celery-seed.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Apium graveolens",
+   "part": "Seeds",
+   "origin": "North Africa and Europe to the western Himalaya",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "angelica-root",
   "t": "Angelica root",
   "lat": "جذر الأنجليكا",
@@ -4394,6 +4748,32 @@
    "sci": "Chrysopogon zizanioides",
    "part": "Roots",
    "origin": "North-east India to Indochina, grown in Haiti",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "vetiveryl-acetate",
+  "t": "Vetiveryl acetate",
+  "lat": "Vetiveryl acetate",
+  "d": "A part-natural, part-synthetic material made from vetiver root oil, with a sweet, dry, woody smell softer than the oil.",
+  "src": [
+   [
+    "ScenTree: Vetiveryl acetate",
+    "https://www.scentree.co/en/Vetiveryl_acetate.html"
+   ],
+   [
+    "EU Scientific Committee on Consumer Safety (2019), Acetylated Vetiver Oil, SCCS/1599/18",
+    "https://health.ec.europa.eu/publications/fragrance-ingredient-acetylated-vetiver-oil-avo-submission-iii_en"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vetiveryl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acetylated Vetiver Oil",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
