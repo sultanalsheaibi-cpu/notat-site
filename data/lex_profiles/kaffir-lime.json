@@ -1,0 +1,114 @@
+{
+ "id": "kaffir-lime",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Combava Petitgrain Oil",
+   "https://arctanderonline.com/material/ARC-0129"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Kaffir Lime",
+   "https://premierepeau.com/pages/glossary-terms/kaffir-lime"
+  ],
+  [
+   "Première Peau (perfume house), Arabic glossary: makrut lime",
+   "https://premierepeau.com/ar/pages/glossary-terms/kaffir-lime"
+  ],
+  [
+   "University of California, Riverside, Citrus Variety Collection: Citrus hystrix",
+   "https://citrusvariety.ucr.edu/crc2454"
+  ],
+  [
+   "Leaf oils of four citrus trees compared, Plants 12 (2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9823843"
+  ],
+  [
+   "Lubinska-Szczygeł et al. (2018), Kaffir lime peel and pulp, Industrial Crops and Products 120",
+   "https://medicine.ekmd.huji.ac.il/en/research/shelag/Publications/2018%20Industrial%20crops%20and%20products.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Farooq et al. (2018), drying of kaffir lime leaves, Annals of the University Dunarea de Jos of Galati, Food Technology 42",
+   "https://gup.ugal.ro/ugaljournals/index.php/food/article/download/1132/954"
+  ]
+ ],
+ "form": [
+  "زيت الورق المقطّر بالبخار",
+  "Steam-distilled leaf oil"
+ ],
+ "layers": {
+  "top": [
+   "دار العطور Première Peau تقول إن أول ما تشمه من الزيت منعش وأخضر، بين الليمون الأصفر والأخضر. [2]",
+   "The perfume house Première Peau finds the opening of the oil fresh and green, between lemon and lime. [2]"
+  ],
+  "heart": [
+   "وبعد كم ساعة تصير الريحة ورقية، وتقرب من اليوكالبتوس الليموني، على كلام نفس الدار. [2]",
+   "After a few hours it turns leafy and close to lemon eucalyptus, says the same house. [2]"
+  ],
+  "base": [
+   "واللي يبقى في الآخر حلو وقريب من الورد. [2] وكلام الدار يشبه وصف أركتاندر، صاحب مرجع مواد العطور، من 1960، فما نعتبره شهادة ثانية. [1]",
+   "What is left at the end is sweet and close to rose. [2] The house's wording is close to that of Arctander, author of a perfume materials reference, in 1960, so we do not count it as a second opinion. [1]"
+  ]
+ },
+ "lasting": [
+  "قرابة 24 ساعة على ورقة الشم، حسب الصفحة العربية لدار Première Peau. [3] بس صفحتها الإنجليزية ما فيها رقم، وتوصف ريحة تبقى أيام، [2] فخذ الرقم بحذر.",
+  "About 24 hours on a smelling strip, according to the Arabic page of Première Peau. [3] But its English page gives no figure and describes a smell that lasts for days, [2] so take the number with care."
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "الورقة مليانة نقط شفافة تبان مع الضوء، وتفوح إذا انهرست. وعنقها عريض كأنه ورقة ثانية. [4] وباحثين في تايلند يوصفون ريحة الورق بأنها حمضية وقوية جدًا. [10]",
+   "The leaf is full of clear dots that show against the light, and it is fragrant when bruised. Its stalk is broad, like a second leaf. [4] Researchers in Thailand describe the leaf's smell as very strong and citrus-like. [10]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "السيترونيلال",
+    "Citronellal"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(CCC=C(C)C)CC=O",
+   "d": [
+    "أكثر مادة في زيت الورق: 77.7٪ في عينة من ماليزيا. [5] ومن أهم ثلاث مواد في نكهة الورق، حسب دراسة من 2013 نقلتها ورقة ثانية. [6]",
+    "The most abundant compound in the leaf oil: 77.7% in a sample from Malaysia. [5] Also one of the three that matter most to the leaf's flavour, according to a 2013 study that a later paper cites. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,27.1 L 237.7,57.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 237.7,57.8 L 192.0,39.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 192.0,39.9 L 153.7,70.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 153.7,70.5 L 108.0,52.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 108.0,52.7 L 69.7,83.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 109.3,61.1 L 77.6,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 69.7,83.3 L 24.0,65.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 69.7,83.3 L 77.1,131.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-1 atom-8' d='M 237.7,57.8 L 245.1,106.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.1,106.3 L 206.8,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 206.8,136.9 L 212.8,176.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 214.7,140.0 L 220.1,175.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.3,40.8 L 192.0,39.9 L 190.1,41.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.6,69.0 L 153.7,70.5 L 151.4,69.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.3,53.6 L 108.0,52.7 L 106.1,54.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.7,103.8 L 245.1,106.3 L 243.2,107.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 208.7,135.4 L 206.8,136.9 L 207.1,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 211.4 184.9\nQ 211.4 181.5, 213.1 179.7\nQ 214.7 177.8, 217.8 177.8\nQ 220.9 177.8, 222.5 179.7\nQ 224.2 181.5, 224.2 184.9\nQ 224.2 188.3, 222.5 190.2\nQ 220.8 192.1, 217.8 192.1\nQ 214.7 192.1, 213.1 190.2\nQ 211.4 188.3, 211.4 184.9\nM 217.8 190.5\nQ 219.9 190.5, 221.0 189.1\nQ 222.2 187.7, 222.2 184.9\nQ 222.2 182.2, 221.0 180.8\nQ 219.9 179.4, 217.8 179.4\nQ 215.7 179.4, 214.5 180.8\nQ 213.4 182.1, 213.4 184.9\nQ 213.4 187.7, 214.5 189.1\nQ 215.7 190.5, 217.8 190.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(C)=CCCC(C)(O)C=C",
+   "d": [
+    "وحدة من الثلاث المهمة في نكهة الورق، [6] مع إن كميته أقل بكثير من السيترونيلال. [5]",
+    "Another of the same three key compounds in the leaf's flavour, [6] though there is far less of it than citronellal. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-8' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المادة الثالثة المهمة في نكهة الورق هي الليمونين، [6] مع إنه شبه غايب عن الزيت اللي انفحص في 2022. [5] ونتيجة 2013 قريناها منقولة في ورقة من 2018، مو من الدراسة نفسها.",
+  "The third compound that matters to the leaf's flavour is limonene, [6] though that is nearly absent from the oil tested in 2022. [5] We read the 2013 result as cited in a 2018 paper, not in the study itself."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر عن العطور ومستحضرات التجميل، مو عن الطبخ. المادة الأساسية في الزيت، السيترونيلال، ممكن تسبب حساسية في الجلد، عشان كذا IFRA تحط لها حد في أغلب المنتجات. [7]\nالزيت نفسه ما لقيناه باسمه في معايير IFRA، التعديل 51. والسيترونيلال حده 0.49٪ من العطر الجاهز (الفئة 4 عندهم، يعني العطور اللي تنرش على البشرة). [7] وفي عينة زيت كان فيها 77.7٪ منه، [5] يعني الحد يوصل عند قرابة 0.63٪ من هالزيت في العطر الجاهز، وهذا حسابنا.\nوإذا كان في العطر زيوت حمضيات فيها فيوروكومارين، وهي مواد تتفاعل مع الشمس على الجلد، فمجموع البيرغابتين، وهو واحد من هالمواد، ما يتعدى 0.0015٪ في المنتجات اللي تبقى على جلد يتعرض للشمس. واللي ينغسل ما يشمله هالحد. [7]\nالاتحاد الأوروبي: الزيت والسيترونيلال ما لقيناهم في اللائحة. بس في الزيت مواد ثانية لها حكم، منها اللينالول والليمونين والسيترونيلول (مادة ثانية اسمها قريب من السيترونيلال)، [5] لازم تنكتب أسماؤها على العبوة إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8]\nالسعودية: اللينالول والليمونين والسيترونيلول في قائمة المواد المقيّدة عند هيئة الغذاء والدواء. وما لقينا الزيت باسمه في الصفحات اللي انفتحت لنا من قوائمها، بنسخة 22 ديسمبر 2026. [9]",
+  "These lines are about perfume and cosmetics, not cooking. Citronellal, the main compound in the oil, can cause skin allergy, so IFRA sets a limit for it in most kinds of product. [7]\nWe did not find the oil by name in the IFRA Standards, 51st Amendment. Citronellal is limited to 0.49% of the finished fragrance (their category 4, perfumes sprayed on skin). [7] One oil sample held 77.7% of it, [5] so by our own sum the limit is reached at about 0.63% of that oil in the finished perfume.\nIf a perfume holds citrus oils with furocoumarins, compounds that react with sunlight on skin, total bergapten, one of them, must not exceed 0.0015% in products left on skin exposed to the sun. Rinse-off products are outside this limit. [7]\nEuropean Union: we did not find the oil or citronellal in the regulation. Some other compounds in the oil, including linalool, limonene and citronellol (a different compound with a similar name), [5] must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [8]\nSaudi Arabia: linalool, limonene and citronellol are on the Saudi Food and Drug Authority's restricted list. We did not find the oil by name in the pages of its lists we could open, in the copy dated 22 December 2026. [9]"
+ ]
+}

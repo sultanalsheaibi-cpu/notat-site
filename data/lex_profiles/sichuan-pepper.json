@@ -1,0 +1,124 @@
+{
+ "id": "sichuan-pepper",
+ "src": [
+  [
+   "IFF LMR (perfumery house): Pepper Sichuan CO2 extract",
+   "https://www.iff.com/scent/lmr-compendium/pepper-sichuan-co2-extract/"
+  ],
+  [
+   "Robertet (perfumery house): Sichuan pepper absolute CO2 extract",
+   "https://matieres-premieres.robertet.com/sichuan-pepper-absolute-co2-extract"
+  ],
+  [
+   "dsm-firmenich (perfumery house): Pepper Sichuan SFE 974611",
+   "https://studio.dsm-firmenich.com/product/pepper-sichuan-sfe-pe-974611"
+  ],
+  [
+   "Scentspiracy (seller): Sichuan Pepper CO2 Absolute",
+   "https://www.scentspiracy.com/fragrance-ingredients/p/sichuan-pepper-sfe-oil"
+  ],
+  [
+   "Gernot Katzer's Spice Pages: Sichuan pepper",
+   "http://gernot-katzers-spice-pages.com/engl/Zant_pip.html"
+  ],
+  [
+   "Seasonal changes of volatile compounds in Zanthoxylum bungeanum 'Hanyuan' fruit, BMC Plant Biology (2025)",
+   "https://link.springer.com/article/10.1186/s12870-025-07878-9"
+  ],
+  [
+   "Characterization of the potent odorants in Zanthoxylum armatum pericarp oil (2020), Food Chemistry (abstract)",
+   "https://doi.org/10.1016/j.foodchem.2020.126564"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مستخلص القشرة بثاني أكسيد الكربون المضغوط (CO2)، من الصين",
+  "CO2 extract of the husks, from China"
+ ],
+ "layers": {
+  "top": [
+   "يفتح مثل قشر الليمون، ومعه حلاوة القريب فروت، على كلام متجر Scentspiracy. [4] ودار Robertet تشم في المستخلص برغموت ويوسفي. [2]",
+   "It opens like lemon peel with a sweet touch of grapefruit, according to the shop Scentspiracy. [4] The house Robertet finds bergamot and mandarin in the extract. [2]"
+  ],
+  "heart": [
+   "بعدها يطلع البهار، أخضر ومفلفل، على كلام المتجر نفسه. [4]",
+   "Then the spice comes through, green and peppery, according to Scentspiracy. [4]"
+  ],
+  "base": [
+   "وآخر شي تبقى لمحة معدنية ومرّة، ومعها شوي ريحة حيوانية، على كلام Scentspiracy. [4] والمعدنية ذكرتها دار dsm-firmenich بعد، وتقول إنها تعطي إحساس بالوخز. [3]",
+   "What stays is metallic and bitter with a slight animal touch, according to Scentspiracy. [4] The house dsm-firmenich also names the metallic effect and says it gives a tingling sensation. [3]"
+  ]
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "القشرة",
+   "The husk"
+  ],
+  "d": [
+   "الريحة في قشرة الحبة، مو في البذرة السودا اللي داخلها. [5] وفي دراسة صينية قطّروا الزيت من القشور لحالها. [6] إلا النوع الأخضر (Zanthoxylum schinifolium)، بذرته عطرية بعد. [5]",
+   "The smell is in the husk, not in the black seed inside. [5] In a Chinese study the oil was distilled from the husks alone. [6] The green species, Zanthoxylum schinifolium, is the exception, with a fragrant seed too. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "ريحتها قريبة من البرغموت واللافندر، وكان لها أكبر تأثير على ريحة الزيت في دراسة على النوع الأحمر من الصين. [6] وتصدّرت بعد في دراسة على نوع قريب منه (Zanthoxylum armatum)، استخدموا فيها الأجهزة والأنف. [7]",
+    "It smells close to bergamot and lavender, and had the biggest effect on the smell of the oil in a study of the red Chinese species. [6] It also ranked first in a study of a close relative (Zanthoxylum armatum) that used both instruments and the nose. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "أكثر مادة في زيت النوع الأحمر من أول الموسم لآخره، ومن المواد الأساسية في ريحته. [6]",
+    "The most abundant compound in the oil of the red species all season long, and one of the keys to its smell. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 266.4,108.6 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 215.4,108.6 L 189.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.6,108.6 L 185.5,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 189.9,64.5 L 138.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.9,64.5 L 113.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.4,108.6 L 138.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,152.8 L 189.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 113.4,108.6 L 62.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.2,104.8 L 33.6,150.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.8,108.6 L 40.2,154.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 62.4,108.6 L 36.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 189.9,152.8 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 191.2,66.7 L 189.9,64.5 L 187.4,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.5,64.5 L 138.9,64.5 L 137.6,66.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.6,150.6 L 138.9,152.8 L 141.5,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.4,152.8 L 189.9,152.8 L 191.2,150.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 65.0,108.6 L 62.4,108.6 L 61.1,106.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "أسيتات الليناليل",
+    "Linalyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "d": [
+    "تزيد في الزيت كل ما استوت الحبة. [6] ودار IFF تذكرها أول مادة في مستخلصها. [1] دورها في الريحة أصغر من الثنتين اللي فوق. [6]",
+    "It grows in the oil as the fruit ripens. [6] IFF names it first among the components of its extract. [1] Its part in the smell is smaller than that of the two above. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,66.8 L 55.5,90.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.5,90.0 L 91.5,74.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.0,94.1 L 90.7,81.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 91.5,74.4 L 123.0,97.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 123.0,97.6 L 158.9,81.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 158.9,81.9 L 190.5,105.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 190.5,105.2 L 222.0,128.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 190.5,105.2 L 167.2,136.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 167.2,136.8 L 182.9,172.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 174.0,137.5 L 188.3,170.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 190.5,105.2 L 208.5,80.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 220.2,74.4 L 252.7,78.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 249.4,77.7 L 262.7,108.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 254.7,75.3 L 268.1,105.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 252.7,78.1 L 276.0,46.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-1 atom-13' d='M 55.5,90.0 L 51.2,129.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 89.7,75.1 L 91.5,74.4 L 93.1,75.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 121.4,96.5 L 123.0,97.6 L 124.8,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.2,82.7 L 158.9,81.9 L 160.5,83.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.4,135.2 L 167.2,136.8 L 168.0,138.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.1,77.9 L 252.7,78.1 L 253.9,76.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 208.7 73.7\nQ 208.7 71.0, 210.0 69.5\nQ 211.3 68.1, 213.8 68.1\nQ 216.2 68.1, 217.5 69.5\nQ 218.9 71.0, 218.9 73.7\nQ 218.9 76.4, 217.5 77.9\nQ 216.2 79.5, 213.8 79.5\nQ 211.3 79.5, 210.0 77.9\nQ 208.7 76.4, 208.7 73.7\nM 213.8 78.2\nQ 215.5 78.2, 216.4 77.1\nQ 217.3 75.9, 217.3 73.7\nQ 217.3 71.5, 216.4 70.4\nQ 215.5 69.3, 213.8 69.3\nQ 212.1 69.3, 211.2 70.4\nQ 210.2 71.5, 210.2 73.7\nQ 210.2 75.9, 211.2 77.1\nQ 212.1 78.2, 213.8 78.2\n' fill='currentColor'/>\n<path class='atom-11' d='M 263.3 114.0\nQ 263.3 111.3, 264.6 109.9\nQ 265.9 108.4, 268.4 108.4\nQ 270.9 108.4, 272.2 109.9\nQ 273.5 111.3, 273.5 114.0\nQ 273.5 116.7, 272.2 118.2\nQ 270.8 119.8, 268.4 119.8\nQ 266.0 119.8, 264.6 118.2\nQ 263.3 116.7, 263.3 114.0\nM 268.4 118.5\nQ 270.1 118.5, 271.0 117.4\nQ 271.9 116.2, 271.9 114.0\nQ 271.9 111.8, 271.0 110.7\nQ 270.1 109.6, 268.4 109.6\nQ 266.7 109.6, 265.8 110.7\nQ 264.9 111.8, 264.9 114.0\nQ 264.9 116.3, 265.8 117.4\nQ 266.7 118.5, 268.4 118.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "دراسة النوع الأحمر كانت على زيت مقطّر، مو على مستخلص CO2 اللي عند دور العطور، فممكن يختلف الترتيب بينهم. وقوة كل مادة حسبوها حساب، من كميتها ومن أقل كمية يلقطها الأنف. [6] وطبقات الريحة فوق جاية من أكثر من نوع: مستخلص dsm-firmenich [3] وScentspiracy [4] من النوع الأخضر، وRobertet تكتب Zanthoxylum piperitum. [2]",
+  "The study of the red species used a distilled oil, not the CO2 extract the perfumery houses sell, so the order may differ. It worked out the strength of each compound by calculation, from its amount and the least the nose can detect. [6] The scent layers above come from more than one species: the dsm-firmenich [3] and Scentspiracy [4] extracts are from the green one, and Robertet names Zanthoxylum piperitum. [2]"
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو البهار اللي في الأكل. إذا تتحسس من العطور، اقرا المكوّنات على العلبة: الاتحاد الأوروبي يطلب كتابة مواد معيّنة موجودة في زيته، لأن بعض الناس يتحسسون منها. [9]\nفلفل سيتشوان ما لقيناه باسمه ولا بأرقام مستخلصاته في معايير IFRA، التعديل 51. [8] لكن فيه مادتين عليهم مواصفة هناك: اللينالول والليمونين. [6] الزيت اللي فيه كمية كبيرة منهم لازم ما يتأكسد إلا أقل شي ممكن، ومقياسه (رقم البيروكسيد) تحت 20 ملي مول في اللتر. [8]\nومواد ثانية لها حد عند IFRA ينحسب من العطر الجاهز اللي ينرش على الجلد. الجيرانيول، وانذكر في زيت البهار الصيني، [5] حدّه 4.7٪. [8] والسترونيلال، وانلقى في زيت النوع الأحمر، [6] حدّه 0.49٪. [8] والنوع الأخضر انذكر فيه الإستراغول واليوجينول، [5] وحدّهم 0.014٪ و2.5٪. [8]\nالاتحاد الأوروبي يطلب كتابة اللينالول والليمونين وأسيتات الليناليل وأسيتات الجيرانيل والتربينيول والبينين والبيتا كاريوفيلين، وكلها انلقت في زيت النوع الأحمر، [6] ومعها الجيرانيول، واليوجينول والأنيثول اللي انذكروا في النوع الأخضر. [5] ولازم تنكتب إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nوالعشر مواد كلها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [10] أما فلفل سيتشوان نفسه فما لقيناه باسمه في ملاحق النظام الأوروبي [9] ولا في القائمة السعودية. [10]",
+  "These lines concern perfume and cosmetics, not the spice in food. If perfumes give you a reaction, read the ingredients on the box: the European Union requires certain compounds found in its oil to be named there, because some people are allergic to them. [9]\nWe did not find Sichuan pepper, by name or by the CAS numbers of its extracts, in the IFRA Standards, 51st Amendment. [8] Two compounds in it do have a specification there: linalool and limonene. [6] An oil rich in them must be kept from oxidising as far as possible, with a peroxide value below 20 millimoles per litre. [8]\nOther compounds have an IFRA limit, counted as a share of the finished perfume sprayed on skin. Geraniol, reported in oil of the Chinese spice, [5] is limited to 4.7%. [8] Citronellal, found in oil of the red species, [6] is limited to 0.49%. [8] Estragole and eugenol have been reported in the green species, [5] with limits of 0.014% and 2.5%. [8]\nThe EU asks for linalool, limonene, linalyl acetate, geranyl acetate, terpineol, pinene and beta-caryophyllene, all found in oil of the red species, [6] along with geraniol, and the eugenol and anethole reported in the green species, [5] to be named on the label. The threshold is 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nAll ten are on the Saudi Food and Drug Authority's list of restricted substances. [10] Sichuan pepper itself we did not find by name in the annexes of the EU regulation [9] or in the Saudi list. [10]"
+ ]
+}

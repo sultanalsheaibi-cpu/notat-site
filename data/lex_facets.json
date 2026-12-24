@@ -4342,6 +4342,310 @@
    "kind": "natural",
    "alt": "castoreum castorium castoreum absolute castoreum resinoid castoréum castor beaver castor canadensis castor fiber الكاستوريوم كاستوريوم كاستوريم كستوريوم أبسولو الكاستوريوم مستخلص الكاستوريوم جندبادستر الجندبادستر جند بادستر قندس القندس قندز",
    "film": []
+  },
+  "citron": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "press",
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "arabia"
+   ],
+   "land": [
+    "إيطاليا",
+    "Italy"
+   ],
+   "kind": "natural",
+   "alt": "citron cedrat cédrat cedrate cedro cedro oil citrus medica etrog turunj trunj toranj otroj utrujj otruja balang buddha's hand buddhas hand fingered citron finger citron diamante أترج الأترج اترج الاترج أترجة اترجه اترجة ترنج الترنج ترنجه أترنج أطرنج اطرنج الأطرنج كباد الكباد بالنگ سيدرا سيدرات حمضيات 68991-25-3 85085-28-5",
+   "film": []
+  },
+  "kaffir-lime": {
+   "fam": [
+    "citrus",
+    "green"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "africa",
+    "seasia"
+   ],
+   "land": [
+    "مدغشقر وجزر القمر",
+    "Madagascar and the Comoros"
+   ],
+   "kind": "natural",
+   "alt": "makrut lime makrud makroot magrood ma krut kaffir lime kafir lime kafer lime caffre lime keffir lime leaf kaffir lime leaf leech lime porcupine orange mauritius papeda citrus hystrix combava petitgrain combava combava petitgrain limettier hérissé limettier herisse limau purut jeruk purut djerook pooroot juuk purut kabuyaw kabuyao kudala dehi kahpiri dehi krauch soeuch mak khi hut มะกรูด ใบมะกรูด ليمون الكفير ليمون كفير الليمون الكفيري الليمون الكافير ليمور كفير ليمون مكروت الليمون المكروت ليمون الماكروت الليمون التايلاندي ليمون تايلندي كومبافا بيتيغرين كومبافا ورق ليمون الكفير 91771-50-5",
+   "film": []
+  },
+  "stoechas": {
+   "fam": [
+    "herbal",
+    "fruit"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "إسبانيا والبرتغال",
+    "Spain and Portugal"
+   ],
+   "kind": "natural",
+   "alt": "أسطوخودوس الأسطوخودوس اسطوخودوس أسطوخودس اسطوخودس أسطوخوذوس استوخودوس لافندر الأسطوخودوس لافندر إشبيلية لافندر اشبيلية لافندر إسباني لافندر اسباني لافندر الفراشة ustukhudus ustukhuddus stoechas stoechas lavender lavender stoechas stoechas arabica spanish lavender french lavender butterfly lavender topped lavender sticadore seville lavender luisieri luisieri lavender lavandula stoechas lavandula luisieri rosmaninho rosmano 90063-38-0 684214-37-7",
+   "film": []
+  },
+  "bay-laurel": {
+   "fam": [
+    "herbal",
+    "spice"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "المغرب والبلقان",
+    "Morocco and the Balkans"
+   ],
+   "kind": "natural",
+   "alt": "غار الغار ورق غار ورق الغار شجرة الغار زيت الغار زيت ورق الغار دهن الغار رند الرند ورق موسى ورق سيدنا موسى غار نبيل دهمشت دهمست صابون الغار صابون غار صابون حلبي صابون حلب bay laurel laurel bay leaf bay leaves sweet bay true laurel grecian laurel laurel leaf oil laurel oil laurus nobilis laurus laurier laurier noble laurier sauce defne akdeniz defnesi alloro lauro lorbeer δάφνη dafni aleppo soap ghar 8007-48-5 8002-41-3 laural lauris",
+   "film": []
+  },
+  "phenylacetaldehyde": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "phenylacetaldehyde phenyl acetaldehyde phenyl acetic aldehyde phenylacetic aldehyde 2-phenylacetaldehyde benzeneacetaldehyde benzacetaldehyde phenylethanal alpha-toluic aldehyde alpha-tolualdehyde hyacinthin hyacinth aldehyde aldéhyde phénylacétique PAA 122-78-1 فينيل أسيتالدهيد الفينيل أسيتالدهيد فينيل اسيتالدهيد الفينيل اسيتالدهيد فينيل أسيتالديهايد فينيل اسيتالديهايد فينيل أسيتالديهيد فينيل إيثانال فينيل ايثانال بنزين أسيتالدهيد ألفا تولوالدهيد هياسنثين ريحة الهياسنت ريحة العسل",
+   "film": []
+  },
+  "tansy-blue": {
+   "fam": [
+    "herbal",
+    "fruit"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "africa",
+    "med"
+   ],
+   "land": [
+    "المغرب",
+    "Morocco"
+   ],
+   "kind": "natural",
+   "alt": "blue tansy tansy blue tanacetum annuum vogtia annua moroccan blue chamomile camomille bleue du maroc tanaisie bleue tanaisie annuelle blue tansi التانسي الأزرق تانسي ازرق بلو تانسي التناسي الأزرق التناسية الزرقاء البابونج الأزرق المغربي بابونج ازرق مغربي",
+   "film": []
+  },
+  "yarrow": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "بلغاريا",
+    "Bulgaria"
+   ],
+   "kind": "natural",
+   "alt": "yarrow yarow yarro milfoil achillea achilea millefolium blue yarrow common yarrow bloodwort carpenter's weed thousand leaf أخيلية الأخيلية اخيلية أخيليا أخيلية ألفية حزنبل أم الألف ورقة ام الف ورقة قيصوم القيصوم achillée millefeuille mille-feuille schafgarbe milenrama millefoglio civan perçemi civanpercemi بومادران bumadaran الفیہ бял равнец byal ravnets",
+   "film": []
+  },
+  "parsley": {
+   "fam": [
+    "herbal",
+    "spice"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "sasia"
+   ],
+   "land": [
+    "فرنسا والهند",
+    "France and India"
+   ],
+   "kind": "natural",
+   "alt": "parsley parsely parsly parsley seed parsley seed oil parsley leaf petroselinum petroselinum crispum petroselinum sativum persil petersilie perejil prezzemolo maydanoz jaafari jafari جعفری جعفري baqdunis bagdunis baqdounis maqdunis بقدونس البقدونس بقدنوس مقدونس المقدونس معدنوس المعدنوس زيت البقدونس زيت بذور البقدونس بذور البقدونس",
+   "film": []
+  },
+  "sichuan-pepper": {
+   "fam": [
+    "spice",
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "solvent",
+    "distil"
+   ],
+   "reg": [
+    "easia",
+    "sasia"
+   ],
+   "land": [
+    "الصين ونيبال",
+    "China and Nepal"
+   ],
+   "kind": "natural",
+   "alt": "sichuan pepper szechuan pepper szechwan pepper sichuan peppercorn szechuan peppercorn sechuan pepper chinese pepper prickly ash fagara huajiao hua jiao 花椒 川椒 山椒 sansho zanthoxylum xanthoxylum timur timut timur pepper timut pepper nepal pepper टिमुर poivre du sichuan poivre de sichuan poivre du setchuan baies de szechuan szechuan-pfeffer anispfeffer فلفل سيتشوان فلفل سيشوان سيشوان سيتشوان فلفل صيني فاغرة الفاغرة فاغره",
+   "film": []
+  },
+  "cubeb": {
+   "fam": [
+    "spice",
+    "woody"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "seasia"
+   ],
+   "land": [
+    "إندونيسيا",
+    "Indonesia"
+   ],
+   "kind": "natural",
+   "alt": "cubeb cubebs cubeb pepper cubeba piper cubeba tailed pepper java pepper javanese pepper كبابة الكبابة كبابه كبابة صيني كبابة صينية كبيبة صيني حب العروس حبة العروس فلفل جاوة فلفل الكبابة kababa kebaba kababa sini habb al arus kabab chini kababchini کباب چینی कबाब चीनी کبابه kemukus lada berekur cubèbe poivre cubèbe poivre à queue poivre de java kübabe kebabe kuyruklu biber cubeb oil زيت الكبابة",
+   "film": []
+  },
+  "mace": {
+   "fam": [
+    "spice",
+    "woody"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "seasia",
+    "americas"
+   ],
+   "land": [
+    "إندونيسيا وغرينادا",
+    "Indonesia and Grenada"
+   ],
+   "kind": "natural",
+   "alt": "mace mace oil mace absolute macis fleur de muscade muskatblüte muskatblute javitri javetri jaypatri جاوتری जावित्री besbase fuli foelie maca basbasa basbasah بسباسة البسباسة بسباسه البسباسه قشر جوزة الطيب غلاف جوزة الطيب 8007-12-3",
+   "film": []
+  },
+  "turmeric": {
+   "fam": [
+    "spice",
+    "woody"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "sasia",
+    "seasia",
+    "easia"
+   ],
+   "land": [
+    "الهند وإندونيسيا والصين",
+    "India, Indonesia and China"
+   ],
+   "kind": "natural",
+   "alt": "turmeric tumeric termeric turmeric oil turmeric leaf turmeric root curcuma curcuma longa kurkum kurkuma indian saffron كركم الكركم كركوم كركب الكركب هرد الهرد هُرد هِرد الهُرُد hurd hird hurud خرقوم kharqoum عقدة صفراء عقدة صفرا عروق صفر عروق الصباغين زعفران هندي زيت الكركم curcuma safran des indes terre-mérite zardchubeh زردچوبه زردشوبة zerdeçal zerdecal hint safranı haldi हल्दी ہلدی manjal kunyit ukon 薑黃 姜黄",
+   "film": []
+  },
+  "calamus": {
+   "fam": [
+    "woody",
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia",
+    "easia"
+   ],
+   "land": [
+    "الهند وكوريا",
+    "India and Korea"
+   ],
+   "kind": "natural",
+   "alt": "calamus calmus calamus root calamus oil sweet flag sweetflag sweet cane sweet root sweet calamus flag root myrtle flag myrtle grass acorus calamus acorus wajj waj الوج وج عود الوج زيت الوج جذر الوج عرق أكر عرق اكر قصب الذريرة قصب الذريره جذر فاشا فاشا كالاموس أكوروس كالاموس اكوروس acore odorant acore vrai acore aromatique roseau odorant kalmus eğirotu egirotu bach vacha gharbacha bojho vasambu tatarak аир shobu 菖蒲 chang pu",
+   "film": []
   }
  }
 }

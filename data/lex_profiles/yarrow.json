@@ -1,0 +1,151 @@
+{
+ "id": "yarrow",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Milfoil, p. 302",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  [
+   "Premiere Peau (perfume house): Yarrow in Perfumery",
+   "https://premierepeau.com/pages/glossary-terms/yarrow"
+  ],
+  [
+   "The Good Scents Company: yarrow oil",
+   "https://www.thegoodscentscompany.com/data/es1051841.html"
+  ],
+  [
+   "Konarska et al. (2023), Herb and flowers of Achillea millefolium, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10708006/"
+  ],
+  [
+   "Oils of Achillea collina and A. pannonica from Serbia, Molecules",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6245173/"
+  ],
+  [
+   "Codeoils (supplier): Yarrow EO0190",
+   "https://www.codeoils.com/en/products/achillee"
+  ],
+  [
+   "Essential Oils Direct (seller): Yarrow Essential Oil, 1 Kilo",
+   "https://www.essentialoilsdirect.co.uk/products/yarrow-essential-oil-achillea-millefolium-1-kilo"
+  ],
+  [
+   "Cosmetic Ingredient Review (2016), Safety Assessment of Achillea millefolium (abstract)",
+   "https://doi.org/10.1177/1091581816677717"
+  ],
+  [
+   "Orav et al. (2006), yarrow oils from European countries (abstract)",
+   "https://doi.org/10.1080/14786410500510849"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من عشبة الأخيلية",
+  "Steam-distilled oil of the yarrow herb"
+ ],
+ "layers": {
+  "top": [
+   "حاد وفيه شي من الكافور، عند أركتاندر. [1]",
+   "Sharp, with some camphor, according to Arctander. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة يهدا الكافور، على وصف دار Premiere Peau، وتطلع ريحة ناشفة بين الميرمية وإكليل الجبل، معها خشب ولمحة شاهي حلو. [2]",
+   "After a few hours the camphor recedes, says the house Premiere Peau, leaving something dry between sage and rosemary, with wood and a hint of sweet tea. [2]"
+  ],
+  "base": [
+   "إذا جف صار أحلى وأخف وألطف، عند أركتاندر. [1]",
+   "Dried down, it turns sweeter, fainter and more pleasant, in Arctander's account. [1]"
+  ]
+ },
+ "lasting": [
+  "396 ساعة للزيت بدون تخفيف، حسب The Good Scents Company. الصفحة ما تشرح كيف انقاس، فلا تاخذه على إنه ثبات على جلدك. [3]",
+  "396 hours for the undiluted oil, says The Good Scents Company. The page does not explain how this was measured, so do not read it as hours on your skin. [3]"
+ ],
+ "part": {
+  "t": [
+   "شعيرات صغيرة على الزهر والورق والساق",
+   "Tiny hairs on the flowers, leaves and stems"
+  ],
+  "d": [
+   "الزيت داخل شعيرات أصغر من إنك تشوفها بعينك. إذا امتلت تشقق غشاها وطلع اللي فيها. [4]",
+   "The oil sits in hairs too small to see with the naked eye. When one fills up, its skin bursts and lets the contents out. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "بيتا بينين",
+    "beta-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1(C2CCC(=C)C1C2)C",
+   "d": [
+    "أكثر مادة في زيت أخيلية من بولندا، 12.22٪ من زيت الزهر. [4] الرقم يقيس الكمية، مو قوة الريحة.",
+    "The most abundant compound in a Polish yarrow oil, 12.22% of the flower oil. [4] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 173.1,72.5 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 175.5,109.6 L 226.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 226.5,109.9 L 201.3,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,65.6 L 150.3,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 150.3,65.3 L 124.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 126.6,105.7 L 73.5,105.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 126.6,113.0 L 73.5,112.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 124.5,109.3 L 149.8,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 149.8,153.6 L 200.8,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-1 atom-9' d='M 175.5,109.6 L 144.8,88.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-1' d='M 149.8,153.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-2' d='M 200.8,153.9 L 226.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 202.5,67.8 L 201.3,65.6 L 198.7,65.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 152.8,65.3 L 150.3,65.3 L 149.0,67.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.8,107.1 L 124.5,109.3 L 125.8,111.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.2,153.9 L 200.8,153.9 L 202.0,151.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكافور",
+    "Camphor"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+   "d": [
+    "أركتاندر يلقى في أول الزيت شي من الكافور. [1] ومادة الكافور نفسها كانت 5.28٪ من زيت الزهر في الدراسة البولندية. [4]",
+    "Arctander finds something of camphor in the opening. [1] Camphor itself made up 5.28% of the flower oil in the Polish study. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.0,176.0 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 150.3,131.7 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 193.7,158.5 L 232.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 232.6,125.6 L 213.3,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 213.3,78.4 L 162.5,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,82.2 L 123.5,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 127.1,112.1 L 83.2,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 125.3,119.5 L 81.4,108.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 123.5,115.1 L 142.9,162.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 162.5,82.2 L 129.5,43.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 150.3,131.7 L 99.6,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-1' d='M 162.5,82.2 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-2' d='M 142.9,162.3 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 230.7,127.2 L 232.6,125.6 L 231.7,123.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.3,80.7 L 213.3,78.4 L 210.8,78.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.5,113.5 L 123.5,115.1 L 124.5,117.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.9,159.9 L 142.9,162.3 L 145.4,162.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 67.4 103.0\nQ 67.4 99.6, 69.1 97.6\nQ 70.8 95.7, 74.0 95.7\nQ 77.2 95.7, 78.9 97.6\nQ 80.6 99.6, 80.6 103.0\nQ 80.6 106.5, 78.9 108.5\nQ 77.2 110.5, 74.0 110.5\nQ 70.8 110.5, 69.1 108.5\nQ 67.4 106.6, 67.4 103.0\nM 74.0 108.9\nQ 76.2 108.9, 77.4 107.4\nQ 78.6 105.9, 78.6 103.0\nQ 78.6 100.2, 77.4 98.8\nQ 76.2 97.3, 74.0 97.3\nQ 71.8 97.3, 70.6 98.7\nQ 69.4 100.2, 69.4 103.0\nQ 69.4 105.9, 70.6 107.4\nQ 71.8 108.9, 74.0 108.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكامازولين",
+    "Chamazulene"
+   ],
+   "f": "C14H16",
+   "smiles": "CCC1=CC2=C(C=CC2=C(C=C1)C)C",
+   "d": [
+    "مادة اللون الأزرق. كانت 19.42٪ من زيت نوع قريب في صربيا، وغابت عن زيت نوع قريب ثاني. [5]",
+    "The compound behind the blue. It made up 19.42% of the oil of one close relative in Serbia and was absent from that of another. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 38.0,132.7 L 77.2,151.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 77.2,151.6 L 113.2,127.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 113.2,127.1 L 151.0,148.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 119.2,123.0 L 151.5,141.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 151.0,148.9 L 191.5,133.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 191.5,133.0 L 227.2,158.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 199.2,130.3 L 227.0,150.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 227.2,158.0 L 262.0,131.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 262.0,131.9 L 247.9,90.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 254.3,129.5 L 243.3,97.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 247.9,90.7 L 204.4,91.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 204.4,91.3 L 179.8,55.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 197.2,92.4 L 176.2,61.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 179.8,55.3 L 136.4,52.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 136.4,52.1 L 106.7,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 139.0,58.8 L 113.7,86.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-9 atom-12' d='M 179.8,55.3 L 201.6,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 227.2,158.0 L 227.8,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-11 atom-2' d='M 106.7,84.0 L 113.2,127.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-8 atom-4' d='M 204.4,91.3 L 191.5,133.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 75.3,150.7 L 77.2,151.6 L 79.0,150.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.1,147.8 L 151.0,148.9 L 153.0,148.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.3,133.2 L 262.0,131.9 L 261.3,129.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.6,92.7 L 247.9,90.7 L 245.7,90.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 138.5,52.2 L 136.4,52.1 L 134.9,53.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 108.2,82.4 L 106.7,84.0 L 107.1,86.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أي مادة تعطي الأخيلية ريحتها، فعرضنا أكثر مادة، والكافور، ومادة اللون. والتركيبة تختلف كثير من نبتة لنبتة.",
+  "We found no study showing which compound gives yarrow its smell, so we show three: the most abundant one, then camphor, then the source of the colour. The make-up varies widely from plant to plant."
+ ],
+ "price": {
+  "fig": "€285 / £637.02",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو العشبة. معلن لعبوة كيلو عند Codeoils من بلغاريا، بدون الضريبة، [6] وعند Essential Oils Direct في بريطانيا، بدون الضريبة كذلك. [7]",
+   "The price of the oil, not the herb. List price of a 1 kg pack at Codeoils, from Bulgaria, tax excluded, [6] and at Essential Oils Direct in Britain, also before tax. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "Codeoils (بلغاريا / Bulgaria)",
+   "Essential Oils Direct (المنشأ مو مذكور / origin not stated)"
+  ]
+ },
+ "safety": [
+  "في العطور ومستحضرات التجميل: زيت الأخيلية فيه مواد يعدّها الاتحاد الأوروبي من مسببات الحساسية في العطور. [4][11]\nما لقينا تقييم رسمي لسلامة الزيت نفسه على البشرة. لجنة CIR الأمريكية لمراجعة مكونات التجميل راجعت مستخلصات الأخيلية، مو الزيت، وقالت إنها آمنة إذا انعملت التركيبة بطريقة ما تسبب حساسية. [8]\nزيت الأخيلية ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن زيوتها الأوروبية فيها مادة اسمها الثوجون، [9] ولها حد في العطر الجاهز اللي ينرش على الجلد (الفئة 4): 1.4٪ من العطر كله، ويدخل فيه الثوجون اللي جاي من الأخيلية. وأغلب فئات المنتجات الثانية حدها أقل. [10]\nومن مواد الحساسية اللي انلقت في الزيت [4] الكافور والبينين والكاريوفيلين والليمونين واللينالول والأوجينول. الاتحاد الأوروبي يطلب كتابتها على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [11]\nوهالمواد الست كلها في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12]",
+  "In perfume and cosmetics: yarrow oil contains compounds that the EU counts as fragrance allergens. [4][11]\nWe found no official assessment of the safety of the oil itself on skin. The US Cosmetic Ingredient Review panel looked at yarrow extracts, not the oil, and called them safe when the product is formulated so that it does not cause sensitisation. [8]\nWe did not find yarrow oil by name in the IFRA Standards, 51st Amendment. European yarrow oils do contain a compound called thujone, [9] which has a limit in finished perfume sprayed on skin (Category 4): 1.4% of the whole perfume, including any thujone that comes from yarrow. Most other product categories have lower limits. [10]\nThe allergens found in the oil [4] include camphor, pinene, caryophyllene, limonene, linalool and eugenol. The EU wants them named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [11]\nAll six are on the Saudi Food and Drug Authority's list of restricted substances. [12]"
+ ]
+}
