@@ -3488,6 +3488,318 @@
    "kind": "molecule",
    "alt": "rose oxide rose-oxide roseoxide rosoxide rosenoxide rosenoxid rose oxid cis-rose oxide cis rose oxide laevo rose oxide l-rose oxide rose oxide high cis rose oxide 70 rose oxide 90 geranium oxide 16409-43-1 3033-23-6 876-17-5 876-18-6 4610-11-1 4-methyl-2-(2-methylprop-1-enyl)oxane tetrahydro-4-methyl-2-(2-methylpropenyl)-pyran أكسيد الورد اكسيد الورد أوكسيد الورد اوكسيد الورد أكسيد الورود اكسيد ورد روز أوكسيد روز اوكسيد روز أوكسايد روز اوكسايد",
    "film": []
+  },
+  "nerol": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "nerol neroll nerool nerole neryl alcohol cis-geraniol z-geraniol neraniol nergenol nerodol nerolex nerolol 106-25-2 (2Z)-3,7-dimethylocta-2,6-dien-1-ol نيرول النيرول نيرل نرول النرول نيروول كحول النيريل",
+   "film": []
+  },
+  "citronellal": {
+   "fam": [
+    "citrus",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth",
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "citronellal citronelal citronnellal citronellaal citronellall rhodinal dihydrocitral beta-citronellal d-citronellal l-citronellal citronellal natural citronellal ex citriodora 106-23-0 5949-05-3 2385-77-5 3,7-dimethyloct-6-enal 3,7-dimethyl-6-octenal سيترونيلال السيترونيلال سترونيلال السترونيلال سيترونلال سيترونيلل ستيرونيلال سيترو نيلال",
+   "film": []
+  },
+  "geranyl-acetate": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "geranyl acetate geranylacetate geraniol acetate geranyl ethanoate geranil acetate geranyl acetat acetate de geranyle 105-87-3 أسيتات الجيرانيل اسيتات الجيرانيل أسيتات الجيرانيول اسيتات الجيرانيول إيثانوات الجيرانيل ايثانوات الجيرانيل",
+   "film": []
+  },
+  "champaca": {
+   "fam": [
+    "floral",
+    "spice"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "sasia",
+    "seasia"
+   ],
+   "land": [
+    "الهند",
+    "India"
+   ],
+   "kind": "natural",
+   "alt": "champaca champaka champak champac champa champaca absolute red champaca golden champa yellow champaca michelia champaca magnolia champaca sonchafa sonchampa cempaka cempaka kuning chempaka chempaka merah bungong jeumpa joy perfume tree fallah चम्पक จำปา چمپا چامپاک الشمبكا شمبكا شمبكة الشمبكة شمباكا الشمباكا شامباكا الشامباكا تشامباكا شمباك الشمباك شمبك شنبق الشنبق شنبق ذهبي ماجنوليا تشامباكا",
+   "film": []
+  },
+  "frangipani": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent",
+    "distil"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "الهند",
+    "India"
+   ],
+   "kind": "natural",
+   "alt": "frangipani frangipanni frangipane frangipanier frangipan plumeria plumeria alba plumeria rubra plumeria acutifolia plumeria acuminata plumeria absolute frangipani absolute temple tree templetree temple flower pagoda tree red jasmine nosegay pomelia pua melia sacuanjoche kalachuchi calachuchi kamboja dok champa flor de mayo jasmim manga hint mabet agaci الياسمين الهندي ياسمين هندي فرانجيباني الفرانجيباني فرنجيباني بلوميريا البلوميريا مطلق الفرانجيباني プルメリア インドソケイ 鸡蛋花 雞蛋花 94350-02-4 223748-06-9",
+   "film": []
+  },
+  "broom": {
+   "fam": [
+    "floral",
+    "herbal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "إيطاليا وفرنسا",
+    "Italy and France"
+   ],
+   "kind": "natural",
+   "alt": "وزال الوزال وزّال الوزّال الوزال الأسي زهر الوزال جينيه جينيت رتم عطري broom spanish broom rush broom weaver's broom weavers broom genet genêt genet absolute broom absolute genêt d'espagne genet d'espagne ginestra ginestra odorosa ginestra comune retama de olor gayomba ginesta giesta giesteira pfriemenginster brnistra spartium junceum genista juncea",
+   "film": []
+  },
+  "marigold": {
+   "fam": [
+    "fruit",
+    "herbal"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "africa",
+    "sasia"
+   ],
+   "land": [
+    "مدغشقر وجنوب أفريقيا والهند",
+    "Madagascar, South Africa and India"
+   ],
+   "kind": "natural",
+   "alt": "marigold wild marigold tagetes tagete tagette taget tagetes minuta tagetes glandulifera african marigold mexican marigold southern marigold khaki bush khaki weed khakibos kakiebos stinking roger muster john henry huacatay wakatay black mint menta negra chinchilla suico jafri tagète tagète des décombres قطيفة القطيفة قطيفه القطيفه القطيفة البرية القطيفة الأفريقية مخملية مخملية دقيقة تاجيت تاجيتس ماريجولد گل جعفری",
+   "film": []
+  },
+  "anise": {
+   "fam": [
+    "spice",
+    "gourmand"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "مصر وتركيا وإسبانيا",
+    "Egypt, Türkiye and Spain"
+   ],
+   "kind": "natural",
+   "alt": "anise aniseed anis green anise pimpinella anisum anice anason yansoon yansoun yanson يانسون ينسون الينسون أنيسون انيسون آنيسون أنسون حبة حلوة حبه حلوه يانسون اخضر",
+   "film": []
+  },
+  "thyme": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "إسبانيا وفرنسا",
+    "Spain and France"
+   ],
+   "kind": "natural",
+   "alt": "thyme thime tyme thymus vulgaris red thyme white thyme thym tomillo zaatar za'atar zatar zahtar زعتر الزعتر صعتر الصعتر سعتر السعتر زعتر بري زعيتر زعيترة زيت الزعتر تايم ثايم",
+   "film": []
+  },
+  "vetiveryl-acetate": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "vetiveryl acetate vetiver acetate vetivert acetate vetyver acetate vetyveryl acetate vetiverol acetate acetivenol acetyver acetylated vetiver oil AVO acétate de vétyver acetate de vetyver أسيتات الفيتيفيريل اسيتات الفيتيفيريل أسيتات الفيتيفر اسيتات الفيتيفر اسيتات الفتيفر فيتيفريل اسيتات 84082-84-8 68917-34-0 62563-80-8 117-98-6 73246-97-6",
+   "film": []
+  },
+  "wormwood": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med",
+    "africa",
+    "americas"
+   ],
+   "land": [
+    "أوروبا وشمال أفريقيا وأمريكا",
+    "Europe, North Africa and the USA"
+   ],
+   "kind": "natural",
+   "alt": "wormwood wormwod absinthe absinth absynthe absinthium artemisia absinthium grande absinthe wermut wermutkraut pelin pelin otu afsanteen majtari green ginger الأفسنتين افسنتين أفسنتين الافسنتين ابسنت أبسنت الشيبة شيبة شيبه شيح ابن سينا شيح رومي دمسيسة الدمسيسة خاراگوش 8008-93-3 84929-19-1",
+   "film": []
+  },
+  "dill": {
+   "fam": [
+    "herbal",
+    "green",
+    "spice"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "المجر وأمريكا",
+    "Hungary and the United States"
+   ],
+   "kind": "natural",
+   "alt": "dill dil dill weed dillweed dill seed dill oil anethum graveolens aneth aneto eneldo dereotu ukrop suva sowa soya sheveed shevid shibit شبت الشبت شبث الشبث سبت سِبِتّ شوذ شوید شويد عين جرادة عين جراده بذور الشبت زيت الشبت सोवा सोया укроп",
+   "film": []
+  },
+  "celery-seed": {
+   "fam": [
+    "spice",
+    "herbal"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "الهند",
+    "India"
+   ],
+   "kind": "natural",
+   "alt": "celery seed celery seeds celeryseed celery oil celeri céleri graine de celeri graine de céleri sellerie selleriesamen selinon smallage apium graveolens karafs بذور الكرفس بذور كرفس بذر الكرفس حب الكرفس حبوب الكرفس زيت بذور الكرفس كرفس الكرفس كرفس بري كرفس نبطي كرفز",
+   "film": []
+  },
+  "caraway": {
+   "fam": [
+    "spice",
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فنلندا وهولندا ومصر",
+    "Finland, the Netherlands and Egypt"
+   ],
+   "kind": "natural",
+   "alt": "caraway caraway seed carraway caroway carroway carum carvi carvi carvies kummel kümmel kminek kmin kumina karwij karve cumin des pres cumin des prés alcaravea alcaravia cumino tedesco frenk kimyonu karaman kimyonu karawya karawiya karawia karaway vilayati jeera विलायती जीरा كراوية الكراوية كراويا الكراويا كراويه كرويا كروياء الكرويا حبة كراوية حب كراوية كراوية حب 8000-42-8",
+   "film": []
   }
  }
 }
