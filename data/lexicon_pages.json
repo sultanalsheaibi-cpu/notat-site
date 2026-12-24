@@ -11468,6 +11468,666 @@
   "mug_iom": [
    "Isle of Man Today (newspaper): the traditions of Tynwald Day",
    "https://www.iomtoday.co.im/news/culture-vannin-the-traditions-of-tynwald-day-228695"
+  ],
+  "rwd_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bois de Rose Oil, p. 79-80",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  "rwd_kew": [
+   "Kew, World Checklist of Vascular Plants (GBIF copy): Aniba rosodora",
+   "https://api.gbif.org/v1/species/207193213"
+  ],
+  "rwd_fp2": [
+   "Pesquisa FAPESP (December 2012): Perfume from the Amazon",
+   "https://revistapesquisa.fapesp.br/en/perfume-from-the-amazon/"
+  ],
+  "rwd_tf": [
+   "Tom Ford Beauty (perfume house): Oud Wood Eau de Parfum",
+   "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum"
+  ],
+  "rwd_dior": [
+   "Dior (perfume house): Oud Rosewood",
+   "https://www.dior.com/en_qa/beauty/products/oud-rosewood-Y0996414.html"
+  ],
+  "rwd_nah": [
+   "Nahdi (Saudi shop): Dior Oud Rosewood (Arabic)",
+   "https://www.nahdionline.com/ar-sa/christian-dior-oud-rosewood-eau-de-parfum-unisex-250-ml/pdp/103781364"
+  ],
+  "rwd_bft": [
+   "Bruleaux, Deux productions passées de la forêt guyanaise : l'essence de bois de rose et la gomme de balata, Bois et Forêts des Tropiques no. 219 (French)",
+   "https://revues.cirad.fr/index.php/BFT/article/view/19651/38058"
+  ],
+  "rwd_mw": [
+   "Merriam-Webster Dictionary: linaloe",
+   "https://www.merriam-webster.com/dictionary/linaloe"
+  ],
+  "rwd_st": [
+   "ScenTree (perfumery database): Rosewood oil",
+   "https://www.scentree.co/en/Rosewood_oil.html"
+  ],
+  "rwd_fao": [
+   "FAO (1995), Flavours and Fragrances of Plant Origin: rosewood oil (PDF)",
+   "https://www.fao.org/4/v5350e/v5350e.pdf"
+  ],
+  "rwd_gil": [
+   "Gildemeister, The Volatile Oils, vol. 2: Cayenne Linaloe Oil",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/289-Cayenne-Linaloe-Oil.html"
+  ],
+  "rwd_pa": [
+   "Portal Amazônia: history of Perfumaria Phebo (Portuguese)",
+   "https://portalamazonia.com/cultura/historia-perfumaria-phebo/"
+  ],
+  "rwd_br": [
+   "Simon Cotton, Molecule of the Month, University of Bristol: Linalool",
+   "https://www.chm.bris.ac.uk/motm/linalool/linaloolh.htm"
+  ],
+  "rwd_ch": [
+   "Chantraine et al. (2009), Chemical Variability of Rosewood (Aniba rosaeodora Ducke) Essential Oil in French Guiana, Journal of Essential Oil Research (abstract)",
+   "https://doi.org/10.1080/10412905.2009.9700225"
+  ],
+  "rwd_rev": [
+   "Chemical Diversity and Therapeutic Effects of Essential Oils of Aniba Species from the Amazon: A Review, Plants (2021)",
+   "https://doi.org/10.3390/plants10091854"
+  ],
+  "rwd_fp1": [
+   "Pesquisa FAPESP, Brazilian research magazine (May 2005): Rosewood perfume No.5 Brazil",
+   "https://revistapesquisa.fapesp.br/en/rosewood-perfume-no-5-brazil/"
+  ],
+  "rwd_agr": [
+   "Portal do Agronegócio: Embrapa's rosewood growing project (Portuguese)",
+   "https://www.portaldoagronegocio.com.br/florestal/mercado-florestal/noticias/embrapa-desenvolve-projeto-pioneiro-para-cultivo-sustentavel-do-pau-rosa-na-amazonia"
+  ],
+  "rwd_lu": [
+   "Lush (cosmetics maker, about its own supplier): Peruvian Rosewood Oil",
+   "https://www.lush.com/uk/en/i/peruvian-rosewood-oil"
+  ],
+  "rwd_her": [
+   "Hermès (perfume house): H24 Eau de toilette",
+   "https://www.hermes.com/us/en/product/h24-eau-de-toilette-V101561V0/"
+  ],
+  "rwd_cit": [
+   "EU Regulation 2026/1383, CITES annexes, annotation #12",
+   "http://publications.europa.eu/resource/celex/32026R1383"
+  ],
+  "rwd_ed": [
+   "Eden Botanicals (seller): Rosewood Leaf, Organic",
+   "https://edenbotanicals.com/rosewood-leaf-organic.html"
+  ],
+  "how_sc": [
+   "ScenTree (perfumery database): Ho wood oil",
+   "https://www.scentree.co/en/Ho_wood_oil.html"
+  ],
+  "how_arl": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ho Leaf Oil",
+   "https://arctanderonline.com/material/ARC-0220"
+  ],
+  "how_arw": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Ho Wood Oil",
+   "https://arctanderonline.com/material/ARC-0226"
+  ],
+  "how_ncku": [
+   "National Cheng Kung University, Taiwan Chemical Engineering History Museum: the birth of ho oil (Chinese)",
+   "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=408&index=3"
+  ],
+  "how_nchu": [
+   "Feng and Li (2009), National Chung Hsing University: Taiwan's camphor trees (Chinese, PDF)",
+   "https://for.nchu.edu.tw/en/uploads/file/thesis/a0e2b8c3-cc3a-47db-8ecf-3b5446aa11ca.pdf"
+  ],
+  "how_thr": [
+   "THREE Holistic Research Center (cosmetics company): Camphor Tree",
+   "https://hrc.threecosmetics.com/en/?p=934"
+  ],
+  "how_lu": [
+   "Lush Bahrain (cosmetics maker): ho wood oil (Arabic)",
+   "https://www.lush.com/bh/ar/i/ho-wood-oil"
+  ],
+  "how_ff": [
+   "Ffern (perfume house): Ho wood",
+   "https://ffern.co/ingredients/ho-wood"
+  ],
+  "how_az": [
+   "Aroma-Zone (seller): organic ho wood essential oil",
+   "https://www.aroma-zone.com/en/product/organic-ho-wood-essential-oil"
+  ],
+  "how_var": [
+   "Chemical variation of camphor tree oils in China (2023), Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9919661"
+  ],
+  "how_rev": [
+   "Camphora officinarum: a review (2026), Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210869"
+  ],
+  "how_fao": [
+   "FAO (1995), Flavours and Fragrances of Plant Origin: Cinnamomum (PDF)",
+   "https://www.fao.org/4/v5350e/v5350e.pdf"
+  ],
+  "how_cor": [
+   "ScenTree (perfumery database): Coriander seed oil",
+   "https://www.scentree.co/en/Coriander_seed_oil.html"
+  ],
+  "how_kin": [
+   "Kinomemocho (Japanese wood reference site): camphor tree names (Japanese)",
+   "https://kinomemocho.com/sanpo_kusunoki2.html"
+  ],
+  "cam_kew": [
+   "Kew, Plants of the World Online: Camphora officinarum",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77328940-1"
+  ],
+  "cam_pha": [
+   "Flückiger and Hanbury, Pharmacographia (1879), Camphora, p. 510 onwards",
+   "https://gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "cam_rob": [
+   "Robertet (fragrance house): White camphor oil",
+   "https://matieres-premieres.robertet.com/white-camphor-oil"
+  ],
+  "cam_aw": [
+   "AromaWeb: White Camphor Essential Oil, citing Tisserand and Young (2014)",
+   "https://www.aromaweb.com/essential-oils/white-camphor-essential-oil.php"
+  ],
+  "cam_sct": [
+   "ScenTree (perfumery database): Camphor",
+   "https://www.scentree.co/en/Camphor.html"
+  ],
+  "cam_tgs": [
+   "The Good Scents Company: camphor oil white",
+   "https://www.thegoodscentscompany.com/data/es1002431.html"
+  ],
+  "cam_lex": [
+   "الصحاح للجوهري، مادة كفر، في The Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/كفر/"
+  ],
+  "cam_kin": [
+   "سعوديبيديا: شجرة الكينة «الكافور»",
+   "https://saudipedia.com/%D8%B4%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%A9-%22%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%88%D8%B1%22"
+  ],
+  "cam_arw": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): White Camphor Oil",
+   "https://arctanderonline.com/material/ARC-0072"
+  ],
+  "cam_arb": [
+   "Arctander (1960): Brown Camphor Oil",
+   "https://arctanderonline.com/material/ARC-0071"
+  ],
+  "cam_arl": [
+   "Arctander (1960): Blue Camphor Oil",
+   "https://arctanderonline.com/material/ARC-0070"
+  ],
+  "cam_tai": [
+   "Taiwan Today (2010): Old camphor kingdom comes alive",
+   "https://taiwantoday.tw/AMP/Culture/Top-News/24403/Old-camphor-kingdom-comes-alive"
+  ],
+  "cam_nms": [
+   "National Museum of Natural Science, Taiwan: Camphora officinarum",
+   "https://www.nmns.edu.tw/en/exhibitions/galleries/plants/group1/camphora-officinarum/"
+  ],
+  "cam_nag": [
+   "Discover Nagasaki (official visitors' guide): A-bomb camphor tree",
+   "https://www.discover-nagasaki.com/en/sightseeing/62276"
+  ],
+  "cam_osa": [
+   "Osaka Convention & Tourism Bureau: Kayashima Shrine",
+   "https://osaka-info.jp/en/spot/kayashimajinja"
+  ],
+  "cam_nyc": [
+   "New York City Health Department: Camphor",
+   "https://www.nyc.gov/site/doh/health/health-topics/camphor.page"
+  ],
+  "cam_syn": [
+   "Synthesis of camphor from renewable starting materials (2021), ChemBioChem",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596451"
+  ],
+  "cam_dor": [
+   "الدرر السنية: صحيح البخاري 1253",
+   "https://dorar.net/h/7sHq6vx4"
+  ],
+  "ct_ada": [
+   "Adams (1987), Juniperus species of the United States as sources of cedarwood oil, Economic Botany 41",
+   "https://juniper.oregonstate.edu/sites/default/files/bibliography/documents/phpEVlij3_adams1.pdf"
+  ],
+  "ct_wcvp": [
+   "Kew World Checklist of Vascular Plants, at GBIF: Juniperus ashei",
+   "https://www.gbif.org/species/206941696"
+  ],
+  "ct_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Texas",
+   "https://arctanderonline.com/material/ARC-0096"
+  ],
+  "ct_sct": [
+   "ScenTree (perfumery database): Cedarwood Texas oil",
+   "https://www.scentree.co/en/Cedarwood_Texas_oil.html"
+  ],
+  "ct_agr": [
+   "Garriga and others, Texas A&M (1990s): Commercial value of juniper on the Edwards Plateau",
+   "https://texnat.tamu.edu/?p=614"
+  ],
+  "ct_rit": [
+   "Rituals, UAE website: The Ritual of Mehr Body Scrub",
+   "https://en-ae.rituals.com/the-ritual-of-mehr-body-scrub-250g-rt-1116119-yellow.html"
+  ],
+  "ct_inci": [
+   "INKEEDecoder (cosmetic ingredient database): Juniperus Mexicana Wood Oil",
+   "https://incidecoder.com/ingredients/juniperus-mexicana-wood-oil"
+  ],
+  "ct_char": [
+   "Clay Coppedge, Texas Co-op Power magazine: Charcoal City",
+   "https://texascooppower.com/charcoal-city-turning-cedar-into-cash/"
+  ],
+  "ct_chop": [
+   "Ken Roberts, Texas Co-op Power magazine: the cedar choppers",
+   "https://texascooppower.com/another-culture/"
+  ],
+  "ct_hwy": [
+   "Texas Highways magazine (2023): A Day in the Life of a Cedar Chopper",
+   "https://texashighways.com/?p=247024"
+  ],
+  "ct_tpw": [
+   "Texas Parks and Wildlife: Golden-cheeked Warbler",
+   "https://tpwd.texas.gov/huntwild/wild/species/gcw"
+  ],
+  "ct_fei": [
+   "US Forest Service, Fire Effects Information System: Juniperus ashei",
+   "https://www.fs.usda.gov/database/feis/plants/tree/junash/all.html"
+  ],
+  "ct_tfs": [
+   "Texas A&M Forest Service: Cedar fever explained",
+   "https://tfsweb.tamu.edu/cedar-fever-explained"
+  ],
+  "ct_eqt": [
+   "Al Eqtisadiah newspaper (1 December 2026): investment projects for invasive plants (Arabic)",
+   "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B7%D8%B1%D8%AD-4-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-17052"
+  ],
+  "ct_tceq": [
+   "Texas Commission on Environmental Quality: Texarome permit summary, Leakey cedar oil plant",
+   "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/24421-pls-english.pdf"
+  ],
+  "ct_pax": [
+   "Pax Essential (producer), Junction, Texas, on the Kimble County Chamber of Commerce website",
+   "https://chamberorganizer.com/kimblecountychamber/mp_PaxEssential"
+  ],
+  "ct_aje": [
+   "Ajel newspaper: the head of Asir National Parks on juniper trees (Arabic)",
+   "https://ajel.sa/local/n92qgd"
+  ],
+  "ct_fna": [
+   "The Gymnosperm Database (2000 copy), quoting Adams in Flora of North America: Juniperus ashei",
+   "https://www-archiv.fdm.uni-hamburg.de/b-online/earle/cu/ju/ashei.htm"
+  ],
+  "cop_kew": [
+   "Kew, Plants of the World Online: Copaifera officinalis",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64940-2"
+  ],
+  "cop_pp": [
+   "Premiere Peau (perfume house), Arabic glossary: copaiba balsam",
+   "https://premierepeau.com/ar/pages/glossary-terms/copaiba-balm"
+  ],
+  "cop_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Copaiba Balsam",
+   "https://arctanderonline.com/material/ARC-0130"
+  ],
+  "cop_arco": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Copaiba Balsam Oil",
+   "https://arctanderonline.com/material/ARC-0131"
+  ],
+  "cop_pmc": [
+   "da Trindade et al. (2018), Copaifera of the Neotropics: a review, Int. J. Mol. Sci. 19, 1511",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5983702/fullTextXML"
+  ],
+  "cop_rob": [
+   "Robertet (perfume materials house): Copaiba oil",
+   "https://matieres-premieres.robertet.com/copaiba-oil"
+  ],
+  "cop_pha": [
+   "Flückiger and Hanbury, Pharmacographia (1879): Balsamum Copaiba",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "cop_iff": [
+   "IFF (perfume materials house), LMR Compendium: Copaiba Oil Coeur",
+   "https://www.iff.com/scent/lmr-compendium/copaiba-oil-coeur-blo/"
+  ],
+  "cop_cla": [
+   "Clariant (cosmetic ingredients company, 2025): the journey of copaíba oil",
+   "https://www.clariant.com/en/Corporate/Blog/2025-Blog-Posts/09/Copaiba-story"
+  ],
+  "cop_cer": [
+   "Silva-Junior et al. (2023), oleoresin yield of Copaifera reticulata in the Amazon, Cerne 29",
+   "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1157908/1/Change-in-oleoresin.pdf"
+  ],
+  "cop_jb": [
+   "Sant'Anna et al. (2007), woody odorants in copaiba oil, J. Braz. Chem. Soc. 18",
+   "https://scielo.br/j/jbchs/a/qMpL4gDYMkqYyfy43xgRgMS/?lang=en"
+  ],
+  "cop_san": [
+   "ScenTree (perfumery database): Sandalwood oil (album)",
+   "https://www.scentree.co/en/Sandalwood_oil_(album).html"
+  ],
+  "cop_bio": [
+   "Biolandes (perfume materials house): Copaiba rectified",
+   "https://www.biolandes.com/en/product/copaiba-rectified"
+  ],
+  "cop_ede": [
+   "Eden Botanicals (seller): Copaiba Balsam",
+   "https://edenbotanicals.com/copaiba-balsam.html"
+  ],
+  "cop_cal": [
+   "Calvin (1980), Hydrocarbons from plants, Naturwissenschaften 67 (abstract)",
+   "https://link.springer.com/article/10.1007/BF00450661"
+  ],
+  "cop_plo": [
+   "Plowden (2003), Production ecology of copaíba oleoresin in the eastern Brazilian Amazon, Economic Botany 57 (abstract)",
+   "https://link.springer.com/article/10.1663/0013-0001(2003)057%5b0491:PEOCCS%5d2.0.CO;2"
+  ],
+  "cop_nah": [
+   "Nahdi Online, Saudi Arabia (shop): Amouage Fate for men",
+   "https://www.nahdionline.com/en-sa/amouage-fate-eau-de-parfum-for-men-50ml/pdp/103179533"
+  ],
+  "mej_ze": [
+   "Zeon (the maker): Jasmoneige",
+   "https://www.zeon.co.jp/en/business/enterprise/fragrance/jasmine-jasmoneige/"
+  ],
+  "mej_fi": [
+   "Firmenich (perfume house): Splendione data sheet",
+   "https://www.firmenich.com/uploads/files/ingredients/marketing-sheet/perfumery/SPLENDIONE_952890.pdf"
+  ],
+  "mej_ci": [
+   "Chapuis, Skuy and Richard (Firmenich, 2019), Syntheses of Methyl Jasmonate and Analogues, Chimia 73",
+   "https://www.chimia.ch/chimia/article/download/2019_194/534"
+  ],
+  "mej_ch": [
+   "Chapuis (Firmenich chemist, 2011), Methyl Jasmonate and Hedione, Perfumer & Flavorist 36(12)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/11/pf.PF_36_12_036_13.pdf"
+  ],
+  "mej_sa": [
+   "Saudipedia: الياسمين الوردي (Jasminum polyanthum)",
+   "https://saudipedia.com/%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A"
+  ],
+  "mej_po": [
+   "Jasminum polyanthum as a natural source of methyl jasmonate (2009), Phytochemical Analysis (abstract)",
+   "https://doi.org/10.1002/pca.1144"
+  ],
+  "mej_eg": [
+   "Flower scent of four jasmine species in Egypt (2026), Scientific Reports",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12988214/fullTextXML"
+  ],
+  "mej_fa": [
+   "Farmer and Ryan (1990), Interplant communication, PNAS 87",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC54818/"
+  ],
+  "mej_qu": [
+   "Quanta Magazine (2013): The Secret Language of Plants",
+   "https://www.quantamagazine.org/the-secret-language-of-plants-20131216/"
+  ],
+  "mej_sf": [
+   "Slow Food, Ark of Taste: Al-Shih White Wormwood, Al-Jouf",
+   "https://www.fondazioneslowfood.com/en/?p=112244"
+  ],
+  "mej_kb": [
+   "Karban et al. (2000), Communication between plants, Oecologia (abstract)",
+   "https://doi.org/10.1007/pl00008892"
+  ],
+  "mej_ke": [
+   "Kessler et al. (2006), Priming of plant defense responses in nature, Oecologia (abstract)",
+   "https://doi.org/10.1007/s00442-006-0365-8"
+  ],
+  "mej_tz": [
+   "Orchid-like smell of selected teas (2020), Food Research International (abstract)",
+   "https://doi.org/10.1016/j.foodres.2019.108841"
+  ],
+  "mej_tp": [
+   "How the orchid note forms in tea processing (2023), Food Research International (abstract)",
+   "https://doi.org/10.1016/j.foodres.2023.113186"
+  ],
+  "mej_mo": [
+   "Close-range attraction of female oriental fruit moths (1981), Science (abstract)",
+   "https://doi.org/10.1126/science.214.4527.1359"
+  ],
+  "mej_fw": [
+   "Fraterworks (seller): Jasmoneige",
+   "https://fraterworks.com/products/jasmoneige-splendione"
+  ],
+  "mej_pp": [
+   "Première Peau (perfume house): methyl jasmonate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/methyl-jasmonate"
+  ],
+  "mej_pc": [
+   "PubChem: methyl jasmonate, CID 5281929",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methyl%20jasmonate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula,IUPACName/JSON"
+  ],
+  "mej_bx": [
+   "Boix Camps (perfumer, 2009), Atypical Jasmines in Perfumery, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/08/pf.PF_34_09_020_05.pdf"
+  ],
+  "plo_sc": [
+   "ScenTree (perfumery database): Pink lotus absolute",
+   "https://www.scentree.co/en/Pink_lotus_absolute.html"
+  ],
+  "plo_kew": [
+   "Kew, Plants of the World Online: Nelumbo nucifera",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605422-1"
+  ],
+  "plo_pf": [
+   "Shapiro (2004), Pink Lotus Absolute, Perfumer & Flavorist 29",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_29_06_074_05.pdf"
+  ],
+  "plo_ver": [
+   "Versace: Bright Crystal EDT",
+   "https://www.versace.com/us/en/women/accessories/fragrances-body-care/bright-crystal/bright-crystal-edt-90-ml-pink/R510032-R090MLS_RNUL.html"
+  ],
+  "plo_an": [
+   "Arab News (2024): Saudi Arabia's wild lotus shrub",
+   "https://arabnews.com/node/2578590"
+  ],
+  "plo_heat": [
+   "Grant et al. (2009), alternative oxidase in the sacred lotus, Plant Physiology",
+   "https://doi.org/10.1104/pp.109.139394"
+  ],
+  "plo_cul": [
+   "Cullen and Teng (2025), Thermogenic tissues in lotus, Plant Physiology",
+   "https://doi.org/10.1093/plphys/kiaf173"
+  ],
+  "plo_vn": [
+   "VnExpress International (2024): The making of Hanoi luxury lotus tea",
+   "https://e.vnexpress.net/photo/food-recipes/the-making-of-hanoi-luxury-lotus-tea-4770313.html"
+  ],
+  "plo_hpj": [
+   "Wei et al. (2025), lotus aromatic raw materials by flowering stage and organ, Horticultural Plant Journal",
+   "https://doi.org/10.1016/j.hpj.2025.07.002"
+  ],
+  "plo_peer": [
+   "Volatile components of Chinese Antique Lotus (2025), PeerJ",
+   "https://doi.org/10.7717/peerj.19600"
+  ],
+  "plo_gen": [
+   "Ming et al. (2013), Genome of the long-living sacred lotus, Genome Biology",
+   "https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-5-r41"
+  ],
+  "plo_hdt": [
+   "Herodotus, Histories 2.92, translated by G. C. Macaulay",
+   "https://lexundria.com/hdt/2.92/mcly"
+  ],
+  "plo_hg": [
+   "Homes & Gardens: How to grow sacred lotus",
+   "https://www.homesandgardens.com/uk/gardens/how-to-grow-sacred-lotus"
+  ],
+  "hya_kew": [
+   "Kew, World Checklist of Vascular Plants (on GBIF): Hyacinthus orientalis",
+   "https://api.gbif.org/v1/species/206613684/distributions?limit=300"
+  ],
+  "hya_ano": [
+   "Anonis (1985), Hyacinth in Perfumery, Perfumer & Flavorist 10",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8540.pdf"
+  ],
+  "hya_pp": [
+   "Premiere Peau (perfume house), glossary: Hyacinth",
+   "https://premierepeau.com/pages/glossary-terms/hyacinth"
+  ],
+  "hya_emj": [
+   "Unicode, Emoji 15.0: list of released emoji",
+   "https://www.unicode.org/emoji/charts-15.0/emoji-released.html"
+  ],
+  "hya_pro": [
+   "Sarbar and Daniel, Proposal for Hyacinth Flower emoji, Unicode L2/21-215",
+   "https://www.unicode.org/L2/L2021/21215-hyacinth-emoji.pdf"
+  ],
+  "hya_ira": [
+   "Encyclopaedia Iranica: Haft Sin",
+   "https://iranicaonline.org/articles/haft-sin"
+  ],
+  "hya_war": [
+   "Worood wa Azhar (Arabic flower site): Hyacinth (in Arabic)",
+   "https://woroodoazhar.com/o/%D8%B2%D9%87%D8%B1%D8%A9-%D9%87%D8%A7%D9%8A%D8%B3%D9%86%D8%AA-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%86%D9%87%D8%A7"
+  ],
+  "hya_obs": [
+   "Paris Observatory, Dictionary of Astronomy and Astrophysics: ruby",
+   "https://dictionary.obspm.fr/terms/ruby/"
+  ],
+  "hya_ara": [
+   "AramcoWorld (2014): Flowers from the East",
+   "https://archive.aramcoworld.com/issue/201403/flowers.from.the.east.htm"
+  ],
+  "hya_jst": [
+   "JSTOR Daily: Plant of the Month, Hyacinth",
+   "https://daily.jstor.org/plant-of-the-month-hyacinth"
+  ],
+  "hya_nib": [
+   "Nature In Bottle (seller): Hyacinth Absolute Oil",
+   "https://www.natureinbottle.com/product/hyacinth_absolute_oil"
+  ],
+  "hya_cha": [
+   "Chanel (perfume house), Saudi site: Cristalle, eau de toilette",
+   "https://www.chanel.com/sa-en/fragrance/p/115690/cristalle-eau-de-toilette-spray/"
+  ],
+  "hya_gue": [
+   "Guerlain (perfume house): Chamade, eau de toilette",
+   "https://www.guerlain.com/uk/en-uk/p/les-legendaires-chamade---eau-de-toilette-P014310.html"
+  ],
+  "hya_mar": [
+   "Marefa (Arabic encyclopedia): water hyacinth (in Arabic)",
+   "https://www.marefa.org/%D9%88%D8%B1%D8%AF_%D8%A7%D9%84%D9%86%D9%8A%D9%84"
+  ],
+  "hya_nab": [
+   "Nabataty (Saudi plant shop): red hyacinth bulbs (in Arabic)",
+   "https://nabataty.com/store/product/%D8%A7%D8%A8%D8%B5%D8%A7%D9%84-%D9%87%D8%A7%D9%8A%D8%B3%D9%86%D8%AB-%D8%A7%D8%AD%D9%85%D8%B1/"
+  ],
+  "hya_alm": [
+   "Al-Dabaa, Al-Bagoury and others, Ornamental Plants (2004), pp. 61-63 (in Arabic)",
+   "https://almerja.com/reading.php?idm=108972"
+  ],
+  "hya_hkt": [
+   "Hong Kong Hospital Authority, Atlas of Poisonous Plants: Hyacinthus orientalis",
+   "https://www3.ha.org.hk/toxicplant/en/hyacinthus_orientalis.html"
+  ],
+  "civ_riy": [
+   "Hamoud al-Duwaihi, Al Riyadh newspaper (28 January 2017): عطور زمان",
+   "https://a5.alriyadh.com/1566611"
+  ],
+  "civ_yaum": [
+   "Abdulaziz al-Thukair, Al Yaum newspaper (15 December 2026): تاريخ الطيب والتطيّب",
+   "https://www.alyaum.com/articles/6694403/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/%D9%83%D9%84%D9%85%D8%A9-%D9%88%D9%85%D9%82%D8%A7%D9%84/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D9%8A%D8%A8"
+  ],
+  "civ_burck": [
+   "Burckhardt, Travels in Arabia (visit of 1814), Project Gutenberg",
+   "https://www.gutenberg.org/cache/epub/9457/pg9457.txt"
+  ],
+  "civ_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Civet",
+   "https://arctanderonline.com/material/ARC-0119"
+  ],
+  "civ_lis": [
+   "لسان العرب والقاموس المحيط وتاج العروس، مادة زبد / Lisan al-Arab, al-Qamus and Taj al-Arus, root z-b-d",
+   "https://arabiclexicon.hawramani.com/زبد"
+  ],
+  "civ_naw": [
+   "النووي، المجموع شرح المهذب، ج 2 / al-Nawawi, al-Majmu, vol. 2",
+   "https://www.islamweb.net/ar/library/content/14/1239/%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%B2%D8%A8%D8%A7%D8%AF-%D9%88%D9%87%D9%88-%D9%84%D8%A8%D9%86-%D8%B3%D9%86%D9%88%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%B1%D8%A7%D8%A6%D8%AD%D8%AA%D9%87-%D9%83%D8%B1%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%83"
+  ],
+  "civ_pf": [
+   "Anonis (1997), Animal Notes in Perfumery: Civet and Civet Compounds, Perfumer & Flavorist 22",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9703.pdf"
+  ],
+  "civ_st": [
+   "ScenTree (perfumery database): Civet absolute",
+   "https://www.scentree.co/en/Civet_absolute.html"
+  ],
+  "civ_wspa": [
+   "World Society for the Protection of Animals: Civet farming, an Ethiopian investigation (1998 visit)",
+   "https://cdn.shopify.com/s/files/1/0255/1665/files/civet_farming_report.pdf"
+  ],
+  "civ_conv": [
+   "Takele Taye Desta, Kotebe University of Education, The Conversation (17 November 2022)",
+   "https://theconversation.com/civet-musk-a-precious-perfume-ingredient-is-under-threat-steps-to-support-ethiopian-producers-and-protect-the-animals-193469"
+  ],
+  "civ_cor": [
+   "Discover Wildlife (BBC Wildlife Magazine): King Charles III's coronation oil",
+   "https://www.discoverwildlife.com/animal-facts/ambergris-facts"
+  ],
+  "civ_zoo": [
+   "Zoologist (perfume house): Civet",
+   "https://www.zoologistperfumes.com/en-ca/products/civet"
+  ],
+  "cst_mul": [
+   "Müller-Schwarze, Castoreum of Beaver, in Chemical Signals in Vertebrates 6 (Springer, 1992)",
+   "https://dx.doi.org/10.1007/978-1-4757-9655-1_70"
+  ],
+  "cst_wood": [
+   "Müller-Schwarze (beaver researcher), Northern Woodlands magazine (2014): beaver scent",
+   "https://northernwoodlands.org/outside_story/article/beavers"
+  ],
+  "cst_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Castoreum",
+   "https://arctanderonline.com/material/ARC-0087"
+  ],
+  "cst_soc": [
+   "The Perfume Society: Castoreum",
+   "https://perfumesociety.org/ingredients-post/castoreum/"
+  ],
+  "cst_ano": [
+   "Anonis, Castoreum and Castoreum Substitutes, Perfumer & Flavorist 22 (1997)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9735.pdf"
+  ],
+  "cst_leib": [
+   "Leibniz Institute for Food Systems Biology (2023): the odorant receptor for horse stable odour",
+   "https://www.eurekalert.org/news-releases/997327"
+  ],
+  "cst_sct": [
+   "ScenTree (perfumery database): Castoreum resinoid",
+   "https://www.scentree.co/en/Castoreum_resinoid.html"
+  ],
+  "cst_wat": [
+   "Al-Watwat, Mabahij al-Fikar wa-Manahij al-Ibar, p. 116 (al-Maktaba al-Shamela)",
+   "https://shamela.ws/book/771/116"
+  ],
+  "cst_best": [
+   "The Medieval Bestiary: source texts on the beaver (Aesop, Pliny, Albertus Magnus and others)",
+   "https://bestiary.ca/beasts/beastsource152.htm"
+  ],
+  "cst_dozy": [
+   "Dozy, Supplément aux dictionnaires arabes: قندس",
+   "https://arabiclexicon.hawramani.com/%d9%82%d9%86%d8%af%d8%b3/"
+  ],
+  "cst_dart": [
+   "Archaeology Magazine (2021): beaver castoreum on a 6,000-year-old dart",
+   "https://archaeology.org/news/2021/06/15/210616-canada-beaver-castoreum/"
+  ],
+  "cst_hal": [
+   "Halley, Saveljev & Rosell (2020), beavers in Eurasia, Mammal Review",
+   "https://beavertrust.org/wp-content/uploads/2020/08/Halley_et_al-2020-Mammal_Review.pdf"
+  ],
+  "cst_smi": [
+   "Smithsonian Magazine (2023): Does Vanilla Flavoring Actually Come From Beaver Butts?",
+   "https://www.smithsonianmag.com/smart-news/does-vanilla-flavoring-actually-come-from-beaver-butts-180983288/"
+  ],
+  "cst_ibq": [
+   "ScenTree (perfumery database): Isobutyl quinoline",
+   "https://www.scentree.co/en/Isobutyl_quinoline.html"
+  ],
+  "cst_ifra": [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  "cst_mw": [
+   "Merriam-Webster: castor oil",
+   "https://www.merriam-webster.com/medical/castor+oil"
   ]
  },
  "oud": {
@@ -49781,6 +50441,2130 @@
      "From the lexicon",
      "Rosemary",
      "lexicon/rosemary"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "rosewood": {
+  "srcs": [
+   "rwd_arc",
+   "rwd_kew",
+   "rwd_fp2",
+   "rwd_tf",
+   "rwd_dior",
+   "rwd_nah",
+   "rwd_bft",
+   "rwd_mw",
+   "rwd_st",
+   "rwd_fao",
+   "rwd_gil",
+   "rwd_pa",
+   "rwd_br",
+   "rwd_ch",
+   "rwd_rev",
+   "rwd_fp1",
+   "rwd_agr",
+   "rwd_lu",
+   "rwd_her",
+   "rwd_cit",
+   "rwd_ed"
+  ],
+  "origin": [
+   "شمال البرازيل وبيرو وكولومبيا وفنزويلا وغيانا وغويانا الفرنسية وسورينام [rwd_kew]",
+   "Northern Brazil, Peru, Colombia, Venezuela, Guyana, French Guiana and Suriname [rwd_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت عطري أحادي طبيعي من شجرة وحدة، مو أكورد [rwd_arc]",
+    "A single natural essential oil from one tree, not an accord [rwd_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الخشب المفروم بالبخار، وأحيانًا بالموية [rwd_arc]",
+    "Steam distillation of the chipped wood, sometimes water distillation [rwd_arc]"
+   ],
+   [
+    "الجزء المستخدم",
+    "Part used",
+    "خشب الجذع، واليوم الأوراق والأغصان كذلك [rwd_fp2]",
+    "Trunk wood, and today the leaves and branches too [rwd_fp2]"
+   ]
+  ],
+  "ar": {
+   "title": "خشب الورد: لمحة ورد من شجرة أمازون | معجم نوتات",
+   "desc": "خشب الورد زيت عطري من شجرة في الأمازون، مو من شجر الورد. وش علاقته بعطور العود، ووش الفرق بين زيت أوراقه وزيت جذعه، وفي أي عطر تشمه.",
+   "alt": "قطع خشب ورد لونها أصفر محمر ومعها نشارة خشب، وجنبها قارورة صغيرة فيها زيت شفاف",
+   "short": "خشب الورد زيت عطري أحادي طبيعي، يعني من نبتة وحدة مو خلطة. يقطّرونه من خشب شجرة في الأمازون من عايلة شجر الغار. [rwd_arc] اسمها العلمي Aniba rosodora، [rwd_kew] وما هي من شجر الورد. ريحته منعشة وحلوة، فيها خشب وزهر ولمحة بهار. [rwd_arc] والشجرة مهددة، وتجارة زيتها عليها رقابة دولية. [rwd_fp2]",
+   "scent": "خشبي حلو ومنعش، فيه زهر وشوي بهار [rwd_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "اسمه على رف عطور العود",
+     [
+      "يمكن شميته وأنت تدوّر عطر عود. توم فورد تقول إن خشب الورد والهيل يجون في عطرها Oud Wood قبل العود الدخاني. [rwd_tf]",
+      "وديور عندها عطر اسمه Oud Rosewood، يعني «عود وخشب ورد». ملخص الدار يذكر خشب الورد مع العود، لكن وصفها المفصّل يذكر العود وأرز الأطلس والغاياك بس. [rwd_dior] ومتجر النهدي السعودي يحط خشب الورد ضمن الروائح الأساسية لنفس العطر. [rwd_nah]",
+      "واسم العود لحقه من زمان. أول ذكر لزيته في سجلات التصدير كان عام 1889 في غويانا الفرنسية، جنب البرازيل، وكان اسمه فيها «زيت لينالوا». [rwd_bft] ولينالوا كلمة إسبانية كانت تعني خشب العود. [rwd_mw]"
+     ]
+    ],
+    [
+     "اسمه ورد، وهو مو ورد",
+     [
+      "هل ريحته ورد؟ فيه لمحة منه. ScenTree، وهو موقع متخصص في مواد العطور، يحطه مع الروائح الزهرية الوردية. [rwd_st] وأركتاندر، وهو خبير مواد عطرية، يوصفه بأنه خشبي حلو وفيه زهر وبهار. [rwd_arc] أما ليش سمّوه كذا، فما لقينا مصدر يحسمها.",
+      "والشجرة نفسها خضرا طول السنة، وطولها يوصل 30 متر، وكلها عطرية. [rwd_fao] وكتاب قديم عن الزيوت (Gildemeister) يوصف خشب غويانا اللي يطلع منه الزيت: أصفر وهو توّه مقصوص، ويحمر إذا عتق. [rwd_gil]",
+      "والاسم يلخبط، لأن التجار يطلقونه على أخشاب كثيرة. أركتاندر ذكر في 1960 تسعة أخشاب ثانية بهالاسم، وواحد منها ما له ريحة. [rwd_arc] وخشب الورد اللي ينصنع منه الأثاث من أشجار ثانية. [rwd_st]",
+      "وفي البرازيل دخل في صابون اسمه ورد. عايلة من أصل برتغالي في مدينة بيليم نزّلت عام 1930 صابون في عطره زيت خشب الورد، واسمه «فيبو ريحة الورد». كان أغلى من الصابون العادي بخمس مرات، ومع هذا اشتهر. [rwd_pa]"
+     ]
+    ],
+    [
+     "الجذوع على الراس، والمحرك من مركب غرقان",
+     [
+      "كيف يطلع الزيت؟ يفرمون الخشب ويقطّرونه، وكل 100 كيلو تعطي قرابة كيلو زيت. [rwd_st]",
+      "وفي غويانا الفرنسية زمان، كان الحطّاب يقص الشجرة قطع، وزن الوحدة قرابة 40 كيلو، ويشيلها على راسه لين جدول الموية. يسد الجدول بخشب وطين، ثم يكسر السد، فتجرف الموية الخشب إلى المعمل. [rwd_bft]",
+      "وفي بلدة ماويس البرازيلية زارت مجلة علمية معمل لعايلة ماغالدي في 2012. غلاية البخار والمحرك أخذوهم من مركب غرق قبل عشرات السنين، والمحرك يشغّل منشار يقص الجذوع. والتقطير بالبخار ياخذ يوم، ويخلّي في المكان ريحة حلوة قريبة من الليمون. [rwd_fp2]"
+     ]
+    ],
+    [
+     "زيت الأوراق وزيت الجذع: وش الفرق؟",
+     [
+      "أكثر مادة في الزيت اسمها اللينالول، [rwd_st] ولها نسختين، كل وحدة مثل صورة الثانية في المراية. نسخة ريحتها أقرب للخشب، ونسخة أحلى وفيها حمضيات. [rwd_br]",
+      "باحثين فحصوا 82 عيّنة من أشجار غويانا الفرنسية. اللينالول في زيت الجذع كان كله تقريبًا من النسخة الخشبية، وفي زيت الأوراق أكثره من النسخة الحلوة. [rwd_ch] وفي عيّنات من البرازيل طلعت النسب مختلفة. [rwd_rev]",
+      "وأي ريحة أحسن؟ في 2012 قال صاحب المعمل زانوني ماغالدي إن ريحة زيت الأوراق لحاله مو بنفس الجودة. [rwd_fp2] وقبله حكت مجلة FAPESP عام 2005 عن باحث برازيلي عالج زيت الأوراق في المختبر، وأرسله مع زيت الخشب إلى اثنين من مندوبي دور العطور. قالوا إن الفرق بسيط جدًا، وواحد منهم فضّل زيت الأوراق. [rwd_fp1]"
+     ]
+    ],
+    [
+     "وش يتغير اليوم",
+     [
+      "الشجرة قليلة ومتفرقة: مجلة FAPESP العلمية تقول وحدة في كل 6 هكتار، [rwd_fp1] ومراجعة علمية من 2021 تقول وحدة في كل 7. [rwd_rev] يعني ممكن تمشي مساحة 8 ملاعب كورة أو أكثر عشان تلقى شجرة وحدة.",
+      "وكانوا يقصّون الشجرة كلها عشان الزيت. [rwd_fao] ونزل الإنتاج من 500 طن في السنة في السبعينات إلى 1.48 طن بس في 2021، حسب موقع زراعي برازيلي. [rwd_agr]",
+      "والحل اللي تشتغل عليه مؤسسة Embrapa للبحث الزراعي بسيط: يقصّون الأوراق والأغصان ويخلّون الشجرة واقفة. [rwd_agr] وفي 2012 قالت عايلة ماغالدي إن الشجرة ترجع تورق كاملة بعد القص. [rwd_fp2] وفي بيرو، تقول شركة Lush إن مورّدها يقطع الجذع على ارتفاع متر على الأقل، عشان يطلع من جديد. [rwd_lu]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "في أي عطر أشم خشب الورد؟",
+     "هيرميس تذكره بين أهم خامات عطرها H24، مع القصعين، وهو نوع من المريمية، والنرجس. [rwd_her] وتوم فورد تذكره في وصف Oud Wood. [rwd_tf] والصفحتين ما وضّحوا إذا كان الزيت الطبيعي أو تركيبة بريحته."
+    ],
+    [
+     "هل عطري اللي فيه خشب الورد ممنوع؟",
+     "لا. CITES تراقب الخشب والزيت، والعطر الجاهز ما تشمله. [rwd_cit] أما الزيت الصافي فتصديره عليه رقابة وشهادات. [rwd_fp2] ومتجر أمريكي يبيع زيت أوراق الشجرة كاتب إنه ما يقدر يشحنه برّا بلده بسبب الاتفاقية. [rwd_ed]"
+    ],
+    [
+     "وش حل محله في العطور؟",
+     "أول شي اللينالول المصنّع. واللي يبي لينالول طبيعي راح لزيت الهو (ho) الصيني لأنه أرخص، حسب تقرير لمنظمة الفاو عام 1995. [rwd_fao] لكن أركتاندر كتب في 1960 إن الزيت الطبيعي أحسن من المصنّع في عطور الصابون. [rwd_arc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللينالول",
+     "lexicon/linalool"
+    ],
+    [
+     "من المعجم",
+     "العود",
+     "lexicon/oud"
+    ],
+    [
+     "من المعجم",
+     "القصعين",
+     "lexicon/clary-sage"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Rosewood: A Hint of Rose From an Amazon Tree | Notat",
+   "desc": "Rosewood is a fragrant oil from an Amazon tree, not from a rose bush. Its link to oud perfumes, how leaf oil differs from trunk oil, and where to smell it.",
+   "alt": "Pieces of reddish-yellow rosewood with wood shavings, beside a small vial of clear oil",
+   "short": "Rosewood is a single natural essential oil, from one plant and not a blend. It is distilled from the wood of an Amazon tree of the laurel family, [rwd_arc] Aniba rosodora, [rwd_kew] which is not a rose. It smells fresh and sweet, woody and floral, slightly spicy. [rwd_arc] The tree is threatened, and trade in its oil is under international control. [rwd_fp2]",
+   "scent": "Sweet, fresh and woody, floral with a little spice [rwd_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "On the oud perfume shelf",
+     [
+      "You may have smelled it while looking for an oud. Tom Ford says rosewood and cardamom come before the smoky oud in its Oud Wood. [rwd_tf]",
+      "Dior has a perfume named Oud Rosewood. The house's short summary mentions rosewood with oud, but its full description names only oud, Atlas cedar and guaiac. [rwd_dior] The Saudi shop Nahdi lists rosewood among the main smells of the same perfume. [rwd_nah]",
+      "Oud was in its name long ago. The oil first appears in export records in 1889, in French Guiana, next to Brazil, where it was written as \"oil of linaloe\". [rwd_bft] Lináloe is a Spanish word that once meant oud wood. [rwd_mw]"
+     ]
+    ],
+    [
+     "Rose by name, not a rose",
+     [
+      "Does it smell of roses? There is a hint. ScenTree, a site that specialises in perfume materials, places it among rosy floral smells. [rwd_st] Arctander, an expert on perfume materials, describes it as sweet and woody, with flowers and spice. [rwd_arc] As for why it got the name, we found no source that settles it.",
+      "The tree itself is evergreen, grows up to 30 metres tall, and is fragrant in every part. [rwd_fao] An old book on oils, by Gildemeister, describes the Guiana wood that gave the oil: yellow when freshly cut, reddish as it ages. [rwd_gil]",
+      "The name is confusing, because traders give it to many woods. In 1960 Arctander listed nine other woods with this name, one of them odourless. [rwd_arc] The rosewood used for furniture also comes from other trees. [rwd_st]",
+      "In Brazil it went into a soap named after roses. In 1930 a family of Portuguese origin in the city of Belém launched a soap with rosewood oil in its scent and called it Phebo Odor de Rosas, \"scent of roses\". It cost five times as much as ordinary soap, and still became famous. [rwd_pa]"
+     ]
+    ],
+    [
+     "Logs on heads, and a motor from a sunken boat",
+     [
+      "How is the oil made? The wood is crushed and distilled, and every 100 kg gives about one kilo of oil. [rwd_st]",
+      "In French Guiana in the old days, the woodcutter cut the tree into logs of about 40 kg each and carried them on his head to a creek. He dammed the creek with wood and earth, then broke the dam so the water swept the logs to the mill. [rwd_bft]",
+      "In the Brazilian town of Maués, a science magazine visited the Magaldi family's mill in 2012. The boiler and motor came from a boat that sank decades ago, and the motor drives a saw that cuts the trunks. Steam distillation takes a day and leaves a sweet, lemony smell in the air. [rwd_fp2]"
+     ]
+    ],
+    [
+     "Leaf oil and trunk oil: what is the difference?",
+     [
+      "The main compound in the oil is called linalool. [rwd_st] It has two forms, each like the other's reflection in a mirror. One smells woodier, the other sweeter, with citrus. [rwd_br]",
+      "Researchers tested 82 samples from trees in French Guiana. In the trunk oil the linalool was almost entirely the woody form, and in the leaf oil mostly the sweet one. [rwd_ch] Samples from Brazil gave different proportions. [rwd_rev]",
+      "Which smells better? In 2012 the mill owner Zanoni Magaldi said the scent of oil from the leaves alone is not as good. [rwd_fp2] Earlier, in 2005, the magazine FAPESP told of a Brazilian researcher who treated leaf oil in the laboratory and sent it, with wood oil, to two representatives of perfume houses. They found very little difference, and one of them preferred the leaf oil. [rwd_fp1]"
+     ]
+    ],
+    [
+     "What is changing today",
+     [
+      "The trees are few and scattered: the science magazine FAPESP says one in every 6 hectares, [rwd_fp1] and a 2021 scientific review says one in every 7. [rwd_rev] So you might walk the area of 8 football pitches or more to find a single tree.",
+      "The oil used to come from felling the whole tree. [rwd_fao] Output fell from 500 tonnes a year in the seventies to just 1.48 tonnes in 2021, according to a Brazilian farming news site. [rwd_agr]",
+      "The answer that the agricultural research body Embrapa is working on is simple: cut leaves and branches and leave the tree standing. [rwd_agr] In 2012 the Magaldi family said a stripped tree grows back completely. [rwd_fp2] In Peru, the company Lush says its supplier cuts the trunk at least one metre above the ground so that it grows back. [rwd_lu]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which perfume can I smell rosewood in?",
+     "Hermès lists it among the main raw materials of H24, with clary sage and narcissus. [rwd_her] Tom Ford mentions it in its description of Oud Wood. [rwd_tf] Neither page told us whether it is the natural oil or a blend with its smell."
+    ],
+    [
+     "Is my perfume with rosewood banned?",
+     "No. CITES controls the wood and the oil; the finished perfume is not covered. [rwd_cit] Exports of the pure oil are monitored and certified. [rwd_fp2] One US shop that sells the leaf oil states that it cannot ship it abroad because of the agreement. [rwd_ed]"
+    ],
+    [
+     "What took its place in perfume?",
+     "Synthetic linalool first of all. Those who want natural linalool turned to Chinese ho oil because it is cheaper, according to a 1995 FAO report. [rwd_fao] Yet Arctander wrote in 1960 that the natural oil is better than the synthetic in soap perfumes. [rwd_arc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Linalool",
+     "lexicon/linalool"
+    ],
+    [
+     "From the lexicon",
+     "Oud",
+     "lexicon/oud"
+    ],
+    [
+     "From the lexicon",
+     "Clary sage",
+     "lexicon/clary-sage"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "ho-wood": {
+  "srcs": [
+   "how_sc",
+   "how_arl",
+   "how_arw",
+   "how_ncku",
+   "how_nchu",
+   "how_thr",
+   "how_lu",
+   "how_ff",
+   "how_az",
+   "how_var",
+   "how_rev",
+   "how_fao",
+   "how_cor",
+   "how_kin"
+  ],
+  "origin": [
+   "موطن الشجرة: اليابان وكوريا وتايوان، حسب قاعدة بيانات حدائق كيو [how_rev]",
+   "The tree's native range: Japan, Korea and Taiwan, according to the Kew Gardens database [how_rev]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، من نوع شجر واحد، مو أكورد ولا خلطة [how_sc]",
+    "A single natural oil from one kind of tree, not an accord or a blend [how_sc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الخشب أو الورق والأغصان بالبخار، [how_sc][how_lu] وبعضه ينتقّى بتقطير ثاني [how_az]",
+    "Steam distillation of the wood, or of the leaves and branches, [how_sc][how_lu] and some of it is purified by further distillation [how_az]"
+   ],
+   [
+    "الاسم العلمي",
+    "Botanical name",
+    "Cinnamomum camphora، صنف اللينالول. والاسم الأحدث للشجرة Camphora officinarum [how_sc][how_rev]",
+    "Cinnamomum camphora, linalool type. The newer name of the tree is Camphora officinarum [how_sc][how_rev]"
+   ]
+  ],
+  "ar": {
+   "title": "خشب الهو: الزيت اللي سمّوه «خايس» | معجم نوتات",
+   "desc": "زيت خشب الهو يطلع من شجرة كافور ريحتها زهر. قصة اسم تغيّر من «خايس» إلى «عطر»، وليش ممكن يكون زيت الخشب من الورق، ووش علاقته بخشب الورد.",
+   "alt": "رقائق خشب فاتح وغصن أوراق خضرا لامعة من شجرة الكافور، وجنبها قارورة صغيرة فيها زيت شفاف",
+   "short": "زيت خشب الهو زيت طبيعي أحادي، يعني من نوع شجر واحد ومو خلطة. يتقطر من خشب أو ورق صنف من شجرة الكافور ما فيه تقريبًا كافور. [how_sc] وريحته زهر وخشب، وفيها حلاوة ولمسة حمضيات. [how_lu] وصنّاع العطور يحطونه كثير بديل لخشب الورد، لأن خشب الورد مهدد بالانقراض وريحتهم متشابهة. [how_lu]",
+   "scent": "زهر وخشب، وفيه حلاوة ولمسة حمضيات [how_lu]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "شجرة كافور ريحتها زهر",
+     [
+      "اهرس حبة كزبرة ناشفة من المطبخ وشمّها. دار العطور Ffern تقول إن ريحة خشب الهو قريبة منها، [how_ff] والمادة الأساسية وحدة في زيت الاثنين: اللينالول. [how_sc][how_cor]",
+      "والغريب إن هالريحة تجي من شجرة كافور. الكافور ريحته قوية ونعرفها، بس هالصنف زيته ما فيه تقريبًا كافور. [how_sc] ريحته زهر وخشب، على وصف شركة Lush. [how_lu] هذا هو خشب الهو."
+     ]
+    ],
+    [
+     "من «خايس» إلى «عطر»",
+     [
+      "في تايوان زمان كان الناس يستخرجون الكافور من الشجر. وهالصنف كان عندهم ما ينفع للكافور، ما يطلّعون منه إلا زيت. وكان اسم الشجرة عندهم «الكافور الخايس»، واسم زيتها «الزيت الخايس». [how_ncku][how_thr]",
+      "وكانت اليابان تحكم تايوان وقتها، وكان الكافور تحت مكتب حكومي اسمه مكتب الاحتكار. جاب المكتب دكتور صيدلة ياباني اسمه ناغاي كازو يفحص الزيت. طلع مليان لينالول، وهي مادة ريحتها زهر وتنفع للعطور. فتغيّر الاسم إلى «الكافور العطر»، وجرّب المكتب يسوّي من زيته عطر. [how_ncku]",
+      "والاسم الجديد ينقال بالياباني «هو-شو»، ومنه أسماء مثل «هو وود» لزيت الخشب و«هو ليف» لزيت الورق. [how_kin]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1901",
+        "يبدأ البحث الحكومي في هالزيت. [how_ncku]"
+       ],
+       [
+        "1916",
+        "مكتب الاحتكار يغيّر اسم الشجرة من «خايس» إلى «عطر». [how_nchu]"
+       ],
+       [
+        "1933",
+        "بعد 32 سنة ينجحون في زيت عالي الجودة. الصعب كان تنقية الزيت من الكافور المخلوط فيه، لأن الاثنين يغلون على حرارة متقاربة. [how_ncku]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "اسمه خشب، ويمكن يكون ورق",
+     [
+      "اقرا وصف الزيت عند اللي يستخدمونه. شركة Lush تقول إنه يتقطر بالبخار من ورق الشجرة وأغصانها، [how_lu] ودار العطور Ffern تقول نفس الشي. [how_ff] أما موقع ScenTree المتخصص فيقول إن الخشب هو الأكثر استخدامًا في العطور. [how_sc] يعني الاسم لحاله ما يقول لك من وين طلع.",
+      "وللورق ميزة: الشجرة تبقى واقفة. ستيفن أركتاندر، خبير المواد العطرية، كتب في 1960 إن ورقها ممكن ينقطف مرة أو مرتين في السنة وما تتضرر، وإن زيت الورق أرخص من زيت الخشب. [how_arl]"
+     ]
+    ],
+    [
+     "شجر متشابه، والخشم يفرّق",
+     [
+      "لو وقفت قدام شجرة كافور عادية وشجرة هو، ما تفرّق بينهم بعينك. الطريقة إنك تكشط شوي من الخشب، أو تفرك ورقة بين أصابعك وتشمها. [how_nchu]",
+      "وفي تجربة كبيرة طلعت شجرة الهو قليلة. باحثين قطّروا ورق 974 شجرة كافور من 13 مقاطعة في الصين، وطلع منها 140 بس من صنف اللينالول، يعني شجرة من كل 7 تقريبًا. وأكبر مجموعة 249 شجرة، وأكثر مادة في زيتها هي اللي تعطي اليوكالبتوس ريحته. [how_var]"
+     ]
+    ],
+    [
+     "بديل خشب الورد",
+     [
+      "خشب الورد شجر من الأمازون، [how_fao] وصار مهدد بالانقراض. وريحة خشب الهو تشبهه، فصار صنّاع العطور يحطونه بداله كثير. [how_lu] وفي 1995 كتبت منظمة الفاو إن زيت الهو الصيني أخذ أغلب مكان خشب الورد كمصدر للينالول الطبيعي. [how_fao]",
+      "وللحين له مكانه. دار Ffern الإنجليزية تستخدمه في 7 من عطورها، وتجيبه من فوجيان في الصين، وتقول إنه يركب مع الريحان والأرز والجيرانيوم والصندل. [how_ff]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وين أشمه في عطر؟",
+     "دار Ffern تكتبه في مكوّنات 7 من عطورها. [how_ff] وما لقينا عطر ينباع في السعودية وتذكره داره بالاسم. وأقرب تجربة في بيتك هي حبة الكزبرة."
+    ],
+    [
+     "هل ريحته كافور؟",
+     "حسب الزيت. أركتاندر كتب في 1960 إن أجود زيوت الخشب ما تكاد تنشم فيها ريحة الكافور، وإن الزيت الصيني وقتها كان في العادة كافوره أكثر من اللينالول. [how_arw] أما صنف اللينالول اللي تستخدمه العطور اليوم فما فيه تقريبًا كافور. [how_sc]"
+    ],
+    [
+     "كيف أعرف الزيت الصح إذا طلبته؟",
+     "دوّر على الاسم Cinnamomum camphora ومعه كلمة linalool. [how_az] لا تكتفي بالاسم الأول لحاله، لأن زيت الكافور يطلع من نفس نوع الشجر. [how_sc] وما لقينا متجر سعودي يبيع خشب الهو. وصفحة Lush العربية للبحرين تشرحه، وما تذكر أي منتج فيه. [how_lu]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللينالول",
+     "lexicon/linalool"
+    ],
+    [
+     "من المعجم",
+     "الكزبرة",
+     "lexicon/coriander"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Ho wood: the oil they called stinky | Notat",
+   "desc": "Ho wood oil comes from a camphor tree that smells of flowers. How its name went from stinky to fragrant, and why this wood oil may come from leaves.",
+   "alt": "Pale wood chips and a sprig of glossy green camphor tree leaves, with a small vial of clear oil",
+   "short": "Ho wood oil is a single natural oil, not a blend. It is distilled from the wood or leaves of a camphor tree type with almost no camphor. [how_sc] It smells of flowers and wood, with some sweetness and a touch of citrus. [how_lu] Perfumers often use it in place of rosewood, which is endangered and smells similar. [how_lu]",
+   "scent": "Flowers and wood, with sweetness and a touch of citrus [how_lu]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A camphor tree that smells of flowers",
+     [
+      "Crush a dried coriander seed from the kitchen and smell it. The perfume house Ffern says ho wood smells close to it, [how_ff] and the oils of both share one main compound: linalool. [how_sc][how_cor]",
+      "The odd part is that this smell comes from a camphor tree. We all know the strong smell of camphor, yet the oil of this type has almost none of it. [how_sc] It smells of flowers and wood, as the company Lush puts it. [how_lu] This is ho wood."
+     ]
+    ],
+    [
+     "From stinky to fragrant",
+     [
+      "In old Taiwan, people extracted camphor from trees. To them this type was no good for camphor; all they got from it was oil. Their name for the tree was \"stinky camphor\", and its oil was \"stinky oil\". [how_ncku][how_thr]",
+      "Japan ruled Taiwan then, and camphor came under a government office called the monopoly bureau. The bureau brought in a Japanese doctor of pharmacy, Nagai Kazuo, to study the oil. It turned out to be full of linalool, a compound that smells of flowers and is useful in perfume. So the name became \"fragrant camphor\", and the bureau tried making perfume from its oil. [how_ncku]",
+      "In Japanese the new name is said \"ho-sho\", and from it come names such as \"ho wood\" for the wood oil and \"ho leaf\" for the leaf oil. [how_kin]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1901",
+        "Government research on this oil begins. [how_ncku]"
+       ],
+       [
+        "1916",
+        "The monopoly bureau changes the tree's name from \"stinky\" to \"fragrant\". [how_nchu]"
+       ],
+       [
+        "1933",
+        "After 32 years they succeed in making a high-grade oil. The hard part was clearing the oil of the camphor mixed in it, as the two boil at close temperatures. [how_ncku]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Called wood, though it may be leaf",
+     [
+      "Read how users describe the oil. The company Lush says it is steam distilled from the tree's leaves and branches, [how_lu] and the perfume house Ffern says the same. [how_ff] The specialist site ScenTree, though, says the wood is what perfumery uses most. [how_sc] So the name alone does not tell you where it came from.",
+      "Leaves have an advantage: the tree stays standing. Steffen Arctander, an expert on perfume materials, wrote in 1960 that its leaves can be stripped once or twice a year without harm, and that leaf oil is cheaper than wood oil. [how_arl]"
+     ]
+    ],
+    [
+     "Trees look alike, the nose can tell",
+     [
+      "Stand before an ordinary camphor tree and a ho tree and your eyes cannot tell them apart. The way is to scrape a little wood, or rub a leaf between your fingers and smell it. [how_nchu]",
+      "In one large sample, ho trees were few. Researchers distilled leaves from 974 camphor trees in 13 provinces of China, and only 140 were of the linalool type, about one tree in 7. The largest group was 249 trees, and the main compound in their oil is the one that gives eucalyptus its smell. [how_var]"
+     ]
+    ],
+    [
+     "The stand-in for rosewood",
+     [
+      "Rosewood is an Amazon tree, [how_fao] now threatened with extinction. Ho wood smells like it, so perfumers often use it instead. [how_lu] In 1995 the FAO wrote that Chinese ho oil had largely taken rosewood's place as a source of natural linalool. [how_fao]",
+      "It still has its place. The English house Ffern uses it in 7 of its fragrances, sources it from Fujian in China, and says it goes well with basil, cedarwood, geranium and sandalwood. [how_ff]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Where can I smell it in a perfume?",
+     "The house Ffern lists it as an ingredient in 7 of its fragrances. [how_ff] We found no perfume sold in Saudi Arabia whose maker names it. The closest test at home is the coriander seed."
+    ],
+    [
+     "Does it smell of camphor?",
+     "It depends on the oil. Arctander wrote in 1960 that the best wood oils had hardly any camphor smell, while the Chinese oil of the time usually held more camphor than linalool. [how_arw] The linalool type that perfumery uses today has almost no camphor. [how_sc]"
+    ],
+    [
+     "How do I pick the right oil if I order it?",
+     "Look for the name Cinnamomum camphora together with the word linalool. [how_az] The first name alone is not enough, because camphor oil comes from the same kind of tree. [how_sc] We found no Saudi shop that sells ho wood. Lush's Arabic page for Bahrain explains it without naming a product that holds it. [how_lu]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Linalool",
+     "lexicon/linalool"
+    ],
+    [
+     "From the lexicon",
+     "Coriander",
+     "lexicon/coriander"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "camphor": {
+  "srcs": [
+   "cam_kew",
+   "cam_pha",
+   "cam_rob",
+   "cam_aw",
+   "cam_sct",
+   "cam_tgs",
+   "cam_lex",
+   "cam_kin",
+   "cam_arw",
+   "cam_arb",
+   "cam_arl",
+   "cam_tai",
+   "cam_nms",
+   "cam_nag",
+   "cam_osa",
+   "cam_nyc",
+   "cam_syn",
+   "cam_dor"
+  ],
+  "origin": [
+   "اليابان وتايوان وجزيرة جيجو الكورية [cam_kew]",
+   "Japan, Taiwan and the Korean island of Jeju [cam_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي (من نبتة وحدة، مو خلطة)، ومعه مادة صلبة من نفس الخشب هي الكافور [cam_pha]",
+    "A single natural oil (one plant, not a blend); the solid camphor comes from the same wood [cam_pha]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الخشب بالبخار، [cam_rob] ثم فصل بلورات الكافور، وتقطير الزيت الباقي مرة ثانية لأجزاء، الأبيض واحد منها [cam_arw]",
+    "Steam distillation of the wood, [cam_rob] removal of the camphor crystals, then a second distillation that divides the remaining oil; the white oil is one part [cam_arw]"
+   ],
+   [
+    "الاسم العلمي",
+    "Botanical name",
+    "Camphora officinarum، وللحين ينكتب عند البائعين باسمه السابق Cinnamomum camphora [cam_kew] [cam_rob]",
+    "Camphora officinarum; sellers still write its earlier name, Cinnamomum camphora [cam_kew] [cam_rob]"
+   ]
+  ],
+  "ar": {
+   "title": "الكافور: زيت طلعوا منه الكافور | معجم نوتات",
+   "desc": "بطيخ من كافور في كنوز القاهرة، وأفلام سينما، وشجرة تخترق محطة قطار. وزيت أبيض اسمه كافور وما فيه من الكافور إلا القليل.",
+   "alt": "رقائق خشب شجرة الكافور وجنبها بلورات كافور بيضا",
+   "short": "الكافور مادة بيضا متبلورة تطلع من خشب شجرة في شرق آسيا. ومن نفس الخشب يطلع زيت عطري طبيعي أحادي، مو خلطة. [cam_kew] [cam_pha] وكلامنا هنا عن الزيت الأبيض، وهو يتقطر بالبخار من الخشب، [cam_rob] وريحته قريبة من اليوكالبتوس. [cam_aw] وصنّاع العطور يستخدمون الكافور عشان يعطي العطر انتعاش. [cam_sct]",
+   "scent": "كافور وأعشاب، ومعها صنوبر ونعناع [cam_tgs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ثلاث أشياء اسمها كافور",
+     [
+      "الأول في النخلة: الغلاف اللي يطلع منه الطلع. اسمه بالعربي القديم كافور، كذا ينقل الجوهري في معجمه «الصحاح» عن الأصمعي. وبعدها يقول إن الكافور من الطيب. [cam_lex]",
+      "والثاني شجرة الكافور اللي في الرياض. هذي كينا، نوع من اليوكالبتوس أصله من أستراليا. [cam_kin]",
+      "والثالث هو صاحب هالصفحة: شجرة من عايلة الغار، موطنها اليابان وتايوان وجزيرة جيجو الكورية. [cam_kew] ومن الاسم العربي جا اسمه في لغات أوروبا، مثل camphor بالإنجليزي. [cam_pha]"
+     ]
+    ],
+    [
+     "بطيخة كافور في صندوق ذهب",
+     [
+      "في القرن الحادي عشر تبعثرت في القاهرة كنوز الخليفة الفاطمي المستنصر. والمؤرخين العرب عدّوا فيها، وهم مستغربين، مئات البطيخات المشكّلة من كافور، عليها ذهب وجواهر. [cam_pha]",
+      "وحدة منها وزنها 70 مثقال، يعني قرابة 324 جرام، ومحفوظة في صندوق ذهب وزنه 3000 مثقال، يعني قرابة 13.9 كيلو. [cam_pha]",
+      "وفيه مفاجأة: أول كافور عرفه الناس كان من شجرة ثانية تنبت في سومطرة. وبعد قرنين من المستنصر قال الرحالة ماركو بولو إن كافور سومطرة ينباع بوزنه ذهب. [cam_pha] أما شجرة هالصفحة، فمتى بدأ الصينيين يطلّعون كافورها؟ كتاب من 1879 يقول إن هالشي ما هو معروف. [cam_pha]"
+     ]
+    ],
+    [
+     "زيت كافور، والكافور وين؟",
+     [
+      "في تايوان في القرن التاسع عشر كانوا يقطّعون الخشب رقائق صغيرة، ويغلون تحتها موية، وفوقها قدور فخار مقلوبة. البخار يمر على الخشب ويشيل الكافور، ويتجمع في أعلى القدر بلورات بيضا يكشطونها كل كم يوم. [cam_pha]",
+      "ومع البلورات زيت. يفصلونه عنها بالكبس، ثم يقطّرونه مرة ثانية ويقسمونه: أبيض خفيف، [cam_arw] وبني، [cam_arb] وأزرق ثقيل. [cam_arl] يعني الأبيض جزء واحد من الزيت اللي بقى بعد ما فصلوا الكافور. [cam_arw] وما فيه من الكافور إلا القليل. [cam_aw]",
+      "وخبير المواد العطرية ستيفن أركتاندر كتب في 1960 إن الأبيض نادر يدخل العطور مثل ما هو. كان مادة خام يفصلون منها مواد ثانية للعطور، وأجزاء منه تعطّر المنظفات، وبعضهم يغش فيه زيت إكليل الجبل والزعتر. [cam_arw] والزيت البني كانوا يطلّعون منه مادة ينصنع منها الفانيلين. [cam_arb]"
+     ]
+    ],
+    [
+     "من تايوان لهوليوود",
+     [
+      "أفلام السينما القديمة كانت من السليلويد، وهو بلاستيك يدخل الكافور في صناعته. ومنسق معرض عن الكافور في متحف تايوان الوطني يقول إن كافور تايوان له فضل كبير على هوليوود. [cam_tai]",
+      "وبين 1910 و1916 كان أكثر من نص كافور العالم يطلع من تايوان. [cam_tai] واليوم ما عاد يقطعون شجره هناك بكميات كبيرة، ويزرعونه في الشوارع للظل. [cam_nms] والزيت الأبيض اللي تبيعه Robertet، وهي دار مواد عطرية، يجي من الصين. [cam_rob] والشجرة نفسها يعدّها نباتيين حديقة Kew في لندن منقولة للصين، مو من أهلها. [cam_kew]"
+     ]
+    ],
+    [
+     "شجر ما يستسلم",
+     [
+      "في أغسطس 1945 انفجرت القنبلة الذرية فوق ناغازاكي. شجرة كافور كبيرة هناك انشق جذعها وطارت أغصانها واحترقت، وبعدها طلّعت أغصان جديدة. وهي واقفة لين اليوم. [cam_nag]",
+      "وفي محطة قطار كاياشيما في أوساكا شجرة كافور ثانية تخترق رصيف المحطة. لما بنوا المحطة طلب الأهالي ما تنقطع، فبنوا الرصيف حولها. [cam_osa]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين مكعبات الكافور وزيت الكافور الأبيض؟",
+     "المكعبات هي المادة نفسها، صلبة وبيضا. [cam_nyc] والزيت الأبيض سائل راح منه أغلب الكافور. [cam_aw] والمادة الصلبة تتبخر حتى على حرارة الغرفة. [cam_pha] وناس يحطونها ضد الحشرات، وإدارة الصحة في نيويورك تقول لا تستخدمها كذا في البيت. [cam_nyc]"
+    ],
+    [
+     "هل كل كافور ينباع من الشجرة؟",
+     "لا. فيه كافور مصنّع من مادة تطلع مع زيت التربنتين، والطبيعي يطلع من النبات. [cam_syn] وأكبر مصدر طبيعي له هو شجرة الكافور. [cam_sct]"
+    ],
+    [
+     "وش الحديث اللي جا فيه الكافور في غسل الميت؟",
+     "عن أم عطية رضي الله عنها، قالت: «دخل علينا رسول الله صلى الله عليه وسلم حين توفيت ابنته، فقال: اغسلنها ثلاثًا أو خمسًا أو أكثر من ذلك إن رأيتن ذلك، بماء وسدر، واجعلن في الآخرة كافورًا أو شيئًا من كافور، فإذا فرغتن فآذنني. فلما فرغنا آذناه، فأعطانا حقوه، فقال: أشعرنها إياه. تعني إزاره». صحيح البخاري، رقم 1253. [cam_dor]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اليوكالبتوس",
+     "lexicon/eucalyptus"
+    ],
+    [
+     "من المعجم",
+     "إكليل الجبل",
+     "lexicon/rosemary"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Camphor: An Oil With Little Camphor | Notat",
+   "desc": "Camphor melons among Cairo's treasures, cinema film, and a tree through a train station. And a white oil named camphor that holds only a little of it.",
+   "alt": "Chips of camphor wood beside white camphor crystals",
+   "short": "Camphor is a white crystalline solid from the wood of an East Asian tree. The same wood gives an essential oil, a single natural material and not a blend. [cam_kew] [cam_pha] This page is about the white oil, steam-distilled from the wood, [cam_rob] with a smell close to eucalyptus. [cam_aw] Perfumers use camphor to give a perfume freshness. [cam_sct]",
+   "scent": "Camphor and herbs, with pine and mint [cam_tgs]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Three things called kafur",
+     [
+      "The first is in the date palm: the sheath its flowers come out of. Old Arabic calls it kafur, as al-Jawhari reports from al-Asma'i in his dictionary, al-Sihah. He then adds that kafur is also a perfume. [cam_lex]",
+      "The second is the \"kafur tree\" of Riyadh. That is a eucalyptus, originally from Australia. [cam_kin]",
+      "The third is the subject of this page: a tree of the laurel family, native to Japan, Taiwan and the Korean island of Jeju. [cam_kew] Its name in European languages, such as camphor in English, comes from the Arabic one. [cam_pha]"
+     ]
+    ],
+    [
+     "A camphor melon in a gold box",
+     [
+      "In the eleventh century the treasures of the Fatimid caliph al-Mustansir were scattered in Cairo. Arab historians listed with astonishment hundreds of melons shaped from camphor, decorated with gold and jewels. [cam_pha]",
+      "One weighed 70 mithqals, about 324 grams, and was kept in a gold box of 3000 mithqals, about 13.9 kilos. [cam_pha]",
+      "Here is the surprise: the first camphor people used came from another tree, which grows in Sumatra. Two centuries after al-Mustansir, the traveller Marco Polo said Sumatran camphor sold for its weight in gold. [cam_pha] And when did the Chinese start taking camphor from the tree on this page? A book from 1879 says that is not known. [cam_pha]"
+     ]
+    ],
+    [
+     "Camphor oil, but where is the camphor?",
+     [
+      "In nineteenth-century Taiwan the wood was cut into small chips, with water boiling below and upturned clay pots above. The steam passed through the wood and carried the camphor off, and it gathered at the top of the pot as white crystals, scraped out every few days. [cam_pha]",
+      "An oil comes with the crystals. It is pressed out of them, then distilled again and divided: a light white oil, [cam_arw] a brown one, [cam_arb] and a thick blue one. [cam_arl] So the white oil is one part of what remains after the camphor is removed. [cam_arw] It holds only a little camphor. [cam_aw]",
+      "Steffen Arctander, an expert on perfume materials, wrote in 1960 that the white oil was hardly used in perfumes as it is. It was a raw material from which other perfume compounds were separated. Parts of it scented detergents, and some used it to adulterate rosemary and thyme oils. [cam_arw] The brown oil gave a compound from which vanillin was made. [cam_arb]"
+     ]
+    ],
+    [
+     "From Taiwan to Hollywood",
+     [
+      "Old cinema film was made of celluloid, a plastic that needs camphor in its making. The curator of a camphor exhibition at the National Taiwan Museum says Hollywood owed a great deal to Taiwan's camphor. [cam_tai]",
+      "Between 1910 and 1916 more than half the world's camphor came from Taiwan. [cam_tai] Today the trees there are no longer felled on a large scale, and are planted along streets for shade. [cam_nms] The white oil sold by Robertet, a fragrance materials house, comes from China. [cam_rob] Botanists at Kew Gardens in London count the tree itself as introduced to China, not native. [cam_kew]"
+     ]
+    ],
+    [
+     "Trees that do not give up",
+     [
+      "In August 1945 the atomic bomb exploded over Nagasaki. A large camphor tree there had its trunk split, its branches blown off and its wood burned, and then it put out new shoots. It still stands today. [cam_nag]",
+      "At Kayashima railway station in Osaka, another camphor tree goes right through the platform. When the station was built, residents asked that it not be cut, so the platform was built around it. [cam_osa]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do camphor cubes differ from white camphor oil?",
+     "The cubes are the substance itself, solid and white. [cam_nyc] White oil is a liquid that has lost most of its camphor. [cam_aw] The solid evaporates even at room temperature. [cam_pha] Some people use it against insects; New York's health department says not to do so at home. [cam_nyc]"
+    ],
+    [
+     "Does all camphor on sale come from the tree?",
+     "No. Some is made from a compound that comes with turpentine oil, while the natural kind comes from plants. [cam_syn] The camphor tree is its main natural source. [cam_sct]"
+    ],
+    [
+     "Which hadith mentions camphor in washing the dead?",
+     "Umm Atiyya, may God be pleased with her, said: \"The Messenger of God, peace be upon him, came in to us when his daughter had died and said: 'Wash her three times, or five, or more than that if you see fit, with water and sidr, and put camphor, or some camphor, in the last. When you have finished, let me know.' When we finished we let him know, and he gave us his izar (waist wrapper) and said: 'Wrap her in it next to her body.'\" Sahih al-Bukhari, no. 1253. [cam_dor]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Eucalyptus",
+     "lexicon/eucalyptus"
+    ],
+    [
+     "From the lexicon",
+     "Rosemary",
+     "lexicon/rosemary"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "cedar-texas": {
+  "origin": [
+   "تكساس وما حولها لين شمال شرق المكسيك [ct_wcvp]",
+   "Texas and its surroundings, to north-east Mexico [ct_wcvp]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت عطري طبيعي أحادي، من خشب شجرة وحدة [ct_arc]",
+    "A single natural essential oil, from the wood of one tree [ct_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير بالبخار لقلب الخشب بعد فرمه [ct_sct]",
+    "Steam distillation of the crushed heartwood [ct_sct]"
+   ]
+  ],
+  "ar": {
+   "title": "أرز تكساس: عطر من خشب ميّت | معجم نوتات",
+   "desc": "زيت خشب مدخّن من شجرة تكساسية يكرهها أصحاب المواشي. ليش يفضّلون خشبها الميّت؟ وليش مكتوب عليه «مكسيكي»؟ القصة بمصادرها.",
+   "alt": "قطع خشب عرعر مجوّى، قلبها بني محمر ومتشققة من برّا، وجنبها قارورة زيت أصفر فاتح",
+   "short": "أرز تكساس زيت طبيعي أحادي، يتقطر بالبخار من قلب خشب شجرة وحدة. [ct_arc] والشجرة اسمها العلمي Juniperus ashei، [ct_ada] والناس يسمّونها أرز وهي عرعر. [ct_char] ريحته خشب حلو فيه دخان ولمسة قطران، [ct_arc] ومعها شي من ريحة الجلد المدبوغ. [ct_sct] ويدخل في العطور اللي فيها ريحة التبغ أو الجلد. [ct_sct]",
+   "scent": "خشب حلو مدخّن فيه لمسة قطران [ct_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "اسمه على العلبة وما أحد ينتبه له",
+     [
+      "في سكرب The Ritual of Mehr من Rituals، وقائمة مكوّناته على موقعهم الإماراتي، اسم طويل بين الزيوت: Juniperus Mexicana Wood Oil. [ct_rit] هذا هو زيت أرز تكساس. [ct_inci]",
+      "وممكن يكون في دولاب أبوك من زمان. ورقة من باحثين في جامعة Texas A&M في التسعينات تقول إن أكثر من 60٪ من عطور وقتها فيها شي مأخوذ من زيت العرعر، وتسمّي منها Old Spice وPolo وChanel No. 5. الورقة ما قالت من وين جابت القائمة. [ct_agr]"
+     ]
+    ],
+    [
+     "أحسن خشب للمصانع هو الميّت",
+     [
+      "الزيت في قلب الجذع بس، والقشر والخشب الأبيض حوله ما يفيدون. فكانت المصانع في التسعينات تطلب شجر مقطوع ومرمي في الشمس والمطر من 15 إلى 20 سنة، لين يتآكل اللي برّا ويبقى القلب. [ct_agr]",
+      "بعدها ينفرم القلب ويمر عليه البخار، والبخار يشيل الزيت معه. الدفعة كانت تاخذ قرابة 8 ساعات، ومصنع واحد في بلدة Leakey وصّلها إلى 60 ثانية. وكل 100 كيلو خشب كانت تعطي من 2 إلى 4 كيلو زيت خام. [ct_agr]",
+      "الزيت الخام غامق، ولو برد الجو ممكن يجمد كله، [ct_arc] والسبب بلورات اسمها السيدرول. في 1941 كانوا يعدّونها مخلّفات. وفي 1986 صار الرطل منها بـ5.25 دولار، والرطل من الزيت نفسه بـ3.50. [ct_ada]"
+     ]
+    ],
+    [
+     "ناس عاشوا من فاس وشجرة",
+     [
+      "قبل الزيت كان الفحم. وقبل 1890 تجمّع ناس يحرقون الحطب للفحم على ضفاف نهر Guadalupe في تكساس. كانوا يغطون كومة الخشب بالتراب ويتركونها تحترق على مهلها كم يوم، ودخانها بريحة الأرز يغطي الوادي جزء كبير من السنة. وسمّوا المكان «مدينة الفحم». [ct_char]",
+      "ثم جا وقت الأسوار. اللي معه فاس وسيارة قديمة كان يكسب من يومين قطع قد راتب أسبوع في كسّارة الحجر. [ct_chop] والشاطر منهم يوصل 200 عمود سور في اليوم. [ct_hwy] وراح عزّهم في الستينات لما نزلت أعمدة الحديد. [ct_chop]",
+      "والجذوع اللي خلّوها وراهم، ومعها اللي قطعها أصحاب المراعي عشان ينظفون أرضهم، ما راحت هدر. أغلب خشب هالشجرة اللي انباع واستُخدم في التسعينات كان مقطوع من عشرات السنين. [ct_agr]"
+     ]
+    ],
+    [
+     "شجرة يكرهها راعي المواشي ويحتاجها الطير",
+     [
+      "أصحاب المراعي ما يحبونها، لأنها تغطي على العشب اللي تاكله مواشيهم. [ct_agr] ولما يهب هوا ناشف في الشتا تفتح أكوازها كلها مرة وحدة، ويطلع اللقاح مثل الدخان كأن الشجرة تحترق. [ct_tfs]",
+      "بس فيه طير صغير خدّه أصفر ومهدد بالانقراض، اسمه بالإنجليزي golden-cheeked warbler، ما يعشّش إلا في وسط تكساس. يبني عشّه من شرايط طويلة من قشر هالشجرة ويربطها بخيوط العنكبوت. [ct_tpw]"
+     ]
+    ],
+    [
+     "من شجرة مزعجة إلى قزازة عطر",
+     [
+      "المصانع لليوم في نفس البلدات. مصنع Texarome في Leakey قدّم طلب للجهة البيئية في تكساس عشان يزيد إنتاجه ويركّب مطحنة خشب جديدة. [ct_tceq] ومصنع Pax في بلدة Junction صار له ملاك جدد من أهل المهنة، ويقول إن التقطير عادة في البلدة من أكثر من 60 سنة. [ct_pax]",
+      "وعندنا فكرة قريبة بنباتات ثانية. في 1 ديسمبر 2026 كتبت صحيفة الاقتصادية إن السعودية طرحت 4 مشاريع تحوّل النباتات الغازية إلى حطب وفحم وخشب وعلف. [ct_eqt] والفرق إن عرعر تكساس نبات أصلي في أرضه، مو غازي. [ct_fei]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش يفرّقه عن خشب الأرز الأمريكي (الفرجيني)؟",
+     "الاثنين خشب عرعر، وفيهم ريحة دخان وقلم رصاص. اللي يميّز التكساسي ريحة جلد مدبوغ. [ct_sct]"
+    ],
+    [
+     "له علاقة بالعرعر اللي في عسير؟",
+     "أقارب، بس مو نفس الشجرة. عرعر تكساس موطنه تكساس وما حولها لين شمال شرق المكسيك. [ct_wcvp] وعرعر عسير، على كلام مدير متنزهات المنطقة، ريحته منعشة. [ct_aje]"
+    ],
+    [
+     "ليش مكتوب على العلبة «مكسيكي»؟",
+     "لأن اسم Juniperus mexicana انحط على هالشجرة بالغلط من زمان. [ct_fna] العلم صحّحه إلى Juniperus ashei، والاسم القديم باقي في قوائم المكوّنات. [ct_inci]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "خشب الأرز الأمريكي",
+     "lexicon/cedar-virginia"
+    ],
+    [
+     "من المعجم",
+     "العرعر",
+     "lexicon/juniper"
+    ],
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Texas Cedarwood: Perfume from Dead Wood | Notat",
+   "desc": "A smoky wood oil from a Texan tree that ranchers dislike. Why do the mills prefer it dead, and why does the label say Mexicana? The sourced story.",
+   "alt": "Weathered juniper logs with a reddish-brown heart and a cracked surface, beside a small bottle of pale yellow oil",
+   "short": "Texas cedarwood is a single natural oil, steam-distilled from the heartwood of one kind of tree. [ct_arc] Its scientific name is Juniperus ashei, [ct_ada] and people call it a cedar though it is a juniper. [ct_char] It smells of sweet wood with smoke and a touch of tar, [ct_arc] and a hint of leather. [ct_sct] It is used in tobacco and leather perfumes. [ct_sct]",
+   "scent": "Sweet, smoky wood with a touch of tar [ct_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "The name on the jar nobody notices",
+     [
+      "The Ritual of Mehr scrub by Rituals, whose ingredients are listed on the brand's UAE website, has a long name tucked among its oils: Juniperus Mexicana Wood Oil. [ct_rit] That is Texas cedarwood oil. [ct_inci]",
+      "It may have sat in your father's wardrobe for years. A 1990s paper by Texas A&M researchers says over 60% of the fragrances of the day held something taken from juniper oil, and names Old Spice, Polo and Chanel No. 5 among them. The paper does not say where its list came from. [ct_agr]"
+     ]
+    ],
+    [
+     "For the mills, the best wood was dead",
+     [
+      "The oil sits only in the heart of the trunk; the bark and the pale wood around it are no use. So the mills of the 1990s asked for trees that had been cut and left out in the weather for 15 to 20 years, until the outside rotted away and the heart remained. [ct_agr]",
+      "The heart is then ground up and steam is passed through it, carrying the oil away. A batch used to take about 8 hours, and one mill in the town of Leakey brought it down to 60 seconds. Every 100 kilos of wood gave 2 to 4 kilos of crude oil. [ct_agr]",
+      "The crude oil is dark, and in cold weather all of it may turn solid, [ct_arc] because of crystals called cedrol. In 1941 they were treated as waste. By 1986 a pound of them cost $5.25, and a pound of the oil itself $3.50. [ct_ada]"
+     ]
+    ],
+    [
+     "People who lived by an axe and a tree",
+     [
+      "Before the oil there was charcoal. Before 1890 charcoal burners had gathered along the Guadalupe River in Texas. They covered a stack of wood with earth and let it smoulder for a few days, and for much of the year the valley smelled of burning cedar. The place was called Charcoal City. [ct_char]",
+      "Then came the fences. A man with an axe and an old truck could earn in two days of cutting what a quarry paid in a week. [ct_chop] A skilled one could turn out up to 200 fence posts a day. [ct_hwy] Their heyday ended in the 1960s, when steel posts arrived. [ct_chop]",
+      "The trunks they left behind, and those that ranchers cut to clear their land, did not go to waste. Most of this wood used commercially in the 1990s had been cut decades earlier. [ct_agr]"
+     ]
+    ],
+    [
+     "The rancher's pest, the bird's home",
+     [
+      "Ranchers dislike it, because it crowds out the grass their animals eat. [ct_agr] When a dry wind blows in winter its cones all open at once, and the pollen pours out like smoke, as if the tree were on fire. [ct_tfs]",
+      "But a small endangered bird with a yellow face, the golden-cheeked warbler, nests only in central Texas. It builds its nest from long strips of this tree's bark, tied with spider webs. [ct_tpw]"
+     ]
+    ],
+    [
+     "From nuisance to perfume bottle",
+     [
+      "The mills are still in the same towns. The Texarome plant in Leakey has applied to the Texas environmental agency to raise its output and add a new wood grinder. [ct_tceq] The Pax plant in Junction has new owners from the trade, and says distilling has been a tradition in the town for more than 60 years. [ct_pax]",
+      "Saudi Arabia has a related idea, with other plants. On 1 December 2026 the newspaper Al Eqtisadiah reported that the country had put out 4 projects to turn invasive plants into firewood, charcoal, timber and animal feed. [ct_eqt] The difference is that the Texas juniper is native to its land, not invasive. [ct_fei]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How is it different from Virginia cedar?",
+     "Both are juniper woods, and both have smoke and pencil in their smell. What sets the Texan one apart is a leathery touch. [ct_sct]"
+    ],
+    [
+     "Is it related to the junipers of Asir?",
+     "They are cousins, but not the same tree. The Texas juniper is native to Texas and its surroundings, down to north-east Mexico. [ct_wcvp] The junipers of Asir have a refreshing smell, in the words of the head of the Asir parks. [ct_aje]"
+    ],
+    [
+     "Why does the label say “Mexicana”?",
+     "Because the name Juniperus mexicana was wrongly given to this tree long ago. [ct_fna] Science corrected it to Juniperus ashei, but the old name lives on in ingredient lists. [ct_inci]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Virginia cedar",
+     "lexicon/cedar-virginia"
+    ],
+    [
+     "From the lexicon",
+     "Juniper",
+     "lexicon/juniper"
+    ],
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ]
+   ]
+  },
+  "srcs": [
+   "ct_ada",
+   "ct_wcvp",
+   "ct_arc",
+   "ct_sct",
+   "ct_agr",
+   "ct_rit",
+   "ct_inci",
+   "ct_char",
+   "ct_chop",
+   "ct_hwy",
+   "ct_tpw",
+   "ct_fei",
+   "ct_tfs",
+   "ct_eqt",
+   "ct_tceq",
+   "ct_pax",
+   "ct_aje",
+   "ct_fna"
+  ],
+  "date": "2026-12-24"
+ },
+ "copaiba": {
+  "srcs": [
+   "cop_kew",
+   "cop_pp",
+   "cop_arc",
+   "cop_arco",
+   "cop_pmc",
+   "cop_rob",
+   "cop_pha",
+   "cop_iff",
+   "cop_cla",
+   "cop_cer",
+   "cop_jb",
+   "cop_san",
+   "cop_bio",
+   "cop_ede",
+   "cop_cal",
+   "cop_plo",
+   "cop_nah"
+  ],
+  "origin": [
+   "Copaifera officinalis: من فنزويلا إلى شمال شرق البرازيل وشرق بوليفيا [cop_kew]",
+   "Copaifera officinalis: from Venezuela to north-eastern Brazil and eastern Bolivia [cop_kew]"
+  ],
+  "rows": [
+   [
+    "اسمه بالعربي",
+    "Arabic name",
+    "بلسم كوبايبا [cop_pp]",
+    "بلسم كوبايبا (balsam kubayba) [cop_pp]"
+   ],
+   [
+    "النوع",
+    "Type",
+    "مادة طبيعية وحدة، مو أكورد (خلطة). البلسم ينزل من جذع الشجرة، والزيت العطري يتقطّر منه [cop_arc] [cop_arco]",
+    "A single natural material, not an accord (a blend). The balsam flows from the trunk, and the essential oil is distilled from it [cop_arc] [cop_arco]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "يثقبون الجذع وينزل منه البلسم، [cop_pmc] وإذا يبون الزيت يقطّرونه بالبخار [cop_rob]",
+    "A hole is drilled in the trunk to let the balsam out, [cop_pmc] then steam distillation if the oil is wanted [cop_rob]"
+   ],
+   [
+    "أسماء ثانية",
+    "Other names",
+    "Copahu بالفرنسي، وCapivi في الكتب الإنجليزية القديمة [cop_pha]",
+    "Copahu in French, capivi in older English books [cop_pha]"
+   ]
+  ],
+  "ar": {
+   "title": "الكوبايبا: بلسم من قلب الشجرة | معجم نوتات",
+   "desc": "شجرة يحكون إنها تنفجر مثل المدفع، وواحد من زيوتها يذكّر بالشاي المدخّن. وش هو بلسم الكوبايبا، وكيف يطلع؟",
+   "alt": "بلسم كوبايبا أصفر فاتح في صحن زجاج، وجنبه قطعة خشب",
+   "short": "بلسم الكوبايبا مادة طبيعية وحدة، مو أكورد، يعني مو خلطة روائح، ومو بلسم الشعر. هو سائل من زيت وراتنج، يعني مادة لزجة من الشجر، ينزل من جذوع أشجار Copaifera في أمريكا الجنوبية. [cop_arc] ريحته خفيفة: خشب هادي وشوي بهار. [cop_arc] ويقطّرونه بالبخار، ويطلع منه زيت لصناعة العطور ريحته خشب وفلفل. [cop_rob]",
+   "scent": "خشب هادي ولمسة بهار، وريحته خفيفة [cop_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة قريبة من الشاي المدخّن",
+     [
+      "تحب الشاي المدخّن؟ عند شركة IFF لمواد العطور زيت كوبايبا تقطّره مرتين، وتقول إن ريحته خشب يذكّر بالشاي الروسي المدخّن. [cop_iff]",
+      "أما البلسم الخام، مثل ما ينزل من الشجرة، فريحته خفيفة مرة. صنّاع العطور يستخدمونه أكثر شي عشان يثبّت، يعني يخلي الروائح اللي معه تبقى أطول. [cop_arc]",
+      "وله شغل برا العطور: يدخل في الورنيش وفي ألوان الرسم على البورسلان، وكانوا يستخدمونه وقود للفوانيس. [cop_pmc]"
+     ]
+    ],
+    [
+     "شجرة تنفجر مثل المدفع؟",
+     [
+      "كتاب من عام 1879 ينقل رسالة رحّالة اسمه Spruce. يقول إنه سمع في غابات أمريكا الجنوبية صوت مثل مدفع بعيد، وتكرر عليه ثلاث أو أربع مرات. وأهل الغابة أكدوا له إنها شجرة كوبايبا قديمة امتلت زيت وانفجرت. [cop_pha] هذي حكاية رحّالة، وما لقينا دراسة حديثة تأكدها.",
+      "وفي نفس الكتاب، واحد اسمه Cross وقف عند شجرة وجامع البلسم يفتح في جذعها حفرة بالفأس. نزل البلسم بارد وفيه فقاعات، ثم انقطع كم دقيقة. بعدها طلع من الشجرة صوت مثل القرقرة، واندفع البلسم مرة ثانية. [cop_pha]"
+     ]
+    ],
+    [
+     "كيف يطلع من الشجرة اليوم؟",
+     [
+      "اليوم يثقبون الجذع، وينزل البلسم من ماسورة بلاستيك. [cop_pmc] والفأس تركوها لأنها تضر الشجرة مع الوقت، حسب شركة Clariant اللي تشتري الزيت من أهل الأمازون. [cop_cla]",
+      "ومو كل شجرة تعطي. في دراسة برازيلية ثقبوا 25 شجرة لأول مرة، و13 منها ما نزل منها شي. رجعوا بعد 10 شهور لبعض الشجر، ولقوا 6 من اللي ما أعطت أول مرة صارت تعطي. الباحثين يقولون إن جرح الثقب نفسه يمكن حرّكها. [cop_cer]",
+      "بعدها يستخدمون البلسم مثل ما هو، [cop_arc] أو يقطّرونه. كيلو الزيت عند IFF يحتاج قرابة 3 كيلو بلسم. [cop_iff]"
+     ]
+    ],
+    [
+     "لقوا في عيّنة منه مادة موجودة في الصندل",
+     [
+      "باحثين في البرازيل أخذوا بلسم من جذع شجرة، وفصلوا مواده بجهاز، وناس مدرّبين يشمّون كل مادة وهي تطلع لحالها. [cop_jb]",
+      "ريحة الخشب القوية ما جت من أكثر مادة فيه. جت من أربع مواد، كل وحدة منها أقل من 1٪. [cop_jb]",
+      "ووحدة من الأربع هي ألفا سانتالول. في زيت الصندل الهندي هي الأكثر، من 41٪ إلى 55٪، [cop_san] وفي هالعيّنة 0.2٪ بس. [cop_jb] وشركة Biolandes الفرنسية تقول إن زيتها المكرّر من الكوبايبا ينفع كثير في تركيب ريحة تشبه الصندل. [cop_bio]"
+     ]
+    ],
+    [
+     "شجرة الديزل: الكلام والواقع",
+     [
+      "للشجرة لقب: شجرة الديزل. [cop_ede] في عام 1980 كتب Melvin Calvin، من جامعة كاليفورنيا، إن الشجرة تعطي قرابة 40 لتر في السنة، وإن سيارة الديزل تمشي عليه مباشرة. [cop_cal]",
+      "والواقع في الغابة أقل بكثير. باحث اسمه Plowden ثقب شجر في شرق الأمازون، وطلع له في أول مرة 0.07 لتر من الشجرة بالمتوسط. [cop_plo] والدراسة اللي ثقبوا فيها 25 شجرة طلع متوسطها قرابة 0.6 لتر في أول ثقب، ومحسوب معها الشجر اللي ما أعطى. وفيه شجرة برا هالحسبة نزّلت 19 لتر، وسبق ثقبوها قبل أكثر من 10 سنين. [cop_cer]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل هو مثل بلسم البيرو؟",
+     "لا، هذا من شجرة ثانية. ومع إن اسمه بلسم، Arctander، صاحب مرجع مواد العطور، يقول إنه حسب تعريفه مو بلسم، ويسمّيه زيت وراتنج طبيعي. [cop_arc] بس يقول إن في زيته المقطّر لمسات ممكن تذكّر بزيت بلسم البيرو. [cop_arco]"
+    ],
+    [
+     "في أي عطر ألقاه؟",
+     "في Fate الرجالي من أمواج: مكتوب Copahu بين نوتاته، والعطر معروض في موقع النهدي. [cop_nah] وCopahu اسم ثاني للكوبايبا. [cop_arc] بس اسم النوتة مو دليل إن البلسم الطبيعي نفسه داخل العطر."
+    ],
+    [
+     "ينفع بخور؟",
+     "ما لقينا أحد وصف ريحته على الجمر، ولا متجر سعودي يبيعه خام. اللي لقيناه إنهم كانوا يولّعونه في الفوانيس للنور. [cop_pmc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الصندل",
+     "lexicon/sandal"
+    ],
+    [
+     "من المعجم",
+     "بلسم البيرو",
+     "lexicon/peru-balsam"
+    ],
+    [
+     "من المعجم",
+     "الستيراكس",
+     "lexicon/styrax"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Copaiba: A Balsam from the Heart of a Tree | Notat",
+   "desc": "A tree said to burst like a cannon, and one oil from it that recalls smoked tea. What is copaiba balsam, and how is it collected?",
+   "alt": "Pale yellow copaiba balsam in a glass dish beside a piece of wood",
+   "short": "Copaiba balsam is a single natural material, not an accord (a blend of scents) and not a hair product. It is a liquid of oil and resin that flows from the trunks of Copaifera trees in South America. [cop_arc] It smells faintly of quiet wood and spice. [cop_arc] Steam distillation gives an oil for perfumery that smells of wood and pepper. [cop_rob]",
+   "scent": "Quiet wood with a touch of spice, faint [cop_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell close to smoked tea",
+     [
+      "Do you like smoked tea? IFF, a maker of perfume materials, has a copaiba oil that it distils twice, and describes it as a wood that recalls smoked Russian tea. [cop_iff]",
+      "The raw balsam, just as it leaves the tree, has only a very faint smell. Perfumers use it mainly as a fixative, meaning it helps the scents around it last longer. [cop_arc]",
+      "It has work outside perfume too: it goes into varnish and into paints for porcelain, and it used to be burned in lamps. [cop_pmc]"
+     ]
+    ],
+    [
+     "A tree that bursts like a cannon?",
+     [
+      "A book of 1879 quotes a letter from a traveller named Spruce. In the forests of South America, he says, he heard a sound like a distant cannon, three or four times. The forest people assured him it was an old copaiba tree, swollen with oil, bursting. [cop_pha] This is a traveller's tale, and we found no modern study that confirms it.",
+      "In the same book a man named Cross stood by a tree as a collector cut a hole in its trunk with an axe. The balsam ran out cool and full of bubbles, then stopped for some minutes. A gurgling came from the tree, and the balsam rushed out again. [cop_pha]"
+     ]
+    ],
+    [
+     "How is it collected today?",
+     [
+      "Today the trunk is drilled and the balsam runs out through a plastic pipe. [cop_pmc] The axe was given up because it harms the tree over time, says Clariant, a company that buys the oil from people of the Amazon. [cop_cla]",
+      "Not every tree gives. In a Brazilian study 25 trees were drilled for the first time, and 13 of them gave nothing. Some were revisited after 10 months, and 6 that had been dry now gave balsam. The researchers think the wound made by drilling may itself have set them going. [cop_cer]",
+      "The balsam is then used as it is [cop_arc] or distilled. At IFF a kilo of oil takes about 3 kilos of balsam. [cop_iff]"
+     ]
+    ],
+    [
+     "One sample held a sandalwood compound",
+     [
+      "Researchers in Brazil took balsam from the trunk of a tree and separated its compounds in an instrument, while trained people smelled each one as it came out. [cop_jb]",
+      "The most abundant compound was not the secret of the wood. The strong woody smell came from four compounds, each of them under 1%. [cop_jb]",
+      "One of the four is alpha-santalol. In Indian sandalwood oil it is the largest part, from 41% to 55%, [cop_san] and in this sample only 0.2%. [cop_jb] The French company Biolandes says its rectified copaiba oil is especially useful for building a scent like sandalwood. [cop_bio]"
+     ]
+    ],
+    [
+     "The diesel tree: the claim and the forest",
+     [
+      "It has a nickname: the diesel tree. [cop_ede] In 1980 Melvin Calvin, of the University of California, wrote that a tree gives about 40 litres a year and that a diesel car can run on it directly. [cop_cal]",
+      "The forest gives far less. A researcher named Plowden drilled trees in the eastern Amazon and got an average of 0.07 litres a tree at the first harvest. [cop_plo] The study that drilled 25 trees averaged about 0.6 litres at the first drilling, counting the trees that gave nothing. One tree outside that average gave 19 litres; it had been drilled more than 10 years before. [cop_cer]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is it like Peru balsam?",
+     "No, it comes from a different tree. Arctander, author of a standard reference on perfume materials, says that by his definition it is not a balsam despite its name, and calls it a natural oleoresin, a mix of oil and resin. [cop_arc] He does say that some notes in its distilled oil may recall Peru balsam oil. [cop_arco]"
+    ],
+    [
+     "Which perfume can I find it in?",
+     "In Fate for men by Amouage: copahu is listed among its notes, and the perfume is on sale on the Nahdi website in Saudi Arabia. [cop_nah] Copahu is another name for copaiba. [cop_arc] A note's name is not proof, though, that the natural balsam itself is in the perfume."
+    ],
+    [
+     "Can it be used as incense?",
+     "We found no one describing its smell on charcoal, nor a Saudi shop that sells it raw. What we did find is that it used to be burned in lamps for light. [cop_pmc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Sandalwood",
+     "lexicon/sandal"
+    ],
+    [
+     "From the lexicon",
+     "Peru balsam",
+     "lexicon/peru-balsam"
+    ],
+    [
+     "From the lexicon",
+     "Styrax",
+     "lexicon/styrax"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "methyl-jasmonate": {
+  "srcs": [
+   "mej_ze",
+   "mej_fi",
+   "mej_ci",
+   "mej_ch",
+   "mej_sa",
+   "mej_po",
+   "mej_eg",
+   "mej_fa",
+   "mej_qu",
+   "mej_sf",
+   "mej_kb",
+   "mej_ke",
+   "mej_tz",
+   "mej_tp",
+   "mej_mo",
+   "mej_fw",
+   "mej_pp",
+   "mej_pc",
+   "mej_bx"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "اسمه بالعربي",
+    "Arabic name",
+    "ميثيل جاسمونات، والاسم كذا في معجم دار العطور Première Peau [mej_pp]",
+    "ميثيل جاسمونات (mithil jasmunat), as written in the glossary of the perfume house Première Peau [mej_pp]"
+   ],
+   [
+    "النوع",
+    "Type",
+    "مادة كيميائية وحدة، جزيء واحد له أكثر من شكل [mej_ci]",
+    "A single chemical: one molecule with more than one form [mej_ci]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تصنيع كيميائي، [mej_fi] بعدة طرق. وحدة منها تبدأ بمادة اسمها السيكلوبنتانون [mej_ci]",
+    "Chemical synthesis, [mej_fi] by several routes. One of them starts from a material called cyclopentanone [mej_ci]"
+   ],
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">methyl 2-[3-oxo-2-[(Z)-pent-2-enyl]cyclopentyl]acetate</bdi> [mej_pc]",
+    "methyl 2-[3-oxo-2-[(Z)-pent-2-enyl]cyclopentyl]acetate [mej_pc]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">39924-52-2</bdi> [mej_fi]",
+    "39924-52-2 [mej_fi]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₁₃H₂₀O₃</bdi> [mej_pc]",
+    "C₁₃H₂₀O₃ [mej_pc]"
+   ],
+   [
+    "الاسم التجاري",
+    "Trade name",
+    "Jasmoneige من شركة Zeon اليابانية، [mej_ze] وSplendione من Firmenich [mej_fi]",
+    "Jasmoneige from the Japanese company Zeon, [mej_ze] and Splendione from Firmenich [mej_fi]"
+   ],
+   [
+    "شكله",
+    "What it looks like",
+    "سائل بدون لون أو مايل للصفرة [mej_ze]",
+    "A colourless to pale yellow liquid [mej_ze]"
+   ]
+  ],
+  "ar": {
+   "title": "ميثيل جاسمونات: السر المخبّى في الياسمين | معجم نوتات",
+   "desc": "شي بسيط في الياسمين تعّب الكيميائيين لين لقوه. ونبتة مجروحة في مرطبان، بريحتها بس، خلّت الطماطم اللي جنبها تجهّز دفاعها.",
+   "alt": "سائل بدون لون في قارورة زجاج صغيرة على قماش كتان",
+   "short": "ميثيل جاسمونات مادة كيميائية وحدة، جزيء واحد له أكثر من شكل، وريحتها كأنك تشم قلب الياسمينة. [mej_fi][mej_ci] تلقاها في الياسمين والشاهي والنعناع الفلفلي، [mej_ze] واللي باعته شركة العطور Firmenich مصنّع. [mej_fi] نسبتها في خلاصة الياسمين أقل من 0.8٪، ومع كذا هي اللي تعطيها عمقها، حسب كيميائيين الشركة نفسها. [mej_ci]",
+   "scent": "قلب زهرة الياسمين، ناعمة ودسمة مثل البتلة، حسب Firmenich [mej_fi]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ياسمينة على الجدار",
+     [
+      "يمكن مرّيت جنب جدار متغطي بالياسمين الوردي. ينزرع عندنا في السعودية، ويتسلق على التعريشة، ويزهر من فبراير إلى نهاية أغسطس، وريحته تفوح. [mej_sa]",
+      "باحثين في مدريد قطّروا هالنوع بالبخار، وطلّعوا منه ميثيل جاسمونات. [mej_po] بس فيه فرق: هالجزيء له شكل ريحته قوية وشكل هادي، واللي طلّعوه هو الهادي. [mej_po][mej_ci] ومو كل ياسمين تلقاها فيه. دراسة من مصر طلعت في 2026 قارنت خلاصات أربع أنواع، منها الفل، وما لقت المادة إلا في واحد: الياسمين كبير الزهر، [mej_eg] وهو اللي ينزرع حول البحر المتوسط. [mej_ci]"
+     ]
+    ],
+    [
+     "السر اللي استخبى 32 سنة",
+     [
+      "قبل قرن كانت خلاصة الياسمين أغلى من الذهب. ألف كيلو زهر ما تعطي إلا حوالي 2.3 كيلو خلاصة خام. [mej_ci] فبدأ الكيميائي روزيتشكا، رئيس الأبحاث في Firmenich، يفكك هالريحة عشان يعرف وش فيها. عرف أكثر من 87٪ من تركيبها، والسر باقي مخبّى. [mej_ci]",
+      "اللي لقاه طالب دكتوراه اسمه إدوار ديمول: مادة أقل من 0.8٪ من الخلاصة، وعمق الريحة منها. [mej_ci] صنّاع العطور انبهروا فيها. وفي نفس الشغل أضاف ديمول لها هيدروجين، فطلعت له بالصدفة مادة ثانية أهدى: الهيديون، اللي دخل بعدها في عطر Eau Sauvage من ديور. [mej_ci][mej_ch] والشركة شافت الهيديون أربح لها، فركّزت عليه. [mej_ch]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1925",
+        "روزيتشكا يبدأ يفكك خلاصة الياسمين. [mej_ci]"
+       ],
+       [
+        "1957",
+        "ديمول يلقى ميثيل جاسمونات. [mej_ch]"
+       ],
+       [
+        "1962",
+        "ينشر اللي لقاه. [mej_ch]"
+       ],
+       [
+        "2008",
+        "ينزل عطر Sensuous من Estée Lauder وفيه 1.7٪ منها. [mej_ch]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "ريحة تقول للجار: انتبه",
+     [
+      "خذ ورق مجروح من نبتة برية أمريكية قريبة للشيح، وحطه في مرطبان محكم مع طماطم في أصيصها. الطماطم ما وصلها إلا الريحة، ومع كذا تبدأ تطلّع مواد تخرّب هضم الحشرات. [mej_qu][mej_fa] هذي تجربة من عام 1990، والرسالة اللي في الهوا هي ميثيل جاسمونات. [mej_fa] والشيح اللي في وديان الجوف من نفس الجنس، [mej_sf] بس التجربة ما كانت عليه.",
+      "بعدها راحوا باحثين للبر وقصّوا من هالنبتة، فصارت الحشرات تاكل أقل من التبغ البري اللي جنبها، ثلاث مواسم ورا بعض. [mej_kb] بس وش اللي وصّل الرسالة هناك؟ دراسة عام 2006 لقت إن كمية المادة في البر ما تكفي لحالها، والأقرب إن خليط الروايح كله هو اللي يخلي الجار يستعد. [mej_ke]"
+     ]
+    ],
+    [
+     "شاهي بريحة الأوركيد",
+     [
+      "فيه شاهي صيني تشم فيه زهر، والريحة طالعة من الورق نفسه، مثل نوع اسمه تيقوانين. الباحثين يوصفون ريحته بالأوركيد، قريبة من الياسمين والماغنوليا. [mej_tz][mej_tp] وأهم مادة وراها هي الشكل القوي من ميثيل جاسمونات، وبنسميه هنا «التوأم»: نفس الذرات، بس طرف منها رايح للجهة الثانية، وهالفرق الصغير يخلي ريحته أقوى بكثير. [mej_tz][mej_tp]",
+      "والورقة الخضرا أول ما تنقطف ما فيها من التوأم إلا قليل أو ولا شي. يطلع وهم يجهّزون الورق، والحرارة العالية تضعّف ريحته. [mej_tp] وحتى فراشة ثمار صغيرة تتعطر بالمادة وتوأمها: الذكر يطلّع خليط فيه الثنتين، والأنثى اللي على بعد كم سنتيمتر تقرب له. [mej_mo]"
+     ]
+    ],
+    [
+     "كم ينحط منها في العطر؟",
+     [
+      "قليل. Firmenich تكتب من 0.07٪ إلى 0.6٪ في العطور الفاخرة. [mej_fi] والريحة القوية من التوأم، بس هو ما يثبت على شكله: إذا ما انضبطت حموضة العطر يتحول أغلبه للشكل الهادي، ومن كل 100 جزء من المادة ما يبقى يعطي الريحة إلا 3 إلى 5 أجزاء. [mej_ci] وصانع العطور أركادي بويش كامبس يحب التوأم مع خلاصة الفل ومعهم مسك ومادة من عايلة الهيديون. [mej_bx][mej_ch]",
+      "اليوم تصنعها شركة Zeon اليابانية باسم Jasmoneige. [mej_ze] وكانت Firmenich تبيعها باسم Splendione ووقفتها، حسب محل Fraterworks اللي يبيع مواد العطور. [mej_fw]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بينها وبين الهيديون؟",
+     "الهيديون طلع منها: نفس الجزيء تقريبًا، بس مضاف له هيدروجين. [mej_ci] وصنّاع العطور اللي قارنوهم أول مرة فضّلوا ميثيل جاسمونات، لأن ريحتها أعمق وأقرب للزهرة. بس الشركة شافت الهيديون أربح، فكمّلت فيه. [mej_ch]"
+    ],
+    [
+     "وين أشمها؟",
+     "أقرب شي لها الياسمين كبير الزهر، وخلاصته هي اللي طلعت منها. [mej_ci] وفي الشاهي اللي ريحته أوركيد تشم توأمها. [mej_tz] والعطر الوحيد اللي لقيناه مذكور بالاسم هو Sensuous من Estée Lauder، نزل عام 2008 وفيه 1.7٪ منها، حسب كيميائي في Firmenich. [mej_ch] وهذي أعلى من النسبة اللي تكتبها Firmenich، والمصدر ما يشرح ليش. وما نعرف هل العطر باقي في السوق اليوم."
+    ],
+    [
+     "هل هي طبيعية؟",
+     "موجودة في الطبيعة، في الياسمين والشاهي والنعناع الفلفلي. [mej_ze] بس اللي وصل لصنّاع العطور من Firmenich كان مصنّع. [mej_fi] وZeon توصف حقتها بأنها مطابقة للي في الياسمين. [mej_ze]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الياسمين",
+     "lexicon/jasmine"
+    ],
+    [
+     "من المعجم",
+     "الهيديون",
+     "lexicon/hedione"
+    ],
+    [
+     "من المعجم",
+     "الشيح",
+     "lexicon/artemisia"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Methyl Jasmonate: The Secret in Jasmine | Notat",
+   "desc": "A tiny part of jasmine that wore chemists out before they found it. In a sealed jar, the smell of a wounded plant was enough to put a tomato on guard.",
+   "alt": "A colourless liquid in a small glass vial on linen",
+   "short": "Methyl jasmonate is a single chemical, one molecule with more than one form, and it smells like the heart of a jasmine flower. [mej_fi][mej_ci] It is found in jasmine, tea and peppermint, [mej_ze] while what Firmenich, a perfume company, sold is synthetic. [mej_fi] It is less than 0.8% of jasmine extract, yet it gives that extract its depth, say the company's chemists. [mej_ci]",
+   "scent": "The heart of a jasmine flower, soft and rich like a petal, says Firmenich [mej_fi]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A jasmine on the wall",
+     [
+      "You may have walked past a wall covered in pink jasmine. It is grown in Saudi Arabia, climbs a trellis, flowers from February to the end of August, and its scent carries. [mej_sa]",
+      "Researchers in Madrid steam-distilled this species and drew methyl jasmonate from it. [mej_po] There is a catch: this molecule has a form with a strong smell and a quiet form, and what they drew was the quiet one. [mej_po][mej_ci] Not every jasmine has it. A study from Egypt, published in 2026, compared extracts of four species, sambac among them, and found the material in only one: the large-flowered jasmine, [mej_eg] which is grown around the Mediterranean. [mej_ci]"
+     ]
+    ],
+    [
+     "The secret that stayed hidden for 32 years",
+     [
+      "A century ago jasmine extract cost more than gold. A thousand kilos of flowers gave only about 2.3 kilos of raw extract. [mej_ci] So the chemist Ruzicka, head of research at Firmenich, set out to take the smell apart and see what was in it. He worked out more than 87% of what it is made of, and the rest stayed a mystery. [mej_ci]",
+      "The one who found it was a doctoral student, Edouard Demole: a material that is less than 0.8% of the extract, and the source of its depth. [mej_ci] Perfumers were struck by it. In the same work Demole added hydrogen, and by chance out came a second, quieter material: Hedione, which later went into Eau Sauvage by Dior. [mej_ci][mej_ch] The company saw more profit in Hedione and went with that. [mej_ch]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1925",
+        "Ruzicka starts to take jasmine extract apart. [mej_ci]"
+       ],
+       [
+        "1957",
+        "Demole finds methyl jasmonate. [mej_ch]"
+       ],
+       [
+        "1962",
+        "He publishes what he found. [mej_ch]"
+       ],
+       [
+        "2008",
+        "Sensuous by Estée Lauder comes out with 1.7% of it. [mej_ch]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "A smell that tells the neighbour: watch out",
+     [
+      "Take wounded leaves of a wild American plant related to shih, our desert wormwood, and put them in a sealed jar with a potted tomato. Only the smell reaches the tomato, and still it starts making substances that upset the digestion of insects. [mej_qu][mej_fa] That was an experiment from 1990, and the message in the air is methyl jasmonate. [mej_fa] The shih of the Al-Jouf valleys belongs to the same genus, [mej_sf] though it was not the plant tested.",
+      "Later, researchers went out into the wild and clipped this plant, and insects ate less of the wild tobacco beside it, for three seasons running. [mej_kb] But what carried the message there? A study in 2006 found that the amount in the wild is not enough by itself, and that the likelier answer is the whole mix of smells, which makes the neighbour get ready. [mej_ke]"
+     ]
+    ],
+    [
+     "Tea that smells of orchids",
+     [
+      "Some Chinese teas smell of flowers, and the smell comes from the leaf itself, such as one called Tieguanyin. Researchers call the smell orchid-like, close to jasmine and magnolia. [mej_tz][mej_tp] The key material behind it is the strong form of methyl jasmonate, which we will call the twin: the same atoms, but with one arm pointing the other way, and that small difference makes its smell far stronger. [mej_tz][mej_tp]",
+      "A freshly picked green leaf holds little of the twin, or none. It appears while the leaves are being processed, and high heat weakens its smell. [mej_tp] Even a small fruit moth uses the material and its twin as a perfume of its own: the male gives off a blend that holds both, and the female comes to him from a few centimetres away. [mej_mo]"
+     ]
+    ],
+    [
+     "How much of it goes into a perfume?",
+     [
+      "A little. Firmenich gives 0.07% to 0.6% in fine perfumes. [mej_fi] The strong smell comes from the twin, but the twin does not hold its shape: when the acidity of the perfume is not controlled most of it turns into the quiet form, and out of every 100 parts of the material only 3 to 5 still give the smell. [mej_ci] The perfumer Arcadi Boix Camps likes the twin with sambac extract, a musk and a material from the Hedione family. [mej_bx][mej_ch]",
+      "Today the Japanese company Zeon makes it under the name Jasmoneige. [mej_ze] Firmenich used to sell it as Splendione and has stopped, according to Fraterworks, a shop that sells perfume materials. [mej_fw]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How is it different from Hedione?",
+     "Hedione came out of it: almost the same molecule, with hydrogen added. [mej_ci] The perfumers who first compared them preferred methyl jasmonate, because its smell is deeper and closer to the flower. But the company saw more profit in Hedione and carried on with that. [mej_ch]"
+    ],
+    [
+     "Where can I smell it?",
+     "The nearest thing to it is the large-flowered jasmine, whose extract it was found in. [mej_ci] In teas with an orchid note you smell its twin. [mej_tz] The only perfume we found named is Sensuous by Estée Lauder, launched in 2008 with 1.7% of it, according to a Firmenich chemist. [mej_ch] That is above the share Firmenich gives, and the source does not say why. We do not know whether the perfume is still on sale today."
+    ],
+    [
+     "Is it natural?",
+     "It exists in nature, in jasmine, tea and peppermint. [mej_ze] But what reached perfumers from Firmenich was synthetic. [mej_fi] Zeon describes its own as identical to the one in jasmine. [mej_ze]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Jasmine",
+     "lexicon/jasmine"
+    ],
+    [
+     "From the lexicon",
+     "Hedione",
+     "lexicon/hedione"
+    ],
+    [
+     "From the lexicon",
+     "Shih (Armoise)",
+     "lexicon/artemisia"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "pink-lotus": {
+  "srcs": [
+   "plo_sc",
+   "plo_kew",
+   "plo_pf",
+   "plo_ver",
+   "plo_an",
+   "plo_heat",
+   "plo_cul",
+   "plo_vn",
+   "plo_hpj",
+   "plo_peer",
+   "plo_gen",
+   "plo_hdt",
+   "plo_hg"
+  ],
+  "origin": [
+   "أوكرانيا إلى شمال إيران، والشرق الأقصى الروسي إلى آسيا المدارية وأستراليا [plo_kew]",
+   "Ukraine to northern Iran, and the Russian Far East to tropical Asia and Australia [plo_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "مستخلص طبيعي أحادي (مُطلَق) من زهرة Nelumbo nucifera، مو خلطة (أكورد) [plo_sc]",
+    "A single natural extract (absolute) from the flower of Nelumbo nucifera, not a blend (accord) [plo_sc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "الزهر ينتقع في هكسان دافي، ثم الكحول البارد يفصل الشمع [plo_sc]",
+    "The flowers soak in warm hexane, then cold alcohol separates the wax [plo_sc]"
+   ]
+  ],
+  "ar": {
+   "title": "اللوتس الوردي: زهرة تدفّي نفسها | معجم نوتات",
+   "desc": "ريحة اللوتس الوردي وكيف تنسحب من الزهرة، وليش قلب زهرته دافي وقت التفتّح، وكيف يعطّر الشاي في هانوي.",
+   "alt": "زهرة لوتس وردية مفتوحة، وسطها كأس بذور أصفر وحوله أسدية صفراء",
+   "short": "اللوتس الوردي مستخلص طبيعي أحادي، يعني من نبتة وحدة مو خلطة، يطلع من زهرة مائية اسمها العلمي Nelumbo nucifera. [plo_sc] تنبت من أوكرانيا وشمال إيران إلى آسيا المدارية وأستراليا. [plo_kew] ويطلّعون من زهرها المقطوف باليد خلاصة بالمذيبات اسمها المُطلَق. [plo_pf] لونه بني، ويستخدمونه في العطور الراقية عشان لمسة زهر أبيض قريبة من الطبيعة. [plo_sc]",
+   "scent": "زهري حلو قريب من الفاوانيا، وفيه لمسة ترابية [plo_pf]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "أي لوتس تقصد؟",
+     [
+      "يمكن اللوتس عندك في الدولاب وما انتبهت: Versace تكتب زهرة اللوتس في قلب عطرها Bright Crystal، مع الفاوانيا والماغنوليا. [plo_ver]",
+      "وعندنا في أودية الحدود الشمالية نبتة برية يسمونها بالإنجليزي «اللوتس البري»، زهرها أحمر واسمها العلمي Lotus lanuginosus. [plo_an] الاسم واحد والنبتة غير: زهرة العطور تعيش في الماء واسمها Nelumbo. [plo_sc]"
+     ]
+    ],
+    [
+     "دافية من جوّا",
+     [
+      "هالزهرة تشغّل دفّايتها بنفسها وقت التفتّح. الجو برا يكون 8 درجات أو 40، وقلبها يبقى بين 32 و35. [plo_heat]",
+      "وليش تتعب نفسها؟ عشان الضيوف. الصبح تفتح وتطلّع دفا وريحة تنادي الحشرات. والظهر تقفل بتلاتها، والحشرة اللي جوّا ممكن تبات في غرفة دافية. وبكرة الصبح تفتح لها الباب، وتطلع ومعها حبوب اللقاح لزهرة ثانية. [plo_cul]",
+      "وعمرها قصير: تبقى دافية وهي مفتّحة من 2 إلى 4 أيام، [plo_cul] وبعدين تسقط بتلاتها في الماء ويبقى كأس البذور. [plo_pf]"
+     ]
+    ],
+    [
+     "من البركة إلى المصنع",
+     [
+      "كاتبة تشتغل في المواد العطرية زارت جنوب الهند بدعوة من منتج، ونشرت اللي شافته في 2004. القطف كان من 5 إلى 7 الصبح: رجل في طشت ستيل صغير يجدّف بيديه بين الأوراق، ويخلّص في أقل من 3 ساعات ومعه قرابة 150 كيلو زهر وورق. [plo_pf]",
+      "سوق الجملة كان يقفل الساعة 11 الصبح، والزهر يتحمّل يومين بالكثير قبل ما يشتغلون عليه. [plo_pf] وحسب ScenTree، ينتقع الزهر في مذيب دافي اسمه الهكسان، وتطلع عجينة فيها شمع. بعدها الكحول البارد يفصل الشمع، ويبقى المُطلَق. [plo_sc]",
+      "والكمية قليلة: المقال ذكر إن الإنتاج وقتها 30 كيلو مُطلَق في السنة. [plo_pf]"
+     ]
+    ],
+    [
+     "شاي ريحته لوتس",
+     [
+      "في هانوي يعطّرون الشاي بالزهرة نفسها. ينزلون البركة من 3 الفجر، ويفتحون البتلات الوردية، ويلقطون الأسدية من وسطها. ويسمّونها كيس الريحة. [plo_vn]",
+      "يحطون طبقة شاي وطبقة أسدية، ويعيدونها من 5 إلى 7 مرات. وكيلو الشاي يحتاج قرابة 1,500 زهرة. [plo_vn]",
+      "وهل الريحة فعلًا في الأسدية؟ دراسة صينية على 4 أصناف لقت أعلى تركيز للمواد الطيّارة، يعني اللي تنتشر في الهوا، في زائدة صغيرة على طرف الأسدية. [plo_hpj] ودراسة ثانية لقت البتلات أعلى في أغلب أصنافها. [plo_peer]"
+     ]
+    ],
+    [
+     "بذرة ما تستعجل",
+     [
+      "بذرة اللوتس ممكن تنبت بعد 1,300 سنة. [plo_gen] وفي حديقة نباتية في بكين لوتس طلع من بذور لقوها بعد ما اندفنت أكثر من 100 سنة. وباحثين حللوا مواد زهره في 2025، وقالوا إن أقوى مواده تعطي ريحة قريبة من الكافور، ومعها بهار وخشب وعشب خفيف. [plo_peer]",
+      "وفي القرن الخامس قبل الميلاد كتب المؤرخ اليوناني هيرودوت عن زهرة في نهر النيل تشبه الورد، وثمرتها مثل قرص الدبابير وفيها بذور تنأكل. [plo_hdt] الوصف قريب من كأس بذور اللوتس، بس هو ما سمّاها، فما نجزم."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل اللوتس الوردي هو نفسه اللوتس الأزرق؟",
+     "لا. الأزرق زنبق ماء من جنس ثاني اسمه Nymphaea، وScenTree يسمّيه «لوتس كاذب». وله خلاصة لحاله. [plo_sc]"
+    ],
+    [
+     "مكتوب على عطري «لوتس»، هل فيه خلاصة الزهرة؟",
+     "مو شرط. صفحة Bright Crystal مثلًا تذكر زهرة اللوتس وما تقول طبيعية أو مصنّعة. [plo_ver] والمُطلَق الطبيعي من أغلى المواد في تصنيف ScenTree، [plo_sc] فإذا يهمك اسأل الدار نفسها."
+    ],
+    [
+     "أقدر أزرعه في بيتي؟",
+     "يحب الحر، ويبي 6 ساعات شمس في اليوم على الأقل، وماء عمقه من 30 إلى 60 سنتي. [plo_hg] هذي نصيحة عامة، وما لقينا تجربة موثقة لزراعته في السعودية."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الشاي",
+     "lexicon/tea"
+    ],
+    [
+     "من المعجم",
+     "الياسمين",
+     "lexicon/jasmine"
+    ],
+    [
+     "من المعجم",
+     "التونكا",
+     "lexicon/tonka"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Pink Lotus: The Flower That Heats Itself | Notat",
+   "desc": "How pink lotus smells, how its scent is drawn from the flower, why its heart is warm in bloom, and how it perfumes tea in Hanoi.",
+   "alt": "An open pink lotus flower with a yellow seed cup in the middle, ringed by yellow stamens",
+   "short": "Pink lotus is a single natural extract, from one plant and not a blend: the water flower Nelumbo nucifera. [plo_sc] It grows from Ukraine and northern Iran to tropical Asia and Australia. [plo_kew] The extract is called an absolute, drawn with solvents from hand-picked flowers. [plo_pf] It is brown, and fine perfumery uses it for a natural white-flower touch. [plo_sc]",
+   "scent": "Sweet and floral, close to peony, with an earthy touch [plo_pf]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Which lotus do you mean?",
+     [
+      "You may own a lotus perfume without having noticed: Versace lists lotus flower in the heart of Bright Crystal, beside peony and magnolia. [plo_ver]",
+      "In the valleys of Saudi Arabia's Northern Borders there is a wild plant called the wild lotus in English, with red flowers and the scientific name Lotus lanuginosus. [plo_an] Same name, different plant: the flower used in perfume lives in water and is a Nelumbo. [plo_sc]"
+     ]
+    ],
+    [
+     "Warm on the inside",
+     [
+      "This flower runs its own heater while it blooms. The air outside may be 8 degrees or 40, and its heart stays between 32 and 35. [plo_heat]",
+      "Why go to the trouble? For its guests. In the morning it opens, giving off warmth and scent that call insects in. At noon the petals close, and an insect inside may spend the night in a warm room. Next morning the door opens and it leaves, carrying pollen to another flower. [plo_cul]",
+      "It does not live long: it stays warm in bloom for 2 to 4 days, [plo_cul] then its petals drop into the water and leave the seed cup behind. [plo_pf]"
+     ]
+    ],
+    [
+     "From pond to factory",
+     [
+      "A writer from the fragrance materials trade visited southern India at a producer's invitation and published what she saw in 2004. Picking ran from 5 to 7 in the morning: a man in a small steel tub paddled with his hands between the leaves, and finished in under 3 hours with about 150 kg of flowers and leaves. [plo_pf]",
+      "The wholesale market closed at 11 in the morning, and the flowers could last two days at most before being processed. [plo_pf] According to ScenTree, the flowers soak in a warm solvent, hexane, which gives a waxy paste. Cold alcohol then separates the wax, and the absolute remains. [plo_sc]",
+      "There was little of it: the article put output at the time at 30 kg of absolute a year. [plo_pf]"
+     ]
+    ],
+    [
+     "Tea that smells of lotus",
+     [
+      "In Hanoi they scent tea with the flower itself. They go out on the pond from 3 in the morning, open the pink petals and pluck the stamens from the middle. They call them the scent bag. [plo_vn]",
+      "Tea and stamens go down in layers, and the round is repeated 5 to 7 times. A kilo of tea takes about 1,500 flowers. [plo_vn]",
+      "Is the scent really in the stamens? A Chinese study of 4 varieties found the highest concentration of volatiles, the compounds that travel through the air, in a small tip on the stamens. [plo_hpj] A second study found the petals higher in most of its varieties. [plo_peer]"
+     ]
+    ],
+    [
+     "A seed in no hurry",
+     [
+      "A lotus seed can sprout after 1,300 years. [plo_gen] A botanical garden in Beijing keeps lotuses grown from old seeds that had been buried for more than 100 years. In 2025 researchers analysed the compounds in their flowers and said the strongest ones give a smell close to camphor, with light spice, wood and grass. [plo_peer]",
+      "In the fifth century BC the Greek historian Herodotus wrote of a flower in the Nile that looked like a rose, with a fruit like a wasps' nest, full of seeds people ate. [plo_hdt] That is close to the seed cup of the lotus, but he gave it no name, so we cannot be certain."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is pink lotus the same as blue lotus?",
+     "No. The blue one is a water lily from another genus, Nymphaea, and ScenTree calls it a \"false lotus\". It has an extract of its own. [plo_sc]"
+    ],
+    [
+     "My perfume says \"lotus\". Does it contain the flower extract?",
+     "Not necessarily. The Bright Crystal page, for one, names lotus flower without saying natural or synthetic. [plo_ver] The natural absolute sits in ScenTree's top price bracket, [plo_sc] so if it matters to you, ask the house itself."
+    ],
+    [
+     "Can I grow it at home?",
+     "It loves heat and wants at least 6 hours of sun a day, in water 30 to 60 cm deep. [plo_hg] That is general advice; we found no documented case of growing it in Saudi Arabia."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Tea",
+     "lexicon/tea"
+    ],
+    [
+     "From the lexicon",
+     "Jasmine",
+     "lexicon/jasmine"
+    ],
+    [
+     "From the lexicon",
+     "Tonka",
+     "lexicon/tonka"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "hyacinth": {
+  "srcs": [
+   "hya_kew",
+   "hya_ano",
+   "hya_pp",
+   "hya_emj",
+   "hya_pro",
+   "hya_ira",
+   "hya_war",
+   "hya_obs",
+   "hya_ara",
+   "hya_jst",
+   "hya_nib",
+   "hya_cha",
+   "hya_gue",
+   "hya_mar",
+   "hya_nab",
+   "hya_alm",
+   "hya_hkt"
+  ],
+  "origin": [
+   "موطنه تركيا والشام والعراق، [hya_kew] والخلاصة كانت تنصنع في هولندا وفرنسا [hya_ano]",
+   "Native to Turkey, the Levant and Iraq; [hya_kew] the absolute was made in Holland and France [hya_ano]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "مستخلص طبيعي أحادي (مُطلق)، يعني من زهر الهياسنت لحاله. واللي في العطور اليوم أغلبه ريحة مركّبة [hya_pp]",
+    "A single natural extract (absolute) from hyacinth flowers. What perfumes use today is mostly a recreated scent [hya_pp]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "مذيب يسحب الريحة من الزهر وتبقى خلاصة أولى اسمها الكونكريت، والكحول يطلّع منها المطلق. وقبلها كانوا يستخدمون دهن بارد ياخذ ريحة الزهر [hya_ano]",
+    "A solvent draws the scent out of the flowers and leaves a first extract, the concrete; alcohol turns that into the absolute. Before that, cold fat was used [hya_ano]"
+   ]
+  ],
+  "ar": {
+   "title": "الهياسنت: زهرة اسمها قريب من الياقوت | معجم نوتات",
+   "desc": "هالزهرة موجودة في إيموجي جوالك، واسمها قريب من الياقوت. وش ريحتها، ووين تلقاها، وليش 100 كيلو زهر ما تعطي إلا كم غرام، وكيف يركّبون ريحتها اليوم.",
+   "alt": "ساق هياسنت زرقا مليانة زهر صغير، وتحتها بصلتها",
+   "short": "الهياسنت زهرة ربيع عطرية تطلع من بصلة، واسمها العلمي Hyacinthus orientalis، وموطنها تركيا والشام والعراق. [hya_kew] ومن زهرها لحاله تطلع خلاصة طبيعية أحادية اسمها «المُطلق»: مذيب يسحب ريحة الزهر، وبعده كحول يصفّيها. [hya_ano] ريحتها خضرا وزهرية وحلوة. [hya_pp] وتصنيع الخلاصة اليوم شبه متوقف، فالعطارين يركّبون ريحتها من مواد ثانية. [hya_pp]",
+   "scent": "خضرة حادة فيها ريحة ورق، وبعدها زهر حلو [hya_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "زهرة في لوحة مفاتيح جوالك",
+     [
+      "افتح الإيموجي ودوّر الزهور: فيه ساق طويلة مليانة زهر صغير بنفسجي أو أزرق. تحسبها لافندر؟ اسمها الرسمي هياسنت. ولو كتبت lavender ممكن تطلع لك، لأنها من كلمات البحث حقتها، بس هذا مو اسمها. [hya_emj]",
+      "واللي طلبوا يضيفونها للإيموجي كتبوا إنها زهرة النوروز، راس السنة الفارسية أول الربيع. [hya_pro] وقتها يفرشون سفرة عليها أشياء لها معنى، وعادة يحطون في وسطها مزهرية هياسنت. اسمه عندهم سنبل، [hya_ira] وهو غير «سنبل الطيب» اللي نعرفه عند العطار."
+     ]
+    ],
+    [
+     "قرابة مع الياقوت",
+     [
+      "بالعربي لها اسم ثاني: الياقوتية. [hya_war] والاسم في محله، لأن كلمة ياقوت نفسها لها علاقة بالكلمة اليونانية hyakinthos، يعني هياسنت. [hya_obs]",
+      "واليونان عندهم قصة عن شاب اسمه هياسنثوس مات وهو يلعب رمي القرص. [hya_ano] وفي الأسطورة طلعت من دمه زهرة. بس وصفها القديم ما يركب على هياسنت اليوم. [hya_pp]"
+     ]
+    ],
+    [
+     "100,000 هياسنت، والطلب مستعجل",
+     [
+      "عام 1592 وصل من قصر السلطان في إسطنبول طلب مستعجل: 50,000 هياسنت أبيض و50,000 أزرق، يجيبونها من مراعي مرعش في جنوب تركيا. [hya_ara] ومكتبة قصر توب كابي في إسطنبول فيها كتاب كامل عنه، «سنبل نامه»، مرسوم فيه 42 صنف. [hya_ara]",
+      "الهياسنت كان من أحب الزهور لهم، مع التوليب والورد والقرنفل. وكانوا يحطون الزهور العطرية في المساجد. ولما تطلع قافلة الحج من إسطنبول إلى مكة، تمشي معها صواني كبيرة من الزهور العطرية. والمصدر ما سمّى أنواعها. [hya_ara]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1592",
+        "قصر السلطان يطلب 100,000 هياسنت من مرعش [hya_ara]"
+       ],
+       [
+        "1612",
+        "هياسنت بتلاته طبقات فوق بعض يلفت النظر في ألمانيا [hya_jst]"
+       ],
+       [
+        "1736 تقريبًا",
+        "كتاب «سنبل نامه» عن الهياسنت [hya_ara]"
+       ],
+       [
+        "1745 تقريبًا",
+        "مدام دي بومبادور تنشر موضة في القصر الفرنسي: يزهّرون البصيلات داخل البيت [hya_jst]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وش يطلع من 100 كيلو زهر؟",
+     [
+      "زمان كانوا يحطون الزهر على دهن بارد، والدهن ياخذ ريحته. بعدين جا المذيب: سايل يسحب الريحة من الزهر ويتطاير، وتبقى خلاصة أولى اسمها «الكونكريت». يعالجونها بالكحول ويطلع المطلق. [hya_ano]",
+      "وفي غراس في فرنسا، 100 كيلو زهر كانت تعطي بين 130 و220 غرام كونكريت، ومنها بين 13 و31 غرام مطلق. [hya_ano] يعني كيلو المطلق في غراس كان ياخذ بين 3.2 و7.7 طن زهر. هذي حسبتنا على نسب Anonis في مجلة Perfumer & Flavorist. وتقول بعد إن خلاصة هولندا كانت أقوى من الفرنسية وأكثر خضرة. [hya_ano]"
+     ]
+    ],
+    [
+     "الريحة بقت والخلاصة راحت",
+     [
+      "في ديسمبر 1985 كتبت الكيميائية العطارة Danute Anonis إن إنتاج الخلاصة اختفى تمامًا من فرنسا وهولندا. [hya_ano] واليوم تقول دار Premiere Peau إن تصنيعها شبه معدوم. [hya_pp] بس لقينا بائع، Nature In Bottle، لسه يعرض خلاصة يقول إنها طبيعية من هولندا. [hya_nib]",
+      "فكيف يركّبونها؟ Anonis تعطي الفكرة: خذ لمسات ياسمين وورد وليلك وزنبق الوادي، وضيف لها خضرة عشبية، وتطلع لك هياسنت. [hya_ano]",
+      "ودك تشمها في عطر؟ فيه Cristalle من Chanel، ماء تواليت، وفي قلبه هياسنت أخضر، وتطلبه من موقع الدار السعودي. [hya_cha] وChamade من Guerlain، والدار تقول إن فيه «أكورد هياسنت» من تركيبها، يعني ريحة مبنية من كذا مادة. [hya_gue]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الهياسنت هو ورد النيل؟",
+     "لا. ورد النيل يسمونه بالإنجليزي water hyacinth، ومن هنا اللخبطة. هو نبات ثاني يطفو على الموية، وأصله من أمريكا الجنوبية. [hya_mar] والهياسنت تطلع من بصلة، وموطنها تركيا والشام والعراق. [hya_kew]"
+    ],
+    [
+     "وين ألقى الهياسنت، وكيف أزهّره في البيت؟",
+     "لقينا بصيلاته في متجر نباتات سعودي، يقول إن ريحته قوية وتنتشر في المكان، والتوفر يختلف حسب المدينة. [hya_nab] ازرعها في سبتمبر أو أكتوبر، وتزهر بين فبراير وأبريل، حسب كتاب «نباتات الزينة» (2004). [hya_alm] والبصيلة تحتاج برودة أول عشان تزهر. [hya_war] تنفع في أصيص، وتنفع في مزهرية زجاج فوق الموية وتشوف الجذور وهي تنزل. بس داخل البيت ما تزهر إلا مرة وحدة، لأنها تصرف كل مخزونها. [hya_jst] وما لقينا مصدر يقول كيف تتحمل حر السعودية برا البيت."
+    ],
+    [
+     "هل البصلة تضر؟",
+     "عصارتها ممكن تسبب حكة في الجلد، والنبتة كلها سامة إذا انأكلت، وأكثر شي البصلة، حسب أطلس النباتات السامة لمستشفيات هونغ كونغ. [hya_hkt] فخلها بعيد عن الأطفال."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "التوبيروز، زهرة ثانية تطلع من تحت التراب وريحتها قوية",
+     "lexicon/tuberose"
+    ],
+    [
+     "من المعجم",
+     "سنبل الطيب، اللي يتلخبط اسمه مع اسم الهياسنت بالفارسي",
+     "lexicon/spikenard"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Hyacinth: A Flower Whose Name Is Tied to Ruby | Notat",
+   "desc": "An emoji on your phone, with a name related to the Arabic for ruby. How it smells, why 100 kilos of it give only grams, and how perfumers rebuild it.",
+   "alt": "A blue hyacinth stem crowded with small flowers, with its bulb below",
+   "short": "Hyacinth is a fragrant spring bulb flower, Hyacinthus orientalis, native to Turkey, the Levant and Iraq. [hya_kew] Its natural extract, from this flower alone, is called the absolute: a solvent draws out the scent, then alcohol purifies it. [hya_ano] It smells green, floral and sweet. [hya_pp] Almost none is made today, so perfumers rebuild the scent from other materials. [hya_pp]",
+   "scent": "A sharp, leafy green, then a sweet flower [hya_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A flower on your phone keyboard",
+     [
+      "Open the emoji and look through the flowers: there is a tall stem crowded with small purple or blue blooms. Think it is lavender? Its official name is hyacinth. Type “lavender” and it may well come up, because that is one of its search words, but it is not its name. [hya_emj]",
+      "The people who asked for the emoji presented it as the flower of Nowruz, the Persian new year at the start of spring. [hya_pro] Families lay a spread of things that carry meaning, and in the middle there is usually a vase of hyacinth. In Persian it is called sonbol, [hya_ira] which is not the “sunbul al-tib”, spikenard, sold by Arab herbalists."
+     ]
+    ],
+    [
+     "Related to the ruby",
+     [
+      "In Arabic it has a second name, al-yaqutiyya, “the ruby one”. [hya_war] It fits, because yaqut, the word for ruby, is itself related to the Greek hyakinthos, meaning hyacinth. [hya_obs]",
+      "The Greeks told of a youth called Hyacinthus who was killed in a game of discus. [hya_ano] In the myth a flower came from his blood. But its ancient description does not match the hyacinth of today. [hya_pp]"
+     ]
+    ],
+    [
+     "100,000 hyacinths, urgently",
+     [
+      "In 1592 the sultan's palace in Istanbul sent an urgent order: 50,000 white hyacinths and 50,000 blue, to be brought from the pastures of Maraş in southern Turkey. [hya_ara] The library of the Topkapı palace in Istanbul holds a whole book on hyacinths, the Sümbülname, with pictures of 42 varieties. [hya_ara]",
+      "Hyacinth was among their favourite flowers, with tulips, roses and carnations. Scented flowers were placed in mosques. And when the Hajj caravan left Istanbul for Makkah, great trays of scented flowers went with it. The source does not name the kinds. [hya_ara]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "1592",
+        "The sultan's palace orders 100,000 hyacinths from Maraş [hya_ara]"
+       ],
+       [
+        "1612",
+        "The hyacinth with layered petals draws notice in Germany [hya_jst]"
+       ],
+       [
+        "About 1736",
+        "The Sümbülname, the book of hyacinths [hya_ara]"
+       ],
+       [
+        "About 1745",
+        "Madame de Pompadour spreads the fashion for flowering bulbs indoors at the French court [hya_jst]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "What do 100 kilos of flowers give?",
+     [
+      "In the old way, flowers were laid on cold fat, which took up their scent. Then came the solvent, a liquid that draws the scent out of the flowers and evaporates, leaving a first extract called the concrete. Treated with alcohol, that gives the absolute. [hya_ano]",
+      "In Grasse, France, 100 kilos of flowers gave between 130 and 220 grams of concrete, and from that between 13 and 31 grams of absolute. [hya_ano] In Grasse, then, one kilo of absolute took between 3.2 and 7.7 tonnes of flowers. That is our own sum from Anonis's percentages in the magazine Perfumer & Flavorist. She adds that the Dutch absolute was stronger and greener than the French. [hya_ano]"
+     ]
+    ],
+    [
+     "The extract vanished, the scent stayed",
+     [
+      "In December 1985 the perfumer and chemist Danute Anonis wrote that production had disappeared completely from France and Holland. [hya_ano] Today the house Premiere Peau says it is virtually no longer made. [hya_pp] Yet we found one seller, Nature In Bottle, still offering an extract it describes as natural and Dutch. [hya_nib]",
+      "So how is it built? Anonis gives the idea: take touches of jasmine, rose, lilac and lily of the valley, add a green, herbal note, and hyacinth appears. [hya_ano]",
+      "Want to smell it in a perfume? Cristalle eau de toilette by Chanel has green hyacinth at its heart, and you can order it from the house's Saudi site. [hya_cha] Guerlain says its Chamade has a “hyacinth accord” of its own making, meaning a scent built from several materials. [hya_gue]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is hyacinth the same as water hyacinth?",
+     "No. The plant Arabs call ward al-nil, the Nile rose, is water hyacinth in English, and that causes the mix-up. It is another plant that floats on water and comes from South America. [hya_mar] Hyacinth grows from a bulb and is native to Turkey, the Levant and Iraq. [hya_kew]"
+    ],
+    [
+     "Where can I find hyacinth, and how do I flower it at home?",
+     "We found the bulbs at a Saudi plant shop, which says the scent is strong and fills the place; availability varies by city. [hya_nab] Plant them in September or October for flowers between February and April, says the Arabic book Ornamental Plants (2004). [hya_alm] The bulb needs a cold start to flower. [hya_war] It works in a pot, or in a glass vase above water, where you can watch the roots come down. Indoors it flowers only once, because it spends all its stores. [hya_jst] We found no source on how it copes outdoors with the Saudi heat."
+    ],
+    [
+     "Is the bulb harmful?",
+     "Its sap can make the skin itch, and the whole plant is poisonous if eaten, the bulb above all, says the poisonous plants atlas of Hong Kong's hospitals. [hya_hkt] So keep it away from children."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Tuberose, another strong-scented flower that grows from under the soil",
+     "lexicon/tuberose"
+    ],
+    [
+     "From the lexicon",
+     "Spikenard, whose Arabic name is close to the Persian for hyacinth",
+     "lexicon/spikenard"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "civet": {
+  "srcs": [
+   "civ_riy",
+   "civ_yaum",
+   "civ_burck",
+   "civ_arc",
+   "civ_lis",
+   "civ_naw",
+   "civ_pf",
+   "civ_st",
+   "civ_wspa",
+   "civ_conv",
+   "civ_cor",
+   "civ_zoo"
+  ],
+  "origin": [
+   "أفريقيا وآسيا، [civ_pf] وأغلبه من إثيوبيا [civ_conv]",
+   "Africa and Asia, [civ_pf] mostly Ethiopia [civ_conv]"
+  ],
+  "ar": {
+   "title": "الزباد: عطر العروس زمان | معجم نوتات",
+   "desc": "كانت العروس تتعطر فيه مع الزعفران، ووصل جدة في قرون بقر. وش هو الزباد، ومن أي حيوان، وليش قلّ اليوم؟",
+   "alt": "حيوان الزباد الأفريقي في البر، جسمه منقّط وذيله أسود طويل",
+   "short": "الزباد مادة عطرية مثل الدهن، تطلع من غدة عند حيوانات ليلية تشبه القط، تعيش في أفريقيا وآسيا. [civ_pf] أشهرها النوع الأفريقي Civettictis civetta، [civ_st] وأغلب الزباد يجي من إثيوبيا. [civ_conv] ريحته حيوانية وحلوة، وثابتة جدًا. [civ_arc] وكان زمان من عطور العروس، يخلطونه لها بالزعفران. [civ_riy]",
+   "scent": "حيوانية حلوة وثابتة جدًا [civ_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "كان عطر العروس",
+     [
+      "زمان كان الزباد من أشهر العطور للرقبة والخد. وفي يوم العرس يخلطونه بالزعفران ويعطرون فيه العروس، وكان عندهم شي ضروري. [civ_riy]",
+      "وله علبة خاصة: قارورة زجاج مدورة وفمها واسع شوي، لأنه يطلع كتل زيتية. وأشهر نوع كانوا يسمونه «الزباد العماني». [civ_riy] ما لقينا ليش انسمى كذا، وجريدة الرياض اللي ذكرت الاسم تقول إن حيوانه يعيش في الهند وشرق آسيا وأفريقيا. [civ_riy]",
+      "وحتى الشعر ذكره. فيه شاعر انصدم ليلة عرسه، لأن العروس ما طلعت مثل ما تخيلها، وذكر في قصيدته ريحة «الزباد العماني». [civ_riy]"
+     ]
+    ],
+    [
+     "وصل جدة في قرون بقر",
+     [
+      "الرحالة بوركهارت زار جدة في 1814 وعدّ محلاتها. لقى ثلاثة محلات تبيع الزباد والعود وماء الورد. التجار الأحباش كانوا يجيبون الزباد في قرون بقر كبيرة، وصعب تلقاه صافي إلا من يدهم مباشرة. [civ_burck]",
+      "وفي مكة، في سوق السويقة، لقى أكثر من عشرين محل عطور فيها الزباد. والحجاج يشترون من مكة هدايا لأهلهم، ومنها العطور. [civ_burck]",
+      "وبعد قرابة 150 سنة كان لسه يسافر بالقرون. في 1960 كان يوصل أوروبا وأمريكا كذا. وقرن البقر الواحد فيه إنتاج حيوان واحد في أربع سنين، تنكشط فيها غدته من 400 إلى 800 مرة، وكل مرة توجعه. [civ_arc]"
+     ]
+    ],
+    [
+     "حليب قط يعيش في البحر؟",
+     [
+      "العرب عرفوا الريحة قبل ما يتفقون على مصدرها. الماوردي، وهو فقيه قديم، كتب إن الزباد «لبن سنور في البحر»، يعني حليب قط بحري. [civ_naw]",
+      "أما النووي فقال إنه سمع ناس ثقات يعرفون الزباد يقولون: هذا عرق قط بري. [civ_naw] وكلامهم أقرب للي نعرفه اليوم: الحيوان بري، بس الزباد من غدة، مو عرق. [civ_conv]",
+      "ولسان العرب ينقل إن الحيوان يجيبونه من الهند ويربّونه، ويحلبون منه شي «شبيه بالزبد» وريحته طيبة. [civ_lis] ومن كلمة «زباد» العربية جا اسمه في الإنجليزي civet وفي الألماني Zibeth. [civ_pf]"
+     ]
+    ],
+    [
+     "من الغدة إلى العطر",
+     [
+      "الحيوان يحدد منطقته بريحة الزباد. [civ_conv] لونه أول ما يطلع أصفر فاتح، وإذا لمسه الهوا صار بني. [civ_st] وعشان يدخل العطر ينقعونه في الكحول كم شهر، ثم يبرّدونه ويصفّونه. [civ_arc]",
+      "المشكلة في طريقة جمعه. في 1973 حققت جمعية لحماية الحيوان في مزارع الزباد، وقالت إن الحيوان يعاني فيها، واعترضت على هالمزارع. وبعد الضجة زار المزارع وفد من قطاع العطور، وقال ما شاف قسوة وقت الجمع، لكن الأقفاص صغيرة. [civ_wspa]",
+      "ورجعت الجمعية في 1998 وزارت مزرعتين في إثيوبيا. لقت الحيوانات تنصاد من البر وتبقى في قفص ضيق طول عمرها، ويجمعون منها الزباد كل تسعة أو عشرة أيام. وتقول إن أغلب اللي ينصاد يموت في أول ثلاثة أسابيع، وإن القسوة في الطريقة نفسها. [civ_wspa]"
+     ]
+    ],
+    [
+     "وين راح الزباد؟",
+     [
+      "اليوم نادر تلقى زباد طبيعي في العطور لأسباب أخلاقية، حسب موقع ScenTree. وغالبًا مكانه مواد تقلّد ريحته. [civ_st] لكن باحث في جامعة كوتيبي في إثيوبيا كتب في 2022 إن الطلب عليه باقي، وإن تصديره صار بالخفا. [civ_conv]",
+      "وفي ديسمبر 2026 كتب عبدالعزيز الذكير في جريدة اليوم إن الزباد من الأطياب اللي خف صيتها مع الوقت. [civ_yaum]",
+      "حتى زيت تتويج ملوك بريطانيا تغيّر. كان فيه تقليديًا مسك من الأيل ومن حيوان الزباد. وزيت الملك تشارلز في 2023 انعمل بدون أي مادة حيوانية. [civ_cor]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "في أي عطر أشم ريحة الزباد اليوم؟",
+     "فيه عطر اسمه Civet من دار Zoologist، والدار تكتب إن الزباد فيه مصنّع وما تستخدم مواد حيوانية. [civ_zoo] ودراسة منشورة في 1997 ذكرت شانيل رقم 5 مع العطور الكلاسيكية اللي فيها نوتة زباد. [civ_pf] هذا كلام وقتها، وما نعرف منه وش في العطر اليوم."
+    ],
+    [
+     "كيف أعرف إن الزباد صافي؟",
+     "صعب عليك في البيت. من زمان ينغش بالسمن والعسل وشمع النحل، وبعض المستوردين كانوا يذوقونه قبل ما يدفعون. [civ_arc] ولو انغش بالنشا ينكشف باليود، لأن الزباد يصير لونه أزرق. [civ_pf]"
+    ],
+    [
+     "هل الزباد نجس؟",
+     "النووي كتب إن الصواب طهارته، ونبّه على شعر الحيوان إذا اختلط فيه. [civ_naw] ننقل كلامه بس، والفتوى تسأل عنها أهل العلم."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "المسك",
+     "lexicon/musk"
+    ],
+    [
+     "من المعجم",
+     "المخمرية",
+     "lexicon/mukhammaria"
+    ],
+    [
+     "من المعجم",
+     "العنبر",
+     "lexicon/ambergris"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Civet: The Bridal Scent of Old | Notat",
+   "desc": "Brides wore it with saffron, and it reached Jeddah in cow horns. What civet is, which animal it comes from, and why it is rare today.",
+   "alt": "An African civet in the wild, with a spotted body and a long black tail",
+   "short": "Civet is a buttery scented substance from a gland of cat-like night animals that live in Africa and Asia. [civ_pf] The best known is the African species, Civettictis civetta, [civ_st] and most civet comes from Ethiopia. [civ_conv] Its smell is animal, sweet and very lasting. [civ_arc] In the past it was a bridal scent, mixed with saffron. [civ_riy]",
+   "scent": "Animal, sweet and very lasting [civ_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "It was the bride's perfume",
+     [
+      "Civet used to be among the best-known scents for the neck and cheeks. On the wedding day it was mixed with saffron to perfume the bride, and it was considered essential. [civ_riy]",
+      "It had a jar of its own, round, of glass and with a slightly wide mouth, because civet comes in oily lumps. The best-known kind was called “Omani civet”. [civ_riy] We did not find out why, and the newspaper Al Riyadh, which gives the name, says the animal lives in India, East Asia and Africa. [civ_riy]",
+      "It even reached poetry. One poet, let down on his wedding night because the bride was not as he had imagined, mentioned the scent of “Omani civet” in his verse. [civ_riy]"
+     ]
+    ],
+    [
+     "It reached Jeddah in cow horns",
+     [
+      "The traveller Burckhardt visited Jeddah in 1814 and counted its shops. He found three that sold civet, oud and rose water. Abyssinian merchants brought the civet in large cow horns, and it was hard to find pure except straight from their hands. [civ_burck]",
+      "In Mecca, in the Suwayqa market, he found more than twenty perfume shops that carried civet. Pilgrims bought presents in Mecca for their families, perfumes among them. [civ_burck]",
+      "Nearly 150 years later it still travelled in horns. In 1960 it reached Europe and America that way. One cattle horn holds what a single animal gives in four years, over which its gland is scraped 400 to 800 times, painfully. [civ_arc]"
+     ]
+    ],
+    [
+     "Milk of a cat that lives in the sea?",
+     [
+      "Arab writers knew the smell before they agreed on its source. Al-Mawardi, an early jurist, wrote that civet was the milk of a cat in the sea. [civ_naw]",
+      "Al-Nawawi, though, said he had heard trustworthy people who knew civet say it was the sweat of a land cat. [civ_naw] Their account is closer to what we know today: the animal lives on land, but civet comes from a gland and is not sweat. [civ_conv]",
+      "Lisan al-Arab reports that the animal was brought from India and kept, and that something “like butter”, with a pleasant smell, was milked from it. [civ_lis] The Arabic word zabad gave English “civet” and German “Zibeth”. [civ_pf]"
+     ]
+    ],
+    [
+     "From gland to perfume",
+     [
+      "The animal marks its territory with the smell of civet. [civ_conv] Fresh civet is pale yellow, and it turns brown once air touches it. [civ_st] To go into perfume it is steeped in alcohol for some months, then chilled and filtered. [civ_arc]",
+      "The trouble is how it is collected. In 1973 an animal protection society investigated civet farms, said the animals suffered there, and opposed them. After the outcry a delegation from the perfume trade visited the farms. It reported no cruelty during collection, but said the cages were small. [civ_wspa]",
+      "The society went back in 1998 and visited two farms in Ethiopia. It found animals trapped in the wild and kept in a narrow cage all their lives, with civet collected every nine or ten days. It says most of those trapped die within the first three weeks, and that the cruelty lies in the method itself. [civ_wspa]"
+     ]
+    ],
+    [
+     "Where did civet go?",
+     [
+      "Natural civet is rare in perfume today for ethical reasons, according to the site ScenTree. Materials that copy its smell often take its place. [civ_st] But a researcher at Kotebe University in Ethiopia wrote in 2022 that demand was still there, and that export had gone underground. [civ_conv]",
+      "In December 2026 Abdulaziz al-Thukair wrote in the newspaper Al Yaum that civet is among the scents whose fame has faded with time. [civ_yaum]",
+      "Even the oil for crowning British monarchs has changed. By tradition it held musk from deer and from civets. The oil for King Charles in 2023 was made without any animal material. [civ_cor]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which perfume can I smell civet in today?",
+     "There is a perfume called Civet by the house Zoologist, which states that its civet is synthetic and that it uses no animal products. [civ_zoo] A paper published in 1997 named Chanel No. 5 among the classic perfumes with a civet note. [civ_pf] That was written then, and does not tell us what is in the perfume today."
+    ],
+    [
+     "How do I know civet is pure?",
+     "At home it is hard. Civet has long been padded out with ghee, honey and beeswax, and some importers would taste it before they paid. [civ_arc] Added starch is caught with iodine, because the civet turns blue. [civ_pf]"
+    ],
+    [
+     "Is civet ritually impure in Islam?",
+     "Al-Nawawi wrote that the correct view is that it is pure, and warned about the animal's hair when mixed in. [civ_naw] We only report his words; for a ruling, ask a scholar."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Musk",
+     "lexicon/musk"
+    ],
+    [
+     "From the lexicon",
+     "Mukhammaria",
+     "lexicon/mukhammaria"
+    ],
+    [
+     "From the lexicon",
+     "Ambergris",
+     "lexicon/ambergris"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "castoreum": {
+  "srcs": [
+   "cst_arc",
+   "cst_wat",
+   "cst_mul",
+   "cst_soc",
+   "cst_leib",
+   "cst_ano",
+   "cst_wood",
+   "cst_hal",
+   "cst_sct",
+   "cst_smi",
+   "cst_best",
+   "cst_dozy",
+   "cst_dart",
+   "cst_ifra",
+   "cst_ibq",
+   "cst_mw"
+  ],
+  "origin": [
+   "كندا وسيبيريا [cst_arc]",
+   "Canada and Siberia [cst_arc]"
+  ],
+  "ar": {
+   "title": "الكاستوريوم: من القندس وريحته جلد | معجم نوتات",
+   "desc": "ريحة جلد دافية مصدرها القندس، الحيوان اللي يبني السدود. من وين تجي، ووش قصتها في كتب العرب، وهل هي في عطرك اليوم، مع المصادر.",
+   "alt": "قندس بني على طرف الموية، وذيله عريض ومفلطح",
+   "short": "الكاستوريوم، واسمه في كتب العرب القديمة الجندبادستر، [cst_wat] مادة تنوخذ من القندس نفسه: معجون قوي الريحة في كيسين داخل جسمه، عند الذكر والأنثى. [cst_mul] ريحته دافية وحلوة وقريبة من الجلد المدبوغ، ويستخلصونها بالكحول. [cst_arc] واليوم أغلب ريحته في العطور صناعية، حسب جمعية العطور The Perfume Society. [cst_soc]",
+   "scent": "دافية وحيوانية، فيها حلاوة وجلد مدبوغ [cst_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة تعرفها من إسطبل الخيل",
+     [
+      "تعرف ريحة إسطبل الخيل؟ فيها مادة اسمها بارا كريسول، وباحثين في ألمانيا لقوا الحسّاس اللي يلقطها داخل أنفك. بعدها جرّبوا عليه 176 مادة من روائح الأكل، وما اشتغل إلا مع وحدة منها: 4-إيثيل فينول. [cst_leib] وهالمادة موجودة في الكاستوريوم. [cst_ano]",
+      "بس لا تتخيل الكاستوريوم إسطبل كامل. Arctander، خبير مواد عطرية كتب في 1960، وصفه دافي وحلو وقريب من الجلد المدبوغ. [cst_arc] واللي مرّوا جنب بركة فيها قنادس وصفوا الريحة بالدخان والخشب، وبعضهم قال تبغ. [cst_wood]"
+     ]
+    ],
+    [
+     "رسالة على كومة طين",
+     [
+      "القندس حيوان يبني السدود، والريحة عنده مثل لوحة «ممنوع الدخول». يجمع كومة طين على طرف البركة ويعلّم عليها بالكاستوريوم. وإذا لقى علامة قندس غريب في منطقته، يهدمها ويحط ريحته فوقها. [cst_wood]",
+      "ومن وين يجيب الريحة؟ من أكله. مواد من الشجر اللي ياكله توصل للكاستوريوم. والطريف إن هالمواد أصلًا سلاح الشجر ضد اللي ياكله. [cst_wood]",
+      "وقبل قرن تقريبًا، من كثر الصيد، ما بقى من قنادس أوروبا وآسيا إلا حوالي 1200. وفي 2020 قدّروا عددها هناك بـ1.5 مليون على الأقل. [cst_hal]"
+     ]
+    ],
+    [
+     "كيف يستخلصونه من القندس؟",
+     [
+      "الكاستوريوم الطبيعي مصدره الحيوان نفسه، مو نبتة. قاعدة بيانات العطور ScenTree تقول إن أخذ الكيسين يحتاج قتل القندس. [cst_sct] ومجلة Smithsonian تذكر طريقة ثانية ما فيها قتل: يخدّرون الحيوان ويعصرون الغدة. [cst_smi]",
+      "أول خطوة التجفيف: يتركون الكيس من سنة إلى سنتين لين ينشف. بعدها يطحنونه وينقعونه في كحول وزنه قرابة 20 مرة وزن الأكياس. والكحول يسحب المواد اللي تذوب فيه، وهي من 45 إلى 75٪ من الوزن. [cst_sct]",
+      "وArctander يذكر طريقة ثانية: كحول حار، ويطلع منها معجون طري لونه بني غامق. وصانع العطر يستعمل المنقوع نفسه، أو هالخلاصة المركّزة. [cst_arc]",
+      "وأحيانًا يكون التجفيف فوق نار حطب. وArctander يقول إن ريحة الدخان في بعض الكاستوريوم جاية من هالنار. [cst_arc]",
+      "وصانع العطر يحطه في عطور الجلد والتبغ والعطور الشرقية. [cst_arc] وأكثر ما يستعملونه عشان يثبّت العطر. [cst_ano]"
+     ]
+    ],
+    [
+     "قصة صدّقوها قرون",
+     [
+      "في الكتب العربية القديمة اسمه الجندبادستر. والوطواط، وهو كاتب عربي قديم، حكى إن الحيوان إذا شاف الصيادين قطع خصيتيه بفمه ورماها لهم، لأنه عارف إنهم جايين عشانها. وإذا ما انتبهوا لها وكمّلوا يطاردونه، انسدح على ظهره عشان يشوفون إنها راحت. [cst_wat]",
+      "القصة أقدم من الوطواط بكثير، وتلقاها في حكايات إيسوب اليونانية. [cst_best] وهي مو صحيحة: الكاستوريوم يطلع من كيسين لحالهم، والأنثى عندها نفس الكيسين. [cst_mul] وفي القرن الثالث عشر كتب العالم الألماني ألبرت الكبير إن اللي يراقبون القنادس في بلده أثبتوا غلطها أكثر من مرة. [cst_best]",
+      "والغريب إن الوطواط كتب عن الجندبادستر والقندس كأنهم حيوانين. وقال عن «القندس» إن الملوك يلبسون من جلده، وإن بيوته لها أبواب على البر وأبواب على النهر. [cst_wat] ودوزي، صاحب قاموس للكلمات العربية القديمة، يقول إن الاسمين لحيوان واحد. [cst_dozy]",
+      "واستعمال الناس له أقدم من هالكتب كلها. في شمال غرب كندا لقوا كاستوريوم على سهم صيد طويل عمره 6000 سنة، طلع من جليد يذوب. والباحثين ما قدروا يحددون ليش انحط عليه: عشان يحفظ السهم، أو يلزقه، أو يلوّنه. [cst_dart]"
+     ]
+    ],
+    [
+     "وش البديل الكيميائي؟",
+     [
+      "البديل مو مادة وحدة، هو خلطة يركّبونها لين تصير ريحتها قريبة منه. وScenTree تقول إن شركات العطور صارت تستعمل خلطاتها الخاصة بدل الطبيعي. [cst_sct] والسبب أخلاقي وبيئي، حسب The Perfume Society. [cst_soc]",
+      "ومقال في مجلة Perfumer & Flavorist من 1997 يذكر مواد ريحتها قريبة منه: الديهيدروكارفيول (dihydrocarveol)، وأسيتات الديهيدروكارفيل (dihydrocarvyl acetate)، ومعها زيت قطران البتولا، وهو طبيعي. [cst_ano] والمسموح منه اليوم الزيت المنقّى بس، لأن IFRA تمنع الخام. [cst_ifra]",
+      "وفي الخلطات القديمة تلقى كذلك البارا كريسول والغواياكول. وبعض موادها الثانية انشال بعدين أو صار عليه حد، عشان سلامة الجلد. [cst_ano]",
+      "وفي السبعينات باحثين لقوا مادتين يخلّون الخلطة أقرب للطبيعي بدون أي كاستوريوم: o-hydroxybenzyl ethyl ether، و8-allyl-8-hydroxytricyclodecane. [cst_ano]",
+      "وفيه مادة ثانية مشهورة في عطور الجلد: الأيزوبيوتيل كينولين (isobutyl quinoline)، وريحتها جلد محروق. [cst_ibq] هي مادة جلد، مو بديل للكاستوريوم لحالها."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل في عطري كاستوريوم من حيوان؟",
+     "على الأغلب لا، لأن ريحته في العطور تقريبًا دايمًا صناعية. [cst_soc] بس الطبيعي ما اختفى، وللحين فيه موردين يبيعونه لأهل العطور. [cst_sct] إذا يهمك الموضوع، اسأل دار العطر: طبيعي ولا صناعي؟ وشف أول سطر في قسم السلامة، لأنه عن المواد اللي مصدرها حيوان."
+    ],
+    [
+     "هل زيت الخروع من القندس؟",
+     "لا، زيت الخروع من بذور نبتة. اللخبطة من اسمه الإنجليزي castor oil: قاموس Merriam-Webster يقول إن الاسم على الأغلب جاه لأن الناس زمان استعملوا الزيت بدال الكاستوريوم. [cst_mw]"
+    ],
+    [
+     "صحيح إن نكهة الفانيليا من القندس؟",
+     "اليوم غالبًا لا. الكاستوريوم دخل زمان في بعض النكهات، بس صار نادر وغالي، وقرابة 99٪ من فانيليا العالم اليوم صناعية. ومجلة Smithsonian نقلت عن كيميائية قولها إنه مستحيل يكون في آيسكريمك. [cst_smi]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "قطران البتولا",
+     "lexicon/birch-tar"
+    ],
+    [
+     "من المعجم",
+     "المسك",
+     "lexicon/musk"
+    ],
+    [
+     "من المعجم",
+     "اللابدانوم",
+     "lexicon/labdanum"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Castoreum: A Leather Smell from the Beaver | Notat",
+   "desc": "A warm leather smell from the beaver, the dam-building animal. Where it comes from, its story in old Arabic books, and whether it is in your perfume.",
+   "alt": "A brown beaver at the water’s edge, with its broad flat tail",
+   "short": "Castoreum, called jundbadastar in old Arabic books, [cst_wat] is taken from the beaver itself: a strong-smelling paste in two sacs inside its body, in both sexes. [cst_mul] It smells warm, sweet and close to tanned leather, and is extracted with alcohol. [cst_arc] Today most of its smell in perfume is synthetic, says The Perfume Society. [cst_soc]",
+   "scent": "Warm and animal, with sweetness and tanned leather [cst_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A smell you know from the horse stable",
+     [
+      "Do you know the smell of a horse stable? One compound behind it is para-cresol, and researchers in Germany found the receptor, a tiny sensor in your nose, that picks it up. They then tried 176 food odorants on it, and only one of them worked: 4-ethylphenol. [cst_leib] That compound is found in castoreum. [cst_ano]",
+      "Do not picture a whole stable, though. Arctander, a fragrance materials expert writing in 1960, found it warm, sweet and close to leather. [cst_arc] People who have passed a beaver pond describe the smell as smoky and woody, and some say tobacco. [cst_wood]"
+     ]
+    ],
+    [
+     "A message on a pile of mud",
+     [
+      "The beaver is a dam-building animal, and for it this smell works like a no-entry sign. It heaps mud at the edge of the pond and marks the heap with castoreum. If it finds a stranger's mark in its territory, it breaks it up and puts its own smell on top. [cst_wood]",
+      "Where does it get the smell? From its food. Compounds from the trees it eats end up in the castoreum. The funny part is that these compounds are the tree's own weapon against being eaten. [cst_wood]",
+      "About a century ago, overhunting had cut the beavers of Europe and Asia to about 1200. By 2020 the estimate there was at least 1.5 million. [cst_hal]"
+     ]
+    ],
+    [
+     "How is it extracted from the beaver?",
+     [
+      "Natural castoreum comes from the animal itself, not from a plant. The perfumery database ScenTree says the beaver has to be killed to collect the sacs. [cst_sct] Smithsonian magazine mentions another way, without killing: the animal is anaesthetised and the gland is milked. [cst_smi]",
+      "The first step is drying: the sac is left for one to two years. It is then ground and steeped in about 20 times its weight of alcohol. The alcohol draws out what dissolves in it, 45 to 75% of the weight. [cst_sct]",
+      "Arctander gives another way: hot alcohol, which yields a soft, dark brown paste. Perfumers use either the steeped tincture or this concentrated extract. [cst_arc]",
+      "Sometimes the drying is done over a wood fire. Arctander says the smoky smell of some castoreum comes from that fire. [cst_arc]",
+      "Perfumers put it in leather, tobacco and oriental perfumes. [cst_arc] It is used mostly to make a perfume last. [cst_ano]"
+     ]
+    ],
+    [
+     "A story believed for centuries",
+     [
+      "Old Arabic books call it jundbadastar. Al-Watwat, an early Arab author, told how the animal, on seeing hunters, bites off its testicles and throws them over, knowing that is what they came for. If they miss them and keep chasing, it lies on its back to show they are gone. [cst_wat]",
+      "The story is far older than him, and appears in the Greek fables of Aesop. [cst_best] It is not true: castoreum comes from two sacs that are not the testicles, and females have them too. [cst_mul] In the 13th century the German scholar Albertus Magnus wrote that observers in his country had proved it wrong repeatedly. [cst_best]",
+      "Oddly, al-Watwat wrote about jundbadastar and \"qundus\" as two different animals. Of the qundus he said that kings wear its skin and that its houses have doors to the land and doors to the river. [cst_wat] Dozy, author of a dictionary of old Arabic words, says the two names are one animal. [cst_dozy]",
+      "People used it long before any of these books. In north-western Canada, castoreum was found on a long hunting dart, 6000 years old, that came out of melting ice. Researchers could not tell why it was put there: to preserve the dart, to glue it, or to colour it. [cst_dart]"
+     ]
+    ],
+    [
+     "What is the chemical substitute?",
+     [
+      "It is not a single compound but a blend, built up until it comes close to the smell. ScenTree says perfume companies now tend to use their own blends in place of the natural. [cst_sct] The reasons are ethical and environmental, says The Perfume Society. [cst_soc]",
+      "A 1997 article in Perfumer & Flavorist names materials that smell close to it: dihydrocarveol, dihydrocarvyl acetate and birch tar oil, which is natural. [cst_ano] Only the rectified oil is allowed today, as IFRA bans the crude one. [cst_ifra]",
+      "Older blends also contain para-cresol and guaiacol. Some of their other materials were later dropped or limited, for the sake of skin safety. [cst_ano]",
+      "In the 1970s researchers found two compounds that bring a blend closer to the natural without any castoreum: o-hydroxybenzyl ethyl ether and 8-allyl-8-hydroxytricyclodecane. [cst_ano]",
+      "Another well-known material in leather perfumes is isobutyl quinoline, which smells of burnt leather. [cst_ibq] It is a leather material, not a substitute for castoreum on its own."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is there castoreum from an animal in my perfume?",
+     "Most likely not, as its smell in perfume is almost always synthetic. [cst_soc] The natural material has not vanished, though, and some suppliers still sell it to perfumers. [cst_sct] If it matters to you, ask the perfume house: natural or synthetic? See also the first line of the safety section, which is about materials taken from animals."
+    ],
+    [
+     "Does castor oil come from the beaver?",
+     "No, castor oil comes from the seeds of a plant. The mix-up comes from the name: Merriam-Webster says it was probably called that because people once used the oil in place of castoreum. [cst_mw]"
+    ],
+    [
+     "Is it true that vanilla flavouring comes from beavers?",
+     "Today, mostly not. Castoreum was once used in some flavourings, but it is now rare and expensive, and about 99% of the world's vanilla is synthetic. Smithsonian magazine quotes a chemist who says there is no way it is in your ice cream. [cst_smi]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Birch tar",
+     "lexicon/birch-tar"
+    ],
+    [
+     "From the lexicon",
+     "Musk",
+     "lexicon/musk"
+    ],
+    [
+     "From the lexicon",
+     "Labdanum",
+     "lexicon/labdanum"
     ]
    ]
   },

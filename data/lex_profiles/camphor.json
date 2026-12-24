@@ -1,0 +1,115 @@
+{
+ "id": "camphor",
+ "src": [
+  [
+   "Robertet (fragrance house): White camphor oil",
+   "https://matieres-premieres.robertet.com/white-camphor-oil"
+  ],
+  [
+   "The Good Scents Company: camphor oil white",
+   "https://www.thegoodscentscompany.com/data/es1002431.html"
+  ],
+  [
+   "ScenTree (perfumery database): Camphor",
+   "https://www.scentree.co/en/Camphor.html"
+  ],
+  [
+   "Poudel et al. (2021), Cinnamomum camphora essential oils from different tissues, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8434199"
+  ],
+  [
+   "AromaWeb: White Camphor Essential Oil, citing Tisserand and Young (2014)",
+   "https://www.aromaweb.com/essential-oils/white-camphor-essential-oil.php"
+  ],
+  [
+   "Vigon (supplier): Camphor Oil White",
+   "https://www.vigon.com/product/camphor-oil-white/"
+  ],
+  [
+   "New York City Health Department: Camphor",
+   "https://www.nyc.gov/site/doh/health/health-topics/camphor.page"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "زيت الكافور الأبيض، مقطّر من خشب الشجرة",
+  "White camphor oil, distilled from the wood of the tree"
+ ],
+ "layers": {
+  "top": [
+   "دار المواد العطرية Robertet توصف الزيت كله بأنه عطري ومنعش، وفيه ريحة السينيول، المادة اللي نعرفها من اليوكالبتوس. [1] وموقع The Good Scents Company يشم فيه كافور وأعشاب وصنوبر ونعناع. [2] وحطينا الوصف هنا، مع أول ما تشمه، لأن موقع ScenTree يصنّف مادة الكافور كذا. [3]",
+   "Robertet, a fragrance materials house, describes the oil as a whole: aromatic and fresh, with the scent of cineole, the compound we know from eucalyptus. [1] The Good Scents Company finds camphor, herbs, pine and mint in it. [2] We place it in the opening because ScenTree puts the compound camphor there. [3]"
+  ],
+  "heart": null,
+  "base": null
+ },
+ "lasting": [
+  "4 ساعات للزيت الأبيض في موقع The Good Scents Company، وما كتبوا كيف قاسوها. [2]",
+  "4 hours for the white oil at The Good Scents Company, which does not say how it was measured. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الكافور",
+    "Camphor"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+   "d": [
+    "بلورات بيضا تعطي الأنف إحساس بالبرد. [3] وفي عينة وحدة من نيبال كانت أكثر مادة في زيت الخشب الكامل: 53.2٪. [4] أما الزيت الأبيض فما يبقى فيه منها إلا القليل. [5]",
+    "White crystals that give the nose a feeling of cold. [3] In one sample from Nepal it was the most abundant compound in the whole wood oil: 53.2%. [4] Only a little of it is left in the white oil on sale. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.0,176.0 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 150.3,131.7 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 193.7,158.5 L 232.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 232.6,125.6 L 213.3,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 213.3,78.4 L 162.5,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,82.2 L 123.5,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 127.1,112.1 L 83.2,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 125.3,119.5 L 81.4,108.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 123.5,115.1 L 142.9,162.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 162.5,82.2 L 129.5,43.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 150.3,131.7 L 99.6,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-1' d='M 162.5,82.2 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-2' d='M 142.9,162.3 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 230.7,127.2 L 232.6,125.6 L 231.7,123.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.3,80.7 L 213.3,78.4 L 210.8,78.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.5,113.5 L 123.5,115.1 L 124.5,117.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.9,159.9 L 142.9,162.3 L 145.4,162.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 67.4 103.0\nQ 67.4 99.6, 69.1 97.6\nQ 70.8 95.7, 74.0 95.7\nQ 77.2 95.7, 78.9 97.6\nQ 80.6 99.6, 80.6 103.0\nQ 80.6 106.5, 78.9 108.5\nQ 77.2 110.5, 74.0 110.5\nQ 70.8 110.5, 69.1 108.5\nQ 67.4 106.6, 67.4 103.0\nM 74.0 108.9\nQ 76.2 108.9, 77.4 107.4\nQ 78.6 105.9, 78.6 103.0\nQ 78.6 100.2, 77.4 98.8\nQ 76.2 97.3, 74.0 97.3\nQ 71.8 97.3, 70.6 98.7\nQ 69.4 100.2, 69.4 103.0\nQ 69.4 105.9, 70.6 107.4\nQ 71.8 108.9, 74.0 108.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "1,8-سينيول (اليوكالبتول)",
+    "1,8-Cineole (eucalyptol)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "المادة اللي تعطي اليوكالبتوس ريحته. في زيت نفس عينة الخشب كان 19.8٪، [4] وهو من المواد الأساسية في الزيت الأبيض. [5]",
+    "The compound that gives eucalyptus its smell. It made up 19.8% of the oil from the same wood sample, [4] and it is one of the main compounds in the white oil. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تقول وش أقوى مادة تشمها في هالزيت. فاخترنا الكافور لأنه صاحب الاسم، والسينيول لأنه من مواد الزيت الأساسية، مع إن أول مادة في قائمة الزيت الأبيض هي الليمونين. [5]",
+  "We found no study showing which compound smells strongest in this oil. We chose camphor because the oil carries its name, and cineole because it is one of the main compounds, although limonene is listed first for the white oil. [5]"
+ ],
+ "price": {
+  "fig": "$285",
+  "unit": [
+   "للكيلو، سعر عبوة كيلو وحدة",
+   "per kilo, single pack"
+  ],
+  "basis": [
+   "سعر الزيت الأبيض، مو مكعبات الكافور، عند Vigon في أمريكا. وما كتبوا هل يشمل الضريبة. [6]",
+   "The price of the white oil, not of camphor cubes. List price of a 1 kg pack at Vigon in the United States, which does not say whether tax is included. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. وعن الكافور نفسه تقول إدارة الصحة في مدينة نيويورك إنه خطر على الأطفال الصغار إذا انبلع أو انشم أو لمس جلدهم، فخلّه بعيد عنهم وعن الحرارة. [7]\nما لقينا اسم زيت الكافور ولا مادة الكافور في معايير IFRA، التعديل 51. [8]\nالاتحاد الأوروبي يعدّ الكافور والليمونين والبينين من مسببات حساسية العطور، ولازم تنكتب على الملصق فوق 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وشرط الكافور والبينين جديد: المنتج المخالف ما ينزل السوق بعد 31 يوليو 2026، وما ينباع بعد 31 يوليو 2028. [9] والمواد الثلاث في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [10]\nالزيت البني والزيت الأصفر من نفس الشجرة فيهم مادة اسمها السافرول. [5] وفي عينة زيت الخشب من نيبال كان 3.2٪. [4] IFRA تمنع إضافته لحاله، وإذا جا من زيوت طبيعية فمجموعه مع مادتين قريبتين منه ما يتعدى 0.01٪ من المنتج الجاهز. [8] وهو ممنوع عند الاتحاد الأوروبي، [9] وعند الهيئة السعودية، [11] إلا اللي يجي طبيعي مع الزيوت، بشرط ما يتعدى 100 جزء في المليون في المنتج الجاهز.\nوعن الزيت المركّز يكتب المورّد Vigon: سائل يشتعل، ويهيّج الجلد، ويهيّج العين بقوة، وممكن يسبب حساسية جلد، وممكن يقتل إذا انبلع ودخل مجرى التنفس، ومشتبه إنه يضر الخصوبة أو الجنين. [6]",
+  "These lines concern perfume and cosmetics. On camphor itself, the New York City Health Department says it is dangerous to young children if swallowed, breathed in or in contact with their skin, so keep it away from them and from heat. [7]\nWe did not find camphor oil or the compound camphor by name in the IFRA Standards, 51st Amendment. [8]\nThe EU counts camphor, limonene and pinene as fragrance allergens. They must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. The rule is new for camphor and pinene: products that do not comply may not enter the market after 31 July 2026 or be sold after 31 July 2028. [9] All three are on the Saudi Food and Drug Authority's list of restricted substances. [10]\nThe brown and yellow oils from the same tree contain a compound called safrole. [5] The Nepal wood oil sample held 3.2%. [4] IFRA bans adding it on its own; when it comes from natural oils, its total with two related compounds may not pass 0.01% of the finished product. [8] It is banned in the EU [9] and by the Saudi authority, [11] except what comes naturally with the oils, up to 100 parts per million of the finished product.\nFor the undiluted oil, the supplier Vigon states: flammable liquid, irritates skin and seriously irritates eyes, may cause skin allergy, may be fatal if swallowed and it enters the airways, and suspected of harming fertility or the unborn child. [6]"
+ ]
+}

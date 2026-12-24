@@ -4117,6 +4117,231 @@
    "kind": "natural",
    "alt": "mugwort common mugwort mugwart mugwurt artemisia vulgaris artemesia vulgaris armoise commune armoise vulgaire armoise vulgaris beifuss Beifuß artemisa comun artemisa vulgar assenzio selvatico amarella kaba yavsan kaba yavşan чернобыльник chernobylnik chornobyl полин звичайний 北艾 艾 쑥 オキナワヨモギ chrysanthemum weed felon herb sailor's tobacco bollan bane habaq al-rai habaq ar-rai birinjasaf shuwayla حبق الراعي حبق الراعى برنجاسف البرنجاسف بلنجاسف شويلاء الشويلاء شيح الدارج الشيح الشائع رقص سنجي 68991-20-8 84775-45-1",
    "film": []
+  },
+  "rosewood": {
+   "fam": [
+    "woody",
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "البرازيل وبيرو",
+    "Brazil and Peru"
+   ],
+   "kind": "natural",
+   "alt": "rosewood rose wood rosewod brazilian rosewood cayenne rosewood rosewood oil rosewood leaf bois de rose bois de rose femelle cayenne linaloe pau rosa pau-rosa palo de rosa legno di rosa rosenholz aniba rosodora aniba rosaeodora aniba duckei خشب الورد خشب ورد زيت خشب الورد روزوود روز وود عود روزوود",
+   "film": []
+  },
+  "ho-wood": {
+   "fam": [
+    "floral",
+    "woody"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "easia"
+   ],
+   "land": [
+    "الصين وتايوان واليابان",
+    "China, Taiwan and Japan"
+   ],
+   "kind": "natural",
+   "alt": "ho wood howood ho-wood ho wood oil ho leaf ho leaf oil ho oil ho sho hosho ho-sho shiu oil shui oil shiu wood bois de ho bois de hô bois de hõ huile de ho ho hout camphora linalool cinnamomum camphora linaloolifera cinnamomum camphora linalooliferum fang zhang 芳樟 芳樟油 臭樟 ホウショウ ホーウッド ホーリーフ خشب الهو زيت خشب الهو خشب هو زيت الهو هو شو",
+   "film": []
+  },
+  "camphor": {
+   "fam": [
+    "herbal",
+    "woody"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "easia"
+   ],
+   "land": [
+    "الصين واليابان وتايوان",
+    "China, Japan and Taiwan"
+   ],
+   "kind": "natural",
+   "alt": "camphor camphor oil white camphor oil camphor tree camphor laurel camphire caphura camphre campher alcanfor karpura cinnamomum camphora camphora officinarum laurus camphora kusunoki camfor camphour زيت الكافور زيت الكافور الأبيض مكعبات الكافور الكافور الأبيض كامفور",
+   "film": []
+  },
+  "cedar-texas": {
+   "fam": [
+    "woody",
+    "smoky"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "الولايات المتحدة",
+    "United States"
+   ],
+   "kind": "natural",
+   "alt": "texas cedarwood texas cedar cedarwood texas texan cedar ashe juniper ashes juniper mountain cedar post cedar rock cedar mexican cedar blueberry juniper blueberry cedar juniperus ashei juniperus mexicana juniperus sabinoides juniperus mexicana wood oil أرز تكساس ارز تكساس خشب أرز تكساس خشب ارز تكساس سيدر تكساس",
+   "film": []
+  },
+  "copaiba": {
+   "fam": [
+    "woody",
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "raw",
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "البرازيل",
+    "Brazil"
+   ],
+   "kind": "natural",
+   "alt": "copaiba copaíba copaiva copahu copahú capivi cupayba copaifera copaifera officinalis copaifera langsdorffii copaifera reticulata copaiba balsam copaiba oil balsam of copaiba baume de copahu copaivabalsam aceite de palo diesel tree copiaba copaibe كوبايبا الكوبايبا بلسم كوبايبا بلسم الكوبايبا زيت كوبايبا زيت الكوبايبا شجرة الديزل",
+   "film": []
+  },
+  "methyl-jasmonate": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "methyl jasmonate methyl epijasmonate epi-jasmonate MeJA jasmoneige jasmoneige splendione zeppin 39924-52-2 1211-29-6 20073-13-6 jasmonate de méthyle jasmonate de methyle metil jasmonat jasmonato de metilo metiljasmonato Jasmonsäuremethylester ジャスモン酸メチル 茉莉酸甲酯 متیل جاسمونات میتھائل جاسمونیٹ جاسمونات الميثيل ميثيل جاسمونات ميثيل الجاسمونات مثيل جاسمونات ميثيل جازمونات جاسمونيت",
+   "film": []
+  },
+  "pink-lotus": {
+   "fam": [
+    "floral",
+    "animal"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "الهند",
+    "India"
+   ],
+   "kind": "natural",
+   "alt": "pink lotus lotus sacred lotus indian lotus oriental lotus nelumbo nucifera nelumbo lotus absolute kamal padma lotus sacré lotus rose lotus indien hint lotusu sen hồng seroja lian 莲 荷花 ハス कमल پدما كنول لوتس اللوتس لوتس وردي اللوتس الوردي لوتس مقدس اللوتس المقدس لوتس هندي اللوتس الهندي زهرة اللوتس لاله مردابی 85085-51-4",
+   "film": []
+  },
+  "hyacinth": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "هولندا وفرنسا زمان",
+    "Holland and France, in the past"
+   ],
+   "kind": "natural",
+   "alt": "hyacinth hyacinthe hyacint hiacinth hyacinthus hyacinthus orientalis hyacinth absolute garden hyacinth dutch hyacinth jacinthe jacinte sonbol sumbul sümbül hyacinthin هياسنت الهياسنت هياسنث الهياسنث هايسنت ياسنت الياسنت هياسينت ياقوتية الياقوتية زهرة الياقوتية مطلق الهياسنت 8023-94-7 94333-75-2",
+   "film": []
+  },
+  "civet": {
+   "fam": [
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "raw",
+    "tincture",
+    "solvent"
+   ],
+   "reg": [
+    "africa"
+   ],
+   "land": [
+    "إثيوبيا",
+    "Ethiopia"
+   ],
+   "kind": "natural",
+   "alt": "civet sivet civit civet absolute civet musk zabad zibad zibet zibeth civette civetta civeta zibetto cibetka زباد الزباد زبّاد زبادة دهن الزباد زباد عماني زباد جامد سنور الزباد قط الزباد civettictis civetta viverra civetta",
+   "film": []
+  },
+  "castoreum": {
+   "fam": [
+    "animal",
+    "smoky"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "tincture",
+    "solvent",
+    "synth"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "كندا وسيبيريا",
+    "Canada and Siberia"
+   ],
+   "kind": "natural",
+   "alt": "castoreum castorium castoreum absolute castoreum resinoid castoréum castor beaver castor canadensis castor fiber الكاستوريوم كاستوريوم كاستوريم كستوريوم أبسولو الكاستوريوم مستخلص الكاستوريوم جندبادستر الجندبادستر جند بادستر قندس القندس قندز",
+   "film": []
   }
  }
 }

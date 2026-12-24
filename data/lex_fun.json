@@ -7237,5 +7237,467 @@
     "key": "mug_arc"
    }
   ]
+ },
+ "rosewood": {
+  "hook": [
+   "صابون برازيلي مشهور من 1930 اسمه «ريحة الورد»، وفي عطره كان زيت من خشب شجرة أمازونية.",
+   "A famous Brazilian soap from 1930 is named \"scent of roses\", and its perfume held oil from the wood of an Amazon tree.",
+   "rwd_pa"
+  ],
+  "near": [
+   "إذا جرّبت Oud Wood من توم فورد، ركّز في أوله: الدار تقول إن خشب الورد والهيل يجون قبل العود.",
+   "If you try Tom Ford's Oud Wood, focus on the start: the house says rosewood and cardamom come before the oud.",
+   "rwd_tf"
+  ],
+  "myth": [
+   "تحسب خشب الورد من شجر الورد؟ لا، هو من شجرة أمازونية من عايلة شجر الغار.",
+   "Think rosewood comes from rose bushes? No, it comes from an Amazon tree of the laurel family.",
+   "rwd_arc"
+  ],
+  "clues": [
+   [
+    "ريحة ورقتي أكثر حلاوة، وجذعي أقرب للخشب",
+    "My leaf leans sweet, my trunk leans woody",
+    "rwd_ch"
+   ],
+   [
+    "كانوا يشيلون قطعي على الراس لين جدول الموية",
+    "They carried my logs on their heads to the creek",
+    "rwd_bft"
+   ],
+   [
+    "في اسمي ورد، وأنا من شجر الأمازون",
+    "There is a rose in my name, but I am an Amazon tree",
+    "rwd_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "clary-sage",
+    "why": [
+     "هيرميس تذكرهم مع بعض بين أهم خامات H24",
+     "Hermès put both among the main raw materials of H24"
+    ],
+    "key": "rwd_her"
+   },
+   {
+    "id": "narcissus",
+    "why": [
+     "في نفس قائمة أهم الخامات لعطر H24 من هيرميس",
+     "On the same list of main raw materials for Hermès H24"
+    ],
+    "key": "rwd_her"
+   }
+  ]
+ },
+ "ho-wood": {
+  "hook": [
+   "الناس في تايوان سمّوه «الزيت الخايس»، لين فحصه عالم ولقاه مليان مادة ريحتها زهر.",
+   "People in Taiwan called it \"stinky oil\" until a scientist tested it and found it full of a flowery compound.",
+   "how_ncku"
+  ],
+  "near": [
+   "اهرس حبة كزبرة ناشفة وشمّها. دار العطور Ffern تقول إن ريحة خشب الهو قريبة منها.",
+   "Crush a dried coriander seed and smell it. The perfume house Ffern says ho wood smells close to it.",
+   "how_ff"
+  ],
+  "myth": [
+   "تحسب زيت خشب الهو من الخشب دايمًا؟ لا، شركة Lush تقول إن زيتها من الورق والأغصان.",
+   "Think ho wood oil always comes from wood? No, Lush says its oil comes from leaves and branches.",
+   "how_lu"
+  ],
+  "clues": [
+   [
+    "يقطّرون ورقي، ويكتبون على القارورة خشب",
+    "They distil my leaves, and write wood on the bottle",
+    "how_lu"
+   ],
+   [
+    "افرك ورقتي وتعرفني، أما شكلي فمثل أخواتي",
+    "Rub my leaf and you know me; I look just like my sisters",
+    "how_nchu"
+   ],
+   [
+    "كان اسمي «خايس»، وصار «عطر»",
+    "My name was \"stinky\", then it became \"fragrant\"",
+    "how_ncku"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavandin",
+    "why": [
+     "أركتاندر يقول إن زيت ورق الهو يركب تمام مع زيت اللافندين، قريب اللافندر",
+     "Arctander says ho leaf oil blends perfectly with the oil of lavandin, a relative of lavender"
+    ],
+    "key": "how_arl"
+   },
+   {
+    "id": "sandal",
+    "why": [
+     "دار Ffern تقول إن خشب الهو والصندل يركبون مع بعض",
+     "The house Ffern says ho wood pairs well with sandalwood"
+    ],
+    "key": "how_ff"
+   }
+  ]
+ },
+ "camphor": {
+  "hook": [
+   "كنوز خليفة فاطمي في القاهرة كان فيها مئات البطيخات المشكّلة من كافور، عليها ذهب وجواهر.",
+   "A Fatimid caliph's treasures in Cairo held hundreds of melons shaped from camphor, with gold and jewels.",
+   "cam_pha"
+  ],
+  "near": [
+   "افرك ورق إكليل الجبل وشمه: الكافور من مواد زيته، وفي زيت إسبانيا يوصل إلى 22٪.",
+   "Rub rosemary leaves and smell: camphor is in their oil, up to 22% in the oil from Spain.",
+   "cam_sct"
+  ],
+  "myth": [
+   "تحسب زيت الكافور الأبيض كله كافور؟ لا، أغلب الكافور انفصل عنه قبل ما يوصل القارورة.",
+   "Think white camphor oil is all camphor? No, most of the camphor was removed before it reached the bottle.",
+   "cam_aw"
+  ],
+  "clues": [
+   [
+    "دخلت في صناعة أفلام السينما القديمة",
+    "I went into the making of old cinema film",
+    "cam_tai"
+   ],
+   [
+    "في الرياض شجرة تحمل اسمي، وهي كينا",
+    "A tree in Riyadh carries my name, yet it is a eucalyptus",
+    "cam_kin"
+   ],
+   [
+    "مكعبات بيضا ريحتها قوية، وتنحفظ بعيد عن يد الأطفال",
+    "White cubes with a strong smell, kept away from children's hands",
+    "cam_nyc"
+   ]
+  ],
+  "pair": null
+ },
+ "cedar-texas": {
+  "hook": [
+   "مصانع هالزيت في التسعينات كانت تفضّل خشب ميّت من 15 إلى 20 سنة.",
+   "In the 1990s the mills making this oil preferred wood that had been dead for 15 to 20 years.",
+   "ct_agr"
+  ],
+  "near": [
+   "دوّر اسم Juniperus Mexicana على علب العناية بالجسم. لقيناه في سكرب The Ritual of Mehr من Rituals.",
+   "Look for Juniperus Mexicana on body-care jars. We found it in The Ritual of Mehr scrub by Rituals.",
+   "ct_rit"
+  ],
+  "myth": [
+   "تحسب Juniperus Mexicana اسمها العلمي الصحيح؟ انحط عليها بالغلط، والصحيح Juniperus ashei.",
+   "Think Juniperus Mexicana is its correct scientific name? It was applied by mistake; the right one is Juniperus ashei.",
+   "ct_fna"
+  ],
+  "clues": [
+   [
+    "طير نادر يبني عشّه من قشري وخيوط العنكبوت",
+    "A rare bird builds its nest from my bark and spider webs",
+    "ct_tpw"
+   ],
+   [
+    "لقاحي يطلع مثل الدخان كأني أحترق",
+    "My pollen pours out like smoke, as if I were on fire",
+    "ct_tfs"
+   ],
+   [
+    "خشب حلو مدخّن، يسمّوني أرز وأنا عرعر",
+    "Sweet smoky wood; they call me a cedar but I am a juniper",
+    "ct_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "Arctander، خبير المواد العطرية، يعدّ الباتشولي من المواد اللي يمتزج معها هالزيت زين.",
+     "Arctander, an expert on perfume materials, lists patchouli among the materials this oil blends with."
+    ],
+    "key": "ct_arc"
+   }
+  ]
+ },
+ "copaiba": {
+  "hook": [
+   "حكاية رحّالة: سمع في الغابة صوت مثل المدفع، وقالوا له إنها شجرة كوبايبا امتلت زيت وانفجرت.",
+   "A traveller's tale: he heard a sound like a cannon in the forest and was told it was a copaiba tree, swollen with oil, bursting.",
+   "cop_pha"
+  ],
+  "near": [
+   "جرّبت الشاي الروسي المدخّن؟ شركة IFF تقول إن زيت الكوبايبا عندها ريحته خشب ويذكّر فيه.",
+   "Ever tried smoked Russian tea? IFF says its copaiba oil has a woody smell that recalls it.",
+   "cop_iff"
+  ],
+  "myth": [
+   "تحسب «شجرة الديزل» تعطي 40 لتر كل سنة؟ دراسة على 25 شجرة طلع متوسطها في أول ثقب قرابة 0.6 لتر.",
+   "Think the \"diesel tree\" gives 40 litres a year? A study of 25 trees averaged about 0.6 litres at the first drilling.",
+   "cop_cer"
+  ],
+  "clues": [
+   [
+    "ريحة الخشب فيني من أربع مواد، كميتها صغيرة مرة",
+    "My woody smell comes from four compounds, in tiny amounts",
+    "cop_jb"
+   ],
+   [
+    "واحد من زيوتي يذكّر بالشاي الروسي المدخّن",
+    "One of my oils recalls smoked Russian tea",
+    "cop_iff"
+   ],
+   [
+    "يحكون إن شجرتي تمتلي زيت وتنفجر مثل المدفع",
+    "They say my tree fills with oil and bursts like a cannon",
+    "cop_pha"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "styrax",
+    "why": [
+     "Arctander يقول إن الستيراكس ينخلط زين مع البلسم.",
+     "Arctander says styrax blends well with the balsam."
+    ],
+    "key": "cop_arc"
+   },
+   {
+    "id": "ylang",
+    "why": [
+     "Arctander يقول إن الإيلنغ ينخلط زين مع زيته المقطّر.",
+     "Arctander says ylang-ylang blends well with its distilled oil."
+    ],
+    "key": "cop_arco"
+   }
+  ]
+ },
+ "methyl-jasmonate": {
+  "hook": [
+   "ورق مجروح في مرطبان محكم مع طماطم. ما وصلها منه إلا الريحة، ومع كذا جهّزت دفاعها.",
+   "Wounded leaves in a sealed jar with a tomato plant. Only their smell reached it, yet it readied its defences.",
+   "mej_qu"
+  ],
+  "near": [
+   "في شاهي تيقوانين الصيني: أهم مادة ورا ريحة الأوركيد اللي فيه هي الشكل القوي من هالمادة.",
+   "In Chinese Tieguanyin tea: the key material behind its orchid smell is the strong form of this one.",
+   "mej_tp"
+  ],
+  "myth": [
+   "تحسب كل ياسمين فيه نفس المواد؟ دراسة في مصر ما لقت هالمادة إلا في خلاصة نوع واحد من أربعة.",
+   "Think every jasmine holds the same materials? A study in Egypt found this one in the extract of only one species out of four.",
+   "mej_eg"
+  ],
+  "clues": [
+   [
+    "ذكر فراشة ينشرني عشان تقرب منه الأنثى",
+    "A male moth gives me off so the female comes closer",
+    "mej_mo"
+   ],
+   [
+    "أطلع من النبتة المجروحة، فتنتبه جارتها",
+    "A wounded plant gives me off, and its neighbour takes notice",
+    "mej_qu"
+   ],
+   [
+    "أنا قليلة في خلاصة الياسمين، وعمق ريحتها مني",
+    "I am a small part of jasmine extract, and its depth comes from me",
+    "mej_ci"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sambac",
+    "why": [
+     "صانع العطور أركادي بويش كامبس يجمع شكلها القوي مع خلاصة الفل ومادتين ثانيتين",
+     "The perfumer Arcadi Boix Camps joins its strong form with sambac extract and two other materials"
+    ],
+    "key": "mej_bx"
+   }
+  ]
+ },
+ "pink-lotus": {
+  "hook": [
+   "زهرة اللوتس تدفّي نفسها وهي مفتّحة: الجو من 8 إلى 40 درجة، وقلبها بين 32 و35.",
+   "The lotus heats itself while it blooms: the air can be 8 to 40 degrees, and its heart holds at 32 to 35.",
+   "plo_heat"
+  ],
+  "near": [
+   "شاي اللوتس الفيتنامي يعطّرونه بأسدية الزهرة، وكل كيلو يحتاج قرابة 1,500 زهرة.",
+   "Vietnamese lotus tea is scented with the flower's stamens, about 1,500 flowers to the kilo.",
+   "plo_vn"
+  ],
+  "myth": [
+   "تحسب اللوتس الأزرق أخو الوردي؟ الأزرق زنبق ماء من جنس ثاني.",
+   "Think blue lotus is a sibling of the pink? The blue one is a water lily from another genus.",
+   "plo_sc"
+  ],
+  "clues": [
+   [
+    "بذرتي ممكن تنبت بعد 1,300 سنة",
+    "My seed can sprout after 1,300 years",
+    "plo_gen"
+   ],
+   [
+    "وأنا مفتّحة قلبي دافي حتى لو الجو برد",
+    "While I bloom my heart stays warm, even in cold air",
+    "plo_heat"
+   ],
+   [
+    "وردية، أعيش فوق الماء، وأعطّر الشاي في هانوي",
+    "I am pink, I live on water, and I scent the tea of Hanoi",
+    "plo_vn"
+   ]
+  ],
+  "pair": null
+ },
+ "hyacinth": {
+  "hook": [
+   "الياقوت والهياسنت أسماؤهم قرايب، ومرتبطة بالكلمة اليونانية hyakinthos.",
+   "The Arabic word for ruby and the name hyacinth are related, both tied to the Greek hyakinthos.",
+   "hya_obs"
+  ],
+  "near": [
+   "في سفرة النوروز، يحطون مزهرية هياسنت في الوسط.",
+   "On the Nowruz spread, a vase of hyacinth stands in the middle.",
+   "hya_ira"
+  ],
+  "myth": [
+   "تحسب زهرة الإيموجي البنفسجية الطويلة لافندر؟ اسمها الرسمي هياسنت.",
+   "Think the tall purple flower emoji is lavender? Its official name is hyacinth.",
+   "hya_emj"
+  ],
+  "clues": [
+   [
+    "100 كيلو مني ما تعطي إلا كم غرام خلاصة",
+    "100 kilos of me give only a few grams of extract",
+    "hya_ano"
+   ],
+   [
+    "ريحتي أول شي ورق أخضر حاد، وبعدها زهر حلو",
+    "I smell first of sharp green leaves, then of a sweet flower",
+    "hya_pp"
+   ],
+   [
+    "أطلع من بصلة، واسمي بالعربي فيه حجر كريم",
+    "I grow from a bulb, and my Arabic name holds a gem",
+    "hya_war"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "blackcurrant-bud",
+    "why": [
+     "دار Guerlain حطت براعم الكشمش الأسود مع أكورد الهياسنت في Chamade",
+     "Guerlain set blackcurrant buds beside the hyacinth accord in Chamade"
+    ],
+    "key": "hya_gue"
+   },
+   {
+    "id": "galbanum",
+    "why": [
+     "خضرة القلبان مع أكورد الهياسنت في نفس العطر",
+     "The green of galbanum with the hyacinth accord in the same perfume"
+    ],
+    "key": "hya_gue"
+   }
+  ]
+ },
+ "civet": {
+  "hook": [
+   "قرن بقر واحد مليان زباد فيه إنتاج حيوان واحد في أربع سنين.",
+   "One cow horn full of civet holds what a single animal gives in four years.",
+   "civ_arc"
+  ],
+  "near": [
+   "اسأل جدتك عن الزباد: كان من عطور العروس، وينحفظ في قارورة زجاج مدورة.",
+   "Ask your grandmother about civet: it was a bridal scent, kept in a round glass jar.",
+   "civ_riy"
+  ],
+  "myth": [
+   "تحسبه حليب قط بحري؟ كذا كتب الماوردي. والنووي سمع من أهل الخبرة إنه من قط بري.",
+   "Think it is the milk of a sea cat? So wrote al-Mawardi. Al-Nawawi heard from those who knew that it came from a land cat.",
+   "civ_naw"
+  ],
+  "clues": [
+   [
+    "إذا تخففت صارت ريحتي مخملية وقريبة من الزهور",
+    "Dilute me and I turn velvety and close to flowers",
+    "civ_conv"
+   ],
+   [
+    "كانوا يخلطوني بالزعفران للعروس",
+    "They mixed me with saffron for the bride",
+    "civ_riy"
+   ],
+   [
+    "اسمي العربي سافر لين أوروبا وصار اسمي بالإنجليزي والألماني",
+    "My Arabic name travelled to Europe and became my English and German name",
+    "civ_pf"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vanillin",
+    "why": [
+     "الفانيلين من المواد اللي تركب مع الزباد، حسب Arctander",
+     "Vanillin is among the materials that blend well with civet, says Arctander"
+    ],
+    "key": "civ_arc"
+   }
+  ]
+ },
+ "castoreum": {
+  "hook": [
+   "باحث متخصص في القنادس يقول: القندس يحط هالريحة عشان يبعّد غيره، وحنا نحطها عشان يقرّبون.",
+   "A beaver researcher points out: beavers use this smell to keep others away, and we use it to draw them near.",
+   "cst_wood"
+  ],
+  "near": [
+   "ادخل إسطبل خيل: فيه ريحة يلقطها أنفك بنفس الحسّاس اللي يلقط مادة من الكاستوريوم.",
+   "Step into a horse stable: your nose picks up a smell there with the same receptor that catches one castoreum compound.",
+   "cst_leib"
+  ],
+  "myth": [
+   "تحسبه من خصية القندس؟ لا، من كيسين لحالهم، وحتى الأنثى عندها نفس الكيسين.",
+   "Think it comes from the beaver's testicles? No, from two separate sacs, and females have them too.",
+   "cst_mul"
+  ],
+  "clues": [
+   [
+    "أنا لوحة «ممنوع الدخول» على كومة طين",
+    "I am a no-entry sign on a pile of mud",
+    "cst_wood"
+   ],
+   [
+    "ريحتي من الشجر اللي ياكله صاحبي",
+    "My smell comes from the trees my owner eats",
+    "cst_wood"
+   ],
+   [
+    "ريحتي جلد دافي، وصاحبي يبني السدود",
+    "I smell of warm leather, and my owner builds dams",
+    "cst_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "oud",
+    "why": [
+     "جمعية العطور The Perfume Society تقول إنه يندمج زين مع العود بالذات",
+     "The Perfume Society says it blends well with oud in particular"
+    ],
+    "key": "cst_soc"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "Arctander يذكر اللابدانوم من المواد اللي يندمج معها زين",
+     "Arctander lists labdanum among the materials it blends well with"
+    ],
+    "key": "cst_arc"
+   }
+  ]
  }
 }

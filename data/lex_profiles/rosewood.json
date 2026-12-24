@@ -1,0 +1,134 @@
+{
+ "id": "rosewood",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bois de Rose Oil, p. 79-80",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  [
+   "ScenTree (perfumery database): Rosewood oil",
+   "https://www.scentree.co/en/Rosewood_oil.html"
+  ],
+  [
+   "Pesquisa FAPESP, Brazilian research magazine (May 2005): Rosewood perfume No.5 Brazil",
+   "https://revistapesquisa.fapesp.br/en/rosewood-perfume-no-5-brazil/"
+  ],
+  [
+   "Eden Botanicals (seller): Rosewood Leaf, Organic",
+   "https://edenbotanicals.com/rosewood-leaf-organic.html"
+  ],
+  [
+   "Zarzo (2012), What is a Fresh Scent in Perfumery? Perceptual Freshness is Correlated with Substantivity, Sensors",
+   "https://doi.org/10.3390/s130100463"
+  ],
+  [
+   "FAO (1995), Flavours and Fragrances of Plant Origin: rosewood oil (PDF)",
+   "https://www.fao.org/4/v5350e/v5350e.pdf"
+  ],
+  [
+   "Chantraine et al. (2009), Chemical Variability of Rosewood (Aniba rosaeodora Ducke) Essential Oil in French Guiana, Journal of Essential Oil Research (abstract)",
+   "https://doi.org/10.1080/10412905.2009.9700225"
+  ],
+  [
+   "Simon Cotton, Molecule of the Month, University of Bristol: Linalool",
+   "https://www.chm.bris.ac.uk/motm/linalool/linaloolh.htm"
+  ],
+  [
+   "d'Acampora Zellner et al. (2006), Evaluation of leaf-derived extracts as an environmentally sustainable source of essential oils by using gas chromatography-mass spectrometry and enantioselective gas chromatography-olfactometry, Analytical Chemistry (abstract)",
+   "https://doi.org/10.1021/ac051337s"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "EU Regulation 2026/1383, CITES annexes, annotation #12",
+   "http://publications.europa.eu/resource/celex/32026R1383"
+  ],
+  [
+   "Chemical Diversity and Therapeutic Effects of Essential Oils of Aniba Species from the Amazon: A Review, Plants (2021)",
+   "https://doi.org/10.3390/plants10091854"
+  ],
+  [
+   "Première Peau (perfume house): glossary, palisander rosewood oil (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/palisander-rosewood"
+  ]
+ ],
+ "form": [
+  "زيت الخشب المقطّر، ومعه وصف زيت الأوراق",
+  "The distilled wood oil, with a note on the leaf oil"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه غالبًا كافور وفلفل، وشي يذكّرك بجوزة الطيب. هذا وصف أركتاندر، ويقول إنه يختلف من زيت لزيت. [1] ومجلة FAPESP العلمية تقول إن بدايته قوية وفيها حمضيات خفيفة. [3]",
+   "Arctander says the first impression varies from oil to oil, usually with camphor and pepper, recalling nutmeg. [1] The science magazine FAPESP describes a strong start with light citrus. [3]"
+  ],
+  "heart": [
+   "ScenTree تصنّفه من نوتات القلب، وريحته عندها زهرية وردية. [2] ودار العطور Première Peau تقول إنه يبدأ زهري، وبعد كم ساعة يدخل عليه الخشب. [15]",
+   "ScenTree classes it as a heart note with a rosy floral smell. [2] The perfume house Première Peau says it starts floral, and the wood joins after a few hours. [15]"
+  ],
+  "base": [
+   "يبقى منه الخشب في الآخر، حسب Première Peau. [15] ومجلة FAPESP تقول إن ريحته مع الوقت تصير حلوة وناضجة. [3] أما زيت أوراق الشجرة فيبدأ أخضر وفيه مرارة، وبعدين يهدى ويحلو، حسب متجر Eden Botanicals. [4]",
+   "It ends woody, says Première Peau. [15] FAPESP says that with time it turns sweet and mature. [3] The leaf oil starts green and bitter, then softens and sweetens, says the seller Eden Botanicals. [4]"
+  ]
+ },
+ "lasting": [
+  "قرابة 12 ساعة، نقلتها دراسة عن موقع Good Scents Company، ونبّهت إن أرقام الثبات ممكن ما تكون دقيقة. [5]",
+  "About 12 hours, a figure that a study takes from the Good Scents Company website, warning that such numbers may not be accurate. [5]"
+ ],
+ "part": {
+  "t": [
+   "خشب الجذع",
+   "The trunk wood"
+  ],
+  "d": [
+   "كل الشجرة عطرية، والجذع هو اللي يقطّرونه من زمان. [6] وفي أشجار غويانا الفرنسية كانت كمية الزيت أعلى في الجذع، وتقل في الأغصان ثم الورق. [7]",
+   "The whole tree is fragrant, and the trunk is what has traditionally been distilled. [6] In trees from French Guiana the trunk held the most oil, then the branches, then the leaves. [7]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "من 70 إلى 90٪ من الزيت. [2] نسخته اللي تغلب في خشب غويانا الفرنسية [7] ريحتها لافندر أقرب للخشب. [8] وفي دراسة عن زيت الأوراق، شمّ الباحثين مواده بجهاز يفصلها وحدة وحدة، وتابعوا أثر كل نسخة من اللينالول في الريحة. [9]",
+    "70 to 90% of the oil. [2] The form that dominates in French Guiana wood [7] smells of lavender with a woody side. [8] In a study of the leaf oil, researchers smelled its compounds one by one with an instrument that separates them, and followed what each form of linalool adds to the scent. [9]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا تربينيول",
+    "alpha-Terpineol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1=CCC(CC1)C(C)(C)O",
+   "d": [
+    "من 2 إلى 7٪، وهو الثاني في الكمية بعد اللينالول. [2] وما لقينا اختبار شم يقيس دوره في هالزيت.",
+    "2 to 7%, second by quantity after linalool. [2] We found no smelling test that measures its part in this oil."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,109.6 L 229.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 229.4,109.6 L 206.1,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 221.3,109.6 L 202.1,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 206.1,69.3 L 159.5,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 159.5,69.3 L 136.3,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 136.3,109.6 L 159.5,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 159.5,149.9 L 206.1,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 136.3,109.6 L 89.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 89.7,109.6 L 89.7,156.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 89.7,109.6 L 89.7,63.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 89.7,109.6 L 50.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-1' d='M 206.1,149.9 L 229.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 207.3,71.3 L 206.1,69.3 L 203.8,69.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 161.9,69.3 L 159.5,69.3 L 158.4,71.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.4,147.9 L 159.5,149.9 L 161.9,149.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.8,149.9 L 206.1,149.9 L 207.3,147.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 24.0 103.1\nL 25.8 103.1\nL 25.8 108.7\nL 32.5 108.7\nL 32.5 103.1\nL 34.3 103.1\nL 34.3 116.3\nL 32.5 116.3\nL 32.5 110.2\nL 25.8 110.2\nL 25.8 116.3\nL 24.0 116.3\nL 24.0 103.1\n' fill='currentColor'/>\n<path class='atom-10' d='M 37.0 109.6\nQ 37.0 106.5, 38.6 104.7\nQ 40.2 102.9, 43.1 102.9\nQ 46.0 102.9, 47.6 104.7\nQ 49.1 106.5, 49.1 109.6\nQ 49.1 112.8, 47.6 114.7\nQ 46.0 116.5, 43.1 116.5\nQ 40.2 116.5, 38.6 114.7\nQ 37.0 112.9, 37.0 109.6\nM 43.1 115.0\nQ 45.1 115.0, 46.2 113.6\nQ 47.3 112.3, 47.3 109.6\nQ 47.3 107.0, 46.2 105.7\nQ 45.1 104.4, 43.1 104.4\nQ 41.1 104.4, 40.0 105.7\nQ 38.9 107.0, 38.9 109.6\nQ 38.9 112.3, 40.0 113.6\nQ 41.1 115.0, 43.1 115.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "النسب تتغير بين العيّنات. مراجعة علمية جمعت تحاليل كثيرة، ومنها عيّنة تجارية فيها لينالول 60.1٪ بس، ومعه ليمونين 19.2٪. [14]",
+  "Shares vary between samples. A review that gathered many analyses includes one commercial sample with only 60.1% linalool, and 19.2% limonene. [14]"
+ ],
+ "price": null,
+ "safety": [
+  "هالتحذير عن الزيت المركّز، مو عن عطر جاهز: يهيّج الجلد، ويهيّج العين بقوة، وممكن يسبب حساسية للجلد، حسب ScenTree. [2]\nوالتفاصيل هذي عن العطور ومستحضرات التجميل. تصنيف الزيت عند ScenTree H315 وH317 وH319، ومعهم H412: مضر للكائنات المائية على المدى الطويل. [2]\nIFRA تذكر خشب الورد بالاسم بين الزيوت الغنية باللينالول، فلازم يكون رقم البيروكسيد فيه أقل من 20 ملي مول في اللتر، وهو رقم يبيّن كم تأكسد الزيت من الهوا. [10] ولمادتين فيه حد في العطر الجاهز اللي ينرش على الجلد: الجيرانيول 4.7٪ وبنزوات البنزيل 4.8٪، [10] ونسبتهم في الزيت نفسه توصل عند ScenTree إلى 2.5٪ و1.6٪، [2] ووصل الجيرانيول 7.8٪ في عيّنة تجارية، [14] فالشركة تحسبها من تحليل كل دفعة زيت.\nفي الاتحاد الأوروبي لازم تنكتب أسماء اللينالول والجيرانيول وبنزوات البنزيل والليمونين والتربينيول والبينين إذا زادت الوحدة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والتربينيول والبينين دخلوا القائمة قريب، والمنتجات اللي نزلت السوق إلى 31 يوليو 2026 تقدر تنباع بدون اسمهم إلى 31 يوليو 2028. وعلى الليمونين والبينين كذلك شرط بيروكسيد: أقل من 20 للأول و10 للثاني. [11]\nوهالمواد الست في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، وما قدرنا نعرف منها نوع القيد. أما خشب الورد باسمه فما لقيناه في صفحات القوائم اللي انفتحت لنا يوم 22 ديسمبر 2026. [12]\nالشجرة في الملحق الثاني من CITES، ويشمل الخشب والمستخلصات، وما يشمل المنتج الجاهز مثل العطر. [13]",
+  "This warning is about the concentrated oil, not a finished perfume: it irritates skin, seriously irritates eyes and may cause skin allergy, says ScenTree. [2]\nThese details concern perfume and cosmetics. ScenTree classes the oil as H315, H317 and H319, along with H412: harmful to aquatic life in the long term. [2]\nIFRA names rosewood among the oils rich in linalool, so its peroxide value, a measure of what forms when it reacts with air, must be under 20 millimoles per litre. [10] Two of its compounds have a limit in the finished perfume sprayed on skin: geraniol 4.7% and benzyl benzoate 4.8%. [10] ScenTree puts their share of the oil itself at up to 2.5% and 1.6%, [2] but geraniol reached 7.8% in one commercial sample, [14] so a company works it out from the analysis of each batch of oil.\nIn the EU, linalool, geraniol, benzyl benzoate, limonene, terpineol and pinene must each be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. Terpineol and pinene joined the list recently, and products placed on the market by 31 July 2026 may be sold without their names until 31 July 2028. Limonene and pinene also have a peroxide condition: under 20 for the first and 10 for the second. [11]\nThese six are on the Saudi Food and Drug Authority's list of restricted substances; we could not tell from it what kind of restriction applies. We did not find rosewood by name in the pages of the lists that opened for us on 22 December 2026. [12]\nThe tree is in CITES Appendix II, which covers the wood and extracts but not finished products such as perfume. [13]"
+ ]
+}

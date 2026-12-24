@@ -401,6 +401,32 @@
   }
  },
  {
+  "id": "civet",
+  "t": "Civet",
+  "lat": "الزباد",
+  "d": "A scented substance from a gland of a cat-like night animal, animalic and lasting, now mostly replaced by synthetics.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Civet absolute",
+    "https://www.scentree.co/en/Civet_absolute.html"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Civet",
+    "https://arctanderonline.com/material/ARC-0119"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/civet.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Civettictis civetta",
+   "part": "Gland secretion",
+   "origin": "Africa and Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ambroxan",
   "t": "Ambroxan",
   "lat": "الأمبروكسان",
@@ -1071,6 +1097,32 @@
   }
  },
  {
+  "id": "copaiba",
+  "t": "Copaiba",
+  "lat": "الكوبايبا",
+  "d": "A liquid balsam from the trunks of South American trees, quietly woody, also distilled into an oil for perfumery.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Copaifera officinalis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64940-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Copaiba Balsam",
+    "https://arctanderonline.com/material/ARC-0130"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/copaiba.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Copaifera",
+   "part": "Balsam from inside the trunk",
+   "origin": "South America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "benzyl-benzoate",
   "t": "Benzyl benzoate",
   "lat": "بنزوات البنزيل",
@@ -1378,6 +1430,32 @@
   }
  },
  {
+  "id": "castoreum",
+  "t": "Castoreum",
+  "lat": "الكاستوريوم",
+  "d": "A secretion from two sacs in the beaver, warm and leathery; mostly synthetic in perfume today.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Castoreum",
+    "https://arctanderonline.com/material/ARC-0087"
+   ],
+   [
+    "Müller-Schwarze, Castoreum of Beaver, in Chemical Signals in Vertebrates 6 (Springer, 1992)",
+    "https://dx.doi.org/10.1007/978-1-4757-9655-1_70"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/castoreum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Castor canadensis, Castor fiber",
+   "part": "Dried sacs",
+   "origin": "Canada and Siberia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "saffron",
   "t": "Saffron",
   "lat": "الزعفران",
@@ -1626,6 +1704,36 @@
    "cr": "",
    "crl": "",
    "sci": "(Z)-3-Methyl-2-(pent-2-enyl)cyclopent-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "methyl-jasmonate",
+  "t": "Methyl jasmonate",
+  "lat": "ميثيل جاسمونات",
+  "d": "A single material that smells like the heart of a jasmine flower. It exists in jasmine and tea, and is sold to perfumers as a synthetic.",
+  "src": [
+   [
+    "Firmenich (perfume house): Splendione data sheet",
+    "https://www.firmenich.com/uploads/files/ingredients/marketing-sheet/perfumery/SPLENDIONE_952890.pdf"
+   ],
+   [
+    "Zeon (the maker): Jasmoneige",
+    "https://www.zeon.co.jp/en/business/enterprise/fragrance/jasmine-jasmoneige/"
+   ],
+   [
+    "Chapuis, Skuy and Richard (Firmenich, 2019), Syntheses of Methyl Jasmonate and Analogues, Chimia 73",
+    "https://www.chimia.ch/chimia/article/download/2019_194/534"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-jasmonate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "methyl 2-[3-oxo-2-[(Z)-pent-2-enyl]cyclopentyl]acetate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2883,6 +2991,32 @@
   }
  },
  {
+  "id": "pink-lotus",
+  "t": "Pink lotus",
+  "lat": "اللوتس الوردي",
+  "d": "A pink water flower whose solvent extract, the absolute, smells sweet, floral and a little earthy.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Nelumbo nucifera",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605422-1"
+   ],
+   [
+    "ScenTree (perfumery database): Pink lotus absolute",
+    "https://www.scentree.co/en/Pink_lotus_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/pink-lotus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nelumbo nucifera",
+   "part": "The flower",
+   "origin": "Ukraine and northern Iran to tropical Asia, and north and northeast Australia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "narcissus",
   "t": "Narcissus",
   "lat": "النرجس",
@@ -2904,6 +3038,32 @@
    "sci": "Narcissus poeticus",
    "part": "Flowers",
    "origin": "Southern and east-central Europe to Ukraine",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hyacinth",
+  "t": "Hyacinth",
+  "lat": "الهياسنت",
+  "d": "A spring flower from a bulb, sharp green over sweet floral. Its natural extract is almost no longer made, so perfumers build the scent.",
+  "src": [
+   [
+    "Premiere Peau (perfume house), glossary: Hyacinth",
+    "https://premierepeau.com/pages/glossary-terms/hyacinth"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Hyacinthus orientalis",
+    "https://api.gbif.org/v1/species/206613684/distributions?limit=300"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hyacinth.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Hyacinthus orientalis",
+   "part": "Flowers",
+   "origin": "Turkey, the Levant and Iraq",
    "steps": [],
    "src": []
   }
@@ -3169,6 +3329,32 @@
   }
  },
  {
+  "id": "cedar-texas",
+  "t": "Texas cedarwood",
+  "lat": "أرز تكساس",
+  "d": "A smoky wood oil from a Texan juniper that people call cedar; its best wood has been dead for years.",
+  "src": [
+   [
+    "Kew World Checklist of Vascular Plants, at GBIF: Juniperus ashei",
+    "https://www.gbif.org/species/206941696"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Texas",
+    "https://arctanderonline.com/material/ARC-0096"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-texas.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus ashei",
+   "part": "Heartwood",
+   "origin": "Texas and its surroundings, to north-east Mexico",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cedrol",
   "t": "Cedrol",
   "lat": "السيدرول",
@@ -3216,6 +3402,62 @@
    "sci": "Bulnesia sarmientoi",
    "part": "Heartwood",
    "origin": "Argentina and Paraguay",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "rosewood",
+  "t": "Rosewood",
+  "lat": "خشب الورد",
+  "d": "A sweet woody oil, floral and slightly spicy, from an Amazon tree that is not a rose.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (GBIF copy): Aniba rosodora",
+    "https://api.gbif.org/v1/species/207193213"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bois de Rose Oil, p. 79-80",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rosewood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Aniba rosodora",
+   "part": "Trunk wood, leaves and branches",
+   "origin": "South America: northern Brazil, Peru, Colombia, Venezuela, Guyana, French Guiana and Suriname",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ho-wood",
+  "t": "Ho Wood",
+  "lat": "خشب الهو",
+  "d": "Oil of a camphor tree type with almost no camphor. It smells of flowers and wood and stands in for rosewood.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ho wood oil",
+    "https://www.scentree.co/en/Ho_wood_oil.html"
+   ],
+   [
+    "Lush Bahrain (cosmetics maker): ho wood oil (Arabic)",
+    "https://www.lush.com/bh/ar/i/ho-wood-oil"
+   ],
+   [
+    "Camphora officinarum: a review (2026), Plants",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210869"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ho-wood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cinnamomum camphora (Camphora officinarum)",
+   "part": "Wood, or leaves and branches",
+   "origin": "Native range of the tree: Japan, Korea and Taiwan",
    "steps": [],
    "src": []
   }
@@ -4632,6 +4874,36 @@
    "sci": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
    "part": "",
    "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "camphor",
+  "t": "Camphor",
+  "lat": "الكافور",
+  "d": "A white solid and an essential oil from the wood of an East Asian tree; the white oil keeps only a little camphor.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Camphora officinarum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77328940-1"
+   ],
+   [
+    "Robertet (fragrance house): White camphor oil",
+    "https://matieres-premieres.robertet.com/white-camphor-oil"
+   ],
+   [
+    "AromaWeb: White Camphor Essential Oil, citing Tisserand and Young (2014)",
+    "https://www.aromaweb.com/essential-oils/white-camphor-essential-oil.php"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/camphor.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Camphora officinarum (Cinnamomum camphora)",
+   "part": "Wood",
+   "origin": "Japan, Taiwan and Jeju",
    "steps": [],
    "src": []
   }

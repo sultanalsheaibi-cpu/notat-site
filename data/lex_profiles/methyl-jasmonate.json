@@ -1,0 +1,106 @@
+{
+ "id": "methyl-jasmonate",
+ "src": [
+  [
+   "Firmenich (perfume house): Splendione data sheet",
+   "https://www.firmenich.com/uploads/files/ingredients/marketing-sheet/perfumery/SPLENDIONE_952890.pdf"
+  ],
+  [
+   "Zeon (the maker): Jasmoneige",
+   "https://www.zeon.co.jp/en/business/enterprise/fragrance/jasmine-jasmoneige/"
+  ],
+  [
+   "The Good Scents Company: methyl jasmonate",
+   "https://www.thegoodscentscompany.com/data/rw1000141.html"
+  ],
+  [
+   "Première Peau (perfume house): methyl jasmonate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/methyl-jasmonate"
+  ],
+  [
+   "Fraterworks (seller): Jasmoneige",
+   "https://fraterworks.com/products/jasmoneige-splendione"
+  ],
+  [
+   "Optical Resolution of Methyl Jasmonate and Methyl Epijasmonate (1985), Agricultural and Biological Chemistry",
+   "https://www.jstage.jst.go.jp/article/bbb1961/49/3/49_3_769/_article/-char/en"
+  ],
+  [
+   "Chapuis, Skuy and Richard (Firmenich, 2019), Syntheses of Methyl Jasmonate and Analogues, Chimia 73",
+   "https://www.chimia.ch/chimia/article/download/2019_194/534"
+  ],
+  [
+   "Krackeler Scientific (seller): Methyl jasmonate W341002",
+   "https://krackeler.com/catalog/sigma/ALDRICH/W341002"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem: hazard notifications by companies to ECHA",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5281929/JSON?heading=GHS+Classification"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون أو مايل للصفرة، وهي خليط من أشكال لنفس الجزيء",
+  "The synthetic material itself: a colourless to pale yellow liquid, a mixture of forms of the same molecule"
+ ],
+ "layers": null,
+ "lasting": [
+  "تطوّل. على ورقة الشم تبقى أسبوع حسب Firmenich، [1] وقرابة 11 يوم حسب دار Première Peau [4] ومحل Fraterworks. [5] وموقع The Good Scents Company يعطيها أكثر من أسبوعين والمادة بدون تخفيف. [3]",
+  "It lasts. On a smelling strip it stays a week according to Firmenich, [1] and about 11 days according to the house Première Peau [4] and the shop Fraterworks. [5] The Good Scents Company gives it more than two weeks for the undiluted material. [3]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "ميثيل جاسمونات",
+    "Methyl jasmonate"
+   ],
+   "f": "C13H20O3",
+   "smiles": "CC/C=C\\CC1C(CCC1=O)CC(=O)OC",
+   "d": [
+    "ياسمين فيه حلاوة ولمسة أعشاب، [2] ومعه شي من الفاكهة والشمع. [3]",
+    "Jasmine with sweetness and a touch of herbs, [2] along with some fruit and wax. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 264.7,179.8 L 224.4,166.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 224.4,166.9 L 193.1,195.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 193.1,195.3 L 152.9,182.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 191.6,188.1 L 158.3,177.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 152.9,182.4 L 143.9,141.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 143.9,141.0 L 103.7,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 103.7,128.1 L 90.5,88.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 90.5,88.0 L 48.2,88.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 48.2,88.1 L 35.3,128.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 35.3,128.4 L 69.6,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 66.4,150.8 L 66.5,187.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 72.8,150.8 L 72.9,187.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-11' d='M 90.5,88.0 L 115.2,53.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 115.2,53.7 L 157.3,57.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 153.6,57.6 L 168.4,90.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 159.4,55.0 L 174.1,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 157.3,57.9 L 176.5,31.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 188.9,24.4 L 224.1,27.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-9 atom-5' d='M 69.6,153.1 L 103.7,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 226.5,167.5 L 224.4,166.9 L 222.9,168.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 194.7,193.9 L 193.1,195.3 L 191.1,194.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 154.9,183.0 L 152.9,182.4 L 152.4,180.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 144.4,143.1 L 143.9,141.0 L 141.9,140.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 50.3,88.1 L 48.2,88.1 L 47.6,90.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 35.9,126.3 L 35.3,128.4 L 37.0,129.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 67.9,151.9 L 69.6,153.1 L 71.3,151.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 114.0,55.4 L 115.2,53.7 L 117.3,53.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.2,57.7 L 157.3,57.9 L 158.2,56.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 64.2 195.4\nQ 64.2 192.5, 65.7 190.9\nQ 67.1 189.3, 69.7 189.3\nQ 72.4 189.3, 73.8 190.9\nQ 75.2 192.5, 75.2 195.4\nQ 75.2 198.3, 73.8 200.0\nQ 72.4 201.6, 69.7 201.6\nQ 67.1 201.6, 65.7 200.0\nQ 64.2 198.3, 64.2 195.4\nM 69.7 200.2\nQ 71.6 200.2, 72.5 199.0\nQ 73.5 197.8, 73.5 195.4\nQ 73.5 193.0, 72.5 191.9\nQ 71.6 190.7, 69.7 190.7\nQ 67.9 190.7, 66.9 191.8\nQ 65.9 193.0, 65.9 195.4\nQ 65.9 197.8, 66.9 199.0\nQ 67.9 200.2, 69.7 200.2\n' fill='currentColor'/>\n<path class='atom-13' d='M 169.1 96.5\nQ 169.1 93.7, 170.5 92.1\nQ 172.0 90.4, 174.6 90.4\nQ 177.3 90.4, 178.7 92.1\nQ 180.1 93.7, 180.1 96.5\nQ 180.1 99.4, 178.7 101.1\nQ 177.2 102.7, 174.6 102.7\nQ 172.0 102.7, 170.5 101.1\nQ 169.1 99.5, 169.1 96.5\nM 174.6 101.4\nQ 176.4 101.4, 177.4 100.2\nQ 178.4 98.9, 178.4 96.5\nQ 178.4 94.2, 177.4 93.0\nQ 176.4 91.8, 174.6 91.8\nQ 172.8 91.8, 171.8 93.0\nQ 170.8 94.2, 170.8 96.5\nQ 170.8 99.0, 171.8 100.2\nQ 172.8 101.4, 174.6 101.4\n' fill='currentColor'/>\n<path class='atom-14' d='M 176.5 23.7\nQ 176.5 20.8, 177.9 19.2\nQ 179.3 17.6, 182.0 17.6\nQ 184.7 17.6, 186.1 19.2\nQ 187.5 20.8, 187.5 23.7\nQ 187.5 26.6, 186.1 28.3\nQ 184.6 29.9, 182.0 29.9\nQ 179.4 29.9, 177.9 28.3\nQ 176.5 26.6, 176.5 23.7\nM 182.0 28.5\nQ 183.8 28.5, 184.8 27.3\nQ 185.8 26.1, 185.8 23.7\nQ 185.8 21.3, 184.8 20.2\nQ 183.8 19.0, 182.0 19.0\nQ 180.2 19.0, 179.2 20.1\nQ 178.2 21.3, 178.2 23.7\nQ 178.2 26.1, 179.2 27.3\nQ 180.2 28.5, 182.0 28.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "هالجزيء له أربع أشكال، والرسمة ما تبيّن الفرق بينها. وواحد منها بس هو صاحب الريحة المعروفة، حسب تجربة من 1985. [6] اسمه ميثيل إيبي جاسمونات. [7]",
+  "This molecule has four forms, and the drawing does not show the difference between them. Only one of them has the known smell, according to an experiment from 1985. [6] It is called methyl epijasmonate. [7]"
+ ],
+ "price": {
+  "fig": "$5,181.30",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Krackeler Scientific (درجة غذائية / food grade)"
+  ],
+  "basis": [
+   "بالدولار، لعبوة كيلو عند Krackeler، وهو محل أمريكي لمواد المختبرات، ونقاوتها 98٪ أو أكثر. [8] والصفحة ما تذكر الضريبة، وتنبّه إن الأسعار بتتغير مع السنة الجديدة. وهو سعر المادة المصنّعة للمختبرات، مو سعر الياسمين.",
+   "In US dollars for a 1 kg pack at Krackeler, an American laboratory supplier, with a purity of 98% or more. [8] The page does not mention tax, and warns that prices are being updated for the new year. This is a laboratory catalogue price for the synthetic material, not the price of jasmine."
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "الكلام هنا عن المادة الخام قبل ما تنخلط في العطر: أغلب الشركات ما تذكر لها خطر، وقليل منها يقول ممكن تسبب حساسية في الجلد، وفيه تحذير قديم إنها تهيّج العين والجلد. [13][3] وما لقينا لها حد خاص في القوائم الرسمية اللي فتحناها. [9][10][11][12]\nفي العطور ومستحضرات التجميل: ما لقينا لها معيار في التعديل 51 من IFRA. [9]\nوما لقيناها في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [10]\nوما لقيناها في قائمة المواد المقيّدة [11] ولا المحظورة [12] عند هيئة الغذاء والدواء السعودية، وفيه صفحتين من قائمة المحظورة ما انفتحت لنا.\nبلاغات الشركات لوكالة المواد الكيميائية الأوروبية مسجّلة على شكلين من الجزيء: 89 بلاغ على شكل تقول إنه ما ينطبق عليه أي رمز خطر، وبلاغين على الثاني يكتبون H317، يعني ممكن يسبب حساسية جلدية. [13]\nتحذير التهيّج من موقع The Good Scents Company برموز قديمة، وفي خانة التصنيف الأحدث عنده ما يذكر شي. [3]",
+  "This is about the raw material, before it is mixed into a perfume: most companies report no hazard for it, a few say it may cause a skin allergy, and an older warning says it irritates the eyes and skin. [13][3] We found no special limit for it in the official lists we opened. [9][10][11][12]\nIn perfume and cosmetics: we found no standard for it in the 51st Amendment of IFRA. [9]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [10]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [11] or of prohibited ones [12], though two pages of the prohibited list would not open for us.\nCompany reports to the European Chemicals Agency are filed under two forms of the molecule: 89 reports on one say no hazard code applies, while two on the other give H317, meaning it may cause an allergic skin reaction. [13]\nThe irritation warning comes from The Good Scents Company in old codes; its newer classification field lists nothing. [3]"
+ ]
+}

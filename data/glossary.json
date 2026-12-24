@@ -401,6 +401,32 @@
   }
  },
  {
+  "id": "civet",
+  "t": "الزباد",
+  "lat": "Civet",
+  "d": "مادة عطرية من غدة حيوان ليلي يشبه القط، ريحتها حيوانية وثابتة، ومكانها اليوم مواد مصنّعة.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Civet absolute",
+    "https://www.scentree.co/en/Civet_absolute.html"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Civet",
+    "https://arctanderonline.com/material/ARC-0119"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/civet.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Civettictis civetta",
+   "part": "إفراز الغدة",
+   "origin": "أفريقيا وآسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ambroxan",
   "t": "الأمبروكسان",
   "lat": "Ambroxan",
@@ -1071,6 +1097,32 @@
   }
  },
  {
+  "id": "copaiba",
+  "t": "الكوبايبا",
+  "lat": "Copaiba",
+  "d": "سائل ينزل من جذوع أشجار في أمريكا الجنوبية، ريحته خشب هادي، ويتقطّر منه زيت للعطور.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Copaifera officinalis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64940-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Copaiba Balsam",
+    "https://arctanderonline.com/material/ARC-0130"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/copaiba.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Copaifera",
+   "part": "البلسم اللي داخل الجذع",
+   "origin": "أمريكا الجنوبية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "benzyl-benzoate",
   "t": "بنزوات البنزيل",
   "lat": "Benzyl benzoate",
@@ -1378,6 +1430,32 @@
   }
  },
  {
+  "id": "castoreum",
+  "t": "الكاستوريوم",
+  "lat": "Castoreum",
+  "d": "إفراز من كيسين عند القندس، ريحته دافية وقريبة من الجلد، وأغلبه في العطور اليوم صناعي.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Castoreum",
+    "https://arctanderonline.com/material/ARC-0087"
+   ],
+   [
+    "Müller-Schwarze, Castoreum of Beaver, in Chemical Signals in Vertebrates 6 (Springer, 1992)",
+    "https://dx.doi.org/10.1007/978-1-4757-9655-1_70"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/castoreum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Castor canadensis, Castor fiber",
+   "part": "الكيسين المجففين",
+   "origin": "كندا وسيبيريا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "saffron",
   "t": "الزعفران",
   "lat": "Saffron",
@@ -1626,6 +1704,36 @@
    "cr": "",
    "crl": "",
    "sci": "(Z)-3-Methyl-2-(pent-2-enyl)cyclopent-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "methyl-jasmonate",
+  "t": "ميثيل جاسمونات",
+  "lat": "Methyl jasmonate",
+  "d": "مادة أحادية ريحتها قلب زهرة الياسمين، موجودة في الياسمين والشاهي، وتنباع لصنّاع العطور مصنّعة.",
+  "src": [
+   [
+    "Firmenich (perfume house): Splendione data sheet",
+    "https://www.firmenich.com/uploads/files/ingredients/marketing-sheet/perfumery/SPLENDIONE_952890.pdf"
+   ],
+   [
+    "Zeon (the maker): Jasmoneige",
+    "https://www.zeon.co.jp/en/business/enterprise/fragrance/jasmine-jasmoneige/"
+   ],
+   [
+    "Chapuis, Skuy and Richard (Firmenich, 2019), Syntheses of Methyl Jasmonate and Analogues, Chimia 73",
+    "https://www.chimia.ch/chimia/article/download/2019_194/534"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-jasmonate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "methyl 2-[3-oxo-2-[(Z)-pent-2-enyl]cyclopentyl]acetate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2883,6 +2991,32 @@
   }
  },
  {
+  "id": "pink-lotus",
+  "t": "اللوتس الوردي",
+  "lat": "Pink lotus",
+  "d": "زهرة مائية وردية، ينسحب منها بالمذيبات مُطلَق حلو زهري فيه لمسة ترابية.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Nelumbo nucifera",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605422-1"
+   ],
+   [
+    "ScenTree (perfumery database): Pink lotus absolute",
+    "https://www.scentree.co/en/Pink_lotus_absolute.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/pink-lotus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nelumbo nucifera",
+   "part": "الزهرة",
+   "origin": "من أوكرانيا وشمال إيران إلى آسيا المدارية، وشمال وشمال شرق أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "narcissus",
   "t": "النرجس",
   "lat": "Narcissus",
@@ -2904,6 +3038,32 @@
    "sci": "Narcissus poeticus",
    "part": "الزهر",
    "origin": "جنوب أوروبا وشرق وسطها لين أوكرانيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hyacinth",
+  "t": "الهياسنت",
+  "lat": "Hyacinth",
+  "d": "زهرة ربيع تطلع من بصلة، ريحتها خضرا حادة وتحتها زهر حلو. خلاصتها الطبيعية شبه متوقفة، والعطارين يركّبون ريحتها.",
+  "src": [
+   [
+    "Premiere Peau (perfume house), glossary: Hyacinth",
+    "https://premierepeau.com/pages/glossary-terms/hyacinth"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Hyacinthus orientalis",
+    "https://api.gbif.org/v1/species/206613684/distributions?limit=300"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hyacinth.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Hyacinthus orientalis",
+   "part": "الزهر",
+   "origin": "تركيا والشام والعراق",
    "steps": [],
    "src": []
   }
@@ -3169,6 +3329,32 @@
   }
  },
  {
+  "id": "cedar-texas",
+  "t": "أرز تكساس",
+  "lat": "Texas cedarwood",
+  "d": "زيت خشب مدخّن من عرعر ينبت في تكساس، يسمّونه أرز، وأحسن خشبه اللي مات من سنين.",
+  "src": [
+   [
+    "Kew World Checklist of Vascular Plants, at GBIF: Juniperus ashei",
+    "https://www.gbif.org/species/206941696"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Texas",
+    "https://arctanderonline.com/material/ARC-0096"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-texas.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus ashei",
+   "part": "قلب الخشب",
+   "origin": "تكساس وما حولها لين شمال شرق المكسيك",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cedrol",
   "t": "السيدرول",
   "lat": "Cedrol",
@@ -3216,6 +3402,62 @@
    "sci": "Bulnesia sarmientoi",
    "part": "خشب القلب",
    "origin": "الأرجنتين وباراغواي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "rosewood",
+  "t": "خشب الورد",
+  "lat": "Rosewood",
+  "d": "زيت خشبي حلو فيه زهر وشوي بهار، من شجرة في الأمازون ما لها علاقة بشجر الورد.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (GBIF copy): Aniba rosodora",
+    "https://api.gbif.org/v1/species/207193213"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bois de Rose Oil, p. 79-80",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rosewood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Aniba rosodora",
+   "part": "خشب الجذع، والأوراق والأغصان",
+   "origin": "أمريكا الجنوبية: شمال البرازيل وبيرو وكولومبيا وفنزويلا وغيانا وغويانا الفرنسية وسورينام",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ho-wood",
+  "t": "خشب الهو",
+  "lat": "Ho Wood",
+  "d": "زيت من صنف من شجرة الكافور ما فيه تقريبًا كافور، ريحته زهر وخشب، ويستخدمونه بديل لخشب الورد.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ho wood oil",
+    "https://www.scentree.co/en/Ho_wood_oil.html"
+   ],
+   [
+    "Lush Bahrain (cosmetics maker): ho wood oil (Arabic)",
+    "https://www.lush.com/bh/ar/i/ho-wood-oil"
+   ],
+   [
+    "Camphora officinarum: a review (2026), Plants",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210869"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ho-wood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cinnamomum camphora (Camphora officinarum)",
+   "part": "الخشب، أو الورق والأغصان",
+   "origin": "موطن الشجرة: اليابان وكوريا وتايوان",
    "steps": [],
    "src": []
   }
@@ -4632,6 +4874,36 @@
    "sci": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
    "part": "",
    "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "camphor",
+  "t": "الكافور",
+  "lat": "Camphor",
+  "d": "مادة بيضا وزيت عطري من خشب شجرة في شرق آسيا، والزيت الأبيض ما يبقى فيه من الكافور إلا القليل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Camphora officinarum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77328940-1"
+   ],
+   [
+    "Robertet (fragrance house): White camphor oil",
+    "https://matieres-premieres.robertet.com/white-camphor-oil"
+   ],
+   [
+    "AromaWeb: White Camphor Essential Oil, citing Tisserand and Young (2014)",
+    "https://www.aromaweb.com/essential-oils/white-camphor-essential-oil.php"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/camphor.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Camphora officinarum (Cinnamomum camphora)",
+   "part": "الخشب",
+   "origin": "اليابان وتايوان وجزيرة جيجو",
    "steps": [],
    "src": []
   }
