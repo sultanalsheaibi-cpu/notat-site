@@ -1,0 +1,130 @@
+{
+ "id": "pink-lotus",
+ "src": [
+  [
+   "ScenTree (perfumery database): Pink lotus absolute",
+   "https://www.scentree.co/en/Pink_lotus_absolute.html"
+  ],
+  [
+   "Shapiro (2004), Pink Lotus Absolute, Perfumer & Flavorist 29",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_29_06_074_05.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Lotus Absolute, Pink",
+   "https://www.edenbotanicals.com/lotus-absolute-pink.html"
+  ],
+  [
+   "Fraterworks (seller): Pink Lotus Absolute",
+   "https://fraterworks.com/products/pink-lotus-absolute"
+  ],
+  [
+   "Wei et al. (2025), lotus aromatic raw materials by flowering stage and organ, Horticultural Plant Journal",
+   "https://doi.org/10.1016/j.hpj.2025.07.002"
+  ],
+  [
+   "Volatile components of Chinese Antique Lotus (2025), PeerJ",
+   "https://doi.org/10.7717/peerj.19600"
+  ],
+  [
+   "Premiere Peau (perfume house): 1,4-Dimethoxybenzene",
+   "https://premierepeau.com/pages/glossary-terms/1-4-dimethoxybenzene"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Lotus Pink Absolute",
+   "https://www.newdirections.com.au/1-kg-Lotus-Pink-Absolute"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مُطلَق الزهرة (خلاصة بالمذيبات)، من الهند عند Eden وFraterworks",
+  "Absolute of the flower (a solvent extract); Indian at Eden and Fraterworks"
+ ],
+ "layers": {
+  "top": [
+   "متجرين يبيعون المُطلَق يقولون إن أوله أخضر وفيه شوي بهار: Eden [3] وFraterworks. [4]",
+   "Green with some spice, according to two shops that sell the absolute, Eden [3] and Fraterworks. [4]"
+  ],
+  "heart": [
+   "Eden يشم فيه زهر ثقيل، حلو مثل العسل وناعم مثل الكريمة. [3] وFraterworks يشم معه شمع وشي من الياسمين. [4] وكاتبة تشتغل في المواد العطرية زارت بركه في الهند وشبّهته بالفاوانيا، ومعها لمسة دوا وراتنج، يعني صمغ شجر. [2]",
+   "Eden finds a heavy flower, sweet as honey and soft as cream. [3] Fraterworks adds wax and a hint of jasmine. [4] A writer from the fragrance materials trade who visited the Indian ponds likened it to peony, with a touch of medicine and of resin, the gum of trees. [2]"
+  ],
+  "base": [
+   "وآخر شي يصير ترابي وعميق على كلام Eden، [3] وFraterworks يشم فيه جلد ودفا قريب من التونكا. [4]",
+   "It ends deep and earthy for Eden, [3] while Fraterworks smells leather and a warmth close to the tonka bean. [4]"
+  ]
+ },
+ "lasting": [
+  "يثبت على ورقة الشم أكثر من 200 ساعة، حسب متجر Fraterworks. [4] وطريقة القياس مو مذكورة.",
+  "Over 200 hours on a smelling strip, according to the shop Fraterworks. [4] It does not say how this was measured."
+ ],
+ "part": {
+  "t": [
+   "الأسدية والبتلات",
+   "The stamens and petals"
+  ],
+  "d": [
+   "الأسدية هي الخيوط الصفراء وسط الزهرة، ودراسة لقت أعلى تركيز للمواد الطيّارة في زائدة صغيرة على طرفها. [5] ودراسة ثانية لقت البتلات هي الأعلى في أغلب أصنافها، بس ما قاست الزائدة لحالها. [6]",
+   "Stamens are the yellow threads in the middle. In one study the small tip on each thread gave off the highest concentration of volatiles. [5] Another found the petals highest in most of its varieties, but did not measure the tip on its own. [6]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "1,4-دايميثوكسي بنزين",
+    "1,4-Dimethoxybenzene"
+   ],
+   "f": "C8H10O2",
+   "smiles": "COc1ccc(OC)cc1",
+   "d": [
+    "أكثر مادة عطرية في هوا الزهرة، في دراسة على 4 أصناف. [5] ريحتها حلوة وخضراء، فيها شمر وقش مقصوص، عند Premiere Peau. [7]",
+    "The dominant aromatic compound given off by the flower in a study of 4 varieties. [5] Premiere Peau describes it as sweet and green, with fennel and new-mown hay. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,94.5 L 48.6,121.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 64.1,128.3 L 103.1,119.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 103.1,119.8 L 135.4,155.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 135.4,155.3 L 182.3,145.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.9,147.4 L 176.7,139.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 182.3,145.1 L 196.9,99.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 196.9,99.4 L 235.9,90.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 251.6,97.8 L 276.0,124.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 196.9,99.4 L 164.6,63.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 188.8,101.2 L 162.1,71.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 164.6,63.9 L 117.7,74.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-2' d='M 117.7,74.1 L 103.1,119.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-2' d='M 123.3,80.2 L 111.2,118.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 133.8,153.5 L 135.4,155.3 L 137.7,154.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 179.9,145.6 L 182.3,145.1 L 183.0,142.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 166.2,65.7 L 164.6,63.9 L 162.3,64.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 120.1,73.6 L 117.7,74.1 L 117.0,76.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 50.0 130.0\nQ 50.0 126.7, 51.6 124.9\nQ 53.2 123.1, 56.3 123.1\nQ 59.3 123.1, 60.9 124.9\nQ 62.5 126.7, 62.5 130.0\nQ 62.5 133.3, 60.9 135.2\nQ 59.2 137.0, 56.3 137.0\nQ 53.3 137.0, 51.6 135.2\nQ 50.0 133.3, 50.0 130.0\nM 56.3 135.5\nQ 58.3 135.5, 59.4 134.1\nQ 60.6 132.7, 60.6 130.0\nQ 60.6 127.3, 59.4 126.0\nQ 58.3 124.6, 56.3 124.6\nQ 54.2 124.6, 53.0 126.0\nQ 51.9 127.3, 51.9 130.0\nQ 51.9 132.7, 53.0 134.1\nQ 54.2 135.5, 56.3 135.5\n' fill='currentColor'/>\n<path class='atom-6' d='M 237.5 89.3\nQ 237.5 86.0, 239.1 84.2\nQ 240.7 82.4, 243.7 82.4\nQ 246.8 82.4, 248.4 84.2\nQ 250.0 86.0, 250.0 89.3\nQ 250.0 92.6, 248.4 94.5\nQ 246.7 96.3, 243.7 96.3\nQ 240.8 96.3, 239.1 94.5\nQ 237.5 92.6, 237.5 89.3\nM 243.7 94.8\nQ 245.8 94.8, 246.9 93.4\nQ 248.1 92.0, 248.1 89.3\nQ 248.1 86.6, 246.9 85.3\nQ 245.8 83.9, 243.7 83.9\nQ 241.7 83.9, 240.5 85.3\nQ 239.4 86.6, 239.4 89.3\nQ 239.4 92.0, 240.5 93.4\nQ 241.7 94.8, 243.7 94.8\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "1,8-سينيول (اليوكالبتول)",
+    "1,8-Cineole (eucalyptol)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "المادة اللي تعطي اليوكالبتوس ريحته الباردة. وفي 6 أصناف صينية من «اللوتس العتيق» كانت أكثر مادة تأثر على الريحة، بحساب يقارن كميتها بأقل شي يلقطه الأنف. [6]",
+    "The compound behind the cool smell of eucalyptus. In 6 Chinese 'antique lotus' varieties it was the strongest contributor to the smell, by a calculation that sets its amount against the least a nose can pick up. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "دراسات المواد هذي على زهور طازجة، مو على المُطلَق. وما لقينا دراسة شم بالأجهزة للمُطلَق.",
+  "These compound studies used fresh flowers, not the absolute. We found no GC-olfactometry study of the absolute."
+ ],
+ "price": {
+  "fig": "AU$14,300",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر المُطلَق، مو الزهرة. معلن لعبوة كيلو عند New Directions Australia، شامل الضريبة الأسترالية. الصفحة ما تذكر بلد المنشأ. [8]",
+   "The price of the absolute, not the flower. List price of a 1 kg pack at New Directions Australia, Australian GST included. The page does not give the origin. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. وما لقينا اللوتس الوردي باسمه في قوائم IFRA [9] ولا الاتحاد الأوروبي [10] ولا المواد المقيّدة عند هيئة الغذاء والدواء السعودية، [11] بس هذا ما يعني إنه يناسب كل بشرة.\nScenTree يذكر اللينالول من مواد المُطلَق. [1] وهو عند الاتحاد الأوروبي من المواد اللي لازم تنكتب على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10] وIFRA يحط له مواصفة نقاوة، [9] وهو في قائمة المواد المقيّدة السعودية. [11]\nودراسة على زهور طازجة من 6 أصناف صينية لقت كذلك مواد ثانية، منها الليمونين والبينين والكاريوفيلين والألفا-تيربينين. [6] والأربع لها نفس شرط الملصق الأوروبي، [10] وكلها في قائمة المواد المقيّدة السعودية. [11] وما عندنا تحليل يقول كم يبقى منها في المُطلَق.",
+  "These lines concern perfume and cosmetics. We did not find pink lotus by name in the IFRA Standards, [9] the EU annexes [10] or the Saudi Food and Drug Authority's list of restricted substances, [11] but that does not mean it suits every skin.\nScenTree lists linalool among the absolute's compounds. [1] In the EU it must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [10] IFRA sets a purity specification for it, [9] and it is on the Saudi restricted list. [11]\nA study of fresh flowers from 6 Chinese varieties also found other compounds, among them limonene, pinene, caryophyllene and alpha-terpinene. [6] All four fall under the same EU label rule, [10] and all are on the Saudi restricted list. [11] We have no analysis showing how much of them remains in the absolute."
+ ]
+}

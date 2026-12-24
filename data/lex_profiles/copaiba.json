@@ -1,0 +1,131 @@
+{
+ "id": "copaiba",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Copaiba Balsam Oil",
+   "https://arctanderonline.com/material/ARC-0131"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Copaiba Balsam",
+   "https://arctanderonline.com/material/ARC-0130"
+  ],
+  [
+   "Eden Botanicals (seller): Copaiba Balsam",
+   "https://edenbotanicals.com/copaiba-balsam.html"
+  ],
+  [
+   "Silva-Junior et al. (2023), oleoresin yield of Copaifera reticulata in the Amazon, Cerne 29",
+   "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1157908/1/Change-in-oleoresin.pdf"
+  ],
+  [
+   "Sant'Anna et al. (2007), woody odorants in copaiba oil, J. Braz. Chem. Soc. 18",
+   "https://scielo.br/j/jbchs/a/qMpL4gDYMkqYyfy43xgRgMS/?lang=en"
+  ],
+  [
+   "ScenTree (perfumery database): Sandalwood oil (album)",
+   "https://www.scentree.co/en/Sandalwood_oil_(album).html"
+  ],
+  [
+   "da Trindade et al. (2018), Copaifera of the Neotropics: a review, Int. J. Mol. Sci. 19, 1511",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5983702/fullTextXML"
+  ],
+  [
+   "Pure Ingredients (supplier): safety data sheet, Copaiba Balsam Organic (2022)",
+   "https://cdn.shopify.com/s/files/1/2971/2126/files/Copaiba_Balsam_Essential_Oil_-_Organic_BRCOPO_SDS_v_04-2022_PIL_1.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "EU Regulation 2026/1383: the CITES annexes",
+   "http://publications.europa.eu/resource/celex/32026R1383"
+  ]
+ ],
+ "form": [
+  "البلسم الخام من الجذع، والزيت المقطّر منه",
+  "The raw balsam from the trunk, and the oil distilled from it"
+ ],
+ "layers": {
+  "top": null,
+  "heart": [
+   "الزيت المقطّر أنعم من البلسم وأحلى، كأنه كريمي، وتحته لمسة فلفل وبهار. هالوصف من Arctander، صاحب مرجع مواد العطور، وهو للزيت كله مو لمرحلة معيّنة. [1]",
+   "The distilled oil is softer and sweeter than the balsam, almost creamy, with a trace of pepper and spice beneath. This is from Arctander, author of a standard reference on perfume materials, and it describes the whole oil, not one moment. [1]"
+  ],
+  "base": [
+   "البلسم الخام ريحته خفيفة مرة: خشب هادي وشوي بهار وفلفل. [2] ومتجر Eden Botanicals يحطه بين قلب العطر وقاعدته، يعني من نص العطر لآخره. [3]",
+   "The raw balsam is very faint: quiet wood with a little spice and pepper. [2] The seller Eden Botanicals places it between heart and base, from the middle of a perfume to its end. [3]"
+  ]
+ },
+ "lasting": [
+  "Arctander يقول إن ريحة البلسم ما تثبت كثير، [2] والزيت المقطّر تقريبًا ما يثبّت الروائح الثانية. [1] وما ذكر رقم بالساعات.",
+  "Arctander finds the balsam's own smell only modestly lasting, [2] and says the distilled oil hardly fixes other scents. [1] He gives no figure in hours."
+ ],
+ "part": {
+  "t": [
+   "داخل الجذع",
+   "Inside the trunk"
+  ],
+  "d": [
+   "البلسم مخزّن في قلب خشب الجذع، وما ينزل إلا إذا وصله الثقب. [4]",
+   "The balsam is stored in the heartwood of the trunk and flows only when the drill reaches it. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا سانتالول",
+    "(Z)-alpha-Santalol"
+   ],
+   "f": "C15H24O",
+   "smiles": "C/C(=C/CC[C@@]1(C2C[C@H]3C1([C@H]3C2)C)C)/CO",
+   "d": [
+    "من المواد الأربع اللي أعطت البلسم ريحة الخشب القوية في دراسة شم بالأجهزة، مع إنها 0.2٪ بس. [5] وهي أكثر مادة في زيت الصندل الهندي. [6]",
+    "One of the four compounds behind the strong woody smell of the balsam in a GC-olfactometry study, though it was only 0.2%. [5] It is the most abundant compound in Indian sandalwood oil. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 59.1,75.8 L 84.0,101.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 84.0,101.9 L 119.1,93.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 88.4,106.5 L 117.3,99.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 119.1,93.4 L 144.0,119.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.0,119.5 L 179.0,111.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 179.0,111.0 L 218.6,128.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 218.6,128.8 L 212.6,167.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 212.6,167.5 L 247.2,157.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 247.2,157.2 L 248.0,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 248.0,121.1 L 241.4,85.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 241.4,85.7 L 214.0,109.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 214.0,109.2 L 192.1,137.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-9 atom-12' d='M 241.4,85.7 L 253.3,51.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 215.1,130.3 L 215.0,129.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 211.6,131.7 L 211.4,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 208.2,133.2 L 207.7,132.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 204.7,134.7 L 204.1,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 201.2,136.2 L 200.5,134.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 197.7,137.6 L 196.9,135.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 194.3,139.1 L 193.3,136.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 190.8,140.6 L 189.7,137.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 187.3,142.1 L 186.1,138.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 183.8,143.6 L 182.5,139.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 180.4,145.0 L 178.9,141.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 176.9,146.5 L 175.3,142.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 173.4,148.0 L 171.6,143.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-5 atom-13' d='M 169.9,149.5 L 168.0,144.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-1 atom-14' d='M 84.0,101.9 L 73.8,136.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 73.8,136.5 L 44.7,143.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-9 atom-5' d='M 241.4,85.7 L 218.6,128.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-6' d='M 192.1,137.9 L 212.6,167.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-8' d='M 214.0,109.2 L 248.0,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-8 atom-16' d='M 248.0,121.1 L 265.3,117.0 L 265.8,122.5 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-19 atom-10 atom-17' d='M 214.0,109.2 L 201.0,100.8 L 204.8,96.7 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 117.3,93.8 L 119.1,93.4 L 120.3,94.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 142.7,118.2 L 144.0,119.5 L 145.7,119.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.3,111.4 L 179.0,111.0 L 181.0,111.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 245.4,157.7 L 247.2,157.2 L 247.2,155.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 193.2,136.4 L 192.1,137.9 L 193.1,139.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 74.3,134.8 L 73.8,136.5 L 72.4,136.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 24.0 139.9\nL 25.4 139.9\nL 25.4 144.3\nL 30.6 144.3\nL 30.6 139.9\nL 32.0 139.9\nL 32.0 150.2\nL 30.6 150.2\nL 30.6 145.4\nL 25.4 145.4\nL 25.4 150.2\nL 24.0 150.2\nL 24.0 139.9\n' fill='currentColor'/>\n<path class='atom-15' d='M 34.1 145.0\nQ 34.1 142.6, 35.3 141.2\nQ 36.5 139.8, 38.8 139.8\nQ 41.0 139.8, 42.3 141.2\nQ 43.5 142.6, 43.5 145.0\nQ 43.5 147.5, 42.2 148.9\nQ 41.0 150.3, 38.8 150.3\nQ 36.5 150.3, 35.3 148.9\nQ 34.1 147.5, 34.1 145.0\nM 38.8 149.2\nQ 40.3 149.2, 41.2 148.1\nQ 42.0 147.1, 42.0 145.0\nQ 42.0 143.0, 41.2 142.0\nQ 40.3 141.0, 38.8 141.0\nQ 37.2 141.0, 36.4 142.0\nQ 35.5 143.0, 35.5 145.0\nQ 35.5 147.1, 36.4 148.1\nQ 37.2 149.2, 38.8 149.2\n' fill='currentColor'/>\n<path class='atom-16' d='M 268.0 114.1\nL 269.4 114.1\nL 269.4 118.4\nL 274.6 118.4\nL 274.6 114.1\nL 276.0 114.1\nL 276.0 124.3\nL 274.6 124.3\nL 274.6 119.6\nL 269.4 119.6\nL 269.4 124.3\nL 268.0 124.3\nL 268.0 114.1\n' fill='currentColor'/>\n<path class='atom-17' d='M 192.5 87.6\nL 193.9 87.6\nL 193.9 91.9\nL 199.1 91.9\nL 199.1 87.6\nL 200.5 87.6\nL 200.5 97.8\nL 199.1 97.8\nL 199.1 93.1\nL 193.9 93.1\nL 193.9 97.8\nL 192.5 97.8\nL 192.5 87.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "بيتا كاريوفيلين",
+    "beta-Caryophyllene"
+   ],
+   "f": "C15H24",
+   "smiles": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+   "d": [
+    "أكثر مادة في عيّنة الدراسة نفسها. [5] وكميته تختلف كثير من نوع شجر لنوع: توصل 87٪ في زيت نوع، و33٪ في زيت نوع ثاني. [7] الرقم يقيس الكمية، مو قوة الريحة.",
+    "The most abundant compound in the sample of the same study. [5] Its share varies widely between tree species: up to 87% of the oil in one and 33% in another. [7] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 108.8,95.5 L 82.8,55.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 82.8,55.6 L 36.4,66.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 79.7,63.4 L 43.6,71.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 36.4,66.4 L 39.0,113.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 39.0,113.9 L 71.5,148.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 71.5,148.7 L 118.7,154.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 115.1,154.0 L 126.1,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 121.8,152.5 L 132.8,200.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 118.7,154.5 L 158.6,128.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 158.6,128.5 L 204.2,142.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 204.2,142.4 L 218.0,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 218.0,96.8 L 172.5,83.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 172.5,83.0 L 153.8,39.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 153.8,39.2 L 111.4,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-9 atom-13' d='M 218.0,96.8 L 231.9,51.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-14' d='M 218.0,96.8 L 263.6,110.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-12 atom-1' d='M 111.4,17.6 L 82.8,55.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-10 atom-7' d='M 172.5,83.0 L 158.6,128.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-7 atom-15' d='M 158.6,128.5 L 139.5,118.4 L 143.6,112.9 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-17 atom-10 atom-16' d='M 168.6,83.7 L 168.6,82.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-16' d='M 164.8,84.5 L 164.6,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-16' d='M 160.9,85.3 L 160.7,81.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-16' d='M 157.0,86.1 L 156.8,81.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-16' d='M 153.2,86.9 L 152.8,81.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-16' d='M 149.3,87.6 L 148.9,80.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 38.8,65.9 L 36.4,66.4 L 36.6,68.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 38.9,111.5 L 39.0,113.9 L 40.6,115.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 69.9,147.0 L 71.5,148.7 L 73.8,149.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 116.4,154.2 L 118.7,154.5 L 120.7,153.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 201.9,141.7 L 204.2,142.4 L 204.8,140.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 154.8,41.4 L 153.8,39.2 L 151.7,38.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 113.5,18.7 L 111.4,17.6 L 110.0,19.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 128.0 102.7\nL 129.8 102.7\nL 129.8 108.4\nL 136.7 108.4\nL 136.7 102.7\nL 138.5 102.7\nL 138.5 116.2\nL 136.7 116.2\nL 136.7 109.9\nL 129.8 109.9\nL 129.8 116.2\nL 128.0 116.2\nL 128.0 102.7\n' fill='currentColor'/>\n<path class='atom-16' d='M 135.5 77.9\nL 137.4 77.9\nL 137.4 83.6\nL 144.3 83.6\nL 144.3 77.9\nL 146.1 77.9\nL 146.1 91.4\nL 144.3 91.4\nL 144.3 85.2\nL 137.4 85.2\nL 137.4 91.4\nL 135.5 91.4\nL 135.5 77.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "دراسة الشم كانت على بلسم من جذع شجرة وحدة من نوع Copaifera multijuga، فالنتيجة ممكن تختلف في الأنواع الثانية. [5]",
+  "The smell study used balsam from the trunk of one Copaifera multijuga tree, so other species may differ. [5]"
+ ],
+ "price": {
+  "fig": "$227",
+  "unit": [
+   "للكيلو، سعر التجزئة.",
+   "per kilo, retail."
+  ],
+  "basis": [
+   "هذا سعر البلسم الخام، مو الزيت المقطّر. معلن لعبوة كيلو عند Eden Botanicals في أمريكا، من البرازيل، والضريبة مو مذكورة. [3]",
+   "The price of the raw balsam, not the distilled oil. List price of a 1 kg pack at Eden Botanicals in the United States, from Brazil; tax is not stated. [3]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. المورّد Pure Ingredients يكتب في نشرة السلامة إن البلسم المركّز ممكن يسبب حساسية في الجلد، ولو انبلع ودخل مجرى التنفس فهو خطير وممكن يقتل. [8]\nما لقينا الكوبايبا باسمها ولا برقمها الكيميائي (CAS) في معايير IFRA، التعديل 51، [9] ولا باسمها في اللائحة الأوروبية 1223/2009، [10] ولا في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [11] ولا لقينا جنس Copaifera في ملاحق CITES باللائحة الأوروبية 2026/1383. [12]\nالكاريوفيلين من مواده الأساسية، وعيّنة من شجرة وحدة طلع فيها كذلك 0.2٪ ألفا سانتالول. [5] والاتحاد الأوروبي يعدّ الكاريوفيلين والسانتالول من مسببات حساسية العطور، ولازم اسم كل واحد ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10]\nيعني الكوبايبا نفسها ما لقيناها في قائمة الهيئة السعودية للمواد المقيّدة، بس هالمادتين موجودة فيها. [11]",
+  "These lines concern perfume and cosmetics. The supplier Pure Ingredients writes in its safety data sheet that the concentrated balsam may cause a skin allergy, and may be fatal if swallowed and it enters the airways. [8]\nWe did not find copaiba by name or chemical (CAS) number in the IFRA Standards, 51st Amendment, [9] nor by name in EU Regulation 1223/2009, [10] nor in the Saudi Food and Drug Authority's list of restricted substances. [11] Nor did we find the genus Copaifera in the CITES annexes of EU Regulation 2026/1383. [12]\nCaryophyllene is one of its main compounds, and a sample from one tree also held 0.2% alpha-santalol. [5] The EU counts caryophyllene and santalol as fragrance allergens, and each must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [10]\nSo copaiba itself was not found on the Saudi list of restricted substances, but these two compounds are on it. [11]"
+ ]
+}

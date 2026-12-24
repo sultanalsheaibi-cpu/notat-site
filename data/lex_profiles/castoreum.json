@@ -1,0 +1,130 @@
+{
+ "id": "castoreum",
+ "src": [
+  [
+   "Première Peau (perfume house), Arabic glossary: castoreum",
+   "https://premierepeau.com/ar/pages/glossary-terms/castoreum"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Castoreum",
+   "https://arctanderonline.com/material/ARC-0087"
+  ],
+  [
+   "ScenTree (perfumery database): Castoreum resinoid",
+   "https://www.scentree.co/en/Castoreum_resinoid.html"
+  ],
+  [
+   "Müller-Schwarze, Castoreum of Beaver, in Chemical Signals in Vertebrates 6 (Springer, 1992)",
+   "https://dx.doi.org/10.1007/978-1-4757-9655-1_70"
+  ],
+  [
+   "Anonis, Castoreum and Castoreum Substitutes, Perfumer & Flavorist 22 (1997)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9735.pdf"
+  ],
+  [
+   "Leibniz Institute for Food Systems Biology (2023): the odorant receptor for horse stable odour",
+   "https://www.eurekalert.org/news-releases/997327"
+  ],
+  [
+   "Müller-Schwarze & Houlihan (1991), single castoreum constituents in beaver, Journal of Chemical Ecology",
+   "https://pherobase.com/literature/data/details/C/45925"
+  ],
+  [
+   "Identification of the Key Aroma Compounds in Condensed Hardwood Smoke, Molecules (2025)",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11820000/fullTextXML"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Species+ (UNEP-WCMC and CITES): Castor canadensis",
+   "https://www.speciesplus.net/api/v1/taxon_concepts/9503.json"
+  ],
+  [
+   "Species+ (UNEP-WCMC and CITES): Castor fiber",
+   "https://www.speciesplus.net/api/v1/taxon_concepts/4517.json"
+  ]
+ ],
+ "form": [
+  "خلاصة أكياس القندس المجففة",
+  "Extract of dried beaver sacs"
+ ],
+ "layers": {
+  "top": [
+   "قطران وخشب بتولا، وريحة حادة يسمّونها فينولية، حسب دار العطور Première Peau. [1]",
+   "Tar and birch wood with a sharp smell called phenolic, says the perfume house Première Peau. [1]"
+  ],
+  "heart": [
+   "يصير مسكي ومدخّن، وتطلع معه حلاوة خفيفة، حسب نفس الدار. [1]",
+   "It turns musky and smoky, with a light sweetness, says the same house. [1]"
+  ],
+  "base": [
+   "تبقى ريحة جلد دافية وحلوة، وفيها طابع حيواني. [1] وArctander وصف الكاستوريوم بنفس الكلام تقريبًا. [2]",
+   "What stays is a warm, sweet leather smell with an animal side. [1] Arctander described castoreum in much the same words. [2]"
+  ]
+ },
+ "lasting": [
+  "دار Première Peau تقول إنه يبقى على ورقة الشم 400 ساعة وهو مخفف إلى 10٪، يعني قرابة 17 يوم. [1] وموقع ScenTree للمواد العطرية يحطه مع الريحات اللي تبقى للآخر، ويقول إنه يثبّت العطر. [3]",
+  "Première Peau says it stays 400 hours on a smelling strip when diluted to 10%, about 17 days. [1] ScenTree, a database of perfumery materials, places it among the smells that remain to the end and says it helps a perfume last. [3]"
+ ],
+ "part": {
+  "t": [
+   "كيسين داخل الجسم",
+   "Two sacs inside the body"
+  ],
+  "d": [
+   "الريحة في معجون داخل كيسين متقابلين، عند الذكر والأنثى. [4]",
+   "The smell is in a paste held in a pair of sacs, in both sexes. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "4-إيثيل فينول",
+    "4-Ethylphenol"
+   ],
+   "f": "C8H10O",
+   "smiles": "CCc1ccc(O)cc1",
+   "d": [
+    "من مواد الكاستوريوم المعروفة. [5] أنفك يلقطها بنفس الحسّاس اللي يلقط البارا كريسول، المادة اللي تعطي إسطبل الخيل ريحته. [6] وفي تجربة من 1991 انتبهت لها القنادس حتى لما انحطت لحالها. [7]",
+    "A known component of castoreum. [5] Your nose catches it with the same receptor as para-cresol, the compound with a horse stable smell. [6] In a 1991 study beavers reacted to it even when it was put out alone. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,84.5 L 55.4,124.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.4,124.3 L 105.5,116.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.5,116.9 L 137.0,156.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.0,156.7 L 187.1,149.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 140.2,148.5 L 181.7,142.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.1,149.4 L 205.8,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 205.8,102.3 L 247.7,96.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 205.8,102.3 L 174.4,62.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 197.1,103.5 L 171.2,70.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 174.4,62.5 L 124.3,69.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-2' d='M 124.3,69.8 L 105.5,116.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-2' d='M 129.7,76.7 L 114.2,115.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 53.8,122.3 L 55.4,124.3 L 57.9,123.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 135.4,154.7 L 137.0,156.7 L 139.5,156.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 184.6,149.7 L 187.1,149.4 L 188.0,147.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 176.0,64.5 L 174.4,62.5 L 171.9,62.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 126.8,69.5 L 124.3,69.8 L 123.3,72.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-6' d='M 249.4 95.0\nQ 249.4 91.5, 251.1 89.6\nQ 252.8 87.7, 256.0 87.7\nQ 259.1 87.7, 260.8 89.6\nQ 262.5 91.5, 262.5 95.0\nQ 262.5 98.5, 260.8 100.5\nQ 259.1 102.4, 256.0 102.4\nQ 252.8 102.4, 251.1 100.5\nQ 249.4 98.5, 249.4 95.0\nM 256.0 100.8\nQ 258.1 100.8, 259.3 99.3\nQ 260.5 97.9, 260.5 95.0\nQ 260.5 92.2, 259.3 90.8\nQ 258.1 89.3, 256.0 89.3\nQ 253.8 89.3, 252.6 90.7\nQ 251.4 92.2, 251.4 95.0\nQ 251.4 97.9, 252.6 99.3\nQ 253.8 100.8, 256.0 100.8\n' fill='currentColor'/>\n<path class='atom-6' d='M 264.8 87.9\nL 266.7 87.9\nL 266.7 94.0\nL 274.1 94.0\nL 274.1 87.9\nL 276.0 87.9\nL 276.0 102.2\nL 274.1 102.2\nL 274.1 95.6\nL 266.7 95.6\nL 266.7 102.2\nL 264.8 102.2\nL 264.8 87.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الغواياكول",
+    "Guaiacol"
+   ],
+   "f": "C7H8O2",
+   "smiles": "COC1=CC=CC=C1O",
+   "d": [
+    "ScenTree تذكره من مكوّنات الكاستوريوم. [3] وفي دراسة على دخان الخشب كان من أقوى الروائح، واللي شمّوه قالوا ريحته قرنفل وفانيلا. [8]",
+    "ScenTree lists it among the components of castoreum. [3] In a study of wood smoke it was among the strongest odorants, and those who smelled it said clove and vanilla. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 58.9,125.7 L 90.6,150.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 107.2,154.0 L 146.3,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 146.3,138.5 L 186.3,170.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 154.5,135.2 L 187.6,161.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 186.3,170.1 L 233.7,151.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 233.7,151.3 L 241.1,100.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.8,145.8 L 232.9,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 241.1,100.8 L 201.1,69.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 201.1,69.2 L 153.7,88.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 199.8,77.9 L 160.6,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 153.7,88.0 L 122.0,63.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-2' d='M 153.7,88.0 L 146.3,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 184.3,168.5 L 186.3,170.1 L 188.7,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 231.3,152.2 L 233.7,151.3 L 234.1,148.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.7,103.3 L 241.1,100.8 L 239.1,99.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.1,70.8 L 201.1,69.2 L 198.7,70.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 92.3 157.4\nQ 92.3 153.9, 94.0 152.0\nQ 95.7 150.0, 98.9 150.0\nQ 102.1 150.0, 103.8 152.0\nQ 105.6 153.9, 105.6 157.4\nQ 105.6 160.9, 103.8 162.9\nQ 102.1 164.9, 98.9 164.9\nQ 95.7 164.9, 94.0 162.9\nQ 92.3 160.9, 92.3 157.4\nM 98.9 163.2\nQ 101.1 163.2, 102.3 161.8\nQ 103.5 160.3, 103.5 157.4\nQ 103.5 154.5, 102.3 153.1\nQ 101.1 151.7, 98.9 151.7\nQ 96.7 151.7, 95.5 153.1\nQ 94.3 154.5, 94.3 157.4\nQ 94.3 160.3, 95.5 161.8\nQ 96.7 163.2, 98.9 163.2\n' fill='currentColor'/>\n<path class='atom-8' d='M 92.8 49.3\nL 94.7 49.3\nL 94.7 55.4\nL 102.1 55.4\nL 102.1 49.3\nL 104.1 49.3\nL 104.1 63.7\nL 102.1 63.7\nL 102.1 57.0\nL 94.7 57.0\nL 94.7 63.7\nL 92.8 63.7\nL 92.8 49.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 107.0 56.4\nQ 107.0 53.0, 108.8 51.0\nQ 110.5 49.1, 113.7 49.1\nQ 116.9 49.1, 118.6 51.0\nQ 120.3 53.0, 120.3 56.4\nQ 120.3 60.0, 118.6 62.0\nQ 116.8 63.9, 113.7 63.9\nQ 110.5 63.9, 108.8 62.0\nQ 107.0 60.0, 107.0 56.4\nM 113.7 62.3\nQ 115.9 62.3, 117.1 60.8\nQ 118.3 59.3, 118.3 56.4\nQ 118.3 53.6, 117.1 52.2\nQ 115.9 50.7, 113.7 50.7\nQ 111.5 50.7, 110.3 52.2\nQ 109.1 53.6, 109.1 56.4\nQ 109.1 59.4, 110.3 60.8\nQ 111.5 62.3, 113.7 62.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة فصلت مواد الكاستوريوم وشمّتها وحدة وحدة، فما نقدر نقول أي مادة هي الأقوى.",
+  "We found no study that separated the compounds of castoreum and smelled them one by one, so we cannot say which is strongest."
+ ],
+ "price": null,
+ "safety": [
+  "هيئة الغذاء والدواء السعودية تمنع في مستحضرات التجميل المواد اللي مصدرها حيوان أكله محرّم في الشريعة. القندس مو مذكور بالاسم في أمثلتها، وحنا ما نحكم هل هو منها. [11]\nالأمثلة في قائمة الهيئة: الخنازير والحمير والبغال والفيلة والقرود والكلاب والثعالب والقطط وما يشبهها. [11]\nIFRA: ما لقينا الكاستوريوم باسمه في التعديل 51. لكن في الكاستوريوم مادتين لها أعلى نسبة مسموحة في العطر الجاهز (الفئة 4، يعني العطر اللي ينرش على الجلد): الكريوسول 0.047٪، وكحول البنزيل 2.5٪. [9] الكريوسول مذكور عند ScenTree، [3] وكحول البنزيل في قائمة نشرتها مجلة Perfumer & Flavorist. [5] والبارا كريسول، اللي يدخل في بعض الخلطات البديلة، [5] حده 0.0050٪ في نفس الفئة. [9]\nالاتحاد الأوروبي: ما لقيناه باسمه في اللائحة. لكن الفينول [5] والكاتيكول، [7] وهي من مواده، ممنوع إضافتها لمستحضرات التجميل، ويتسامحون بأثر بسيط يدخل بدون قصد وما ينقدر ينشال. وكحول البنزيل ينكتب على العبوة إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10]\nونفس الشي في السعودية: الفينول والكاتيكول في قائمة الممنوع، [11] وكحول البنزيل في قائمة المقيّد. [12]\nعبارات الخطر عند ScenTree للخلاصة المركّزة، يعني للي يشتغل فيها مو للي يتعطر: تهيّج البشرة (H315)، وتضر العين ضرر قوي (H318)، وتضر أعضاء الجسم (H372). [3]\nCITES: القندس الكندي [13] والأوراسي [14] مو في قوائمها الحالية، حسب قاعدة بياناتها Species+.",
+  "The Saudi Food and Drug Authority bans in cosmetics substances taken from animals that are forbidden to eat under Islamic law. The beaver is not named among its examples, and we do not judge whether it counts. [11]\nThe examples on the Authority's list are pigs, donkeys, mules, elephants, monkeys, dogs, foxes, cats and similar animals. [11]\nIFRA: we did not find castoreum by name in the 51st Amendment. Castoreum does contain two compounds with a maximum share in the finished perfume (category 4, perfume sprayed on skin): creosol 0.047% and benzyl alcohol 2.5%. [9] Creosol is listed by ScenTree, [3] and benzyl alcohol in a list published by Perfumer & Flavorist. [5] Para-cresol, used in some substitute blends, [5] is limited to 0.0050% in the same category. [9]\nEuropean Union: we did not find it by name in the regulation. Phenol [5] and catechol, [7] both found in it, may not be added to cosmetics, though a small unintended trace that cannot be avoided is tolerated. Benzyl alcohol must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [10]\nThe same holds in Saudi Arabia: phenol and catechol are on the prohibited list, [11] and benzyl alcohol is on the restricted one. [12]\nScenTree's hazard statements are for the concentrated extract, so for those who work with it rather than those who wear perfume: irritates skin (H315), causes serious eye damage (H318), damages organs (H372). [3]\nCITES: neither the Canadian [13] nor the Eurasian [14] beaver is on its current lists, according to the Species+ database."
+ ]
+}

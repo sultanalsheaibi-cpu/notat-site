@@ -1555,5 +1555,95 @@
    "عشبة أخذت منها تشيرنوبل اسمها",
    "The herb that gave Chernobyl its name"
   ]
+ },
+ {
+  "id": "rosewood",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي فيه ورد، وأنا شجرة من الأمازون",
+   "Rose in name, but an Amazon tree"
+  ]
+ },
+ {
+  "id": "ho-wood",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "سمّوني خايس، ثم صار اسمي عطر",
+   "They called me stinky, then renamed me fragrant"
+  ]
+ },
+ {
+  "id": "camphor",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "دخلت أفلام السينما القديمة، وريحتي باردة",
+   "Old film needed me; my scent feels cool"
+  ]
+ },
+ {
+  "id": "cedar-texas",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "يكرهني أصحاب المواشي، وخشبي الميّت يصير عطر",
+   "Ranchers dislike me; my dead wood becomes perfume"
+  ]
+ },
+ {
+  "id": "copaiba",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "زيتي يذكّر بالشاي المدخّن، وشجرتي تنفجر مثل المدفع",
+   "Smoky tea scent; my tree booms like cannon"
+  ]
+ },
+ {
+  "id": "methyl-jasmonate",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "أنتشر في المرطبان، فتستعد الطماطم للدفاع",
+   "My smell puts a tomato on guard"
+  ]
+ },
+ {
+  "id": "pink-lotus",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرة ماء وردية، قلبها يدفّي نفسه",
+   "A pink water flower that heats its heart"
+  ]
+ },
+ {
+  "id": "hyacinth",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "بصلة، واسمي بالعربي من حجر كريم",
+   "A bulb whose Arabic name holds a gem"
+  ]
+ },
+ {
+  "id": "civet",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "وصلت جدة زمان في قرون بقر",
+   "I once reached Jeddah in cow horns"
+  ]
+ },
+ {
+  "id": "castoreum",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "صاحبي يبني سدود، وريحتي قريبة من الجلد",
+   "My owner builds dams; I smell leathery"
+  ]
  }
 ]

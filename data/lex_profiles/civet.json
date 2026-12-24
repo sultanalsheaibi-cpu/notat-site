@@ -1,0 +1,111 @@
+{
+ "id": "civet",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Civet",
+   "https://arctanderonline.com/material/ARC-0119"
+  ],
+  [
+   "The Good Scents Company (industry database): civet (natural)",
+   "https://www.thegoodscentscompany.com/data/rs1019041.html"
+  ],
+  [
+   "Ding & Fu (1986), Civet Cat in China, Perfumer & Flavorist 11",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8637.pdf"
+  ],
+  [
+   "Anonis (1997), Animal Notes in Perfumery: Civet and Civet Compounds, Perfumer & Flavorist 22",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9703.pdf"
+  ],
+  [
+   "Cotton (2006), Skatole, Molecule of the Month, University of Bristol",
+   "https://www.chm.bris.ac.uk/motm/skatole/skatoleh.htm"
+  ],
+  [
+   "CITES listing of Civettictis civetta, Species+ (UNEP-WCMC)",
+   "https://www.speciesplus.net/api/v1/taxon_concepts/10223"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics (in Arabic)",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "ScenTree (perfumery database): Civet absolute",
+   "https://www.scentree.co/en/Civet_absolute.html"
+  ]
+ ],
+ "form": [
+  "الزباد الخام وصبغته في الكحول ومستخلصاته",
+  "Crude civet, its alcohol tincture and extracts"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمها ما تبان قوية، حسب المرجع Arctander (1960). [1]",
+   "It does not hit hard at first sniff, says Arctander's reference book (1960). [1]"
+  ],
+  "heart": null,
+  "base": [
+   "حلوة وحيوانية، وفي خلفيتها شي يشبه زيت حب المسك (بذور نبتة) وجلد الماعز المدبوغ. وهي ثابتة جدًا، وما تبان كل تفاصيلها إلا إذا تخففت. [1]",
+   "Sweet and animal, with an undertone of ambrette seed oil (from a plant) and well-cured goat skin. It is very tenacious, and only dilution shows its full detail. [1]"
+  ]
+ },
+ "lasting": [
+  "يثبت 400 ساعة إذا كان تركيزه 20٪، حسب قاعدة بيانات The Good Scents Company. طريقة القياس مو مذكورة. [2]",
+  "A 20% solution lasts 400 hours, according to The Good Scents Company database. The method is not stated. [2]"
+ ],
+ "part": {
+  "t": [
+   "غدة تحت الذيل",
+   "A gland beneath the tail"
+  ],
+  "d": [
+   "الذكر والأنثى عندهم كيسين تحت الذيل، والزباد يطلع منها. [4] وفي النوع اللي يعيش في الصين، شكل الكيس مثل الكلية، وإذا انفتح يشبه تفاحة مقسومة نصفين. [3]",
+   "Males and females both have sacs under the tail, and civet comes from them. [4] In a species that lives in China the sac is shaped like a kidney, and opened up it looks like a halved apple. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "السيفيتون",
+    "Civetone"
+   ],
+   "f": "C17H30O",
+   "smiles": "O=C1CCCCCCC/C=C\\CCCCCCC1",
+   "d": [
+    "المادة اللي تعطي الزباد جانبه المسكي. [4] استخلصها الكيميائي Sack من الزباد الطبيعي في 1912. [4]",
+    "The compound behind the musky side of civet. [4] The chemist Sack isolated it from natural civet in 1912. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 250.8,112.1 L 221.9,112.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 250.8,107.1 L 221.9,107.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 222.4,109.6 L 216.2,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 216.2,76.2 L 198.3,47.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 198.3,47.4 L 171.2,26.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 171.2,26.9 L 138.6,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.6,17.6 L 104.7,20.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 104.7,20.7 L 74.3,35.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 74.3,35.9 L 51.5,61.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 51.5,61.0 L 39.2,92.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 39.2,92.6 L 39.2,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 44.3,93.6 L 44.3,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 39.2,126.6 L 51.5,158.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 51.5,158.2 L 74.3,183.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 74.3,183.3 L 104.7,198.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 104.7,198.5 L 138.6,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 138.6,201.6 L 171.2,192.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-15 atom-16' d='M 171.2,192.3 L 198.3,171.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-17' d='M 198.3,171.8 L 216.2,143.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-17 atom-1' d='M 216.2,143.0 L 222.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 222.1,107.9 L 222.4,109.6 L 222.1,111.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 216.5,77.9 L 216.2,76.2 L 215.3,74.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.2,48.8 L 198.3,47.4 L 197.0,46.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.6,27.9 L 171.2,26.9 L 169.6,26.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 140.2,18.1 L 138.6,17.6 L 136.9,17.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.4,20.6 L 104.7,20.7 L 103.2,21.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 75.9,35.1 L 74.3,35.9 L 73.2,37.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 52.6,59.7 L 51.5,61.0 L 50.9,62.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 39.8,91.0 L 39.2,92.6 L 39.2,94.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 39.2,124.9 L 39.2,126.6 L 39.8,128.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 50.9,156.7 L 51.5,158.2 L 52.6,159.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 73.2,182.1 L 74.3,183.3 L 75.9,184.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 103.2,197.7 L 104.7,198.5 L 106.4,198.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.9,201.4 L 138.6,201.6 L 140.2,201.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 169.6,192.8 L 171.2,192.3 L 172.6,191.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 197.0,172.9 L 198.3,171.8 L 199.2,170.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.3,144.4 L 216.2,143.0 L 216.5,141.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 252.0 109.6\nQ 252.0 107.3, 253.1 106.0\nQ 254.2 104.7, 256.4 104.7\nQ 258.5 104.7, 259.7 106.0\nQ 260.8 107.3, 260.8 109.6\nQ 260.8 112.0, 259.6 113.3\nQ 258.5 114.6, 256.4 114.6\nQ 254.3 114.6, 253.1 113.3\nQ 252.0 112.0, 252.0 109.6\nM 256.4 113.5\nQ 257.8 113.5, 258.6 112.5\nQ 259.4 111.6, 259.4 109.6\nQ 259.4 107.7, 258.6 106.8\nQ 257.8 105.8, 256.4 105.8\nQ 254.9 105.8, 254.1 106.8\nQ 253.3 107.7, 253.3 109.6\nQ 253.3 111.6, 254.1 112.5\nQ 254.9 113.5, 256.4 113.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "السكاتول",
+    "Skatole"
+   ],
+   "f": "C9H9N",
+   "smiles": "Cc1c[nH]c2ccccc12",
+   "d": [
+    "من أسباب الريحة الكريهة في الزباد الخام، لأن ريحته ريحة براز. [4] وإذا كان قليل جدًا تصير ريحته حلوة ولطيفة، وهو موجود بكمية بسيطة في الياسمين وزهر البرتقال. [5]",
+    "One cause of the foul smell of raw civet: it smells of faeces. [4] In tiny amounts it turns sweet and pleasant, and jasmine and orange blossom hold a little of it. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 59.4,38.4 L 89.7,79.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 89.7,79.4 L 74.3,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 95.3,87.0 L 83.3,125.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 74.3,128.0 L 108.6,152.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 122.9,152.4 L 156.8,127.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 156.8,127.4 L 206.8,137.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 162.7,120.8 L 204.0,129.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 206.8,137.6 L 240.6,99.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 240.6,99.5 L 224.5,51.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 232.0,97.7 L 218.6,57.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 224.5,51.1 L 174.5,40.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 174.5,40.9 L 140.7,79.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 177.3,49.2 L 149.3,80.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-1' d='M 140.7,79.0 L 89.7,79.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-4' d='M 140.7,79.0 L 156.8,127.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 75.1,125.6 L 74.3,128.0 L 76.0,129.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 204.3,137.1 L 206.8,137.6 L 208.5,135.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.9,101.4 L 240.6,99.5 L 239.8,97.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 225.3,53.5 L 224.5,51.1 L 222.0,50.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.0,41.4 L 174.5,40.9 L 172.8,42.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 112.6 150.5\nL 117.3 158.1\nQ 117.8 158.9, 118.6 160.2\nQ 119.3 161.6, 119.3 161.7\nL 119.3 150.5\nL 121.3 150.5\nL 121.3 164.9\nL 119.3 164.9\nL 114.2 156.6\nQ 113.6 155.6, 113.0 154.5\nQ 112.4 153.3, 112.2 153.0\nL 112.2 164.9\nL 110.3 164.9\nL 110.3 150.5\nL 112.6 150.5\n' fill='currentColor'/>\n<path class='atom-3' d='M 110.1 166.4\nL 112.1 166.4\nL 112.1 172.5\nL 119.5 172.5\nL 119.5 166.4\nL 121.4 166.4\nL 121.4 180.8\nL 119.5 180.8\nL 119.5 174.1\nL 112.1 174.1\nL 112.1 180.8\nL 110.1 180.8\nL 110.1 166.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة للزباد. اخترنا هالمادتين لأنهم، ومعهم الإندول، كانوا يعتبرون ريحته الأساسية، لين طلعت أبحاث السبعينيات والثمانينيات مواد ثانية فيه. [4]",
+  "We found no GC-olfactometry study of civet. We chose these two because they, with indole, were considered its main notes until research in the 1970s and 1980s revealed other compounds. [4]"
+ ],
+ "price": null,
+ "safety": [
+  "هيئة الغذاء والدواء السعودية تمنع في مستحضرات التجميل المواد اللي مصدرها حيوان أكله محرّم في الشريعة، ومن أمثلتها القطط والثعالب وما يشبهها. حيوان الزباد مو مذكور بالاسم في أمثلتها، وحنا ما نحكم هل هو منها. [9]\nوما لقينا الزباد باسمه في معايير IFRA ولا في اللائحة الأوروبية، [7] [8] وهذا ما يعني إنه آمن على الجلد. والنوع الأفريقي مسجّل في الملحق الثالث من CITES، بطلب من بوتسوانا. [6]\nبحثنا كذلك برقم CAS للمطلق (68916-26-7) والسيفيتون (542-46-1) والسكاتول (83-34-1) في القوائم الثلاث، وما لقيناهم. [7] [8] [9] وصفحتين من قائمة المحظور السعودية (39 و48) ما انفتحت.\nScenTree تذكر إن المطلق فيه مواد مسكية مثل Exaltolide. [10] وهالمادة لها حد عند IFRA في العطر اللي ينرش على الجلد: 2.4٪ من العطر الجاهز، ولباقي المنتجات حدود ثانية. [7]\nودراسة على نوع يعيش في الصين لقت في زباده حمض 2-إيثيل هكسانويك. [3] هالحمض ممنوع كمكوّن في مستحضرات التجميل في الاتحاد الأوروبي، [8] وفي قائمة المحظور السعودية. [9] وما لقينا قياس له في الزباد الأفريقي.\nوقاعدة The Good Scents Company ما سجلت للزباد أي تحذير، [2] وScenTree تقول إن البيانات مو متوفرة. [10]",
+  "The Saudi Food and Drug Authority bans in cosmetics substances taken from animals that are forbidden to eat under Islamic law; its examples include cats, foxes and similar animals. The civet is not named among its examples, and we do not judge whether it counts. [9]\nWe did not find civet by name in the IFRA Standards or the EU regulation, [7] [8] which does not mean it is safe on skin. The African species is listed in Appendix III of CITES, at the request of Botswana. [6]\nWe also searched the three lists by CAS number for the absolute (68916-26-7), civetone (542-46-1) and skatole (83-34-1), and did not find them. [7] [8] [9] Two pages of the Saudi prohibited list (39 and 48) did not open.\nScenTree says the absolute contains musks such as Exaltolide. [10] IFRA limits that material in fragrance sprayed on skin: 2.4% of the finished perfume, with other limits for other products. [7]\nA study of a species that lives in China found 2-ethylhexanoic acid in its civet. [3] That acid is prohibited as a cosmetic ingredient in the EU, [8] and is on the Saudi prohibited list. [9] We found no measurement of it in African civet.\nThe Good Scents Company records no warning for civet, [2] and ScenTree says the data are not available. [10]"
+ ]
+}

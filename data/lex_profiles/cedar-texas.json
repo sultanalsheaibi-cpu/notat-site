@@ -1,0 +1,144 @@
+{
+ "id": "cedar-texas",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Texas",
+   "https://arctanderonline.com/material/ARC-0096"
+  ],
+  [
+   "ScenTree (perfumery database): Cedarwood Texas oil",
+   "https://www.scentree.co/en/Cedarwood_Texas_oil.html"
+  ],
+  [
+   "Garriga and others, Texas A&M (1990s): Commercial value of juniper on the Edwards Plateau",
+   "https://texnat.tamu.edu/?p=614"
+  ],
+  [
+   "Setzer and Satyal (2026), wood oils of trees known as cedar, Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944130"
+  ],
+  [
+   "The Good Scents Company (trade database): cedarwood oil texas",
+   "https://www.thegoodscentscompany.com/data/es1002952.html"
+  ],
+  [
+   "Eden Botanicals (seller): Cedarwood, Texas",
+   "https://edenbotanicals.com/cedarwood-texas.html"
+  ],
+  [
+   "Voyageur (supplier), safety data sheet: Cedarwood Essential Oil (Texas), 2018",
+   "https://cdn.shopify.com/s/files/1/2163/6633/files/Cedarwood-Texas-EO-SDS.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Species+ (CITES database): search for Juniperus",
+   "https://speciesplus.net/api/v1/auto_complete_taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Juniperus&visibility=speciesplus"
+  ],
+  [
+   "Cedarwood oils and their derivatives (2001), Perfumer & Flavorist 26",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/07/pf.PF_26_03_038_05.pdf"
+  ]
+ ],
+ "form": [
+  "زيت قلب الخشب المقطّر بالبخار",
+  "Steam-distilled oil of the heartwood"
+ ],
+ "layers": {
+  "top": [
+   "Arctander، خبير المواد العطرية، يوصف الزيت الخام بخشب حلو لطيف، وفيه دخان ولمسة قطران. [1] والقطران هو السائل الأسود اللي ريحته حطب محروق.",
+   "Arctander, an expert on perfume materials, describes the crude oil as pleasant sweet wood with smoke and a touch of tar. [1] Wood tar is the black liquid that smells of burnt wood."
+  ],
+  "heart": null,
+  "base": [
+   "كل ما نشف صار أحلى وأدفى مثل الصمغ العطري، ويثبت على ريحة خشب حلو. والزيت المكرّر دخانه أخف، وآخره ريحة براية القلم. [1]",
+   "As it dries the balsamic sweetness grows, warm like a scented resin, and it settles into an even, sweet wood. The refined oil is less smoky and ends on the smell of a pencil sharpener. [1]"
+  ]
+ },
+ "lasting": [
+  "392 ساعة، يعني أكثر من 16 يوم، حسب قاعدة بيانات The Good Scents Company، وما ذكرت كيف قاسوها. وفي نفس الصفحة بائع جرّبه على ورقة الشم وقال 16 ساعة. [5]",
+  "392 hours, more than 16 days, in The Good Scents Company database, which does not say how it was measured. On the same page a seller who tried it on a smelling strip says 16 hours. [5]"
+ ],
+ "part": {
+  "t": [
+   "قلب الخشب",
+   "The heartwood"
+  ],
+  "d": [
+   "الزيت يتجمع في الخشب الكثيف اللي وسط الجذع. ويزيد هالقلب كثافة وزيت لما تتعب الشجرة وتمر بظروف قاسية. [3]",
+   "The oil gathers in the dense wood at the centre of the trunk. This heart grows denser and oilier when the tree is under stress. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ثوجوبسين",
+    "cis-Thujopsene"
+   ],
+   "f": "C15H24",
+   "smiles": "CC1=CCC2(CCCC(C23C1C3)(C)C)C",
+   "d": [
+    "الأكثر كمية: من 36.2٪ إلى 39.8٪ في 4 عينات تجارية. [4]",
+    "The most abundant: 36.2% to 39.8% in 4 commercial samples. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 257.7,50.0 L 217.4,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 217.4,81.2 L 224.2,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 210.4,86.6 L 216.0,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 224.2,131.7 L 183.8,162.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 183.8,162.9 L 136.6,143.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 136.6,143.5 L 96.3,174.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 96.3,174.7 L 49.1,155.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 49.1,155.3 L 42.3,104.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 42.3,104.7 L 82.6,73.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 82.6,73.6 L 129.8,93.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 129.8,93.0 L 170.2,61.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 170.2,61.8 L 123.0,42.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-12' d='M 82.6,73.6 L 98.7,25.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-8 atom-13' d='M 82.6,73.6 L 44.9,39.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-4 atom-14' d='M 136.6,143.5 L 143.4,194.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-10 atom-1' d='M 170.2,61.8 L 217.4,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-9 atom-4' d='M 129.8,93.0 L 136.6,143.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-9' d='M 123.0,42.4 L 129.8,93.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 223.8,129.2 L 224.2,131.7 L 222.1,133.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.8,161.3 L 183.8,162.9 L 181.4,161.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 98.3,173.1 L 96.3,174.7 L 93.9,173.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 51.4,156.3 L 49.1,155.3 L 48.7,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 42.6,107.3 L 42.3,104.7 L 44.3,103.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.4,43.4 L 123.0,42.4 L 123.3,44.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "سيدرول",
+    "Cedrol"
+   ],
+   "f": "C15H26O",
+   "smiles": "CC1CCC2C13CCC(C(C3)C2(C)C)(C)O",
+   "d": [
+    "من 23.1٪ إلى 30.3٪ في نفس العينات. [4] وهو البلورات اللي تجمد في الزيت. وبلوراته التجارية ريحتها أرز حلو بلسمي فيه شي من الصندل. [12]",
+    "23.1% to 30.3% in the same samples. [4] It is the crystals that settle in the oil. Its commercial crystals smell of sweet, balsamic cedar with some sandalwood. [12]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 243.2,17.6 L 233.5,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 233.5,66.8 L 267.6,103.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 267.6,103.5 L 243.2,147.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 243.2,147.2 L 194.0,137.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 194.0,137.5 L 188.1,87.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 188.1,87.8 L 167.0,42.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 167.0,42.3 L 117.1,37.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 117.1,37.8 L 88.3,78.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 88.3,78.8 L 109.3,124.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 109.3,124.2 L 159.2,128.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 109.3,124.2 L 148.6,158.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 148.6,158.6 L 174.2,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 148.6,158.6 L 108.5,188.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-14' d='M 88.3,78.8 L 47.1,107.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-8 atom-15' d='M 88.3,78.8 L 61.1,51.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-5 atom-1' d='M 188.1,87.8 L 233.5,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-4' d='M 148.6,158.6 L 194.0,137.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-10 atom-5' d='M 159.2,128.8 L 188.1,87.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 265.9,101.7 L 267.6,103.5 L 266.4,105.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.4,145.1 L 243.2,147.2 L 240.7,146.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.1,44.6 L 167.0,42.3 L 164.5,42.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 119.6,38.0 L 117.1,37.8 L 115.7,39.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.7,128.5 L 159.2,128.8 L 160.6,126.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 32.4 36.2\nL 34.3 36.2\nL 34.3 42.3\nL 41.6 42.3\nL 41.6 36.2\nL 43.5 36.2\nL 43.5 50.4\nL 41.6 50.4\nL 41.6 43.9\nL 34.3 43.9\nL 34.3 50.4\nL 32.4 50.4\nL 32.4 36.2\n' fill='currentColor'/>\n<path class='atom-15' d='M 46.4 43.3\nQ 46.4 39.9, 48.1 38.0\nQ 49.8 36.1, 52.9 36.1\nQ 56.1 36.1, 57.8 38.0\nQ 59.5 39.9, 59.5 43.3\nQ 59.5 46.7, 57.7 48.7\nQ 56.0 50.6, 52.9 50.6\nQ 49.8 50.6, 48.1 48.7\nQ 46.4 46.8, 46.4 43.3\nM 52.9 49.0\nQ 55.1 49.0, 56.3 47.6\nQ 57.4 46.1, 57.4 43.3\nQ 57.4 40.5, 56.3 39.1\nQ 55.1 37.7, 52.9 37.7\nQ 50.8 37.7, 49.6 39.1\nQ 48.4 40.5, 48.4 43.3\nQ 48.4 46.2, 49.6 47.6\nQ 50.8 49.0, 52.9 49.0\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا سيدرين",
+    "alpha-Cedrene"
+   ],
+   "f": "C15H24",
+   "smiles": "CC1CCC2C13CC=C(C(C3)C2(C)C)C",
+   "d": [
+    "من 10.6٪ إلى 13.3٪ في نفس العينات. [4]",
+    "10.6% to 13.3% in the same samples. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 251.8,22.3 L 234.5,70.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 234.5,70.3 L 263.1,112.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 263.1,112.5 L 231.8,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 231.8,152.8 L 183.8,135.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 183.8,135.5 L 185.5,84.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 185.5,84.5 L 171.3,35.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 171.3,35.5 L 121.7,23.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 121.7,23.3 L 86.4,60.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 124.2,31.8 L 95.0,62.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 86.4,60.1 L 100.6,109.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 100.6,109.1 L 150.1,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 100.6,109.1 L 134.9,149.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 134.9,149.7 L 154.1,196.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 134.9,149.7 L 89.9,173.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-14' d='M 86.4,60.1 L 36.9,47.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-5 atom-1' d='M 185.5,84.5 L 234.5,70.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-11 atom-4' d='M 134.9,149.7 L 183.8,135.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-10 atom-5' d='M 150.1,121.3 L 185.5,84.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 261.7,110.4 L 263.1,112.5 L 261.5,114.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 233.4,150.7 L 231.8,152.8 L 229.4,151.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.0,38.0 L 171.3,35.5 L 168.8,34.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 124.2,23.9 L 121.7,23.3 L 120.0,25.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.7,120.7 L 150.1,121.3 L 151.9,119.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "هذي الأكثر كمية، مو بالضرورة الأقوى ريحة، لأننا ما لقينا دراسة تحدد أي مادة نشمها أكثر في هالزيت. وScenTree تقول إن السيدرول فيه أقل من الأرز الفرجيني، [2] وعينات المقال العلمي اللي أخذنا منه النسب تقول العكس. [4]",
+  "These are the most abundant, not necessarily the strongest smelling, as we found no study showing which compound we smell most in this oil. ScenTree says it holds less cedrol than Virginia cedar, [2] while the samples in the scientific paper we took these figures from say the opposite. [4]"
+ ],
+ "price": {
+  "fig": "$150.25",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو الخشب. وهو لعبوة الكيلو في متجر Eden Botanicals الأمريكي، والصفحة ما تذكر الضريبة. يعني قرابة 563 ريال، حسبناها. [6]",
+   "The price of the oil, not the wood. List price of a 1 kg pack at Eden Botanicals in the USA; the page does not mention tax. That is about 563 riyals by our sum. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. الزيت الصافي ممكن يقتل إذا انبلع ودخل مجرى التنفس، حسب نشرة السلامة عند المورّد Voyageur. [7]\nوالنشرة نفسها تصنّفه مهيّج خفيف للجلد، وسام جدًا للأحياء المائية وأثره يطول. رموزها: H304 وH316 وH400 وH410. [7]\nIFRA: ما لقينا معيار باسم الزيت في التعديل 51. لكن السيدرين اللي فيه له حد: 1.5٪ من العطر الجاهز (الفئة 4)، وسببه حساسية الجلد. والسيدرين اللي يجي من هالزيت داخل في الحساب. [8]\nالاتحاد الأوروبي: ما لقينا هالزيت باسمه ولا برقمه في اللائحة 1223/2009. الموجود في الملحق الثالث زيت الأرز الفرجيني، وهو مادة ثانية. [9]\nهيئة الغذاء والدواء السعودية: ما لقيناه في قوائم المحظور والمقيّد اللي قريناها في 22 ديسمبر 2026، وثلاث صفحات منها ما انفتحت معنا. [10]\nCITES: ما لقينا هالنوع في قاعدة Species+ بتاريخ 23 ديسمبر 2026. [11]",
+  "These lines concern perfume and cosmetics. The undiluted oil may be fatal if swallowed and it enters the airways, says the safety sheet of the supplier Voyageur. [7]\nThe same sheet classes it as a mild skin irritant and as very toxic to aquatic life with long-lasting effects. Its codes: H304, H316, H400 and H410. [7]\nIFRA: we found no standard under the name of the oil in the 51st Amendment. The cedrene in it, however, has a limit: 1.5% of the finished perfume (category 4), set because of skin sensitisation. The cedrene in the oil counts towards it. [8]\nEuropean Union: we did not find this oil by name or number in Regulation 1223/2009. What Annex III lists is Virginia cedar oil, a different material. [9]\nSaudi Food and Drug Authority: we did not find it in the prohibited and restricted lists as read on 22 December 2026; three of their pages did not open. [10]\nCITES: we did not find this species in the Species+ database on 23 December 2026. [11]"
+ ]
+}
