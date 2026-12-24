@@ -3950,16 +3950,16 @@
    "https://sunnah.com/bukhari/28/13"
   ],
   "cit_dor": [
-   "Dorar encyclopaedia of hadith: commentary on the hadith of the sanctity of Makkah",
-   "https://dorar.net/hadith/sharh/25823"
+   "Dorar hadith encyclopedia: Sahih al-Bukhari 5427 (in Arabic)",
+   "https://dorar.net/h/2ap1PhFa"
   ],
   "cit_bur": [
    "Burckhardt, Travels in Arabia (1829): list of places in Makkah, p. 468",
    "https://www.gutenberg.org/cache/epub/9457/pg9457-images.html"
   ],
   "cit_pie": [
-   "Piesse, The Art of Perfumery (1857): Citronella; Honey Soap",
-   "https://gutenberg.org/files/16378/16378-h/16378-h.htm"
+   "Piesse, The Art of Perfumery (1857): Cedrat",
+   "https://www.gutenberg.org/cache/epub/16378/pg16378.txt"
   ],
   "cit_ask": [
    "Askinson, Perfumes and their Preparation (1892): Kiss me Quick, p. 180",
@@ -3974,8 +3974,8 @@
    "https://www.perfumerflavorist.com/fragrance/ingredients/article/22911415/indesso-aroma-pt-natural-citronellol-from-java-citronella-oil"
   ],
   "cit_gil": [
-   "Gildemeister, The Volatile Oils, vol. 2: Ceylon Citronella Oil",
-   "https://www.chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol2/129-Ceylon-Citronella-Oil.html"
+   "Gildemeister and Hoffmann, The Volatile Oils (1900), p. 477: Oil of Cedro",
+   "https://archive.org/download/volatileoils00gild/volatileoils00gild_djvu.txt"
   ],
   "cit_gil2": [
    "Gildemeister, The Volatile Oils, vol. 2: Ceylon Citronella Oil, part 2",
@@ -12128,6 +12128,902 @@
   "cst_mw": [
    "Merriam-Webster: castor oil",
    "https://www.merriam-webster.com/medical/castor+oil"
+  ],
+  "cit_kew": [
+   "Kew, World Checklist of Vascular Plants, on GBIF: Citrus medica",
+   "https://www.gbif.org/species/207774873"
+  ],
+  "cit_sc": [
+   "ScenTree (perfumery database): Citron oil",
+   "https://www.scentree.co/en/Citron_oil.html"
+  ],
+  "cit_law": [
+   "Lawrence (2015), Progress in Essential Oils: Citron Oil, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2015/01/pf.PF_40_01_047_07.pdf"
+  ],
+  "cit_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960), p. 112: Cedrat Oil",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  "cit_eqt": [
+   "Al-Eqtisadiah newspaper (January 2024): the citron of Wadi ad-Dawasir (in Arabic)",
+   "https://www.aleqt.com/2024/01/19/article_2693321.html"
+  ],
+  "cit_jaz": [
+   "Al-Jazirah newspaper (January 2025): Al-Hariq citrus festival (in Arabic)",
+   "https://www.al-jazirah.com/2025/20250106/ln9.htm"
+  ],
+  "cit_suy": [
+   "Al-Suyuti, Maqamat: the citron (in Arabic), Shamela library",
+   "https://shamela.ws/book/28112/28"
+  ],
+  "cit_nuw": [
+   "Al-Nuwayri, Nihayat al-Arab, vol. 11, p. 179: the citron (in Arabic), Shamela library",
+   "https://shamela.ws/book/10283/3808"
+  ],
+  "cit_lex": [
+   "Classical Arabic dictionaries, root ترج, at The Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%AA%D8%B1%D8%AC/"
+  ],
+  "cit_mun": [
+   "Al-Munawi, book on plants, p. 18, quoting al-Mas'udi (in Arabic)",
+   "https://ablibrary.net/book_content/9964/18"
+  ],
+  "cit_curk": [
+   "Curk et al. (2016), Phylogenetic origin of limes and lemons, Annals of Botany (abstract)",
+   "https://doi.org/10.1093/aob/mcw005"
+  ],
+  "cit_med": [
+   "Citrus medica and clementine essential oils (2023 review), Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10005512"
+  ],
+  "cit_gue": [
+   "Guerlain: Eau de Fleurs de Cédrat",
+   "https://www.guerlain.com/uk/en-uk/p/les-colognes-eau-de-fleurs-de-cedrat---eau-de-cologne-P027211.html"
+  ],
+  "cit_man": [
+   "Bloomingdale's UAE (seller): Mancera Cedrat Boise",
+   "https://bloomingdales.ae/mancera-cedrat-boise-eau-de-parfum-BEA205016327.html"
+  ],
+  "kl_kew": [
+   "Kew, World Checklist of Vascular Plants, at GBIF: Citrus hystrix",
+   "https://www.gbif.org/species/207776021"
+  ],
+  "kl_ucr": [
+   "University of California, Riverside, Citrus Variety Collection: Citrus hystrix",
+   "https://citrusvariety.ucr.edu/crc2454"
+  ],
+  "kl_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Combava Petitgrain Oil",
+   "https://arctanderonline.com/material/ARC-0129"
+  ],
+  "kl_bio": [
+   "Biolandes (supplier of perfumery naturals): Combava",
+   "https://www.biolandes.com/en/product/combava"
+  ],
+  "kl_vil": [
+   "Wisetkomolmat et al. (2021), detergent plants of northern Thailand, Saudi Journal of Biological Sciences 28",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117162"
+  ],
+  "kl_oil": [
+   "Leaf oils of four citrus trees compared, Plants 12 (2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9823843"
+  ],
+  "kl_dry": [
+   "Farooq et al. (2018), drying of kaffir lime leaves, Annals of the University Dunarea de Jos of Galati, Food Technology 42",
+   "https://gup.ugal.ro/ugaljournals/index.php/food/article/download/1132/954"
+  ],
+  "kl_heat": [
+   "Thailand Research Fund project MRG4880192 (abstract): heat and the aroma of lemongrass and kaffir lime leaves",
+   "https://elibrary.tsri.or.th/fullP/MRG4880192/MRG4880192_abstract.pdf"
+  ],
+  "kl_ng": [
+   "National Geographic, The Plate (2014): the name of the lime",
+   "https://www.nationalgeographic.com/culture/article/a-food-has-an-historic-objectionable-name-should-we-change-it"
+  ],
+  "kl_sbs": [
+   "SBS Food (Australia, 2021): Why people now call this lime by its Thai name",
+   "https://www.sbs.com.au/food/article/why-people-now-call-this-lime-by-its-thai-name/w3grurzpp"
+  ],
+  "kl_ms": [
+   "مشتلي، متجر نباتات سعودي: شجرة ليمون الكفير (Mshtly, Saudi plant shop: makrut lime tree)",
+   "https://www.mshtly.com/product/%D8%B4%D8%AC%D8%B1%D8%A9-%D9%84%D9%8A%D9%85%D9%88%D9%86-%D8%A7%D9%84%D9%83%D9%81%D9%8A%D8%B1-citrus-hystrix"
+  ],
+  "kl_curk": [
+   "Curk et al. (2016), the origin of limes and lemons, Annals of Botany 117 (abstract)",
+   "https://doi.org/10.1093/aob/mcw005"
+  ],
+  "kl_inq": [
+   "Philippine Daily Inquirer (2018): the city of Cabuyao",
+   "https://newsinfo.inquirer.net/989913/this-weeks-milestones-may-13-19-2018"
+  ],
+  "kl_skin": [
+   "Koh and Ong (1999), skin reaction to Citrus hystrix used as a folk remedy, British Journal of Dermatology (abstract)",
+   "https://doi.org/10.1046/j.1365-2133.1999.02782.x"
+  ],
+  "kl_st": [
+   "StuartXchange (Philippine plant reference): Kabuyaw, Citrus hystrix",
+   "https://stuartxchange.com/Kabuyaw"
+  ],
+  "kl_ppa": [
+   "Première Peau (perfume house), Arabic glossary: makrut lime",
+   "https://premierepeau.com/ar/pages/glossary-terms/kaffir-lime"
+  ],
+  "sto_kew": [
+   "Kew's World Checklist of Vascular Plants, on GBIF: range of Lavandula stoechas",
+   "https://api.gbif.org/v1/species/207254234/distributions?limit=200"
+  ],
+  "sto_kwd": [
+   "Kew, Plants of the World Online: Lavandula dentata, general information",
+   "https://powo.science.kew.org/taxon/449031-1/general-information"
+  ],
+  "sto_taj": [
+   "Taj al-Arus and al-Qamus al-Muhit, entry ضرم, on The Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D8%B6%D8%B1%D9%85/"
+  ],
+  "sto_eqt": [
+   "Al-Eqtisadiah (2020): the honeys of Al-Baha (Arabic)",
+   "https://www.aleqt.com/2020/07/08/article_1870051.html"
+  ],
+  "sto_sla": [
+   "Sada newspaper (April 2025): a lavender farm in Taif (Arabic)",
+   "https://slaati.com/2025/04/22/p2671382.html"
+  ],
+  "sto_psy": [
+   "Eisner and Meinwald (1982), Defensive Spray Mechanism of a Silphid Beetle, Psyche",
+   "https://archive.org/download/biostor-175519/biostor-175519.pdf"
+  ],
+  "sto_mdp": [
+   "Márquez-García et al. (2025), Lavandula stoechas subsp. luisieri: essential oil in wild populations, Plants",
+   "https://doi.org/10.3390/plants14223435"
+  ],
+  "sto_tis": [
+   "Tisserand Institute: Seville Lavender Oil",
+   "https://tisserandinstitute.org/seville-lavender/"
+  ],
+  "sto_lev": [
+   "Levi-Zada et al. (2019), Sex Pheromone of the Spherical Mealybug, Journal of Chemical Ecology (abstract)",
+   "https://doi.org/10.1007/s10886-019-01075-3"
+  ],
+  "sto_her": [
+   "Herrera (1997), The role of colored accessory bracts in Lavandula stoechas (abstract)",
+   "https://agris.fao.org/search/en/records/6765392b50e69ae8183882c3"
+  ],
+  "sto_rhs": [
+   "Royal Horticultural Society: Lavandula stoechas",
+   "https://www.rhs.org.uk/plants/24039/lavandula-stoechas/details"
+  ],
+  "sto_por": [
+   "Portugal Resident: Lavender's blue, dilly dilly",
+   "https://www.portugalresident.com/lavenders-blue-dilly-dilly-lavenders-green/"
+  ],
+  "sto_gri": [
+   "Grieve, A Modern Herbal: Lavenders",
+   "https://www.botanical.com/botanical/mgmh/l/lavend13.html"
+  ],
+  "sto_phg": [
+   "Flückiger and Hanbury, Pharmacographia: Lavandula stoechas",
+   "https://www.gutenberg.org/ebooks/67691"
+  ],
+  "sto_flo": [
+   "Florihana (producer and seller): Lavender Stoechas Organic Essential Oil",
+   "https://www.florihana.com/en/essential-oils/478-lavender-stoechas-organic.html"
+  ],
+  "sto_edn": [
+   "Eden Botanicals (seller): Lavender, Seville, Organic EO",
+   "https://www.edenbotanicals.com/lavender-seville-organic.html"
+  ],
+  "sto_tgs": [
+   "The Good Scents Company: lavandula stoechas oil",
+   "https://www.thegoodscentscompany.com/data/es1010381.html"
+  ],
+  "sto_gdm": [
+   "Denyse Beaulieu, Grain de Musc (2012): the story of Séville à l'aube",
+   "https://graindemusc.blogspot.com/2012/02/perfume-lover-and-seville-laube-story.html"
+  ],
+  "lau_gre": [
+   "Greenish, A Text Book of Materia Medica: Laurel Leaves (Folia Lauri)",
+   "https://chestofbooks.com/health/materia-medica-drugs/Textbook-Materia-Medica/Laurel-Leaves-Folia-Lauri.html"
+  ],
+  "lau_sc": [
+   "ScenTree (perfumery database): Laurel leaf oil",
+   "https://www.scentree.co/en/Laurel_leaf_oil.html"
+  ],
+  "lau_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Laurel Leaf Oil",
+   "https://arctanderonline.com/material/ARC-0260"
+  ],
+  "lau_pla": [
+   "Which Bay Leaf is in Your Spice Rack? (2017), Planta Medica (abstract)",
+   "https://doi.org/10.1055/s-0043-103963"
+  ],
+  "lau_nah": [
+   "Nahdi Pharmacy, Saudi Arabia: Aleppo soap with olive and laurel oil",
+   "https://www.nahdionline.com/ar-sa/najel-natural-aleppo-soap-olive-bay-laurel-oils-12-blo-100g/pdp/101792633"
+  ],
+  "lau_une": [
+   "UNESCO: Craftsmanship of Aleppo Ghar soap, inscribed in 2024",
+   "https://ich.unesco.org/en/RL/craftsmanship-of-aleppo-ghar-soap-02132"
+  ],
+  "lau_syh": [
+   "Syrian Heritage Archive: The Classic Soap of Aleppo and its Production",
+   "https://syrian-heritage.org/the-classic-soap-of-aleppo-and-its-production"
+  ],
+  "lau_rev": [
+   "A Review of the Botany and Volatile Composition of Laurus nobilis (2022), Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9100900"
+  ],
+  "lau_ghw": [
+   "Arabic Lexicon, root غور: Ibn Sida's Al-Muhkam, Lisan al-Arab, Dozy",
+   "https://arabiclexicon.hawramani.com/%D8%BA%D9%88%D8%B1"
+  ],
+  "lau_hnd": [
+   "Arabic Lexicon, root هند: Lisan al-Arab",
+   "https://arabiclexicon.hawramani.com/%D9%87%D9%86%D8%AF"
+  ],
+  "lau_mon": [
+   "Seasonal Variation of Bay Laurel Oil from Montenegro (2026), Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030269"
+  ],
+  "lau_dry": [
+   "Effect of drying method on the volatiles in bay leaf (2002), J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/jf011573d"
+  ],
+  "lau_pli": [
+   "Pliny, Natural History, book 15, chapter 40 (Bostock and Riley translation)",
+   "https://www.gutenberg.org/cache/epub/59131/pg59131.txt"
+  ],
+  "lau_osm": [
+   "Osmoz (perfume guide): Invictus, Paco Rabanne",
+   "https://www.osmoz.com/perfumes/paco-rabanne/7207/invictus"
+  ],
+  "lau_dam": [
+   "Arab Academy of Damascus: dictionary of medicinal plant names (PDF), entries 37, 1063, 1168, p. 10, 136, 148",
+   "https://www.arabacademy-sy.org/uploads/academy_publication/books/medplants-dic.pdf"
+  ],
+  "lau_her": [
+   "Hermitage Oils (seller): Laurel Leaf Essential Oil",
+   "https://hermitageoils.com/product/laurel-leaf-essential-oil/"
+  ],
+  "lau_asw": [
+   "Asharq Al-Awsat: bay leaves (Arabic)",
+   "https://aawsat.com/node/1088366"
+  ],
+  "pac_ar": [
+   "Arctander (1969), Perfume and Flavor Chemicals, entry 2470",
+   "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+  ],
+  "pac_sc": [
+   "ScenTree (perfumery database): Phenyl acetaldehyde",
+   "https://www.scentree.co/en/Phenyl_acetaldehyde.html"
+  ],
+  "pac_pp": [
+   "Première Peau (perfume house), glossary: Phenylacetaldehyde",
+   "https://premierepeau.com/pages/glossary-terms/phenylacetaldehyde"
+  ],
+  "pac_ppa": [
+   "Première Peau (perfume house), Arabic glossary: Phenylacetaldehyde",
+   "https://premierepeau.com/ar/pages/glossary-terms/phenylacetaldehyde"
+  ],
+  "pac_ni": [
+   "NIST Chemistry WebBook: Phenylacetaldehyde",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C122781"
+  ],
+  "pac_ya": [
+   "Arab News (2024): Yanbu Flower and Garden Festival",
+   "https://www.arabnews.pk/node/2467566"
+  ],
+  "pac_pe": [
+   "Verdonk et al. (2003), Regulation of floral scent production in petunia, Phytochemistry (abstract)",
+   "https://doi.org/10.1016/s0031-9422(02)00707-0"
+  ],
+  "pac_od": [
+   "Verdonk et al. (2005), ODORANT1 regulates fragrance biosynthesis in petunia flowers, The Plant Cell (abstract)",
+   "https://doi.org/10.1105/tpc.104.028837"
+  ],
+  "pac_kl": [
+   "Klahre et al. (2011), Pollinator choice in Petunia, Current Biology (abstract)",
+   "https://doi.org/10.1016/j.cub.2011.03.059"
+  ],
+  "pac_te": [
+   "Zhang et al. (2025), honey-like aroma in honey-scented black tea, Food Chemistry (abstract)",
+   "https://doi.org/10.1016/j.foodchem.2025.146023"
+  ],
+  "pac_fe": [
+   "Zhou et al. (2023), fermentation levels and key aroma substances of Congou black tea, J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/acs.jafc.3c02813"
+  ],
+  "pac_th": [
+   "Alissandrakis et al. (2007), volatile composition of thyme honeys from Greece, J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/jf071442y"
+  ],
+  "pac_co": [
+   "Frauendorfer and Schieberle (2008), key aroma compounds of Criollo cocoa beans during roasting, J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/jf802098f"
+  ],
+  "pac_be": [
+   "Knauer and Schiestl (2015), Bees use honest floral signals as indicators of reward, Ecology Letters (abstract)",
+   "https://doi.org/10.1111/ele.12386"
+  ],
+  "pac_mo": [
+   "Landolt et al. (2013), Interaction of acetic acid and phenylacetaldehyde as attractants for moths, Pest Management Science (abstract)",
+   "https://doi.org/10.1002/ps.3381"
+  ],
+  "pac_ch": [
+   "Olsson et al. (2006), flour moth and volatiles from chocolate products, Entomologia Experimentalis et Applicata (abstract)",
+   "https://doi.org/10.1111/j.1570-7458.2006.00401.x"
+  ],
+  "pac_an": [
+   "Anonis (1985), Hyacinth in Perfumery, Perfumer & Flavorist 10",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8540.pdf"
+  ],
+  "pac_ro": [
+   "Sakai et al. (2007), Production of 2-phenylethanol in roses, Biosci. Biotechnol. Biochem. (abstract)",
+   "https://doi.org/10.1271/bbb.70090"
+  ],
+  "pac_gi": [
+   "Gildemeister, The Volatile Oils, vol. 1: Phenylacetic aldehyde",
+   "https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol1/Phenylacetic-aldehyde.html"
+  ],
+  "pac_pa": [
+   "Parry (1922), The Chemistry of Essential Oils and Artificial Perfumes, vol. 2, p. 194",
+   "https://cdn.shopify.com/s/files/1/1221/4102/files/the_chemistry_of_essential_oils_and_artificial_perfumes_ii_1.pdf"
+  ],
+  "pac_fr": [
+   "Fraterworks (seller): Phenyl Acetaldehyde 50% PEA",
+   "https://fraterworks.com/products/phenyl-acetic-aldehyde"
+  ],
+  "pac_si": [
+   "Sigma-Aldrich (seller): Phenylacetaldehyde W287407",
+   "https://www.sigmaaldrich.com/US/en/product/aldrich/w287407"
+  ],
+  "btan_kew": [
+   "Kew, Plants of the World Online: Vogtia annua (synonym Tanacetum annuum)",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117949-1"
+  ],
+  "btan_tds": [
+   "Biolandes (2019), technical data sheet: Blue tansy oil",
+   "https://perfumersupplyhouse.com/wp-content/uploads/2018/10/Blue-Tansy-TDS-0619.pdf"
+  ],
+  "btan_mal": [
+   "Malagassi (producer in Morocco): Blue Tansy",
+   "https://www.malagassi.com/products/blue-tansy"
+  ],
+  "btan_ett": [
+   "Ettakifi et al. (2023), blue tansy oil and extracts against the fungus of date palm Bayoud disease, Antibiotics",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10526058"
+  ],
+  "btan_pp": [
+   "PREMIEREPEAU (perfume house), Perfumery Glossary: Blue Tansy",
+   "https://premierepeau.com/pages/glossary-terms/blue-tansy"
+  ],
+  "btan_bio": [
+   "Biolandes (producer of perfumery materials): Blue tansy",
+   "https://www.biolandes.com/en/product/blue-tansy-3"
+  ],
+  "btan_nic": [
+   "niche.sa (Saudi shop): Oud Silk Mood by Maison Francis Kurkdjian",
+   "https://niche.sa/%D9%85%D8%A7%D9%8A%D8%B2%D9%88%D9%86-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%8A%D8%B3-%D9%83%D8%B1%D9%83%D8%AF%D8%AC%D9%8A%D8%A7%D9%86-%D8%B9%D9%88%D8%AF-%D9%85%D9%88%D8%AF-%D8%B3%D9%84%D9%8A%D9%83"
+  ],
+  "btan_yud": [
+   "Matvey Yudov (2020), What Kind Of Chamomile Is Used In Perfumery?, Fragrantica",
+   "https://www.fragrantica.com/news/What-Kind-Of-Chamomile-Is-Used-In-Perfumery-13658.html"
+  ],
+  "btan_mfk": [
+   "Maison Francis Kurkdjian: OUD silk mood",
+   "https://www.franciskurkdjian.com/int-en/p/oud-silk-mood-extrait-de-parfum-RA141722.html"
+  ],
+  "btan_par": [
+   "Parfumo (fragrance database): the note Blue tansy",
+   "https://www.parfumo.com/Fragrance_Note/blue-tansy"
+  ],
+  "btan_ede": [
+   "Eden Botanicals (seller): Tansy, Blue EO",
+   "https://www.edenbotanicals.com/tansy-blue.html"
+  ],
+  "btan_lan": [
+   "Landema (producer in Morocco): huile essentielle de tanaisie bleue",
+   "https://landema.com/nos-extraits/huile-essentielle-tanaisie-bleue"
+  ],
+  "btan_gre": [
+   "Greche et al. (1999), Composition of Tanacetum annuum L. oil from Morocco, Journal of Essential Oil Research (abstract, FAO AGRIS)",
+   "https://agris.fao.org/search/en/records/65df82880f3e94b9e5d94758"
+  ],
+  "btan_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tansy Oil",
+   "https://arctanderonline.com/material/ARC-0477"
+  ],
+  "btan_fra": [
+   "Fraterworks (seller): Blue Tansy Oil",
+   "https://fraterworks.com/products/blue-tansy-oil"
+  ],
+  "btan_fda": [
+   "US Food and Drug Administration: Aromatherapy",
+   "https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy"
+  ],
+  "btan_bpg": [
+   "Bio Pro Green (producer in Casablanca): Moroccan blue tansy oil, Arabic page",
+   "https://bioprogreen.com/%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A/"
+  ],
+  "yar_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Milfoil, p. 302",
+   "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+  ],
+  "yar_kew": [
+   "Kew, Plants of the World Online: Achillea millefolium",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2294-2"
+  ],
+  "yar_qay": [
+   "Kew, Plants of the World Online: Achillea fragrantissima",
+   "https://powo.science.kew.org/taxon/173984-1"
+  ],
+  "yar_jaz": [
+   "Al-Jazirah newspaper (24 September 2002): Al-Qaisumah",
+   "https://www.al-jazirah.com/2002/20020924/hv1.htm"
+  ],
+  "yar_maan": [
+   "Dr Othman Sharkas, Birzeit University, in MA'AN's Afaq magazine (2014): Qaysum",
+   "https://www.maan-ctr.org/magazine/article/339/"
+  ],
+  "yar_dic": [
+   "Classical Arabic dictionaries, root q-s-m: Al-Muhkam (Ibn Sida) and Asas al-Balagha (Al-Zamakhshari)",
+   "https://arabiclexicon.hawramani.com/قصم/"
+  ],
+  "yar_nem": [
+   "Németh (2005), Essential oil composition of species in the genus Achillea (abstract)",
+   "https://doi.org/10.1080/10412905.2005.9698978"
+  ],
+  "yar_chem": [
+   "Chamazulene from Artemisia selengensis (2026), ACS Omega (abstract)",
+   "https://doi.org/10.1021/acsomega.6c00287"
+  ],
+  "yar_est": [
+   "Orav et al. (2001), Achillea millefolium oil from Estonia (abstract)",
+   "https://doi.org/10.1080/10412905.2001.9699697"
+  ],
+  "yar_srb": [
+   "Oils of Achillea collina and A. pannonica from Serbia, Molecules",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6245173/"
+  ],
+  "yar_kon": [
+   "Konarska et al. (2023), Herb and flowers of Achillea millefolium, Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10708006/"
+  ],
+  "yar_chi": [
+   "Chimia (1996): 60 years of the azulene formula (abstract)",
+   "https://www.chimia.ch/chimia/article/view/1996_489"
+  ],
+  "yar_pie": [
+   "G. W. Septimus Piesse, The Art of Perfumery, Project Gutenberg",
+   "https://gutenberg.org/cache/epub/16378/pg16378.txt"
+  ],
+  "yar_star": [
+   "De Groof, Gwinner et al. (2010), smell in European starlings, PLoS ONE",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3002280/"
+  ],
+  "yar_code": [
+   "Codeoils (supplier): Yarrow EO0190",
+   "https://www.codeoils.com/en/products/achillee"
+  ],
+  "yar_eden": [
+   "Eden Botanicals (seller): Yarrow, Blue, Organic",
+   "https://www.edenbotanicals.com/yarrow-blue-organic.html"
+  ],
+  "yar_fra": [
+   "Fragrantica: Yarrow in the Forest and in Perfume",
+   "https://www.fragrantica.com/news/Yarrow-in-the-Forest-and-in-Perfume-20614.html"
+  ],
+  "yar_pp": [
+   "Premiere Peau (perfume house): Yarrow in Perfumery",
+   "https://premierepeau.com/pages/glossary-terms/yarrow"
+  ],
+  "yar_brk": [
+   "Break et al. (2025), Achillea fragrantissima oil from Hail (abstract)",
+   "https://doi.org/10.1016/j.jep.2025.120201"
+  ],
+  "yar_gue": [
+   "Guetat et al. (2025), Achillea fragrantissima oils by altitude (abstract)",
+   "https://doi.org/10.1080/14786419.2025.2577779"
+  ],
+  "yar_far": [
+   "Farouk et al. (2019), Achillea fragrantissima from Madinah and Egypt (abstract)",
+   "https://doi.org/10.1080/10942912.2019.1588901"
+  ],
+  "yar_jo": [
+   "Jo Malone London press release (March 2019): Wild Flowers & Weeds",
+   "https://cdn.uc.assets.prezly.com/f4cec6fd-ac70-46e7-9f44-614b82663625/-/inline/no/Jo%20Malone_Brit%20Collection_WF%26W_BE_Eng.pdf"
+  ],
+  "yar_tgsc": [
+   "The Good Scents Company: yarrow oil",
+   "https://www.thegoodscentscompany.com/data/es1051841.html"
+  ],
+  "par_sc": [
+   "ScenTree (perfumery database): Parsley seed oil",
+   "https://www.scentree.co/en/Parsley_seed_oil.html"
+  ],
+  "par_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Parsley Seed Oil",
+   "https://arctanderonline.com/material/ARC-0394"
+  ],
+  "par_leaf": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Parsley Herb Oil",
+   "https://arctanderonline.com/material/ARC-0393"
+  ],
+  "par_kew": [
+   "Kew, Plants of the World Online: Petroselinum crispum",
+   "https://powo.science.kew.org/taxon/60442790-2"
+  ],
+  "par_katz": [
+   "Gernot Katzer's Spice Pages: Parsley",
+   "http://gernot-katzers-spice-pages.com/engl/Petr_cri.html"
+  ],
+  "par_khj": [
+   "Foudah et al. (2022), oil of parsley leaves from Al-Kharj, Molecules",
+   "https://doi.org/10.3390/molecules27030934"
+  ],
+  "par_gild": [
+   "Gildemeister and Hoffmann, The Volatile Oils (English edition, 1900), pp. 547-549",
+   "https://archive.org/stream/volatileoils00gild/volatileoils00gild_djvu.txt"
+  ],
+  "par_mad": [
+   "Farouk et al. (2017), aroma of parsley from Saudi Arabia and Egypt, International Journal of Food Properties (abstract)",
+   "https://doi.org/10.1080/10942912.2017.1381707"
+  ],
+  "par_ahdb": [
+   "AHDB (UK farming board), factsheet: Optimising flavour in parsley",
+   "https://projectblue.blob.core.windows.net/media/Default/Imported%20Publication%20Docs/AHDB%20Horticulture%20/HerbFlavourFactsheet_PARSLEY_2018_09_19_WEB.pdf"
+  ],
+  "par_dozy": [
+   "Dozy, Supplément aux dictionnaires arabes (19th century), Arabic translation, at the Arabic Lexicon: مقدونس",
+   "https://arabiclexicon.hawramani.com/%D9%85%D9%82%D8%AF%D9%88%D9%86%D8%B3/"
+  ],
+  "par_pliny": [
+   "Pliny, Natural History, books 19 and 20, Bostock and Riley translation (Project Gutenberg)",
+   "https://www.gutenberg.org/cache/epub/61113/pg61113.txt"
+  ],
+  "par_buly": [
+   "Officine Universelle Buly: Oriental Watercress and Sardinian Parsley",
+   "https://buly1803.com/en/collections/cresson-d-orient-et-persil-de-sardaigne"
+  ],
+  "par_dem": [
+   "Demeter Fragrance: Parsley Shower Gel",
+   "https://demeterfragrance.com/products/parsley-shower-gel"
+  ],
+  "par_bio": [
+   "Biolandes (supplier): Parsley",
+   "https://biolandes.com/en/product/parsley-2/"
+  ],
+  "sic_iff": [
+   "IFF LMR (perfumery house): Pepper Sichuan CO2 extract",
+   "https://www.iff.com/scent/lmr-compendium/pepper-sichuan-co2-extract/"
+  ],
+  "sic_ifft": [
+   "IFF LMR (perfumery house): Timur Pepper CO2 extract",
+   "https://www.iff.com/scent/lmr-compendium/timur-pepper-co2-ext/"
+  ],
+  "sic_rob": [
+   "Robertet (perfumery house): Sichuan pepper absolute CO2 extract",
+   "https://matieres-premieres.robertet.com/sichuan-pepper-absolute-co2-extract"
+  ],
+  "sic_dsm": [
+   "dsm-firmenich (perfumery house): Pepper Sichuan SFE 974611",
+   "https://studio.dsm-firmenich.com/product/pepper-sichuan-sfe-pe-974611"
+  ],
+  "sic_dior": [
+   "Dior (perfume house): Discover the Sauvage universe",
+   "https://dior.com/en_int/beauty/fragrance/dlp-discover-the-sauvage-universe.html"
+  ],
+  "sic_kew": [
+   "Kew, Plants of the World Online: Zanthoxylum bungeanum var. bungeanum",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77225399-1"
+  ],
+  "sic_kat": [
+   "Gernot Katzer's Spice Pages: Sichuan pepper",
+   "http://gernot-katzers-spice-pages.com/engl/Zant_pip.html"
+  ],
+  "sic_hag": [
+   "Hagura, Barber and Haggard (2013), Food vibrations, Proceedings of the Royal Society B (abstract)",
+   "https://doi.org/10.1098/rspb.2013.1680"
+  ],
+  "sic_han": [
+   "Seasonal changes of volatile compounds in Zanthoxylum bungeanum 'Hanyuan' fruit, BMC Plant Biology (2025)",
+   "https://link.springer.com/article/10.1186/s12870-025-07878-9"
+  ],
+  "sic_hot": [
+   "Li et al. (2025), odorants of Sichuan pepper varieties, Foods",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11854310/"
+  ],
+  "sic_tim": [
+   "Cicchetti et al. (2017), odour-active compounds in Timur from Nepal (abstract, FAO AGRIS)",
+   "https://agris.fao.org/search/ru/records/65df57e77c7033e84bed813d"
+  ],
+  "sic_gold": [
+   "Goldthread, South China Morning Post (2019): Sichuan peppercorns in the U.S.",
+   "https://www.goldthread2.com/food/sichuan-peppercorns-united-states-regulations/article/3034007"
+  ],
+  "sic_nyt": [
+   "The New York Times (2005), reprinted by La Tienda: Sichuan's signature is now legal again",
+   "https://tienda.com/press/the-new-york-times-sichuans-signature-is-now-legal-again"
+  ],
+  "sic_duke": [
+   "Duke Kunshan University: Jiaofang, room of spices (2024)",
+   "https://sites.duke.edu/destinyofrebirth/?p=403"
+  ],
+  "sic_tomb": [
+   "Sheng et al. (2020), Some like it hot: Sichuan pepper in a Chu tomb (abstract)",
+   "https://link.springer.com/10.1007/s12520-020-01201-3"
+  ],
+  "sic_sih": [
+   "الجوهري، الصحاح، مادة فغر (The Arabic Lexicon)",
+   "https://arabiclexicon.hawramani.com/فغر/"
+  ],
+  "sic_sina": [
+   "ابن سينا، القانون في الطب، الكتاب الثاني: فاغره (Arabic and Latin Corpus, Würzburg)",
+   "https://www.arabic-latin-corpus.philosophie.uni-wuerzburg.de/text/Avic_Canon_ar_2.xhtml"
+  ],
+  "sic_mw": [
+   "Merriam-Webster: Fagara",
+   "https://www.merriam-webster.com/dictionary/Fagara"
+  ],
+  "sic_yab": [
+   "Yabaneez (shop in Jeddah and Riyadh): فلفل سيشوان اخضر حب",
+   "https://yabaneez.com/products/%D9%81%D9%84%D9%81%D9%84-%D8%B3%D9%8A%D8%B4%D9%88%D8%A7%D9%86-%D8%A7%D8%AE%D8%B6%D8%B1-%D8%AD%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-green-szechuan-peppercorn-china"
+  ],
+  "cub_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cubeb Oil",
+   "https://arctanderonline.com/material/ARC-0136"
+  ],
+  "cub_kew": [
+   "Kew, Plants of the World Online: Piper cubeba",
+   "https://powo.science.kew.org/taxon/681071-1"
+  ],
+  "cub_sct": [
+   "ScenTree (perfumery database): Cubeb oil",
+   "https://www.scentree.co/en/Cubeb_oil.html"
+  ],
+  "cub_ard": [
+   "Ard Alsnuobar (Saudi roastery and spice shop): بهار حلو حب – كبابة صيني",
+   "https://ardalsnuobar.com/ar/cubeb-pepper/p885701200"
+  ],
+  "cub_kat": [
+   "Gernot Katzer's Spice Pages: Cubeb pepper",
+   "https://gernot-katzers-spice-pages.com/engl/Pipe_cub.html"
+  ],
+  "cub_pha": [
+   "Flückiger & Hanbury, Pharmacographia (1879): Cubebæ",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "cub_taj": [
+   "al-Zabidi, Taj al-Arus, root كبب, at The Arabic Lexicon",
+   "https://arabiclexicon.hawramani.com/%D9%83%D8%A8%D8%A8/"
+  ],
+  "cub_mw": [
+   "Merriam-Webster dictionary: cubeb",
+   "https://www.merriam-webster.com/dictionary/cubeb"
+  ],
+  "cub_pro": [
+   "PROSEA, Plant Resources of South-East Asia: Piper",
+   "https://uses.plantnet-project.org/en/Piper_(PROSEA)"
+  ],
+  "cub_pat": [
+   "Firmenich, European patent EP 1040765 B1: Use of cubebol as a flavoring ingredient",
+   "https://patents.google.com/patent/EP1040765B1"
+  ],
+  "cub_law": [
+   "Lawrence (2016), Progress in Essential Oils: Cubeb Oil, Perfumer & Flavorist",
+   "https://www.perfumerflavorist.com/flavor/ingredients/article/21856081/progress-in-essential-oils-cubeb-oil"
+  ],
+  "cub_gco": [
+   "Cheng et al. (2018), Discrimination of Aroma Characteristics for Cubeb Berries, Molecules 23",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100504/"
+  ],
+  "mac_kew": [
+   "Kew, Plants of the World Online: Myristica fragrans",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586076-1"
+  ],
+  "mac_tg": [
+   "The Good Scents Company: Mace oil",
+   "https://www.thegoodscentscompany.com/data/es1017571.html"
+  ],
+  "mac_rob": [
+   "Robertet (perfume house): Mace absolute",
+   "https://matieres-premieres.robertet.com/mace-absolute"
+  ],
+  "mac_pha": [
+   "Flückiger and Hanbury (1879), Pharmacographia, p. 502-509, Project Gutenberg",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "mac_kat": [
+   "Gernot Katzer's Spice Pages: Nutmeg and Mace",
+   "http://gernot-katzers-spice-pages.com/engl/Myri_fra.html"
+  ],
+  "mac_sc": [
+   "ScenTree (perfumery database): Mace oil",
+   "https://www.scentree.co/en/Mace_oil.html"
+  ],
+  "mac_sau": [
+   "Saudipedia: the basbas plant (نبات البسباس)",
+   "https://saudipedia.com/ar/نبات-البسباس"
+  ],
+  "mac_doz": [
+   "Dozy, Supplément aux dictionnaires arabes (d. 1883), entry بسبس",
+   "https://arabiclexicon.hawramani.com/بسبس/"
+  ],
+  "mac_fp": [
+   "FAO: Post harvest handling of nutmeg and mace",
+   "https://www.fao.org/4/x5047e/x5047E06.htm"
+  ],
+  "mac_rag": [
+   "Raggetti (2024), Stolen Horses and Scented Garments, Ambix, appendix 3: al-Tamimi's recipes",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11062290/fullTextXML"
+  ],
+  "mac_dar": [
+   "Saudipedia: Darb Zubaydah (درب زبيدة)",
+   "https://saudipedia.com/ar/درب-زبيدة"
+  ],
+  "mac_smn": [
+   "Santa Maria Novella (perfume house): Marescialla Eau de Cologne",
+   "https://eu.smnovella.com/products/7010325"
+  ],
+  "mac_nst": [
+   "Now Smell This (perfume blog, 2008): Marescialla review",
+   "https://nstperfume.com/2008/11/06/santa-maria-novella-marescialla-fragrance-review/"
+  ],
+  "mac_arn": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Nutmeg Oil",
+   "https://arctanderonline.com/material/ARC-0347"
+  ],
+  "mac_zat": [
+   "Saudi Zakat, Tax and Customs Authority: prohibited and restricted goods",
+   "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Prohibited-goods.aspx"
+  ],
+  "mac_com": [
+   "Imtiaz et al. (2024), Mace Poisoning in a child, case report from Saudi Arabia, Cureus",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11754422/fullTextXML"
+  ],
+  "mac_fc": [
+   "FAO: Composition and constituents of nutmeg and mace",
+   "https://www.fao.org/4/x5047e/x5047E0a.htm"
+  ],
+  "mac_arx": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Mace Extract",
+   "https://arctanderonline.com/material/ARC-0301"
+  ],
+  "mac_ep": [
+   "Now Smell This (perfume blog, 2009): Amouage Epic Man",
+   "https://nstperfume.com/2009/07/09/amouage-epic-woman-epic-man-new-fragrances/"
+  ],
+  "tur_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Curcuma Oil",
+   "https://arctanderonline.com/material/ARC-0141"
+  ],
+  "tur_kew": [
+   "Kew, Plants of the World Online: Curcuma longa",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796451-1"
+  ],
+  "tur_leaf": [
+   "IFF, LMR Compendium (perfume house): Turmeric Leaf Oil India",
+   "https://www.iff.com/scent/lmr-compendium/turmeric-leaf-oil-india-lmr/"
+  ],
+  "tur_root": [
+   "IFF, LMR Compendium (perfume house): Turmeric Root Ultimate Extract",
+   "https://www.iff.com/scent/lmr-compendium/turmeric-root-ultimate-extract-md-lmr/"
+  ],
+  "tur_has": [
+   "Hasegawa et al. (2015), Aroma of Turmeric, Natural Product Communications (abstract)",
+   "https://doi.org/10.1177/1934578x1501000663"
+  ],
+  "tur_ims": [
+   "Turmeric powder, oil and by-products compared by nose and instrument (2025), Food Chemistry: X",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11754684"
+  ],
+  "tur_fao": [
+   "FAO (2004), Turmeric: Post-harvest Operations",
+   "https://www.fao.org/3/ax446e/ax446e.pdf"
+  ],
+  "tur_inf": [
+   "Saxena, Technology of Spices and Condiments (INFLIBNET, India): Turmeric",
+   "https://ebooks.inflibnet.ac.in/ftp07/chapter/298/"
+  ],
+  "tur_atl": [
+   "أطلس اللهجات العربية: كركم",
+   "https://www.atlasallhajaat.com/word/7759"
+  ],
+  "tur_hrd": [
+   "مادة «هرد» في المعاجم العربية (لسان العرب وغيره)",
+   "https://arabiclexicon.hawramani.com/هرد/"
+  ],
+  "tur_krk": [
+   "مادة «كركم» في المعاجم العربية (العين والصحاح ولسان العرب)",
+   "https://arabiclexicon.hawramani.com/كركم/"
+  ],
+  "tur_yem": [
+   "تقرير العربي الجديد عن الهُرُد في اليمن، منشور في يمن فريدم",
+   "https://yemenfreedom.net/view/33005"
+  ],
+  "tur_ibn": [
+   "رحلة ابن بطوطة، المجلد الثالث، نص OpenITI عن المكتبة الشاملة",
+   "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0779IbnBattuta/0779IbnBattuta.Rihla/0779IbnBattuta.Rihla.Shamela0011769-ara1.completed"
+  ],
+  "tur_oce": [
+   "Earliest curry in Southeast Asia and the global spice trade 2000 years ago (2023), Science Advances",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361603"
+  ],
+  "tur_tgs": [
+   "The Good Scents Company (trade reference): turmeric oil",
+   "https://www.thegoodscentscompany.com/data/es1041701.html"
+  ],
+  "tur_ktz": [
+   "Gernot Katzer's Spice Pages: Turmeric",
+   "https://gernot-katzers-spice-pages.com/engl/Curc_lon.html"
+  ],
+  "wj_sabq": [
+   "Sabq (Saudi newspaper, 2023): ما الأودية التي تخترق الطائف",
+   "https://sabq.org/article/AqrED6Y"
+  ],
+  "wj_lex": [
+   "Lisan al-Arab, al-Sihah and Taj al-Arus, root وجج, at The Arabic Lexicon",
+   "http://arabiclexicon.hawramani.com/%D9%88%D8%AC%D8%AC/"
+  ],
+  "wj_arc": [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Calamus Oil",
+   "https://arctanderonline.com/material/ARC-0066"
+  ],
+  "wj_can": [
+   "Ibn Sina, al-Qanun, book 2 (Arabic text), University of Würzburg",
+   "https://www.arabic-latin-corpus.philosophie.uni-wuerzburg.de/text/Avic_Canon_ar_2.xhtml"
+  ],
+  "wj_fao": [
+   "AGROVOC, thesaurus of the UN Food and Agriculture Organization: وج",
+   "https://agrovoc.fao.org/browse/agrovoc/ar/page/c_16214"
+  ],
+  "wj_kew": [
+   "Kew, Plants of the World Online: Acorus calamus",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84009-1"
+  ],
+  "wj_rob": [
+   "Robertet (perfumery materials house): Calamus oil",
+   "https://matieres-premieres.robertet.com/calamus-oil"
+  ],
+  "wj_pha": [
+   "Flückiger & Hanbury, Pharmacographia (1879): Rhizoma Calami aromatici",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  "wj_pan": [
+   "Parki et al. (2017), Essential oils of Acorus calamus, Medicines 4",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5750605/"
+  ],
+  "wj_kaz": [
+   "Sokoloff et al. (2024), Acorus in Kazakhstan, Plants 13",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281264/"
+  ],
+  "wj_mdc": [
+   "Missouri Department of Conservation: Sweet Flag (Calamus)",
+   "https://mdc.mo.gov/discover-nature/field-guide/sweet-flag-calamus"
+  ],
+  "wj_knab": [
+   "Sophie Hodorowicz Knab (author on Polish customs): The Green Holidays",
+   "https://www.sophieknab.com/blog/the-green-holidays-pentecost-part-ii"
+  ],
+  "wj_mar": [
+   "Marefa (Arabic general encyclopedia): قصب الذريرة",
+   "https://www.marefa.org/%D9%82%D8%B5%D8%A8_%D8%A7%D9%84%D8%B0%D8%B1%D9%8A%D8%B1%D8%A9"
+  ],
+  "wj_had": [
+   "Sahih al-Bukhari, hadith 5930, at surahquran.com",
+   "https://surahquran.com/Hadith-20391.html"
+  ],
+  "wj_lib": [
+   "Liberty (London store): Comme des Garçons, Calamus eau de toilette",
+   "https://www.libertylondon.com/uk/olfactory-library-calamus-eau-de-toilette-50ml-000565537.html"
+  ],
+  "wj_til": [
+   "Tilga (online store serving Saudi Arabia): جذر فاشا، أكوروس كالاموس",
+   "https://sa.tilga.com/prod/11589749/"
+  ],
+  "wj_cfr": [
+   "US food rules, 21 CFR 189.110: Calamus and its derivatives",
+   "https://www.law.cornell.edu/cfr/text/21/189.110"
   ]
  },
  "oud": {
@@ -52565,6 +53461,2769 @@
      "From the lexicon",
      "Labdanum",
      "lexicon/labdanum"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "citron": {
+  "srcs": [
+   "cit_kew",
+   "cit_sc",
+   "cit_law",
+   "cit_arc",
+   "cit_gil",
+   "cit_pie",
+   "cit_eqt",
+   "cit_jaz",
+   "cit_dor",
+   "cit_suy",
+   "cit_nuw",
+   "cit_lex",
+   "cit_mun",
+   "cit_curk",
+   "cit_med",
+   "cit_gue",
+   "cit_man"
+  ],
+  "origin": [
+   "من الهملايا إلى ميانمار [cit_kew]",
+   "From the Himalaya to Myanmar [cit_kew]"
+  ],
+  "ar": {
+   "title": "الأترج: ثمرة قشرها هو العطر | معجم نوتات",
+   "desc": "الأترج، ونسميه الترنج، يتهادونه في الشتاء في وادي الدواسر، وهو أبو الليمون. وش ريحته، وكيف يطلع زيته، وليش شكّوا في أصالته، مع المصادر.",
+   "alt": "ثمرة أترج صفراء كبيرة قشرها متعرّج، وجنبها نص ثمرة يبان قشرها السميك",
+   "short": "زيت الأترج زيت طبيعي أحادي، يعصرونه من قشر ثمرة وحدة. [cit_sc] ونسمي الثمرة الترنج كذلك. [cit_jaz] اسمه العلمي Citrus medica، وموطنه من الهملايا إلى ميانمار. [cit_kew] الثمرة أكبر من الليمونة، وقشرها سميك ولبها قليل العصير. [cit_law] ريحته ليمونية منعشة، [cit_sc] واستخدامه في العطور اليوم قليل. [cit_sc]",
+   "scent": "ليمونية منعشة، وفيها لمسة زهور [cit_sc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "هدية الشتاء",
+     [
+      "إذا دخل الشتاء في وادي الدواسر، يبدأ قطف الأترج. ومن زمان والناس هناك يهدونه للقرايب والأصحاب والجيران، وكبار السن يسمونه «الأطرنج». العادة خفّت شوي، لأن بعضهم صار يبيع جزء من محصوله. [cit_eqt]",
+      "وفي محافظة الحريق، بمنطقة الرياض، أكثر من 5 آلاف شجرة ترنج، ولهم مهرجان حمضيات كبير في الشتاء. [cit_jaz] وكلمة «ترنج» مو عامية جديدة: معاجم العربية القديمة تذكرها جنب «أترج». [cit_lex]"
+     ]
+    ],
+    [
+     "ريحها طيب وطعمها طيب",
+     [
+      "قال النبي صلى الله عليه وسلم: «مثل المؤمن الذي يقرأ القرآن كمثل الأترجة: ريحها طيب وطعمها طيب، ومثل المؤمن الذي لا يقرأ القرآن كمثل التمرة: لا ريح لها وطعمها حلو، ومثل المنافق الذي يقرأ القرآن مثل الريحانة: ريحها طيب وطعمها مر، ومثل المنافق الذي لا يقرأ القرآن كمثل الحنظلة: ليس لها ريح وطعمها مر». صحيح البخاري، رقم 5427. [cit_dor]",
+      "والسيوطي نقل في مقاماته وصف حلو للثمرة: قشرها تشمّه، وبياضها تاكله، وحامضها مع الأكل، وبذرها يطلع منه دهن. [cit_suy] وكتاب نهاية الأرب للنويري يقول إن قشرها بين الثياب يمنع السوس. [cit_nuw]"
+     ]
+    ],
+    [
+     "أبو الليمون",
+     [
+      "الليمون الأصفر هجين، يعني طلع من نوعين غيره. دراسة جينية على 133 عينة حمضيات لقت إن أبوه الأترج وأمه النارنج، وإن الأترج داخل في أصل كل ليمون أصفر وأخضر درسوه. [cit_curk]",
+      "والأترج أول حمضيات وصلت حوض البحر المتوسط، وبقى لحاله هناك لين القرن العاشر. [cit_med] وفيه نوع مدوّر قصته غير: المسعودي يقول إنه جا من الهند بعد عام 300 للهجرة، وانزرع في عُمان، ثم راح للبصرة والعراق والشام. [cit_mun]"
+     ]
+    ],
+    [
+     "زيت شكّوا في أصله",
+     [
+      "الثمرة ممكن توصل 25 سم و4 كيلو. يقطفونها باليد، ومكينة فيها إبر تنغز القشر لين يطلع زيته، والموية تشيل الزيت وفتات القشر، وبعدها يفصلون الزيت لحاله. وفيه طريقة ثانية: يقشرون الثمرة ويقطّرون القشر بالبخار. [cit_sc]",
+      "وهذا كلام أهل المهنة عن الزيت من 1857 [cit_pie] إلى 2015. [cit_law] وشف كيف شكّوا فيه عام 1900 [cit_gil] وعام 1960. [cit_arc] أما الزيوت اللي تنباع اليوم، فما لقينا فحص مستقل لها."
+     ],
+     [
+      "tl",
+      [
+       [
+        "1857",
+        "العطّار Piesse يمدح ريحته، ويقول إنه أغلى من إنه ينحط في الصابون. [cit_pie]"
+       ],
+       [
+        "1900",
+        "كتاب Gildemeister يقول إن اللي ينباع باسمه مجرد زيت ليمون مخلوط مع زيوت ثانية. [cit_gil]"
+       ],
+       [
+        "1960",
+        "الخبير Arctander سمع من منتجين ومورّدين سابقين، واقتنع إن زيت القشر الأصلي وقف إنتاجه، وإن اللي في السوق على الأغلب خلطات من ليمون وليمون أخضر وسترال، وهي مادة ريحتها ليمون. [cit_arc]"
+       ],
+       [
+        "2015",
+        "مجلة Perfumer & Flavorist تكتب إن إيطاليا تنتج منه كمية محدودة. [cit_law]"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين الأترج والليمون؟",
+     "الأترج أكبر، وقشره سميك مرة، ولبه قليل العصير. [cit_law] أما الريحة فقريبة: كتاب قديم عن الزيوت يقول إن زيته يذكّر بزيت الليمون. [cit_gil] وانتبه للاسم: كلمة citron في الإنجليزي هي الأترج، لكنها عادةً في أوروبا تعني الليمون. عشان كذا اختار الخبير Arctander للأترج اسم ثاني: cédrat. [cit_arc]"
+    ],
+    [
+     "في أي عطر ألقى الأترج؟",
+     "Eau de Fleurs de Cédrat من Guerlain، نزل عام 1920، والدار تقول إن تركيبته حول نفحات الأترج. ولما فتحنا موقعها البريطاني في ديسمبر 2026 كان مكتوب إنه غير متوفر مؤقتًا. [cit_gue] وفيه Cedrat Boise من Mancera، والأترج في اسمه، وهو معروض في متجر Bloomingdale's الإماراتي، لكن الصفحة تكتب «حمضيات من صقلية» بدون ما تحدد أي ثمرة. [cit_man]"
+    ],
+    [
+     "هل «يد بوذا» هي الأترج؟",
+     "هي صنف منه، شكلها أصابع، ومن هنا جا الاسم. [cit_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الليمون",
+     "lexicon/lemon"
+    ],
+    [
+     "من المعجم",
+     "الليمون الأخضر",
+     "lexicon/lime"
+    ],
+    [
+     "من المعجم",
+     "البرتقال المر",
+     "lexicon/bitter-orange"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Citron: The Fruit Whose Peel Is the Perfume | Notat",
+   "desc": "Citron, or turunj: a winter gift in Wadi ad-Dawasir and the father of the lemon. How it smells, how its oil is made and why experts doubted what was sold.",
+   "alt": "A large yellow citron with bumpy peel, beside a half showing its thick rind",
+   "short": "Citron oil is a single natural oil pressed from the peel of one fruit. [cit_sc] In Saudi Arabia the fruit is also called turunj. [cit_jaz] The plant is Citrus medica, native from the Himalaya to Myanmar. [cit_kew] The fruit is bigger than a lemon, with thick peel and little juice. [cit_law] The oil smells fresh and lemony, [cit_sc] and perfumers use little of it today. [cit_sc]",
+   "scent": "Fresh and lemony, with a touch of flowers [cit_sc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A winter gift",
+     [
+      "When winter arrives in Wadi ad-Dawasir, the citron picking starts. People there have long given the fruit to relatives, friends and neighbours, and the elders call it \"atranj\" (الأطرنج). The custom has faded a little, as some growers now sell part of the crop. [cit_eqt]",
+      "Al-Hariq governorate, in the Riyadh region, has more than 5 thousand citron trees and holds a big citrus festival in winter. [cit_jaz] Nor is \"turunj\" new slang: old Arabic dictionaries list it beside \"utrujj\". [cit_lex]"
+     ]
+    ],
+    [
+     "Its scent is good and its taste is good",
+     [
+      "The Prophet, peace be upon him, said: \"The believer who recites the Quran is like the citron: its scent is good and its taste is good. The believer who does not recite the Quran is like the date: it has no scent and its taste is sweet. The hypocrite who recites the Quran is like basil: its scent is good and its taste is bitter. The hypocrite who does not recite the Quran is like the colocynth: it has no scent and its taste is bitter.\" Sahih al-Bukhari, no. 5427; our translation. [cit_dor]",
+      "Al-Suyuti passed on a lovely description of the fruit: the peel is for smelling, the white flesh is a fruit, the sour part goes with food, and the seeds give oil. [cit_suy] Al-Nuwayri's Nihayat al-Arab adds that the peel, laid among clothes, keeps moths away. [cit_nuw]"
+     ]
+    ],
+    [
+     "The father of the lemon",
+     [
+      "The yellow lemon is a hybrid, born of two other kinds. A genetic study of 133 citrus samples found that its father is the citron and its mother the bitter orange, and that citron is in the ancestry of every lemon and lime tested. [cit_curk]",
+      "Citron was the first citrus to reach the Mediterranean, and stood alone there until the tenth century. [cit_med] A round kind has its own story: al-Mas'udi says it came from India after the year 300 of the Hijra, was planted in Oman, then moved to Basra, Iraq and the Levant. [cit_mun]"
+     ]
+    ],
+    [
+     "An oil that raised doubts",
+     [
+      "The fruit can reach 25 cm and 4 kilos. It is picked by hand, then a machine pricks the peel with needles until the oil comes out. Water carries off the oil and the bits of peel, and the oil is then separated out. There is a second way: the fruit is peeled and the peel is steam distilled. [cit_sc]",
+      "Here is what the trade wrote about the oil from 1857 [cit_pie] to 2015. [cit_law] See how they doubted it in 1900 [cit_gil] and in 1960. [cit_arc] As for the oils on sale today, we found no independent test of them."
+     ],
+     [
+      "tl",
+      [
+       [
+        "1857",
+        "The perfumer Piesse praises its smell and says it costs too much to put in soap. [cit_pie]"
+       ],
+       [
+        "1900",
+        "Gildemeister's book says that what is sold under its name is only lemon oil mixed with other oils. [cit_gil]"
+       ],
+       [
+        "1960",
+        "After hearing from former producers and suppliers, the expert Arctander is convinced the true peel oil is no longer made and that the market most likely sells blends of lemon, lime and citral, a lemon-smelling compound. [cit_arc]"
+       ],
+       [
+        "2015",
+        "The journal Perfumer & Flavorist reports that Italy makes a limited amount. [cit_law]"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How does citron differ from lemon?",
+     "Citron is bigger, with very thick peel and little juice. [cit_law] The smell is close: an old book on oils says its oil recalls lemon oil. [cit_gil] Mind the name: in English \"citron\" is this fruit, but in Europe it usually means lemon. That is why the expert Arctander chose another name for it: cédrat. [cit_arc]"
+    ],
+    [
+     "Which perfume has citron in it?",
+     "Guerlain's Eau de Fleurs de Cédrat came out in 1920, and the house says it is composed around citron accents. When we opened its British site in December 2026 it was marked temporarily unavailable. [cit_gue] There is also Cedrat Boise by Mancera: citron is in its name, and Bloomingdale's in the UAE lists it, though the page says only \"citrus from Sicily\", not which fruit. [cit_man]"
+    ],
+    [
+     "Is Buddha's hand a citron?",
+     "It is a variety of citron shaped like fingers, which is where the name comes from. [cit_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Lemon",
+     "lexicon/lemon"
+    ],
+    [
+     "From the lexicon",
+     "Lime",
+     "lexicon/lime"
+    ],
+    [
+     "From the lexicon",
+     "Bitter orange",
+     "lexicon/bitter-orange"
+    ]
+   ]
+  },
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي من قشر ثمرة وحدة [cit_sc]",
+    "A single natural oil from the peel of one fruit [cit_sc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "عصر القشر على البارد، وفيه نوع يتقطّر بالبخار [cit_sc]",
+    "Cold pressing of the peel; one kind is steam distilled [cit_sc]"
+   ]
+  ],
+  "date": "2026-12-24"
+ },
+ "kaffir-lime": {
+  "srcs": [
+   "kl_kew",
+   "kl_ucr",
+   "kl_arc",
+   "kl_bio",
+   "kl_vil",
+   "kl_oil",
+   "kl_dry",
+   "kl_heat",
+   "kl_ng",
+   "kl_sbs",
+   "kl_ms",
+   "kl_curk",
+   "kl_inq",
+   "kl_skin",
+   "kl_st",
+   "kl_ppa"
+  ],
+  "origin": [
+   "جنوب شرق آسيا وما حولها [kl_kew]",
+   "South-East Asia and nearby [kl_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، مو خلطة ولا أكورد [kl_bio]",
+    "A single natural oil, not a blend or an accord [kl_bio]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الورق والأغصان الصغيرة بالبخار [kl_arc]",
+    "Steam distillation of the leaves and twigs [kl_arc]"
+   ],
+   [
+    "اسمه عند أهل العطور",
+    "Name in perfumery",
+    "بيتيغرين كومبافا، <bdi dir=\"ltr\">petitgrain combava</bdi> [kl_ppa]",
+    "Petitgrain combava [kl_ppa]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">91771-50-5</bdi> [kl_bio]",
+    "91771-50-5 [kl_bio]"
+   ]
+  ],
+  "ar": {
+   "title": "ليمون الكفير: ريحته في ورقه | معجم نوتات",
+   "desc": "ليمونة تغسل فيها قرية تايلندية شعرها، وعطرها يطلع من ورقة تحسبها ورقتين. ليش ريحتها غير عن الليمون، وليش اسمها يتغير.",
+   "alt": "غصن ليمون الكفير بورق أخضر غامق، كل ورقة كأنها ورقتين متصلات، ومعه ثمر أخضر مجعّد ونص ثمرة",
+   "scent": "ورق أخضر منعش، وفيه حلاوة قريبة من الورد [kl_arc]",
+   "short": "زيت طبيعي أحادي يتقطر من ورق ليمون الكفير، [kl_bio] ومن أسمائه المكروت والكومبافا. [kl_ppa] شجرته حمضيات من جنوب شرق آسيا وما حولها. [kl_kew] ريحته ورق أخضر منعش مع حلاوة قريبة من الورد. [kl_arc] والأغرب إن الليمونين، أكثر مادة في زيت ورق الليمون الأصفر، ما لقوا منه في عينة هذا الزيت إلا شي بسيط. [kl_oil]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ليمونة كانت شامبو",
+     [
+      "في قرية قريبة من شيانغ ماي في تايلند، باحثين سألوا 68 شخص عن النباتات اللي يتنظفون فيها. وكلهم قالوا إنهم يستخدمون ليمون الكفير. يهرسون الثمرة وينقعونها في موية، ويغسلون فيها الشعر أو الأغراض. الدراسة منشورة في مجلة سعودية لعلوم الأحياء. [kl_vil]",
+      "وفي سيلان زمان، يعني سريلانكا اليوم، كانوا يغسلون فيه الراس، ويدهنون فيه رجولهم ضد العلق، الدود اللي يلصق في الجلد ويمص الدم. وللحين من أسمائه «ليمون العلق». [kl_ucr] وجامعة كاليفورنيا تنقل عن مرجع قديم إن غسيل الشعر يمكن هو اللي نشر الشجرة في جزر إندونيسيا وما حولها. [kl_ucr]",
+      "بس لا تجرّبها على جلدك. واحد كان يتمشى في البر دهن نفسه بعصير الثمرة عشان يبعد الحشرات، وطلع له التهاب واسع في الجلد، لأن في الثمرة مواد تتفاعل مع الشمس. ونشروا حالته في مجلة طبية سنة 1999. [kl_skin]"
+     ]
+    ],
+    [
+     "ورقة شكلها ورقتين",
+     [
+      "امسك ورقة منه وتحسبها ورقتين لاصقات ببعض. الجزء الثاني هو عنق الورقة، بس عريض لدرجة إنه يقارب الورقة نفسها. وإذا قرّبتها للضوء تشوف فيها نقط شفافة كثيرة، وإذا هرستها فاحت ريحتها. [kl_ucr]",
+      "والورقة الطازجة ما تعيش أكثر من 3 أيام تقريبًا. [kl_dry] تبي تنشفها؟ خلك على حرارة هادية. في تجربة تايلندية، الورق اللي نشف على 50 درجة بقت مواد الريحة فيه قريبة من الطازج، وعلى 60 و70 راح جزء كبير منها. [kl_heat]"
+     ]
+    ],
+    [
+     "ليمون شبه خالي من الليمونين",
+     [
+      "باحثين قطّروا ورق 4 أشجار حمضيات وقارنوا الزيوت. زيت ورق الليمون الأصفر ثلثه ليمونين تقريبًا. وزيت ورق الكفير ما طلع فيه إلا 0.2٪. [kl_oil]",
+      "مكانه جا السيترونيلال، وصل 77.7٪ من الزيت. وهو نفس المادة اللي تملا زيت اليوكالبتوس الليموني. [kl_oil] عشان كذا لما شمّه ستيفن أركتاندر، صاحب مرجع مشهور عن مواد العطور، ذكّره بزيت اليوكالبتوس الليموني، وبزيت ورق نوع من الليمون يجي من غينيا. [kl_arc]"
+     ]
+    ],
+    [
+     "زيت تأخر على العطور",
+     [
+      "الناس في جزر القمر ومدغشقر كانوا ياكلون الثمرة، ونادر أحد يطلّع زيت من قشرها. بعدها جرّب معمل تقطير هناك الورق والأغصان الصغيرة بالبخار، وطلع بزيت ما كان يعرفه أهل العطور. أركتاندر كتب في 1960 إن فيه حلاوة وانتعاش ناعمين، ويختلف بوضوح عن زيت ورق النارنج، وإنه يبدو مناسب للصابون، ويمكن ينفع في الكولونيا الحمضية. [kl_arc]",
+      "وقتها كانوا يقطّرونه على قد الطلب بس. [kl_arc] واليوم شركة بيولاند تبيع زيت ورقه من مدغشقر لصنّاع العطور. [kl_bio] والورق بخيل: الزيت فيه بين 0.08 و0.66٪. [kl_dry] يعني 100 كيلو ورق ما تعطي حتى كيلو زيت واحد."
+     ]
+    ],
+    [
+     "اسم يتغير على القوايم",
+     [
+      "كلمة «كفير» هنا أصلها عربي، من «كافر». وباحثين في تاريخ الثمرة يقولون إن المسلمين في الهند سمّوها كذا لأنها جتهم من بلاد أغلب أهلها مو مسلمين. [kl_ng] بس نفس الكلمة صارت في جنوب أفريقيا شتيمة عنصرية للسود. [kl_ucr] عشان كذا فيه مطاعم برا شالت الاسم، وصارت تكتب اسمها التايلندي: مكروت. [kl_sbs]",
+      "وأسماؤها الثانية لها قصص. عالمة الفواكه جوليا مورتون شافتها في شغلها الميداني في آسيا، وسمّتها «برتقال النيص»، [kl_ng] والشجرة فعلًا فيها شوك. [kl_ucr] وفي الفلبين اسمها كابوياو، [kl_st] ومدينة كابوياو هناك مسماة عليها. [kl_inq]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل هو نفس الليمون الأخضر الصغير؟",
+     "لا، هذا نوع لحاله. بس بينهم قرابة: دراسة جينات من 2016 تقول إن الليمون الأخضر الصغير، اللي يسمونه المكسيكي، أبوه الأترج، وأمه حمضية برية اسمها ميكرانثا أو وحدة قريبة منها. [kl_curk] وحدائق كيو في لندن تحسب الميكرانثا من نفس نوع ليمون الكفير. [kl_kew]"
+    ],
+    [
+     "وين أشم ريحته عندنا؟",
+     "متجر مشتلي السعودي يبيع شجرته، ويقول إن ورقها يطلع ريحة حمضية قوية إذا فركته. [kl_ms] وأسهل من كذا شوربة توم يام التايلندية، لأن ورقه هو اللي يعطيها ريحتها الزهرية النفاذة. [kl_ng] أما عطر فيه هالزيت، فما لقينا في بحثنا دار تذكره في موقعها."
+    ],
+    [
+     "وش أكتب إذا بدوّر على زيته؟",
+     "اكتب <bdi dir=\"ltr\">petitgrain combava</bdi>. «بيتيغران» عند أهل العطور زيت ورق الحمضيات، و«كومبافا» اسمه في مدغشقر وجزر القمر. [kl_arc] وانتبه تشوف مكتوب إنه من الورق، لأن قشره له زيت ثاني. [kl_arc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الليمون الأخضر",
+     "lexicon/lime"
+    ],
+    [
+     "من المعجم",
+     "السيترونيلال",
+     "lexicon/citronellal"
+    ],
+    [
+     "من المعجم",
+     "البيتي غران",
+     "lexicon/petitgrain"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Makrut Lime: the Scent Is in the Leaf | Notat",
+   "desc": "A lime that a Thai village washes its hair with, and an oil from a leaf that looks like two. Why it smells unlike lemon, and why its name is changing.",
+   "alt": "A makrut lime branch with dark green leaves, each looking like two leaves joined, with bumpy green fruit and one cut half",
+   "scent": "Fresh green leaf with a sweetness close to rose [kl_arc]",
+   "short": "A single natural oil, distilled from the leaves of the makrut lime, [kl_bio] also known as kaffir lime or combava. [kl_ppa] The tree is a citrus from South-East Asia and nearby. [kl_kew] It smells of fresh green leaf with a sweetness close to rose. [kl_arc] Oddly, limonene, the main compound in lemon leaf oil, was barely there in a tested sample. [kl_oil]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A lime that was a shampoo",
+     [
+      "In a village near Chiang Mai, Thailand, researchers asked 68 people about the plants they clean with. All of them said they use the makrut lime. They mash the fruit, soak it in water, and wash hair or household things with it. The study appeared in a Saudi journal of biology. [kl_vil]",
+      "In old Ceylon, today's Sri Lanka, people washed their heads with it and rubbed it on their feet against leeches, the worms that cling to skin and suck blood. \"Leech lime\" is still one of its names. [kl_ucr] An older reference quoted by the University of California says hair washing may be what spread the tree through the islands of Indonesia and nearby. [kl_ucr]",
+      "But do not try it on your skin. A hiker rubbed the juice on their skin to keep insects away and got a widespread skin inflammation, because the fruit holds compounds that react with sunlight. The case was published in a medical journal in 1999. [kl_skin]"
+     ]
+    ],
+    [
+     "One leaf that looks like two",
+     [
+      "Hold a leaf and you would think it was two, stuck end to end. The second part is the leaf stalk, so broad that it nearly matches the blade. Against the light you see many clear dots, and when bruised it gives off its scent. [kl_ucr]",
+      "A fresh leaf lasts only about 3 days. [kl_dry] Want to dry it? Keep the heat gentle. In a Thai experiment, leaves dried at 50 degrees kept their scent compounds close to fresh, while at 60 and 70 a large part was lost. [kl_heat]"
+     ]
+    ],
+    [
+     "A lime with almost no limonene",
+     [
+      "Researchers distilled the leaves of 4 citrus trees and compared the oils. Lemon leaf oil was about one third limonene. In makrut leaf oil it was only 0.2%. [kl_oil]",
+      "Citronellal takes its place, at 77.7% of the oil. It is the same compound that fills lemon eucalyptus oil. [kl_oil] So when Steffen Arctander, author of a well-known reference on perfume materials, smelled it, it recalled lemon eucalyptus oil, and the leaf oil of a lemon from Guinea. [kl_arc]"
+     ]
+    ],
+    [
+     "An oil that came late to perfume",
+     [
+      "In the Comoros and Madagascar people ate the fruit, and oil was rarely taken from its peel. Then a local distillery tried steaming the leaves and twigs, and got an oil new to perfumers. Arctander wrote in 1960 that its sweetness and freshness were delicate and clearly different from bitter orange leaf oil, and that it seemed to suit soaps and could find use in citrus colognes. [kl_arc]",
+      "Back then it was made only on demand. [kl_arc] Today the company Biolandes sells the leaf oil from Madagascar to perfume makers. [kl_bio] The leaf is stingy: it holds between 0.08 and 0.66% oil. [kl_dry] So 100 kilos of leaves do not give even one kilo of oil."
+     ]
+    ],
+    [
+     "A name that menus are changing",
+     [
+      "The word \"kaffir\" here goes back to the Arabic \"kafir\", unbeliever. Researchers of the fruit's history think Muslims in India named it so because it reached them from lands where most people were not Muslim. [kl_ng] But in South Africa the same word became a racist insult for Black people. [kl_ucr] So some restaurants abroad have dropped it for the Thai name, makrut. [kl_sbs]",
+      "Its other names have stories too. The fruit scientist Julia Morton came across it in Asia and called it \"porcupine orange\", [kl_ng] and the tree does have spines. [kl_ucr] In the Philippines it is kabuyaw, [kl_st] and the city of Cabuyao is named after it. [kl_inq]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is it the same as the small green lime?",
+     "No, it is a species of its own, but they are related. A genetic study from 2016 says the small green lime, known as Mexican lime, has citron as its father, and as its mother a wild citrus called micrantha or a close relative of it. [kl_curk] Kew Gardens in London counts micrantha as the same species as makrut lime. [kl_kew]"
+    ],
+    [
+     "Where can I smell it in Saudi Arabia?",
+     "The Saudi plant shop Mshtly sells the tree, and says the leaves give a strong citrus smell when rubbed. [kl_ms] Easier still is Thai tom yum soup, as the leaf is what gives it that sharp, floral smell. [kl_ng] As for a perfume with this oil, our search found no house that names one on its own site."
+    ],
+    [
+     "What should I type to find the oil?",
+     "Type petitgrain combava. To perfumers \"petitgrain\" is an oil from citrus leaves, and \"combava\" is its name in Madagascar and the Comoros. [kl_arc] Check that it says leaf, because the peel has a different oil. [kl_arc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Lime",
+     "lexicon/lime"
+    ],
+    [
+     "From the lexicon",
+     "Citronellal",
+     "lexicon/citronellal"
+    ],
+    [
+     "From the lexicon",
+     "Petitgrain",
+     "lexicon/petitgrain"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "stoechas": {
+  "srcs": [
+   "sto_kew",
+   "sto_kwd",
+   "sto_taj",
+   "sto_eqt",
+   "sto_sla",
+   "sto_psy",
+   "sto_mdp",
+   "sto_tis",
+   "sto_lev",
+   "sto_her",
+   "sto_rhs",
+   "sto_por",
+   "sto_gri",
+   "sto_phg",
+   "sto_flo",
+   "sto_edn",
+   "sto_tgs",
+   "sto_gdm"
+  ],
+  "origin": [
+   "حول البحر المتوسط [sto_kew]",
+   "Around the Mediterranean [sto_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت عطري أحادي طبيعي، من نبتة وحدة ومو خلطة [sto_flo]",
+    "A single natural essential oil, from one plant and not a blend [sto_flo]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الأطراف المزهرة بالبخار [sto_flo]",
+    "Steam distillation of the flowering tops [sto_flo]"
+   ],
+   [
+    "الصنف العطري",
+    "The perfumery form",
+    "لافندر إشبيلية، <bdi dir=\"ltr\">Lavandula stoechas subsp. luisieri</bdi> [sto_edn]",
+    "Seville lavender, Lavandula stoechas subsp. luisieri [sto_edn]"
+   ]
+  ],
+  "ar": {
+   "title": "لافندر الأسطوخودوس: وش جاب الخنفساء؟ | معجم نوتات",
+   "desc": "لافندر على راسه ريش بنفسجي، ونوع من زيته فيه مواد تشبه اللي ترشّها خنفساء. وش دخله بعسل الضرم؟ وليش ريحة زيت إشبيلية غير؟",
+   "alt": "أغصان لافندر رؤوس زهرها قصيرة وسميكة لونها بنفسجي غامق، وفوق كل راس ريش بنفسجي فاتح واقف",
+   "short": "لافندر الأسطوخودوس شجيرة عطرية موطنها حول البحر المتوسط، [sto_kew] وفوق كل راس زهر ريش ملوّن. [sto_rhs] زيته طبيعي من نبتة وحدة، مو خلطة، ويتقطر بالبخار من أطرافها المزهرة. [sto_flo] ويهمّنا منه نوعين: الشائع ريحته إكليل جبل وكافور، [sto_tgs] ولافندر إشبيلية، من جنوب غرب إسبانيا والبرتغال، ريحته مشمش وتين ناشف وجلد. [sto_edn]",
+   "scent": "الشائع إكليل جبل وكافور، [sto_tgs] ولافندر إشبيلية تين وجلد [sto_edn]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "هل هو ضرم جبالنا؟",
+     [
+      "ذقت عسل الضرم؟ هو من أنواع العسل المعروفة في الباحة. [sto_eqt] ومزارع من الطائف يقول إنه عسل اللافندر، وإن شجيرته تنبت لحالها في جبالهم، بس صارت تقل. [sto_sla]",
+      "القاموس المحيط، وهو معجم عربي قديم، وصف الضرم كذا: شجر ريحته طيبة، ثمره يشبه البلوط وزهره يشبه زهر الزعتر، وعسله له فضل، يعني أحسن من غيره. وبعدها كتب: أو هو الأسطوخودوس باليونانية. وشرحه تاج العروس زاد إنه في جبال الطائف واليمن. [sto_taj]",
+      "يعني ضرم جبالنا هو نفسه أسطوخودوس المتوسط؟ الظاهر لا. قائمة حدائق كيو البريطانية، وهي مرجع عالمي للنبات، ما تذكر السعودية ولا اليمن من البلدان اللي هي موطنه. [sto_kew] وتذكر نوع ثاني من اللافندر موطنه الجزيرة العربية، <bdi dir=\"ltr\">Lavandula dentata</bdi>، وحتى هذا اسمه بالفارسي أسطوخودوس. [sto_kwd] يعني الاسم واحد والنبات أكثر من نوع، وما نعرف بالضبط أي نوع هو الضرم."
+     ]
+    ],
+    [
+     "ريحة لحالها، ووراها خنفساء",
+     [
+      "في أمريكا خنفساء تعيش على الجيف، اسمها العلمي Necrodes. إذا مسكتها رشّت عليك سائل نتن. بس اثنين من الباحثين كتبوا في ورقة من 1982 عن شي غريب: فوق النتانة ريحة عطرية واضحة. ولقوا في الرشة مادتين ما أحد يعرفها قبل، اسمهم نيكرودول ألفا وبيتا. [sto_psy]",
+      "والمفاجأة إن مواد من عائلة النيكرودول طلعت بعد في لافندر إشبيلية. [sto_tis] باحثين فحصوا زيته من 66 موقع، وكتبوا إنه اللافندر الوحيد اللي فيه هالمواد، وإنها هي اللي تعطيه ريحته المختلفة عن باقي اللافندر. وحدة منها لحالها قرابة خُمس الزيت. [sto_mdp] أما التين والجلد بالذات، فما لقينا مصدر يربط هالمواد فيهم.",
+      "لا تخاف، ما فيه خنافس في الزيت، كله من زهر النبتة وورقها. [sto_edn] ولسه ما خلصت السالفة: باحثين أخذوا هالمواد من زيته، وصنعوا منها ريحة تجذب ذكور حشرة تضر الحمضيات والعنب، والفكرة إنها تساعد في مكافحتها. [sto_lev]"
+     ]
+    ],
+    [
+     "ريش يلوّح للنحل",
+     [
+      "الريش اللي فوق مو زهر. هو أربع وريقات ملوّنة طولها 2.5 سنتيمتر، والزهر الحقيقي غامق ومرصوص تحتها، [sto_rhs] وصغير مرة. [sto_gri]",
+      "وش فايدته؟ باحث إسباني قصّه من شجيرات كاملة، وظل النحل يزورها مثل غيرها. بعدها قصّه من نص الشجيرة وترك النص الثاني، فصار النحل الجاي من بعيد يروح للنص اللي باقي ريشه. فكأنه علم مرفوع يقول: الأكل هنا. [sto_her]"
+     ]
+    ],
+    [
+     "عيد ريحته من الأرض",
+     [
+      "في البرتغال ينبت بكثرة في الحقول المتروكة، ويسمونه «روزمانينيو». يفرشونه على الأرض قبل ما تمر مواكب الصيف، فتطلع ريحته تحت الأقدام. وفي أعياد منتصف الصيف يحرقونه عشان دخانه المعطّر. [sto_por]",
+      "واسمه وصل للبحر: جزر قريبة من تولون في جنوب فرنسا كان اسمها القديم ستويخادس، أخذته من اسم هالنبتة اللي تكثر فيها. [sto_phg]",
+      "والطريف إن محلات العطارة في أوروبا كانت تبيع زهره باسم «ستويخاس العربي»، والاسم غلط، واللي ألّفوا كتاب إنجليزي قديم اعترفوا إنهم ما يدرون من وين جا. [sto_phg]"
+     ]
+    ],
+    [
+     "من البر إلى عطر ليلة في إشبيلية",
+     [
+      "شركة Florihana الفرنسية تقول إن نبتتها تنقطف من البر في إسبانيا، وتتقطر بالبخار. [sto_flo] وفي تجربة معمل على لافندر إشبيلية، كيلو النبات الطري عطى بالمتوسط قرابة 3 جرام زيت بس. [sto_mdp] ولافندر إشبيلية له مستخلص ثاني مركّز، يسمّيه العطّارين «المُطلَق»، لونه أخضر غامق وريحة الفواكه فيه أقوى. [sto_tis]",
+      "وهالمُطلَق دخل في عطر وراه سالفة. الكاتبة دينيس بوليو حكت للعطّار برتران دوشوفور عن ليلة في إشبيلية، تحت شجرة برتقال مزهرة ودخان البخور حولها. بعد ما سمع القصة قال لها إنها تصلح عطر جميل، وسوّاه لدار L'Artisan Parfumeur في 2012 باسم Séville à l'aube، يعني «إشبيلية وقت الفجر». وفيه زهر البرتقال والبخور وشمع النحل ومعهم لافندر إشبيلية. [sto_gdm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "كيف أفرّقه عن اللافندر المعروف؟",
+     "بالعين: دوّر الريش الواقف فوق راس الزهر. [sto_rhs] وبالأنف: النوع الشائع ريحته تذكّرك بإكليل الجبل أكثر من اللافندر اللي تعرفه. [sto_gri] أما زيت إشبيلية فما يشبه زيت اللافندر المعروف: حلو وراتنجي، يعني فيه ريحة صمغ الشجر، ومعه فواكه ناشفة وعشب يابس وجلد. [sto_tis]"
+    ],
+    [
+     "لافندر فرنسي ولا إسباني؟",
+     "يسمونه بالاثنين، والنبتة نفسها: كتاب أعشاب إنجليزي قديم يسميه الفرنسي، [sto_gri] ومعهد تيسراند يسميه الإسباني. [sto_tis] إذا بتشتري شتلة أو زيت، دوّر الاسم اللاتيني <bdi dir=\"ltr\">Lavandula stoechas</bdi>. ولافندر إشبيلية صنف منها، وتلقى معه كلمة <bdi dir=\"ltr\">luisieri</bdi>. [sto_edn]"
+    ],
+    [
+     "أقدر أزرعه في البيت؟",
+     "الجمعية الملكية البريطانية للبستنة تقول يبي شمس كاملة وتربة تصرّف الموية زين، ويوصل طوله 60 سنتيمتر. [sto_rhs] ما لقينا مصدر عن تحمّله لصيف مدننا الحار."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "اللافندر",
+     "lexicon/lavender"
+    ],
+    [
+     "من المعجم",
+     "لافندر السنبلة",
+     "lexicon/spike-lavender"
+    ],
+    [
+     "من المعجم",
+     "إكليل الجبل",
+     "lexicon/rosemary"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Spanish Lavender: What Has a Beetle to Do with It? | Notat",
+   "desc": "A lavender with purple plumes, and an oil with compounds like those in a beetle's spray. Is it the dharm of dharm honey? And why is Seville oil different?",
+   "alt": "Sprigs of lavender with short, thick, dark purple flower heads, each topped with upright plumes of lighter purple",
+   "short": "Spanish lavender is a Mediterranean shrub [sto_kew] with coloured plumes above every flower head. [sto_rhs] Its oil is natural, from one plant and not a blend, steam distilled from the flowering tops. [sto_flo] Two kinds matter here: the common one smells of rosemary and camphor, [sto_tgs] while Seville lavender, from south-western Spain and Portugal, smells of apricot, dried fig and leather. [sto_edn]",
+   "scent": "The common kind: rosemary and camphor; [sto_tgs] Seville lavender: fig and leather [sto_edn]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Is it the dharm of the Saudi mountains?",
+     [
+      "Have you tasted dharm honey? It is one of the well-known honeys of Al-Baha, in south-western Saudi Arabia. [sto_eqt] A farmer from Taif says it is lavender honey, and that the shrub grows by itself in their mountains, though there is less and less of it. [sto_sla]",
+      "Al-Qamus al-Muhit, an old Arabic dictionary, describes dharm like this: a sweet-smelling shrub with fruit like acorns and flowers like those of thyme, whose honey is better than others. Then it adds: or it is what the Greeks call ustukhudus. Its commentary, Taj al-Arus, adds that it is found in the mountains of Taif and Yemen. [sto_taj]",
+      "So is the dharm of those mountains the same as this Mediterranean plant? It seems not. The checklist of Britain's Kew Gardens, a world reference for plants, names neither Saudi Arabia nor Yemen in its native range. [sto_kew] It does give another lavender as native to the Arabian Peninsula, Lavandula dentata, whose Persian name is also ustukhudus. [sto_kwd] One name, then, for more than one species, and we do not know exactly which one dharm is."
+     ]
+    ],
+    [
+     "A smell of its own, and a beetle",
+     [
+      "In America there is a beetle that lives on carrion, named Necrodes. Pick it up and it sprays you with a foul liquid. But in a paper from 1982 two researchers described something odd: over the stench lay a distinct aromatic fragrance. The spray held two compounds nobody had known before, alpha- and beta-necrodol. [sto_psy]",
+      "The surprise is that compounds of the necrodol family also turned up in Seville lavender. [sto_tis] Researchers tested its oil from 66 sites and wrote that it is the only lavender with these compounds, and that they are what gives it a smell unlike other lavenders. One of them alone makes up about a fifth of the oil. [sto_mdp] As for the fig and leather in particular, we found no source linking these compounds to them.",
+      "Do not worry, there are no beetles in the oil: it all comes from the flowers and leaves of the plant. [sto_edn] Nor does the story end there. Researchers took these compounds from the oil and made from them a scent that draws the males of an insect that harms citrus and grapes, with the idea of helping to control it. [sto_lev]"
+     ]
+    ],
+    [
+     "Plumes that wave to the bees",
+     [
+      "The plumes on top are not flowers. They are four coloured leaflets 2.5 centimetres long, and the real flowers, dark and tightly packed, sit below them [sto_rhs] and are very small. [sto_gri]",
+      "What are they for? A Spanish researcher cut them off whole shrubs, and the bees went on visiting them like the others. Then he cut them from one half of a shrub and left the other, and bees coming from afar headed for the half that still had its plumes. It works like a raised flag that says: food here. [sto_her]"
+     ]
+    ],
+    [
+     "A festival scented from the ground",
+     [
+      "In Portugal it grows freely in unused fields, and people call it rosmaninho. They spread it on the ground before summer processions pass, so its scent rises from underfoot. At the midsummer feasts they burn it for its scented smoke. [sto_por]",
+      "Its name reached the sea: islands near Toulon in southern France were once called the Stoechades, after this plant that abounds there. [sto_phg]",
+      "Oddly, European apothecary shops sold its flowers as Stoechas arabica, the Arabian one. The name was wrong, and the authors of an old English book admitted they did not know how it came about. [sto_phg]"
+     ]
+    ],
+    [
+     "From the wild to the scent of a night in Seville",
+     [
+      "The French company Florihana says its plants are picked in the wild in Spain and steam distilled. [sto_flo] In a laboratory test on Seville lavender, a kilo of fresh plant gave on average only about 3 grams of oil. [sto_mdp] Seville lavender also gives a concentrated extract that perfumers call an absolute, dark green in colour and more strongly fruity. [sto_tis]",
+      "That absolute went into a perfume with a story. The writer Denyse Beaulieu told the perfumer Bertrand Duchaufour about a night in Seville, under an orange tree in blossom with incense smoke around her. When he had heard the story he said it would make a very good perfume, and he made it for L'Artisan Parfumeur in 2012 as Séville à l'aube, \"Seville at dawn\". It has orange blossom, incense and beeswax, along with Seville lavender. [sto_gdm]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How do I tell it from ordinary lavender?",
+     "By eye: look for the upright plumes on top of the flower head. [sto_rhs] By nose: the common kind smells closer to rosemary than to ordinary lavender. [sto_gri] The Seville oil is nothing like ordinary lavender oil: sweet and resinous, meaning it recalls tree gum, with dried fruit, hay and leather. [sto_tis]"
+    ],
+    [
+     "Is it French lavender or Spanish lavender?",
+     "It goes by both, and it is the same plant: an old English herbal calls it French, [sto_gri] and the Tisserand Institute calls it Spanish. [sto_tis] When buying a plant or an oil, look for the Latin name Lavandula stoechas. Seville lavender is a form of it, marked with the word luisieri. [sto_edn]"
+    ],
+    [
+     "Can I grow it at home?",
+     "Britain's Royal Horticultural Society says it wants full sun and soil that drains well, and grows to 60 centimetres. [sto_rhs] We found no source on how it copes with the hot summers of Saudi cities."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Lavender",
+     "lexicon/lavender"
+    ],
+    [
+     "From the lexicon",
+     "Spike lavender",
+     "lexicon/spike-lavender"
+    ],
+    [
+     "From the lexicon",
+     "Rosemary",
+     "lexicon/rosemary"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "bay-laurel": {
+  "srcs": [
+   "lau_arc",
+   "lau_pla",
+   "lau_une",
+   "lau_nah",
+   "lau_syh",
+   "lau_ghw",
+   "lau_hnd",
+   "lau_gre",
+   "lau_her",
+   "lau_sc",
+   "lau_mon",
+   "lau_dry",
+   "lau_rev",
+   "lau_pli",
+   "lau_dam",
+   "lau_asw",
+   "lau_osm"
+  ],
+  "origin": [
+   "حوض المتوسط [lau_pla]",
+   "The Mediterranean region [lau_pla]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت عطري أحادي طبيعي، يعني من نبتة وحدة ومو خلطة [lau_arc]",
+    "A single natural essential oil, from one plant and not a blend [lau_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الورق والأغصان الصغيرة بالبخار [lau_arc]",
+    "Steam distillation of the leaves and small branches [lau_arc]"
+   ],
+   [
+    "زيت الصابون شي ثاني",
+    "Not the soap oil",
+    "زيت صابون حلب يطلع من غلي الثمر، مو من الورق [lau_une]",
+    "The oil in Aleppo soap comes from boiling the berries, not from the leaves [lau_une]"
+   ],
+   [
+    "من أسمائه بالعربي",
+    "Other Arabic names",
+    "الرند [lau_dam]",
+    "Rand [lau_dam]"
+   ]
+  ],
+  "ar": {
+   "title": "الغار: شجرة وحدة تعطي زيتين | معجم نوتات",
+   "desc": "زيت صابون الغار من الثمر، وزيت الغار اللي في العطور من الورق. ريحته، وقصته في بيت شعر قديم، وكيف تعرف ورقته، مع المصادر.",
+   "alt": "غصن غار بورق أخضر غامق لامع مدبب وحافته متموّجة، ومعه حب أسود يشبه الزيتون الصغير",
+   "short": "زيت الغار زيت عطري أحادي طبيعي، يتقطر بالبخار من ورق شجرة الغار. [lau_arc] اسمها العلمي Laurus nobilis، وموطنها حوض المتوسط. [lau_pla] ريحته منعشة وقوية، فيها كافور وبهار، وتنتهي بحلاوة. [lau_arc] وهو غير زيت الغار اللي في الصابون الحلبي، لأن ذاك يطلع من الثمر. [lau_une]",
+   "scent": "كافور منعش وبهار، وآخره حلو [lau_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "صابون الغار ريحته من الثمر",
+     [
+      "صابون الغار الحلبي ينباع عندنا، وتلقاه حتى في المتجر الإلكتروني لصيدليات النهدي. [lau_nah] ينطبخ من زيت زيتون وزيت غار ومعهم قلو طبيعي، [lau_une] وزيت الغار هو اللي يعطيه ريحته. [lau_syh]",
+      "الخريف موسم حب الغار: تجمعه العوايل في سوريا من الشجر البري، وتطبخه في الموية لين ينفتح قشره، وتشيل الزيت من فوق. [lau_une] وبعد ما ينطبخ الصابون ويتقطّع، ينشف من 6 إلى 9 شهور، والمكان كله يفوح غار. [lau_syh] وفي 2024 دخلت هالصنعة قائمة اليونسكو للتراث. [lau_une]",
+      "بس زيت العطور شي ثاني: يتقطر من الورق. [lau_arc] يعني شجرة وحدة تعطي زيتين، واحد للصابون وواحد للعطر."
+     ]
+    ],
+    [
+     "العود والغار في نار وحدة",
+     [
+      "ابن سيده، عالم لغة أندلسي مات سنة 1066، وصف الغار في قاموسه: شجر كبير، حبّه أسود أصغر من البندق، وورقه طيب الريح «يقع في العطر». [lau_ghw] يعني دخوله في العطر مكتوب من أكثر من 900 سنة.",
+      "وفيه بيت شعر قديم عن نار سهر الشاعر يراقبها: «رُبَّ نارٍ بتُّ أرمقها، تقضم الهنديَّ والغارا». [lau_ghw] والهندي هنا، مثل ما يشرحه «لسان العرب»، هو العود الطيب اللي يجي من الهند. [lau_hnd] تخيّل ريحة هالنار: عود وغار.",
+      "والشاعر اسمه عدي، لكن «لسان العرب» نفسه يقول مرة عدي بن زيد، [lau_ghw] ومرة عدي بن الرقاع. [lau_hnd]"
+     ]
+    ],
+    [
+     "الورقة اللي في قدرك، غار ولا شبيهه؟",
+     [
+      "الاسم الإنجليزي <bdi dir=\"ltr\">bay leaf</bdi> ينكتب على ورق أكثر من شجرة. فيه باحثين قارنوا ورق الغار بخمس أشجار ثانية ينخلط ورقها معه، منها شجرة من قرايب القرفة اسمها <bdi dir=\"ltr\">Cinnamomum tamala</bdi>. وكتبوا إن ريحتها وطعمها ما هي مثل الغار، وإن بعضها ممكن يسبب مشاكل صحية. [lau_pla] وانتبه كذلك من ورق الغار الكرزي، لأنه شجرة ثانية ويشبهه. [lau_gre]",
+      "ورقة الغار تعرفها كذا: سميكة مثل الجلد، وجهها لامع، وحافتها متموّجة بدون أسنان. وإذا كسرتها فاحت، لأن زيتها محبوس في خلايا صغيرة داخلها. [lau_gre] وتبي تتخيّل ريحة الزيت؟ افرك ورقة غار طازجة. الريحة قريبة منها، بس الزيت أقوى، مثل ما يوصفه بائع الزيوت Hermitage. [lau_her]",
+      "وستيفن أركتاندر، خبير مواد العطور، حكى في 1960 قصة طريفة. في تركيا وإيطاليا كانوا يرصّون قطع خلاصة عرق السوس بين طبقات من ورق الغار الناشف، عشان ما تتكوّن عليها قشرة، ويصدّرونها. ويقول إن كل ورق الغار في مطابخ الدول الاسكندنافية وقتها ممكن يكون من هالتغليف، وفيه لمحة من حلاوة السوس. فما يعرف الناس هناك طعمه الأصلي إلا إذا قطفوه من شجيرات الغار المزروعة قدام مقاهيهم في الصيف. [lau_arc]"
+     ]
+    ],
+    [
+     "كيف يطلع زيت العطور",
+     [
+      "عند ScenTree، وهي قاعدة بيانات للعطّارين، ينجمع الورق في أكتوبر ونوفمبر، ويكسّرونه وينشّفونه، وبعدها يقطرونه بالبخار مدة توصل 3 ساعات. وكل 100 كيلو ورق تعطي تقريبًا 1.3 كيلو زيت. [lau_sc]",
+      "والموسم يفرق. في دراسة على غار ساحل الجبل الأسود، ورق الصيف عطى زيت أكثر من ورق الشتا بقرابة الثلثين. [lau_mon]",
+      "وللبيت: الأحسن تنشّف ورق الغار بدل ما تجمّده. لما جرّبوا طرق الحفظ، الورق اللي نشف في الهوا ما فقد من ريحته إلا القليل، واللي تجمّد فقد كثير منها. [lau_dry]"
+     ]
+    ],
+    [
+     "تاج النصر وورق يطقطق",
+     [
+      "عند اليونان القدماء الغار شجرة أبولو، وتاجه صار رمز النصر. [lau_rev]",
+      "والكاتب الروماني بليني ينقل إن الإمبراطور تيبيريوس كان يلبس تاج غار إذا رعدت السما، لأنه يخاف من الصواعق. ويقول إن الغار يطقطق في النار كأنه معترض على حرقه. وتفسيرها في حاشية الترجمة الإنجليزية أبسط: الصوت من الزيت العطري، يشق خلايا الورقة وهو طالع. [lau_pli]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الغار هو الرند؟",
+     "إيه، معجم أسماء النباتات في مجمع اللغة العربية بدمشق يحط الاسمين للنبتة نفسها. [lau_dam] وبعض الناس يسمّون ورقه «ورق سيدنا موسى». [lau_asw]"
+    ],
+    [
+     "هل هو نفسه ورق الباي اللي يطلع منه البي رم؟",
+     "لا. ذاك زيت شجرة ثانية، ويتقطر في جزر الهند الغربية. [lau_gre] واللخبطة جاية من الاسم الإنجليزي، لأن كلمة <bdi dir=\"ltr\">bay</bdi> تنقال للثنتين. [lau_pla]"
+    ],
+    [
+     "في أي عطر أشمه؟",
+     "من المشهور Invictus من باكو رابان. دليل العطور Osmoz ينقل عن الدار إن انتعاشه من الجريب فروت ورذاذ البحر وورق الغار. [lau_osm] وهذا وصف للريحة، وما نعرف هل فيه زيت غار طبيعي. وعمومًا الزيت يدخل في العطور الرجالية. [lau_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الآس",
+     "lexicon/myrtle"
+    ],
+    [
+     "من المعجم",
+     "ورق الباي",
+     "lexicon/bay-rum"
+    ],
+    [
+     "من المعجم",
+     "اليوكالبتوس",
+     "lexicon/eucalyptus"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Bay Laurel: One Tree, Two Oils | Notat",
+   "desc": "The laurel oil in soap comes from the berries; the one in perfume comes from the leaves. Its smell, an old verse and how to know the leaf, with sources.",
+   "alt": "A laurel branch with dark, glossy, pointed leaves with wavy edges, and black berries like small olives",
+   "short": "Laurel leaf oil is a single natural essential oil, steam distilled from the leaves of the laurel tree. [lau_arc] The tree is Laurus nobilis, native to the Mediterranean region. [lau_pla] It smells fresh and strong, of camphor and spice, with a sweet end. [lau_arc] It is not the laurel oil of Aleppo soap, which comes from the berries. [lau_une]",
+   "scent": "Fresh camphor and spice, sweet at the end [lau_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Laurel soap smells of the berries",
+     [
+      "Aleppo laurel soap is sold in Saudi Arabia, even in the online shop of the Nahdi pharmacies. [lau_nah] It is cooked from olive oil and laurel oil with natural lye, [lau_une] and the laurel oil is what gives it its smell. [lau_syh]",
+      "Autumn is berry season: Syrian families gather the berries from wild laurel trees and cook them in water until the skins break open and the oil can be lifted off the top. [lau_une] Once cooked and cut, the soap dries for 6 to 9 months, and the whole place smells of laurel. [lau_syh] In 2024 the craft joined UNESCO's heritage list. [lau_une]",
+      "The perfumer's oil is another thing: it is distilled from the leaves. [lau_arc] So one tree gives two oils, one for soap and one for perfume."
+     ]
+    ],
+    [
+     "Oud and laurel in one fire",
+     [
+      "Ibn Sida, an Andalusian scholar of language who died in 1066, described laurel in his dictionary: a large tree, with black berries smaller than a hazelnut and sweet-smelling leaves that \"go into perfume\". [lau_ghw] So its place in perfume has been on record for more than 900 years.",
+      "There is also an old line of verse about a fire the poet sat up watching, as it \"gnawed the Indian and the laurel\". [lau_ghw] The Indian here, as the dictionary Lisan al-Arab explains, is the fragrant oud that comes from India. [lau_hnd] Imagine the smell of that fire: oud and laurel.",
+      "The poet was called Adi, but Lisan al-Arab itself names him once as Adi ibn Zayd [lau_ghw] and once as Adi ibn al-Riqa. [lau_hnd]"
+     ]
+    ],
+    [
+     "The leaf in your pot: laurel or a lookalike?",
+     [
+      "The English name \"bay leaf\" is put on the leaves of more than one tree. Researchers compared laurel with five other trees whose leaves are confused with it, among them a relative of cinnamon, Cinnamomum tamala. They wrote that the others do not smell or taste like laurel, and that some can cause health problems. [lau_pla] Beware of cherry laurel leaves too: a different tree that can be mistaken for it. [lau_gre]",
+      "This is how to know a laurel leaf: leathery, glossy on top, with a wavy edge and no teeth. Break it and it gives off its smell, because the oil is held in small cells inside. [lau_gre] Want an idea of how the oil smells? Rub a fresh laurel leaf. The smell is close, only stronger in the oil, as the oil seller Hermitage describes it. [lau_her]",
+      "Steffen Arctander, an expert on perfume materials, told a curious story in 1960. In Turkey and Italy, pieces of liquorice extract were packed between layers of dried laurel leaves so that no crust would form, then exported. He says all the laurel leaves in Scandinavian kitchens of the time may have come from that packing, with a faint sweetness of liquorice. People there would not know the true flavour unless they picked leaves from the little laurel trees outside their cafés in summer. [lau_arc]"
+     ]
+    ],
+    [
+     "How the perfumer's oil is made",
+     [
+      "According to ScenTree, a database for perfumers, the leaves are gathered in October and November, crushed and dried, then steam distilled for up to 3 hours. Every 100 kilos of leaves give about 1.3 kilos of oil. [lau_sc]",
+      "The season matters. In a study of laurel on the coast of Montenegro, summer leaves gave about two thirds more oil than winter ones. [lau_mon]",
+      "For the home: better to dry laurel leaves than freeze them. When ways of keeping them were tested, leaves dried in air lost very little of their smell, while frozen ones lost a good deal. [lau_dry]"
+     ]
+    ],
+    [
+     "A victor's crown and a crackling leaf",
+     [
+      "To the ancient Greeks laurel was Apollo's tree, and its crown became a symbol of victory. [lau_rev]",
+      "The Roman writer Pliny reports that the emperor Tiberius put on a laurel wreath when it thundered, for fear of lightning. He also says laurel crackles in the fire as if in protest at being burned. A note in the English translation has a simpler explanation: the sound is the essential oil bursting the cells of the leaf on its way out. [lau_pli]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is ghar the same as rand?",
+     "Yes. The plant dictionary of the Arab Academy of Damascus gives both Arabic names to the same plant. [lau_dam] Some people also call the leaves \"the leaves of our master Moses\". [lau_asw]"
+    ],
+    [
+     "Is it the bay leaf that bay rum is made from?",
+     "No. That is the oil of another tree, distilled in the West Indies. [lau_gre] The mix-up comes from English, where both are called bay. [lau_pla]"
+    ],
+    [
+     "Which perfume can I smell it in?",
+     "A well-known one is Invictus by Paco Rabanne. The perfume guide Osmoz says the house credits its fresh side to grapefruit, sea spray and bay leaf. [lau_osm] That describes the smell; we do not know whether it holds natural laurel oil. In general the oil is used in men's perfumes. [lau_sc]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Myrtle",
+     "lexicon/myrtle"
+    ],
+    [
+     "From the lexicon",
+     "Bay leaf (bay rum)",
+     "lexicon/bay-rum"
+    ],
+    [
+     "From the lexicon",
+     "Eucalyptus",
+     "lexicon/eucalyptus"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "phenylacetaldehyde": {
+  "srcs": [
+   "pac_ar",
+   "pac_sc",
+   "pac_pp",
+   "pac_ppa",
+   "pac_ni",
+   "pac_ya",
+   "pac_pe",
+   "pac_od",
+   "pac_kl",
+   "pac_te",
+   "pac_fe",
+   "pac_th",
+   "pac_co",
+   "pac_be",
+   "pac_mo",
+   "pac_ch",
+   "pac_an",
+   "pac_ro",
+   "pac_gi",
+   "pac_pa",
+   "pac_fr",
+   "pac_si"
+  ],
+  "kind": "molecule",
+  "rows": [
+   [
+    "اسمه بالعربي",
+    "Arabic name",
+    "فينيل أسيتالدهيد، وكذلك فينيل إيثانال، حسب دار العطور Première Peau [pac_ppa]",
+    "فينيل أسيتالدهيد (phenylacetaldehyde) and فينيل إيثانال (phenylethanal), according to the perfume house Première Peau [pac_ppa]"
+   ],
+   [
+    "النوع",
+    "Type",
+    "مادة كيميائية أحادية، موجودة في زهور كثيرة وتنصنع [pac_sc]",
+    "A single chemical, found in many flowers and also manufactured [pac_sc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "من طرق صنعها: بخار أكسيد الستايرين يمر على محفّز فيتحول لها، [pac_sc] أو من كحول الفينيل إيثيل على محفّز من فضة أو ذهب [pac_pp]",
+    "Among the routes: styrene oxide vapour passes over a catalyst and turns into it, [pac_sc] or it is made from phenethyl alcohol over a silver or gold catalyst [pac_pp]"
+   ],
+   [
+    "الاسم الكيميائي",
+    "Chemical name",
+    "<bdi dir=\"ltr\">phenylacetaldehyde</bdi> [pac_ni]",
+    "phenylacetaldehyde [pac_ni]"
+   ],
+   [
+    "اسم قديم لها",
+    "Old name",
+    "Hyacinthin، من اسم زهرة الهياسنت [pac_ar]",
+    "Hyacinthin, after the hyacinth flower [pac_ar]"
+   ],
+   [
+    "رقم CAS",
+    "CAS number",
+    "<bdi dir=\"ltr\">122-78-1</bdi> [pac_ni]",
+    "122-78-1 [pac_ni]"
+   ],
+   [
+    "الصيغة الكيميائية",
+    "Chemical formula",
+    "<bdi dir=\"ltr\">C₈H₈O</bdi> [pac_ni]",
+    "C₈H₈O [pac_ni]"
+   ],
+   [
+    "شكلها",
+    "What it looks like",
+    "سائل بدون لون أو أصفر فاتح، ويثخن مع الوقت [pac_pp]",
+    "A colourless to pale yellow liquid that thickens with time [pac_pp]"
+   ],
+   [
+    "حفظها",
+    "Storage",
+    "مبرّدة، بين 2 و8 درجات [pac_si]",
+    "Kept cold, between 2 and 8 °C [pac_si]"
+   ]
+  ],
+  "ar": {
+   "title": "الفينيل أسيتالدهيد: هياسنت أول، وعسل بعدين | معجم نوتات",
+   "desc": "مادة عطرية ريحتها هياسنت أخضر ثم عسل. تفوح من سلالة بيتونيا بيضا وقت المغرب، وتلقاها في الشاي الأسود والكاكاو. قصتها بمصادرها.",
+   "alt": "سائل الفينيل أسيتالدهيد بدون لون في قارورة زجاج صغيرة غطاها أسود",
+   "short": "الفينيل أسيتالدهيد مادة كيميائية وحدة، مو خلطة. ريحتها قوية: خضرا وزهرية مثل الهياسنت، [pac_ar] وبعد أيام يبقى منها عسل. [pac_pp] تطلع من زهور كثيرة، [pac_sc] وتزيد في حبوب الكاكاو وقت التحميص. [pac_co] وصنّاع العطور يستخدمونها عشان يطلعون ريحة الهياسنت والورد والليلك والعسل، بس ريحتها تضعف مع التخزين. [pac_ar]",
+   "scent": "خضرا وزهرية وحلوة مثل الهياسنت، ونفّاذة، على وصف أركتاندر صاحب كتاب مرجعي في مواد العطور [pac_ar]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "زهرة تفوح وقت المغرب",
+     [
+      "البيتونيا هي الزهرة اللي سووا منها سلة فيها 127,224 زهرة في مهرجان ينبع عام 2024. [pac_ya] ومنها سلالة بيضا اسمها ميتشل، درسوها الباحثين، ولها عادة غريبة: ما تفوح إلا في المسا والليل. [pac_od] وما نعرف هل زهر سلة ينبع كان منها.",
+      "باحثين تابعوا زهرها على مدار اليوم، ولقوا الفينيل أسيتالدهيد من أكثر المواد اللي تطلع منه، وأقوى ما تكون الريحة وقت الغروب. والزهرة ما تخزّن ريحتها من النهار، تصنعها جديدة كل ليلة. [pac_pe]",
+      "وفيه نوع بيتونيا ثاني، غير ميتشل، تزوره فراشة تطير بالليل وتعرف دربها بالشم. حطوا قدامها نبات له ريحة ونبات بدون ريحة، وراحت أكثر للي يفوح. [pac_kl]"
+     ]
+    ],
+    [
+     "ريحة عسل في كوب شاي",
+     [
+      "فيه شاي أسود صيني معروف بأن ريحته عسل. باحثين من فوجيان دوّروا على السبب، وطلعت ثلاث مواد، وحدة منها الفينيل أسيتالدهيد. ولما زادوها مع مادة ثانية اسمها الداماسينون، صارت ريحة العسل أقوى. [pac_te]",
+      "وحتى الشاي الأسود العادي لها دور في ريحته. ورقته يخلونها تتخمّر قبل ما تنشف، ودراسة قارنت أربع درجات تخمير: الورق اللي ما تخمّر زين طلعت ريحته أقرب للعشب، ومن الأسباب إن أثر هالمادة فيه أقل. [pac_fe]",
+      "والعسل نفسه؟ باحثين جمعوا الهوا اللي فوق عسل الزعتر اليوناني، ولقوا فيه 62 مادة، وهي أكثرها. [pac_th] وفي الكاكاو تزيد كثير وقت التحميص. [pac_co] ما لقينا دراسة قاستها في عسل سعودي."
+     ]
+    ],
+    [
+     "زهرة ما تغش النحل",
+     [
+      "كيف يعرف النحل أي زهرة فيها رحيق قبل ما ينزل عليها؟ باحثين في جامعة زيورخ جربوا على نبتة من عايلة الخردل والملفوف. لقوا إن الزهرة اللي رحيقها ولقاحها أكثر، يطلع منها فينيل أسيتالدهيد أكثر. والنحل الطنّان تعلّمها: بعد ما أكل من هالزهور صار يفضّل هالريحة على غيرها. [pac_be]",
+      "وفراشات كثيرة تدوّر الرحيق تنجذب لها، فجربوها الباحثين طُعم يصيدون فيه الأنواع اللي تخرب الزرع. [pac_mo] وحتى فراشة الطحين تشمها: لما قرّبوا منها روايح شوكولاتة، كانت هالمادة من اللي التقطته قرونها. [pac_ch]"
+     ]
+    ],
+    [
+     "عطر يضعف وهو في المخزن",
+     [
+      "في كتابه عام 1969 نبّه أركتاندر أهل العطور: زبونكم ممكن يستغرب ليش الكمية الجديدة أقوى من اللي عنده من 4 شهور، وهي نفس العطر. إذا كان في العطر كمية واضحة من هالمادة، فريحتها تضعف بعد شهر إلى 3 شهور من التخزين. [pac_ar]",
+      "والمادة الصافية فيها عيب: جزيئاتها تلزق في بعضها، فتتحول لمادة ممكن ما يبقى لها ريحة تقريبًا، [pac_ar] والسائل يثخن إذا طوّل. [pac_pp] وعشان يأخّرون هالشي كانوا يخففونها للنص. ونصيحة أركتاندر إن العطّار يحط منها قليل، عشان ما يبان الفرق كثير إذا ضعفت. [pac_ar]",
+      "ومن العطور اللي لها فيها دور مهم عطر Joy القديم، من أيام الثلاثينات، وهو مبني على الياسمين والورد. هذا كلام مجلة Perfumer & Flavorist عام 1985. ونفس المقال يعدّها من المواد اللي تسبب حساسية، وإن ريحتها الخضرا النفّاذة صعب تلقى لها بديل. [pac_an]"
+     ]
+    ],
+    [
+     "الورد يصنعها قبل المصنع",
+     [
+      "في 1922 كتب باري، صاحب كتاب عن كيميا الزيوت والعطور، إنها من أهم مواد العطور الحديثة، وإن ما أحد لقاها في الزيوت العطرية الطبيعية. [pac_pa] اليوم نعرف إن بتلات الورد تصنعها: تتكوّن فيها أول، ثم تحوّلها الوردة إلى كحول الفينيل إيثيل، المادة الأساسية في ريحتها. [pac_ro]",
+      "ومتى عرفوها؟ موقع ScenTree يكتب 1908، [pac_sc] بس كتاب غيلدمايستر القديم عن الزيوت العطرية ينقل قياساتها من مجلة كيميا عام 1876، يعني كانت معروفة قبل. وفيه ملاحظة طريفة: إذا لمست الجلد صبغته أصفر. [pac_gi]",
+      "وفي المصنع لها أكثر من طريقة. وحدة منها يمررون بخار مادة اسمها أكسيد الستايرين على محفّز، يعني مادة تسرّع التفاعل، فيتحول لها. [pac_sc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بينها وبين كحول الفينيل إيثيل؟",
+     "قرايب، والوردة تصنع الثاني من الأول. [pac_ro] الفينيل أسيتالدهيد ريحتها خضرا ونفّاذة، [pac_ar] وكحول الفينيل إيثيل هو أساس ريحة الورد. [pac_ro] وغالبًا تنباع الأولى مخففة في الثاني. [pac_sc]"
+    ],
+    [
+     "وين أشمها؟",
+     "أقرب شي لك ريحة العسل اللي في بعض الشاي الأسود، [pac_te] بس هي هناك مع مواد ثانية. وإذا مريت على محل ورد فيه هياسنت، قرّب منه: أركتاندر يقول إن ريحتها تشبهه. [pac_ar]"
+    ],
+    [
+     "هل هي في عطور اليوم؟",
+     "في بعضها، وبكمية صغيرة. متجر المواد العطرية Fraterworks يقول إنه لقاها في 11٪ من التركيبات اللي درسها، ومتوسطها 0.03٪ من خلاصة العطر قبل التخفيف. [pac_fr] هذا كلام بائع، وما لقينا مصدر مستقل يسمّي عطر ينباع اليوم فيه."
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "كحول الفينيل إيثيل",
+     "lexicon/phenethyl-alcohol"
+    ],
+    [
+     "من المعجم",
+     "العسل",
+     "lexicon/honey"
+    ],
+    [
+     "من المعجم",
+     "النرجس",
+     "lexicon/narcissus"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Phenylacetaldehyde: Hyacinth First, Honey Later | Notat",
+   "desc": "A perfume material that smells of green hyacinth, then honey. A white petunia line gives it off at dusk, and it is in black tea and cocoa.",
+   "alt": "Colourless phenylacetaldehyde liquid in a small glass vial with a black cap",
+   "short": "Phenylacetaldehyde is a single chemical, not a blend. It smells strong: green and floral like hyacinth, [pac_ar] and after some days what remains is honey. [pac_pp] It comes from many flowers, [pac_sc] and it rises in cocoa beans as they roast. [pac_co] Perfumers use it to bring out hyacinth, rose, lilac and honey smells, though its smell fades in storage. [pac_ar]",
+   "scent": "Green, floral and sweet like hyacinth, and piercing, says Arctander, author of a reference book on perfume materials [pac_ar]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A flower that smells at dusk",
+     [
+      "The petunia is the flower that filled a basket of 127,224 blooms at the 2024 festival in Yanbu, on the Saudi Red Sea coast. [pac_ya] One white line of it, called Mitchell, studied by researchers, has an odd habit: it is fragrant only in the evening and at night. [pac_od] We do not know whether the Yanbu basket used it.",
+      "Researchers followed its flowers around the clock and found phenylacetaldehyde among the main substances they give off, with the scent at its strongest at sunset. The flower does not store its scent through the day; it makes it fresh each night. [pac_pe]",
+      "Another kind of petunia, not Mitchell, is visited by a moth that flies at night and finds its way by smell. Given scented and unscented plants, it went more to the scented ones. [pac_kl]"
+     ]
+    ],
+    [
+     "The smell of honey in a cup of tea",
+     [
+      "There is a Chinese black tea known for smelling of honey. Researchers from Fujian looked for the cause and found three substances, phenylacetaldehyde among them. When they added more of it together with another, called damascenone, the honey smell grew stronger. [pac_te]",
+      "Even ordinary black tea owes it something. The leaf ferments before it is dried, and one study compared four degrees of fermentation: leaves that had not fermented enough smelled closer to grass, partly because this substance counted for less in them. [pac_fe]",
+      "And honey itself? Researchers collected the air above Greek thyme honey and found 62 substances in it, this one the most abundant. [pac_th] In cocoa it rises sharply during roasting. [pac_co] We found no study that measured it in Saudi honey."
+     ]
+    ],
+    [
+     "A flower that is honest with bees",
+     [
+      "How does a bee know which flower holds nectar before landing? Researchers at the University of Zurich tested a plant from the mustard and cabbage family. The flowers with more nectar and pollen gave off more phenylacetaldehyde. Bumblebees learned it: after feeding on these flowers they came to prefer this smell to others. [pac_be]",
+      "Many moths that look for nectar are drawn to it too, so researchers tried it as bait in traps for species that harm crops. [pac_mo] Even the flour moth smells it: when chocolate aromas were brought to it, this was among the substances its antennae picked up. [pac_ch]"
+     ]
+    ],
+    [
+     "A perfume that weakens in storage",
+     [
+      "In his 1969 book Arctander warned the trade: your customer may wonder why the new batch is stronger than his stock from 4 months ago, when it is the same perfume. If a perfume holds a noticeable amount of this material, its smell fades after one to 3 months in storage. [pac_ar]",
+      "The pure material has a flaw: its molecules join together into a material that may have almost no smell, [pac_ar] and the liquid thickens on standing. [pac_pp] To slow this, it was common to store it diluted by half. Arctander advised perfumers to use only a little, so the change shows less when it fades. [pac_ar]",
+      "One perfume in which it plays an important part is the old Joy, of the 1930s, built on jasmine and rose. So wrote the magazine Perfumer & Flavorist in 1985. The same article counts it among materials that cause allergy, and says that its piercing green smell is hard to replace. [pac_an]"
+     ]
+    ],
+    [
+     "The rose makes it before the factory does",
+     [
+      "In 1922 Parry, author of a book on the chemistry of oils and perfumes, wrote that it was one of the most important modern perfume materials, and that it had not been found in natural essential oils. [pac_pa] Today we know that rose petals make it: it forms in them first, then the rose turns it into phenethyl alcohol, the main substance in its scent. [pac_ro]",
+      "When was it first known? The ScenTree site writes 1908, [pac_sc] but Gildemeister's old book on essential oils quotes measurements of it from a chemistry journal of 1876, so it was known earlier. The book has a curious note: when it touches skin it stains it yellow. [pac_gi]",
+      "The factory has more than one route. In one of them, the vapour of a substance called styrene oxide passes over a catalyst, a material that speeds up a reaction, and turns into this one. [pac_sc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How does it differ from phenethyl alcohol?",
+     "They are relatives, and the rose makes the second from the first. [pac_ro] Phenylacetaldehyde is the green, piercing one, [pac_ar] while the second is the base of the rose smell. [pac_ro] The first is often sold diluted in the second. [pac_sc]"
+    ],
+    [
+     "Where can I smell it?",
+     "The nearest thing to you is the honey smell of some black teas, [pac_te] though there it comes with other substances. And if you pass a flower shop with hyacinths, go close: Arctander says it smells like them. [pac_ar]"
+    ],
+    [
+     "Is it in today's perfumes?",
+     "In some, and in a small amount. The perfume materials shop Fraterworks says it found it in 11% of the formulas it studied, at an average of 0.03% of the perfume concentrate before dilution. [pac_fr] That is a seller's word, and we found no independent source that names a perfume on sale today containing it."
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Phenethyl alcohol",
+     "lexicon/phenethyl-alcohol"
+    ],
+    [
+     "From the lexicon",
+     "Honey",
+     "lexicon/honey"
+    ],
+    [
+     "From the lexicon",
+     "Narcissus",
+     "lexicon/narcissus"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "tansy-blue": {
+  "srcs": [
+   "btan_kew",
+   "btan_tds",
+   "btan_mal",
+   "btan_ett",
+   "btan_pp",
+   "btan_bio",
+   "btan_nic",
+   "btan_yud",
+   "btan_mfk",
+   "btan_par",
+   "btan_ede",
+   "btan_lan",
+   "btan_gre",
+   "btan_arc",
+   "btan_fra",
+   "btan_fda",
+   "btan_bpg"
+  ],
+  "origin": [
+   "المغرب وإسبانيا والبرتغال وفرنسا [btan_kew]",
+   "Morocco, Spain, Portugal and France [btan_kew]"
+  ],
+  "ar": {
+   "title": "التانسي الأزرق: زهر أصفر وزيت أزرق | معجم نوتات",
+   "desc": "زهرته صفرا وزيته أزرق غامق، والناس تسمّيه بابونج أزرق. كيف تفرّقه عن البابونج الألماني، ومتى يكون أزرق أكثر، مع المصادر.",
+   "alt": "غصن تانسي أزرق بأزهار صفرا صغيرة، وجنبه نقطة زيت أزرق غامق في صحن زجاج",
+   "short": "التانسي الأزرق زيت طبيعي أحادي، يتقطر من الزهر الطري والسيقان لنبتة مغربية اسمها في تجارة العطور Tanacetum annuum. [btan_tds] موطنها غرب المتوسط، من المغرب لين فرنسا. [btan_kew] زهرها أصفر، [btan_mal] وزيتها أزرق غامق. [btan_tds] ريحته عشبية وفاكهية، [btan_ett] وفيها لمحة كافور. [btan_pp] ويسمّونه كذلك البابونج الأزرق المغربي. [btan_bio]",
+   "scent": "عشبي وفاكهي، [btan_ett] مع لمحة كافور [btan_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "بابونج أزرق، بس أي واحد؟",
+     [
+      "تفتح صفحة عطر في متجر سعودي وتلقى بين مكوّناته «البابونج الأزرق»، جنب العود والورد البلغاري. هذا مكتوب عن إكستريه عود سيلك مود من دار فرانسيس كركدجيان. [btan_nic]",
+      "الاسم يطلق على نبتتين. وحدة هي البابونج الألماني، [btan_yud] والثانية التانسي الأزرق حقنا. [btan_bio] وفي نسخة الإكستريه من هالعطر، الدار نفسها تشرح إنها تقصد الألماني. [btan_mfk] أما نسخة الأو دو بارفان، فموقع العطور Parfumo حاطها تحت التانسي الأزرق. [btan_par]",
+      "وفيه اسم ثالث يلخبط: «البابونج المغربي» بدون كلمة أزرق. هذي نبتة ثانية، وزيتها أصفر. [btan_yud] عشان كذا الاسم اللاتيني أهم من العربي وقت الشراء: دوّر على Tanacetum annuum. [btan_ede]"
+     ]
+    ],
+    [
+     "الأزرق يطلع وقت التقطير",
+     [
+      "لا تدوّر على الأزرق في الزهرة، لأنها صفرا. [btan_mal] اللون يتكوّن من حرارة التقطير، على كلام منتج يزرعها ويقطّرها في المغرب. [btan_lan] المادة الزرقا اسمها الكامازولين، [btan_bio] وهي نفسها اللي تلوّن زيت البابونج الألماني. [btan_yud]",
+      "وعشان تتخيل الكمية: في تجربة على عشب مغربي طري، طلع نص كيلو زيت من كل 100 كيلو. [btan_gre] يعني على هالتجربة، كيلو الزيت يبي له قرابة 200 كيلو عشب."
+     ]
+    ],
+    [
+     "متى يكثر الأزرق؟",
+     [
+      "باحثين تابعوا زيت النبتة من يونيو لين أكتوبر، وتدل نتايجهم على إن المادة الزرقا تقل فيه مع تقدّم الموسم. يعني زيت أول الصيف أغنى فيها من زيت الخريف. [btan_gre]",
+      "بس لا تحكم على الزيت من لونه. في زيت من جهة تطوان كانت المادة الزرقا أقل من 4٪، ومع ذلك الباحثين قالوا إن لونه أزرق غامق مرة. وأكثر شي فيه كان الكافور. [btan_ett]",
+      "وش يسوي في العطر؟ شركة Biolandes تقول إن كمية قليلة مرة منه تعطي العطر حدّة، ومعها لمحة من ريحة المُرّ (الصمغ العطري). وإنه يمشي مع العطور الشرقية والتوابل والمسك. وتنبّه من لونه القوي. [btan_bio]"
+     ]
+    ],
+    [
+     "جرّبوه على مرض النخل",
+     [
+      "عند النخل في المغرب عدو اسمه «البيوض»، مرض فطري يذبّل النخلة. [btan_ett]",
+      "في 2023 نشر باحثين تجربة حطوا فيها زيت التانسي الأزرق قدام هالفطر في المختبر، والزيت وقّف نموه. التجربة ما وصلت لنخلة في مزرعة. [btan_ett]"
+     ]
+    ],
+    [
+     "نبتة تعبت من الطلب",
+     [
+      "شركة Malagassi تقول إن النبتة صارت أندر من كثر ما انقطفت من البر. [btan_mal] ومنتج ثاني في المغرب يقول إنها مهددة لنفس السبب، فزرعها في مزرعته. [btan_lan]",
+      "وهذا يوصل للقارورة: Biolandes تقول إن الإفراط في زراعتها بالمغرب خلى توفيرها أصعب وجودتها متذبذبة. يعني ممكن تلقى فرق بين قارورة وقارورة. [btan_bio]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل هو نفسه نبتة التانسي المعروفة؟",
+     "لا، قريبتها بس. المعروفة في أوروبا اسمها Tanacetum vulgare، وزيتها بين الأصفر والبرتقالي، وريحته حادة وبهارية. [btan_arc] لو لقيت زيت تانسي أصفر، فهو غير هذا. [btan_tds]"
+    ],
+    [
+     "وش أقرب شي لريحته؟",
+     "البائع Fraterworks يشبّهه بتفاح مستوي وعسل دافي مع عشب وكافور خفيف. [btan_fra] وبائع ثاني هو Eden يحس فيه مرارة خضرا أكثر. [btan_ede] يعني قريب من البابونج، وفيه برودة."
+    ],
+    [
+     "وين أشمّه؟ وأقدر أحطه على بشرتي؟",
+     "تنباع منه قوارير صغيرة، من 1 مل عند البائع Eden، [btan_ede] وموقع Parfumo يعد 126 عطر فيه هالنوتة. [btan_par] أما البشرة، فهيئة الغذاء والدواء الأمريكية تنبّه: مو معناه إن الزيت من نبتة إنه آمن على الجلد. نباتات كثيرة تهيّجه أو تسبب حساسية. [btan_fda]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "البابونج",
+     "lexicon/chamomile"
+    ],
+    [
+     "من المعجم",
+     "الكافور",
+     "lexicon/camphor"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Blue Tansy: Yellow Flower, Blue Oil | Notat",
+   "desc": "Its flower is yellow, its oil deep blue, and people call it blue chamomile. How to tell it from German chamomile and when it is bluest, with sources.",
+   "alt": "A stem of blue tansy with small yellow flowers beside a drop of deep blue oil in a glass dish",
+   "short": "Blue tansy is a single natural oil, distilled from the fresh flowers and stems of a Moroccan plant that the trade calls Tanacetum annuum. [btan_tds] It is native to the western Mediterranean, from Morocco to France. [btan_kew] The flower is yellow, [btan_mal] the oil deep blue. [btan_tds] It smells herbal and fruity, [btan_ett] with a touch of camphor. [btan_pp] It is also called Moroccan blue chamomile. [btan_bio]",
+   "scent": "Herbal and fruity, [btan_ett] with a touch of camphor [btan_pp]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Blue chamomile, but which one?",
+     [
+      "Open a perfume page in a Saudi shop and you may find \"blue chamomile\" among the ingredients, next to oud and Bulgarian rose. That is how one shop lists the extrait Oud Silk Mood by the house of Francis Kurkdjian. [btan_nic]",
+      "The name is used for two plants. One is German chamomile, [btan_yud] the other is our blue tansy. [btan_bio] For the extrait, the house itself explains that it means the German one. [btan_mfk] The eau de parfum version is filed under blue tansy by the perfume site Parfumo. [btan_par]",
+      "A third name adds to the muddle: \"Moroccan chamomile\", without the word blue. That is a different plant, and its oil is yellow. [btan_yud] So when buying, the Latin name matters more than the common one: look for Tanacetum annuum. [btan_ede]"
+     ]
+    ],
+    [
+     "The blue appears in the still",
+     [
+      "Do not look for blue in the flower; it is yellow. [btan_mal] The colour forms in the heat of distillation, says a producer who grows and distils it in Morocco. [btan_lan] The blue compound is called chamazulene, [btan_bio] the same one that colours German chamomile oil. [btan_yud]",
+      "To picture the quantity: in one trial on fresh Moroccan herb, every 100 kilos gave half a kilo of oil. [btan_gre] At that rate, a single kilo takes about 200 kilos of herb."
+     ]
+    ],
+    [
+     "When is there most blue?",
+     [
+      "Researchers looked at the oil from June to October, and their results suggest that it holds less and less of the blue compound as the season goes on. Early summer oil is richer in it than autumn oil. [btan_gre]",
+      "Still, do not judge the oil by its colour. In one oil from the Tetouan area the blue compound was under 4%, yet the researchers described its colour as very dark blue. Camphor was what it held most of. [btan_ett]",
+      "What does it do in a perfume? The company Biolandes says a very small amount brings an edge and something close to myrrh, and that it goes with oriental perfumes, spices and musk. It also warns about the strong colour. [btan_bio]"
+     ]
+    ],
+    [
+     "Tried against a palm disease",
+     [
+      "Date palms in Morocco have an enemy called Bayoud, a fungal disease that wilts the palm. [btan_ett]",
+      "In 2023 researchers published a trial that set blue tansy oil against this fungus in the laboratory, and the oil stopped its growth. The trial did not reach a palm on a farm. [btan_ett]"
+     ]
+    ],
+    [
+     "A plant worn down by demand",
+     [
+      "The company Malagassi says the plant has become rarer because so much was picked from the wild. [btan_mal] Another producer in Morocco calls it threatened for the same reason, and so grows it on its own farm. [btan_lan]",
+      "This reaches the bottle too: Biolandes says overcultivation in Morocco has made it harder to supply and its quality uneven. You may find a difference between one bottle and the next. [btan_bio]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is it the same as the well-known tansy?",
+     "No, only a relative. The one well known in Europe is Tanacetum vulgare, whose oil is between yellow and orange, with a sharp, spicy smell. [btan_arc] If you find a yellow tansy oil, it is not this one. [btan_tds]"
+    ],
+    [
+     "What does it smell closest to?",
+     "The seller Fraterworks likens it to ripe apple and warm honey with herbs and a little camphor. [btan_fra] Another seller, Eden, finds more green bitterness in it. [btan_ede] In short, close to chamomile, with something cool."
+    ],
+    [
+     "Where can I smell it, and can I put it on my skin?",
+     "It is sold in small bottles, from 1 ml at the seller Eden, [btan_ede] and the site Parfumo counts 126 perfumes with this note. [btan_par] As for skin, the US Food and Drug Administration warns that coming from a plant does not make an oil safe: many plants irritate or cause allergic reactions. [btan_fda]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Chamomile",
+     "lexicon/chamomile"
+    ],
+    [
+     "From the lexicon",
+     "Camphor",
+     "lexicon/camphor"
+    ]
+   ]
+  },
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، يعني من نبتة وحدة مو خلطة [btan_tds]",
+    "A single natural oil, from one plant and not a blend [btan_tds]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير بالبخار للزهر الطري والسيقان [btan_tds] [btan_gre]",
+    "Steam distillation of the fresh flowers and stems [btan_tds] [btan_gre]"
+   ],
+   [
+    "الاسم العلمي اليوم",
+    "Scientific name today",
+    "Vogtia annua عند حدائق Kew في لندن، [btan_kew] والتجار باقين على القديم Tanacetum annuum [btan_tds]",
+    "Vogtia annua at Kew Gardens in London; [btan_kew] the trade keeps the old Tanacetum annuum [btan_tds]"
+   ],
+   [
+    "أسماء ثانية",
+    "Other names",
+    "البابونج الأزرق المغربي، [btan_bio] والتناسي الأزرق [btan_bpg]",
+    "Moroccan blue chamomile, [btan_bio] and in Arabic also التناسي الأزرق [btan_bpg]"
+   ]
+  ],
+  "date": "2026-12-24"
+ },
+ "yarrow": {
+  "srcs": [
+   "yar_arc",
+   "yar_kew",
+   "yar_qay",
+   "yar_jaz",
+   "yar_maan",
+   "yar_dic",
+   "yar_nem",
+   "yar_chem",
+   "yar_est",
+   "yar_srb",
+   "yar_kon",
+   "yar_chi",
+   "yar_pie",
+   "yar_star",
+   "yar_code",
+   "yar_eden",
+   "yar_fra",
+   "yar_pp",
+   "yar_brk",
+   "yar_gue",
+   "yar_far",
+   "yar_jo",
+   "yar_tgsc"
+  ],
+  "origin": [
+   "المناطق المعتدلة من أوروبا وآسيا، ومعها العراق وإيران [yar_kew]",
+   "Temperate Europe and Asia, Iraq and Iran included [yar_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي [yar_arc]",
+    "A single natural oil [yar_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير بالبخار للعشبة الناشفة، [yar_arc] أو للأطراف المزهرة [yar_code]",
+    "Steam distillation of the dried herb [yar_arc] or of the flowering tops [yar_code]"
+   ]
+  ],
+  "ar": {
+   "title": "الأخيلية: قريبة القيصوم وزيتها الأزرق | معجم نوتات",
+   "desc": "زهرتها بيضا وزيتها ممكن يطلع أزرق غامق. وش علاقتها بالقيصوم ومدينة القيصومة، ومن وين يجي اللون، وليش يختارها طير لعشه، مع المصادر.",
+   "alt": "غصن أخيلية بورق ريشي ناعم ورأس مسطح من زهور بيضا صغيرة",
+   "short": "الأخيلية زيت طبيعي من نبتة وحدة، مو خلطة. يقطرونه بالبخار من العشبة الناشفة، ولونه أزرق غامق أو أزرق مخضر أو زيتوني. [yar_arc] ريحته حادة في أولها وفيها كافور، وإذا جف صار أحلى وأهدى. [yar_arc] النبتة اسمها العلمي Achillea millefolium، وموطنها من أوروبا إلى سيبيريا، ومعها العراق وإيران. [yar_kew] والقيصوم اللي ينبت عندنا من نفس الجنس. [yar_maan] [yar_qay]",
+   "scent": "كافور حاد في أوله، ثم حلاوة خفيفة [yar_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "مدينة اسمها من قريب الأخيلية",
+     [
+      "فيه مدينة عندنا اسمها جا من نبتة: القيصومة، جنب حفر الباطن. جريدة الجزيرة كتبت إن القيصوم كان يكثر في مكانها، والبدو سمّوا المكان عليه عشان يدلّون بعض على بيوتهم. [yar_jaz]",
+      "القيصوم اسمه العلمي Achillea fragrantissima، [yar_maan] يعني هو والأخيلية من جنس واحد. حدائق كيو البريطانية، وهي مرجع في أسماء النباتات، تسجّل القيصوم في السعودية، [yar_qay] وما تذكر السعودية بين مواطن الأخيلية. [yar_kew] فهم قرايب، مو نبتة وحدة.",
+      "والعرب من قديم يعرفون ريحة القيصوم. ابن سيده، صاحب معجم قديم، نقل عن عالم النبات أبي حنيفة إنه طيب الريحة ومن رياحين البر، وزهرته صفرا. والزمخشري يقول إن «فلان يمضغ الشيح والقيصوم» يقولونها عن البدوي الخالص. [yar_dic]",
+      "وهو موجود عندنا إلى اليوم: باحثين أخذوه من حايل، [yar_brk] وطريف، [yar_gue] ودرسوا قيصوم مزروع في المدينة. ولما حللوا زيته، ما كانت المادة الزرقا اللي في الأخيلية بين أهم مواده. [yar_far]"
+     ]
+    ],
+    [
+     "زهرة بيضا، ومن وين جا الأزرق؟",
+     [
+      "اللون من مادة زرقا اسمها الكامازولين، [yar_chem] [yar_arc] وغالبًا تتكوّن وقت التقطير نفسه: المستخلص اللي ما يتقطر يطلع فيه قليل منها أو ما تطلع أبد. [yar_nem]",
+      "والوقت يفرق. باحثين من إستونيا قطّروا الأخيلية من نص ساعة إلى 3 ساعات. الزيت زاد قرابة الضعف، والمادة الزرقا زادت قرابة ثلاثة أضعاف. [yar_est]",
+      "بس لا تتوقع الأزرق كل مرة. في صربيا قطّروا نوعين قرايب من مجموعة الأخيلية، كل واحد من جبل: المادة الزرقا كانت 19.42٪ من زيت الأول، وما لقوها في الثاني. [yar_srb]",
+      "وعايلة هالمواد الزرقا اسمها «أزولين». اللي اقترح الاسم عام 1863، من زرقة السما، هو سبتيموس بيس، [yar_chi] نفسه مؤلف كتاب «فن العطارة». [yar_pie]"
+     ]
+    ],
+    [
+     "طير يختارها بأنفه",
+     [
+      "ذكر الزرزور الأوروبي وقت التعشيش يجيب لعشه أعشاب ريحتها قوية، ومنها الأخيلية، ويعرفها بالشم. [yar_star]",
+      "باحثين جرّبوا هالشي على 14 زرزور مخدّر: حطوا نقطتين من زيت الأخيلية على منديل قدام المنقار، وصوّروا المخ. في الربيع تغيّر نشاط مركز الشم مع الريحة. وبعد ما خلص موسم التعشيش، نفس الريحة ونفس الطيور، وما بان فرق. [yar_star]"
+     ]
+    ],
+    [
+     "من العشبة إلى القارورة",
+     [
+      "من الزيت اللي ينباع اليوم زيت بلغاري مقطّر بالبخار: شركة Codeoils تقول من الأطراف المزهرة، [yar_code] وشركة Eden Botanicals تقول من الزهر والورق. [yar_eden]",
+      "والزهر يعطي أكثر. في دراسة على أخيلية من بولندا طلع من كيلو الزهر الناشف 6.1 مل زيت، ومن كيلو العشبة الناشفة 2.4 مل. [yar_kon]",
+      "أركتاندر، خبير مواد العطور، كتب عام 1960 إن استخدامها في العطور قليل، وإن إنتاج زيتها متقطع لدرجة إن اللي يبيه ممكن يضطر يقطّره بنفسه. ومع هذا قال إن ممكن يكون لها مكان، لأن ريحتها العشبية المنعشة ما تشبه غيرها. [yar_arc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل ريحتها مثل البابونج الأزرق؟",
+     "اللون يجمعهم، أما الريحة فما اتفقوا عليها. أركتاندر ما لقى بينهم شبه غير اللون، [yar_arc] وموقع The Good Scents Company يحط البابونج بين كلمات وصفها، وما يحدد أي بابونج، ويذكر معه الشاهي الأخضر وإكليل الجبل. [yar_tgsc]"
+    ],
+    [
+     "وين أشمها؟",
+     "هي نبتة ريحتها قوية، وتنبت في بولندا مثلًا في المروج وجنب الطرق. [yar_kon] وموقع Fragrantica يوصف ورقها المفروك بريحة عشبية مُرّة فيها كافور. [yar_fra] بس لا تفرك نبتة ما تأكدت منها: فيه نبتة سامة جدًا تشبهها، اسمها الشوكران. [yar_pp] أما العطور فقليل اللي يذكرها. [yar_fra] منها Nettle & Wild Achillea من جو مالون، نزل بكمية محدودة عام 2019. الدار ذكرت زهرتها البيضا، وما قالت إنها حطت زيتها. [yar_jo]"
+    ],
+    [
+     "ليش اسمها أخيلية؟",
+     "من أخيل، بطل الإلياذة. الأسطورة اليونانية تقول إنه جرح رجّال وما طاب جرحه، فراح أخيل يسأل خيرون، مخلوق نصفه رجّال ونصفه حصان، ودلّه على هالعشبة. [yar_fra]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "البابونج: زيت أزرق ثاني",
+     "lexicon/chamomile"
+    ],
+    [
+     "من المعجم",
+     "الشيح: رفيق القيصوم في البر",
+     "lexicon/artemisia"
+    ],
+    [
+     "من المعجم",
+     "الأفسنتين: أزرق مرة وأصفر مرة",
+     "lexicon/wormwood"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Yarrow: Desert Cousin, Blue Oil | Notat",
+   "desc": "White flowers, yet the oil can come out deep blue. Its Saudi cousin qaysum, where the colour comes from, and why a bird picks it by smell, with sources.",
+   "alt": "A yarrow stem with fine feathery leaves and a flat head of small white flowers",
+   "short": "Yarrow is a natural oil from one plant, not a blend, steam distilled from the dried herb. It is dark blue, greenish blue or olive. [yar_arc] It opens sharp and camphor-like, then dries down sweeter and softer. [yar_arc] The plant, Achillea millefolium, is native from Europe to Siberia, Iraq and Iran included. [yar_kew] Saudi Arabia's qaysum shares its genus. [yar_maan] [yar_qay]",
+   "scent": "Sharp camphor at first, then a light sweetness [yar_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A town named after yarrow's cousin",
+     [
+      "One Saudi town takes its name from a plant: Al-Qaisumah, near Hafar Al-Batin. Al-Jazirah newspaper wrote that qaysum grew thickly on the spot, and the Bedouin named the place after it so they could direct each other to their tents. [yar_jaz]",
+      "Qaysum is Achillea fragrantissima, [yar_maan] so it shares a genus with yarrow. Kew Gardens in Britain, a reference for plant names, records qaysum in Saudi Arabia [yar_qay] but does not list the country in yarrow's native range. [yar_kew] They are relatives, not one plant.",
+      "Arabs have long known the smell of qaysum. Ibn Sida, author of an old dictionary, quotes the botanist Abu Hanifa calling it sweet-smelling, one of the aromatic plants of the open country, with a yellow flower. Al-Zamakhshari records that \"he chews shih (desert wormwood) and qaysum\" was said of a true Bedouin. [yar_dic]",
+      "It is still with us: researchers have taken it from Hail [yar_brk] and Turaif, [yar_gue] and studied some cultivated in Madinah. When the Madinah oil was analysed, the blue compound found in yarrow was not among its main components. [yar_far]"
+     ]
+    ],
+    [
+     "White flowers, so why is the oil blue?",
+     [
+      "The colour comes from a blue compound called chamazulene, [yar_chem] [yar_arc] and it mostly forms during distillation itself: extracts made without distilling contain little of it or none. [yar_nem]",
+      "Time matters. Researchers in Estonia distilled yarrow for anything from half an hour to 3 hours. The oil roughly doubled, while the blue compound roughly tripled. [yar_est]",
+      "Do not expect blue every time, though. In Serbia two close relatives from the yarrow group were distilled, each from its own mountain: the blue compound made up 19.42% of the first oil and was not found in the second. [yar_srb]",
+      "The family of these blue compounds is called azulene. The name, from azure, was proposed in 1863 by Septimus Piesse, [yar_chi] who also wrote The Art of Perfumery. [yar_pie]"
+     ]
+    ],
+    [
+     "A bird that picks it by nose",
+     [
+      "In nesting season the male European starling brings strong-smelling herbs to his nest, yarrow among them, and he recognises them by smell. [yar_star]",
+      "Researchers tested this on 14 anaesthetised starlings. They held a tissue with two drops of yarrow oil in front of the beak and scanned the brain. In spring, activity in the smell centre changed with the scent. Once nesting was over, the same scent and the same birds showed no difference. [yar_star]"
+     ]
+    ],
+    [
+     "From herb to bottle",
+     [
+      "Some of the oil on sale comes from Bulgaria, steam distilled: Codeoils says from the flowering tops, [yar_code] Eden Botanicals from flowers and leaves. [yar_eden]",
+      "The flowers give more. In a study of Polish yarrow a kilo of dried flowers yielded 6.1 ml of oil, and a kilo of dried herb 2.4 ml. [yar_kon]",
+      "Arctander, an authority on perfume materials, wrote in 1960 that perfumers used little of it, and that production was so irregular that anyone who wanted the oil might have to distil it themselves. Even so, he thought it could earn a place, because its fresh herbal note is unlike any other. [yar_arc]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does it smell like blue chamomile?",
+     "They share the blue; the smell is disputed. Arctander found no likeness beyond the colour, [yar_arc] while The Good Scents Company lists chamomile among its descriptors, without saying which kind, along with green tea and rosemary. [yar_tgsc]"
+    ],
+    [
+     "Where can I smell it?",
+     "It is a strong-smelling plant that grows in meadows and by roadsides, in Poland for one. [yar_kon] Fragrantica describes the rubbed leaves as bitter and herbal, with camphor. [yar_fra] Do not rub a plant you are unsure of, though: hemlock, which is highly poisonous, looks like it. [yar_pp] Few perfumes name yarrow. [yar_fra] One is Nettle & Wild Achillea by Jo Malone, a limited edition from 2019. The house mentions the white flower and does not say it used the oil. [yar_jo]"
+    ],
+    [
+     "Why is its Latin name Achillea?",
+     "After Achilles, hero of the Iliad. Greek legend says he wounded a man whose wound would not heal, so Achilles asked the centaur Chiron, half man and half horse, who pointed him to this herb. [yar_fra]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Chamomile: another blue oil",
+     "lexicon/chamomile"
+    ],
+    [
+     "From the lexicon",
+     "Shih (Armoise): qaysum's desert companion",
+     "lexicon/artemisia"
+    ],
+    [
+     "From the lexicon",
+     "Wormwood: sometimes blue, sometimes yellow",
+     "lexicon/wormwood"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "parsley": {
+  "srcs": [
+   "par_sc",
+   "par_arc",
+   "par_leaf",
+   "par_kew",
+   "par_katz",
+   "par_khj",
+   "par_gild",
+   "par_mad",
+   "par_ahdb",
+   "par_dozy",
+   "par_pliny",
+   "par_buly",
+   "par_dem",
+   "par_bio"
+  ],
+  "origin": [
+   "المغرب والجزائر واليونان وشمال غرب البلقان [par_kew]",
+   "Morocco, Algeria, Greece and the north-west Balkans [par_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، يعني من نبتة وحدة ومو خلطة [par_arc]",
+    "A single natural oil: one plant, not a blend [par_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "ينشفون البذور ثم يقطرونها بالبخار. [par_sc] والورق يطلع منه زيت ثاني بالبخار كذلك [par_leaf]",
+    "The seeds are dried, then steam-distilled. [par_sc] The leaves give a separate oil, also steam-distilled [par_leaf]"
+   ]
+  ],
+  "ar": {
+   "title": "البقدونس: زيت ما ريحته بقدونس | معجم نوتات",
+   "desc": "زيت البقدونس اللي في العطور غالبًا من البذور، وريحته غير ريحة الورق. وش الفرق؟ ومن وين جا اسمه؟ وليش تضعف ريحة المجفف؟",
+   "alt": "غصن بقدونس أخضر ورقه عريض، وجنبه بذور بقدونس صغيرة",
+   "short": "زيت البقدونس زيت طبيعي أحادي، يطلّعونه بالبخار من بذور نبتة Petroselinum crispum. [par_sc] ريحته دافية وخشبية وبهارية، ويقول Arctander، خبير المواد العطرية، إنها ما تذكّره بالورق أبد. [par_arc] أما الورق فيطلع منه زيت ثاني ريحته مثله، بس كميته قليلة. [par_leaf] والنبتة أصلها من شمال غرب أفريقيا والبلقان، حسب حدائق كيو البريطانية. [par_kew]",
+   "scent": "دافي وخشبي وبهاري، مع حلاوة أعشاب [par_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "ريحة التبولة شي، وزيت العطر شي",
+     [
+      "كلنا نعرف ريحة البقدونس من صحن التبولة، كومة ورق مفروم ومعه شوي نعناع. [par_katz] ولو قطّرت هالورق يطلع لك زيت بنفس الريحة تقريبًا. [par_leaf]",
+      "بس في العطر القصة غير. زيت الورق نادر فيه، [par_leaf] واللي يستخدمونه هو زيت البذور، وريحته دافية وخشبية. [par_arc] يحطون منه شوي، عشان يقلّد ريحة جذر السوسن أو الجزر أو المشمش. وفي عطور الجلد يعطي لمسة بودرة وفواكه. [par_sc] يعني ممكن يكون في عطر وأنت ما تدري إنه بقدونس."
+     ]
+    ],
+    [
+     "كيلو من سوق الخرج",
+     [
+      "باحثين بجامعة الأمير سطام أخذوا بقدونس طازج من سوق الخرج وقطّروا ورقه. كيلو كامل ما يعطي حتى 1 جرام من الزيت. [par_khj] أما كيلو البذور فيعطي من 20 لين 60 جرام. [par_gild]",
+      "وحتى بقدونس المدينة المنورة دخل المختبر عام 2017. ومن أبرز مواد زيته الميريستيسين، [par_mad] وهي نفسها اللي تعطي جوزة الطيب ريحتها. [par_ahdb] يعني صحن التبولة فيه شي من ريحة جوزة الطيب."
+     ]
+    ],
+    [
+     "بذور قديمة، وزيت يجمد",
+     [
+      "ينشفون البذور كم يوم، ثم يمررون عليها البخار وياخذ الزيت معه. [par_sc] وبذرة البقدونس ما تطوّل: بسرعة ما عاد تنبت. فكتب Arctander عام 1960 إنهم يقطّرون الفايض، حتى القديم منه، وزيته تقريبًا مثل زيت الجديد. والباقي بعد التقطير يبيعونه علف للبقر. [par_arc]",
+      "والغريب إن الزيت إذا برد ممكن تطلع فيه بلورات. [par_arc] لاحظها صيدلي في لايبزغ بألمانيا عام 1715، وسمّوها بعدين «كافور البقدونس». وزيت البذور الألمانية غالبًا كان مليان منها، لين يصير نص جامد وهو في حرارة الغرفة. [par_gild]"
+     ]
+    ],
+    [
+     "هل اسمه من مقدونيا؟",
+     [
+      "في المغرب العربي يقولون «مقدونس». [par_katz] ودوزي، مستشرق من القرن التاسع عشر جمع كلمات فاتت المعاجم العربية، يقول إن هذا هو الأصل، و«بقدونس» و«معدنوس» تحريف منه. ويربطه باسم يوناني للكرفس: «ماكدونيكو». [par_dozy]",
+      "وفيه رأي مشهور يقول إن الاسم يعني «عشبة مقدونيا». بس Gernot Katzer، صاحب موقع متخصص في البهارات، ما هو مقتنع: يشوف إن العرب أخذوه من التركي «مايدانوز»، وإن أصله غالبًا اسم نبتة برية سورية. أما parsley فمعناها باليوناني «كرفس الصخر». [par_katz]",
+      "وله قصة مع التيجان. في ترجمة لكتاب الروماني بليني، الفايز في ألعاب نيميا اليونانية يلبس تاج بقدونس. وينقل بليني عن كاتبين قبله إن البقدونس ما ينوكل، لأنه مخصص لولايم العزا. [par_pliny] بس يبدو إن اليونانيين القدامى ما كانوا يفرّقون كثير بينه وبين الكرفس، [par_katz] فيمكن التاج كان كرفس!"
+     ]
+    ],
+    [
+     "ليش تضعف ريحة المجفف؟",
+     [
+      "لأن المادة اللي تعطي الورق ريحته المعروفة تطير بسرعة. نشرة لهيئة زراعية بريطانية تقول إنك إذا فتحت قارورة زيت بقدونس، ممكن يروح لين 40٪ من هالمادة خلال خمس دقايق. وتروح بسرعة كذلك من الورق إذا انجرح. [par_ahdb]",
+      "فإذا تبي ريحته في بيتك، خله طازج وبارد، ولا تجرح ورقه قبل وقته. [par_ahdb] والحرارة الطويلة تضعف ريحته، فلا تطوّل عليه في القدر. [par_katz]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "العريض ولا المجعّد: أي واحد زيته أكثر؟",
+     "العريض، وزيته قرابة 4 أضعاف المجعّد. وإذا تبي أقوى ريحة في النبتة كلها، فهي في الجذر. [par_katz]"
+    ],
+    [
+     "وين أشم البقدونس في منتج معطّر؟",
+     "دار Buly عندها صابونة بريحة جرجير الماء والبقدونس، وتقول إنها مثل بقدونس توه مقصوص وعليه ندى. [par_buly] ودار Demeter عندها مجموعة باسم البقدونس، منها جل استحمام، بس ما كان متوفر يوم فتحنا الصفحة. [par_dem] وما لقينا دار تقول إن في عطرها زيت البذور، وما ندري إذا هالمنتجات تنباع عندنا."
+    ],
+    [
+     "من وين يجي زيت البذور اليوم؟",
+     "من فرنسا مثلًا. شركة Biolandes تبيعه، وتقول إن البذور متوفرة بكثرة في فرنسا، لأن إنتاجها هناك عادة قديمة. [par_bio]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "بذور الكرفس",
+     "lexicon/celery-seed"
+    ],
+    [
+     "من المعجم",
+     "بذور الجزر",
+     "lexicon/carrot-seed"
+    ],
+    [
+     "من المعجم",
+     "جوزة الطيب",
+     "lexicon/nutmeg"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Parsley: An Oil That Does Not Smell of Parsley | Notat",
+   "desc": "The parsley oil perfumers use mostly comes from the seed, and smells unlike the leaf. Why, where the name comes from, and why dried parsley loses its scent.",
+   "alt": "A stem of flat-leaved green parsley beside small parsley seeds",
+   "short": "Parsley oil is a single natural oil, steam-distilled from the seeds of Petroselinum crispum. [par_sc] It smells warm, woody and spicy, and nothing like the leaves in a salad, says the materials expert Arctander. [par_arc] The leaves give another oil that does smell like them, but in tiny amounts. [par_leaf] The plant is native to north-west Africa and the Balkans, according to Kew. [par_kew]",
+   "scent": "Warm, woody and spicy, with a herbal sweetness [par_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Tabbouleh is one smell, the perfumer's oil another",
+     [
+      "We all know the smell of parsley from a plate of tabbouleh, a heap of chopped leaves with a little mint. [par_katz] Distil those leaves and you get an oil with nearly the same smell. [par_leaf]",
+      "In perfume the story changes. Leaf oil is rare there, [par_leaf] and what is used is the seed oil, which smells warm and woody. [par_arc] A little of it is used to suggest orris root, carrot or apricot. In leather scents it adds a powdery, fruity touch. [par_sc] So it could be in a perfume without you knowing it was parsley."
+     ]
+    ],
+    [
+     "A kilo from the market in Al-Kharj",
+     [
+      "Researchers at Prince Sattam bin Abdulaziz University took fresh parsley from the market in Al-Kharj, Saudi Arabia, and distilled the leaves. A whole kilo does not give even 1 gram of oil. [par_khj] A kilo of seeds gives 20 to 60 grams. [par_gild]",
+      "Parsley from Madinah has been to the laboratory too. That was in 2017, and among the main compounds in its oil was myristicin, [par_mad] the one that gives nutmeg the smell you know. [par_ahdb] So a plate of tabbouleh holds a little of what you smell in nutmeg."
+     ]
+    ],
+    [
+     "Old seeds, and an oil that sets",
+     [
+      "The seeds dry for a few days, then steam passes through them and carries the oil out. [par_sc] Parsley seed does not keep: it soon stops sprouting. So, Arctander wrote in 1960, surplus seed was distilled, even the old, and gave nearly the same oil as the new. What was left was sold as cattle feed. [par_arc]",
+      "Oddly, when the oil cools, crystals may form in it. [par_arc] An apothecary in Leipzig noticed them in 1715, and they were later called \"parsley camphor\". Oil from German seed usually held so much that it was half solid at room temperature. [par_gild]"
+     ]
+    ],
+    [
+     "Is it named after Macedonia?",
+     [
+      "In the Maghreb people say \"maqdunis\". [par_katz] Dozy, a 19th-century scholar who collected words the Arabic dictionaries had missed, says that is the original, and that \"baqdunis\" and \"ma'danus\" are altered forms of it. He links it to a Greek name for celery, \"macdonico\". [par_dozy]",
+      "A well-known view holds that the name means \"the herb of Macedonia\". Gernot Katzer, who runs a specialist website on spices, is not convinced: he thinks Arabic took it from Turkish maydanoz, and that its origin is more likely the name of a wild Syrian plant. The word parsley comes from Greek and means \"rock celery\". [par_katz]",
+      "It also has a story with crowns. In a translation of the Roman writer Pliny, winners at the Nemean Games in Greece wear a crown of parsley. Pliny also quotes two earlier writers who say parsley should not be eaten, because it belongs to funeral feasts. [par_pliny] But the ancient Greeks, it seems, made little distinction between parsley and celery, [par_katz] so the crown may have been celery."
+     ]
+    ],
+    [
+     "Why does dried parsley lose its smell?",
+     [
+      "Because the compound that gives the leaf its familiar smell escapes fast. A factsheet from a British farming board says that once a vial of parsley oil is opened, up to 40% of that compound can go within five minutes. It is also lost quickly from bruised leaves. [par_ahdb]",
+      "So if you want the smell at home, keep the herb fresh and cold, and do not bruise the leaves before you need them. [par_ahdb] Long heat weakens the smell, so do not leave it in the pot for long. [par_katz]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Flat or curly: which holds more oil?",
+     "Flat, with about 4 times as much as curly. The strongest smell in the whole plant is in its root. [par_katz]"
+    ],
+    [
+     "Where can I smell parsley in a scented product?",
+     "The house of Buly has a soap scented with watercress and parsley, and likens it to parsley just cut and wet with dew. [par_buly] Demeter has a parsley collection, including a shower gel, out of stock when we opened the page. [par_dem] We found no house that says its perfume contains the seed oil, and have not confirmed whether these products are sold in Saudi Arabia."
+    ],
+    [
+     "Where does the seed oil come from today?",
+     "From France, for one. The company Biolandes sells it, and says seed is plentiful there because producing it is an old tradition. [par_bio]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Celery seed",
+     "lexicon/celery-seed"
+    ],
+    [
+     "From the lexicon",
+     "Carrot seed",
+     "lexicon/carrot-seed"
+    ],
+    [
+     "From the lexicon",
+     "Nutmeg",
+     "lexicon/nutmeg"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "sichuan-pepper": {
+  "srcs": [
+   "sic_iff",
+   "sic_ifft",
+   "sic_rob",
+   "sic_dsm",
+   "sic_dior",
+   "sic_kew",
+   "sic_kat",
+   "sic_hag",
+   "sic_han",
+   "sic_hot",
+   "sic_tim",
+   "sic_gold",
+   "sic_nyt",
+   "sic_duke",
+   "sic_tomb",
+   "sic_sih",
+   "sic_sina",
+   "sic_mw",
+   "sic_yab"
+  ],
+  "origin": [
+   "من نيبال إلى الصين [sic_kew]",
+   "From Nepal to China [sic_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "مستخلص طبيعي أحادي، من بهار واحد [sic_rob]",
+    "A single natural extract, from one spice [sic_rob]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "يسحبون ريحة الثمر الناشف بثاني أكسيد الكربون تحت ضغط عالي، [sic_dsm] ودار IFF تنقّي المستخلص بالكحول بعدها [sic_iff]. ويطلع من القشور زيت بالتقطير بالبخار [sic_han]",
+    "The dried fruit is extracted with carbon dioxide under high pressure, [sic_dsm] and IFF then purifies the extract with alcohol [sic_iff]. An oil can also be steam distilled from the husks [sic_han]"
+   ]
+  ],
+  "ar": {
+   "title": "فلفل سيتشوان: فلفل أهله الحمضيات | معجم نوتات",
+   "desc": "ريحته قريبة من البرغموت، ويخلّي الشفايف تنمّل، وDior تذكره في «سوفاج». وش هو، وكيف يطلع مستخلصه، ووش علاقته بكلمة «الفاغرة»؟",
+   "alt": "حبات فلفل سيتشوان حمراء قشرتها مفتوحة، وجنبها بذور سوداء",
+   "short": "فلفل سيتشوان مكوّن طبيعي أحادي، يعني مو خلطة، ياخذونه من قشور ثمر شجر شوكي من عائلة الحمضيات. [sic_kat] منه نوع أحمر اسمه العلمي Zanthoxylum bungeanum، وموطنه من نيبال إلى الصين. [sic_kew] أهل العطور يستخدمون مستخلصه بثاني أكسيد الكربون المضغوط، [sic_rob] وريحته منعشة: فلفل، وعصير حمضيات، ولمسة زهور تشبه البرغموت. [sic_iff]",
+   "scent": "فلفل منعش معه حمضيات وبرغموت [sic_iff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "يمكن شامّه وما تدري",
+     [
+      "تعرف «سوفاج» من Dior بتركيز «أو دو بارفان»؟ اسم هالبهار مكتوب في نوتاته. الدار تعدّه هو والفلفل الوردي من النوتات اللي تميّز «سوفاج». [sic_dior] بس النوتة ريحة تعلنها الدار، وما تعني بالضرورة إن المستخلص الطبيعي داخل القارورة.",
+      "والبهار نفسه له حركة غريبة: يخلّي الشفايف تنمّل. باحثين حطوه على شفايف ناس، وخلوهم يقارنون الإحساس بهزّاز على الإصبع. طلع التنميل كأنه اهتزاز، قرابة 50 مرة في الثانية. [sic_hag] أما ريحته، فدار dsm-firmenich تقول إن فيها لمسة معدنية تعطي إحساس بالوخز. [sic_dsm] والمادة اللي تنمّل اسمها السانشول، [sic_kat] ودار IFF تذكرها ضمن مواد مستخلصها. [sic_iff]"
+     ]
+    ],
+    [
+     "اسمه فلفل وأهله الحمضيات",
+     [
+      "ما يقرب للفلفل الأسود اللي في مطبخك. [sic_gold] هو من عائلة الحمضيات، [sic_kat] ويوم تعرف أهله تفهم ليش ريحته فيها ليمون.",
+      "وهالقرابة سببت له مشكلة. من 1968 منعت أمريكا استيراده، لأن شجره ممكن يحمل مرض يصيب شجر الحمضيات. [sic_nyt] وبعدين انسمح بشرط يتسخّن. [sic_nyt] وفي 2016 طلع تقرير من وزارة الزراعة الأمريكية إن المرض اللي في شجر الفلفل غير مرض الحمضيات، فانلغى شرط التسخين. [sic_gold]"
+     ]
+    ],
+    [
+     "الريحة في القشرة",
+     [
+      "قشرة الحبة رقيقة، تنفتح وتبين داخلها بذرة سودا صغيرة. [sic_gold] الريحة في القشرة، [sic_kat] والبذرة غالبًا يشيلونها، لأنها تحت الأسنان مثل الرمل. [sic_kat]",
+      "وقت القطف يفرق. باحثين في الصين تابعوا الثمر الأحمر شهرين وأكثر: في البداية كان الزيت أقل من 1٪ من وزن القشور، ولما استوى الثمر وصل 8.5٪. وأحسن وقت للزيت والريحة عندهم بعد الإزهار بـ100 إلى 115 يوم. [sic_han]",
+      "بعدها يمررون على الثمر الناشف غاز ثاني أكسيد الكربون تحت ضغط عالي، فيسحب الريحة معه. [sic_dsm] ودار IFF تحتاج قرابة 17 كيلو ثمر عشان تطلع كيلو مستخلص واحد. [sic_iff]"
+     ]
+    ],
+    [
+     "جدار ريحته بهار",
+     [
+      "في الصين القديمة كان لسكن زوجات الإمبراطور اسم غريب: «غرفة الفلفل»، [sic_duke] والفلفل هنا هو بهارنا، نفس اسمه بالصيني. [sic_kat] كانوا يخلطون هالبهار مع الطين ويليّسون فيه الجدران، عشان الدفا والريحة ورمز لكثرة العيال. ومع الوقت صار الاسم ينقال للزوجات نفسهن. [sic_duke]",
+      "وكانوا يدفنونه مع موتاهم بعد. لقوه في قبر رجل من علية القوم عمره قرابة 2300 سنة، ولقوا بذوره في قبور نبلاء ثانيين، رجال ونساء، من مراتب مختلفة. [sic_tomb]"
+     ]
+    ],
+    [
+     "هل هو «الفاغرة»؟",
+     [
+      "في معجم «الصحاح» قبل ألف سنة كلمة من كلمات الطيب ما عاد نسمعها: «الفاغرة»، ويقول الجوهري إنها نوع من الطيب، وهي جذر النيلوفر الهندي، يعني زهرة الموية. [sic_sih] وابن سينا وصف تحت نفس الاسم شي ثاني: حب يشبه الحمص، وفي جوفه حب أسود. [sic_sina]",
+      "وعلماء النبات سمّوا مجموعة من شجر هالعائلة Fagara. قاموس ميريام وبستر يقول إن الاسم جاي من العربي، [sic_mw] وكاتزر، صاحب موسوعة بهارات معروفة على النت، يرجّعه لاسم البهار بالصيني. [sic_kat]",
+      "وصف ابن سينا قريب من بهارنا: حب وفي داخله حب أسود. بس يقول إنه يجي من مكان اسمه السفالة، وما ذكر الصين. [sic_sina] فما نقدر نقول إنها هي."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش هو فلفل تيمور؟",
+     "قريبه من نيبال (Zanthoxylum armatum). ريحته قريب فروت وردي وفواكه استوائية، مع لمسة بهار وخضرة. [sic_ifft] وفيه مواد كبريتية لها دور أساسي في ريحة القريب فروت. [sic_tim]"
+    ],
+    [
+     "وش الفرق بين الأحمر والأخضر؟",
+     "نوعين من الشجر، مو نفس الحبة قبل ما تستوي. [sic_gold] الأحمر Zanthoxylum bungeanum، والأخضر Zanthoxylum schinifolium. [sic_hot] وبعض دور العطور تكتب على مستخلصها اسم ثالث، Zanthoxylum piperitum. [sic_iff]"
+    ],
+    [
+     "وين ألقاه عندنا وكيف أشمه؟",
+     "دوّره باسم «فلفل سيشوان»، بدون تاء. متجر في جدة والرياض يعرض الأخضر منه حب كامل. [sic_yab] افرك القشرة بين أصابعك وشمها لحالها، لأن الريحة فيها. [sic_kat]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الفلفل الوردي",
+     "lexicon/pink-pepper"
+    ],
+    [
+     "من المعجم",
+     "البرغموت",
+     "lexicon/bergamot"
+    ],
+    [
+     "من المعجم",
+     "القريب فروت",
+     "lexicon/grapefruit"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Sichuan Pepper: A Pepper from the Citrus Family | Notat",
+   "desc": "It smells close to bergamot, makes the lips tingle, and Dior names it in Sauvage. What it is, how it is extracted, and the old Arabic word faghira.",
+   "alt": "Red Sichuan pepper husks split open beside black seeds",
+   "short": "Sichuan pepper is a single natural material, taken from the fruit husks of thorny trees in the citrus family. [sic_kat] The red kind, Zanthoxylum bungeanum, is native from Nepal to China. [sic_kew] Perfumers use its extract, made with pressurised carbon dioxide; [sic_rob] it smells fresh: pepper, citrus juice and a flowery touch like bergamot. [sic_iff]",
+   "scent": "Fresh pepper with citrus and bergamot [sic_iff]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "You may have smelled it already",
+     [
+      "Do you know Dior's Sauvage in its eau de parfum strength? The name of this spice is in its notes. The house counts it and pink pepper among the signature notes of Sauvage. [sic_dior] But a note is a smell the house announces; it does not have to mean the natural extract is in the bottle.",
+      "The spice itself has an odd trick: it makes the lips tingle. Researchers put it on people's lips and had them compare the feeling with a vibrator on the finger. The tingle came out as a vibration of about 50 times a second. [sic_hag] As for its smell, the house dsm-firmenich says a metallic effect in it gives a tingling sensation. [sic_dsm] The compound behind the tingle is called sanshool, [sic_kat] and IFF lists it among the components of its extract. [sic_iff]"
+     ]
+    ],
+    [
+     "Pepper by name, citrus by family",
+     [
+      "It is no relation of the black pepper in your kitchen. [sic_gold] It belongs to the citrus family, [sic_kat] and once you know its relatives, the lemon in its smell makes sense.",
+      "That kinship got it into trouble. From 1968 the United States banned its import, because the trees can carry a disease that attacks citrus trees. [sic_nyt] Later it was allowed if heated. [sic_nyt] In 2016 a report by the US Department of Agriculture found that the disease on the pepper trees is not the citrus one, and the heating rule was dropped. [sic_gold]"
+     ]
+    ],
+    [
+     "The smell is in the husk",
+     [
+      "The berry has a thin husk that splits open and shows a small black seed. [sic_gold] The smell is in the husk, [sic_kat] and the seed is often removed because it feels like sand between the teeth. [sic_kat]",
+      "Picking time matters. Researchers in China followed the red fruit for more than two months: at first the oil was under 1% of the weight of the husks, and in ripe fruit it reached 8.5%. Their best moment for both oil and smell was 100 to 115 days after flowering. [sic_han]",
+      "Carbon dioxide gas is then passed through the dried fruit under high pressure and draws the smell out with it. [sic_dsm] IFF needs about 17 kilos of fruit to make one kilo of extract. [sic_iff]"
+     ]
+    ],
+    [
+     "A wall that smelled of spice",
+     [
+      "In old China the quarters of the emperor's consorts had an odd name: the \"pepper room\", [sic_duke] and the pepper here is our spice, by its Chinese name. [sic_kat] This spice was mixed with clay and plastered on the walls, for warmth, for fragrance and as a sign of fertility. In time the name came to mean the consorts themselves. [sic_duke]",
+      "It went into graves too. It was found in the tomb of a high-ranking man about 2300 years old, and its seeds turned up in other noble graves, of men and women of different ranks. [sic_tomb]"
+     ]
+    ],
+    [
+     "Is it the Arabic \"faghira\"?",
+     [
+      "The dictionary al-Sihah, a thousand years ago, has a perfume word we no longer hear: \"al-faghira\". Al-Jawhari calls it a kind of perfume, the root of the Indian water lily. [sic_sih] Under the same name Ibn Sina described something else: a berry like a chickpea with a black seed inside. [sic_sina]",
+      "Botanists named a group of trees in this family Fagara. Merriam-Webster says the name comes from Arabic, [sic_mw] while Katzer, who runs a well-known online spice encyclopedia, traces it to the Chinese name of the spice. [sic_kat]",
+      "Ibn Sina's description is close to our spice: a berry with black seed inside. But he says it comes from a place called al-Sufala, and does not mention China. [sic_sina] So we cannot say they are the same."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is Timur pepper?",
+     "A relative from Nepal (Zanthoxylum armatum). It smells of pink grapefruit and exotic fruit, with a spicy, green touch. [sic_ifft] Sulphur compounds play a key part in its grapefruit smell. [sic_tim]"
+    ],
+    [
+     "How do the red and the green differ?",
+     "They are two kinds of tree, not one berry before and after ripening. [sic_gold] The red is Zanthoxylum bungeanum and the green Zanthoxylum schinifolium. [sic_hot] Some perfumery houses put a third name on their extract, Zanthoxylum piperitum. [sic_iff]"
+    ],
+    [
+     "Where can I find it in Saudi Arabia, and how do I smell it?",
+     "Search for it in Arabic as \"filfil sishuan\", without the t. A shop in Jeddah and Riyadh lists the green kind as whole berries. [sic_yab] Rub the husk between your fingers and smell it on its own, as that is where the smell is. [sic_kat]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Pink pepper",
+     "lexicon/pink-pepper"
+    ],
+    [
+     "From the lexicon",
+     "Bergamot",
+     "lexicon/bergamot"
+    ],
+    [
+     "From the lexicon",
+     "Grapefruit",
+     "lexicon/grapefruit"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "cubeb": {
+  "srcs": [
+   "cub_arc",
+   "cub_kew",
+   "cub_sct",
+   "cub_ard",
+   "cub_kat",
+   "cub_pha",
+   "cub_taj",
+   "cub_mw",
+   "cub_pro",
+   "cub_pat",
+   "cub_law",
+   "cub_gco"
+  ],
+  "origin": [
+   "من الهند الصينية لين ماليزيا وإندونيسيا [cub_kew]",
+   "Indo-China to Malaysia and Indonesia [cub_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، من نبتة وحدة [cub_arc]",
+    "A natural oil from a single plant [cub_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "الحب ينقطف قبل ما يستوي، وينشف وينجرش، ثم يتقطر بالبخار [cub_arc]",
+    "Berries picked unripe, dried, crushed, then steam distilled [cub_arc]"
+   ]
+  ],
+  "ar": {
+   "title": "الكبابة: فلفل له ذيل | معجم نوتات",
+   "desc": "حبة تشبه الفلفل الأسود ولها ذيل. اسمها صيني وجاية من جاوة، وزيتها أحيانًا يطلع مزرقّ، وفيها مادة تبرّد الفم، مع المصادر.",
+   "alt": "حب كبابة مجفف بني غامق ومجعد، ولكل حبة عود رفيع",
+   "short": "زيت الكبابة زيت طبيعي أحادي، يقطّرونه من حب مجفف لنبتة متسلقة من عائلة الفلفل. [cub_arc] اسمها العلمي Piper cubeba، وتنبت من الهند الصينية لين ماليزيا وإندونيسيا. [cub_kew] ريحته خشب ناشف، ومعه فلفل دافي ولمسة كافور. [cub_arc] وتعرف الحبة من عودها الرفيع اللي طالع منها مثل الذيل. [cub_sct]",
+   "scent": "خشب ناشف وفلفل دافي ولمسة كافور [cub_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "دوّر الذيل",
+     [
+      "في متجر عطارة سعودي تلقاها باسم «كبابة صيني»، ولها اسم ثاني أحلى: «حب العروس». يحطونها مع اللحم وفي خلطات البهارات. [cub_ard] ودورنا ليش «العروس» وما لقينا قصة نثق فيها. تحسبها أول مرة فلفل أسود، لين تشوف العود الصغير اللي طالع من كل حبة. [cub_sct]",
+      "والعود يفيدك وقت الشرا، لأن الأسماء تتلخبط، ونفس المتجر مسميها «بهار حلو» بعد. [cub_ard] والبهار الحلو حبة ثانية تشبهها، وطعمهم مختلف مرة. [cub_kat]",
+      "وإذا لقيت أم الذيل، اهرس حبة وشمها. تجار القرن التاسع عشر كانوا يختارونها كذا: إذا انهرست وطلع زيتها وريحتها قوية، فهي زينة. وإذا كثر فيها الحب الأملس الشاحب الناشف من داخل، تركوها. [cub_pha]"
+     ]
+    ],
+    [
+     "صينية بالاسم",
+     [
+      "المعجم القديم «القاموس المحيط» وصفها بأنها صينية، وشارحه الزبيدي زاد إنها تشبه الفلفل الأسود. [cub_taj] بس المسعودي، المؤرخ الرحالة، كتب في القرن العاشر إنها تجي من جاوة، في إندونيسيا اليوم. [cub_pha] أما ليش لصق فيها اسم الصين، فما لقينا مصدر يشرحه.",
+      "ومرّت على جزيرة العرب في طريقها: الجغرافي الإدريسي ذكرها مع البضايع اللي توصل عدن. [cub_pha] واسمها راح معها، فكلمة cubeb الإنجليزية أصلها كلمتنا العربية. [cub_mw]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "القرن العاشر",
+        "ينذكر إنها من بضايع جاوة. [cub_pha]"
+       ],
+       [
+        "1153",
+        "في قائمة واردات عدن. [cub_pha]"
+       ],
+       [
+        "1305",
+        "ملك إنجلترا يسمح برسم على بضايع، منها الكبابة، عشان يصلحون جسر لندن. [cub_pha]"
+       ],
+       [
+        "1596",
+        "في صيدليات مدينة أولم الألمانية، سعرها 4 أضعاف الفلفل. [cub_pha]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "جارة البن",
+     [
+      "الكبابة والبن كانوا جيران في المزرعة. في جاوة كانوا يزرعون الكبابة عند شجر الظل في مزارع البن، فتتسلق عليه. [cub_pha] والنبتة توصل من 5 إلى 15 متر. [cub_pro]",
+      "وفيها ذكر وأنثى، وذكر واحد يكفي قرابة 9 إناث حوله. [cub_pro] يقطفون الحب بيدهم، [cub_sct] ثم ينشف في الشمس لين يخسر ثلثين وزنه ويصير قاسي مثل القزاز. [cub_pro]"
+     ]
+    ],
+    [
+     "متى يزرقّ زيتها؟",
+     [
+      "يجرشون الحب الناشف ويقطرونه، وكل 10 كيلو تعطي قرابة كيلو زيت. [cub_sct]",
+      "لون الزيت أصفر باهت مايل للأخضر. وإذا شفته يميل للأزرق، فهذي عادة علامة إنهم كمّلوا التقطير لين آخره. والموية اللي تنزل معه تطلع منها ريحة نشادر، مثل ما يصير مع الفلفل الأسود والزنجبيل. [cub_arc]"
+     ]
+    ],
+    [
+     "فلفل يبرّد",
+     [
+      "من عائلة الفلفل، وفيها مادة تبرّد. اسمها الكوبيبول، وما لها ريحة تنذكر. شركة العطور والنكهات Firmenich سجلت براءة اختراع عنها، تقول إنها تبدأ تنعش الفم بعد دقيقة أو دقيقتين، وتبقى قرابة 30 دقيقة، واقترحتها للعلك ومعجون الأسنان. [cub_pat]",
+      "أما الحبة نفسها، ففي مرجع عن نباتات جنوب شرق آسيا إنها بهار منسي برّا ديرتها. [cub_pro] بس المغرب وتونس ما نسوها، وتدخل في خلطة «رأس الحانوت». [cub_kat] وزيتها قليل: إندونيسيا تطلّع منه من 5 إلى 6 أطنان في السنة، على تقدير منشور في 2016. [cub_law]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وش الفرق بين ريحتها وريحة الفلفل الأسود؟",
+     "زيت الفلفل الأسود أخف. والكبابة أثقل، ريحة فلفل وخشب مع بعض، مثل اللي تلقاه في خشب الغاياك. هذا كلام أركتندر، صاحب مرجع مواد العطور. [cub_arc]"
+    ],
+    [
+     "وين يستخدمونها في العطر؟",
+     "في لمسات البهار، وتصحّي ريحة الخشب، وتركب حلو مع البخور. [cub_sct] وزمان كانت تدخل في عطور الصابون وعطور زهرة القرنفل. [cub_arc] وما لقينا عطر محدد نقدر ندلّك عليه بمصدر."
+    ],
+    [
+     "هل زيت «ليتسيا كيوبيبا» هو زيت الكبابة؟",
+     "لا، نبتة ثانية من عائلة الغار، وريحتها ليمون. والاسم يلخبط، لأن دستور الأدوية في الصين يسمي حبها كبابة. [cub_gco]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "البهار الحلو",
+     "lexicon/allspice"
+    ],
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ],
+    [
+     "من المعجم",
+     "خشب الغاياك",
+     "lexicon/guaiac"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Cubeb: The Pepper with a Tail | Notat",
+   "desc": "A berry like black pepper, with a tail. Chinese by name yet from Java, with an oil that sometimes turns bluish and a compound that cools the mouth.",
+   "alt": "Dried cubeb berries, dark brown and wrinkled, each with a thin stalk",
+   "short": "Cubeb oil is a single natural oil, distilled from the dried berries of a climbing plant of the pepper family. [cub_arc] The plant, Piper cubeba, grows from Indo-China to Malaysia and Indonesia. [cub_kew] The oil smells of dry wood with warm pepper and a touch of camphor. [cub_arc] A thin stalk like a tail marks each berry. [cub_sct]",
+   "scent": "Dry wood, warm pepper and a touch of camphor [cub_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Look for the tail",
+     [
+      "A Saudi spice shop sells it as \"kababa sini\", Chinese cubeb, with a prettier second name: \"the bride's berry\". It goes with meat and into spice blends. [cub_ard] We looked for why \"the bride\" and found no story we trust. At first you take it for black pepper, until you see the little stalk on every berry. [cub_sct]",
+      "The stalk helps when you buy, because the names get mixed: the same shop also calls it \"bahar helw\", which is allspice. [cub_ard] Allspice is a different berry that looks like it but tastes very different. [cub_kat]",
+      "Once you have the one with the tail, crush a berry and smell it. Nineteenth-century dealers chose it that way: oily when crushed, with a strong smell, meant good. A lot full of smooth, pale berries, dry inside, was left alone. [cub_pha]"
+     ]
+    ],
+    [
+     "Chinese in name",
+     [
+      "The old dictionary al-Qamus al-Muhit calls it Chinese, and al-Zabidi, who expanded it, adds that it looks like black pepper. [cub_taj] Yet al-Masudi, the travelling historian, wrote in the tenth century that it comes from Java, in today's Indonesia. [cub_pha] We found no source that explains why the Chinese name stuck.",
+      "It passed through Arabia on its way: the geographer al-Idrisi listed it among the goods reaching Aden. [cub_pha] Its name travelled with it, and the English word cubeb goes back to the Arabic one. [cub_mw]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "Tenth century",
+        "Recorded as a product of Java. [cub_pha]"
+       ],
+       [
+        "1153",
+        "On the list of imports at Aden. [cub_pha]"
+       ],
+       [
+        "1305",
+        "The king of England allows a toll on goods, cubeb among them, to repair London Bridge. [cub_pha]"
+       ],
+       [
+        "1596",
+        "In the apothecaries' shops of Ulm in Germany it costs 4 times as much as pepper. [cub_pha]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Coffee's neighbour",
+     [
+      "Cubeb and coffee were neighbours on the farm. In Java cubeb was planted against the shade trees of coffee estates and climbed them. [cub_pha] The plant reaches 5 to 15 metres. [cub_pro]",
+      "There are male and female plants, and one male is enough for about 9 females around it. [cub_pro] The berries are picked by hand, [cub_sct] then dried in the sun until they lose two thirds of their weight and turn as hard as glass. [cub_pro]"
+     ]
+    ],
+    [
+     "When does the oil turn blue?",
+     [
+      "The dried berries are crushed and distilled, and every 10 kilos give about a kilo of oil. [cub_sct]",
+      "The oil is a pale greenish yellow. A bluish one is usually a sign that distillation was carried to the very end. The water that comes over with it smells of ammonia, as it does with black pepper and ginger. [cub_arc]"
+     ]
+    ],
+    [
+     "A pepper that cools",
+     [
+      "It belongs to the pepper family, yet it holds a compound that cools. It is called cubebol, and has hardly any smell. The fragrance and flavour company Firmenich patented its use, saying it starts to freshen the mouth after a minute or two, lasts about 30 minutes, and suggesting it for chewing gum and toothpaste. [cub_pat]",
+      "The berry itself is called a forgotten spice outside its region by a reference on South-East Asian plants. [cub_pro] Morocco and Tunisia have not forgotten it: it goes into the blend ras el hanout. [cub_kat] Its oil is scarce: Indonesia makes 5 to 6 tonnes a year, by an estimate published in 2016. [cub_law]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "How does it smell next to black pepper?",
+     "Black pepper oil is lighter. Cubeb is heavier, with the woody pepper you also find in guaiac wood. So says Arctander, author of a reference on perfume materials. [cub_arc]"
+    ],
+    [
+     "Where is it used in perfume?",
+     "In spicy touches, to wake up woody notes, and it goes well with incense. [cub_sct] In the past it went into soap perfumes and carnation perfumes. [cub_arc] We found no sourced example of a named perfume."
+    ],
+    [
+     "Is \"Litsea cubeba\" oil the same as cubeb oil?",
+     "No, it is another plant, of the laurel family, and it smells of lemon. The name confuses because China's pharmacopoeia calls its berries cubeb. [cub_gco]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Allspice",
+     "lexicon/allspice"
+    ],
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
+    ],
+    [
+     "From the lexicon",
+     "Guaiac wood",
+     "lexicon/guaiac"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "mace": {
+  "srcs": [
+   "mac_kew",
+   "mac_tg",
+   "mac_rob",
+   "mac_pha",
+   "mac_kat",
+   "mac_sc",
+   "mac_sau",
+   "mac_doz",
+   "mac_fp",
+   "mac_rag",
+   "mac_dar",
+   "mac_smn",
+   "mac_nst",
+   "mac_arn",
+   "mac_zat",
+   "mac_com",
+   "mac_fc",
+   "mac_arx",
+   "mac_ep"
+  ],
+  "origin": [
+   "جزر باندا في مالوكو، إندونيسيا [mac_kew]",
+   "The Banda Islands in Maluku, Indonesia [mac_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، من نبتة وحدة [mac_tg]",
+    "A single natural oil, from one plant [mac_tg]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الغلاف الناشف بالبخار، [mac_tg] وللمطلق مذيب ثم كحول [mac_rob]",
+    "Steam distillation of the dried wrapping, [mac_tg] or solvent then alcohol for the absolute [mac_rob]"
+   ],
+   [
+    "الجزء",
+    "Part used",
+    "الشبكة الحمرا حول البذرة [mac_pha]",
+    "The red net around the seed [mac_pha]"
+   ],
+   [
+    "اسمه على العبوة",
+    "Name on the pack",
+    "<bdi dir=\"ltr\">Mace</bdi>، وبالهندي <bdi dir=\"ltr\">Javitri</bdi> [mac_kat]",
+    "Mace, or Javitri in Hindi [mac_kat]"
+   ]
+  ],
+  "ar": {
+   "title": "البسباسة: رطلها بثلاث خرفان | معجم نوتات",
+   "desc": "شبكة حمرا تلف بذرة جوزة الطيب، دخلت في ثياب معطّرة قبل ألف سنة، وكان رطلها أغلى من ثلاث خرفان. ووش علاقتها ببسباس جازان؟",
+   "alt": "قطع بسباسة ناشفة لونها برتقالي وأحمر، وجنبها بذرة جوزة طيب ملفوفة بشبكتها",
+   "short": "البسباسة هي الشبكة الحمرا اللي تلف بذرة جوزة الطيب. [mac_pha] وزيتها طبيعي أحادي، يعني من نبتة وحدة: ينشفون الشبكة ويقطّرونها بالبخار. [mac_tg] ريحته حلوة وبهارية، وفيها فلفل وخشب. [mac_tg] وشجرتها Myristica fragrans، وأصلها جزر باندا في إندونيسيا. [mac_kew] وتدخل في الكولونيا، وتعطيها حضور وثبات. [mac_sc]",
+   "scent": "بهار حلو فيه فلفل وخشب، ويذكّرك بجوزة الطيب [mac_tg]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "بسباسة العطر غير بسباس جازان",
+     [
+      "إذا طلبت «بسباس» في جازان، بيجيك فلفل أحمر صغير وحار جدًا. [mac_sau] وفي الجنوب وجنوبي الحجاز تنبت عشبة برية طيبة الريحة اسمها البسباس، والوحدة منها «بسباسة». [mac_sau] وفي المغرب العربي، البسباس هو الشمر، حسب معجم دوزي من القرن التاسع عشر. [mac_doz]",
+      "وبسباسة العطر شي رابع. هي الغلاف اللي حول بذرة جوزة الطيب. [mac_pha] وإذا قريت Javitri على كيس بهار هندي، فهي نفسها. [mac_kat]"
+     ]
+    ],
+    [
+     "شبكة حمرا تصير برتقالية",
+     [
+      "افتح ثمرة جوزة الطيب، وتلقى البذرة لابسة شبكة قرمزية طرية. يفكونها باليد وينشفونها في الشمس، فيروح لونها الأحمر وتصير برتقالية على بني. [mac_pha] واضغط على القطعة الناشفة بظفرك، يطلع زيتها. [mac_pha]",
+      "وكميتها أقل بكثير من البذرة. في غرينادا، وهي جزيرة في الكاريبي، مقابل كل 20 كيلو جوزة طيب ناشفة يطلع قرابة 3 كيلو بسباسة. [mac_fp]",
+      "والعطر ياخذها بأكثر من شكل. الزيت يطلع بالتقطير بالبخار. [mac_tg] والمطلق، وهو خلاصة مركّزة، يسحبونه بمذيب ثم ينقّونه بالكحول. [mac_rob]"
+     ]
+    ],
+    [
+     "وصفة يمكن انكتبت لزبيدة",
+     [
+      "التميمي طبيب من مواليد القدس، مات سنة 1009، وله كتاب كامل عن صناعة العطور. فيه فصل عن ثياب يصبغونها ويعطّرونها في نفس الوقت. [mac_rag]",
+      "وحدة من الوصفات مكتوبة لأم جعفر. يدقّون فيها مثقالين بسباسة، والمثقال وزن قديم صغير، مع أربع حبات جوزة طيب ونص مثقال مستكة، ومعها صندل أصفر وزباد، وهو مادة عطرية من حيوان. [mac_rag] وفي وصفة ثانية فيها بسباسة، يقول لك إنك بتشم الثوب من بعيد. [mac_rag]",
+      "ومين أم جعفر؟ الباحثة اللي ترجمت الوصفات تقول ممكن تكون زبيدة، زوجة هارون الرشيد. [mac_rag] وهي نفسها اللي على اسمها درب زبيدة، طريق الحج من العراق إلى مكة. [mac_dar]"
+     ]
+    ],
+    [
+     "الرطل بثلاث خرفان",
+     [
+      "البسباسة كانت غالية في أوروبا. في إنجلترا بين 1284 و1377، كان متوسط الرطل 4 شلنات و7 بنسات، والخروف كامل بشلن و5 بنسات. والشلن 12 بنس، يعني رطل البسباسة أغلى من ثلاث خرفان. [mac_pha]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "منتصف القرن الثاني عشر",
+        "الإدريسي يذكر البسباسة بين البضايع اللي توصل عدن [mac_pha]"
+       ],
+       [
+        "1372",
+        "ست أوقيات بسباسة مسجلة بسعرها ضمن تركة ملكة فرنسا جان ديفرو [mac_pha]"
+       ],
+       [
+        "1828",
+        "أقدم توثيق عند دار سانتا ماريا نوفيلا لكولونيا ماريشالا، وفي نوتاتها اليوم بسباسة [mac_smn]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "وين تشمها؟",
+     [
+      "في كولونيا ماريشالا من سانتا ماريا نوفيلا، وللحين معروضة في موقع الدار. أولها حمضيات وبسباسة، وبعدها خشب أرز وورد. [mac_smn] وكاتب في مدونة العطور Now Smell This قال إنها ذكّرته بفطيرة التفاح اللي كانت تسويها جدته، بس بدون تفاح. [mac_nst]",
+      "وفي 1960 كتب Arctander، وهو خبير مواد عطرية، إن صنّاع العطور ما عادوا يفرقون بين زيت البسباسة وزيت جوزة الطيب. [mac_arn] أما ScenTree اليوم، وهي قاعدة بيانات لمواد العطور، فتقول إن زيت البسباسة أقوى بكثير من زيت جوزة الطيب. [mac_sc]",
+      "وذكر Arctander وقتها شغلة ثانية لها. ريحة الملفوف المطبوخ كريهة، لدرجة إنهم كانوا يختبرون فيها بخاخات البيت. ورشّة بسباسة أو جوزة طيب عليه تغطي ريحته. [mac_arn]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل البسباسة ممنوعة في السعودية مثل جوزة الطيب؟ وهل لها خطر؟",
+     "ما نقدر نجزم. صفحة الجمارك تمنع ثمرة جوزة الطيب ومسحوقها على المسافرين، وفي ديسمبر 2026 ما لقينا فيها اسم البسباسة. اسأل الجمارك قبل ما تجيبها معك. [mac_zat] وخلّها بعيد عن الأطفال: أطباء في السعودية سجّلوا حالة بنت عمرها 6 سنين أكلت البسباسة اللي كانت على 6 حبات جوزة طيب، ودخلت في غيبوبة ثم تعافت. [mac_com]"
+    ],
+    [
+     "وش فرق ريحتها عن جوزة الطيب؟",
+     "قريبة منها، بس مو نفسها. زيت البسباسة حلو وبهاري، وفيه فلفل يذكّرك بجوزة الطيب. [mac_tg] وفي تجربة تذوّق، الناس قدروا يفرقون بين الزيتين حتى لما كانوا من نفس الشجرة. [mac_fc] ومستخلصها ما تجي معه لمسة المطاط اللي ممكن تطلع في زيت جوزة الطيب. [mac_arx]"
+    ],
+    [
+     "في أي عطر ألقاها غير ماريشالا؟",
+     "في Epic Man من أمواج، ومعها جوزة الطيب والهيل والزعفران واللبان، حسب Now Smell This لما نزل العطر في 2009. [mac_ep]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "جوزة الطيب",
+     "lexicon/nutmeg"
+    ],
+    [
+     "من المعجم",
+     "المستكة",
+     "lexicon/mastic"
+    ],
+    [
+     "من المعجم",
+     "الشمر",
+     "lexicon/fennel"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Mace: A Pound for Three Sheep | Notat",
+   "desc": "The red net around a nutmeg scented robes a thousand years ago, and a pound of it once cost more than three sheep. What has it to do with Jazan's basbas?",
+   "alt": "Dried orange and red blades of mace beside a nutmeg still wrapped in its net",
+   "short": "Mace is the red net that wraps the nutmeg seed. [mac_pha] Its oil is a natural oil from a single plant: the net is dried and steam distilled. [mac_tg] It smells sweet and spicy, with pepper and wood. [mac_tg] The tree is Myristica fragrans, native to the Banda Islands in Indonesia. [mac_kew] It goes into colognes, giving them body and helping them last. [mac_sc]",
+   "scent": "A sweet spice with pepper and wood, reminiscent of nutmeg [mac_tg]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "Perfume's basbasa is not Jazan's basbas",
+     [
+      "In Arabic, mace is 'basbasa'. Ask for 'basbas' in Jazan, in south-western Saudi Arabia, and you get a small, very hot red chilli. [mac_sau] In the south and the southern Hijaz a sweet-smelling wild herb is also called basbas, and a single plant of it is a 'basbasa'. [mac_sau] In the Maghreb basbas is fennel, says Dozy's nineteenth-century dictionary. [mac_doz]",
+      "The basbasa of perfume is a fourth thing. It is the wrapping around the nutmeg seed. [mac_pha] And if a packet of Indian spice says Javitri, that is mace too. [mac_kat]"
+     ]
+    ],
+    [
+     "A red net that turns orange",
+     [
+      "Open a nutmeg fruit and you find the seed dressed in a soft crimson net. It is taken off by hand and dried in the sun, where the red fades to an orange brown. [mac_pha] Press a dried piece with your fingernail and its oil comes out. [mac_pha]",
+      "There is far less of it than of the seed. In Grenada, an island in the Caribbean, about 3 kg of mace comes with every 20 kg of dried nutmeg. [mac_fp]",
+      "Perfumery uses it in more than one form. The oil is steam distilled. [mac_tg] The absolute, a concentrated extract, is drawn out with a solvent and then purified in alcohol. [mac_rob]"
+     ]
+    ],
+    [
+     "A recipe perhaps written for Zubaydah",
+     [
+      "Al-Tamimi, a physician born in Jerusalem who died in 1009, left a whole book on the making of perfumes. One chapter is about clothes that were dyed and scented at the same time. [mac_rag]",
+      "One of the recipes is written for a certain Umm Ja'far. It calls for pounding two mithqals of mace, a small old unit of weight, with four nutmegs and half a mithqal of mastic, along with yellow sandalwood and civet, a scented material from an animal. [mac_rag] Another recipe with mace promises that you will smell the garment from afar. [mac_rag]",
+      "Who was Umm Ja'far? The scholar who translated the recipes says she may be Zubaydah, wife of Harun al-Rashid. [mac_rag] That is the Zubaydah whose name is on Darb Zubaydah, the pilgrim road from Iraq to Makkah. [mac_dar]"
+     ]
+    ],
+    [
+     "A pound for three sheep",
+     [
+      "Mace was dear in Europe. In England between 1284 and 1377 a pound of it averaged 4 shillings and 7 pence, and a whole sheep one shilling and 5 pence. With 12 pence to the shilling, a pound of mace cost more than three sheep. [mac_pha]"
+     ],
+     [
+      "tl",
+      [
+       [
+        "Mid 12th century",
+        "Al-Idrisi names mace among the goods arriving in Aden [mac_pha]"
+       ],
+       [
+        "1372",
+        "Six ounces of mace are priced in the estate of Jeanne d'Evreux, queen of France [mac_pha]"
+       ],
+       [
+        "1828",
+        "The house of Santa Maria Novella documents its cologne Marescialla from this year; its notes today include mace [mac_smn]"
+       ]
+      ]
+     ]
+    ],
+    [
+     "Where can you smell it?",
+     [
+      "In Marescialla, a cologne by Santa Maria Novella that is still on the house's site. It opens with citrus and mace, then turns to cedarwood and rose. [mac_smn] A writer at the perfume blog Now Smell This said it reminded him of his grandmother's apple pie, without the apples. [mac_nst]",
+      "In 1960 Arctander, an expert on perfume materials, wrote that perfumers no longer told mace oil from nutmeg oil. [mac_arn] ScenTree, a database of perfume materials, says today that mace oil is much more powerful than nutmeg oil. [mac_sc]",
+      "Arctander gave another use for it at the time. Cooked cabbage smells so bad that household sprays were tested against it. A sprinkle of mace or nutmeg on it covers the smell. [mac_arn]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is mace banned in Saudi Arabia, like nutmeg? And can it be harmful?",
+     "We cannot say for certain. The Customs page bars travellers from bringing in the nutmeg fruit and its powder, and in December 2026 we did not find mace named on it. Ask Customs before you bring any. [mac_zat] And keep it away from children: doctors in Saudi Arabia reported a girl aged 6 who ate the mace from 6 nutmegs, fell into a coma and then recovered. [mac_com]"
+    ],
+    [
+     "How does its smell differ from nutmeg's?",
+     "It is close, but not the same. Mace oil is sweet and spicy, with a pepper that recalls nutmeg. [mac_tg] In a tasting trial people could tell the two oils apart, even when they came from the same tree. [mac_fc] Mace extract also lacks the touch of rubber that nutmeg oil can have. [mac_arx]"
+    ],
+    [
+     "Which perfume has it, besides Marescialla?",
+     "Epic Man by Amouage, together with nutmeg, cardamom, saffron and frankincense, according to Now Smell This when the perfume came out in 2009. [mac_ep]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Nutmeg",
+     "lexicon/nutmeg"
+    ],
+    [
+     "From the lexicon",
+     "Mastic",
+     "lexicon/mastic"
+    ],
+    [
+     "From the lexicon",
+     "Fennel",
+     "lexicon/fennel"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "turmeric": {
+  "srcs": [
+   "tur_arc",
+   "tur_kew",
+   "tur_leaf",
+   "tur_root",
+   "tur_has",
+   "tur_ims",
+   "tur_fao",
+   "tur_inf",
+   "tur_atl",
+   "tur_hrd",
+   "tur_krk",
+   "tur_yem",
+   "tur_ibn",
+   "tur_oce",
+   "tur_tgs",
+   "tur_ktz"
+  ],
+  "origin": [
+   "جنوب غرب الهند، كنبتة زرعها الإنسان [tur_kew]",
+   "South-west India, as a plant of cultivation [tur_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، يعني من نبتة وحدة ومو خلطة [tur_arc]",
+    "A single natural oil: one plant, not a blend [tur_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "الجذور تنشف وتنجرش ثم تتقطر بالبخار. [tur_arc] والورق يتقطر بالموية. [tur_leaf] ومستخلص الجذور يطلع بالمذيب [tur_root]",
+    "The rhizomes are dried, crushed and steam-distilled. [tur_arc] The leaves are distilled in water. [tur_leaf] The root extract is made with a solvent [tur_root]"
+   ]
+  ],
+  "ar": {
+   "title": "الكركم: للبهار ريحة، ولزيته ريحة | معجم نوتات",
+   "desc": "الكركم اللي يصفّر الرز له زيت يدخل في العطور. ليش تختلف ريحة الزيت عن ريحة الكركم المعروفة؟ وكيف صار الورق اللي كان ينرمى مادة عطرية؟",
+   "alt": "جذامير كركم طازجة، وحدة منها مقطوعة ولونها برتقالي من داخل، وجنبها شريحتين",
+   "short": "زيت الكركم زيت طبيعي أحادي، يتقطر بالبخار من جذور نبتة Curcuma longa بعد ما تنشف وتنجرش، وهي من أقارب الزنجبيل. [tur_arc] أصلها نبتة مزروعة من جنوب غرب الهند، حسب حدائق كيو البريطانية. [tur_kew] ريحته في العادة بهارية ومنعشة، وتذكّر بالبرتقال والزنجبيل. [tur_arc] ومن نفس النبتة يطلع زيت من الورق، [tur_leaf] ومستخلص من الجذور بالمذيب. [tur_root]",
+   "scent": "بهاري ومنعش، يذكّر بالبرتقال والزنجبيل [tur_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "من صفار الرز لصبغ الثياب",
+     [
+      "أغلبنا يعرف الكركم من لونه في الرز واللحم. بس أطلس اللهجات العربية يسجّل له استخدام أوسع من القدر، عندنا وفي مصر والأحواز: يصبغون فيه الثياب، والحرمة تخلطه مع السمن وتدهن فيه وجهها وكفوفها، ثم يروح الصفار بالغسيل. والأطلس ينقل من عدة معاجم، منها معجم الشيخ محمد العبودي عن كلامنا الدارج. [tur_atl]",
+      "وله في السعودية اسم ثاني: «الهِرد». [tur_atl] والكلمة قديمة. في معجم لسان العرب، الهُرد عروق يصبغون فيها، وقيل هو الكركم، وكلمة كركم لها سالفة بنقولها تحت. والثوب المصبوغ فيه اسمه «مهرود». [tur_hrd]",
+      "وفي اليمن ينطقونه «الهُرُد». وعندهم عجينة زينة اسمها «العقيدة»: كركم وورس (بودرة نبات تصبغ أصفر) وزيت سمسم أو زيتون، ويعطّرونها بالمحلب والفل، حسب تقرير للعربي الجديد. [tur_yem]"
+     ]
+    ],
+    [
+     "البودرة شي، والزيت شي ثاني",
+     [
+      "افتح علبة الكركم وشمها، ولا تتوقع نفس الريحة في الزيت. في دراسة عام 2015 استخلصوا ريحة الكركم بطريقتين: بمذيب، وطلعت ريحة كركم، وبتقطير البخار، وطلعت ريحة حادة ما تشبه الكركم. ويقول الباحثين إن السبب مواد ظهرت في المقطّر وما ظهرت في الثاني. [tur_has]",
+      "وفي دراسة ثانية عام 2025، 10 أشخاص شموا بودرة كركم وأربع عينات سائلة محضّرة منه، ثلاث منها زيوت. البودرة خذت أعلى درجة في «ريحة الكركم»: 9.7 من 10. والطريف إن الزيت اللي عجبهم أكثر كان أقلها ريحة كركم. [tur_ims]",
+      "وحتى الزيوت المقطّرة تختلف بينها. Arctander، خبير المواد العطرية، قال عام 1960 إن أغلبها بهاري ومنعش مثل البرتقال والزنجبيل. أما الياباني فدافي وجاف مثل البودرة، وتحته ريحة تذكّره بخشب شجر الأرز الأطلسي. [tur_arc]"
+     ]
+    ],
+    [
+     "ورق كان ينرمى، وصار عطر",
+     [
+      "الناس تزرع الكركم عشان جذوره. أما الورق، فتقول شركة المواد العطرية IFF إن المزارعين كانوا يرمونه أو يخلونه سماد، لين اكتشفت إن ريحته تستاهل. اليوم عندها زيت منه من الهند، والكيلو الواحد يحتاج قرابة 200 كيلو ورق. ريحته بهارية، وأول ما تشمه حمضي منعش، والشركة تشبّهه بالإليمي، وهو صمغ شجر عطري. [tur_leaf]",
+      "والجذور لها عمر ثاني كذلك. نفس الشركة تاخذ جذور سبق استخلاصها، وتطلع منها مادة ثانية: ريحتها فيها مرارة الجذر وبهار الزنجبيل، وشوي فواكه حمراء. [tur_root]",
+      "أما البودرة اللي في مطبخك، فغالبًا جذورها انسلقت في قدر أول. وفي الهند ينصحون يسلقونها من 45 دقيقة لين ساعة، إلى أن تطلع الرغوة وتفوح ريحة الكركم المعروفة. والسلق يشيل ريحة التراب اللي في الجذر الطازج. [tur_fao] وبعد ما تنشف، فيه ناس يهزونها في كيس خيش مليان حجارة لين تنعم قشرتها. [tur_inf]"
+     ]
+    ],
+    [
+     "اسم كان للزعفران",
+     [
+      "دوّر كلمة «كركم» في المعاجم القديمة، وغالبًا بتلقى قدامها: الزعفران. كذا شرحها الخليل بن أحمد في «العين» والجوهري في «الصحاح». بس لسان العرب ينقل اعتراض من ابن حمزة: الكركم عروق صفراء معروفة، وما هو من أسماء الزعفران. [tur_krk]",
+      "وابن بطوطة لقى ناس يستخدمون الكركم مكان الزعفران. في مدينة سيوستان بالسند شافهم يحشون سحلية من سحالي الرمل بالكركم، وقال إنهم يسمونه «زردشوبة»، يعني العود الأصفر. بس هو عاف الأكلة وما ذاقها. [tur_ibn]",
+      "والكركم أقدم من هالكتب كلها. في موقع فارمانا بالهند لقوا حبيبات من نشا الكركم في قدور وعلى أسنان بشر، عمرها أكثر من 4000 سنة. [tur_oce]"
+     ]
+    ],
+    [
+     "مكانه في العطر، وفي بيتك",
+     [
+      "كتب Arctander عام 1960 إن الزيت على ما يبدو ما شدّ أغلب العطارين. بس شاف له مكان في العطور الشرقية: يعطيها دفا خشبي وجفاف مثل البودرة. [tur_arc] ولونه من أصفر لين برتقالي غامق، [tur_arc] فانتبه لثوبك الأبيض: واحد من المورّدين كاتب في موقع The Good Scents Company إن الزيت ممكن يعلّم على الملابس. [tur_tgs]",
+      "وإذا تحب ريحته في بيتك، انتبه للمطحون: مواد الريحة تطير منه بسرعة. [tur_inf] ومع التخزين تصير ريحته ترابية ومزعجة بسرعة. [tur_ktz] فاشتر كمية صغيرة، واحفظها في علبة محكمة بمكان جاف وبعيد عن الضو. [tur_inf]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "هل الكركم هو الزعفران؟",
+     "لا. الكركم هو جذور نبتة قريبة للزنجبيل. [tur_arc] بس لونهم قرّب بينهم، فالفرنسيين والأتراك مثلًا عندهم للكركم اسم معناه «زعفران الهند». [tur_ktz]"
+    ],
+    [
+     "وش الفرق بين ريحة الكركم الطازج والمجفف؟",
+     "الطازج عطري وبهاري. وإذا نشف مالت ريحته لريحة الدوا، حسب موقع Gernot Katzer المتخصص في البهارات. [tur_ktz]"
+    ],
+    [
+     "وين أشم الكركم في عطر؟",
+     "ما لقينا عطر تقول داره في صفحته إن فيه زيت كركم، فما نسمّي لك واحد. اللي نعرفه إن IFF تعرض زيت الورق لصناعة العطور. [tur_leaf] وفي تجربة 2025 كانت ريحة الكركم في البودرة أقوى من العينات السائلة الأربع. [tur_ims]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الزنجبيل",
+     "lexicon/ginger"
+    ],
+    [
+     "من المعجم",
+     "الزعفران",
+     "lexicon/saffron"
+    ],
+    [
+     "من المعجم",
+     "الإليمي",
+     "lexicon/elemi"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Turmeric: The Spice and Its Oil Smell Apart | Notat",
+   "desc": "The spice that turns rice yellow also gives an oil for perfume. Why the oil can smell unlike turmeric, and how discarded leaves became a material.",
+   "alt": "Fresh turmeric rhizomes, one cut to show its orange inside, beside two slices",
+   "short": "Turmeric oil is a single natural oil, steam-distilled from the dried, crushed rhizomes (underground stems) of Curcuma longa, a relative of ginger. [tur_arc] It is a cultivated plant from south-west India, according to Kew. [tur_kew] The oil usually smells spicy and fresh, recalling orange and ginger. [tur_arc] The same plant also gives a leaf oil [tur_leaf] and a solvent extract of the root. [tur_root]",
+   "scent": "Spicy and fresh, recalling orange and ginger [tur_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "From yellow rice to dyed clothes",
+     [
+      "Most of us know turmeric by its colour in rice and meat. The Atlas of Arabic Dialects records wider uses in Saudi Arabia, Egypt and Ahwaz: people dye clothes with it, and women mix it with ghee and rub it on their face and hands, the yellow later washing off. The atlas draws on Muhammad al-Ubudi's dictionary of Saudi everyday speech, among others. [tur_atl]",
+      "It has a second name in Saudi Arabia: hird. [tur_atl] The word is old. In the classical dictionary Lisan al-Arab, hurd means roots used for dyeing, and some say it is kurkum, a word we come back to below. A garment dyed with it is called mahrud. [tur_hrd]",
+      "In Yemen they say hurud. A beauty paste there called aqida mixes turmeric with waras (a yellow plant dye) and sesame or olive oil, then scents it with mahaleb and Arabian jasmine, according to a report by Al-Araby Al-Jadeed. [tur_yem]"
+     ]
+    ],
+    [
+     "The powder is one thing, the oil another",
+     [
+      "Open a tin of turmeric and smell it, but do not expect the same from the oil. In a 2015 study the smell was drawn out in two ways: with a solvent, which smelled of turmeric, and by steam distillation, which came out pungent and not turmeric-like. The researchers say the cause is compounds that showed up in the distilled one and not in the other. [tur_has]",
+      "In a second study, from 2025, 10 people smelled turmeric powder and four liquid samples prepared from it, three of them oils. The powder scored highest for \"turmeric aroma\": 9.7 out of 10. The funny part is that the oil they liked best was the one that smelled least of turmeric. [tur_ims]",
+      "Even the distilled oils differ among themselves. Arctander, a materials expert writing in 1960, found most of them spicy and fresh like orange and ginger. The Japanese one was warm and powder-dry, with an undertone that reminded him of Atlas cedarwood. [tur_arc]"
+     ]
+    ],
+    [
+     "Leaves once thrown away, now perfume",
+     [
+      "People grow turmeric for its roots. As for the leaves, the fragrance company IFF says farmers threw them away or composted them, until it found a smell in them worth keeping. Today it offers an oil of them from India, and one kilo takes about 200 kg of leaves. It smells spicy, with a bright citrus opening that the company likens to elemi, a fragrant tree resin. [tur_leaf]",
+      "The roots get a second life too. The same company takes roots that have already been extracted and draws a second material from them: it has a root's bitterness, the spice of ginger and a touch of red fruit. [tur_root]",
+      "As for the powder in your kitchen, its roots were most likely boiled in a pot first. The advice in India is to boil the roots for 45 minutes to an hour, until froth rises and the familiar turmeric smell comes out. Boiling removes the earthy smell of the fresh root. [tur_fao] Once dry, some people shake them in a burlap sack full of stones until the skin is smooth. [tur_inf]"
+     ]
+    ],
+    [
+     "A name that meant saffron",
+     [
+      "Look up kurkum in the old Arabic dictionaries and you will often find one word beside it: saffron. So wrote al-Khalil ibn Ahmad in al-Ayn and al-Jawhari in al-Sihah. But Lisan al-Arab passes on an objection from Ibn Hamza: kurkum is a well-known yellow root, and not a name for saffron. [tur_krk]",
+      "Ibn Battuta met people who used turmeric in place of saffron. In the city of Siwistan in Sindh he saw them stuffing a sand lizard with turmeric. They called it zardshuba, he says, meaning yellow stick. The dish itself put him off, and he did not taste it. [tur_ibn]",
+      "Turmeric is older than all these books. At Farmana in India, grains of turmeric starch were found in cooking pots and on human teeth more than 4000 years old. [tur_oce]"
+     ]
+    ],
+    [
+     "Its place in perfume, and at home",
+     [
+      "Arctander wrote in 1960 that the oil seemed to have failed to interest most perfumers. Still, he saw a place for it in oriental perfumes, where it brings a woody warmth and a powdery dryness. [tur_arc] Its colour runs from yellow to dark orange, [tur_arc] so mind your white thobe: a supplier's description on The Good Scents Company site says the oil may stain clothes. [tur_tgs]",
+      "If you like the smell at home, watch the ground spice: its aroma compounds escape quickly. [tur_inf] In storage the smell fairly quickly turns earthy and unpleasant. [tur_ktz] So buy a small amount and keep it in an airtight tin, dry and away from light. [tur_inf]"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is turmeric the same as saffron?",
+     "No. Turmeric is the root of a relative of ginger. [tur_arc] But their colour brought them together: French and Turkish, for example, have a name for turmeric that means Indian saffron. [tur_ktz]"
+    ],
+    [
+     "How do fresh and dried turmeric differ in smell?",
+     "Fresh turmeric is aromatic and spicy. Once dried it leans towards a medicinal smell, according to Gernot Katzer's site on spices. [tur_ktz]"
+    ],
+    [
+     "Where can I smell turmeric in a perfume?",
+     "We found no perfume whose own house says on its page that it contains turmeric oil, so we name none. What we do know is that IFF offers the leaf oil for perfumery. [tur_leaf] In the 2025 test the powder smelled more strongly of turmeric than all four liquid samples. [tur_ims]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Ginger",
+     "lexicon/ginger"
+    ],
+    [
+     "From the lexicon",
+     "Saffron",
+     "lexicon/saffron"
+    ],
+    [
+     "From the lexicon",
+     "Elemi",
+     "lexicon/elemi"
+    ]
+   ]
+  },
+  "date": "2026-12-24"
+ },
+ "calamus": {
+  "srcs": [
+   "wj_sabq",
+   "wj_lex",
+   "wj_arc",
+   "wj_can",
+   "wj_fao",
+   "wj_kew",
+   "wj_rob",
+   "wj_pha",
+   "wj_pan",
+   "wj_kaz",
+   "wj_mdc",
+   "wj_knab",
+   "wj_mar",
+   "wj_had",
+   "wj_lib",
+   "wj_til",
+   "wj_cfr"
+  ],
+  "origin": [
+   "وادي نهر إرتيش، وسط آسيا [wj_kew]",
+   "The Irtysh river valley, Central Asia [wj_kew]"
+  ],
+  "rows": [
+   [
+    "النوع",
+    "Type",
+    "زيت طبيعي أحادي، من نبتة وحدة [wj_arc]",
+    "A natural oil from a single plant [wj_arc]"
+   ],
+   [
+    "طريقة الاستخلاص",
+    "How it is obtained",
+    "تقطير الجذمور بالبخار [wj_arc]",
+    "Steam distillation of the rhizome [wj_arc]"
+   ]
+  ],
+  "ar": {
+   "title": "الوج: خشب وحليب من تحت الطين | معجم نوتات",
+   "desc": "زيت شبّهوا ريحته بشاحنة حليب ومحل تصليح جزم، واسمه نفس اسم وادي في الطائف. وش هو الوج، وهل هو قصب الذريرة؟ مع المصادر.",
+   "alt": "جذمور وج بني بجذوره الرفيعة، مقطوع وداخله فاتح مايل للوردي، وجنبه شريحة",
+   "short": "زيت الوج زيت طبيعي أحادي، يتقطر من جذمور نبتة تعيش على أطراف الموية، والجذمور ساق تمشي تحت الأرض. [wj_arc] اسمها العلمي Acorus calamus، وموطنها وادي نهر إرتيش في وسط آسيا. [wj_kew] ريحته خشب دافي وبهار، والزين منه فيه شي من الحليب المجفف والجلد الحلو. [wj_arc]",
+   "scent": "خشب دافي وبهار، ولمسة حليب مجفف وجلد [wj_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "اسم تعرفه من الطائف",
+     [
+      "وادي وج يمر في قلب الطائف عند حي المثناة، وفيه طريق باسمه. [wj_sabq] ونبتتنا اسمها وج بعد، كذا يكتبها قاموس منظمة الأغذية والزراعة. [wj_fao] ولسان العرب يعرّف الوج بأنه «عيدان يُتبخّر بها». [wj_lex]",
+      "طيب، الوادي متسمي على النبتة؟ ما لقينا أحد قال كذا. في تاج العروس إنه على اسم رجل اسمه وج. أما اسم العيدان، فاللغوي الأزهري شك إنه عربي، وناس قالوا أصله فارسي. [wj_lex]"
+     ]
+    ],
+    [
+     "شاحنة حليب ومحل جزم",
+     [
+      "أركتاندر، صاحب مرجع مواد العطور، كتب وش يقول الناس أول ما يشمون زيت الوج: «ريحة شاحنة حليب»، أو «ريحة محل تصليح جزم». ورأيه إن هالأوصاف كثير تفيد أكثر من كلام الخبراء. [wj_arc]",
+      "وقبله بقرون اختلف عليه طبيبين كبار. ابن سينا نقل عن الطبيب اليوناني جالينوس إن ريحة الوج مو كريهة، ثم رد عليه بخشمه هو: «وهي بحسب إحساسنا غير طيبة». ومع هذا كتب إن أجوده أطيبه رائحة. [wj_can]",
+      "وفي العطر دوره صغير عادة. يحطونه في العطور الخشبية الشرقية، وفي تركيبات الجلد والعنبر. [wj_arc]"
+     ]
+    ],
+    [
+     "لا تقشّره",
+     [
+      "الزيت قاعد في خلايا متفرقة، وخصوصًا في الجزء اللي برّا، واللي يقشّر الجذمور يخسر منه. [wj_pha] وإذا نشف بقشرته يبقى زيته تقريبًا كله، وممكن ينشحن ويتقطر بالبخار في بلد ثاني. [wj_arc]",
+      "شركة Robertet الفرنسية للمواد العطرية تجيبه من الهند، وموسمه عندها من أغسطس لين أكتوبر. [wj_rob] وفي تجربة هندية طلع من الجذمور زيت لين 4.8%، والورق ما تعدّى 1.3%. [wj_pan]"
+     ]
+    ],
+    [
+     "سافرت بدون بذور",
+     [
+      "هالنبتة عقيمة، بذورها ما تنبت. بس قطعة صغيرة من الجذمور تكفي تبدأ منها نبتات جديدة في مكان ثاني. [wj_mdc] وفي وديان الأنهار الكبيرة، ممكن تتجمد الجذامير داخل الثلج وينقلها فيضان الربيع. [wj_kaz]",
+      "والناس نقلوها بعد. عالم النبات كلوسيوس وصلته نبتة حية عام 1574 من بحيرة قرب بورصة في تركيا، وفي 1588 انكتب إنها كثيرة في ألمانيا. [wj_pha]",
+      "ودخلت البيوت. المستوطنين الأوائل في أمريكا كانوا يفرشونها على الأرض، فتطلع ريحتها كل ما مشوا عليها. [wj_mdc] وفي بولندا كانوا يقصون ورقها ويفرشونه في البيت في عيد ديني عندهم، وكثير يشبّهون ريحته بالقرفة. [wj_knab]"
+     ]
+    ],
+    [
+     "هل هو قصب الذريرة؟",
+     [
+      "موسوعة المعرفة تسمي هالنبتة «قصب الذريرة». [wj_mar] والذريرة طيب له مكانة عندنا. قالت عائشة رضي الله عنها: «طيبت رسول الله صلى الله عليه وسلم بيدي بذريرة في حجة الوداع، للحل والإحرام». صحيح البخاري، رقم 5930. [wj_had]",
+      "بس ابن سينا كتب لكل واحد مدخل لحاله. الوج عنده جذور تنبت في الموية وعليها عقد، وقصب الذريرة قصب من الهند، أنبوبه مليان شي مثل نسج العنكبوت. [wj_can] الوصفين ما يتطابقون، وما نعرف بالضبط وش كان قصب الذريرة."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "وين ألقى الوج في السعودية؟",
+     "لقينا جذوره المجففة في متجر على النت يبيع بالريال. ابحث عن «جذر فاشا» أو «أكوروس كالاموس»، لأنه ما كتب «الوج». [wj_til] وخذه للشم بس، لا تاكله ولا تشربه: أمريكا تمنع إضافته للأكل من 1968. [wj_cfr] وما لقينا متجر سعودي يبيع الزيت نفسه."
+    ],
+    [
+     "عطر Calamus من Comme des Garçons، هل فيه وج؟",
+     "اسمه على اسم النبتة، بس النوتات اللي يكتبها متجر ليبرتي في لندن هي ورق البامبو، وحب الكرفس، وجذر الأنجليكا، و«Rose Berries» مثل ما كتبها المتجر. الوج نفسه ما انذكر، مع إن قائمة النوتات مو التركيبة كلها. [wj_lib]"
+    ],
+    [
+     "ورقه يشبه الإيرس، كيف أفرق بينهم؟",
+     "شم الساق اللي تحت الأرض. في القرن التاسع عشر كان ينباع أحيانًا وج مخلوط بالإيرس الأصفر، والفرق إن الإيرس الأصفر بدون ريحة عطرية ولونه غامق. [wj_pha]"
+    ]
+   ],
+   "rel": [
+    [
+     "من المعجم",
+     "الإيريس",
+     "lexicon/iris"
+    ],
+    [
+     "من المعجم",
+     "الباتشولي",
+     "lexicon/patchouli"
+    ],
+    [
+     "من المعجم",
+     "اللبان",
+     "lexicon/luban"
+    ]
+   ]
+  },
+  "en": {
+   "title": "Calamus: Wood and Milk from the Mud | Notat",
+   "desc": "An oil likened to a milk truck and a shoe-repair shop, with an Arabic name, wajj, shared with a valley in Taif. What is calamus?",
+   "alt": "A brown calamus rhizome with thin roots, cut to show a pale pinkish inside, beside a slice",
+   "short": "Calamus oil is a single natural oil, distilled from the rhizome, an underground stem, of a plant that lives at the water's edge. [wj_arc] The plant is Acorus calamus, native to the Irtysh river valley in Central Asia. [wj_kew] It smells of warm wood and spice, and good oils have a touch of dried milk and sweet leather. [wj_arc]",
+   "scent": "Warm wood and spice, with a touch of dried milk and leather [wj_arc]",
+   "more": [],
+   "story": [],
+   "secs": [
+    [
+     "A name known in Taif",
+     [
+      "Wadi Wajj runs through the heart of the Saudi city of Taif, in the al-Mathnah district, and a road there carries its name. [wj_sabq] Our plant is also called wajj in Arabic, according to the thesaurus of the UN Food and Agriculture Organization. [wj_fao] The old dictionary Lisan al-Arab defines wajj as \"sticks burned for their scent\". [wj_lex]",
+      "Was the valley named after the plant? We found nobody who says so. The dictionary Taj al-Arus has it named after a man called Wajj. As for the sticks, the linguist al-Azhari doubted that their name was Arabic, and some called it Persian. [wj_lex]"
+     ]
+    ],
+    [
+     "A milk truck and a shoe-repair shop",
+     [
+      "Arctander, author of a reference on perfume materials, wrote down what people say when they first smell calamus oil: \"milk-truck odor\", or \"shoe-repair shop odor\". He held that such words can often be more useful than professional descriptions. [wj_arc]",
+      "Centuries earlier two great physicians disagreed about it. Ibn Sina (Avicenna) reported that the Greek physician Galen did not find the smell unpleasant, then answered with his own nose: \"to our sense it is not pleasant\". Even so, he wrote that the best is the most fragrant. [wj_can]",
+      "In perfume it usually plays a small part. It goes into woody-oriental perfumes, and into leather and amber compositions. [wj_arc]"
+     ]
+    ],
+    [
+     "Do not peel it",
+     [
+      "The oil sits in scattered cells, especially in the outer part, and peeling the rhizome loses some of it. [wj_pha] Dried with its skin on, it keeps nearly all its oil, and can be shipped and steam distilled in another country. [wj_arc]",
+      "The French materials house Robertet brings it from India, with a season from August to October. [wj_rob] In an Indian trial the rhizome gave up to 4.8% oil, while the leaves did not pass 1.3%. [wj_pan]"
+     ]
+    ],
+    [
+     "It travelled without seeds",
+     [
+      "This plant is sterile, and its seeds do not grow. Yet a small piece of rhizome is enough to start new plants somewhere else. [wj_mdc] In the valleys of great rivers, rhizomes can freeze into the ice and be carried off by the spring floods. [wj_kaz]",
+      "People moved it too. The botanist Clusius received a living plant in 1574 from a lake near Bursa in Turkey, and by 1588 it was described as plentiful in Germany. [wj_pha]",
+      "It came indoors as well. Early settlers in America scattered it on floors, where it gave off its scent when walked on. [wj_mdc] In Poland the leaves were cut and scattered in the house for a religious feast, and many liken the smell to cinnamon. [wj_knab]"
+     ]
+    ],
+    [
+     "Is it qasab al-dharira?",
+     [
+      "The Arabic encyclopedia Marefa calls this plant \"qasab al-dharira\", the dharira reed. [wj_mar] Dharira is a scent with a special place for Muslims. Aisha, may God be pleased with her, said: \"I perfumed the Messenger of God, peace be upon him, with my own hands with dharira at the Farewell Pilgrimage, when he left ihram and when he entered it.\" Sahih al-Bukhari, no. 5930. [wj_had]",
+      "But Ibn Sina gave each its own entry. His wajj is roots that grow in water, with knots on them; his qasab al-dharira is a reed from India whose tube is filled with something like a spider's web. [wj_can] The two descriptions do not match, and we do not know exactly what qasab al-dharira was."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Where can I find calamus in Saudi Arabia?",
+     "We found the dried root in an online store that sells in riyals. Search in Arabic for \"جذر فاشا\" (vacha root) or \"أكوروس كالاموس\" (Acorus calamus), as the store does not use the name \"wajj\". [wj_til] Buy it for smelling only, not to eat or drink: the United States has barred adding it to food since 1968. [wj_cfr] We found no Saudi seller of the oil itself."
+    ],
+    [
+     "Does the perfume Calamus by Comme des Garçons actually contain it?",
+     "It is named after the plant, but the notes listed by the London store Liberty are bamboo leaf, celery seed, angelica root and \"rose berries\". Calamus itself is not among them, though a list of notes is not the full formula. [wj_lib]"
+    ],
+    [
+     "Its leaves look like an iris. How do I tell them apart?",
+     "Smell the underground stem. In the nineteenth century calamus was sometimes sold mixed with yellow iris, which you can tell by its lack of scent and its dark colour. [wj_pha]"
+    ]
+   ],
+   "rel": [
+    [
+     "From the lexicon",
+     "Iris",
+     "lexicon/iris"
+    ],
+    [
+     "From the lexicon",
+     "Patchouli",
+     "lexicon/patchouli"
+    ],
+    [
+     "From the lexicon",
+     "Frankincense",
+     "lexicon/luban"
     ]
    ]
   },

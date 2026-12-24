@@ -2315,6 +2315,40 @@
   }
  },
  {
+  "id": "phenylacetaldehyde",
+  "t": "Phenylacetaldehyde",
+  "lat": "الفينيل أسيتالدهيد",
+  "d": "A single chemical that smells green and floral like hyacinth, then of honey. A white petunia line gives it off at dusk, and it rises in cocoa as it roasts.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 2470",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "Première Peau (perfume house), glossary: Phenylacetaldehyde",
+    "https://premierepeau.com/pages/glossary-terms/phenylacetaldehyde"
+   ],
+   [
+    "Verdonk et al. (2003), Regulation of floral scent production in petunia, Phytochemistry (abstract)",
+    "https://doi.org/10.1016/s0031-9422(02)00707-0"
+   ],
+   [
+    "Frauendorfer and Schieberle (2008), key aroma compounds of Criollo cocoa beans during roasting, J. Agric. Food Chem. (abstract)",
+    "https://doi.org/10.1021/jf802098f"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/phenylacetaldehyde.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "phenylacetaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cinnamyl-alcohol",
   "t": "Cinnamyl alcohol",
   "lat": "كحول السيناميل",
@@ -3691,6 +3725,32 @@
   }
  },
  {
+  "id": "citron",
+  "t": "Citron",
+  "lat": "الأترج",
+  "d": "A large, thick-skinned citrus fruit, turunj in Saudi Arabia, whose peel is pressed for a lemony oil.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, on GBIF: Citrus medica",
+    "https://www.gbif.org/species/207774873"
+   ],
+   [
+    "ScenTree (perfumery database): Citron oil",
+    "https://www.scentree.co/en/Citron_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citron.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus medica",
+   "part": "Peel",
+   "origin": "From the Himalaya to Myanmar",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "lime",
   "t": "Lime",
   "lat": "الليمون الأخضر",
@@ -3712,6 +3772,32 @@
    "sci": "Citrus × aurantiifolia",
    "part": "Peel, and the whole fruit",
    "origin": "Cultivated, from the eastern Himalaya",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "kaffir-lime",
+  "t": "Makrut lime",
+  "lat": "ليمون الكفير",
+  "d": "An oil distilled from the leaves of an Asian citrus tree, with a fresh green smell.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, at GBIF: Citrus hystrix",
+    "https://www.gbif.org/species/207776021"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Combava Petitgrain Oil",
+    "https://arctanderonline.com/material/ARC-0129"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/kaffir-lime.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus hystrix",
+   "part": "Leaves",
+   "origin": "South-East Asia and nearby",
    "steps": [],
    "src": []
   }
@@ -4041,6 +4127,40 @@
   }
  },
  {
+  "id": "sichuan-pepper",
+  "t": "Sichuan Pepper",
+  "lat": "فلفل سيتشوان",
+  "d": "Fruit husks of thorny trees in the citrus family; they smell of fresh pepper and bergamot and make the lips tingle.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Zanthoxylum bungeanum var. bungeanum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77225399-1"
+   ],
+   [
+    "Gernot Katzer's Spice Pages: Sichuan pepper",
+    "http://gernot-katzers-spice-pages.com/engl/Zant_pip.html"
+   ],
+   [
+    "IFF LMR (perfumery house): Pepper Sichuan CO2 extract",
+    "https://www.iff.com/scent/lmr-compendium/pepper-sichuan-co2-extract/"
+   ],
+   [
+    "Hagura, Barber and Haggard (2013), Food vibrations, Proceedings of the Royal Society B (abstract)",
+    "https://doi.org/10.1098/rspb.2013.1680"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sichuan-pepper.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Zanthoxylum bungeanum",
+   "part": "Fruit husks",
+   "origin": "From Nepal to China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ginger",
   "t": "Ginger",
   "lat": "الزنجبيل",
@@ -4062,6 +4182,32 @@
    "sci": "Zingiber officinale",
    "part": "Rhizome",
    "origin": "Eastern Himalaya to south-central China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "turmeric",
+  "t": "Turmeric",
+  "lat": "الكركم",
+  "d": "Yellow roots of a ginger relative, giving a spicy, fresh oil that recalls orange and ginger.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Curcuma longa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796451-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Curcuma Oil",
+    "https://arctanderonline.com/material/ARC-0141"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/turmeric.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Curcuma longa",
+   "part": "Rhizomes and leaves",
+   "origin": "South-west India",
    "steps": [],
    "src": []
   }
@@ -4249,6 +4395,32 @@
   }
  },
  {
+  "id": "cubeb",
+  "t": "Cubeb",
+  "lat": "الكبابة",
+  "d": "Dried, tailed berries of a climbing plant of the pepper family, distilled into a woody, spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Piper cubeba",
+    "https://powo.science.kew.org/taxon/681071-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cubeb Oil",
+    "https://arctanderonline.com/material/ARC-0136"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cubeb.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Piper cubeba",
+   "part": "Dried berries",
+   "origin": "Indo-China to Malaysia and Indonesia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "bay-rum",
   "t": "West Indian Bay",
   "lat": "ورق الباي",
@@ -4325,6 +4497,32 @@
    "crl": "",
    "sci": "Myristica fragrans",
    "part": "Seed",
+   "origin": "Banda Islands, Indonesia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "mace",
+  "t": "Mace",
+  "lat": "البسباسة",
+  "d": "The red net around the nutmeg seed, distilled into a sweet, spicy oil with pepper and wood.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Myristica fragrans",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586076-1"
+   ],
+   [
+    "The Good Scents Company: Mace oil",
+    "https://www.thegoodscentscompany.com/data/es1017571.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mace.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myristica fragrans",
+   "part": "Red wrapping of the seed",
    "origin": "Banda Islands, Indonesia",
    "steps": [],
    "src": []
@@ -4935,6 +5133,36 @@
   }
  },
  {
+  "id": "bay-laurel",
+  "t": "Bay laurel",
+  "lat": "الغار",
+  "d": "A Mediterranean tree whose leaves are distilled into a fresh oil of camphor and spice. The oil in Aleppo soap comes from its berries.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Laurel Leaf Oil",
+    "https://arctanderonline.com/material/ARC-0260"
+   ],
+   [
+    "Which Bay Leaf is in Your Spice Rack? (2017), Planta Medica (abstract)",
+    "https://doi.org/10.1055/s-0043-103963"
+   ],
+   [
+    "UNESCO: Craftsmanship of Aleppo Ghar soap, inscribed in 2024",
+    "https://ich.unesco.org/en/RL/craftsmanship-of-aleppo-ghar-soap-02132"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bay-laurel.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Laurus nobilis",
+   "part": "Leaves",
+   "origin": "The Mediterranean region",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pine",
   "t": "Pine",
   "lat": "الصنوبر",
@@ -5195,6 +5423,36 @@
   }
  },
  {
+  "id": "stoechas",
+  "t": "Spanish Lavender",
+  "lat": "لافندر الأسطوخودوس",
+  "d": "A Mediterranean lavender with purple plumes above its flowers. The common kind is rosemary and camphor, Seville lavender apricot, fig and leather.",
+  "src": [
+   [
+    "Kew's World Checklist of Vascular Plants, on GBIF: range of Lavandula stoechas",
+    "https://api.gbif.org/v1/species/207254234/distributions?limit=200"
+   ],
+   [
+    "Márquez-García et al. (2025), Lavandula stoechas subsp. luisieri: essential oil in wild populations, Plants",
+    "https://doi.org/10.3390/plants14223435"
+   ],
+   [
+    "Eden Botanicals (seller): Lavender, Seville, Organic EO",
+    "https://www.edenbotanicals.com/lavender-seville-organic.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/stoechas.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula stoechas",
+   "part": "Flowering tops",
+   "origin": "Around the Mediterranean",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "clary-sage",
   "t": "Clary sage",
   "lat": "القصعين",
@@ -5250,6 +5508,58 @@
    "sci": "Chamaemelum nobile, Matricaria chamomilla",
    "part": "Flowers",
    "origin": "Western Europe and north-west Africa (Roman)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "yarrow",
+  "t": "Yarrow",
+  "lat": "الأخيلية",
+  "d": "A wild herb of the same genus as qaysum, with feathery leaves and white flowers, distilled into a camphor-like oil that can come out blue.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Achillea millefolium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2294-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Milfoil, p. 302",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/yarrow.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Achillea millefolium",
+   "part": "Flowering tops",
+   "origin": "Temperate Europe and Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tansy-blue",
+  "t": "Blue tansy",
+  "lat": "التانسي الأزرق",
+  "d": "A deep blue oil distilled from the yellow flowers and stems of a Moroccan plant, herbal and fruity in smell.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Vogtia annua (synonym Tanacetum annuum)",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117949-1"
+   ],
+   [
+    "Biolandes (2019), technical data sheet: Blue tansy oil",
+    "https://perfumersupplyhouse.com/wp-content/uploads/2018/10/Blue-Tansy-TDS-0619.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tansy-blue.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tanacetum annuum",
+   "part": "Flowers and stems",
+   "origin": "Morocco and the western Mediterranean",
    "steps": [],
    "src": []
   }
@@ -5419,6 +5729,32 @@
   }
  },
  {
+  "id": "parsley",
+  "t": "Parsley",
+  "lat": "البقدونس",
+  "d": "A herb of the celery family whose seeds give a warm, woody oil that smells unlike its leaves.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Petroselinum crispum",
+    "https://powo.science.kew.org/taxon/60442790-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Parsley Seed Oil",
+    "https://arctanderonline.com/material/ARC-0394"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/parsley.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Petroselinum crispum",
+   "part": "Seeds",
+   "origin": "Morocco, Algeria, Greece and the north-west Balkans",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "angelica-root",
   "t": "Angelica root",
   "lat": "جذر الأنجليكا",
@@ -5540,6 +5876,32 @@
    "sci": "Nardostachys jatamansi",
    "part": "Rhizome and roots",
    "origin": "Himalaya to west and central China and northern Myanmar",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "calamus",
+  "t": "Calamus",
+  "lat": "الوج",
+  "d": "The rhizome of a waterside plant, distilled into a woody, spicy oil with a touch of dried milk and leather.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Acorus calamus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84009-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Calamus Oil",
+    "https://arctanderonline.com/material/ARC-0066"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/calamus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acorus calamus",
+   "part": "Rhizome",
+   "origin": "The Irtysh river valley, Central Asia",
    "steps": [],
    "src": []
   }

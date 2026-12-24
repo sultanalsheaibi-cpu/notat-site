@@ -2315,6 +2315,40 @@
   }
  },
  {
+  "id": "phenylacetaldehyde",
+  "t": "الفينيل أسيتالدهيد",
+  "lat": "Phenylacetaldehyde",
+  "d": "مادة كيميائية أحادية ريحتها خضرا وزهرية مثل الهياسنت، ثم عسل. تفوح من سلالة بيتونيا بيضا وقت المغرب، وتزيد في الكاكاو إذا تحمّص.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 2470",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "Première Peau (perfume house), glossary: Phenylacetaldehyde",
+    "https://premierepeau.com/pages/glossary-terms/phenylacetaldehyde"
+   ],
+   [
+    "Verdonk et al. (2003), Regulation of floral scent production in petunia, Phytochemistry (abstract)",
+    "https://doi.org/10.1016/s0031-9422(02)00707-0"
+   ],
+   [
+    "Frauendorfer and Schieberle (2008), key aroma compounds of Criollo cocoa beans during roasting, J. Agric. Food Chem. (abstract)",
+    "https://doi.org/10.1021/jf802098f"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/phenylacetaldehyde.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "phenylacetaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cinnamyl-alcohol",
   "t": "كحول السيناميل",
   "lat": "Cinnamyl alcohol",
@@ -3691,6 +3725,32 @@
   }
  },
  {
+  "id": "citron",
+  "t": "الأترج",
+  "lat": "Citron",
+  "d": "ثمرة حمضية كبيرة قشرها سميك، نسميها الترنج، ومن قشرها ينعصر زيت ريحته ليمونية.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, on GBIF: Citrus medica",
+    "https://www.gbif.org/species/207774873"
+   ],
+   [
+    "ScenTree (perfumery database): Citron oil",
+    "https://www.scentree.co/en/Citron_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/citron.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus medica",
+   "part": "القشر",
+   "origin": "من الهملايا إلى ميانمار",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "lime",
   "t": "الليمون الأخضر",
   "lat": "Lime",
@@ -3712,6 +3772,32 @@
    "sci": "Citrus × aurantiifolia",
    "part": "القشر والثمرة كاملة",
    "origin": "نبات مزروع من شرق الهملايا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "kaffir-lime",
+  "t": "ليمون الكفير",
+  "lat": "Makrut lime (kaffir lime)",
+  "d": "زيت يتقطر من ورق شجرة حمضيات آسيوية، ريحته ورق أخضر منعش.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, at GBIF: Citrus hystrix",
+    "https://www.gbif.org/species/207776021"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Combava Petitgrain Oil",
+    "https://arctanderonline.com/material/ARC-0129"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/kaffir-lime.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Citrus hystrix",
+   "part": "الورق",
+   "origin": "جنوب شرق آسيا وما حولها",
    "steps": [],
    "src": []
   }
@@ -4041,6 +4127,40 @@
   }
  },
  {
+  "id": "sichuan-pepper",
+  "t": "فلفل سيتشوان",
+  "lat": "Sichuan Pepper",
+  "d": "قشور ثمر شجر شوكي من عائلة الحمضيات، ريحتها فلفل منعش وبرغموت، وتخلّي الشفايف تنمّل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Zanthoxylum bungeanum var. bungeanum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77225399-1"
+   ],
+   [
+    "Gernot Katzer's Spice Pages: Sichuan pepper",
+    "http://gernot-katzers-spice-pages.com/engl/Zant_pip.html"
+   ],
+   [
+    "IFF LMR (perfumery house): Pepper Sichuan CO2 extract",
+    "https://www.iff.com/scent/lmr-compendium/pepper-sichuan-co2-extract/"
+   ],
+   [
+    "Hagura, Barber and Haggard (2013), Food vibrations, Proceedings of the Royal Society B (abstract)",
+    "https://doi.org/10.1098/rspb.2013.1680"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sichuan-pepper.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Zanthoxylum bungeanum",
+   "part": "قشور الثمر",
+   "origin": "من نيبال إلى الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ginger",
   "t": "الزنجبيل",
   "lat": "Ginger",
@@ -4062,6 +4182,32 @@
    "sci": "Zingiber officinale",
    "part": "الجذمور",
    "origin": "شرق الهملايا إلى جنوب وسط الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "turmeric",
+  "t": "الكركم",
+  "lat": "Turmeric",
+  "d": "جذور صفراء من أقارب الزنجبيل، يتقطر منها زيت بهاري ومنعش يذكّر بالبرتقال والزنجبيل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Curcuma longa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796451-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Curcuma Oil",
+    "https://arctanderonline.com/material/ARC-0141"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/turmeric.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Curcuma longa",
+   "part": "الجذور والورق",
+   "origin": "جنوب غرب الهند",
    "steps": [],
    "src": []
   }
@@ -4249,6 +4395,32 @@
   }
  },
  {
+  "id": "cubeb",
+  "t": "الكبابة",
+  "lat": "Cubeb",
+  "d": "حب مجفف له ذيل من نبتة متسلقة من عائلة الفلفل، يتقطر منه زيت خشبي وبهاري.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Piper cubeba",
+    "https://powo.science.kew.org/taxon/681071-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cubeb Oil",
+    "https://arctanderonline.com/material/ARC-0136"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cubeb.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Piper cubeba",
+   "part": "الحب المجفف",
+   "origin": "من الهند الصينية لين ماليزيا وإندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "bay-rum",
   "t": "ورق الباي",
   "lat": "West Indian Bay",
@@ -4325,6 +4497,32 @@
    "crl": "",
    "sci": "Myristica fragrans",
    "part": "البذرة",
+   "origin": "جزر باندا، إندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "mace",
+  "t": "البسباسة",
+  "lat": "Mace",
+  "d": "الشبكة الحمرا حول بذرة جوزة الطيب، يتقطر منها زيت بهاري حلو فيه فلفل وخشب.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Myristica fragrans",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586076-1"
+   ],
+   [
+    "The Good Scents Company: Mace oil",
+    "https://www.thegoodscentscompany.com/data/es1017571.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mace.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myristica fragrans",
+   "part": "الغلاف الأحمر حول البذرة",
    "origin": "جزر باندا، إندونيسيا",
    "steps": [],
    "src": []
@@ -4935,6 +5133,36 @@
   }
  },
  {
+  "id": "bay-laurel",
+  "t": "الغار",
+  "lat": "Bay laurel",
+  "d": "شجرة من حوض المتوسط، يتقطر من ورقها زيت منعش فيه كافور وبهار. وزيت الصابون الحلبي من ثمرها.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Laurel Leaf Oil",
+    "https://arctanderonline.com/material/ARC-0260"
+   ],
+   [
+    "Which Bay Leaf is in Your Spice Rack? (2017), Planta Medica (abstract)",
+    "https://doi.org/10.1055/s-0043-103963"
+   ],
+   [
+    "UNESCO: Craftsmanship of Aleppo Ghar soap, inscribed in 2024",
+    "https://ich.unesco.org/en/RL/craftsmanship-of-aleppo-ghar-soap-02132"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bay-laurel.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Laurus nobilis",
+   "part": "الورق",
+   "origin": "حوض المتوسط",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pine",
   "t": "الصنوبر",
   "lat": "Pine",
@@ -5195,6 +5423,36 @@
   }
  },
  {
+  "id": "stoechas",
+  "t": "لافندر الأسطوخودوس",
+  "lat": "Spanish lavender",
+  "d": "لافندر متوسطي فوق زهره ريش بنفسجي. النوع الشائع منه إكليل جبل وكافور، ولافندر إشبيلية مشمش وتين وجلد.",
+  "src": [
+   [
+    "Kew's World Checklist of Vascular Plants, on GBIF: range of Lavandula stoechas",
+    "https://api.gbif.org/v1/species/207254234/distributions?limit=200"
+   ],
+   [
+    "Márquez-García et al. (2025), Lavandula stoechas subsp. luisieri: essential oil in wild populations, Plants",
+    "https://doi.org/10.3390/plants14223435"
+   ],
+   [
+    "Eden Botanicals (seller): Lavender, Seville, Organic EO",
+    "https://www.edenbotanicals.com/lavender-seville-organic.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/stoechas.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula stoechas",
+   "part": "الأطراف المزهرة",
+   "origin": "حول البحر المتوسط",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "clary-sage",
   "t": "القصعين",
   "lat": "Clary sage",
@@ -5250,6 +5508,58 @@
    "sci": "Chamaemelum nobile, Matricaria chamomilla",
    "part": "الزهور",
    "origin": "غرب أوروبا وشمال غرب أفريقيا (الروماني)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "yarrow",
+  "t": "الأخيلية",
+  "lat": "Yarrow",
+  "d": "عشبة برية من جنس القيصوم، ورقها ريشي وزهرها أبيض، ويتقطر منها زيت كافوري ممكن يطلع أزرق.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Achillea millefolium",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2294-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Milfoil, p. 302",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/yarrow.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Achillea millefolium",
+   "part": "الأطراف المزهرة",
+   "origin": "أوروبا وآسيا المعتدلة",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tansy-blue",
+  "t": "التانسي الأزرق",
+  "lat": "Blue tansy",
+  "d": "زيت أزرق غامق يتقطر من زهر أصفر وسيقان نبتة مغربية، ريحته عشبية وفاكهية.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Vogtia annua (synonym Tanacetum annuum)",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117949-1"
+   ],
+   [
+    "Biolandes (2019), technical data sheet: Blue tansy oil",
+    "https://perfumersupplyhouse.com/wp-content/uploads/2018/10/Blue-Tansy-TDS-0619.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tansy-blue.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tanacetum annuum",
+   "part": "الزهر والسيقان",
+   "origin": "المغرب وغرب المتوسط",
    "steps": [],
    "src": []
   }
@@ -5419,6 +5729,32 @@
   }
  },
  {
+  "id": "parsley",
+  "t": "البقدونس",
+  "lat": "Parsley",
+  "d": "عشبة من عائلة الكرفس، يتقطر من بذورها زيت دافي وخشبي ريحته غير ريحة ورقها.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Petroselinum crispum",
+    "https://powo.science.kew.org/taxon/60442790-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Parsley Seed Oil",
+    "https://arctanderonline.com/material/ARC-0394"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/parsley.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Petroselinum crispum",
+   "part": "البذور",
+   "origin": "المغرب والجزائر واليونان وشمال غرب البلقان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "angelica-root",
   "t": "جذر الأنجليكا",
   "lat": "Angelica root",
@@ -5540,6 +5876,32 @@
    "sci": "Nardostachys jatamansi",
    "part": "الجذمور والجذور",
    "origin": "جبال الهملايا لين غرب ووسط الصين وشمال ميانمار",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "calamus",
+  "t": "الوج",
+  "lat": "Calamus",
+  "d": "جذمور نبتة موية يتقطر منه زيت خشبي وبهاري، فيه لمسة حليب مجفف وجلد.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Acorus calamus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84009-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Calamus Oil",
+    "https://arctanderonline.com/material/ARC-0066"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/calamus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acorus calamus",
+   "part": "الجذمور",
+   "origin": "وادي نهر إرتيش، وسط آسيا",
    "steps": [],
    "src": []
   }

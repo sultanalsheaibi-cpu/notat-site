@@ -7699,5 +7699,588 @@
     "key": "cst_arc"
    }
   ]
+ },
+ "citron": {
+  "hook": [
+   "الليمون الأصفر له أب وأم: أبوه الأترج وأمه النارنج.",
+   "The yellow lemon has a father and a mother: the citron and the bitter orange.",
+   "cit_curk"
+  ],
+  "near": [
+   "في الشتاء، شف صناديق الترنج في سوق الحمضيات. في وادي الدواسر يبيعونه بالصندوق.",
+   "In winter, look for crates of citron at the citrus market. In Wadi ad-Dawasir it is sold by the crate.",
+   "cit_eqt"
+  ],
+  "myth": [
+   "تحسب كلمة citron في أوروبا تعني الأترج؟ عادةً يقصدون الليمون، والأترج اسمه cédrat.",
+   "Think \"citron\" in Europe means this fruit? It usually means lemon; this one is cédrat.",
+   "cit_arc"
+  ],
+  "clues": [
+   [
+    "قشري للشم، وشحمي فاكهة، وبذري يطلع منه دهن",
+    "My peel is for smelling, my flesh is a fruit, my seeds give oil",
+    "cit_suy"
+   ],
+   [
+    "قالوا إن قشري بين الثياب يمنع السوس",
+    "It was said that my peel among clothes keeps moths away",
+    "cit_nuw"
+   ],
+   [
+    "أشبه الليمونة، لكني أكبر منها وقشري سميك",
+    "I look like a lemon, only bigger and thick-skinned",
+    "cit_law"
+   ]
+  ],
+  "pair": null
+ },
+ "kaffir-lime": {
+  "hook": [
+   "ليمونة يغسلون فيها الشعر في تايلند، وريحة زيتها العطري جاية من الورق.",
+   "In Thailand they wash hair with this lime, and its perfume oil comes from the leaves.",
+   "kl_vil"
+  ],
+  "near": [
+   "أسهل مكان تشمه فيه شوربة توم يام. اسحب ورقة منها وشمها لحالها.",
+   "The easiest place to smell it is tom yum soup. Lift out a leaf and smell it on its own.",
+   "kl_ng"
+  ],
+  "myth": [
+   "تحسب كل ورق حمضيات زيته مليان ليمونين؟ زيت ورق الكفير طلع فيه 0.2٪ بس.",
+   "Think every citrus leaf oil is full of limonene? The makrut leaf sample had only 0.2%.",
+   "kl_oil"
+  ],
+  "clues": [
+   [
+    "ريحتي تذكّر باليوكالبتوس الليموني، وفيها لمسة ورد",
+    "I recall lemon eucalyptus, with a touch of rose",
+    "kl_arc"
+   ],
+   [
+    "كانوا يدهنون فيني رجولهم ضد العلق",
+    "People once rubbed me on their feet against leeches",
+    "kl_ucr"
+   ],
+   [
+    "ورقتي شكلها ورقتين، وتلقاني في شوربة تايلندية",
+    "My leaf looks like two, and you meet me in a Thai soup",
+    "kl_ng"
+   ]
+  ],
+  "pair": null
+ },
+ "stoechas": {
+  "hook": [
+   "في لافندر إشبيلية مواد من عائلة مادة انكتشفت في رشة خنفساء تعيش على الجيف.",
+   "Seville lavender holds relatives of a compound discovered in the spray of a beetle that lives on carrion.",
+   "sto_mdp"
+  ],
+  "near": [
+   "افرك غصن إكليل جبل بأصابعك. النوع الشائع من هاللافندر أقرب له من اللافندر المعروف.",
+   "Rub a sprig of rosemary in your fingers. The common kind of this lavender is closer to it than to ordinary lavender.",
+   "sto_gri"
+  ],
+  "myth": [
+   "تحسب الريش البنفسجي اللي فوق هو الزهر؟ لا، هذا وريقات ملوّنة، والزهر الصغير تحتها.",
+   "Think the purple plumes on top are the flowers? No, they are coloured leaflets, and the small flowers sit below.",
+   "sto_rhs"
+  ],
+  "clues": [
+   [
+    "في واحد من زيوتي مواد تشبه اللي ترشّها خنفساء",
+    "One of my oils holds compounds like those a beetle sprays",
+    "sto_psy"
+   ],
+   [
+    "يفرشوني على الأرض في البرتغال قبل ما تمر مواكب الصيف",
+    "In Portugal I am spread on the ground before summer processions pass",
+    "sto_por"
+   ],
+   [
+    "لي قريب أشهر مني، بس ريحتي أقرب لإكليل الجبل",
+    "I have a more famous cousin, but I smell closer to rosemary",
+    "sto_gri"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "orange-blossom",
+    "why": [
+     "اجتمعوا في عطر مستوحى من ليلة في إشبيلية",
+     "They meet in a perfume inspired by a night in Seville"
+    ],
+    "key": "sto_gdm"
+   }
+  ]
+ },
+ "bay-laurel": {
+  "hook": [
+   "من أكثر من 900 سنة كتب عالم أندلسي إن ورق الغار «يقع في العطر».",
+   "More than 900 years ago an Andalusian scholar wrote that laurel leaves \"go into perfume\".",
+   "lau_ghw"
+  ],
+  "near": [
+   "في صابون الغار الحلبي، وهو ينباع في المتجر الإلكتروني لصيدليات النهدي.",
+   "In Aleppo laurel soap, sold in the Nahdi pharmacies' online shop.",
+   "lau_nah"
+  ],
+  "myth": [
+   "تحسب زيت صابون الغار من الورق؟ لا، يطلع من غلي الثمر في الموية.",
+   "Think the oil in laurel soap comes from the leaves? No, it comes from boiling the berries in water.",
+   "lau_une"
+  ],
+  "clues": [
+   [
+    "كانوا يحطّون ورقي بين قطع خلاصة عرق السوس",
+    "My leaves were once laid between pieces of liquorice extract",
+    "lau_arc"
+   ],
+   [
+    "أطقطق في النار كأني معترض",
+    "I crackle in the fire as if in protest",
+    "lau_pli"
+   ],
+   [
+    "الزيت اللي في حبّي يعطي صابون حلب ريحته",
+    "The oil of my berries gives Aleppo soap its smell",
+    "lau_syh"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "أركتاندر كتب إن زيت الغار يعطي نوتات ملفتة مع اللبان.",
+     "Arctander wrote that laurel oil gives interesting notes with frankincense."
+    ],
+    "key": "lau_arc"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "ومع اللادن كذلك، عند أركتاندر.",
+     "And with labdanum too, according to Arctander."
+    ],
+    "key": "lau_arc"
+   }
+  ]
+ },
+ "phenylacetaldehyde": {
+  "hook": [
+   "فيه بيتونيا بيضا ما تخزّن ريحتها، تصنعها جديدة كل مسا، وهالمادة من أكثر ما يطلع منها.",
+   "One white petunia does not store its scent; it makes it fresh every evening, and this is one of the main substances it gives off.",
+   "pac_pe"
+  ],
+  "near": [
+   "في شاي أسود صيني ريحته عسل: هي وحدة من ثلاث مواد ورا هالريحة.",
+   "In a Chinese black tea that smells of honey: it is one of three substances behind that smell.",
+   "pac_te"
+  ],
+  "myth": [
+   "تحسبها كيميائية ما لها علاقة بالزهر؟ بتلات الورد تصنعها بنفسها.",
+   "Think a chemical like this has nothing to do with flowers? Rose petals make it themselves.",
+   "pac_ro"
+  ],
+  "clues": [
+   [
+    "الزهرة اللي رحيقها أكثر تلقاني فيها أكثر، والنحل الطنّان يصدّقني",
+    "The more nectar the flower has, the more of me there is, and bumblebees believe me",
+    "pac_be"
+   ],
+   [
+    "إذا طوّلت في العلبة أثخن، وممكن تضيع ريحتي",
+    "Leave me long in the container and I thicken, and may lose my smell",
+    "pac_ar"
+   ],
+   [
+    "أبدأ هياسنت أخضر، وفي الآخر أصير عسل",
+    "I start as green hyacinth and end as honey",
+    "pac_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "ScenTree يقول إنها تنحط في نوتات الورد",
+     "ScenTree says it is used in rosy floral notes"
+    ],
+    "key": "pac_sc"
+   },
+   {
+    "id": "narcissus",
+    "why": [
+     "أركتاندر يعدّ النرجس من النوتات اللي تنحط فيها كثير",
+     "Arctander lists narcissus among the notes it is widely used in"
+    ],
+    "key": "pac_ar"
+   }
+  ]
+ },
+ "tansy-blue": {
+  "hook": [
+   "زهرته صفرا وزيته أزرق غامق. الأزرق ما تلقاه في الزهرة، يتكوّن وقت التقطير.",
+   "Its flower is yellow and its oil deep blue. You will not find the blue in the flower; it forms during distillation.",
+   "btan_lan"
+  ],
+  "near": [
+   "إذا قريت «البابونج الأزرق» في صفحة عطر، افتح موقع الدار وشف أي نبتة تقصد.",
+   "If a perfume page says \"blue chamomile\", open the house's own site and see which plant it means.",
+   "btan_mfk"
+  ],
+  "myth": [
+   "تحسب البابونج المغربي هو البابونج الأزرق المغربي؟ الأول زيته أصفر.",
+   "Think Moroccan chamomile is Moroccan blue chamomile? The first one's oil is yellow.",
+   "btan_yud"
+  ],
+  "clues": [
+   [
+    "جرّبوا زيتي في المختبر على فطر يذبّل النخل",
+    "My oil was tried in a lab on a fungus that wilts palms",
+    "btan_ett"
+   ],
+   [
+    "يشبّهوني بتفاح مستوي وعسل دافي",
+    "They liken me to ripe apple and warm honey",
+    "btan_fra"
+   ],
+   [
+    "زهرتي صفرا وزيتي أزرق، وأصلي مغربي",
+    "My flower is yellow, my oil blue, and I come from Morocco",
+    "btan_mal"
+   ]
+  ],
+  "pair": null
+ },
+ "yarrow": {
+  "hook": [
+   "مدينة القيصومة اسمها من القيصوم، قريب الأخيلية. البدو سمّوا المكان عليه عشان يدلّون بعض على بيوتهم.",
+   "The town of Al-Qaisumah is named after qaysum, yarrow's cousin. The Bedouin used the name to direct each other to their tents.",
+   "yar_jaz"
+  ],
+  "near": [
+   "في بولندا بالصيف تنبت في المروج وجنب الطرق، وتزهر من يونيو إلى أكتوبر.",
+   "In Poland it grows in summer meadows and by the roadside, in flower from June to October.",
+   "yar_kon"
+  ],
+  "myth": [
+   "تحسب الزيت الأزرق ياخذ لونه من الزهرة؟ لا، اللون غالبًا يتكوّن وقت التقطير.",
+   "Think the blue oil takes its colour from the flower? No, the colour mostly forms during distillation.",
+   "yar_nem"
+  ],
+  "clues": [
+   [
+    "طير يختارني بأنفه ويحطني في عشه",
+    "A bird picks me by smell and puts me in his nest",
+    "yar_star"
+   ],
+   [
+    "أبدأ بكافور حاد، وزيتي ممكن يطلع أزرق غامق",
+    "I open with sharp camphor, and my oil can come out dark blue",
+    "yar_arc"
+   ],
+   [
+    "قريبي القيصوم، واسمي اللاتيني من بطل يوناني",
+    "Qaysum is my cousin, and my Latin name comes from a Greek hero",
+    "yar_fra"
+   ]
+  ],
+  "pair": null
+ },
+ "parsley": {
+  "hook": [
+   "زيت بذور البقدونس ما يشبه ريحة البقدونس، حسب خبير المواد العطرية Arctander.",
+   "Parsley seed oil does not smell like parsley, according to the perfume materials expert Arctander.",
+   "par_arc"
+  ],
+  "near": [
+   "في صحن التبولة: انتعاشها من البقدونس المفروم.",
+   "In a plate of tabbouleh: its freshness comes from chopped parsley.",
+   "par_katz"
+  ],
+  "myth": [
+   "تحسب الناشف نفس الطازج؟ الناشف ريحته ضعيفة أو ما له ريحة.",
+   "Think dried parsley is as good as fresh? Dried leaves have little or no smell.",
+   "par_katz"
+  ],
+  "clues": [
+   [
+    "زيتي إذا برد ممكن تنزل منه بلورات",
+    "When my oil cools, crystals may drop out of it",
+    "par_arc"
+   ],
+   [
+    "صانع العطر ياخذ بذوري، وأنت تاخذ ورقي",
+    "The perfumer takes my seeds, you take my leaves",
+    "par_arc"
+   ],
+   [
+    "أنا سر انتعاش التبولة",
+    "I am what makes tabbouleh fresh",
+    "par_katz"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "clary-sage",
+    "why": [
+     "Arctander يعدّ زيت المريمية المتصلبة من المواد اللي تليق مع زيت بذور البقدونس",
+     "Arctander lists clary sage oil among the materials that blend well with parsley seed oil"
+    ],
+    "key": "par_arc"
+   },
+   {
+    "id": "oakmoss",
+    "why": [
+     "وطحلب البلوط يليق معه كذلك، حسب Arctander",
+     "Arctander names oakmoss materials as good company for it too"
+    ],
+    "key": "par_arc"
+   }
+  ]
+ },
+ "sichuan-pepper": {
+  "hook": [
+   "يخلّي شفايفك تنمّل كأنها تهتز قرابة 50 مرة في الثانية، وباحثين قاسوها.",
+   "It makes your lips tingle with a buzz of about 50 vibrations a second, and researchers measured it.",
+   "sic_hag"
+  ],
+  "near": [
+   "«سوفاج» من Dior بتركيز «أو دو بارفان»: الدار تذكر فلفل سيتشوان من نوتاته المميزة.",
+   "Dior's Sauvage in eau de parfum strength: the house names Sichuan pepper among its signature notes.",
+   "sic_dior"
+  ],
+  "myth": [
+   "تحسبه من عائلة الفلفل الأسود؟ لا، هو من عائلة الحمضيات.",
+   "Think it is related to black pepper? No, it belongs to the citrus family.",
+   "sic_kat"
+  ],
+  "clues": [
+   [
+    "في الصين القديمة ليّسوا فيني جدران سكن زوجات الإمبراطور",
+    "In old China they plastered the walls of the consorts' quarters with me",
+    "sic_duke"
+   ],
+   [
+    "ريحتي في قشرتي، والبذرة السودا داخلي غالبًا يشيلونها",
+    "My smell is in my husk; the black seed inside is often removed",
+    "sic_kat"
+   ],
+   [
+    "أخلّي الشفايف تنمّل، وريحتي قريبة من البرغموت",
+    "I make lips tingle, and I smell close to bergamot",
+    "sic_iff"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "pink-pepper",
+    "why": [
+     "Dior تجمع فلفل سيتشوان والفلفل الوردي في «سوفاج» وتسميهم نوتاته المميزة",
+     "Dior puts Sichuan pepper and pink pepper together in Sauvage and calls them its signature notes"
+    ],
+    "key": "sic_dior"
+   },
+   {
+    "id": "nutmeg",
+    "why": [
+     "في «سوفاج» بتركيز «أو دو بارفان» تحط Dior جوزة الطيب مع فلفل سيتشوان",
+     "In Sauvage eau de parfum, Dior puts nutmeg beside Sichuan pepper"
+    ],
+    "key": "sic_dior"
+   }
+  ]
+ },
+ "cubeb": {
+  "hook": [
+   "من عائلة الفلفل، وفيها مادة تبرّد الفم قرابة 30 دقيقة.",
+   "It is of the pepper family, yet a compound in it cools the mouth for about 30 minutes.",
+   "cub_pat"
+  ],
+  "near": [
+   "في محل العطارة اطلب «كبابة صيني»، ودوّر العود الصغير، ثم اهرس حبة وشمها.",
+   "Ask a Saudi spice shop for \"kababa sini\", look for the little stalk, then crush a berry and smell it.",
+   "cub_ard"
+  ],
+  "myth": [
+   "تحسب الكبابة الصينية من الصين؟ المسعودي كتب في القرن العاشر إنها من جاوة.",
+   "Think \"Chinese\" cubeb is from China? Al-Masudi wrote in the tenth century that it came from Java.",
+   "cub_pha"
+  ],
+  "clues": [
+   [
+    "إذا كمّلوا تقطيري لين آخره، زيتي غالبًا يميل للأزرق",
+    "Distil me to the very end and my oil usually leans to blue",
+    "cub_arc"
+   ],
+   [
+    "كنت أتسلق شجر الظل في مزارع البن",
+    "I used to climb the shade trees of coffee estates",
+    "cub_pha"
+   ],
+   [
+    "أشبه الفلفل الأسود، بس لي ذيل",
+    "I look like black pepper, but I have a tail",
+    "cub_sct"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "ScenTree، قاعدة بيانات لمواد العطور، تشوفها مميزة مع البخور",
+     "ScenTree, a database of perfumery materials, finds it especially interesting with incense"
+    ],
+    "key": "cub_sct"
+   },
+   {
+    "id": "lavandin",
+    "why": [
+     "أركتندر يعدّ زيت اللافاندين من الزيوت اللي تركب معها زين",
+     "Arctander lists lavandin oil among those that blend well with it"
+    ],
+    "key": "cub_arc"
+   }
+  ]
+ },
+ "mace": {
+  "hook": [
+   "بين 1284 و1377 كان رطل البسباسة في إنجلترا أغلى من ثلاث خرفان!",
+   "Between 1284 and 1377 a pound of mace in England cost more than three sheep!",
+   "mac_pha"
+  ],
+  "near": [
+   "دوّر في محل البهارات الهندية عن كيس مكتوب عليه Javitri. هذي هي البسباسة.",
+   "Look in an Indian spice shop for a packet marked Javitri. That is mace.",
+   "mac_kat"
+  ],
+  "myth": [
+   "تحسب البسباسة زهرة؟ الألمان يسمونها «زهرة جوزة الطيب»، وهي غلاف البذرة.",
+   "Think mace is a flower? Germans call it 'nutmeg flower', yet it is the seed's wrapping.",
+   "mac_kat"
+  ],
+  "clues": [
+   [
+    "رطلي كان أغلى من ثلاث خرفان في إنجلترا زمان",
+    "A pound of me once cost more than three sheep in England",
+    "mac_pha"
+   ],
+   [
+    "ريحتي حلوة وبهارية، وفيها فلفل وخشب",
+    "I smell sweet and spicy, with pepper and wood",
+    "mac_tg"
+   ],
+   [
+    "شبكة حمرا تلف بذرة جوزة الطيب، وتصير برتقالية بالشمس",
+    "A red net around the nutmeg seed that turns orange in the sun",
+    "mac_pha"
+   ]
+  ],
+  "pair": null
+ },
+ "turmeric": {
+  "hook": [
+   "تقول شركة IFF إن ورق الكركم كان ينرمى أو يصير سماد، واليوم يتقطر منه زيت للعطور.",
+   "IFF, a fragrance company, says turmeric leaves were thrown away or composted; today they are distilled for perfume.",
+   "tur_leaf"
+  ],
+  "near": [
+   "في علبة الكركم بمطبخك. وفي تجربة شم، بودرة الكركم غلبت زيوته في ريحة الكركم المعروفة.",
+   "In the turmeric tin in your kitchen. In a smelling test, turmeric powder beat its oils on the familiar turmeric smell.",
+   "tur_ims"
+  ],
+  "myth": [
+   "تحسب «كركم» في المعاجم العربية القديمة هو البهار؟ «العين» و«الصحاح» يشرحونه بالزعفران.",
+   "Think kurkum in old Arabic dictionaries means the spice? Al-Ayn and al-Sihah explain it as saffron.",
+   "tur_krk"
+  ],
+  "clues": [
+   [
+    "قبل ما أوصلك يسلقوني، ولما أستوي تفوح ريحتي",
+    "I am boiled before I reach you, and my smell comes out when I am done",
+    "tur_fao"
+   ],
+   [
+    "جذوري هي المطلوبة، وورقي ياما انرمى",
+    "My roots are what people want, and my leaves have often been thrown away",
+    "tur_leaf"
+   ],
+   [
+    "قريب الزنجبيل، وأصفّر الرز",
+    "I am a relative of ginger, and I turn rice yellow",
+    "tur_atl"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ginger",
+    "why": [
+     "Arctander يعدّ الزنجبيل من المواد اللي تركب مع زيت الكركم",
+     "Arctander lists ginger among the materials that blend well with turmeric oil"
+    ],
+    "key": "tur_arc"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "واللابدانوم كذلك في قائمته",
+     "Labdanum is on his list as well"
+    ],
+    "key": "tur_arc"
+   }
+  ]
+ },
+ "calamus": {
+  "hook": [
+   "ناس شموا زيت الوج أول مرة وقالوا: شاحنة حليب! وناس قالوا: محل تصليح جزم!",
+   "On first smelling calamus oil some say \"milk truck\", others \"shoe-repair shop\".",
+   "wj_arc"
+  ],
+  "near": [
+   "افتح علبة حليب بودرة وشمها. زيت الوج الزين فيه شي منها، ومعه خشب وبهار.",
+   "Open a tin of powdered milk and smell it. Good calamus oil has something of it, with wood and spice.",
+   "wj_arc"
+  ],
+  "myth": [
+   "تحسب الوج هو قصب الذريرة؟ ابن سينا كتب لكل واحد مدخل لحاله، ووصفهم مختلف.",
+   "Think wajj is qasab al-dharira? Ibn Sina gave each its own entry, with different descriptions.",
+   "wj_can"
+  ],
+  "clues": [
+   [
+    "ممكن أسافر متجمد داخل ثلج النهر، ومعي فيضان الربيع",
+    "I may travel frozen in river ice, on the spring flood",
+    "wj_kaz"
+   ],
+   [
+    "يقولون ريحتي كأنها محل تصليح جزم",
+    "They said I smell like a shoe-repair shop",
+    "wj_arc"
+   ],
+   [
+    "اسمي نفس اسم وادي في قلب الطائف",
+    "My Arabic name is also a valley in the heart of Taif",
+    "wj_sabq"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "أركتاندر يعدّه من المواد اللي تمشي مع زيت الوج بامتياز",
+     "Arctander lists it among the materials that blend excellently with calamus oil"
+    ],
+    "key": "wj_arc"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "أركتاندر يذكره مع المواد اللي تمشي مع زيت الوج بامتياز",
+     "Arctander names it among the materials that blend excellently with calamus oil"
+    ],
+    "key": "wj_arc"
+   }
+  ]
  }
 }

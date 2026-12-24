@@ -1645,5 +1645,122 @@
    "صاحبي يبني سدود، وريحتي قريبة من الجلد",
    "My owner builds dams; I smell leathery"
   ]
+ },
+ {
+  "id": "citron",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "قشري للشم، وشحمي فاكهة، وبذري فيه دهن",
+   "Peel to smell, flesh to eat, oily seeds"
+  ]
+ },
+ {
+  "id": "kaffir-lime",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ورقتي كأنها ورقتين، وثمرتي كانت شامبو",
+   "A double-looking leaf, and a shampoo fruit"
+  ]
+ },
+ {
+  "id": "stoechas",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "النحل يشوف ريشي من بعيد",
+   "Bees see my plumes from afar"
+  ]
+ },
+ {
+  "id": "bay-laurel",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أطقطق في النار، وثمري يعطر صابون حلب",
+   "I crackle in fire; my berries scent soap"
+  ]
+ },
+ {
+  "id": "phenylacetaldehyde",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أفوح من بيتونيا بيضا وقت المغرب، وأصير عسل",
+   "White petunia at dusk, and honey at last"
+  ]
+ },
+ {
+  "id": "tansy-blue",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرتي صفرا وزيتي أزرق، وأصلي من المغرب",
+   "Yellow flower, blue oil, and roots in Morocco"
+  ]
+ },
+ {
+  "id": "yarrow",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "طير يختارني بأنفه ويحطني في عشه",
+   "A bird picks my smell for its nest"
+  ]
+ },
+ {
+  "id": "parsley",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زيت بذوري ريحته غير ريحة ورقي",
+   "My seed oil smells unlike my leaves"
+  ]
+ },
+ {
+  "id": "sichuan-pepper",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "اسمي فلفل، وأهلي الحمضيات",
+   "Called a pepper, born a citrus cousin"
+  ]
+ },
+ {
+  "id": "cubeb",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "أشبه الفلفل الأسود، بس لي ذيل",
+   "I look like black pepper, with a tail"
+  ]
+ },
+ {
+  "id": "mace",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "شبكة حمرا تلف بذرة، وتصير برتقالية بالشمس",
+   "A red net that turns orange in sunlight"
+  ]
+ },
+ {
+  "id": "turmeric",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "قريب الزنجبيل، ويصفّر الرز والثوب",
+   "Ginger's relative that turns rice and cloth yellow"
+  ]
+ },
+ {
+  "id": "calamus",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي مثل وادي في الطائف، وريحتي خشب وحليب",
+   "A Taif valley shares my Arabic name"
+  ]
  }
 ]
