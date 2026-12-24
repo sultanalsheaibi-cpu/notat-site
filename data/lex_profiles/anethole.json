@@ -1,0 +1,84 @@
+{
+ "id": "anethole",
+ "src": [
+  [
+   "ScenTree (perfumery database): Anethole",
+   "https://www.scentree.co/en/Anethole.html"
+  ],
+  [
+   "George S. Clark (1993): An Aroma Chemical Profile, Anethole, Perfumer & Flavorist 18",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9343.pdf"
+  ],
+  [
+   "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 236: Anethole",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "Vigon (seller): Anethole Natural",
+   "https://www.vigon.com/product/anethole/"
+  ],
+  [
+   "Krackeler Scientific (seller): Anethol, natural, Sigma-Aldrich W208620",
+   "https://krackeler.com/catalog/sigma/ALDRICH/W208620"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of restricted substances",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "بلورات بيضا تصير سايل بدون لون إذا دفت، مادة وحدة مو خلطة",
+  "White crystals that melt to a colourless liquid when warm; a single material, not a blend"
+ ],
+ "layers": null,
+ "lasting": null,
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الأنيثول (ترانس)",
+    "trans-Anethole"
+   ],
+   "f": "C10H12O",
+   "smiles": "C/C=C/c1ccc(OC)cc1",
+   "d": [
+    "ريحته حلوة قوية ودافية وفيها أعشاب، إذا قال صانع عطور «ريحة يانسونية»، فهذي هي. [3] ونظيفة وناعمة من أول ما تشمها لين آخرها. [2]",
+    "Strongly sweet, warm and herbal; when a perfumer says \"anisic\", this is the smell meant. [3] It is clean and smooth from start to finish. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,106.9 L 63.4,97.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.4,97.9 L 90.9,127.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.3,104.6 L 86.4,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 90.9,127.6 L 130.3,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 130.3,118.6 L 157.8,148.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 157.8,148.2 L 197.2,139.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 159.8,141.5 L 192.4,134.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 197.2,139.2 L 209.1,100.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 209.1,100.6 L 241.9,93.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 255.1,98.7 L 276.0,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 209.1,100.6 L 181.6,71.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 202.3,102.2 L 179.6,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 181.6,71.0 L 142.2,80.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 142.2,80.0 L 130.3,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 147.0,85.1 L 137.1,117.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 61.4,98.4 L 63.4,97.9 L 64.8,99.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 89.5,126.1 L 90.9,127.6 L 92.9,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.4,146.7 L 157.8,148.2 L 159.8,147.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 195.2,139.7 L 197.2,139.2 L 197.8,137.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 183.0,72.5 L 181.6,71.0 L 179.7,71.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 144.2,79.5 L 142.2,80.0 L 141.6,81.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 243.3 91.7\nQ 243.3 88.9, 244.6 87.4\nQ 246.0 85.8, 248.5 85.8\nQ 251.1 85.8, 252.4 87.4\nQ 253.8 88.9, 253.8 91.7\nQ 253.8 94.4, 252.4 96.0\nQ 251.0 97.6, 248.5 97.6\nQ 246.0 97.6, 244.6 96.0\nQ 243.3 94.5, 243.3 91.7\nM 248.5 96.3\nQ 250.3 96.3, 251.2 95.1\nQ 252.2 94.0, 252.2 91.7\nQ 252.2 89.4, 251.2 88.3\nQ 250.3 87.1, 248.5 87.1\nQ 246.8 87.1, 245.8 88.3\nQ 244.9 89.4, 244.9 91.7\nQ 244.9 94.0, 245.8 95.1\nQ 246.8 96.3, 248.5 96.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "له توأم اسمه «سيس»، بنفس الذرات وترتيب ثاني. ريحته أقرب للشمر والكافور، وما تنحب مثله. [3] والمستخدم في العطور عادةً خليط من الاثنين. والمرسوم هنا هو النوع الغالب في الطبيعة، واسمه «ترانس». [1]",
+  "It has a twin, the cis form, with the same atoms arranged differently. That one smells closer to fennel and camphor and is less pleasant. [3] Perfumery usually uses a mixture of the two. The one drawn here is the form that prevails in nature, called trans. [1]"
+ ],
+ "price": {
+  "fig": "$313 / $256.54",
+  "unit": [
+   "للكيلو، الطبيعي، سعر التجزئة",
+   "per kilo, natural, retail"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو من الأنيثول الطبيعي عند بائعين في أمريكا: Vigon بـ313 دولار، [4] وKrackeler بـ256.54 دولار. [5] الصفحتين ما تذكر الضريبة. والكيلو يرخص كثير في العبوات الأكبر عند Vigon. [4] وما لقينا سعر معلن لكيلو الأنيثول الصناعي.",
+   "List price of a 1 kg pack of natural anethole from two sellers in the United States: Vigon, $313; [4] Krackeler, $256.54. [5] Neither page mentions tax. At Vigon a kilo is much cheaper in larger packs. [4] We found no listed kilo price for the synthetic form."
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "Vigon",
+   "Krackeler"
+  ]
+ },
+ "safety": [
+  "هالأسطر عن العطور ومستحضرات التجميل، مو عن اليانسون في الأكل. لا تحط المادة الصافية على جلدك، لأنها ممكن تسبب حساسية. [1]\nالاتحاد الأوروبي يطلب كتابة اسمه على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [6]\nما لقينا له معيار باسمه أو رقمه في تعديل IFRA رقم 51. [7] لكن فيه مادة قريبة منه اسمها الإستراغول، ممكن تجي معه من التربنتين، [1] وأعلى حد لها في العطر الجاهز 0.014٪. [7]\nوهو مذكور في قائمة المواد المقيّدة في مستحضرات التجميل عند هيئة الغذاء والدواء السعودية، وهي غير قائمة الممنوع. [8]",
+  "These lines concern perfume and cosmetics, not anise in food. Do not put the pure material on your skin, as it may cause an allergic reaction. [1]\nThe European Union requires its name on the label above 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. [6]\nWe found no standard under its name or number in IFRA's Amendment 51. [7] A related substance, estragole, which can come with it from turpentine, [1] is limited to 0.014% of the finished perfume. [7]\nAnethole appears on the Saudi Food and Drug Authority's list of substances restricted in cosmetics, which is separate from its list of banned ones. [8]"
+ ]
+}

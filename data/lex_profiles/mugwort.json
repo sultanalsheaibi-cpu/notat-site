@@ -1,0 +1,126 @@
+{
+ "id": "mugwort",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Artemisia Vulgaris Oil",
+   "https://arctanderonline.com/material/ARC-0031"
+  ],
+  [
+   "Première Peau (perfume house): Mugwort",
+   "https://premierepeau.com/pages/glossary-terms/mugwort"
+  ],
+  [
+   "The Good Scents Company (perfumery database): armoise oil",
+   "https://www.thegoodscentscompany.com/data/es1024711.html"
+  ],
+  [
+   "Tojić and Rančić (2023), leaf structure of two Artemisia species, Acta herbologica 32",
+   "https://scindeks-clanci.ceon.rs/data/pdf/0354-4311/2023/0354-43112302123T.pdf"
+  ],
+  [
+   "ScenTree (perfumery database): Artemisia vulgaris oil",
+   "https://www.scentree.co/en/Artemisia_vulgaris_oil.html"
+  ],
+  [
+   "Compositional variability of mugwort oils in Lithuania (2016), Natural Product Communications (abstract)",
+   "https://doi.org/10.1177/1934578x1601100942"
+  ],
+  [
+   "Nature In Bottle (seller): Mugwort Essential Oil",
+   "https://www.natureinbottle.com/product/mugwort_artemisia_essential_oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت حبق الراعي (Artemisia vulgaris) المقطّر بالبخار من العشبة الناشفة",
+  "Steam-distilled oil of the dried herb of mugwort (Artemisia vulgaris)"
+ ],
+ "layers": {
+  "top": [
+   "منعش وفيه كافور. خبير المواد العطرية Arctander يقول إن أوله يشبه زيت الثويا، وهي شجرة دايمة الخضرة. [1] ودار العطور Première Peau تلقى فيه كافور وأعشاب. [2]",
+   "Fresh and camphorous. The fragrance-materials expert Arctander says the opening is like cedarleaf, the oil of an evergreen tree called thuja. [1] The perfume house Première Peau finds camphor and herbs. [2]"
+  ],
+  "heart": [
+   "يذكّر بالمرمية وإكليل الجبل. والزيت كله فيه لمسة خضرا، ومر وحلو بنفس الوقت. [1]",
+   "It recalls sage and rosemary. The oil as a whole has a green touch and is bitter-sweet. [1]"
+  ],
+  "base": [
+   "حلو وعشبي ويذكّر بالشاهي، على وصف Arctander. [1] وPremière Peau تقول إنه يميل للمرمية بعد أيام. [2]",
+   "Sweet and herbal, and recalls tea, in Arctander's description. [1] Première Peau says it turns towards sage after a few days. [2]"
+  ]
+ },
+ "lasting": [
+  "16 ساعة للزيت الصافي حسب قاعدة بيانات The Good Scents، بدون شرح لطريقة القياس. [3] لكن Première Peau توصف له ريحة بعد أيام، يعني المصدرين مختلفين. [2]",
+  "16 hours for the undiluted oil according to The Good Scents database, with no word on the method. [3] Première Peau still finds a smell after days, so the two sources do not agree. [2]"
+ ],
+ "part": {
+  "t": [
+   "ظهر الورقة",
+   "The underside of the leaf"
+  ],
+  "d": [
+   "في دراسة صربية، غدد الزيت في الورقة كانت على ظهرها بس، وأقل بكثير من غدد ورق الأفسنتين. [4]",
+   "In a Serbian study the leaf had its oil glands only on the underside, and far fewer of them than wormwood leaves. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكافور",
+    "Camphor"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+   "d": [
+    "ScenTree، وهي قاعدة بيانات لمواد العطور، تعتبره المادة اللي تميّز هالزيت، وتعطيه من 30٪ لين 35٪ منه. [5]",
+    "ScenTree, a database of perfume materials, treats it as the compound that marks this oil, at 30% to 35% of it. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.0,176.0 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 150.3,131.7 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 193.7,158.5 L 232.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 232.6,125.6 L 213.3,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 213.3,78.4 L 162.5,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,82.2 L 123.5,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 127.1,112.1 L 83.2,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 125.3,119.5 L 81.4,108.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 123.5,115.1 L 142.9,162.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 162.5,82.2 L 129.5,43.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 150.3,131.7 L 99.6,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-1' d='M 162.5,82.2 L 150.3,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-2' d='M 142.9,162.3 L 193.7,158.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 230.7,127.2 L 232.6,125.6 L 231.7,123.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.3,80.7 L 213.3,78.4 L 210.8,78.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.5,113.5 L 123.5,115.1 L 124.5,117.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.9,159.9 L 142.9,162.3 L 145.4,162.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 67.4 103.0\nQ 67.4 99.6, 69.1 97.6\nQ 70.8 95.7, 74.0 95.7\nQ 77.2 95.7, 78.9 97.6\nQ 80.6 99.6, 80.6 103.0\nQ 80.6 106.5, 78.9 108.5\nQ 77.2 110.5, 74.0 110.5\nQ 70.8 110.5, 69.1 108.5\nQ 67.4 106.6, 67.4 103.0\nM 74.0 108.9\nQ 76.2 108.9, 77.4 107.4\nQ 78.6 105.9, 78.6 103.0\nQ 78.6 100.2, 77.4 98.8\nQ 76.2 97.3, 74.0 97.3\nQ 71.8 97.3, 70.6 98.7\nQ 69.4 100.2, 69.4 103.0\nQ 69.4 105.9, 70.6 107.4\nQ 71.8 108.9, 74.0 108.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الثوجون (الرسمة لشكل ألفا)",
+    "Thujone (alpha form drawn)"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC(C)[C@]12CC(=O)[C@H](C)[C@H]1C2",
+   "d": [
+    "كثرته تقرّب ريحة الزيت من زيت الأفسنتين. [5] لكنه مو ثابت: من 15 زيت في ليتوانيا، كان واحد من أشكاله، «ترانس-ثوجون»، أكثر مادة في زيتين بس، بنسبة 8.9٪ و10.9٪. [6]",
+    "A high share of it brings the smell close to wormwood oil. [5] But it is not constant: of 15 oils in Lithuania one of its forms, trans-thujone, was the main compound in only two, at 8.9% and 10.9%. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 42.0,92.6 L 81.6,124.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 81.6,124.7 L 73.6,175.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 129.3,106.5 L 80.9,129.2 L 81.6,124.7 L 78.2,121.9 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-3 atom-3 atom-4' d='M 129.3,106.5 L 152.4,152.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 152.4,152.0 L 202.8,144.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 198.2,144.8 L 227.9,174.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 203.5,139.5 L 233.1,169.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 202.8,144.0 L 210.8,93.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 210.8,93.7 L 254.6,67.3 L 258.0,73.9 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-8 atom-7 atom-9' d='M 210.8,93.7 L 165.4,70.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 165.4,70.5 L 116.1,57.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-3' d='M 165.4,70.5 L 129.3,106.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-3' d='M 116.1,57.2 L 129.3,106.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-9 atom-11' d='M 165.4,70.5 L 170.1,47.9 L 177.0,50.6 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 79.7,123.1 L 81.6,124.7 L 81.2,127.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 151.2,149.7 L 152.4,152.0 L 154.9,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 200.2,144.4 L 202.8,144.0 L 203.2,141.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 210.4,96.2 L 210.8,93.7 L 208.5,92.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 118.6,57.9 L 116.1,57.2 L 116.8,59.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-6' d='M 232.1 180.2\nQ 232.1 176.7, 233.9 174.8\nQ 235.6 172.8, 238.8 172.8\nQ 242.0 172.8, 243.7 174.8\nQ 245.4 176.7, 245.4 180.2\nQ 245.4 183.7, 243.7 185.7\nQ 241.9 187.7, 238.8 187.7\nQ 235.6 187.7, 233.9 185.7\nQ 232.1 183.7, 232.1 180.2\nM 238.8 186.0\nQ 241.0 186.0, 242.2 184.6\nQ 243.4 183.1, 243.4 180.2\nQ 243.4 177.4, 242.2 175.9\nQ 241.0 174.5, 238.8 174.5\nQ 236.6 174.5, 235.4 175.9\nQ 234.2 177.3, 234.2 180.2\nQ 234.2 183.1, 235.4 184.6\nQ 236.6 186.0, 238.8 186.0\n' fill='currentColor'/>\n<path class='atom-11' d='M 172.0 31.5\nL 173.9 31.5\nL 173.9 37.7\nL 181.3 37.7\nL 181.3 31.5\nL 183.3 31.5\nL 183.3 46.0\nL 181.3 46.0\nL 181.3 39.3\nL 173.9 39.3\nL 173.9 46.0\nL 172.0 46.0\nL 172.0 31.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تقول أي مادة يلقطها الأنف أكثر، فاخترنا المادتين من كلام ScenTree. [5] والتركيب يتغير من مكان لمكان. [6]",
+  "We found no study that says which compound the nose picks up most, so we chose these two from what ScenTree says. [5] The make-up changes from place to place. [6]"
+ ],
+ "price": {
+  "fig": "$138.40",
+  "unit": [
+   "للكيلو، سعر قائمة المتجر قبل الخصم",
+   "per kilo, the shop's list price before discount"
+  ],
+  "basis": [
+   "سعر الزيت، مو العشبة. عبوة كيلو عند متجر Nature In Bottle من نبات مزروع في مصر، والمتجر يقول إنه عضوي. وفي 24 ديسمبر 2026 كان مخفّض إلى 91.34 دولار، والصفحة ما تذكر الضريبة. [7]",
+   "The price of the oil, not the herb. A 1 kg pack at the shop Nature In Bottle, from plants grown in Egypt, which the shop calls organic. On 24 December 2026 it was discounted to 91.34 dollars. The page does not mention tax. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالأسطر تخص الزيت المركّز في العطور ومستحضرات التجميل. قاعدة بيانات ScenTree تحط عليه تحذيرات جدّية: يهيّج الجلد والعين، وممكن يسبب حساسية، وتكتب إنه قاتل إذا استُنشق، وممكن يكون قاتل إذا انبلع ودخل مجرى التنفس. [5]\nرموز ScenTree للزيت، بدون ذكر التركيز: H226 سائل وبخار قابل للاشتعال، وH302 ضار إذا انبلع، وH304 ممكن يكون قاتل إذا انبلع ودخل مجرى التنفس، وH315 وH319 يهيّج الجلد والعين، وH317 حساسية للجلد، وH330 قاتل إذا استُنشق، وH341 وH351 اشتباه بضرر وراثي وبالسرطان. [5]\nما لقينا معيار باسم الزيت في التعديل 51 من IFRA، لكن الثوجون بأنواعه حده 1.4٪ من العطر الجاهز (الفئة 4)، وينزل في فئات ثانية، مثل 0.032٪ في الفئة 5B. والحد ينحسب من المنتج كله، مو من الزيت. [8]\nفي الاتحاد الأوروبي لازم ينكتب اسم الكافور على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والمنتجات اللي نزلت السوق لين 31 يوليو 2026 مسموح تنباع بدونه لين 31 يوليو 2028. والثوجون واسم النبتة ما لقيناهم في ملاحق اللائحة، نسخة 1 مايو 2026. [9]\nالكافور في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. والثوجون واسم النبتة ما لقيناهم في القوائم اللي قريناها، وفيه صفحتين من قائمة الممنوع ما انفتحت لنا. [10]",
+  "These lines concern the concentrated oil in perfume and cosmetics. The ScenTree database gives it serious warnings: it irritates skin and eyes, may cause an allergy, and is listed as fatal if inhaled, and possibly fatal if swallowed and it enters the airways. [5]\nScenTree's codes for the oil, for which it gives no concentration: H226 flammable liquid and vapour, H302 harmful if swallowed, H304 may be fatal if swallowed and enters airways, H315 and H319 irritates skin and eyes, H317 skin allergy, H330 fatal if inhaled, H341 and H351 suspected of genetic harm and of cancer. [5]\nWe found no standard under the oil's name in the IFRA 51st Amendment, but thujone in all its forms is limited to 1.4% of the finished perfume (category 4), and to less in other categories, such as 0.032% in category 5B. The limit is a share of the whole product, not of the oil. [8]\nIn the European Union camphor must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. Products placed on the market by 31 July 2026 may be sold without it until 31 July 2028. We did not find thujone or the plant's name in the annexes, version of 1 May 2026. [9]\nCamphor is on the Saudi Food and Drug Authority's list of restricted substances. We did not find thujone or the plant's name in the lists we read, and two pages of the prohibited list did not open for us. [10]"
+ ]
+}

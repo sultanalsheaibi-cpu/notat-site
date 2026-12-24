@@ -810,6 +810,40 @@
   }
  },
  {
+  "id": "benzaldehyde",
+  "t": "البنزالدهيد",
+  "lat": "Benzaldehyde",
+  "d": "سائل شفاف ريحته لوز مر، يطلع من نوى اللوز المر والمشمش إذا انطحنت وتبللت، وأغلبه اليوم مصنّع.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Benzaldehyde",
+    "https://www.scentree.co/en/Benzaldehyde.html"
+   ],
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, no. 268: Benzaldehyde",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Huang et al. (2022), A peroxisomal heterodimeric enzyme is involved in benzaldehyde synthesis in plants, Nature Communications",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8924275/fullTextXML"
+   ],
+   [
+    "Arctander (1960), Perfume and Flavor Materials of Natural Origin: Almond Oil, bitter",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/benzaldehyde.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Benzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ethyl-maltol",
   "t": "الإيثيل مالتول",
   "lat": "Ethyl maltol",
@@ -1565,6 +1599,40 @@
   }
  },
  {
+  "id": "jasmone-cis",
+  "t": "سيس جاسمون",
+  "lat": "cis-Jasmone",
+  "d": "مادة من ريحة الياسمين، موجودة كذلك في الشاي والنعناع. مركّزها يذكّر بالكرفس ومخففها زهر.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cis-jasmone",
+    "https://www.scentree.co/en/Cis-jasmone.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 1788 and 1604",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "John Wright (2014), cis-Jasmone, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2014/08/pf.PF_39_09_031_02.pdf"
+   ],
+   [
+    "RIFM (2022), fragrance ingredient safety assessment: cis-jasmone, Food and Chemical Toxicology",
+    "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/488-10-8.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/jasmone-cis.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(Z)-3-Methyl-2-(pent-2-enyl)cyclopent-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "benzyl-salicylate",
   "t": "ساليسيلات البنزيل",
   "lat": "Benzyl salicylate",
@@ -1595,6 +1663,36 @@
   }
  },
  {
+  "id": "methyl-salicylate",
+  "t": "ساليسيلات الميثيل",
+  "lat": "Methyl salicylate",
+  "d": "مادة وحدة ريحتها حلوة بين النعناع والدوا، وهي أغلب زيت الونترجرين، وتنصنع كذلك.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Methyl salicylate",
+    "https://www.scentree.co/en/Methyl_salicylate.html"
+   ],
+   [
+    "George S. Clark (1999): Methyl Salicylate, or Oil of Wintergreen, Perfumer & Flavorist 24",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9902.pdf"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Wintergreen Oil",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-salicylate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "methyl 2-hydroxybenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "linalool",
   "t": "اللينالول",
   "lat": "Linalool",
@@ -1618,6 +1716,36 @@
    "cr": "",
    "crl": "",
    "sci": "3,7-dimethylocta-1,6-dien-3-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nerolidol",
+  "t": "النيروليدول",
+  "lat": "Nerolidol",
+  "d": "مادة ريحتها خشب وزهر خفيف ولمسة خضرا، يصنعها ورق الشاي إذا تخدّش، وتلقاها في زهرة الياسمين الهندي وزيت الهيل.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Nerolidol",
+    "https://www.scentree.co/en/Nerolidol.html"
+   ],
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 2316: Nerolidol",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Zhou et al. (2017), Formation of (E)-nerolidol in tea leaves exposed to multiple stresses during tea manufacturing, Food Chemistry (abstract)",
+    "https://doi.org/10.1016/j.foodchem.2017.03.122"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nerolidol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7,11-trimethyldodeca-1,6,10-trien-3-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1712,6 +1840,36 @@
    "cr": "",
    "crl": "",
    "sci": "1-methyl-4-prop-1-en-2-ylcyclohexene",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "carvone",
+  "t": "الكارفون",
+  "lat": "Carvone",
+  "d": "مادة وحدة لها ريحتين: نسخة منها نعناع سنبلي، ونسختها المعكوسة كراوية وشبت.",
+  "src": [
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, nos. 579 and 580",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Leffingwell & Associates: the two carvones and their smell thresholds",
+    "http://www.leffingwell.com/chirality/carvone.htm"
+   ],
+   [
+    "Carvone: why and how should one bother to produce this terpene (2006), Food Chemistry (abstract)",
+    "https://doi.org/10.1016/j.foodchem.2005.01.003"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/carvone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1832,6 +1990,32 @@
    "cr": "",
    "crl": "",
    "sci": "(2Z)-3,7-Dimethylocta-2,6-dien-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "farnesol",
+  "t": "الفارنيسول",
+  "lat": "Farnesol",
+  "d": "مادة زهرية خفيفة تبان ريحتها وهي تتبخر، يستخدمونها لريحة زنبق الوادي وعشان يثبت العطر.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Farnesol",
+    "https://www.scentree.co/en/Farnesol.html"
+   ],
+   [
+    "Ernest J. Parry (1922), The Chemistry of Essential Oils and Artificial Perfumes, vol. 2, 4th ed., p. 124",
+    "https://cdn.shopify.com/s/files/1/1221/4102/files/the_chemistry_of_essential_oils_and_artificial_perfumes_ii_1.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/farnesol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7,11-Trimethyldodeca-2,6,10-trien-1-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2084,6 +2268,40 @@
    "cr": "",
    "crl": "",
    "sci": "Benzyl ethanoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "indole",
+  "t": "الإندول",
+  "lat": "Indole",
+  "d": "مادة في الفل والياسمين، مخففها زهري قوي ومركّزها ينفّر. أغلبها اليوم من قطران الفحم.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Indole",
+    "https://www.scentree.co/en/Indole.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 1772",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "Royal Society of Chemistry (2015), Chemical profile: Indole",
+    "https://edu.rsc.org/download?ac=15249"
+   ],
+   [
+    "Clark (1995), An Aroma Chemical Profile: Indole, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9514.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/indole.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1H-Indole",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2405,6 +2623,32 @@
   }
  },
  {
+  "id": "boronia",
+  "t": "البورونيا",
+  "lat": "Boronia",
+  "d": "زهر شجيرة أسترالية من عايلة الحمضيات، يطلع منه مطلق ريحته فاكهة وزهر وشاي.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (via GBIF): Boronia megastigma",
+    "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Boronia%20megastigma"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Boronia Absolute",
+    "https://arctanderonline.com/material/ARC-0058"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/boronia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Boronia megastigma",
+   "part": "الزهر",
+   "origin": "جنوب غرب أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ylang",
   "t": "الإيلنغ",
   "lat": "Ylang-ylang",
@@ -2608,6 +2852,32 @@
    "sci": "Plumeria alba, Plumeria rubra",
    "part": "الزهر",
    "origin": "أمريكا الاستوائية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "blue-lotus",
+  "t": "اللوتس الأزرق",
+  "lat": "Blue lotus",
+  "d": "زهر زنبق ماء موطنه مصر وأفريقيا وجنوب الجزيرة، ينستخرج منه مُطلَق زهري فاكهي.",
+  "src": [
+   [
+    "Dosoky et al. (2023), study by dōTERRA, an oils company: blue lotus extracts and 11 market products, Molecules 28, 7014",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609367/"
+   ],
+   [
+    "Kew, Plants of the World (copy on GBIF): Nymphaea nouchali var. caerulea, range",
+    "https://api.gbif.org/v1/species/207323362/distributions?limit=100"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/blue-lotus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nymphaea caerulea",
+   "part": "الزهر",
+   "origin": "مصر وأفريقيا واليمن وعُمان",
    "steps": [],
    "src": []
   }
@@ -2894,6 +3164,32 @@
    "sci": "Juniperus virginiana",
    "part": "قلب الخشب",
    "origin": "شرق أمريكا الشمالية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cedrol",
+  "t": "السيدرول",
+  "lat": "Cedrol",
+  "d": "مادة من زيت خشب الأرز، بلوراتها بيضا وريحتها خشب ناشف وخفيف.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cedrol",
+    "https://www.scentree.co/en/Cedrol.html"
+   ],
+   [
+    "Arctander, Perfume and Flavor Chemicals (1969), entry 598: Cedrol",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedrol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedrol",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
@@ -3447,6 +3743,36 @@
   }
  },
  {
+  "id": "anethole",
+  "t": "الأنيثول",
+  "lat": "Anethole",
+  "d": "مادة وحدة حلوة الريحة، هي اللي تعطي اليانسون والشمر ريحتهم.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Anethole",
+    "https://www.scentree.co/en/Anethole.html"
+   ],
+   [
+    "George S. Clark (1993): An Aroma Chemical Profile, Anethole, Perfumer & Flavorist 18",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9343.pdf"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 236: Anethole",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/anethole.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-methoxy-4-[(1E)-prop-1-enyl]benzene",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pink-pepper",
   "t": "الفلفل الوردي",
   "lat": "Pink pepper",
@@ -3945,6 +4271,36 @@
   }
  },
  {
+  "id": "menthol",
+  "t": "المنثول",
+  "lat": "Menthol",
+  "d": "بلورات بيضا ريحتها نعناع مثلّج، هي سر البرودة في العلك، وتقوّي أول رشة في العطر الرجالي.",
+  "src": [
+   [
+    "ScenTree (perfumery database): L-Menthol",
+    "https://www.scentree.co/en/L-Menthol.html"
+   ],
+   [
+    "Dylong et al. (2022), Synthesis of (-)-menthol: Industrial synthesis routes and recent development, Flavour and Fragrance Journal",
+    "https://d-nb.info/1264222858/34"
+   ],
+   [
+    "Farouk et al. (2021), aromatic plants cultivated in Madinah, Molecules 26, 4145",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308032"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/menthol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(1R,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "spearmint",
   "t": "النعناع السنبلي",
   "lat": "Spearmint",
@@ -4251,6 +4607,36 @@
   }
  },
  {
+  "id": "eucalyptol",
+  "t": "اليوكالبتول (السينيول)",
+  "lat": "Eucalyptol (1,8-cineole)",
+  "d": "المادة اللي تعطي اليوكالبتوس ريحته الباردة، وموجودة في الهيل الأسود وإكليل الجبل. تحس ببرودتها في خشمك مو بس تشمها.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Eucalyptol",
+    "https://www.scentree.co/en/Eucalyptol.html"
+   ],
+   [
+    "George S. Clark (2000), Eucalyptol, Perfumer & Flavorist 25 (PDF)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.0020.pdf"
+   ],
+   [
+    "Alam and Singh (2021), black cardamom bought in Al-Kharj and Delhi, Journal of Taibah University Medical Sciences",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046960"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/eucalyptol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "myrtle",
   "t": "الآس",
   "lat": "Myrtle",
@@ -4324,6 +4710,32 @@
    "sci": "Artemisia herba-alba",
    "part": "السيقان والغصون",
    "origin": "إسبانيا وشمال غرب أفريقيا وجزر الكناري",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "mugwort",
+  "t": "حبق الراعي",
+  "lat": "Mugwort",
+  "d": "عشبة من قرايب الشيح، يتقطر منها زيت منعش فيه كافور، بين المرمية وإكليل الجبل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia vulgaris",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20812-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Artemisia Vulgaris Oil",
+    "https://arctanderonline.com/material/ARC-0031"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mugwort.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia vulgaris",
+   "part": "العشبة كاملة، ناشفة",
+   "origin": "أوروبا وآسيا المعتدلة وشمال أفريقيا",
    "steps": [],
    "src": []
   }
@@ -4566,6 +4978,36 @@
    "sci": "Chamaemelum nobile, Matricaria chamomilla",
    "part": "الزهور",
    "origin": "غرب أوروبا وشمال غرب أفريقيا (الروماني)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "linden",
+  "t": "الزيزفون",
+  "lat": "Linden blossom",
+  "d": "زهر شجرة الزيزفون، ريحته عسل وشاي، يستخلصون منه مُطلَق نادر.",
+  "src": [
+   [
+    "Aftelier Perfumes (perfume house): Linden Blossom Absolute, aged",
+    "https://www.aftelier.com/Linden-Flower-Absolute-Aged-p/bot-abs-lindenflowerabs.htm"
+   ],
+   [
+    "Prosody London (perfume house): Linden blossom",
+    "https://prosodylondon.com/ingredients/linden-blossom/"
+   ],
+   [
+    "Trees and Shrubs Online: Tilia cordata",
+    "https://www.treesandshrubsonline.org/articles/tilia/tilia-cordata"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/linden.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tilia",
+   "part": "الأزهار",
+   "origin": "أوروبا لين غرب سيبيريا (النوع صغير الورق)",
    "steps": [],
    "src": []
   }

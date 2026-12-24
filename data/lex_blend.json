@@ -1420,5 +1420,140 @@
    "توأمي نعناع، وريحتي عطّرت الصابون",
    "My twin is mint; I scented soap"
   ]
+ },
+ {
+  "id": "benzaldehyde",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "تطلع ريحتي إذا انطحنت النواة وتبللت",
+   "I appear when a kernel is crushed wet"
+  ]
+ },
+ {
+  "id": "blue-lotus",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "أفتح الضحى وأقفل العصر، واسمي مو لي",
+   "I open mid-morning, close by afternoon, misnamed"
+  ]
+ },
+ {
+  "id": "methyl-salicylate",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "في بلد ريحة دوا، وفي بلد ريحة علك",
+   "The smell of medicine in one country, of chewing gum in another"
+  ]
+ },
+ {
+  "id": "boronia",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهرة بنية من برا، صفرا من داخل",
+   "Brown on the outside, yellow within"
+  ]
+ },
+ {
+  "id": "indole",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "قليلي زهر، وكثيري ينفّر",
+   "A little is floral, a lot repels"
+  ]
+ },
+ {
+  "id": "linden",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زهري يعيش يومين أو ثلاثة، وريحتي عسل",
+   "My flowers live two or three days and smell of honey"
+  ]
+ },
+ {
+  "id": "jasmone-cis",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "كثيري كرفس، وقليلي زهر",
+   "A lot is celery, a little is floral"
+  ]
+ },
+ {
+  "id": "farnesol",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "شبه بدون ريحة، لين أتبخر ويطلع الزهر",
+   "Almost odourless until I evaporate into flowers"
+  ]
+ },
+ {
+  "id": "nerolidol",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "أطلع من ورق الشاي إذا تخدّش",
+   "Tea leaves make me when they are bruised"
+  ]
+ },
+ {
+  "id": "cedrol",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بلورات بيضا تطلع على خشب الصناديق",
+   "White crystals that grow on wooden chests"
+  ]
+ },
+ {
+  "id": "menthol",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "بلورات بيضا تحسسك بالبرد وهي مو باردة",
+   "White crystals that feel cold but are not"
+  ]
+ },
+ {
+  "id": "carvone",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "لي نسختين: وحدة نعناع والثانية كراوية",
+   "Two mirror forms: one mint, one caraway"
+  ]
+ },
+ {
+  "id": "eucalyptol",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أبرّد خشمك بدون ثلج",
+   "I chill your nose without any ice"
+  ]
+ },
+ {
+  "id": "anethole",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أتجمد في غرفة باردة وأذكّرك باليانسون",
+   "I harden in cool rooms, smelling of aniseed"
+  ]
+ },
+ {
+  "id": "mugwort",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "عشبة أخذت منها تشيرنوبل اسمها",
+   "The herb that gave Chernobyl its name"
+  ]
  }
 ]

@@ -1,0 +1,130 @@
+{
+ "id": "boronia",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Boronia Absolute",
+   "https://arctanderonline.com/material/ARC-0058"
+  ],
+  [
+   "Berjé (raw material house), in Perfumer & Flavorist (2022): Boronia absolute",
+   "https://www.perfumerflavorist.com/roundups/2022/december/news/22578285/berj-inc-berjs-boronia-absolute"
+  ],
+  [
+   "MacTavish and Menary (1997), volatiles in the organs of the boronia flower, Annals of Botany (abstract)",
+   "https://figshare.utas.edu.au/articles/journal_contribution/Volatiles_in_Different_Floral_Organs_and_Effect_of_Floral_Characteristics_on_Yield_of_Extract_from_Boronia_megastigma_Nees_/22833245"
+  ],
+  [
+   "Review (2021): beta-Ionone, its occurrence and biological function, Plants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8069406/"
+  ],
+  [
+   "Plummer et al. (1998), Selection and production of boronia, Acta Horticulturae (abstract)",
+   "https://ishs.org/ishs-article/454_19/"
+  ],
+  [
+   "New Directions Australia (seller): 1 kg Boronia Absolute",
+   "https://newdirections.com.au/1-kg-Boronia-Absolute"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "The Raconteur (Australian perfume house): 2022 boronia harvest notes",
+   "https://theraconteur.co/blogs/news/australian-native-boronia"
+  ]
+ ],
+ "form": [
+  "مطلق الزهر، بالمذيبات",
+  "Absolute of the flowers, solvent extracted"
+ ],
+ "layers": {
+  "top": [
+   "منعش وحلو، فيه فاكهة ولمسة خضرا، [1] ويذكّرك بالبنفسج أو الياسمين. [2]",
+   "Fresh and sweet, with fruit and a green touch, [1] and hints of violet or jasmine. [2]"
+  ],
+  "heart": [
+   "زهر دافي وغني، حلاوته قريبة من الخشب. ومعه شاي حلو، وشوي قرفة وورق تبغ. [1]",
+   "A rich, warm floral with a woody sweetness, along with sweet tea and a little cinnamon and tobacco leaf. [1]"
+  ],
+  "base": null
+ },
+ "lasting": [
+  "أركتاندر يقول إن الجانب الزهري الدافي ثابت، بدون رقم بالساعات. [1]",
+  "Arctander calls the warm floral side tenacious, without a figure in hours. [1]"
+ ],
+ "part": {
+  "t": [
+   "الميسم، في وسط الزهرة",
+   "The stigma, at the centre of the flower"
+  ],
+  "d": [
+   "الميسم هو الجزء اللي يستقبل حبوب اللقاح. وزنه خمس الزهرة بس، ومنه يجي 70٪ من المواد الطيارة في خلاصتها. [3]",
+   "The stigma is the part that receives pollen. It is only a fifth of the flower's weight, yet it supplies 70% of the volatile compounds in the extract. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "البيتا أيونون",
+    "beta-Ionone"
+   ],
+   "f": "C13H20O",
+   "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "d": [
+    "مادة أساسية في عطر الزهرة. [4] ومع إن كميتها في المطلق كبيرة، أركتاندر يقول إن خشمك ما يلقطها على طول. [1]",
+    "A key part of the flower's scent. [4] There is a lot of it in the absolute, yet Arctander says the nose does not pick it out at once. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 141.8,184.2 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 105.3,153.7 L 113.5,106.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 98.9,148.4 L 105.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 113.5,106.7 L 76.9,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 76.9,76.2 L 32.2,92.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 32.2,92.6 L 24.0,139.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 24.0,139.5 L 60.5,170.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-3 atom-7' d='M 76.9,76.2 L 53.0,35.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-3 atom-8' d='M 76.9,76.2 L 113.4,45.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-2 atom-9' d='M 113.5,106.7 L 158.2,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 158.2,90.4 L 194.7,120.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 156.8,98.5 L 190.1,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 194.7,120.9 L 239.5,104.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 242.6,107.2 L 249.7,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 235.6,106.0 L 242.6,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 239.5,104.6 L 276.0,135.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-6 atom-1' d='M 60.5,170.0 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 34.4,91.7 L 32.2,92.6 L 31.8,94.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.4,137.1 L 24.0,139.5 L 25.8,141.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.7,168.5 L 60.5,170.0 L 62.8,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.0,91.2 L 158.2,90.4 L 160.0,91.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 192.9,119.4 L 194.7,120.9 L 197.0,120.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.2,105.4 L 239.5,104.6 L 241.3,106.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 241.5 57.7\nQ 241.5 54.4, 243.1 52.6\nQ 244.7 50.8, 247.6 50.8\nQ 250.6 50.8, 252.2 52.6\nQ 253.8 54.4, 253.8 57.7\nQ 253.8 60.9, 252.2 62.8\nQ 250.6 64.7, 247.6 64.7\nQ 244.7 64.7, 243.1 62.8\nQ 241.5 61.0, 241.5 57.7\nM 247.6 63.1\nQ 249.7 63.1, 250.8 61.8\nQ 251.9 60.4, 251.9 57.7\nQ 251.9 55.0, 250.8 53.7\nQ 249.7 52.3, 247.6 52.3\nQ 245.6 52.3, 244.5 53.7\nQ 243.4 55.0, 243.4 57.7\nQ 243.4 60.4, 244.5 61.8\nQ 245.6 63.1, 247.6 63.1\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "أسيتات الدوديسيل",
+    "Dodecyl acetate"
+   ],
+   "f": "C14H28O2",
+   "smiles": "CCCCCCCCCCCCOC(=O)C",
+   "d": [
+    "باحثين في غرب أستراليا عدّوها مع البيتا أيونون أكثر مادتين مرغوبات في زيت البورونيا، ويقولون إنه ممكن تختار نباتات غنية فيهم. [5]",
+    "Researchers in Western Australia count it, with beta-ionone, as the two most desirable compounds in boronia oil, and say plants rich in both can be selected. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,119.2 L 42.3,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 42.3,109.3 L 60.0,120.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 60.0,120.1 L 78.3,110.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 78.3,110.2 L 96.0,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 96.0,121.1 L 114.3,111.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 114.3,111.2 L 132.0,122.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 132.0,122.0 L 150.3,112.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 150.3,112.1 L 168.0,123.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 168.0,123.0 L 186.3,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 186.3,113.1 L 204.0,124.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 204.0,124.0 L 222.3,114.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 222.3,114.0 L 236.6,122.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 243.4,123.1 L 258.3,115.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 259.8,115.9 L 260.3,98.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 256.7,115.8 L 257.2,97.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 258.3,115.0 L 276.0,125.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 41.4,109.8 L 42.3,109.3 L 43.2,109.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 59.1,119.6 L 60.0,120.1 L 60.9,119.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 77.4,110.7 L 78.3,110.2 L 79.2,110.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 95.1,120.5 L 96.0,121.1 L 96.9,120.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 113.4,111.7 L 114.3,111.2 L 115.2,111.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 131.1,121.5 L 132.0,122.0 L 132.9,121.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.4,112.6 L 150.3,112.1 L 151.2,112.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 167.1,122.5 L 168.0,123.0 L 168.9,122.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.4,113.6 L 186.3,113.1 L 187.2,113.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 203.1,123.4 L 204.0,124.0 L 204.9,123.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 221.4,114.5 L 222.3,114.0 L 223.0,114.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 257.5,115.4 L 258.3,115.0 L 259.2,115.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 237.3 124.9\nQ 237.3 123.5, 238.0 122.7\nQ 238.7 121.9, 240.0 121.9\nQ 241.3 121.9, 242.0 122.7\nQ 242.7 123.5, 242.7 124.9\nQ 242.7 126.4, 242.0 127.2\nQ 241.3 128.0, 240.0 128.0\nQ 238.7 128.0, 238.0 127.2\nQ 237.3 126.4, 237.3 124.9\nM 240.0 127.3\nQ 240.9 127.3, 241.4 126.7\nQ 241.9 126.1, 241.9 124.9\nQ 241.9 123.8, 241.4 123.2\nQ 240.9 122.6, 240.0 122.6\nQ 239.1 122.6, 238.6 123.2\nQ 238.1 123.8, 238.1 124.9\nQ 238.1 126.1, 238.6 126.7\nQ 239.1 127.3, 240.0 127.3\n' fill='currentColor'/>\n<path class='atom-14' d='M 256.1 94.2\nQ 256.1 92.8, 256.8 92.0\nQ 257.5 91.2, 258.8 91.2\nQ 260.1 91.2, 260.8 92.0\nQ 261.5 92.8, 261.5 94.2\nQ 261.5 95.7, 260.8 96.5\nQ 260.1 97.3, 258.8 97.3\nQ 257.5 97.3, 256.8 96.5\nQ 256.1 95.7, 256.1 94.2\nM 258.8 96.6\nQ 259.7 96.6, 260.2 96.0\nQ 260.7 95.4, 260.7 94.2\nQ 260.7 93.1, 260.2 92.5\nQ 259.7 91.9, 258.8 91.9\nQ 257.9 91.9, 257.4 92.5\nQ 257.0 93.1, 257.0 94.2\nQ 257.0 95.4, 257.4 96.0\nQ 257.9 96.6, 258.8 96.6\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أي مواد المطلق أقوى ريحة. فاخترنا أسيتات الدوديسيل لأهميتها عند الباحثين اللي يطوّرون زراعتها.",
+  "We found no study that ranks the compounds of the absolute by smell strength. Dodecyl acetate is here because it matters to the researchers improving the crop."
+ ],
+ "price": {
+  "fig": "AU$31,185",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "New Directions Australia"
+  ],
+  "basis": [
+   "هذا سعر المطلق، مو الزهر: عبوة كيلو من متجر New Directions الأسترالي، بالدولار الأسترالي وشامل ضريبته. الصفحة ما تذكر إذا كانت الكمية متوفرة. [6] وفي 2022 ذكرت دار العطور The Raconteur رقم أقل بكثير: قرابة AU$15,000. [11]",
+   "The price of the absolute, not the flowers. For a 1 kg pack at the Australian shop New Directions, in Australian dollars with local tax included. The page does not say whether it is in stock. [6] In 2022 the perfume house The Raconteur gave a much lower figure: about AU$15,000. [11]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. ما لقينا البورونيا باسمها في معايير IFRA، ولا في اللي قدرنا نفتحه من قوائم هيئة الغذاء والدواء السعودية. [7][9][10]\nدوّرنا بالاسم وبرقمَي CAS: 8053-33-6 و91771-36-7، ومعهم البيتا أيونون، في تعديل IFRA رقم 51 [7] وملاحق اللائحة الأوروبية [8] وقائمتي المقيّد [9] والمحظور [10] في السعودية، وما لقيناهم. وصفحتين من قائمة المحظور ما فتحت معنا.\nزيت البورونيا ممكن يكون فيه ليمونين. [5] وIFRA تشترط فيه حد نقاوة معيّن، [7] وهو في قائمة المقيّد السعودية، [9] وفي أوروبا ينكتب على العبوة إذا زاد عن 0.001٪ في منتج يبقى على البشرة أو 0.01٪ في منتج ينغسل. [8]\nوأركتاندر نبّه في 1960 إن المطلق ينغش أحيانًا بمواد منها الميثيل أوجينول، [1] وهذي مادة مقيّدة: حدها عند IFRA 0.011٪ من العطر الجاهز، [7] وفي أوروبا 0.01٪ في العطر و0.004٪ في ماء التواليت وأقل في الباقي، [8] وهي في قائمة المقيّد السعودية. [9]",
+  "These lines concern perfume and cosmetics. We did not find boronia absolute by name in the IFRA Standards, or in the Saudi Food and Drug Authority lists that opened for us. [7][9][10]\nWe searched by name and by CAS numbers 8053-33-6 and 91771-36-7, and for beta-ionone too, in IFRA's 51st Amendment, [7] the annexes of the EU regulation [8] and the Saudi restricted [9] and prohibited [10] lists, and found none of them. Two pages of the prohibited list would not open.\nBoronia oil may contain limonene. [5] IFRA sets a purity condition for it, [7] it is on the Saudi restricted list, [9] and in Europe it must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [8]\nArctander warned in 1960 that the absolute is sometimes adulterated, with methyl eugenol among other things, [1] and that compound is restricted: the IFRA limit is 0.011% of the finished perfume, [7] the EU limit is 0.01% in perfume, 0.004% in eau de toilette and lower elsewhere, [8] and it is on the Saudi restricted list. [9]"
+ ]
+}
