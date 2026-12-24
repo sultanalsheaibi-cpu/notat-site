@@ -1,0 +1,122 @@
+{
+ "id": "angelica-root",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Angelica Root Oil",
+   "https://arctanderonline.com/material/ARC-0018"
+  ],
+  [
+   "Gildemeister and Hoffmann, The Volatile Oils (English edition, 1900), pp. 570-573",
+   "https://archive.org/stream/volatileoils00gild/volatileoils00gild_djvu.txt"
+  ],
+  [
+   "Eden Botanicals (seller): Angelica Root CO2, Germany",
+   "https://www.edenbotanicals.com/angelica-root-co2.html"
+  ],
+  [
+   "Study of oil ducts in angelica roots (2003, abstract)",
+   "https://doi.org/10.4081/811"
+  ],
+  [
+   "Study of seed and root oils of angelica (2004), Chemistry and Biodiversity (abstract)",
+   "https://doi.org/10.1002/cbdv.200490144"
+  ],
+  [
+   "Study of angelica root oil from central Italy (2014, abstract)",
+   "https://doi.org/10.1089/jmf.2013.0012"
+  ],
+  [
+   "Angelica from Finnish Lapland, Molecules (2021)",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658896/fullTextXML"
+  ],
+  [
+   "IFRA Standards, 51st Amendment: Angelica root oil, p. 260",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "ScenTree (perfumery database): Angelica root oil",
+   "https://www.scentree.co/en/Angelica_root_oil.html"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "زيت الجذر الناشف المقطّر بالبخار",
+  "Oil steam distilled from the dried root"
+ ],
+ "layers": {
+  "top": [
+   "خفيف وفيه لمسة فلفل إذا كانت الجذور توّها صغيرة. وزيت الجذور الكبيرة تخف فيه ريحة الفلفل أو تختفي، على كلام Arctander. [1]",
+   "Light, with a touch of pepper when the roots are young. In oil from old roots that pepper is faint or gone, says Arctander. [1]"
+  ],
+  "heart": [
+   "بعدها يبان قلب غني: خشب وتراب وأعشاب، وينتشر بقوة. [1]",
+   "A rich heart then comes through: wood, soil and herbs, and it spreads strongly. [1]"
+  ],
+  "base": [
+   "تحته مسك خفيف يميل للحيواني، ومعه بهار. [1] وكتاب Gildemeister من 1900 لقى فيه نفس الشي: ريحة مثل الفلفل ومعها شوي مسك. [2] ومتجر Eden Botanicals، وهو يبيع مستخلص الجذر بغاز الكربون، يوصف آخره بأنه بهار نظيف ومسك وخشب. [3]",
+   "Underneath lies a slight, animal-like musk with some spice. [1] Gildemeister's book of 1900 found much the same: a peppery smell with a little musk. [2] Eden Botanicals, which sells a CO2 extract of the root, describes its ending as clean spice, musk and wood. [3]"
+  ]
+ },
+ "lasting": [
+  "Arctander يقول إن ريحة الخشب والتراب فيه تثبت بشكل ما له مثيل، وما أعطى رقم بالساعات. [1]",
+  "Arctander calls the staying power of its woody, earthy heart unique, and gives no figure in hours. [1]"
+ ],
+ "part": {
+  "t": [
+   "الجذر",
+   "The root"
+  ],
+  "d": [
+   "الزيت يتجمع في قنوات صغيرة داخل الجذر. والجذور اللي أعرض من 5 ملم هي اللي فيها كمية عالية من الفيلاندرين، وهو مادة تأثر على ريحة الزيت. [4]",
+   "The oil gathers in small ducts inside the root. Only taproots wider than 5 mm held much phellandrene, a compound that affects how the oil smells. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "بنتاديكانوليد (الإكسالتوليد)",
+    "Pentadecanolide (Exaltolide)"
+   ],
+   "f": "C15H28O2",
+   "smiles": "O=C1CCCCCCCCCCCCCCO1",
+   "d": [
+    "من المواد اللي ورا مسك الجذر، وشكلها حلقة كبيرة. كميتها قليلة جدًا، ومع هذا Arctander ينسب لها ولأخواتها تأثير الزيت الخاص. [1] في دراسة من 2004، كل المواد اللي من نوعها كانت 1.3٪ من زيت الجذر. [5]",
+    "One of the compounds behind the root's musk, shaped as one large ring. There is very little of it, yet Arctander credits it and its relatives with the oil's special effect. [1] In a 2004 study all the compounds of its kind made up 1.3% of the root oil. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 251.8,112.3 L 221.2,112.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 251.8,106.9 L 221.2,106.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 221.7,109.6 L 214.7,74.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.7,74.4 L 194.8,44.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 194.8,44.5 L 164.9,24.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.9,24.6 L 129.7,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 129.7,17.6 L 94.5,24.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 94.5,24.6 L 64.7,44.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 64.7,44.5 L 44.7,74.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 44.7,74.4 L 37.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 37.7,109.6 L 44.7,144.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 44.7,144.8 L 64.7,174.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 64.7,174.7 L 94.5,194.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 94.5,194.6 L 129.7,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 129.7,201.6 L 164.9,194.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 164.9,194.6 L 194.8,174.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-15 atom-16' d='M 194.8,174.7 L 210.4,151.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-1' d='M 216.0,138.5 L 221.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 221.4,107.8 L 221.7,109.6 L 221.4,111.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.1,76.2 L 214.7,74.4 L 213.7,72.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 195.8,46.0 L 194.8,44.5 L 193.3,43.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 166.4,25.6 L 164.9,24.6 L 163.2,24.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 131.5,18.0 L 129.7,17.6 L 128.0,18.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.3,24.3 L 94.5,24.6 L 93.0,25.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 66.2,43.5 L 64.7,44.5 L 63.7,46.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 45.7,72.9 L 44.7,74.4 L 44.4,76.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 38.1,107.8 L 37.7,109.6 L 38.1,111.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 44.4,143.0 L 44.7,144.8 L 45.7,146.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 63.7,173.2 L 64.7,174.7 L 66.2,175.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 93.0,193.6 L 94.5,194.6 L 96.3,194.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 128.0,201.2 L 129.7,201.6 L 131.5,201.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.2,194.9 L 164.9,194.6 L 166.4,193.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 193.3,175.7 L 194.8,174.7 L 195.6,173.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 252.9 109.6\nQ 252.9 107.2, 254.2 105.8\nQ 255.4 104.5, 257.6 104.5\nQ 259.9 104.5, 261.1 105.8\nQ 262.3 107.2, 262.3 109.6\nQ 262.3 112.1, 261.1 113.5\nQ 259.8 114.9, 257.6 114.9\nQ 255.4 114.9, 254.2 113.5\nQ 252.9 112.1, 252.9 109.6\nM 257.6 113.7\nQ 259.2 113.7, 260.0 112.7\nQ 260.8 111.7, 260.8 109.6\nQ 260.8 107.6, 260.0 106.6\nQ 259.2 105.6, 257.6 105.6\nQ 256.1 105.6, 255.2 106.6\nQ 254.4 107.6, 254.4 109.6\nQ 254.4 111.7, 255.2 112.7\nQ 256.1 113.7, 257.6 113.7\n' fill='currentColor'/>\n<path class='atom-16' d='M 210.0 144.8\nQ 210.0 142.4, 211.3 141.0\nQ 212.5 139.7, 214.7 139.7\nQ 217.0 139.7, 218.2 141.0\nQ 219.4 142.4, 219.4 144.8\nQ 219.4 147.3, 218.2 148.7\nQ 216.9 150.1, 214.7 150.1\nQ 212.5 150.1, 211.3 148.7\nQ 210.0 147.3, 210.0 144.8\nM 214.7 149.0\nQ 216.3 149.0, 217.1 147.9\nQ 217.9 146.9, 217.9 144.8\nQ 217.9 142.8, 217.1 141.8\nQ 216.3 140.8, 214.7 140.8\nQ 213.2 140.8, 212.3 141.8\nQ 211.5 142.8, 211.5 144.8\nQ 211.5 146.9, 212.3 147.9\nQ 213.2 149.0, 214.7 149.0\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألفا فيلاندرين",
+    "alpha-Phellandrene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(C=C1)C(C)C",
+   "d": [
+    "الفيلاندرين هو المسؤول عن الفلفل الخفيف في زيت الجذور الصغيرة، على كلام Arctander. [1] وفي الجذر منه نوعين، ألفا وبيتا، والرسمة لألفا. [4]",
+    "Phellandrene is responsible for the light pepper in oil from young roots, says Arctander. [1] The root holds two forms, alpha and beta; the drawing shows alpha. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 264.8,109.6 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 213.8,109.6 L 188.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 204.9,109.6 L 183.8,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 188.2,65.4 L 137.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.2,65.4 L 111.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 111.8,109.6 L 137.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 137.2,153.8 L 188.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 141.7,146.1 L 183.8,146.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 111.8,109.6 L 60.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.8,109.6 L 35.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 60.8,109.6 L 35.3,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 188.2,153.8 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 189.5,67.6 L 188.2,65.4 L 185.7,65.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.8,65.4 L 137.2,65.4 L 136.0,67.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.0,151.6 L 137.2,153.8 L 139.8,153.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.7,153.8 L 188.2,153.8 L 189.5,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "أكثر مادة في الزيت مو نفسها في كل مكان: ألفا بينين (المادة اللي تعطي الصنوبر ريحته) في زيت من وسط إيطاليا، [6] وبيتا فيلاندرين في زيت من شمال فنلندا. [7]",
+  "The most abundant compound changes with place: alpha-pinene, the smell of pine, in an oil from central Italy, [6] and beta-phellandrene in one from northern Finland. [7]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن الزيت في العطور ومستحضرات التجميل. IFRA تحط حد لكميته، لأنه ممكن يهيّج الجلد إذا انحط عليه وبعدها جته الشمس. [8]\nالحد في العطر الجاهز (الفئة 4): 0.80٪ من العطر كله. وإذا دخلت معه زيوت ثانية فيها فوروكومارين، وهي المواد اللي تتفاعل مع الشمس، ينقص الحد حسب مجموعها. [8]\nما لقينا زيت الأنجليكا باسمه في ملاحق اللائحة الأوروبية. لكنها تمنع إضافة الفوروكومارين، وتستثني الكمية الطبيعية اللي في الزيوت. [9] وفي الزيت بينين وليمونين وكومارين وكارين. [10] والثلاث الأولى لازم تنكتب على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وتشترط بعد إن أكسدة البينين والليمونين والكارين تكون قليلة. [9]\nوعند هيئة الغذاء والدواء السعودية: البينين والليمونين والكومارين والكارين في قائمة المواد المقيّدة، [11] والفوروكومارين في قائمة المحظورة بنفس الاستثناء. [12] وما لقينا الأنجليكا باسمها في القائمتين.",
+  "This concerns the oil in perfume and cosmetics. IFRA limits how much may be used, because skin that carries the oil can become irritated once sunlight reaches it. [8]\nThe limit in a finished perfume (Category 4) is 0.80% of the whole perfume. If other oils containing furocoumarins, the compounds that react with sunlight, are used with it, the limit falls according to their total. [8]\nWe did not find angelica oil by name in the annexes of the EU regulation. The regulation does ban added furocoumarins, exempting the normal content of natural oils. [9] The oil contains pinene, limonene, coumarin and carene. [10] The first three must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. The regulation also requires pinene, limonene and carene to be only slightly oxidised. [9]\nAt the Saudi Food and Drug Authority, pinene, limonene, coumarin and carene are on the restricted list, [11] and furocoumarins are on the prohibited list with the same exemption. [12] We did not find angelica by name in either list."
+ ]
+}

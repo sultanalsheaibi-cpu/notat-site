@@ -3151,6 +3151,343 @@
    "kind": "natural",
    "alt": "cananga cananga oil java cananga cananga java kananga kenanga chenanga canangah cananga odorata macrophylla canangium odoratum selanga lalingiran sepalen kadatngan kradangnga كانانغا الكانانغا كاننغا كانانجا الكانانجا كانانقا الكانانقا كنانغا كينانغا زيت الكانانغا زهرة الكانانغا 68606-83-7 93686-30-7",
    "film": []
+  },
+  "spike-lavender": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "إسبانيا",
+    "Spain"
+   ],
+   "kind": "natural",
+   "alt": "spike lavender lavender spike spike oil oil of spike spanish spike oil spike lavendar lavandula latifolia lavandula spica aspic aspic oil lavande aspic grande lavande gran lavande spic espliego alhucema alhuzema aljucema alfazema espigol espígol barballó ispiliku izpiliku olio di lavanda spica portuguese lavender لافندر السنبلة لافندر سنبلة لافندر السنبله",
+   "film": []
+  },
+  "spearmint": {
+   "fam": [
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas",
+    "sasia",
+    "easia"
+   ],
+   "land": [
+    "الولايات المتحدة والهند والصين",
+    "United States, India and China"
+   ],
+   "kind": "natural",
+   "alt": "spearmint spear mint spermint speermint garden mint green mint curly mint mentha spicata mentha viridis menthe verte menthe en epi baume yerbabuena menta romana nane kivircik nane nana naana na'na' baladi mint النعناع السنبلي نعناع سنبلي سبيرمنت نعناع بلدي النعناع البلدي النعناع الأخضر نعناع أخضر نعناع الحدائق نعناع مدبب نعنع نعناع زینتی 8008-79-5",
+   "film": []
+  },
+  "hyssop": {
+   "fam": [
+    "herbal"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا وإسبانيا",
+    "France and Spain"
+   ],
+   "kind": "natural",
+   "alt": "hyssop hysop hissop hyssope hysope hyssopus officinalis dracocephalum officinale decumbens herbe sacrée herbe sacree zufa zoufa zufa otu çördük otu corduk otu زوفا الزوفا زوفه زوفى زوفة زوفا يابس زوفہ",
+   "film": []
+  },
+  "verbena": {
+   "fam": [
+    "citrus",
+    "herbal",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "المغرب وفرنسا",
+    "Morocco and France"
+   ],
+   "kind": "natural",
+   "alt": "lemon verbena verbena verveine verveine odorante verveine citronnelle verveine citronelle vervain absolute verbena absolute aloysia citrodora aloysia citriodora aloysia triphylla lippia citriodora lippia citrodora lippia triphylla verbena triphylla hierba luisa hierbaluisa herba luisa cedron cidron herb louisa louisa louiza luiza lwiza zitronenverbene به لیمو beh limou beh limoo اللويزة لويزة لويزا لويزه لويزة ليمونية رعي الحمام الليموني فيربينا الفيربينا فربينا فيرفين فيرفاين مطلق اللويزة مطلق الفيربينا lippia citrodora leaf extract 8024-12-2 85116-63-8",
+   "film": []
+  },
+  "myrtle": {
+   "fam": [
+    "herbal",
+    "spice"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "المغرب وتونس",
+    "Morocco and Tunisia"
+   ],
+   "kind": "natural",
+   "alt": "myrtle common myrtle green myrtle red myrtle myrtle oil myrtus communis myrte myrten mirto murta arrayan arrayán mersin mirt myrta hadas hadass madinah musk misk al madinah الآس آس الاس اس الأس الياس ياس ورق الآس ورق الاس شجرة الآس زيت الآس حب الآس مسك المدينة مسك المدينه شجرة مسك المدينة الهدس هدس حمبلاس الحمبلاس حملاس مرسين المرسين ريحان القبور الريحان القصبي مورتک Μυρτιά мирт ギンバイカ 香桃木",
+   "film": []
+  },
+  "bay-rum": {
+   "fam": [
+    "spice",
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "دومينيكا وجزر العذراء",
+    "Dominica and the Virgin Islands"
+   ],
+   "kind": "natural",
+   "alt": "ورق الباي الباي غار الهند الغربية روم الغار بي رم باي رم باي روم زيت الباي زيت الميرسيا شجرة باي روم bay rum bayrum west indian bay west indies bay bay oil bay st thomas saint thomas bay bay rum tree bois d'inde bwa den bwaden pimenta racemosa pimenta acris myrcia acris",
+   "film": []
+  },
+  "allspice": {
+   "fam": [
+    "spice"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "جامايكا وغواتيمالا وهندوراس",
+    "Jamaica, Guatemala and Honduras"
+   ],
+   "kind": "natural",
+   "alt": "allspice all spice alspice pimento pimenta pimento berry pimenta berry jamaica pepper jamaican pepper myrtle pepper newspice pimenta dioica pimenta officinalis piment de la jamaïque piment jamaique toute-épice  poivre de la jamaïque pimienta de jamaica pimienta gorda pimienta dulce yenibahar yeni bahar بهار حلو البهار الحلو توابل حلوة فلفل إفرنجي فلفل افرنجي حلو فلفل تابل فلفل مكسيك فلفل جامايكا فلفل جامايكي أولسبايس اولسبايس فلفل فرنگى شيرين bahar helw bahar halu baharat helew",
+   "film": []
+  },
+  "davana": {
+   "fam": [
+    "fruit",
+    "herbal"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "جنوب الهند",
+    "Southern India"
+   ],
+   "kind": "natural",
+   "alt": "davana davanna davna dawana dhavana dhavanam davanam damanaka marikolundu marikozhundhu artemisia pallens oil of davana دافانا الدافانا دفانا دافنا دهافانا داوانا زيت الدافانا दवणा दमनक ದವನ மரிக்கொழுந்து தவணம் 8016-03-3",
+   "film": []
+  },
+  "star-anise": {
+   "fam": [
+    "spice",
+    "gourmand"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "easia",
+    "seasia"
+   ],
+   "land": [
+    "الصين وفيتنام",
+    "China and Vietnam"
+   ],
+   "kind": "natural",
+   "alt": "star anise staranise star aniseed star annis chinese star anise chinese anise indian anise badian badian anise badiane anis etoile anis étoilé anis estrellado anice stellato sternanis illicium verum badiyan badyan badiyan khatai chakra phool chakra phul anasphal cin anasonu çin anasonu yıldız anasonu ba jiao bajiao 八角 hoi dai hoi đại hồi يانسون نجمي اليانسون النجمي ينسون نجمي الينسون النجمي انيسون نجمي نجمة اليانسون نجمه اليانسون نجمة الينسون باديان باديان خطائي بادیان بادیانی चक्र फूल 8007-70-3",
+   "film": []
+  },
+  "cassia": {
+   "fam": [
+    "spice",
+    "woody"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "easia",
+    "seasia"
+   ],
+   "land": [
+    "الصين وفيتنام",
+    "China and Vietnam"
+   ],
+   "kind": "natural",
+   "alt": "cassia casia kassia cassia oil chinese cinnamon chinese cassia cassia cinnamon cassia bark bastard cinnamon cinnamomum cassia cinnamomum aromaticum cannelle de chine rougui ròuguì guipi 肉桂 桂皮 quế que darchin دارچین zimtblütenöl 8007-80-5 84961-46-6 قرفة صينية القرفة الصينية قرفه صينيه القرفه الصينيه كاسيا الكاسيا كسيا قرفة الكسيا دارسين خشن دارصيني الصين دارصيني الدون سليخة السليخة",
+   "film": []
+  },
+  "angelica-root": {
+   "fam": [
+    "earthy",
+    "musk",
+    "woody"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "solvent"
+   ],
+   "reg": [
+    "med",
+    "sasia"
+   ],
+   "land": [
+    "بلجيكا وهولندا وفرنسا وألمانيا والهند",
+    "Belgium, the Netherlands, France, Germany and India"
+   ],
+   "kind": "natural",
+   "alt": "angelica angelica root angellica angelca angelika archangelica angelica archangelica archangelica officinalis garden angelica holy ghost root holy spirit root angélique angelique racine d'angélique angelikawurzel engelwurz kvann kvanne hvönn hvonn أنجليكا انجليكا الأنجليكا الانجليكا أنجيليكا انجيليكا أنجليك انجليك جذر الأنجليكا جذور الأنجليكا جذر انجليكا حشيشة الملاك جذر حشيشة الملاك حشيشه الملاك عشبة الملاك 8015-64-3",
+   "film": []
+  },
+  "ionone-alpha": {
+   "fam": [
+    "floral",
+    "fruit"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "alpha-ionone alpha ionone a-ionone ionone alpha α-ionone alfa ionone alpha ionon α-ionon irisone alpha alpha irisone alphaline 70 ionanthem trans-alpha-ionone 127-41-3 الألفا أيونون ألفا أيونون ألفا-أيونون الالفا ايونون الفا ايونون الفا-ايونون الفا يونون أيونون ألفا ايونون الفا الأيونون ألفا",
+   "film": []
+  },
+  "damascone-alpha": {
+   "fam": [
+    "fruit",
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "alpha-damascone alpha damascone a-damascone damascone alpha damarose alpha dihydrofloriffone a dihydro floriffone rose ketone rose ketones rose ketone 1 24720-09-0 43052-87-5 الألفا داماسكون الفا داماسكون ألفا-داماسكون ألفا دماسكون الفا دماسكون داماسكون ألفا داماسكون الفا كيتون الورد كيتونات الورد",
+   "film": []
+  },
+  "damascenone-beta": {
+   "fam": [
+    "fruit",
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "damascenone beta-damascenone beta damascenone b-damascenone damascenon damasenone damacenone damascenone total floriffone fermentone roastarome rosenone rose ketone-4 rose ketone 4 23696-85-7 23726-93-4 الداماسكينون داماسكينون بيتا داماسكينون البيتا داماسكينون الداماسينون داماسينون بيتا داماسينون بيتا-داماسينون الداماسينون بيتا داماسكونون بيتا داماسكونون داماسكنون الداماسكنون دماسكينون تفاح مطبوخ",
+   "film": []
+  },
+  "rose-oxide": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "rose oxide rose-oxide roseoxide rosoxide rosenoxide rosenoxid rose oxid cis-rose oxide cis rose oxide laevo rose oxide l-rose oxide rose oxide high cis rose oxide 70 rose oxide 90 geranium oxide 16409-43-1 3033-23-6 876-17-5 876-18-6 4610-11-1 4-methyl-2-(2-methylprop-1-enyl)oxane tetrahydro-4-methyl-2-(2-methylpropenyl)-pyran أكسيد الورد اكسيد الورد أوكسيد الورد اوكسيد الورد أكسيد الورود اكسيد ورد روز أوكسيد روز اوكسيد روز أوكسايد روز اوكسايد",
+   "film": []
   }
  }
 }

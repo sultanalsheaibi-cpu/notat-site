@@ -1159,5 +1159,140 @@
    "قريبة الإيلنغ وأثقل منه، وأول ريحتي جلد وخشب",
    "Ylang's heavier relative, opening on wood and leather"
   ]
+ },
+ {
+  "id": "spike-lavender",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "رسّامين زمان خففوا فيني ألوانهم",
+   "Old painters thinned their colours with me"
+  ]
+ },
+ {
+  "id": "spearmint",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "لي توأم في المرآة، ريحته كراوية",
+   "My mirror twin smells of caraway"
+  ]
+ },
+ {
+  "id": "hyssop",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "كافور حلو، واسمي ينقال لوسخ الصوف",
+   "Sweet camphor, sharing a name with wool grime"
+  ]
+ },
+ {
+  "id": "verbena",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ورقة ريحتها ليمون، واسمها من أميرة",
+   "A lemon-scented leaf named after a princess"
+  ]
+ },
+ {
+  "id": "myrtle",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "اسمي في المشتل مسك، وما فيني مسك",
+   "The nursery calls me musk; I have none"
+  ]
+ },
+ {
+  "id": "bay-rum",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "كانوا يغلون ورقي في موية البحر",
+   "My leaves were once boiled in sea water"
+  ]
+ },
+ {
+  "id": "allspice",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي بالإنجليزي «كل البهارات» وأنا حبة وحدة",
+   "My English name promises everything; I'm one berry"
+  ]
+ },
+ {
+  "id": "davana",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "عشبة هندية زيتها ريحته مشمش مجفف",
+   "An Indian herb whose oil recalls dried apricot"
+  ]
+ },
+ {
+  "id": "star-anise",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "لي شبيه سام صار بخور في معابد اليابان",
+   "My poisonous lookalike is burnt in Japan's temples"
+  ]
+ },
+ {
+  "id": "cassia",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "زيتي من الورق، وعودي طبقة وحدة سميكة",
+   "Leaves give my oil; my stick is thick"
+  ]
+ },
+ {
+  "id": "angelica-root",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "جذر من الشمال، فيه مسك وفلفل وتراب",
+   "A northern root of musk, pepper and soil"
+  ]
+ },
+ {
+  "id": "ionone-alpha",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "لي شكلين مثل اليدين، وريحتي بنفسج وتوت",
+   "Two mirrored shapes, smelling of violet and berries"
+  ]
+ },
+ {
+  "id": "damascone-alpha",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "تفاح أخضر وورد، ورفضوني أول مرة",
+   "Green apple and rose, rejected at first sniff"
+  ]
+ },
+ {
+  "id": "damascenone-beta",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "شوي مني يغلب كثير غيري",
+   "A little of me beats plenty of others"
+  ]
+ },
+ {
+  "id": "rose-oxide",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "خنفسا ترشني، وتلقاني في ريحة الليتشي",
+   "A beetle sprays me; lychee carries me"
+  ]
  }
 ]

@@ -1,0 +1,67 @@
+{
+ "id": "nerol",
+ "src": [
+  [
+   "ScenTree (perfumery database): Nerol",
+   "https://www.scentree.co/en/Nerol.html"
+  ],
+  [
+   "Elsharif and Buettner (2018), Structure-Odor Relationship Study on Geraniol, Nerol, and Their Synthesized Oxygenated Derivatives, Journal of Agricultural and Food Chemistry (abstract)",
+   "https://doi.org/10.1021/acs.jafc.6b04534"
+  ],
+  [
+   "The Good Scents Company (trade database): nerol",
+   "https://www.thegoodscentscompany.com/data/rw1008952.html"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: hazard reports from companies to the European Chemicals Agency, nerol",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/643820/JSON?heading=GHS+Classification"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون. ينباع صافي، أو مخلوط مع توأمه الجيرانيول",
+  "A colourless liquid, sold pure or mixed with its twin geraniol"
+ ],
+ "layers": null,
+ "lasting": [
+  "المادة الصافية تبقى ريحتها 44 ساعة، حسب قاعدة بيانات The Good Scents Company، وما تذكر كيف قاسوها. [3] وعلى الجلد ما لقينا رقم.",
+  "The pure material keeps its smell for 44 hours, according to the Good Scents Company database, which does not say how it was measured. [3] For skin we found no figure."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "النيرول",
+    "Nerol"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCC/C(=C\\CO)/C)C",
+   "d": [
+    "ريحته ورد، وفيه شي من الجيرانيوم ولمحة معدنية. وهو أقرب من الجيرانيول لريحة زيت النيرولي وزهر المغنوليا، حسب موقع ScenTree المتخصص في مواد العطور. [1] وفي دراسة شم وصفوه بأنه زهور وحمضيات. [2] وقاعدة بيانات The Good Scents Company تقول: حلو وطبيعي، وفيه نيرولي وحمضيات ومغنوليا. [3]",
+    "It smells of rose, with something of geranium and a metallic touch. It is closer than geraniol to neroli oil and magnolia flower, says ScenTree, a site on perfumery materials. [1] A smelling study described it as floral and citrus-like. [2] The Good Scents Company database says: sweet and natural, with neroli, citrus and magnolia. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,153.6 L 51.4,127.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 51.4,127.3 L 87.9,138.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 56.2,122.8 L 86.3,131.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 87.9,138.0 L 115.3,111.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 115.3,111.7 L 151.7,122.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 151.7,122.4 L 179.1,96.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 179.1,96.2 L 215.6,106.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 180.7,102.5 L 210.8,111.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 215.6,106.8 L 224.6,143.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 224.6,143.7 L 254.8,152.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 179.1,96.2 L 170.1,59.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 51.4,127.3 L 42.4,90.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 86.0,137.4 L 87.9,138.0 L 89.2,136.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 113.9,113.1 L 115.3,111.7 L 117.1,112.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.9,121.9 L 151.7,122.4 L 153.1,121.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.7,106.3 L 215.6,106.8 L 216.0,108.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 224.1,141.8 L 224.6,143.7 L 226.1,144.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 256.1 154.3\nQ 256.1 151.8, 257.3 150.3\nQ 258.6 148.9, 261.0 148.9\nQ 263.4 148.9, 264.6 150.3\nQ 265.9 151.8, 265.9 154.3\nQ 265.9 156.9, 264.6 158.4\nQ 263.3 159.9, 261.0 159.9\nQ 258.6 159.9, 257.3 158.4\nQ 256.1 157.0, 256.1 154.3\nM 261.0 158.7\nQ 262.6 158.7, 263.5 157.6\nQ 264.4 156.5, 264.4 154.3\nQ 264.4 152.2, 263.5 151.2\nQ 262.6 150.1, 261.0 150.1\nQ 259.3 150.1, 258.4 151.1\nQ 257.6 152.2, 257.6 154.3\nQ 257.6 156.5, 258.4 157.6\nQ 259.3 158.7, 261.0 158.7\n' fill='currentColor'/>\n<path class='atom-8' d='M 267.6 149.0\nL 269.0 149.0\nL 269.0 153.6\nL 274.5 153.6\nL 274.5 149.0\nL 276.0 149.0\nL 276.0 159.7\nL 274.5 159.7\nL 274.5 154.8\nL 269.0 154.8\nL 269.0 159.7\nL 267.6 159.7\nL 267.6 149.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "في دراسة شم، 60 نانوغرام من النيرول في لتر هوا تكفي عشان تشمه، وتوأمه الجيرانيول يكفيه 14. والنانوغرام جزء من مليار من الغرام. [2]",
+  "In a smelling study, 60 nanograms of nerol in a litre of air was enough to smell; its twin geraniol needed only 14. A nanogram is a billionth of a gram. [2]"
+ ],
+ "price": null,
+ "safety": [
+  "هالتحذير عن المادة الخام المركّزة، قبل ما تتخفف في العطر: تهيّج الجلد، وممكن تسبب له حساسية، وتضر العين ضرر خطير. [1] والنيرول اللي في السوق ممكن يكون معه جيرانيول، وهو من مسببات الحساسية المعروفة. [1][4]\nكل اللي تحت عن العطور ومستحضرات التجميل، مو عن الأكل.\nبحثنا عن النيرول برقمه الكيميائي في لائحة الاتحاد الأوروبي 1223/2009 (نسخة 1 مايو 2026) وما لقيناه. الجيرانيول موجود فيها، ولازم الشركات تكتب اسمه إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [4]\nوما لقينا له معيار باسمه أو رقمه في معايير IFRA، التعديل 51. [5] وما لقيناه برقمه في قوائم هيئة الغذاء والدواء السعودية اللي قريناها، وفيه صفحات من القوائم ما انفتحت. [6]\nعبارات الخطر للسائل المركّز عند ScenTree: H315 (يهيّج الجلد)، وH317 (ممكن يسبب حساسية في الجلد)، وH318 (يضر العين ضرر خطير). ونفس الصفحة تقول إن النيرول الصافي مو من مسببات الحساسية، مع إن H317 مكتوبة فيها. فكتبنا الاثنين. [1] ونفس العبارات الثلاث في أغلب بلاغات الشركات للوكالة الأوروبية للمواد الكيميائية. [7]",
+  "This warning is about the concentrated raw material, before it is diluted in a perfume: it irritates the skin, may cause a skin allergy and seriously damages the eyes. [1] Nerol on the market may also contain geraniol, a known allergen. [1][4]\nEverything below is about perfume and cosmetics, not food.\nWe searched EU Regulation 1223/2009 (version of 1 May 2026) for nerol by its chemical number and did not find it. Geraniol is there, and must be named above 0.001% in leave-on products or 0.01% in rinse-off products. [4]\nWe found no standard under its name or number in the IFRA Standards, 51st Amendment. [5] We did not find its number in the Saudi Food and Drug Authority lists we read; some pages of those lists did not open. [6]\nHazard statements for the concentrated liquid at ScenTree: H315 (causes skin irritation), H317 (may cause an allergic skin reaction) and H318 (causes serious eye damage). The same page says pure nerol is not an allergen, although it lists H317. We give both. [1] The same three hazard statements appear in most company reports to the European Chemicals Agency. [7]"
+ ]
+}

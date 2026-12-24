@@ -1,0 +1,130 @@
+{
+ "id": "cassia",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cassia Oil",
+   "https://arctanderonline.com/material/ARC-0085"
+  ],
+  [
+   "ScenTree (perfumery database): Cassia oil",
+   "https://www.scentree.co/en/Cassia_oil.html"
+  ],
+  [
+   "Première Peau (perfume house): Cassia, glossary",
+   "https://premierepeau.com/pages/glossary-terms/cassia"
+  ],
+  [
+   "EFSA FEEDAP Panel (2022), essential oil from the leaves, stalks and twigs of Cinnamomum cassia, EFSA Journal",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9583740/"
+  ],
+  [
+   "Huang et al. (2025), essential oils from the bark and leaf of Cinnamomum cassia, Foods",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12563876/"
+  ],
+  [
+   "Wei et al. (2026), aroma compounds of Ceylon and Chinese cinnamon, Food Research International (abstract)",
+   "https://europepmc.org/article/MED/42859034"
+  ],
+  [
+   "Nature In Bottle (seller): Cassia Essential Oil",
+   "https://www.natureinbottle.com/product/cassia_essential_oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "الزيت المقطّر من القرفة الصينية",
+  "The distilled oil of Chinese cinnamon"
+ ],
+ "layers": {
+  "top": [
+   "دار العطور Première Peau، وهي تصف زيت القشرة، تقول إن أول ما تشمه بهار وقرفة. [3]",
+   "The perfume house Première Peau, describing the bark oil, says spice and cinnamon come through at once. [3]"
+  ],
+  "heart": [
+   "نفس الدار تقول إن القرفة تصير أحلى بعد كم ساعة. [3] وScenTree يحطها بين القلب والقاعدة. [2]",
+   "After a few hours it turns to sweet cinnamon, says the same house. [3] ScenTree places it between heart and base. [2]"
+  ],
+  "base": [
+   "وبعد كم يوم تبان ريحة الخشب. [3] ويقول Arctander إن في الزيت الخام، تحت البهار، حلاوة قوية قريبة شوي من ريحة صمغ الشجر. [1]",
+   "After a few days it smells woody. [3] In the crude oil Arctander finds, beneath the spice, an intense sweetness, somewhat like tree resin. [1]"
+  ]
+ },
+ "lasting": [
+  "Première Peau تلقى له ريحة خشبية بعد كم يوم، وما تقول كيف قاستها. [3] وArctander يقول إن الزيت الخام أثبت من المنقّى. [1]",
+  "Première Peau still finds a woody smell after a few days, without saying how it was tested. [3] Arctander says the crude oil lasts better than the purified one. [1]"
+ ],
+ "part": {
+  "t": [
+   "القشرة والورق",
+   "Bark and leaves"
+  ],
+  "d": [
+   "خلايا الزيت موجودة في القشرة الداخلية وفي الورق، وهي في القشرة أكثر. [5] والزيت اللي قيّمته الهيئة الأوروبية لسلامة الغذاء من الورق وأعناقه والأغصان الصغيرة. [4]",
+   "The oil cells sit in the inner bark and in the leaves, and are more crowded in the bark. [5] The oil assessed by the European Food Safety Authority is from leaves, leaf stalks and twigs. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "السينامالدهيد",
+    "Cinnamaldehyde"
+   ],
+   "f": "C9H8O",
+   "smiles": "O=C/C=C/c1ccccc1",
+   "d": [
+    "المادة اللي تعطي القرفة ريحتها. متوسطها 83.7٪ من الزيت في 8 عينات من الصين وفيتنام. [4] وطلعت أقوى مادة في ريحة زيت الورق وزيت القشرة، في دراسة من 2025. [5]",
+    "The compound that gives cinnamon its smell. It averaged 83.7% of the oil in 8 batches from China and Vietnam. [4] In a 2025 study it was the strongest contributor to the smell of both the leaf oil and the bark oil. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 35.4,99.6 L 63.0,123.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 40.1,94.3 L 64.6,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.0,123.8 L 107.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 107.5,108.8 L 142.7,139.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.9,116.7 L 138.1,145.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 142.7,139.7 L 187.1,124.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.1,124.7 L 222.4,155.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 194.8,122.1 L 224.0,147.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 222.4,155.6 L 266.8,140.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 266.8,140.5 L 276.0,94.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 260.7,135.2 L 268.3,97.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 276.0,94.5 L 240.7,63.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 240.7,63.6 L 196.3,78.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 239.2,71.6 L 202.4,84.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-4' d='M 196.3,78.7 L 187.1,124.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 61.7,122.6 L 63.0,123.8 L 65.3,123.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.2,109.5 L 107.5,108.8 L 109.2,110.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.0,138.2 L 142.7,139.7 L 144.9,139.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 220.6,154.1 L 222.4,155.6 L 224.6,154.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 264.6,141.3 L 266.8,140.5 L 267.3,138.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.5,96.8 L 276.0,94.5 L 274.2,93.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.5,65.1 L 240.7,63.6 L 238.5,64.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.5,77.9 L 196.3,78.7 L 195.9,81.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 24.0 90.3\nQ 24.0 87.1, 25.6 85.3\nQ 27.2 83.5, 30.1 83.5\nQ 33.0 83.5, 34.6 85.3\nQ 36.2 87.1, 36.2 90.3\nQ 36.2 93.5, 34.6 95.4\nQ 33.0 97.2, 30.1 97.2\nQ 27.2 97.2, 25.6 95.4\nQ 24.0 93.5, 24.0 90.3\nM 30.1 95.7\nQ 32.1 95.7, 33.2 94.3\nQ 34.3 93.0, 34.3 90.3\nQ 34.3 87.7, 33.2 86.4\nQ 32.1 85.0, 30.1 85.0\nQ 28.1 85.0, 27.0 86.4\nQ 25.9 87.7, 25.9 90.3\nQ 25.9 93.0, 27.0 94.3\nQ 28.1 95.7, 30.1 95.7\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكومارين",
+    "Coumarin"
+   ],
+   "f": "C9H6O2",
+   "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "d": [
+    "متوسطه 2.18٪ من الزيت في نفس العينات. [4] وهو من المواد الأساسية في ريحة القرفة نفسها، ومن الأشياء اللي تفرّق الصينية عن السيلانية. [6]",
+    "It averaged 2.18% of the oil in the same batches. [4] It is among the key compounds in the smell of cinnamon itself, and one of those that tell Chinese and Ceylon cinnamon apart. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.3,121.1 L 260.4,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 260.1,118.0 L 253.6,76.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 260.4,70.8 L 212.9,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 212.9,52.4 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.2,61.1 L 181.4,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 173.2,84.4 L 181.0,134.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 181.0,134.8 L 228.6,153.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.9,129.2 L 227.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 181.0,134.8 L 141.4,166.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 141.4,166.8 L 93.8,148.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 140.0,158.1 L 100.6,142.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 93.8,148.4 L 85.9,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 89.3,95.3 L 48.0,79.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 86.6,102.4 L 45.2,86.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 85.9,98.1 L 117.3,72.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-0' d='M 228.6,153.2 L 268.3,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-3' d='M 133.9,69.2 L 173.2,84.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 267.9,118.6 L 268.3,121.1 L 266.3,122.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.8,73.3 L 260.4,70.8 L 258.1,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.2,53.3 L 212.9,52.4 L 210.9,54.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.2,152.2 L 228.6,153.2 L 230.6,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.3,165.2 L 141.4,166.8 L 139.0,165.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.2,149.4 L 93.8,148.4 L 93.4,145.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 86.3,100.6 L 85.9,98.1 L 87.5,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 31.7 79.7\nQ 31.7 76.3, 33.4 74.3\nQ 35.1 72.4, 38.3 72.4\nQ 41.5 72.4, 43.2 74.3\nQ 44.9 76.3, 44.9 79.7\nQ 44.9 83.2, 43.2 85.2\nQ 41.5 87.2, 38.3 87.2\nQ 35.1 87.2, 33.4 85.2\nQ 31.7 83.3, 31.7 79.7\nM 38.3 85.6\nQ 40.5 85.6, 41.7 84.1\nQ 42.9 82.6, 42.9 79.7\nQ 42.9 76.9, 41.7 75.5\nQ 40.5 74.0, 38.3 74.0\nQ 36.1 74.0, 34.9 75.5\nQ 33.7 76.9, 33.7 79.7\nQ 33.7 82.7, 34.9 84.1\nQ 36.1 85.6, 38.3 85.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 119.0 66.1\nQ 119.0 62.6, 120.7 60.7\nQ 122.4 58.7, 125.6 58.7\nQ 128.8 58.7, 130.5 60.7\nQ 132.2 62.6, 132.2 66.1\nQ 132.2 69.6, 130.5 71.6\nQ 128.7 73.6, 125.6 73.6\nQ 122.4 73.6, 120.7 71.6\nQ 119.0 69.6, 119.0 66.1\nM 125.6 71.9\nQ 127.8 71.9, 129.0 70.5\nQ 130.2 69.0, 130.2 66.1\nQ 130.2 63.2, 129.0 61.8\nQ 127.8 60.4, 125.6 60.4\nQ 123.4 60.4, 122.2 61.8\nQ 121.0 63.2, 121.0 66.1\nQ 121.0 69.0, 122.2 70.5\nQ 123.4 71.9, 125.6 71.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كلمة «أقوى» هنا طلعت من حساب، مو من ناس شموا: كمية المادة مقابل أقل كمية تنشم منها. [5] والكلام عن الكومارين من ملخص دراسة 2026. [6]",
+  "“Strongest” here comes from a calculation, not from people smelling: the amount of a compound against the least amount that can be smelled. [5] The coumarin line rests on the abstract of a 2026 study. [6]"
+ ],
+ "price": {
+  "fig": "$69.30",
+  "unit": [
+   "للكيلو، سعر البائع المعلن",
+   "per kilo, the seller's list price"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو الأعواد. عبوة كيلو عند Nature In Bottle، من قشر وورق وأغصان، ومنشأها فيتنام. وكان عليها تخفيض إلى 49.90 دولار يوم 23 ديسمبر 2026، والصفحة ما تذكر الضريبة. [7]",
+   "The price of the oil, not of the sticks. A 1 kg pack at Nature In Bottle, from bark, leaves and twigs, origin Vietnam. It was reduced to $49.90 on 23 December 2026; the page does not mention tax. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو القرفة اللي في الأكل. لا تحط الزيت المركّز على بشرتك: ScenTree تكتب إنه سام لو لامسها، ويهيّجها، وممكن يسبب لها حساسية، [2] وIFRA حاطّة حد لمادته الأساسية في العطر. [8]\nالزيت ما لقيناه باسمه في معايير IFRA، التعديل 51، لكن مواد فيه لها حد أعلى لنسبتها في العطر الجاهز اللي ينرش على البشرة (الفئة 4): السينامالدهيد 0.25٪، والبنزالدهيد 0.25٪، وكحول السيناميل 1.2٪، والكومارين 1.5٪، واليوجينول 2.5٪. وفيها معيار لمادة ميثوكسي سينامالدهيد (النوع o)، وحدّ هالمادة 0.43٪. [8]\nعبارات الخطر للزيت المركّز عند ScenTree: ضار لو انبلع (H302)، سام لو لامس البشرة (H311)، يهيّج البشرة (H315)، ممكن يسبب حساسية للبشرة (H317)، يهيّج العين بقوة (H319). [2]\nوفي 3 من 8 عينات من الزيت اللي قيّمته الهيئة الأوروبية لسلامة الغذاء آثار ستايرين، من 0.06٪ إلى 0.11٪ من الزيت، والهيئة تقول إن اللي يشتغل بالزيت المركّز يقلل تعرضه له. [4] والستايرين في قائمة الممنوع في التجميل في أوروبا [9] وعند هيئة الغذاء والدواء السعودية. [11] والمادة 17 من اللائحة الأوروبية تسمح بأثر صغير غير مقصود من مادة ممنوعة إذا جا من شوائب مكوّن طبيعي وما يمكن تفاديه فنيًا، بشرط يبقى المنتج آمن. [9] وما تحققنا من نص سعودي مقابل.\nوفي أوروبا لازم ينكتب اسم زيت ورق القرفة الصينية والبنزالدهيد على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. واللي نزل السوق إلى 31 يوليو 2026 ينباع بدون الاسم لين 31 يوليو 2028. والسينامالدهيد والكومارين وكحول السيناميل واليوجينول تنكتب بنفس الحدود وبدون مهلة. [9]\nوالزيت نفسه وهالمواد الخمس في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [10]",
+  "These lines concern perfume and cosmetics, not cinnamon in food. Do not put the concentrated oil on your skin: ScenTree lists it as toxic in contact with skin, irritating and a possible cause of allergy, [2] and IFRA limits its main compound in perfume. [8]\nWe did not find the oil by name in the IFRA Standards, 51st Amendment, but compounds in it have limits as a share of a finished perfume sprayed on skin (category 4): cinnamaldehyde 0.25%, benzaldehyde 0.25%, cinnamyl alcohol 1.2%, coumarin 1.5% and eugenol 2.5%. There is also a standard for methoxycinnamaldehyde (the o form), at 0.43%. [8]\nHazard statements for the concentrated oil on ScenTree: harmful if swallowed (H302), toxic in contact with skin (H311), irritates skin (H315), may cause an allergic skin reaction (H317), seriously irritates eyes (H319). [2]\nIn 3 of 8 batches of the oil assessed by the European Food Safety Authority there were traces of styrene, 0.06% to 0.11% of the oil, and the authority says people handling the concentrated oil should minimise their exposure. [4] Styrene is on the prohibited list for cosmetics in the EU [9] and at the Saudi Food and Drug Authority. [11] Article 17 of the EU Regulation permits a small, unintended trace of a prohibited substance from impurities of a natural ingredient if it is technically unavoidable, provided the product remains safe. [9] We did not check for a matching Saudi text.\nIn the EU cassia leaf oil and benzaldehyde must be named on the label above 0.001% in a leave-on product or 0.01% in a rinse-off product. Products placed on the market by 31 July 2026 may be sold without the name until 31 July 2028. Cinnamaldehyde, coumarin, cinnamyl alcohol and eugenol must be named at the same levels, with no grace period. [9]\nThe oil itself and these five compounds are on the Saudi Food and Drug Authority's list of restricted substances. [10]"
+ ]
+}

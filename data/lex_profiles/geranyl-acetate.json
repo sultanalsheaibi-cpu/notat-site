@@ -1,0 +1,107 @@
+{
+ "id": "geranyl-acetate",
+ "src": [
+  [
+   "Arctander (1969), Perfume and Flavor Chemicals, entry 1430, full text at archive.org",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "IFF (maker): Geranyl Acetate Pure, ingredients compendium",
+   "https://www.iff.com/?p=7721"
+  ],
+  [
+   "BASF (maker), product sheet (30 May 2025): Geranyl Acetate Extra",
+   "https://download.basf.com/p1/EN_StaticDocuments_28119/en/Technical_Information_Geranyl_Acetate_Extra_BMBcert%25C2%25AE"
+  ],
+  [
+   "Première Peau (perfume house): Geranyl acetate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/geranyl-acetate"
+  ],
+  [
+   "ScenTree (perfumery database): Geranyl acetate",
+   "https://www.scentree.co/en/Geranyl_acetate.html"
+  ],
+  [
+   "dsm-firmenich (maker): Geranyl Acetate 60 RC PE",
+   "https://studio.dsm-firmenich.com/product/geranyl-acetate-60-rc-pe-901253"
+  ],
+  [
+   "Fraterworks (seller): Geranyl Acetate",
+   "https://fraterworks.com/products/geranyl-acetate"
+  ],
+  [
+   "Vigon (seller): Geranyl Acetate Extra",
+   "https://www.vigon.com/product/geranyl-acetate-extra/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA letter on the 52nd Amendment, 31 August 2026 (PDF)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "ChEBI (European Bioinformatics Institute): geranyl acetate",
+   "https://www.ebi.ac.uk/chebi/CHEBI:5331"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون، من مادة وحدة",
+  "A colourless liquid of one compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم (شريط يغمسونه في العطر) تقعد يوم كامل، حسب شركة BASF اللي تصنعها [3] ودار العطور Première Peau. [4] وما لقينا رقم على البشرة.",
+  "On a smelling strip (paper dipped in the scent) it lasts a full day, according to BASF, which makes it, [3] and the perfume house Première Peau. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الجيرانيل",
+    "Geranyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=O)OC/C=C(C)/CCC=C(C)C",
+   "d": [
+    "ريحتها ورد حلو معه فاكهة، وفيها خضرة خفيفة ولمحة لافندر بعيدة، حسب خبير العطور Arctander. [1] ووصف شركة IFF قريب منه، [2] وBASF تقول إنها تذكّر بالورد والكمثرى. [3] أولها زهر وفاكهة، وبعد كم ساعة يبان الورد أكثر، حسب دار Première Peau. [4]",
+    "A sweet rose with fruit, slightly green, with lavender far off, says the perfume expert Arctander. [1] The company IFF describes it in much the same way, [2] and BASF says it recalls rose and pear. [3] It opens floral and fruity, and after a few hours the rose shows more, says the house Première Peau. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,87.7 L 49.2,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 47.0,101.0 L 47.0,126.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 51.4,101.0 L 51.4,126.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 49.2,102.3 L 69.7,90.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 79.1,90.5 L 99.6,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 99.6,102.3 L 124.8,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 124.8,87.7 L 150.0,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 124.8,92.8 L 145.6,104.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 150.0,102.3 L 150.0,131.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 150.0,102.3 L 175.2,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 175.2,87.7 L 200.4,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 200.4,102.3 L 225.6,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 225.6,87.7 L 250.8,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 225.6,92.8 L 246.4,104.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 250.8,102.3 L 276.0,87.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 250.8,102.3 L 250.8,131.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 47.9,101.5 L 49.2,102.3 L 50.2,101.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 98.6,101.7 L 99.6,102.3 L 100.9,101.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 123.5,88.4 L 124.8,87.7 L 126.1,88.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 173.9,88.4 L 175.2,87.7 L 176.5,88.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.1,101.5 L 200.4,102.3 L 201.7,101.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 224.3,88.4 L 225.6,87.7 L 226.9,88.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 45.4 131.4\nQ 45.4 129.4, 46.4 128.3\nQ 47.4 127.2, 49.2 127.2\nQ 51.0 127.2, 52.0 128.3\nQ 53.0 129.4, 53.0 131.4\nQ 53.0 133.4, 52.0 134.5\nQ 51.0 135.7, 49.2 135.7\nQ 47.4 135.7, 46.4 134.5\nQ 45.4 133.4, 45.4 131.4\nM 49.2 134.7\nQ 50.5 134.7, 51.1 133.9\nQ 51.8 133.0, 51.8 131.4\nQ 51.8 129.8, 51.1 129.0\nQ 50.5 128.1, 49.2 128.1\nQ 47.9 128.1, 47.3 128.9\nQ 46.6 129.8, 46.6 131.4\nQ 46.6 133.0, 47.3 133.9\nQ 47.9 134.7, 49.2 134.7\n' fill='currentColor'/>\n<path class='atom-3' d='M 70.6 87.7\nQ 70.6 85.8, 71.6 84.7\nQ 72.6 83.5, 74.4 83.5\nQ 76.2 83.5, 77.2 84.7\nQ 78.2 85.8, 78.2 87.7\nQ 78.2 89.7, 77.2 90.9\nQ 76.2 92.0, 74.4 92.0\nQ 72.6 92.0, 71.6 90.9\nQ 70.6 89.7, 70.6 87.7\nM 74.4 91.1\nQ 75.7 91.1, 76.3 90.2\nQ 77.0 89.4, 77.0 87.7\nQ 77.0 86.1, 76.3 85.3\nQ 75.7 84.5, 74.4 84.5\nQ 73.1 84.5, 72.5 85.3\nQ 71.8 86.1, 71.8 87.7\nQ 71.8 89.4, 72.5 90.2\nQ 73.1 91.1, 74.4 91.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الرسمة لأسيتات الجيرانيل نفسها. [13] واللي ينباع لصنّاع العطور باسم «60» مخلوط مع توأمها أسيتات النيريل: [6] نفس الذرات بس مرتبة بشكل ثاني، وريحتها أخف. [5]",
+  "The drawing shows geranyl acetate itself. [13] The kind sold to perfumers as \"60\" is mixed with its twin, neryl acetate: [6] the same atoms arranged another way, with a lighter smell. [5]"
+ ],
+ "price": {
+  "fig": "$225 / $278",
+  "by": [
+   "Fraterworks",
+   "Vigon"
+  ],
+  "unit": [
+   "لعبوة كيلو، السعر المعلن",
+   "for a 1 kg pack, list price"
+  ],
+  "basis": [
+   "سعر عبوة كيلو وحدة بالدولار الأمريكي: 225 عند Fraterworks، [7] و278 عند Vigon. [8] وما يذكرون الضريبة. والعبوة الأكبر أرخص بكثير: الكيلو في عبوة 5 كيلو عند Vigon بـ88 دولار. [8]",
+   "Price of a single 1 kg pack in US dollars: 225 at Fraterworks, [7] 278 at Vigon. [8] Neither mentions tax. Bigger packs are far cheaper: in Vigon's 5 kg pack the kilo costs $88. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. أسيتات الجيرانيل ممكن تسبب حساسية لبعض الناس، فأوروبا تلزم الشركات تكتب اسمها على العبوة إذا زادت عن نسبة صغيرة جدًا. [5][9]\nفي الاتحاد الأوروبي لازم ينكتب اسمها إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. واللي نزل السوق الأوروبي قبل نهاية يوليو 2026 بدون الاسم ينباع لين 31 يوليو 2028. [9]\nما لقينا لها معيار في التعديل 51 من IFRA. [10] ورسالة من IFRA في أغسطس 2026 تحطها ضمن معايير التقييد الجديدة المتوقعة في يناير 2027. [11]\nوهي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والقائمة اللي قريناها ما توضّح نوع القيد. وهذي قائمة غير قائمة المواد الممنوعة. [12]",
+  "These lines concern perfume and cosmetics, not food. Geranyl acetate can cause allergy in some people, so Europe makes companies name it on the pack above a very small share. [5][9]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. Products placed on the EU market before the end of July 2026 without the name may be sold until 31 July 2028. [9]\nWe found no standard for it in IFRA's 51st Amendment. [10] An IFRA letter of August 2026 lists it among the new restriction standards expected in January 2027. [11]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; the list as we read it does not show the kind of restriction. This list is separate from the list of prohibited substances. [12]"
+ ]
+}

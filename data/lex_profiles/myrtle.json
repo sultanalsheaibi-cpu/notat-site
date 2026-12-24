@@ -1,0 +1,136 @@
+{
+ "id": "myrtle",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrtle Oil",
+   "https://arctanderonline.com/material/ARC-0338"
+  ],
+  [
+   "ScenTree (perfumery database): Myrtle oil",
+   "https://www.scentree.co/en/Myrtle_oil.html"
+  ],
+  [
+   "Scentspiracy (seller): Myrtle Oil",
+   "https://www.scentspiracy.com/naturals/myrtle"
+  ],
+  [
+   "نباتاتي (Nabataty, Saudi gardening site): مسك المدينة",
+   "https://nabataty.com/plants/%D9%85%D8%B3%D9%83-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9/"
+  ],
+  [
+   "Kalachanis and Psaras (2005), Structure and development of the secretory cavities of Myrtus communis leaves, Biologia Plantarum 49 (abstract)",
+   "https://bp.ueb.cas.cz/artkey/bpl-200501-0023_Structure-and-development-of-the-secretory-cavities-of-Myrtus-communis-leaves.php"
+  ],
+  [
+   "ScenTree (perfumery database): Eucalyptol",
+   "https://www.scentree.co/en/Eucalyptol.html"
+  ],
+  [
+   "ScenTree (perfumery database): Alpha-Pinene",
+   "https://www.scentree.co/en/Alpha-pinene.html"
+  ],
+  [
+   "ScenTree (perfumery database): Linalool",
+   "https://www.scentree.co/en/Linalool.html"
+  ],
+  [
+   "Compositional characteristics of the essential oil of Myrtus communis grown in the central part of Saudi Arabia, Journal of Essential Oil Research 26 (abstract)",
+   "https://doi.org/10.1080/10412905.2013.820671"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA, 52nd Amendment, End of Consultation Letter (31 August 2026)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من ورق الآس وأغصانه الصغيرة",
+  "Oil steam distilled from myrtle leaves and twigs"
+ ],
+ "layers": {
+  "top": [
+   "كافور وبهار بقوة، ومعهم انتعاش وحلاوة أعشاب. Arctander، صاحب مرجع قديم في مواد العطور، يقول إن أحسن الزيوت، مثل التونسي والكورسيكي، فيها حلاوة تقرب من الزهور، ويعدّ زيت الآس من مواد الافتتاحية بدون شك. [1] أما موقع ScenTree فيحطه في القلب، ويوصفه بأنه خشبي صنوبري فيه بلسم وكافور. [2]",
+   "Strong camphor and spice, with freshness and a herbal sweetness. Arctander, author of an old reference on perfume materials, says the better oils, such as the Tunisian and Corsican, have an almost floral sweetness, and counts myrtle oil without question among the top notes. [1] ScenTree places it in the heart instead and describes it as woody and coniferous, with balsam and camphor. [2]"
+  ],
+  "heart": null,
+  "base": [
+   "ريحته تخلص وما تترك وراها شي يذكر. هذا كلام Arctander عن أحسن أنواعه، ويقول إنه مو من المواد اللي تثبّت العطر. [1]",
+   "It fades and leaves next to nothing behind. That is what Arctander says of the better oils, adding that it is not a material that fixes a perfume. [1]"
+  ]
+ },
+ "lasting": [
+  "قصير: قرابة 5 ساعات على شريط الورق اللي يشمّون عليه العطر، وبعدها يروح، والزيت صافي بدون تخفيف. هذا رقم متجر Scentspiracy عن زيته التركي. [3]",
+  "Short: about 5 hours on a smelling strip and then it is gone, for the undiluted oil. This is the figure of the shop Scentspiracy for its Turkish oil. [3]"
+ ],
+ "part": {
+  "t": [
+   "الورق والأغصان الصغيرة",
+   "Leaves and twigs"
+  ],
+  "d": [
+   "الزيت في جيوب صغيرة مقفولة داخل الورقة، [5] وتبان نقط يعبر منها النور إذا حطيت الورقة قدام النور. [4]",
+   "The oil sits in small closed pockets inside the leaf, [5] which show as points of light when you hold the leaf against the light. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا بينين",
+    "α-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC2CC1C2(C)C",
+   "d": [
+    "الأكثر كمية في الآس الأخضر: من 45 إلى 50٪. وفي الأحمر من 18 إلى 25٪، [2] وفي زيت آس من وسط السعودية 11.6٪. [9] ريحته خشب منعش مثل الصنوبر، وفيه لمحة ترابية. [7]",
+    "The most abundant in green myrtle oil: 45 to 50%. In the red it is 18 to 25%, [2] and in an oil from central Saudi Arabia 11.6%. [9] It smells of fresh, pine-like wood with a touch of earth. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 73.5,110.2 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 124.5,109.9 L 150.3,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 132.9,109.8 L 154.4,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 150.3,153.9 L 201.3,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,153.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 226.5,109.3 L 200.7,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 200.7,65.3 L 149.7,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.7,65.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 175.5,109.6 L 144.8,130.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.5,109.6 L 173.1,146.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 149.7,65.6 L 124.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-4' d='M 175.5,109.6 L 226.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 149.0,151.7 L 150.3,153.9 L 152.8,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.7,153.6 L 201.3,153.6 L 202.5,151.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 202.0,67.5 L 200.7,65.3 L 198.2,65.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "1,8-سينيول (اليوكالبتول)",
+    "1,8-Cineole (eucalyptol)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "من 20 إلى 25٪ في الأخضر، ومن 20 إلى 40٪ في الأحمر، [2] و26.5٪ في زيت آس من وسط السعودية. [9] ريحته أعشاب ومعها برودة. [6]",
+    "20 to 25% of the green oil and 20 to 40% of the red, [2] and 26.5% of an oil from myrtle grown in central Saudi Arabia. [9] It smells herbal and cool. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "من 2 إلى 8٪ في الزيتين الأخضر والأحمر، [2] و18٪ في زيت آس من وسط السعودية. [9] ريحته زهور منعشة. [8]",
+    "2 to 8% of the green and red oils, [2] and 18% of an oil from myrtle grown in central Saudi Arabia. [9] It smells of fresh flowers. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة لزيت الآس، فاخترنا هالمواد من كمياتها وريحتها لحالها، مو لأن فيه تجربة أثبتت إنها الأقوى. والنسب تتغير كثير من بلد لبلد. [2]",
+  "We found no GC-olfactometry study of myrtle oil, so these were chosen by quantity and by how each smells alone, not because a test showed they are the strongest. The shares change a lot from country to country. [2]"
+ ],
+ "price": null,
+ "safety": [
+  "هالتصنيف لزيت الآس الصافي المركّز، مو لورقة تفركها بيدك. موقع ScenTree يقول إن الزيت الصافي يهيّج الجلد والعيون وممكن يسبب حساسية، وممكن يقتل إذا انبلع ودخل مجرى التنفس، ويُشتبه إنه يسبب السرطان وعيوب وراثية. [2]\nعبارات الخطر على الزيت المركّز عند ScenTree: سائل وبخار قابل للاشتعال (H226)، ممكن يقتل إذا انبلع ودخل مجرى التنفس (H304)، يهيّج الجلد (H315)، ممكن يسبب حساسية جلد (H317)، يهيّج العيون بشدة (H319)، يشتبه إنه يسبب عيوب وراثية (H341)، يشتبه إنه يسبب السرطان (H351)، سام للأحياء المائية وأثره طويل (H411). [2]\nIFRA: ما لقينا في التعديل 51 معيار خاص بزيت الآس، لا باسمه ولا برقمه. لكن فيه مواد لها حدود، والحد نسبة من العطر الجاهز اللي ينرش على الجلد (الفئة 4): الميثيل يوجينول 0.011٪، والإستراغول 0.014٪، والجيرانيول 4.7٪، والكارفون 0.59٪. [10] وScenTree يقدّر الميثيل يوجينول بـ1٪ من الزيت نفسه، والإستراغول بـ0.1٪، والجيرانيول بـ0.4٪، والكارفون بـ0.2٪. [2] حسبناها: على هالتقدير، حد الميثيل يوجينول لحاله يعني إن الزيت ما يتعدى قرابة 1.1٪ من العطر الجاهز، وحدود الميثيل يوجينول الأوروبية تحت أشد، والحساب الفعلي على شهادة تحليل الدفعة. والليمونين واللينالول لهم شرط نقاوة: البيروكسيد (علامة الأكسدة) أقل من 20 ملي مول في اللتر. [10] ورسالة IFRA في 31 أغسطس 2026 تذكر أسيتات الجيرانيل وأسيتات اللينالول ضمن المعايير الجاية في التعديل 52. [13]\nالاتحاد الأوروبي: ما لقينا زيت الآس باسمه في اللائحة. والميثيل يوجينول له حد: 0.01٪ في العطر، و0.004٪ في ماء التواليت، و0.002٪ في الكريم المعطّر، و0.0002٪ في باقي المنتجات اللي تبقى على البشرة، و0.001٪ في اللي ينغسل. والبينين والليمونين واللينالول وأسيتات اللينالول وأسيتات الجيرانيل والجيرانيول والتيربينيول والكارفون لازم تنكتب على العبوة إذا زادت المادة عن 0.001٪ في منتج يبقى على البشرة أو 0.01٪ في منتج ينغسل. والبيروكسيد في البينين أقل من 10 ملي مول في اللتر، وفي الليمونين أقل من 20. [11]\nالسعودية: ما لقينا زيت الآس باسمه في قائمة المواد المقيّدة عند هيئة الغذاء والدواء، ولقينا فيها الميثيل يوجينول والبينين والليمونين واللينالول وأسيتات اللينالول والجيرانيول وأسيتات الجيرانيل والتيربينيول والكارفون. [12]",
+  "These ratings are for pure, concentrated myrtle oil, not for a leaf you rub between your fingers. ScenTree says the pure oil irritates skin and eyes and may cause an allergy, may kill if swallowed and drawn into the airways, and is suspected of causing cancer and genetic defects. [2]\nHazard statements for the concentrated oil on ScenTree: flammable liquid and vapour (H226), may be fatal if swallowed and enters airways (H304), causes skin irritation (H315), may cause an allergic skin reaction (H317), causes serious eye irritation (H319), suspected of causing genetic defects (H341), suspected of causing cancer (H351), toxic to aquatic life with long lasting effects (H411). [2]\nIFRA: we found no standard for myrtle oil itself, by name or number, in the 51st Amendment. But it contains compounds with limits, each a share of the finished perfume sprayed on the skin (category 4): methyl eugenol 0.011%, estragole 0.014%, geraniol 4.7%, carvone 0.59%. [10] ScenTree puts methyl eugenol at 1% of the oil itself, estragole at 0.1%, geraniol at 0.4% and carvone at 0.2%. [2] Our own sum: on that estimate, the methyl eugenol limit alone caps the oil at about 1.1% of the finished perfume; the EU methyl eugenol limits below are stricter, and the real sum rests on the analysis certificate of the batch. Limonene and linalool have a purity condition: peroxides (a sign of oxidation) below 20 millimoles per litre. [10] IFRA's letter of 31 August 2026 names geranyl acetate and linalyl acetate among the standards coming with the 52nd Amendment. [13]\nEuropean Union: we did not find myrtle oil by name in the regulation. Methyl eugenol has limits: 0.01% in fine fragrance, 0.004% in eau de toilette, 0.002% in fragrance cream, 0.0002% in other leave-on products and 0.001% in rinse-off products. Pinene, limonene, linalool, linalyl acetate, geranyl acetate, geraniol, terpineol and carvone must be named on the pack when the substance exceeds 0.001% in leave-on products or 0.01% in rinse-off products. Peroxides must stay below 10 millimoles per litre in pinene and below 20 in limonene. [11]\nSaudi Arabia: we did not find myrtle oil by name in the Food and Drug Authority's list of restricted substances; we found methyl eugenol, pinene, limonene, linalool, linalyl acetate, geraniol, geranyl acetate, terpineol and carvone in it. [12]"
+ ]
+}
