@@ -1,0 +1,103 @@
+{
+ "id": "blue-lotus",
+ "src": [
+  [
+   "Bois de Jasmin (Victoria Frolova, perfume writer), 2005: lotus and water lily notes",
+   "https://boisdejasmin.com/2005/06/note_of_the_wee_2.html"
+  ],
+  [
+   "Premiere Peau (perfume house), glossary: Blue Lilies",
+   "https://premierepeau.com/pages/glossary-terms/blue-lilies"
+  ],
+  [
+   "Dosoky et al. (2023), study by dōTERRA, an oils company: blue lotus extracts and 11 market products, Molecules 28, 7014",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609367/"
+  ],
+  [
+   "Wu et al. (2025), aroma of three blue lotus products, LWT 229, 118193",
+   "https://www.sciencedirect.com/science/article/pii/S0023643825008771"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "مُطلَق الزهرة، يعني خلاصتها المركزة المستخرجة بالمذيب",
+  "Flower absolute, the concentrated extract made with a solvent"
+ ],
+ "layers": {
+  "top": [
+   "نفّاذة شوي وناشفة مثل ورق الخريف. هذا وصف كاتبة العطور فيكتوريا فرولوفا لعينة اسمها Blue Lotus، ويمكن تكون من زهرة ثانية: ذكرتها ضمن كلامها عن اللوتس Nelumbo nucifera. [1]",
+   "Slightly pungent and crisp, like autumn leaves. This is the perfume writer Victoria Frolova on a sample called Blue Lotus, and it may be another flower: she discusses it in her section on the lotus Nelumbo nucifera. [1]"
+  ],
+  "heart": [
+   "عينة فرولوفا تصير خفيفة وصافية، وفيها زهر هادي ويمكن لمسة خضرا. [1] ودار العطور Premiere Peau توصف المُطلَق بعد كم ساعة: زهر بودري، ومعه فاكهة مثل الخوخ والمشمش، وريحة زهر الليلك. [2]",
+   "Frolova's sample turns light and clear, with a subtle floral note and perhaps a green touch. [1] The perfume house Premiere Peau describes the absolute after a few hours: a powdery floral with stone fruit, such as peach and apricot, and lilac. [2]"
+  ],
+  "base": null
+ },
+ "lasting": [
+  "فرولوفا تقول عن عينتها إنها خفيفة لكنها تقعد، وما تعطي عدد ساعات. [1]",
+  "Frolova found her sample light yet tenacious, but gives no number of hours. [1]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "البيتا أيونون",
+    "beta-Ionone"
+   ],
+   "f": "C13H20O",
+   "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "d": [
+    "ريحتها خشب وزهر ناشف. في دراسة حسبت قوة ريحة كل مادة في خلاصة الزهرة الشمعية وزيتها وماء تقطيرها، كانت أقوى وحدة في الجزء اللي قدرنا نقراه. [4]",
+    "It smells woody, dry and floral. A study calculated the smell strength of each compound in the flower's waxy extract, distilled oil and distillation water; this was the strongest in the part we could read. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 141.8,184.2 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 105.3,153.7 L 113.5,106.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 98.9,148.4 L 105.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 113.5,106.7 L 76.9,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 76.9,76.2 L 32.2,92.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 32.2,92.6 L 24.0,139.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 24.0,139.5 L 60.5,170.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-3 atom-7' d='M 76.9,76.2 L 53.0,35.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-3 atom-8' d='M 76.9,76.2 L 113.4,45.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-2 atom-9' d='M 113.5,106.7 L 158.2,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 158.2,90.4 L 194.7,120.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 156.8,98.5 L 190.1,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 194.7,120.9 L 239.5,104.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 242.6,107.2 L 249.7,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 235.6,106.0 L 242.6,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 239.5,104.6 L 276.0,135.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-6 atom-1' d='M 60.5,170.0 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 34.4,91.7 L 32.2,92.6 L 31.8,94.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.4,137.1 L 24.0,139.5 L 25.8,141.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.7,168.5 L 60.5,170.0 L 62.8,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.0,91.2 L 158.2,90.4 L 160.0,91.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 192.9,119.4 L 194.7,120.9 L 197.0,120.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.2,105.4 L 239.5,104.6 L 241.3,106.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 241.5 57.7\nQ 241.5 54.4, 243.1 52.6\nQ 244.7 50.8, 247.6 50.8\nQ 250.6 50.8, 252.2 52.6\nQ 253.8 54.4, 253.8 57.7\nQ 253.8 60.9, 252.2 62.8\nQ 250.6 64.7, 247.6 64.7\nQ 244.7 64.7, 243.1 62.8\nQ 241.5 61.0, 241.5 57.7\nM 247.6 63.1\nQ 249.7 63.1, 250.8 61.8\nQ 251.9 60.4, 251.9 57.7\nQ 251.9 55.0, 250.8 53.7\nQ 249.7 52.3, 247.6 52.3\nQ 245.6 52.3, 244.5 53.7\nQ 243.4 55.0, 243.4 57.7\nQ 243.4 60.4, 244.5 61.8\nQ 245.6 63.1, 247.6 63.1\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "كحول البنزيل",
+    "Benzyl alcohol"
+   ],
+   "f": "C7H8O",
+   "smiles": "OCc1ccccc1",
+   "d": [
+    "قرابة 10.46٪ من المُطلَق، في متوسط 3 عينات. [3] الرقم يقيس الكمية، مو قوة الريحة.",
+    "About 10.46% of the absolute, averaged over 3 samples. [3] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 76.8,103.6 L 103.1,132.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 103.1,132.0 L 152.9,120.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 152.9,120.8 L 187.5,158.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 161.5,118.9 L 190.1,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 187.5,158.3 L 237.2,147.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 237.2,147.1 L 252.4,98.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 231.2,140.6 L 243.8,100.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 252.4,98.4 L 217.8,60.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 217.8,60.9 L 168.0,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 215.2,69.3 L 174.0,78.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-2' d='M 168.0,72.1 L 152.9,120.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 101.8,130.6 L 103.1,132.0 L 105.6,131.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.7,156.4 L 187.5,158.3 L 189.9,157.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 234.7,147.6 L 237.2,147.1 L 238.0,144.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.6,100.8 L 252.4,98.4 L 250.6,96.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 219.5,62.8 L 217.8,60.9 L 215.3,61.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 170.5,71.6 L 168.0,72.1 L 167.3,74.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 47.6 87.4\nL 49.6 87.4\nL 49.6 93.6\nL 57.0 93.6\nL 57.0 87.4\nL 58.9 87.4\nL 58.9 101.9\nL 57.0 101.9\nL 57.0 95.2\nL 49.6 95.2\nL 49.6 101.9\nL 47.6 101.9\nL 47.6 87.4\n' fill='currentColor'/>\n<path class='atom-0' d='M 61.9 94.6\nQ 61.9 91.1, 63.6 89.2\nQ 65.3 87.3, 68.5 87.3\nQ 71.7 87.3, 73.4 89.2\nQ 75.2 91.1, 75.2 94.6\nQ 75.2 98.1, 73.4 100.1\nQ 71.7 102.1, 68.5 102.1\nQ 65.3 102.1, 63.6 100.1\nQ 61.9 98.1, 61.9 94.6\nM 68.5 100.5\nQ 70.7 100.5, 71.9 99.0\nQ 73.1 97.5, 73.1 94.6\nQ 73.1 91.8, 71.9 90.3\nQ 70.7 88.9, 68.5 88.9\nQ 66.3 88.9, 65.1 90.3\nQ 63.9 91.7, 63.9 94.6\nQ 63.9 97.5, 65.1 99.0\nQ 66.3 100.5, 68.5 100.5\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "6,9-هبتاديكادايين",
+    "6,9-Heptadecadiene"
+   ],
+   "f": "C17H32",
+   "smiles": null,
+   "d": [
+    "الأكثر كمية في المُطلَق: 11.50٪ في المتوسط. [3] الرقم يقيس الكمية بعد. وما رسمنا الجزيء لأن المصدر ما يحدد شكله بالضبط.",
+    "The most abundant in the absolute: 11.50% on average. [3] This too measures quantity. We have not drawn it, as the source does not state its exact shape."
+   ],
+   "svg": ""
+  }
+ ],
+ "molnote": [
+  "هل البيتا أيونون موجودة في المُطلَق نفسه؟ ما نقدر نجزم: دراسة 2025 لقتها في الخلاصة والزيت وماء التقطير، [4] وجدول المُطلَق في دراسة 2023 ما يذكرها. [3]",
+  "Is beta-ionone in the absolute itself? We cannot say for sure: a 2025 study found it in the waxy extract, oil and distillation water, [4] while the absolute's table in a 2023 study does not list it. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل بس، مو شرب الزهرة ولا تدخينها. والمُطلَق فيه مادتين عليها حدود في العطور، والتفاصيل تحت لصنّاع العطور. [3] [5]\nاللوتس الأزرق ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن في المُطلَق كحول البنزيل، قرابة 10.46٪، وكحول الأنيسيل، قرابة 0.91٪، في متوسط 3 عينات. [3]\nأعلى حد تسمح فيه IFRA في العطور الجاهزة مثل البارفان وأو دو تواليت، وتسميها الفئة 4: كحول البنزيل 2.5٪، وكحول الأنيسيل 0.21٪. هالحد من العطر كله، مو من المُطلَق. [5]\nوالاتحاد الأوروبي يلزم بذكر المادتين في قائمة المكونات إذا زادت أي وحدة منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [6]\nوالمادتين في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [7]",
+  "These lines concern perfume and cosmetics only, not drinking or smoking the flower. The absolute contains two compounds that have limits in perfume; the details below are for perfume makers. [3] [5]\nWe did not find blue lotus by name in the IFRA Standards, 51st Amendment. The absolute does contain benzyl alcohol, about 10.46%, and anisyl alcohol, about 0.91%, averaged over 3 samples. [3]\nThe highest level IFRA allows in finished fine fragrance such as parfum and eau de toilette, which it calls category 4, is 2.5% for benzyl alcohol and 0.21% for anisyl alcohol. This is a share of the whole perfume, not of the absolute. [5]\nThe EU requires both to be named in the ingredients list when either exceeds 0.001% in leave-on products or 0.01% in rinse-off products. [6]\nBoth are on the Saudi Food and Drug Authority's list of restricted substances. [7]"
+ ]
+}

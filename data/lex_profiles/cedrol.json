@@ -1,0 +1,106 @@
+{
+ "id": "cedrol",
+ "src": [
+  [
+   "ScenTree (perfumery database): Cedrol",
+   "https://www.scentree.co/en/Cedrol.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Chemicals (1969), entry 598: Cedrol",
+   "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+  ],
+  [
+   "Anonis (2001), Woody Notes in Perfumery: Cedarwood and Cedarwood Derivatives, Part I, Perfumer & Flavorist 26",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/07/pf.PF_26_03_038_05.pdf"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Virginia Cedarwood Oil",
+   "https://arctanderonline.com/material/ARC-0097"
+  ],
+  [
+   "PerfumersWorld (seller): Cedrol",
+   "https://www.perfumersworld.com/view.php?pro_id=1WW01281"
+  ],
+  [
+   "Fraterworks (seller): Cedrol Crystals",
+   "https://fraterworks.com/products/cedrol-crystas"
+  ],
+  [
+   "Première Peau (perfume house), Arabic glossary: Cedrol",
+   "https://premierepeau.com/ar/pages/glossary-terms/cedrol"
+  ],
+  [
+   "Vigon (seller): Cedrol Crystals",
+   "https://www.vigon.com/product/cedrol-crystals/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA: 52nd Amendment, end of consultation letter (31 August 2026)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: lists of prohibited and restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Ma and others (2023), aroma of white tea by GC-olfactometry, Journal of the Science of Food and Agriculture",
+   "https://doi.org/10.1002/jsfa.12798"
+  ]
+ ],
+ "form": [
+  "المادة نفسها مثل ما تنباع لصنّاع العطور: بلورات بيضا، أو سائل ثقيل أقل نقاوة",
+  "The material as sold to perfumers: white crystals, or a thicker, less pure liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "يطوّل كثير على ورقة الشم، وعلى الجلد ما لقينا رقم. الأرقام اللي لقيناها تختلف: متجر PerfumersWorld يكتب 160 ساعة، [5] ومتجر Fraterworks أكثر من 400 ساعة، [6] ودار العطور Première Peau تكتب 400 ساعة وهو مخفف إلى 20٪. [7]",
+  "It lasts very long on a smelling strip; for skin we found no figure. The figures we found differ: the shop PerfumersWorld gives 160 hours, [5] the shop Fraterworks more than 400, [6] and the perfume house Première Peau 400 hours for a 20% dilution. [7]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "السيدرول",
+    "Cedrol"
+   ],
+   "f": "C15H26O",
+   "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+   "d": [
+    "الكلام هنا عن المادة لحالها. ScenTree توصف أثرها في العطر بأنه خشب ناشف وفيه رماد ونشارة. [1] وصانعة العطور دانوتي أنونيس وصفت بلورات نقاوتها 90٪ أو أكثر بأنها أرز وصندل بحلاوة بلسمية، والبلسم راتنج شجر ريحته دافية. [3] وأركتاندر، خبير مواد عطرية، قال إن ريحة النقي شبه معدومة. [2]",
+    "This is the material itself. ScenTree describes its effect in perfume as dry wood with ash and sawdust. [1] The perfumer Danute Anonis described crystals of 90% purity or more as cedar and sandalwood with a balsamic sweetness; balsams are warm-smelling tree resins. [3] Arctander, an expert on perfume materials, said the pure form has almost no smell. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-1 atom-0' d='M 233.7,63.4 L 234.2,63.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 234.1,59.6 L 235.2,59.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 234.6,55.8 L 236.3,56.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 235.1,52.0 L 237.3,52.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 235.6,48.2 L 238.3,48.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 236.0,44.3 L 239.3,45.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 236.5,40.5 L 240.3,41.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 237.0,36.7 L 241.3,37.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 237.4,32.9 L 242.4,33.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 237.9,29.1 L 243.4,30.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 238.4,25.2 L 244.4,26.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 238.8,21.4 L 245.4,22.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-1 atom-0' d='M 239.3,17.6 L 246.4,19.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 233.2,67.3 L 267.1,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 267.1,103.9 L 242.8,147.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 242.8,147.4 L 193.9,137.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 193.9,137.8 L 187.9,88.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 187.9,88.2 L 166.9,42.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 166.9,42.9 L 117.2,38.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 117.2,38.4 L 88.5,79.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 88.5,79.2 L 109.5,124.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 109.5,124.5 L 163.2,129.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 109.5,124.5 L 148.6,158.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 148.6,158.7 L 174.1,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 148.6,158.7 L 108.6,188.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-14' d='M 88.5,79.2 L 49.6,110.7 L 45.5,104.8 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-14 atom-8 atom-15' d='M 88.5,79.2 L 61.4,52.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-5 atom-1' d='M 187.9,88.2 L 233.2,67.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-11 atom-4' d='M 148.6,158.7 L 193.9,137.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-5 atom-10' d='M 187.9,88.2 L 163.2,129.4 L 154.8,128.6 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-18 atom-4 atom-16' d='M 194.9,141.5 L 193.7,141.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-4 atom-16' d='M 196.0,145.2 L 193.6,145.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-4 atom-16' d='M 197.0,149.0 L 193.4,149.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-4 atom-16' d='M 198.1,152.7 L 193.3,153.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-4 atom-16' d='M 199.1,156.4 L 193.1,157.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-4 atom-16' d='M 200.2,160.1 L 193.0,161.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-19 atom-9 atom-17' d='M 109.5,124.5 L 93.7,140.9 L 89.4,135.1 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 234.9,69.1 L 233.2,67.3 L 230.9,68.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 265.4,102.0 L 267.1,103.9 L 265.9,106.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.0,145.3 L 242.8,147.4 L 240.4,147.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.0,45.2 L 166.9,42.9 L 164.5,42.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 119.7,38.7 L 117.2,38.4 L 115.8,40.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 32.9 36.9\nL 34.8 36.9\nL 34.8 42.9\nL 42.0 42.9\nL 42.0 36.9\nL 43.9 36.9\nL 43.9 51.0\nL 42.0 51.0\nL 42.0 44.5\nL 34.8 44.5\nL 34.8 51.0\nL 32.9 51.0\nL 32.9 36.9\n' fill='currentColor'/>\n<path class='atom-15' d='M 46.8 43.9\nQ 46.8 40.5, 48.5 38.6\nQ 50.2 36.7, 53.3 36.7\nQ 56.4 36.7, 58.1 38.6\nQ 59.8 40.5, 59.8 43.9\nQ 59.8 47.3, 58.1 49.3\nQ 56.4 51.2, 53.3 51.2\nQ 50.2 51.2, 48.5 49.3\nQ 46.8 47.3, 46.8 43.9\nM 53.3 49.6\nQ 55.5 49.6, 56.6 48.2\nQ 57.8 46.7, 57.8 43.9\nQ 57.8 41.1, 56.6 39.7\nQ 55.5 38.3, 53.3 38.3\nQ 51.2 38.3, 50.0 39.7\nQ 48.8 41.1, 48.8 43.9\nQ 48.8 46.8, 50.0 48.2\nQ 51.2 49.6, 53.3 49.6\n' fill='currentColor'/>\n<path class='atom-16' d='M 192.3 163.8\nL 194.2 163.8\nL 194.2 169.8\nL 201.4 169.8\nL 201.4 163.8\nL 203.3 163.8\nL 203.3 177.9\nL 201.4 177.9\nL 201.4 171.4\nL 194.2 171.4\nL 194.2 177.9\nL 192.3 177.9\nL 192.3 163.8\n' fill='currentColor'/>\n<path class='atom-17' d='M 77.3 137.4\nL 79.2 137.4\nL 79.2 143.4\nL 86.4 143.4\nL 86.4 137.4\nL 88.4 137.4\nL 88.4 151.6\nL 86.4 151.6\nL 86.4 145.0\nL 79.2 145.0\nL 79.2 151.6\nL 77.3 151.6\nL 77.3 137.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ليش تختلف الأوصاف؟ السبب النقاوة: الأنواع الأقل نقاوة ريحتها أحلى وأكثر بلسمية، حسب أركتاندر. [2] وذكر إن شركة شيميل القديمة قالت إن النقي تمامًا ما له ريحة. [4] ومع هذا الأنف يلقطه: دراسة من 2023 لقت إنه من المواد اللي تميّز ريحة الشاي الأبيض الجديد عن المعتّق. [13]",
+  "Why do the descriptions differ? Purity: the less pure grades smell sweeter and more balsamic, according to Arctander. [2] He also quoted the old firm Schimmel as saying a perfectly pure one is odourless. [4] Yet the nose can pick it up: a 2023 study found it among the materials that set the aroma of new white tea apart from aged. [13]"
+ ],
+ "price": {
+  "fig": "$295",
+  "unit": [
+   "لعبوة كيلو، السعر المعلن",
+   "for a 1 kg pack, list price"
+  ],
+  "basis": [
+   "سعر بلورات السيدرول عند Vigon في أمريكا، بالدولار. ما ذكروا الضريبة، ويقولون إن السعر ممكن يتغير والتوفر مو مضمون. هذا سعر المادة، مو سعر عطر. [8]",
+   "Cedrol crystals at Vigon in the US, in dollars. Tax is not stated, and they say the price may change and availability is not guaranteed. This is the price of the material, not of a perfume. [8]"
+  ],
+  "trade": [
+   "السعر ينزل كثير مع الكمية: 54 دولار للكيلو إذا كانت العبوة 20 كيلو. [8]",
+   "The price drops sharply with quantity: $54 per kilo in a 20 kg pack. [8]"
+  ],
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. إلى اليوم ما لقينا للسيدرول حد عند IFRA، بس يجهّزون له معيار جديد يقيّده، لاحتمال إنه يحسس الجلد. [9] [10]\nدوّرنا عليه باسمه وبرقمه في التعديل الحالي، رقم 51، وما لقيناه. [9] وفي رسالة IFRA بتاريخ 31 أغسطس 2026 اسمه في قائمة المعايير الجديدة المتوقعة مع التعديل 52، والرسالة ما قالت كم الحد. والتعديل متوقع في يناير 2027. [10]\nوما لقيناه في لائحة أوروبا 1223/2009، [11] ولا في قوائم هيئة الغذاء والدواء السعودية اللي قريناها في 22 ديسمبر 2026، وفيها 3 صفحات ما قدرنا نفتحها. [12]\nعن المادة المركّزة: ScenTree تكتب إنها سامة للكائنات اللي تعيش في الموية، وضررها يطوّل (رمز الخطر H411). [1]",
+  "These lines concern perfume and cosmetics. IFRA sets no limit on cedrol today that we could find, but it is preparing a new standard to restrict it, because it may sensitise the skin. [9] [10]\nWe searched by name and number in the current amendment, the 51st, and did not find it. [9] An IFRA letter of 31 August 2026 lists it among the new standards expected with the 52nd Amendment, without stating the limit. The amendment is expected in January 2027. [10]\nWe did not find it in EU Regulation 1223/2009, [11] nor in the Saudi Food and Drug Authority lists as we read them on 22 December 2026, where 3 pages would not open. [12]\nOn the concentrated material: ScenTree lists it as toxic to aquatic life with long-lasting effects (H411). [1]"
+ ]
+}

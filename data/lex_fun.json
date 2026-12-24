@@ -6540,5 +6540,702 @@
     "key": "car_arc"
    }
   ]
+ },
+ "benzaldehyde": {
+  "hook": [
+   "ريحة اللوز المر ما تطلع من النواة إلا إذا انطحنت وتبللت.",
+   "The bitter almond smell leaves the kernel only when it is crushed and wet.",
+   "bnz_th"
+  ],
+  "near": [
+   "قرّب حلا المرزبان من خشمك: هذي أوضح صورة لريحة البنزالدهيد.",
+   "Bring marzipan to your nose: it is the clearest picture of benzaldehyde.",
+   "bnz_ac"
+  ],
+  "myth": [
+   "تحسب زيت اللوز المر الطبيعي من اللوز؟ أغلبه من نوى ثانية، مثل المشمش.",
+   "Think natural bitter almond oil comes from almonds? Most is made from other kernels, such as apricot.",
+   "bnz_ar"
+  ],
+  "clues": [
+   [
+    "النحل ينزل تحت إذا حطوني فوق الخلية",
+    "Bees move down when I am set on top of the hive",
+    "bnz_br"
+   ],
+   [
+    "إذا لمسني الهوا طلعت حولي بلورات",
+    "When air touches me, crystals form around me",
+    "bnz_ar"
+   ],
+   [
+    "ريحتي لوز مر، وتلقاني في المرزبان",
+    "I smell of bitter almond, and marzipan holds me",
+    "bnz_ac"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "heliotropin",
+    "why": [
+     "البنزالدهيد يطير بسرعة، والهيليوتروبين يكمّل نوتة اللوز بنعومة البودرة والفانيلا",
+     "Benzaldehyde leaves quickly; heliotropin carries on the almond note, powdery and vanilla-like"
+    ],
+    "key": "bnz_de"
+   },
+   {
+    "id": "tonka",
+    "why": [
+     "التونكا تزيد نوتة اللوز لمسة بلسمية وفانيلا",
+     "Tonka adds a balsamic, vanilla touch to the almond note"
+    ],
+    "key": "bnz_de"
+   }
+  ]
+ },
+ "blue-lotus": {
+  "hook": [
+   "باحثين في شركة زيوت شروا من النت 11 منتج «لوتس أزرق»، ولا واحد ريحته مثل الأصلي.",
+   "Researchers at an oils company bought 11 “blue lotus” products online, and not one smelled like the real thing.",
+   "bl_dos"
+  ],
+  "near": [
+   "إذا لقيت «لوتس» في وصف عطرك، فكثير ما تكون نوتة مركّبة، مو خلاصة الزهرة.",
+   "If your perfume's description says “lotus”, it is often a composed note, not the flower's extract.",
+   "bl_boj"
+  ],
+  "myth": [
+   "تحسب اللوتس الأزرق لوتس؟ اسمه كذا بس، وهو زنبق ماء.",
+   "Think blue lotus is a lotus? Only by name: it is a water lily.",
+   "bl_dos"
+  ],
+  "clues": [
+   [
+    "ريحتي زهر وفاكهة، وفيها تين وريحة جلد",
+    "I smell of flowers and fruit, with fig and leather",
+    "bl_dos"
+   ],
+   [
+    "أفتح الضحى وأقفل العصر، وبيتي الماء",
+    "I open mid-morning and close in the afternoon, and I live in water",
+    "bl_dos"
+   ],
+   [
+    "بتلاتي في طوق زهر من زمن توت عنخ آمون",
+    "My petals are in a flower collar from Tutankhamun's time",
+    "bl_met"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "دار Premiere Peau تقول إن نوتة زنبق الماء تركب مع البرغموت",
+     "The house Premiere Peau says the water lily note goes well with bergamot"
+    ],
+    "key": "bl_pp"
+   },
+   {
+    "id": "neroli",
+    "why": [
+     "ونفس الدار تذكر معها النيرولي",
+     "The same house also names neroli beside it"
+    ],
+    "key": "bl_pp"
+   }
+  ]
+ },
+ "methyl-salicylate": {
+  "hook": [
+   "حبة الحلاوة بطعم الونترجرين تلمع إذا انكسرت في الظلام.",
+   "Candy flavoured with wintergreen flashes when it breaks in the dark.",
+   "ms_light"
+  ],
+  "near": [
+   "شم علبة مرهم عضلات مسكّن، ودوّر Methyl Salicylate في المكونات.",
+   "Smell a pack of pain-relief muscle balm, and look for Methyl Salicylate in the ingredients.",
+   "ms_clark"
+  ],
+  "myth": [
+   "تحسب زيتها من النعناع؟ لا، نبتته المشهورة مو نعناع أصلًا.",
+   "Think its oil comes from mint? No, its best-known plant is not a mint at all.",
+   "ms_wiki"
+  ],
+  "clues": [
+   [
+    "النبتة تطلقني في الهوا إذا هاجمها المنّ",
+    "A plant releases me into the air when aphids attack",
+    "ms_nature"
+   ],
+   [
+    "أذكّر كثير من الأمريكان بالعلك، وكثير من البريطانيين بالدوا",
+    "I remind many Americans of gum and many Britons of medicine",
+    "ms_herz"
+   ],
+   [
+    "ريحتي في مراهم العضلات المسكّنة",
+    "My smell is in pain-relief muscle balms",
+    "ms_clark"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "tuberose",
+    "why": [
+     "أثر بسيط منها ممكن يخلي التوبيروز أقرب للطبيعة",
+     "A trace of it can bring tuberose closer to nature"
+    ],
+    "key": "ms_arc"
+   },
+   {
+    "id": "ylang",
+    "why": [
+     "ممكن تعطي الإيلنغ لمسة طبيعية",
+     "It can lend ylang-ylang a natural touch"
+    ],
+    "key": "ms_arc"
+   }
+  ]
+ },
+ "boronia": {
+  "hook": [
+   "70٪ من المواد الطيارة في خلاصة هالزهرة تجي من نتوء صغير في وسطها، مو من بتلاتها.",
+   "70% of the volatile compounds in this flower's extract come from a small knob at its centre, not its petals.",
+   "bor_org"
+  ],
+  "near": [
+   "في نكهة الكشمش الأسود المصنّعة: كتاب من 1960 يقول إن المطلق يدخل في تركيبها.",
+   "In artificial blackcurrant flavour: a book of 1960 says the absolute goes into making it.",
+   "bor_arc"
+  ],
+  "myth": [
+   "تحسب إن كل الناس يشمونها؟ مقدم برامج الحدايق دون بيرك يقول إن ناس كثير ما يشمونها أبد.",
+   "Think everyone can smell it? Gardening presenter Don Burke says a good many people cannot smell it at all.",
+   "bor_bur"
+  ],
+  "clues": [
+   [
+    "اسمي العلمي معناه «ميسم كبير»، ومنه أغلب المواد الطيارة في خلاصتي",
+    "My scientific name means \"large stigma\", and it supplies most of the volatiles in my extract",
+    "bor_org"
+   ],
+   [
+    "أحتاج 12.5 مليون زهرة عشان أطلّع كيلو واحد",
+    "It takes 12.5 million of my flowers to make one kilo",
+    "bor_rac"
+   ],
+   [
+    "زهرتي كوب صغير، بني من برا وأصفر من داخل",
+    "My flower is a small cup, brown outside and yellow inside",
+    "bor_anbg"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "أركتاندر يذكره من المواد اللي تمشي مع مطلق البورونيا",
+     "Arctander lists it among the materials that blend well with boronia absolute"
+    ],
+    "key": "bor_arc"
+   },
+   {
+    "id": "sandal",
+    "why": [
+     "أركتاندر يذكره من المواد اللي تمشي مع مطلق البورونيا",
+     "Arctander lists it among the materials that blend well with boronia absolute"
+    ],
+    "key": "bor_arc"
+   }
+  ]
+ },
+ "indole": {
+  "hook": [
+   "نفس المادة موجودة في زيت الياسمين وفي براز الإنسان، والتركيز يقلب ريحتها.",
+   "The same compound is in jasmine oil and in human faeces, and concentration flips its smell.",
+   "ind_rsc"
+  ],
+  "near": [
+   "قرّب زهرة فل من خشمك: الإندول من المواد الرئيسية في ريحة خلاصتها.",
+   "Bring a sambac flower to your nose: indole is one of the main materials in the scent of its extract.",
+   "ind_eg"
+  ],
+  "myth": [
+   "تحسب إندول العطور كله من الياسمين؟ أغلبه ينعزل من قطران الفحم.",
+   "Think all perfumery indole comes from jasmine? Most of it is isolated from coal tar.",
+   "ind_cg"
+  ],
+  "clues": [
+   [
+    "كم قشرة مني ممكن تعكّر ريحة مختبر أسابيع",
+    "A few flakes of me may trouble a laboratory for weeks",
+    "ind_ar"
+   ],
+   [
+    "اسمي مأخوذ من صبغة زرقا",
+    "My name is taken from a blue dye",
+    "ind_dk"
+   ],
+   [
+    "في الياسمين أنا زهر، ومركّز أنفّر الناس",
+    "In jasmine I am floral; concentrated, I drive people away",
+    "ind_rsc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "benzyl-acetate",
+    "why": [
+     "يحطونهم مع بعض كثير في ريحة الزهور، والإندول أقل بكثير: قرابة 5 غرام لكل كيلو من أسيتات البنزيل، حسب رقم من 1995 لصناعة العطور والنكهات.",
+     "They are often used together in floral scents, with far less indole: about 5 grams for every kilo of benzyl acetate, by a 1995 figure for the flavour and fragrance industry."
+    ],
+    "key": "ind_cl"
+   }
+  ]
+ },
+ "linden": {
+  "hook": [
+   "في دراسة وحدة، زهر الزيزفون المقطوف ما طلعت ريحته مثل اللي على الشجرة. حتى أكثر مادة فيه تغيرت.",
+   "In one study, picked linden flowers did not give the same scent as those on the tree. Even the leading compound was a different one.",
+   "lin_buc"
+  ],
+  "near": [
+   "افتح علبة شاي زيزفون وشمها قبل ما تصب الموية. هذا هو الزهر نفسه، بس مجفف.",
+   "Open a box of linden tea and smell it before you pour the water. It is the same flower, dried.",
+   "lin_pp"
+  ],
+  "myth": [
+   "تحسب lime blossom زهر ليمون؟ لا، lime عند البريطانيين اسم شجرة الزيزفون.",
+   "Think lime blossom is a citrus flower? No, lime is the British name for the linden tree.",
+   "lin_pp"
+  ],
+  "clues": [
+   [
+    "في عسلي مادة أخذت اسمها من شجرتي",
+    "My honey holds a compound named after my tree",
+    "lin_bla"
+   ],
+   [
+    "عسل وخضرة، وخفيف مثل الهوا",
+    "Honey and greenery, light as air",
+    "lin_pro"
+   ],
+   [
+    "شجرتي في العنوان الفرنسي لرواية ماجدولين",
+    "My tree is in the French title of Magdoulin",
+    "lin_ara"
+   ]
+  ],
+  "pair": null
+ },
+ "jasmone-cis": {
+  "hook": [
+   "في الشاي وزيت النعناع وحدة من المواد اللي في ريحة الياسمين.",
+   "Tea and mint oil hold one of the compounds of jasmine scent.",
+   "jac_rf"
+  ],
+  "near": [
+   "افرك ورقة نعناع أو قرّب كاسة شاي: السيس جاسمون لقوه في الشاي وفي زيوت النعناع.",
+   "Rub a mint leaf or bring a glass of tea close: cis-jasmone has been found in tea and in mint oils.",
+   "jac_rf"
+  ],
+  "myth": [
+   "تحسبه يطلع ريحة ياسمين من القارورة؟ المركّز يذكّر ببذور الكرفس.",
+   "Think it smells of jasmine straight from the bottle? Undiluted, it recalls celery seed.",
+   "jac_ar"
+  ],
+  "clues": [
+   [
+    "توأمي ريحته تراب وفطر",
+    "My twin smells of earth and mushroom",
+    "jac_st"
+   ],
+   [
+    "ناس يشمون فيني خبز، وناس كرفس",
+    "Some people smell bread in me, some celery",
+    "jac_ar"
+   ],
+   [
+    "خففني تحت 1٪ ويطلع الزهر",
+    "Dilute me below 1% and the flower comes out",
+    "jac_ar"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "hedione",
+    "why": [
+     "يسند الهيديون ويعطي ريحة الياسمين عمق وقوة، حسب ScenTree.",
+     "It supports Hedione and gives jasmine notes depth and power, says ScenTree."
+    ],
+    "key": "jac_st"
+   },
+   {
+    "id": "tuberose",
+    "why": [
+     "يستخدمونه في ريحة التوبيروز، حسب ScenTree.",
+     "It is used in tuberose scents, says ScenTree."
+    ],
+    "key": "jac_st"
+   }
+  ]
+ },
+ "farnesol": {
+  "hook": [
+   "فيه مادة عطر ريحتها ضعيفة لدرجة إنهم قالوا عنها شبه بدون ريحة، ولما تتبخر على مهل يطلع منها زهر.",
+   "One perfume material is so faint it was called almost odourless, yet a floral smell appears as it slowly evaporates.",
+   "frn_par"
+  ],
+  "near": [
+   "موجود في خلاصة زهر النارنج وخلاصة زهر الفرانجيباني، يعني يمكن مر على أنفك من قبل.",
+   "It is found in the extracts of bitter orange flower and frangipani, so it may have passed your nose before.",
+   "frn_st"
+  ],
+  "myth": [
+   "تحسب إن مواد الزهور ما تطلع إلا من الزهور؟ الفارنيسول لقوه في غدة على وجه الفيل.",
+   "Think flower materials come only from flowers? Farnesol was found in a gland on an elephant's face.",
+   "frn_e82"
+  ],
+  "clues": [
+   [
+    "إذا لقى النحل الطنّان أكل، نشر ريحتي في عشه",
+    "Bumblebees spread me in the nest when they find food",
+    "frn_bee"
+   ],
+   [
+    "شبه بدون ريحة، لين أتبخر",
+    "I have almost no smell until I evaporate",
+    "frn_par"
+   ],
+   [
+    "اسمي جاي من شجرة من أسمائها الفتنة",
+    "My name comes from a tree also called al-fitna",
+    "frn_dic"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "frangipani",
+    "why": [
+     "حطّه أركادي بويش كامبس في خلطة فرانجيباني من تركيبه",
+     "Arcadi Boix Camps used it in a frangipani blend of his own"
+    ],
+    "key": "frn_bc"
+   }
+  ]
+ },
+ "nerolidol": {
+  "hook": [
+   "ورق شاي الأولونغ إذا تخدّش يطلع ريحة زهر، ومنها مادة يحطونها في العطور.",
+   "Bruised oolong tea leaves give off a floral smell, and part of it is a perfume material.",
+   "ner_te"
+  ],
+  "near": [
+   "شم زهرة الياسمين الهندي إذا مريت من عند شجرتها. في نوع منها، النيروليدول من أكثر المواد اللي تعطرها.",
+   "Smell a frangipani flower when you pass the tree. In one species, nerolidol is among its main scent compounds.",
+   "ner_pl"
+  ],
+  "myth": [
+   "تحسب النيروليدول هو النيرولي؟ النيرولي زيت كامل من زهر النارنج، والنيروليدول مادة وحدة منه.",
+   "Think nerolidol is neroli? Neroli is a whole oil from bitter orange blossom; nerolidol is one compound in it.",
+   "ner_sc"
+  ],
+  "clues": [
+   [
+    "رخصت لعُشر سعري، وفي 1969 كان فيه ناس لسا يحسبوني غالي",
+    "I fell to a tenth of my price, yet in 1969 some still thought me expensive",
+    "ner_ar"
+   ],
+   [
+    "أطلع من ورق الشاي إذا تخدّش",
+    "Tea leaves make me when they are bruised",
+    "ner_te"
+   ],
+   [
+    "اسمي جاي من زيت زهر النارنج",
+    "My name comes from the oil of bitter orange blossom",
+    "ner_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "أركتاندر يسميه رفيق ممتاز للصندل",
+     "Arctander calls it a fine companion to sandalwood"
+    ],
+    "key": "ner_ar"
+   },
+   {
+    "id": "ylang",
+    "why": [
+     "من الزهور اللي يذكر أركتاندر إنه يمشي معها",
+     "One of the flowers Arctander says it goes well with"
+    ],
+    "key": "ner_ar"
+   }
+  ]
+ },
+ "cedrol": {
+  "hook": [
+   "بلورات السيدرول تطلع لحالها على خشب الأرز، وإذا نقّوها تصير شبه بدون ريحة.",
+   "Cedrol crystals come out of cedarwood by themselves, and once purified they have almost no smell.",
+   "crl_a97"
+  ],
+  "near": [
+   "تبي تتخيله؟ تذكّر ريحة نشارة الخشب. كذا توصف ScenTree أثره في العطر: ناشف وفيه نشارة ورماد.",
+   "Want to imagine it? Think of sawdust. ScenTree describes its effect in perfume that way: dry, with sawdust and ash.",
+   "crl_st"
+  ],
+  "myth": [
+   "تحسب كل زيوت خشب الأرز فيها سيدرول؟ لا، زيت الأرز الأطلسي من المغرب ما فيه منه.",
+   "Think every cedarwood oil contains cedrol? No, Atlas cedarwood oil from Morocco has none.",
+   "crl_st"
+  ],
+  "clues": [
+   [
+    "كنت أنحسب من المخلّفات، وبعدها صرت أغلى من الزيت اللي طلعت منه",
+    "I was counted as waste, then cost more than the oil I came from",
+    "crl_a87"
+   ],
+   [
+    "بعوضة الملاريا تختاره وهي تدوّر مكان لبيضها",
+    "The malaria mosquito picks it when seeking a place for her eggs",
+    "crl_mal"
+   ],
+   [
+    "بلورات بيضا تطلع على خشب الصناديق، وريحتها خفيفة",
+    "White crystals that appear on wooden chests, with a faint smell",
+    "crl_a97"
+   ]
+  ],
+  "pair": null
+ },
+ "menthol": {
+  "hook": [
+   "باحثين في الصين وقّفوا العفن بالمنثول على جدار قبر قديم، وبعد أسابيع تبخّر وما بقى له أثر.",
+   "Researchers in China used menthol to stop mould on an old tomb wall; weeks later it had evaporated without a trace.",
+   "men_he"
+  ],
+  "near": [
+   "حبة علك نعناع أو معجون أسنانك الصبح: البرودة اللي تحسها من المنثول.",
+   "A piece of mint gum or your morning toothpaste: the chill you feel is menthol.",
+   "men_dy"
+  ],
+  "myth": [
+   "تحسب كل نعناع فيه منثول؟ نوعين من نعناع المدينة حللوا زيتهم، والمنثول ما طلع في القائمة.",
+   "Think every mint has menthol? Two Madinah mints were analysed, and menthol was not on the list.",
+   "men_fa"
+  ],
+  "clues": [
+   [
+    "أتبخر وأنا صلب، عشان كذا استعانوا بي في حفريات الآثار",
+    "I turn to vapour while still solid, so archaeologists called on me",
+    "men_he"
+   ],
+   [
+    "خشمك يعرف من أي فتحة دخلت",
+    "Your nose knows which nostril I came in by",
+    "men_ko"
+   ],
+   [
+    "أبرّد فمك في العلك ومعجون الأسنان",
+    "I cool your mouth in gum and toothpaste",
+    "men_dy"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "musk",
+    "why": [
+     "في عطر CK be كان ينعش المسك الثقيل، حسب صانع العطور جون دويل",
+     "In CK be it freshened the heavy musk, says the perfumer John Doyle"
+    ],
+    "key": "men_do"
+   }
+  ]
+ },
+ "carvone": {
+  "hook": [
+   "حوّلوا كارفون الكراوية إلى نعناع في المختبر، ثم رجّعوه كراوية، والريحة راحت ورجعت معه.",
+   "In the lab, caraway carvone was turned into mint and back into caraway, and the smell went and came back with it.",
+   "cvn_scc"
+  ],
+  "near": [
+   "معجون الأسنان: في فحص سويدي لـ66 نوع كان كارفون النعناع في 64 منها.",
+   "Toothpaste: a Swedish test of 66 kinds found mint carvone in 64 of them.",
+   "cvn_tooth"
+  ],
+  "myth": [
+   "تحسب كل ريحة نعناع تبرّد؟ الكارفون ريحته نعناع سنبلي وما يبرّد، والبرودة من المنثول.",
+   "Think every mint smell feels cold? Carvone smells of spearmint and does not cool; the cold is menthol.",
+   "cvn_cl"
+  ],
+  "clues": [
+   [
+    "نفس المادة، بس يمكن أنفك يلقاني ريحتين",
+    "I am one compound, yet your nose may find two smells in me",
+    "cvn_fri"
+   ],
+   [
+    "المصانع تطلعني من البرتقال، وريحتي أبد مو برتقال",
+    "Factories make me from orange, yet I smell nothing like it",
+    "cvn_cl"
+   ],
+   [
+    "ريحتي في معجون أسنانك، بس البرودة مو مني",
+    "My smell is in your toothpaste, but the cold is not mine",
+    "cvn_cl"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose-oxide",
+    "why": [
+     "Arctander يشوف إن نسخة النعناع تركب زين، على ما يبدو، مع أكسيد الورد",
+     "Arctander says the mint form seems to go very well with rose oxide"
+    ],
+    "key": "cvn_arc"
+   }
+  ]
+ },
+ "eucalyptol": {
+  "hook": [
+   "ناس شمّوه مع الأمونيا: ريحتها خفّت، بس لسعتها في الخشم بقت.",
+   "People smelled it mixed with ammonia: the ammonia smelled weaker, but its sting in the nose stayed.",
+   "euo_mu"
+  ],
+  "near": [
+   "حبة هيل أسود: افتحها وشم بذورها. في دراسة، قرابة نصف زيته طلع يوكالبتول.",
+   "A black cardamom pod: open it and smell the seeds. In one study nearly half the oil was eucalyptol.",
+   "euo_am"
+  ],
+  "myth": [
+   "تحسب اليوكالبتول ما يطلع إلا من اليوكالبتوس؟ لقوه قبل في زيت شجرة ثانية، الكاجوبوت.",
+   "Think eucalyptol comes only from eucalyptus? It was found earlier in the oil of another tree, cajuput.",
+   "euo_ck"
+  ],
+  "clues": [
+   [
+    "ثلاث نباتات أعطتني ثلاث أسامي، وأنا مادة وحدة",
+    "Three plants gave me three names, yet I am one compound",
+    "euo_ck"
+   ],
+   [
+    "تحس إني أبرّد الهوا في خشمك، وأنا ما برّدته",
+    "I seem to cool the air in your nose, but I have not",
+    "euo_ta"
+   ],
+   [
+    "الكوالا ياكلني مع الورق، وجسمه يتخلّص مني",
+    "Koalas eat me with their leaves, then their bodies get rid of me",
+    "euo_ko"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "ScenTree تقول إنه يُستخدم عشان يقوّي ريحة اللافندر.",
+     "ScenTree says it is used to boost lavender scents."
+    ],
+    "key": "euo_st"
+   }
+  ]
+ },
+ "anethole": {
+  "hook": [
+   "في عام 1992 كان أكثر من نص الأنيثول في العالم جاي من بقايا مصانع الورق.",
+   "In 1992 more than half of the world's anethole came from the leftovers of paper mills.",
+   "ane_clark"
+  ],
+  "near": [
+   "افتح علبة اليانسون في مطبخك وشمّها. أغلب اللي تشمه أنيثول.",
+   "Open the aniseed jar in your kitchen and smell it. Most of what you smell is anethole.",
+   "ane_clark"
+  ],
+  "myth": [
+   "تحسب ريحة حلاوى عرق السوس من عرق السوس؟ منكّهها المعتاد هو الأنيثول.",
+   "Think liquorice sweets smell of liquorice root? Their usual flavouring is anethole.",
+   "ane_arc"
+  ],
+  "clues": [
+   [
+    "حطوني طُعم للخنافس في المجر",
+    "In Hungary I was used as bait for beetles",
+    "ane_trap"
+   ],
+   [
+    "أطلع من خشب الصنوبر وأنا ريحتي يانسون",
+    "I come out of pine wood, yet smell of anise",
+    "ane_clark"
+   ],
+   [
+    "ذوّبني في كحول وزد موية، أصير أبيض مثل الحليب",
+    "Dissolve me in alcohol, add water, and I turn white as milk",
+    "ane_motm"
+   ]
+  ],
+  "pair": null
+ },
+ "mugwort": {
+  "hook": [
+   "تشيرنوبل كان اسم عشبة عطرية، قبل ما تنبني المحطة النووية بمئات السنين.",
+   "Chernobyl was the name of an aromatic herb, centuries before the nuclear station was built.",
+   "mug_wh"
+  ],
+  "near": [
+   "قلب زيته يشبه المرمية وإكليل الجبل، وآخره يشبه الشاهي. والثلاثة تلقاهم في المطبخ.",
+   "The heart of its oil recalls sage and rosemary, and its end recalls tea: all three are in the kitchen.",
+   "mug_arc"
+  ],
+  "myth": [
+   "تحسب كل زيت مكتوب عليه «أرمواز» من حبق الراعي؟ ممكن يكون من الشيح المغربي، والاسم اللاتيني يكشفه.",
+   "Think every armoise oil is mugwort? It may be Moroccan shih, and the Latin name gives it away.",
+   "mug_eden"
+  ],
+  "clues": [
+   [
+    "افركني بين أصابعك وتطلع ريحتي قوية",
+    "Rub me between your fingers and my smell comes out strongly",
+    "mug_rev"
+   ],
+   [
+    "قلب زيتي مرمية وإكليل جبل، وآخره شاهي",
+    "My oil has a heart of sage and rosemary, and ends in tea",
+    "mug_arc"
+   ],
+   [
+    "محطة نووية مشهورة شايلة اسمي",
+    "A famous nuclear station carries my name",
+    "mug_wh"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "oakmoss",
+    "why": [
+     "من المواد اللي يقول Arctander إن الزيت يندمج معها بشكل ممتاز",
+     "One of the materials Arctander says the oil blends with excellently"
+    ],
+    "key": "mug_arc"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "في قائمة Arctander للمواد اللي تمشي مع الزيت",
+     "On Arctander's list of materials that suit the oil"
+    ],
+    "key": "mug_arc"
+   },
+   {
+    "id": "rosemary",
+    "why": [
+     "قريب من ريحة قلب الزيت، وArctander يذكره معه",
+     "Close to the heart of the oil, and named with it by Arctander"
+    ],
+    "key": "mug_arc"
+   }
+  ]
  }
 }

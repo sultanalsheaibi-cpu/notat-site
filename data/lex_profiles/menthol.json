@@ -1,0 +1,83 @@
+{
+ "id": "menthol",
+ "src": [
+  [
+   "The Good Scents Company (trade database): laevo-menthol",
+   "https://www.thegoodscentscompany.com/data/rw1030471.html"
+  ],
+  [
+   "Scentspiracy (seller): Menthol",
+   "https://www.scentspiracy.com/fragrance-ingredients/p/menthol"
+  ],
+  [
+   "ScenTree (perfumery database): L-Menthol",
+   "https://www.scentree.co/en/L-Menthol.html"
+  ],
+  [
+   "George S. Clark (1988), An Aroma Chemical Profile: Menthol, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8843.pdf"
+  ],
+  [
+   "Decoding the Molecular Mechanisms of Menthol Isomer Perception (2025), Foods 14, 2494",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12294335"
+  ],
+  [
+   "Rossi and Civera, University of Milan, Journal of Chemical Education: Sniffing Out Chirality (PDF)",
+   "https://air.unimi.it/retrieve/7ecd558c-8400-4c6c-aaf2-649e73cbb3ac/sniffing-out-chirality-your-nose-as-a-sides-recognizer.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "NITE, Japan: GHS classification of l-menthol",
+   "https://www.chem-info.nite.go.jp/chem/english/ghs/13-mhlw-0090e.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA, end of consultation letter for the 52nd Amendment, 31 August 2026",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "بلورات بيضا من مادة وحدة",
+  "White crystals of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "المصادر تختلف كثير في مدة ثبات ريحته. قاعدة The Good Scents Company تكتب 32 ساعة لمحلول فيه 20٪ منثول، وما تشرح كيف انقاست. [1] والبائع Scentspiracy يكتب من ساعة إلى 3 ساعات على ورقة الشم. [2] وما لقينا رقم على الجلد.",
+  "The sources differ widely on how long it lasts. The Good Scents Company database gives 32 hours for a solution with 20% menthol, without saying how it was measured. [1] The seller Scentspiracy gives 1 to 3 hours on a smelling strip. [2] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "المنثول",
+    "Menthol"
+   ],
+   "f": "C10H20O",
+   "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+   "d": [
+    "ريحته نعناع مثلّج فيه لمحة أعشاب، وScenTree تقول إنه يطلع في أول العطر. [3] وريحته تتغير مع الكمية: القليل جدًا منه تحس فيه دفا خفيف مع النعناع، ثم تجي البرودة، ثم تغطي على كل شي. [4]",
+    "Icy mint with a herbal side; ScenTree places it at the start of a perfume. [3] The effect changes with the amount: a trace is minty and faintly warm, then the coolness comes, then it overwhelms everything. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 34.1,93.3 L 62.0,136.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 62.0,136.0 L 39.0,181.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 112.9,133.2 L 59.9,140.1 L 62.0,136.0 L 59.5,132.2 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-3 atom-3 atom-4' d='M 112.9,133.2 L 140.9,175.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 140.9,175.8 L 191.8,173.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 191.8,173.0 L 214.8,127.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 218.4,127.0 L 218.4,127.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 222.0,126.5 L 222.1,127.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 225.6,126.0 L 225.7,127.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 229.3,125.5 L 229.4,127.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 232.9,125.1 L 233.0,127.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 236.5,124.6 L 236.7,127.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 240.1,124.1 L 240.3,127.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 243.8,123.6 L 244.0,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 247.4,123.2 L 247.7,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 251.0,122.7 L 251.3,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 254.6,122.2 L 255.0,128.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 258.2,121.7 L 258.6,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 261.9,121.3 L 262.3,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 265.5,120.8 L 265.9,128.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 214.8,127.5 L 186.8,84.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 186.8,84.8 L 135.9,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 133.5,84.7 L 134.2,84.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 131.1,81.7 L 132.4,80.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 128.7,78.7 L 130.6,77.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 126.3,75.8 L 128.9,74.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 123.9,72.8 L 127.1,70.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 121.5,69.8 L 125.4,67.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 119.1,66.9 L 123.6,63.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 116.7,63.9 L 121.8,60.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 114.3,60.9 L 120.1,57.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 111.9,58.0 L 118.3,53.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-3' d='M 135.9,87.6 L 112.9,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 60.6,133.9 L 62.0,136.0 L 60.9,138.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 114.3,135.3 L 112.9,133.2 L 114.1,130.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.5,173.7 L 140.9,175.8 L 143.4,175.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 189.2,173.1 L 191.8,173.0 L 192.9,170.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.6,129.7 L 214.8,127.5 L 213.4,125.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 188.2,86.9 L 186.8,84.8 L 184.3,84.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 138.5,87.5 L 135.9,87.6 L 134.8,89.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 87.1 37.8\nL 89.1 37.8\nL 89.1 44.0\nL 96.4 44.0\nL 96.4 37.8\nL 98.4 37.8\nL 98.4 52.3\nL 96.4 52.3\nL 96.4 45.6\nL 89.1 45.6\nL 89.1 52.3\nL 87.1 52.3\nL 87.1 37.8\n' fill='currentColor'/>\n<path class='atom-10' d='M 101.4 45.0\nQ 101.4 41.5, 103.1 39.6\nQ 104.8 37.7, 108.0 37.7\nQ 111.2 37.7, 112.9 39.6\nQ 114.6 41.5, 114.6 45.0\nQ 114.6 48.5, 112.9 50.5\nQ 111.2 52.5, 108.0 52.5\nQ 104.8 52.5, 103.1 50.5\nQ 101.4 48.5, 101.4 45.0\nM 108.0 50.9\nQ 110.2 50.9, 111.4 49.4\nQ 112.6 47.9, 112.6 45.0\nQ 112.6 42.2, 111.4 40.7\nQ 110.2 39.3, 108.0 39.3\nQ 105.8 39.3, 104.6 40.7\nQ 103.4 42.1, 103.4 45.0\nQ 103.4 47.9, 104.6 49.4\nQ 105.8 50.9, 108.0 50.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المنثول له ثمانية أشكال من نفس الذرات. الشكل المرسوم هنا هو اللي ريحته نعناع حلو ومنعش، والسبعة الباقية فيها عفونة أو تراب أو أعشاب، حسب دراسة من 2025. [5] وفي جامعة ميلانو قارنوا هالشكل بشكل ثاني كأنه انعكاسه في المراية: 81.1٪ من المشاركين سمّوا الأول نعناع، و60.8٪ بس سمّوا الثاني نعناع. [6] يعني فرق بسيط في الشكل ممكن يغيّر الريحة شوي.",
+  "Menthol has eight forms built from the same atoms. The one drawn here smells of sweet, fresh mint; the other seven have musty, earthy or herbal notes, a 2025 study found. [5] The University of Milan compared this form with its mirror image: 81.1% of participants called the first one mint, but only 60.8% the second. [6] So a small change of shape can shift the smell a little."
+ ],
+ "price": null,
+ "safety": [
+  "بلورات المنثول الصافية تهيّج الجلد والعين، حسب ScenTree. [3] وأوروبا تلزم الشركات تكتب اسمه على العبوة إذا زاد عن حد معيّن. [7][3]\nهالأسطر عن العطور ومستحضرات التجميل. في الاتحاد الأوروبي ينكتب الاسم إذا زاد المنثول عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والمنتجات اللي ما تكتبه ونزلت السوق الأوروبي في 31 يوليو 2026 أو قبله يستمر بيعها لين 31 يوليو 2028. [7] المطلوب إن الاسم ينكتب، وهذا مو حد أعلى للكمية. [3]\nهل يسبب حساسية؟ الجهات الرسمية ما تتفق. أوروبا تحطه مع مسببات حساسية العطور، [7][3] وتصنيف الحكومة اليابانية يذكر تهيّج الجلد والعين، وما يعدّه مسبب لحساسية الجلد. [8]\nوما لقينا المنثول في معايير IFRA، التعديل 51، [9] ولا في رسالة التعديل 52 المنشورة في 31 أغسطس 2026. [10]\nوهو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والنسخة اللي عندنا من القائمة ما توضّح هل القيد حد للكمية أو شرط ثاني. [11]",
+  "Pure menthol crystals irritate skin and eyes, says ScenTree. [3] Europe requires companies to name menthol on the pack above a set level. [7][3]\nThese lines concern perfume and cosmetics. In the EU the name is required when menthol exceeds 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. Products without the name that reached the EU market by 31 July 2026 may stay on sale until 31 July 2028. [7] This is a rule about naming it, not a maximum amount. [3]\nDoes it cause allergy? Official bodies do not agree. Europe counts it among fragrance allergens, [7][3] while the Japanese government classification lists skin and eye irritation but not skin allergy. [8]\nWe did not find menthol in the IFRA Standards, 51st Amendment, [9] nor in the letter on the 52nd Amendment dated 31 August 2026. [10]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; our copy of the list does not show whether that means a maximum amount or another condition. [11]"
+ ]
+}

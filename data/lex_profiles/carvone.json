@@ -1,0 +1,113 @@
+{
+ "id": "carvone",
+ "src": [
+  [
+   "Steffen Arctander (1969), Perfume and Flavor Chemicals, nos. 579 and 580",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "Leffingwell & Associates: the two carvones and their smell thresholds",
+   "http://www.leffingwell.com/chirality/carvone.htm"
+  ],
+  [
+   "Rossi and Civera, University of Milan, Journal of Chemical Education: Sniffing Out Chirality (PDF)",
+   "https://air.unimi.it/retrieve/7ecd558c-8400-4c6c-aaf2-649e73cbb3ac/sniffing-out-chirality-your-nose-as-a-sides-recognizer.pdf"
+  ],
+  [
+   "Carvone: why and how should one bother to produce this terpene (2006), Food Chemistry (abstract)",
+   "https://doi.org/10.1016/j.foodchem.2005.01.003"
+  ],
+  [
+   "Laska and Teubner (1999), ten pairs of mirror-image smells, Chemical Senses 24 (abstract)",
+   "https://doi.org/10.1093/chemse/24.2.161"
+  ],
+  [
+   "Krackeler Scientific: Sigma-Aldrich L-carvone, natural, W224908",
+   "https://krackeler.com/catalog/sigma/ALDRICH/W224908"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA: 52nd Amendment, end of consultation letter (31 August 2026)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "John F. Doyle (1998), The Mint Note in Perfumery, Perfumer & Flavorist 23 (PDF)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9802.pdf"
+  ],
+  [
+   "ChEBI: (−)-carvone",
+   "https://www.ebi.ac.uk/chebi/CHEBI:15400"
+  ],
+  [
+   "ChEBI: (+)-carvone",
+   "https://www.ebi.ac.uk/chebi/CHEBI:15399"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة. والوصف هنا للنسختين كل وحدة لحالها",
+  "A liquid of a single compound. Each of the two forms is described separately"
+ ],
+ "layers": null,
+ "lasting": null,
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "كارفون النعناع (إل-كارفون)",
+    "Mint carvone (L-carvone)"
+   ],
+   "f": "C10H14O",
+   "smiles": "C=C(C)[C@@H]1CC=C(C)C(=O)C1",
+   "d": [
+    "Arctander يشبّهها بزيت النعناع السنبلي: عشبية دافية وقوية، ويبان فيها زهر إذا خففوها كثير. [1] وفي جامعة ميلانو قال 88٪ من 234 طالب إنها قريبة من النعناع أو معجون الأسنان. [3] وشكلها من قاعدة ChEBI. [12]",
+    "Arctander compares it to spearmint oil: herbal, warm and strong, with something of flowers once it is heavily diluted. [1] At the University of Milan 88% of 234 students found it close to mint or toothpaste. [3] Its shape is from the ChEBI database. [12]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.2,66.6 L 235.3,108.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 262.2,61.9 L 229.2,103.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 233.6,104.3 L 252.5,151.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 183.2,96.9 L 232.1,100.3 L 235.3,108.6 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-3 atom-3 atom-4' d='M 183.2,96.9 L 164.3,49.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.3,49.5 L 113.8,42.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 113.8,42.1 L 82.2,82.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 117.1,50.3 L 91.0,83.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 82.2,82.1 L 31.8,74.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 82.2,82.1 L 101.1,129.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 99.4,125.4 L 73.6,158.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 105.4,130.2 L 79.6,162.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 101.1,129.5 L 151.5,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 151.5,136.9 L 183.2,96.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 182.2,94.5 L 183.2,96.9 L 181.6,98.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 165.3,51.9 L 164.3,49.5 L 161.8,49.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 116.4,42.5 L 113.8,42.1 L 112.3,44.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 100.1,127.2 L 101.1,129.5 L 103.6,129.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.0,136.5 L 151.5,136.9 L 153.1,134.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 62.8 169.6\nQ 62.8 166.1, 64.5 164.2\nQ 66.3 162.2, 69.5 162.2\nQ 72.7 162.2, 74.4 164.2\nQ 76.1 166.1, 76.1 169.6\nQ 76.1 173.1, 74.3 175.1\nQ 72.6 177.1, 69.5 177.1\nQ 66.3 177.1, 64.5 175.1\nQ 62.8 173.1, 62.8 169.6\nM 69.5 175.4\nQ 71.7 175.4, 72.8 174.0\nQ 74.0 172.5, 74.0 169.6\nQ 74.0 166.8, 72.8 165.3\nQ 71.7 163.9, 69.5 163.9\nQ 67.3 163.9, 66.0 165.3\nQ 64.9 166.7, 64.9 169.6\nQ 64.9 172.5, 66.0 174.0\nQ 67.3 175.4, 69.5 175.4\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "كارفون الكراوية (دي-كارفون)",
+    "Caraway carvone (D-carvone)"
+   ],
+   "f": "C10H14O",
+   "smiles": "C=C(C)[C@H]1CC=C(C)C(=O)C1",
+   "d": [
+    "فيها ريحة خبز وبهار دافية، تذكّر Arctander بحبوب الكراوية والشبت. [1] وهي المادة الأساسية في زيت هالحبوب. [4] وصنّاع العطور غالبًا يفضّلون نسخة النعناع عليها. [1] وشكلها من ChEBI. [13]",
+    "A warm smell of bread and spice that reminds Arctander of caraway and dill seeds. [1] It is the main compound in the oil of those seeds. [4] Perfumers often prefer the mint form to it. [1] Its shape is from ChEBI. [13]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.2,66.6 L 235.3,108.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 262.2,61.9 L 229.2,103.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 233.6,104.3 L 252.5,151.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 186.7,97.7 L 186.8,97.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 190.3,98.5 L 190.4,97.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 193.8,99.3 L 194.1,97.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 197.4,100.2 L 197.7,97.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 201.0,101.0 L 201.4,98.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 204.5,101.8 L 205.0,98.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 208.1,102.6 L 208.7,98.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 211.6,103.4 L 212.3,98.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 215.2,104.2 L 216.0,99.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 218.8,105.1 L 219.6,99.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 222.3,105.9 L 223.3,99.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 225.9,106.7 L 226.9,99.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 229.4,107.5 L 230.5,100.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 183.2,96.9 L 164.3,49.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.3,49.5 L 113.8,42.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 113.8,42.1 L 82.2,82.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 117.1,50.3 L 91.0,83.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 82.2,82.1 L 31.8,74.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 82.2,82.1 L 101.1,129.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 99.4,125.4 L 73.6,158.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 105.4,130.2 L 79.6,162.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 101.1,129.5 L 151.5,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 151.5,136.9 L 183.2,96.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 182.2,94.5 L 183.2,96.9 L 181.6,98.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 165.3,51.9 L 164.3,49.5 L 161.8,49.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 116.4,42.5 L 113.8,42.1 L 112.3,44.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 100.1,127.2 L 101.1,129.5 L 103.6,129.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.0,136.5 L 151.5,136.9 L 153.1,134.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 62.8 169.6\nQ 62.8 166.1, 64.5 164.2\nQ 66.3 162.2, 69.5 162.2\nQ 72.7 162.2, 74.4 164.2\nQ 76.1 166.1, 76.1 169.6\nQ 76.1 173.1, 74.3 175.1\nQ 72.6 177.1, 69.5 177.1\nQ 66.3 177.1, 64.5 175.1\nQ 62.8 173.1, 62.8 169.6\nM 69.5 175.4\nQ 71.7 175.4, 72.8 174.0\nQ 74.0 172.5, 74.0 169.6\nQ 74.0 166.8, 72.8 165.3\nQ 71.7 163.9, 69.5 163.9\nQ 67.3 163.9, 66.0 165.3\nQ 64.9 166.7, 64.9 169.6\nQ 64.9 172.5, 66.0 174.0\nQ 67.3 175.4, 69.5 175.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "نسخة النعناع تنشم بكمية أقل في قياسين من السبعينات، بس أرقامهم بعيدة عن بعض: واحد يقول 43 مقابل 600 جزء في المليار، والثاني 2 مقابل 85 إلى 130. [2] وهذا عن أقل كمية تنشم. وفي تجربة عام 1999 شم 20 شخص نفس الكمية من الثنتين، وما حسّوا إن وحدة أقوى من الثانية. [5] والكارفون النعناعي يطلع في أول العطر، لأن نوتات النعناع كلها تطير بسرعة، حسب صانع العطور Doyle. [11]",
+  "Two measurements from the 1970s found that a smaller amount of the mint form is enough to smell, but their figures are far apart: one gives 43 against 600 parts per billion, the other 2 against 85 to 130. [2] Those figures are the least amount a nose can catch. In a 1999 test 20 people smelled equal amounts of both and did not find one stronger than the other. [5] Mint carvone comes out at the start of a perfume, because all mint notes evaporate quickly, according to the perfumer Doyle. [11]"
+ ],
+ "price": {
+  "fig": "$564.59",
+  "unit": [
+   "كيلو",
+   "1 kg"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو عند Krackeler Scientific، موزّع أمريكي لمواد Sigma-Aldrich، بالدولار. النوع: كارفون النعناع الطبيعي، نقاوة 99٪. والصفحة ما تذكر الضريبة. وما لقينا سعر كيلو للنوع المصنّع. [6]",
+   "List price of a 1 kg pack at Krackeler Scientific, a US distributor of Sigma-Aldrich materials, in dollars. Grade: natural mint carvone, 99% pure. The page does not mention tax. We found no 1 kg price for the synthetic kind. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. الكارفون ممكن يسبب حساسية في الجلد عند بعض الناس، عشان كذا له حد أعلى عند IFRA، [8] ولازم ينكتب اسمه على العبوة في أوروبا. [7]\nحد IFRA في التعديل 51: الكارفون بنسخه كلها 0.59٪ كحد أعلى في العطر الجاهز اللي ينحط على الجلد (الفئة 4)، والحد أقل في منتجات ثانية. والسبب حساسية الجلد وسلامة الجسم بشكل عام. والحد يحسب كذلك الكارفون اللي يجي مع الزيوت الطبيعية. [8] وفي رسالة 31 أغسطس 2026 قالت IFRA إن التعديل 52 الجاي فيه معيار محدّث للكارفون، والرسالة ما تذكر الرقم الجديد. [9]\nفي الاتحاد الأوروبي ينكتب اسمه إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [7]\nوهو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والنسخة اللي عندنا من القائمة ما توضّح نوع القيد. [10]",
+  "These lines concern perfume and cosmetics. Carvone may cause skin allergy in some people, so IFRA sets a maximum for it, [8] and Europe requires its name on the pack. [7]\nIFRA limit in the 51st Amendment: carvone in all its forms, at most 0.59% of a finished perfume worn on skin (Category 4), and lower in some other products. The reasons are skin allergy and effects on the body as a whole. The limit also counts carvone that comes with natural oils. [8] In its letter of 31 August 2026 IFRA said the coming 52nd Amendment will hold a revised carvone standard; the letter does not give the new figure. [9]\nIn the EU it must be named above 0.001% in a leave-on product or 0.01% in a rinse-off product. [7]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; our copy of the list does not show the kind of restriction. [10]"
+ ]
+}

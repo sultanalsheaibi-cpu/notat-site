@@ -810,6 +810,40 @@
   }
  },
  {
+  "id": "benzaldehyde",
+  "t": "Benzaldehyde",
+  "lat": "البنزالدهيد",
+  "d": "A clear liquid smelling of bitter almond; it comes out of bitter almond and apricot kernels when crushed and wet, and most of it today is synthetic.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Benzaldehyde",
+    "https://www.scentree.co/en/Benzaldehyde.html"
+   ],
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, no. 268: Benzaldehyde",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Huang et al. (2022), A peroxisomal heterodimeric enzyme is involved in benzaldehyde synthesis in plants, Nature Communications",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8924275/fullTextXML"
+   ],
+   [
+    "Arctander (1960), Perfume and Flavor Materials of Natural Origin: Almond Oil, bitter",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/benzaldehyde.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Benzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ethyl-maltol",
   "t": "Ethyl maltol",
   "lat": "الإيثيل مالتول",
@@ -1565,6 +1599,40 @@
   }
  },
  {
+  "id": "jasmone-cis",
+  "t": "cis-Jasmone",
+  "lat": "سيس جاسمون",
+  "d": "A compound of jasmine scent, also found in tea and mint. Undiluted it recalls celery; diluted it is floral.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cis-jasmone",
+    "https://www.scentree.co/en/Cis-jasmone.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 1788 and 1604",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "John Wright (2014), cis-Jasmone, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2014/08/pf.PF_39_09_031_02.pdf"
+   ],
+   [
+    "RIFM (2022), fragrance ingredient safety assessment: cis-jasmone, Food and Chemical Toxicology",
+    "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/488-10-8.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/jasmone-cis.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(Z)-3-Methyl-2-(pent-2-enyl)cyclopent-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "benzyl-salicylate",
   "t": "Benzyl salicylate",
   "lat": "ساليسيلات البنزيل",
@@ -1595,6 +1663,36 @@
   }
  },
  {
+  "id": "methyl-salicylate",
+  "t": "Methyl salicylate",
+  "lat": "ساليسيلات الميثيل",
+  "d": "A single material with a sweet smell between mint and medicine; it is most of wintergreen oil and is also synthesised.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Methyl salicylate",
+    "https://www.scentree.co/en/Methyl_salicylate.html"
+   ],
+   [
+    "George S. Clark (1999): Methyl Salicylate, or Oil of Wintergreen, Perfumer & Flavorist 24",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9902.pdf"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Wintergreen Oil",
+    "https://archive.org/download/ArctanderPerfumeryBook/Arctander-Perfumery-Book_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/methyl-salicylate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "methyl 2-hydroxybenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "linalool",
   "t": "Linalool",
   "lat": "اللينالول",
@@ -1618,6 +1716,36 @@
    "cr": "",
    "crl": "",
    "sci": "3,7-dimethylocta-1,6-dien-3-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nerolidol",
+  "t": "Nerolidol",
+  "lat": "النيروليدول",
+  "d": "A compound that smells of light wood and flowers with a touch of green. Bruised tea leaves make it, and it is in frangipani blossom and cardamom oil.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Nerolidol",
+    "https://www.scentree.co/en/Nerolidol.html"
+   ],
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 2316: Nerolidol",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Zhou et al. (2017), Formation of (E)-nerolidol in tea leaves exposed to multiple stresses during tea manufacturing, Food Chemistry (abstract)",
+    "https://doi.org/10.1016/j.foodchem.2017.03.122"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nerolidol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7,11-trimethyldodeca-1,6,10-trien-3-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1712,6 +1840,36 @@
    "cr": "",
    "crl": "",
    "sci": "1-methyl-4-prop-1-en-2-ylcyclohexene",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "carvone",
+  "t": "Carvone",
+  "lat": "الكارفون",
+  "d": "One compound with two smells: one form is spearmint, its mirror image is caraway and dill.",
+  "src": [
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, nos. 579 and 580",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Leffingwell & Associates: the two carvones and their smell thresholds",
+    "http://www.leffingwell.com/chirality/carvone.htm"
+   ],
+   [
+    "Carvone: why and how should one bother to produce this terpene (2006), Food Chemistry (abstract)",
+    "https://doi.org/10.1016/j.foodchem.2005.01.003"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/carvone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1832,6 +1990,32 @@
    "cr": "",
    "crl": "",
    "sci": "(2Z)-3,7-Dimethylocta-2,6-dien-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "farnesol",
+  "t": "Farnesol",
+  "lat": "الفارنيسول",
+  "d": "A faint floral material whose smell shows as it evaporates, used for lily of the valley scents and to make perfume last.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Farnesol",
+    "https://www.scentree.co/en/Farnesol.html"
+   ],
+   [
+    "Ernest J. Parry (1922), The Chemistry of Essential Oils and Artificial Perfumes, vol. 2, 4th ed., p. 124",
+    "https://cdn.shopify.com/s/files/1/1221/4102/files/the_chemistry_of_essential_oils_and_artificial_perfumes_ii_1.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/farnesol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7,11-Trimethyldodeca-2,6,10-trien-1-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2084,6 +2268,40 @@
    "cr": "",
    "crl": "",
    "sci": "Benzyl ethanoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "indole",
+  "t": "Indole",
+  "lat": "الإندول",
+  "d": "A compound in sambac and jasmine: powerfully floral when diluted, repellent when concentrated. Most of it now comes from coal tar.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Indole",
+    "https://www.scentree.co/en/Indole.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 1772",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "Royal Society of Chemistry (2015), Chemical profile: Indole",
+    "https://edu.rsc.org/download?ac=15249"
+   ],
+   [
+    "Clark (1995), An Aroma Chemical Profile: Indole, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9514.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/indole.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1H-Indole",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2405,6 +2623,32 @@
   }
  },
  {
+  "id": "boronia",
+  "t": "Boronia",
+  "lat": "البورونيا",
+  "d": "Flowers of an Australian shrub of the citrus family, giving an absolute that smells of fruit, flowers and tea.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (via GBIF): Boronia megastigma",
+    "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Boronia%20megastigma"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Boronia Absolute",
+    "https://arctanderonline.com/material/ARC-0058"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/boronia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Boronia megastigma",
+   "part": "Flowers",
+   "origin": "South-west Australia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "ylang",
   "t": "Ylang-ylang",
   "lat": "الإيلنغ",
@@ -2608,6 +2852,32 @@
    "sci": "Plumeria alba, Plumeria rubra",
    "part": "Flowers",
    "origin": "Tropical America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "blue-lotus",
+  "t": "Blue lotus",
+  "lat": "اللوتس الأزرق",
+  "d": "Flowers of a water lily native to Egypt, Africa and southern Arabia, extracted into a floral, fruity absolute.",
+  "src": [
+   [
+    "Dosoky et al. (2023), study by dōTERRA, an oils company: blue lotus extracts and 11 market products, Molecules 28, 7014",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10609367/"
+   ],
+   [
+    "Kew, Plants of the World (copy on GBIF): Nymphaea nouchali var. caerulea, range",
+    "https://api.gbif.org/v1/species/207323362/distributions?limit=100"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/blue-lotus.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Nymphaea caerulea",
+   "part": "Flowers",
+   "origin": "Egypt, Africa, Yemen and Oman",
    "steps": [],
    "src": []
   }
@@ -2894,6 +3164,32 @@
    "sci": "Juniperus virginiana",
    "part": "Heartwood",
    "origin": "Eastern North America",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cedrol",
+  "t": "Cedrol",
+  "lat": "السيدرول",
+  "d": "A substance from cedarwood oil: white crystals with a faint, dry wood smell.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cedrol",
+    "https://www.scentree.co/en/Cedrol.html"
+   ],
+   [
+    "Arctander, Perfume and Flavor Chemicals (1969), entry 598: Cedrol",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedrol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedrol",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
@@ -3447,6 +3743,36 @@
   }
  },
  {
+  "id": "anethole",
+  "t": "Anethole",
+  "lat": "الأنيثول",
+  "d": "A single sweet-smelling material, the one that gives anise and fennel their smell.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Anethole",
+    "https://www.scentree.co/en/Anethole.html"
+   ],
+   [
+    "George S. Clark (1993): An Aroma Chemical Profile, Anethole, Perfumer & Flavorist 18",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9343.pdf"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 236: Anethole",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/anethole.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-methoxy-4-[(1E)-prop-1-enyl]benzene",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pink-pepper",
   "t": "Pink pepper",
   "lat": "الفلفل الوردي",
@@ -3945,6 +4271,36 @@
   }
  },
  {
+  "id": "menthol",
+  "t": "Menthol",
+  "lat": "المنثول",
+  "d": "White crystals that smell of icy mint: the chill in chewing gum, and a boost for the opening of men's perfumes.",
+  "src": [
+   [
+    "ScenTree (perfumery database): L-Menthol",
+    "https://www.scentree.co/en/L-Menthol.html"
+   ],
+   [
+    "Dylong et al. (2022), Synthesis of (-)-menthol: Industrial synthesis routes and recent development, Flavour and Fragrance Journal",
+    "https://d-nb.info/1264222858/34"
+   ],
+   [
+    "Farouk et al. (2021), aromatic plants cultivated in Madinah, Molecules 26, 4145",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308032"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/menthol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(1R,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "spearmint",
   "t": "Spearmint",
   "lat": "النعناع السنبلي",
@@ -4251,6 +4607,36 @@
   }
  },
  {
+  "id": "eucalyptol",
+  "t": "Eucalyptol (1,8-cineole)",
+  "lat": "اليوكالبتول",
+  "d": "The compound behind the cold smell of eucalyptus, also found in black cardamom and rosemary. You feel its chill as well as smell it.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Eucalyptol",
+    "https://www.scentree.co/en/Eucalyptol.html"
+   ],
+   [
+    "George S. Clark (2000), Eucalyptol, Perfumer & Flavorist 25 (PDF)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.0020.pdf"
+   ],
+   [
+    "Alam and Singh (2021), black cardamom bought in Al-Kharj and Delhi, Journal of Taibah University Medical Sciences",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046960"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/eucalyptol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "myrtle",
   "t": "Myrtle",
   "lat": "الآس",
@@ -4324,6 +4710,32 @@
    "sci": "Artemisia herba-alba",
    "part": "Stems and twigs",
    "origin": "Spain, north-west Africa and the Canary Islands",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "mugwort",
+  "t": "Mugwort",
+  "lat": "حبق الراعي",
+  "d": "A relative of shih whose dried herb gives a fresh, camphorous oil, between sage and rosemary.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia vulgaris",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20812-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Artemisia Vulgaris Oil",
+    "https://arctanderonline.com/material/ARC-0031"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mugwort.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia vulgaris",
+   "part": "The whole herb, dried",
+   "origin": "Temperate Europe and Asia, and North Africa",
    "steps": [],
    "src": []
   }
@@ -4566,6 +4978,36 @@
    "sci": "Chamaemelum nobile, Matricaria chamomilla",
    "part": "Flowers",
    "origin": "Western Europe and north-west Africa (Roman)",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "linden",
+  "t": "Linden blossom",
+  "lat": "الزيزفون",
+  "d": "The flower of the linden tree, with a honey and tea scent, extracted into a rare absolute.",
+  "src": [
+   [
+    "Aftelier Perfumes (perfume house): Linden Blossom Absolute, aged",
+    "https://www.aftelier.com/Linden-Flower-Absolute-Aged-p/bot-abs-lindenflowerabs.htm"
+   ],
+   [
+    "Prosody London (perfume house): Linden blossom",
+    "https://prosodylondon.com/ingredients/linden-blossom/"
+   ],
+   [
+    "Trees and Shrubs Online: Tilia cordata",
+    "https://www.treesandshrubsonline.org/articles/tilia/tilia-cordata"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/linden.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Tilia",
+   "part": "Flowers",
+   "origin": "Europe to western Siberia (small-leaved linden)",
    "steps": [],
    "src": []
   }

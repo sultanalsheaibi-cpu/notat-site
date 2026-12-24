@@ -1,0 +1,98 @@
+{
+ "id": "farnesol",
+ "src": [
+  [
+   "ScenTree (perfumery database): Farnesol",
+   "https://www.scentree.co/en/Farnesol.html"
+  ],
+  [
+   "Sesquiterpenes in the perfumery industry (1974), Journal of the Society of Cosmetic Chemists 25(4)",
+   "https://library.scconline.org/v025n04/47"
+  ],
+  [
+   "Ernest J. Parry (1922), The Chemistry of Essential Oils and Artificial Perfumes, vol. 2, 4th ed., p. 124",
+   "https://cdn.shopify.com/s/files/1/1221/4102/files/the_chemistry_of_essential_oils_and_artificial_perfumes_ii_1.pdf"
+  ],
+  [
+   "The Good Scents Company (trade database): farnesol",
+   "https://www.thegoodscentscompany.com/data/rw1005092.html"
+  ],
+  [
+   "Krackeler Scientific (seller): Sigma-Aldrich W247804, farnesol, mixture of isomers",
+   "https://krackeler.com/catalog/sigma/ALDRICH/W247804"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: Farnesol",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/445070"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "NIST Chemistry WebBook: (E,E)-farnesol",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=106-28-5&Units=SI"
+  ]
+ ],
+ "form": [
+  "سائل زيتي بدون لون، خليط من أشكال المادة نفسها",
+  "A colourless oily liquid, a mixture of forms of the same compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "المادة الصافية تبقى 400 ساعة على شريط الشم (ورقة يغمسونها فيها ويشمونها)، عند قاعدة بيانات The Good Scents Company، [4] يعني أكثر من 16 يوم. ما لقينا رقم على الجلد.",
+  "The pure material lasts 400 hours on a smelling strip (paper dipped in it), according to the Good Scents Company database, [4] which is more than 16 days. We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الفارنيسول",
+    "Farnesol"
+   ],
+   "f": "C15H26O",
+   "smiles": "CC(C)=CCC/C(C)=C/CC/C(C)=C/CO",
+   "d": [
+    "ريحة ناعمة: تبدأ حلوة وفيها شي زيتي، وتروح لزهر طازج وأخضر، حسب ورقة من 1974 عن مواد العطور. [2] وقاعدة بيانات The Good Scents Company تكتب إنها خفيفة، وفيها زهر الزيزفون. [4] وإرنست باري، كيميائي ألّف كتاب عن الزيوت العطرية، وصفها في 1922: شبه بدون ريحة، ومع التبخر تطلع زنبق الوادي ولمحة خشب أرز. [3]",
+    "A soft smell: it opens sweet and slightly oily, then turns to a fresh, green floral, says a 1974 paper on perfume materials. [2] The Good Scents Company database calls it mild and notes linden blossom. [4] Ernest Parry, a chemist who wrote a book on essential oils, described it in 1922 as almost odourless, giving lily of the valley and a hint of cedarwood as it evaporates. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,128.7 L 44.0,116.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 44.0,116.6 L 43.6,93.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 44.0,116.6 L 64.5,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 47.5,114.6 L 64.4,123.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 64.5,128.0 L 84.5,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 84.5,116.0 L 104.9,127.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 104.9,127.3 L 124.9,115.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 124.9,115.3 L 124.6,91.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 124.9,115.3 L 145.4,126.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 128.4,113.2 L 145.3,122.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 145.4,126.6 L 165.4,114.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 165.4,114.6 L 185.8,125.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 185.8,125.9 L 205.9,113.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 205.9,113.9 L 205.5,90.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 205.9,113.9 L 226.3,125.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 209.3,111.8 L 226.2,121.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 226.3,125.2 L 246.3,113.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 246.3,113.2 L 262.9,122.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 63.4,127.4 L 64.5,128.0 L 65.5,127.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 83.5,116.6 L 84.5,116.0 L 85.5,116.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 103.9,126.7 L 104.9,127.3 L 105.9,126.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 144.4,126.0 L 145.4,126.6 L 146.4,126.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 164.4,115.2 L 165.4,114.6 L 166.4,115.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 184.8,125.3 L 185.8,125.9 L 186.8,125.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 225.3,124.7 L 226.3,125.2 L 227.3,124.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 245.3,113.8 L 246.3,113.2 L 247.2,113.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 263.7 124.6\nQ 263.7 123.0, 264.5 122.1\nQ 265.3 121.2, 266.8 121.2\nQ 268.2 121.2, 269.0 122.1\nQ 269.8 123.0, 269.8 124.6\nQ 269.8 126.2, 269.0 127.1\nQ 268.2 128.0, 266.8 128.0\nQ 265.3 128.0, 264.5 127.1\nQ 263.7 126.2, 263.7 124.6\nM 266.8 127.2\nQ 267.8 127.2, 268.3 126.6\nQ 268.9 125.9, 268.9 124.6\nQ 268.9 123.3, 268.3 122.6\nQ 267.8 121.9, 266.8 121.9\nQ 265.7 121.9, 265.2 122.6\nQ 264.7 123.3, 264.7 124.6\nQ 264.7 125.9, 265.2 126.6\nQ 265.7 127.2, 266.8 127.2\n' fill='currentColor'/>\n<path class='atom-15' d='M 270.8 121.3\nL 271.7 121.3\nL 271.7 124.1\nL 275.1 124.1\nL 275.1 121.3\nL 276.0 121.3\nL 276.0 127.9\nL 275.1 127.9\nL 275.1 124.8\nL 271.7 124.8\nL 271.7 127.9\nL 270.8 127.9\nL 270.8 121.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "للفارنيسول أربع أشكال: الذرات نفسها، بس السلسلة تنثني بطريقة مختلفة. صنّاع العطور يستخدمونها غالبًا مع بعض، لأن ريحتها متقاربة. [1] والرسمة لواحد منها. [11]",
+  "Farnesol has four forms: the same atoms, but the chain bends differently. Perfumers mostly use them together, as they smell much alike. [1] The drawing shows one of them. [11]"
+ ],
+ "price": {
+  "fig": "$475.71",
+  "unit": [
+   "للكيلو، من النوع الصناعي",
+   "per kilo, synthetic"
+  ],
+  "by": [
+   "Krackeler"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة من Sigma-Aldrich عند بائع أمريكي، وما كتبوا إذا فيه ضريبة. السعر للمادة الخام مو لعطر جاهز، ومكتوب عليه نقاوة 95٪ أو أكثر، درجة غذائية. [5] والمطلوب للعطور عند IFRA 96٪ أو أكثر. [6] والموقع كاتب إنه قاعد يحدّث أسعاره للسنة الجديدة. [5]",
+   "One 1 kg pack made by Sigma-Aldrich, at a US seller, with no mention of tax. It is the price of the raw material, not of a finished perfume. It is labelled 95% pure or more, food grade. [5] For perfumery IFRA asks for 96% or more. [6] The page warns that prices are being updated for the new year. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: الفارنيسول ممكن يسبب حساسية جلد لبعض الناس، فحطّت IFRA له حد أعلى. [6] والاتحاد الأوروبي يلزم الشركات تكتب اسمه على العبوة إذا زاد عن نسبة معينة، فاللي عنده حساسية منه يدوّر كلمة Farnesol. [7]\nالتعديل 51 من معايير IFRA: ما يزيد عن 1.2٪ من العطر الجاهز، ولا عن 0.062٪ في مزيلات العرق، ونقاوة المادة 96٪ أو أكثر. [6] ومعيار الفارنيسول من المعايير اللي بتتغيّر في التعديل 52، المتوقع في يناير 2027. [10]\nفي أوروبا ينكتب اسمه إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [7] وعندنا هو في قائمة المواد المقيّدة عند هيئة الغذاء والدواء، يعني مسموح بشروط، وما قدرنا نشوف نص الشرط. [8]\nوالمادة الصافية تهيّج الجلد (H315) والعين بشدة (H319)، وممكن تسبب حساسية (H317)، حسب اللي بلّغت عنه الشركات. [9]",
+  "This is about perfumes and cosmetics: farnesol can cause skin allergy in some people, so IFRA set an upper limit for it. [6] The European Union makes companies print its name on the pack when it exceeds a set level, so if you are allergic to it, look for the word Farnesol. [7]\nIFRA Standards, 51st Amendment: up to 1.2% of the finished perfume, up to 0.062% in deodorants, and the material must be at least 96% pure. [6] The farnesol standard is among those due to change in the 52nd Amendment, expected in January 2027. [10]\nIn Europe it must be named above 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. [7] It is on the Saudi Food and Drug Authority list of restricted substances, meaning allowed with conditions; we could not see the wording of the condition. [8]\nThe pure material irritates skin (H315), seriously irritates eyes (H319) and may cause allergy (H317), according to company reports. [9]"
+ ]
+}

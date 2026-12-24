@@ -1,0 +1,98 @@
+{
+ "id": "nerolidol",
+ "src": [
+  [
+   "ScenTree (perfumery database): Nerolidol",
+   "https://www.scentree.co/en/Nerolidol.html"
+  ],
+  [
+   "Arctander (1969), Perfume and Flavor Chemicals, entry 2316: Nerolidol",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "The Good Scents Company (trade database): Nerolidol",
+   "https://www.thegoodscentscompany.com/data/rw1009032.html"
+  ],
+  [
+   "Zhu et al. (2015), Comparison of Aroma-Active Volatiles in Oolong Tea Infusions, Journal of Agricultural and Food Chemistry (abstract)",
+   "https://doi.org/10.1021/acs.jafc.5b02358"
+  ],
+  [
+   "Krackeler Scientific (US distributor): Sigma-Aldrich nerolidol W277207",
+   "https://www.krackeler.com/catalog/sigma/ALDRICH/W277207"
+  ],
+  [
+   "PubChem: nerolidol, company hazard reports to the European Chemicals Agency",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/5284507"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA, 52nd Amendment: end of consultation letter, 31 August 2026",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "سائل يصنعونه في المصانع",
+  "A liquid made in factories"
+ ],
+ "layers": null,
+ "lasting": [
+  "ريحته تبقى 100 ساعة على ورقة الشم (ورقة يغمسونها في المادة الصافية)، حسب The Good Scents Company. [3] وأركتاندر يمدح ثباته، ويقول إنه يختلف حسب مصدره. [2] أما ScenTree فيصنّفه مع روائح الافتتاحية، يعني أول ما ترش. [1] وما لقينا رقم على البشرة.",
+  "Its smell stays 100 hours on a smelling strip (paper dipped in the pure material), says The Good Scents Company. [3] Arctander praises its staying power and says it varies with its origin. [2] ScenTree, however, files it with the opening notes, the ones you smell first. [1] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "النيروليدول",
+    "Nerolidol"
+   ],
+   "f": "C15H26O",
+   "smiles": "CC(C)=CCC/C(C)=C/CCC(C)(O)C=C",
+   "d": [
+    "أركتاندر وصف ريحته إنها هادية: خشب وزهر ولمسة خضرا، وفيها شبه بعيد من التفاح والزنبق. [2] وScenTree يحطه مع الزهور القريبة من الورد، وفيه لمسة فاكهة خضرا. [1] وفي شاي الأولونغ يعدّه الباحثين من المواد المهمة في الريحة، لأن كميته أعلى بكثير من اللي يكفي عشان ينشم. [4]",
+    "Arctander describes a quiet smell: wood, flowers and a touch of green, with a distant likeness to apple and lily. [2] ScenTree files it with flowers close to rose, with a touch of green fruit. [1] In oolong tea researchers count it among the compounds that matter to the smell, because there is far more of it than a nose needs. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,124.3 L 49.7,110.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 49.7,110.9 L 51.0,82.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 49.7,110.9 L 74.1,126.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 54.2,108.6 L 74.4,121.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 74.1,126.5 L 99.9,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 99.9,113.1 L 124.3,128.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 124.3,128.7 L 150.0,115.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 150.0,115.3 L 151.3,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 150.0,115.3 L 174.4,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 154.5,113.0 L 174.7,125.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 174.4,130.9 L 200.1,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 200.1,117.5 L 224.6,133.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 224.6,133.1 L 250.3,119.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 250.3,119.7 L 276.0,106.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 250.3,119.7 L 261.0,140.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-11 atom-14' d='M 250.3,119.7 L 236.9,94.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 236.9,94.0 L 252.5,69.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 241.9,94.2 L 256.1,71.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 72.9,125.7 L 74.1,126.5 L 75.4,125.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 98.6,113.8 L 99.9,113.1 L 101.1,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 123.1,127.9 L 124.3,128.7 L 125.6,128.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 173.2,130.1 L 174.4,130.9 L 175.7,130.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.9,118.2 L 200.1,117.5 L 201.4,118.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 223.4,132.3 L 224.6,133.1 L 225.9,132.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.6,95.3 L 236.9,94.0 L 237.7,92.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-13' d='M 259.9 145.4\nQ 259.9 143.4, 260.9 142.3\nQ 261.9 141.2, 263.7 141.2\nQ 265.5 141.2, 266.5 142.3\nQ 267.4 143.4, 267.4 145.4\nQ 267.4 147.4, 266.5 148.5\nQ 265.5 149.7, 263.7 149.7\nQ 261.9 149.7, 260.9 148.5\nQ 259.9 147.4, 259.9 145.4\nM 263.7 148.7\nQ 264.9 148.7, 265.6 147.9\nQ 266.3 147.1, 266.3 145.4\nQ 266.3 143.8, 265.6 143.0\nQ 264.9 142.2, 263.7 142.2\nQ 262.4 142.2, 261.7 143.0\nQ 261.1 143.8, 261.1 145.4\nQ 261.1 147.1, 261.7 147.9\nQ 262.4 148.7, 263.7 148.7\n' fill='currentColor'/>\n<path class='atom-13' d='M 268.7 141.3\nL 269.8 141.3\nL 269.8 144.8\nL 274.0 144.8\nL 274.0 141.3\nL 275.1 141.3\nL 275.1 149.5\nL 274.0 149.5\nL 274.0 145.7\nL 269.8 145.7\nL 269.8 149.5\nL 268.7 149.5\nL 268.7 141.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "النيروليدول المصنّع خليط من أربع نسخ من نفس الجزيء، تختلف في ترتيبها وريحتها متقاربة. [1] ورسمنا هنا وحدة منها، اسمها E. والناس يختلفون كثير في قوة شمّهم له، حسب ScenTree. [1]",
+  "Synthetic nerolidol is a mix of four versions of the same molecule, arranged differently but alike in smell. [1] We have drawn one of them, called E. People differ widely in how easily they can smell it, says ScenTree. [1]"
+ ],
+ "price": {
+  "fig": "$354.51",
+  "unit": [
+   "للكيلو، عبوة كيلو وحدة",
+   "per kilo, 1 kg pack"
+  ],
+  "by": [
+   "Krackeler (Sigma-Aldrich)"
+  ],
+  "basis": [
+   "هذا سعر المادة الخام، مو سعر عطر، وهو سعر كتالوج مواد مختبرات مو سعر جملة. البائع موزّع أمريكي واحد، Krackeler، والمادة من Sigma-Aldrich. [5] وموقعه ما يذكر الضريبة.",
+   "This is the price of the raw material, not of a perfume, and a laboratory catalogue price, not a bulk one. It comes from one US distributor, Krackeler, and the maker is Sigma-Aldrich. [5] The site does not mention tax."
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "ما لقينا منع له في العطور ومستحضرات التجميل في القوائم اللي راجعناها، بس ممكن يسبب حساسية جلد، فـIFRA ناوية تحدد كم ينحط منه في المنتج. [8] أما السائل الصافي، قبل ما يتخفف في العطر، فيهيّج العين بشدة حسب ScenTree. [1]\nIFRA متوقع تعلن الحد في يناير 2027، في التعديل 52 من قواعدها. ورسالتها بتاريخ 31 أغسطس 2026 ذكرت الرقم المقترح لمزيلات العرق بس: 0.027٪ من المنتج الجاهز، وما ذكرت رقم العطور. وحتى اللي يجي من الزيوت الطبيعية محسوب. [8] والقواعد قبلها، التعديل 51، ما لقينا فيها معيار له. [7]\nأما حساسية الجلد فالمصادر ما تتفق عليها: 11.1٪ من بلاغات الشركات في أوروبا تذكرها، [6] وScenTree ما يحسبه من مسببات الحساسية، [1] وIFRA بتحط معيارها لأنه ممكن يسببها. [8] وتهيّج العين تذكره 87.4٪ من البلاغات، [6] وScenTree يذكر قفازات وحماية للعين وقت التعامل مع السائل الصافي. [1]\nوهو سام مرة للكائنات اللي تعيش في الموية، وضرره يطوّل. [1][6]\nما لقيناه في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [9] وما لقيناه في قائمة المواد المقيّدة [10] ولا المحظورة [11] عند هيئة الغذاء والدواء السعودية، بس صفحتين من قائمة المحظورة ما فتحت معنا.",
+  "We found no ban on it in perfume and cosmetics in the lists we checked, but it may cause skin allergy, so IFRA plans to limit how much of it a product may hold. [8] The pure liquid, before it is diluted in a perfume, causes serious eye irritation, says ScenTree. [1]\nIFRA is expected to announce the limit in January 2027, in the 52nd Amendment of its rules. Its letter of 31 August 2026 gives only the proposed figure for deodorants, 0.027% of the finished product, and none for perfume. Nerolidol that arrives with natural oils counts towards it. [8] In the rules before that, the 51st Amendment, we found no standard for it. [7]\nOn skin allergy the sources do not agree: 11.1% of company reports in Europe mention it, [6] while ScenTree does not list it among allergens. [1] IFRA is setting its new standard because it may cause it. [8] Eye irritation appears in 87.4% of the reports, [6] and ScenTree lists gloves and eye protection when handling the pure liquid. [1]\nIt is very toxic to life in water, with lasting effects. [1][6]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026, [9] nor on the Saudi Food and Drug Authority's list of restricted substances [10] or of prohibited ones, [11] though two pages of the prohibited list would not open for us."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "eucalyptol",
+ "src": [
+  [
+   "ScenTree (perfumery database): Eucalyptol",
+   "https://www.scentree.co/en/Eucalyptol.html"
+  ],
+  [
+   "George S. Clark (2000), Eucalyptol, Perfumer & Flavorist 25 (PDF)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.0020.pdf"
+  ],
+  [
+   "Raffo et al. (2026), Odor-Active Compounds in Rosemary Essential Oils, Journal of Food Science (abstract)",
+   "https://doi.org/10.1111/1750-3841.70786"
+  ],
+  [
+   "Fraterworks (seller of perfume materials): Eucalyptol",
+   "https://fraterworks.com/products/eucalyptol"
+  ],
+  [
+   "PubChem: Eucalyptol, hazard classes reported by companies to the European Chemicals Agency",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/2758/JSON?heading=GHS+Classification"
+  ],
+  [
+   "Western Australia Department of Health: essential oils",
+   "https://www.health.wa.gov.au/sitecore/content/Healthy-WA/Articles/A_E/Essential-oils"
+  ],
+  [
+   "IFRA Standards, 51st Amendment (full text)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics (in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة، معزول من زيت اليوكالبتوس",
+  "A liquid of a single compound, isolated from eucalyptus oil"
+ ],
+ "layers": null,
+ "lasting": [
+  "قرابة 4 ساعات على ورقة الشم، حسب متجر المواد العطرية Fraterworks، وما يذكر كيف قاسها. [4] وما لقينا رقم على الجلد.",
+  "About 4 hours on a smelling strip, according to the perfume materials shop Fraterworks, which does not say how it was measured. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "اليوكالبتول (السينيول)",
+    "Eucalyptol (1,8-cineole)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "عشبي وبارد مثل الثلج، [1] وفيه شي من الكافور وريحة المراهم. [2] وفي دراسة على زيت إكليل الجبل كان من المواد الأكثر تأثير على ريحته. [3]",
+    "Herbal and icy, [1] with something of camphor and of medicinal balms. [2] In a study of rosemary oil it was among the compounds with the greatest impact on the smell. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كم يكفي منه عشان تشمه؟ ScenTree تعطي مدى واسع، من 1 إلى 64 جزء في المليار، [1] وجورج كلارك، كيميائي كتب عن مواد العطور، يعطي 12. [2]",
+  "How little is enough to smell it? ScenTree gives a wide range, 1 to 64 parts per billion; [1] George Clark, a chemist who wrote about perfume materials, gives 12. [2]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: المادة الصافية تشتعل، [1] وشركات كثيرة تقول إنها ممكن تسبب حساسية في الجلد، [5] مع إن ScenTree ما تحسبها كذا. [1] ووزارة الصحة في غرب أستراليا تنبّه: الزيوت العطرية، ومنها زيت اليوكالبتوس، ما تنبلع لأن القليل منها يسمّم، وتنحفظ بعيد عن الأطفال، وإذا انبلعت اتصل بمركز السموم على طول ولا تحاول تخلّيه يستفرغ. [6]\nفي بلاغات الشركات لوكالة المواد الكيميائية الأوروبية، 84.2٪ منها تذكر حساسية الجلد (H317). [5]\nوما لقينا المادة باسمها ولا برقمها في معايير IFRA، التعديل 51، [7] ولا في لائحة التجميل الأوروبية، نسخة 1 مايو 2026، [8] ولا في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [9] وما قدرنا نفتح صفحتين من قائمة المحظور السعودية. أما زيت اليوكالبتوس الأزرق نفسه، ففي أوروبا لازم ينكتب اسمه على العبوة إذا زاد عن حد معيّن، [8] وهو في القائمة السعودية المقيّدة. [9]",
+  "These lines concern perfume and cosmetics: the pure material is flammable, [1] and many companies say it may cause a skin allergy, [5] although ScenTree does not count it as an allergen. [1] The health department of Western Australia warns: essential oils, eucalyptus oil among them, must not be swallowed because even a little can poison; keep them away from children, and if swallowed call a poisons centre at once and do not induce vomiting. [6]\nOf the company reports to the European Chemicals Agency, 84.2% mention skin allergy (H317). [5]\nWe did not find the material by name or number in the IFRA Standards, 51st Amendment, [7] in the EU cosmetics regulation, version of 1 May 2026, [8] or in the Saudi Food and Drug Authority's list of restricted substances. [9] We could not open two pages of the Saudi prohibited list. In Europe blue gum eucalyptus oil itself must be named on the pack above a set level, [8] and is on the Saudi restricted list. [9]"
+ ]
+}
