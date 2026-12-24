@@ -1,0 +1,123 @@
+{
+ "id": "hyssop",
+ "src": [
+  [
+   "Robertet (perfume materials house): Hysop oil",
+   "https://matieres-premieres.robertet.com/hysop-oil"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Hyssop Oil",
+   "https://arctanderonline.com/material/ARC-0229"
+  ],
+  [
+   "Svidenko et al. (2018), leaf oil glands of ten mint-family species, Agrobiodiversity",
+   "https://agrobiodiversity.uniag.sk/scientificpapers/article/download/168/132"
+  ],
+  [
+   "Moro et al. (2011), hyssop essential oils from Spain, Molecules",
+   "https://www.mdpi.com/1420-3049/16/5/4131"
+  ],
+  [
+   "The Good Scents Company: camphoreous odours",
+   "https://www.thegoodscentscompany.com/odor/camphoreous.html"
+  ],
+  [
+   "HBNO (seller): Hyssop Essential Oil",
+   "https://hbno.com/products/hyssop-essential-oil"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Millet et al. (1981), toxicity of some essential plant oils, Clinical Toxicology",
+   "https://pubmed.ncbi.nlm.nih.gov/7333081/"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من رؤوس الزوفا المزهرة",
+  "Steam-distilled oil of flowering hyssop tops"
+ ],
+ "layers": {
+  "top": [
+   "تنطلق عطرية ومنعشة، وفيها لمحة كافور، عند Robertet. [1]",
+   "Robertet describes a lift that is aromatic and fresh, with a touch of camphor. [1]"
+  ],
+  "heart": [
+   "قوية وفيها حدّة وحلاوة، وتحتها دفا وبهار، عند Arctander. بس ما حدد متى تطلع هالريحة. [2]",
+   "Arctander finds it strong, a little sharp and sweet, with warmth and spice beneath. He does not tie this to a point in time. [2]"
+  ],
+  "base": [
+   "في آخرها لمسة حيوانية، عند Robertet. [1]",
+   "Robertet notes an animal-like touch at the base. [1]"
+  ]
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "الورق ورؤوس الزهر",
+   "Leaves and flowering tops"
+  ],
+  "d": [
+   "الزيت في غدد صغيرة على وجه الورقة وعلى ظهرها، قطر الوحدة قرابة عُشر المليمتر. [3]",
+   "The oil sits in tiny glands on both faces of the leaf, each about a tenth of a millimetre across. [3]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "البينوكامفون والأيزوبينوكامفون",
+    "Pinocamphone and isopinocamphone"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC1C(=O)CC2CC1C2(C)C",
+   "d": [
+    "مادتين توأم، نفس الذرات والفرق في اتجاه طرف واحد. مع بعض قرابة 35 إلى 40٪ من الزيت في دراسة إسبانية. [4] والأيزوبينوكامفون ريحته كافور وخشب أرز. [5]",
+    "Twin compounds: the same atoms, with one branch pointing the other way. Together they were about 35 to 40% of the oil in a Spanish study. [4] Isopinocamphone smells of camphor and cedar wood. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 86.5,53.3 L 128.2,82.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 128.2,82.6 L 123.7,133.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 124.1,129.0 L 84.1,147.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 127.3,135.9 L 87.4,154.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 123.7,133.4 L 165.4,162.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 165.4,162.7 L 211.7,141.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 211.7,141.2 L 229.2,93.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 229.2,93.3 L 181.3,75.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 181.3,75.8 L 163.8,123.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 163.8,123.7 L 135.2,165.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 163.8,123.7 L 113.0,119.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-7 atom-1' d='M 181.3,75.8 L 128.2,82.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-5' d='M 163.8,123.7 L 211.7,141.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 123.9,130.8 L 123.7,133.4 L 125.8,134.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.3,161.2 L 165.4,162.7 L 167.7,161.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 228.3,95.7 L 229.2,93.3 L 226.8,92.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 70.8 154.9\nQ 70.8 151.4, 72.5 149.5\nQ 74.2 147.6, 77.4 147.6\nQ 80.6 147.6, 82.4 149.5\nQ 84.1 151.4, 84.1 154.9\nQ 84.1 158.4, 82.3 160.4\nQ 80.6 162.4, 77.4 162.4\nQ 74.3 162.4, 72.5 160.4\nQ 70.8 158.4, 70.8 154.9\nM 77.4 160.8\nQ 79.6 160.8, 80.8 159.3\nQ 82.0 157.8, 82.0 154.9\nQ 82.0 152.1, 80.8 150.6\nQ 79.6 149.2, 77.4 149.2\nQ 75.2 149.2, 74.0 150.6\nQ 72.8 152.0, 72.8 154.9\nQ 72.8 157.8, 74.0 159.3\nQ 75.2 160.8, 77.4 160.8\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "بيتا بينين",
+    "beta-Pinene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1(C2CCC(=C)C1C2)C",
+   "d": [
+    "من 10 إلى 17٪ من الزيت في نفس الدراسة. [4] الرقم يقيس الكمية، مو قوة الريحة.",
+    "10 to 17% of the oil in the same study. [4] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 173.1,72.5 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 175.5,109.6 L 226.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 226.5,109.9 L 201.3,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 201.3,65.6 L 150.3,65.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 150.3,65.3 L 124.5,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 126.6,105.7 L 73.5,105.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 126.6,113.0 L 73.5,112.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 124.5,109.3 L 149.8,153.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 149.8,153.6 L 200.8,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-1 atom-9' d='M 175.5,109.6 L 144.8,88.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-1' d='M 149.8,153.6 L 175.5,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-2' d='M 200.8,153.9 L 226.5,109.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 202.5,67.8 L 201.3,65.6 L 198.7,65.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 152.8,65.3 L 150.3,65.3 L 149.0,67.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.8,107.1 L 124.5,109.3 L 125.8,111.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 198.2,153.9 L 200.8,153.9 L 202.0,151.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة للزوفا، فعرضنا أكثر المواد كمية في الزيت. والرسمة الأولى للشكل المشترك بين التوأمين.",
+  "We found no GC-olfactometry study of hyssop, so these are the most abundant compounds. The first drawing shows the shape the twins share."
+ ],
+ "price": {
+  "fig": "$537.95",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو العشبة. معلن لعبوة كيلو عند HBNO، والضريبة ما ذكروها، ولا بلد المنشأ. [6]",
+   "The price of the oil, not the herb. List price of a 1 kg pack at HBNO; neither tax nor country of origin is stated. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالأسطر عن زيت الزوفا المركّز، مو عن شمّة من عطر. الزيت مو للشرب: باحثين سجّلوا تشنجات عند ناس بسبب زيوت عطرية تجارية، منها الزوفا. [10]\nهالدراسة قديمة، من 1981، وفيها 8 حالات من زيوت المرمية والزوفا والثويا والأرز. ونسبوا أثر الزوفا إلى البينوكامفون. [10]\nزيت الزوفا والبينوكامفون ما لقيناهم بالاسم في معايير IFRA، التعديل 51. واللينالول والليمونين لازم يكونون بنقاوة محددة. [7]\nوالاتحاد الأوروبي يطلب ذكر البينين والليمونين واللينالول على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8]\nونفس الثلاث في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [9]",
+  "These lines are about concentrated hyssop oil, not a sniff of perfume. The oil is not for drinking: researchers recorded convulsions in people caused by commercial essential oils, hyssop among them. [10]\nThe study dates from 1981 and covers 8 cases from sage, hyssop, thuja and cedar oils. It put hyssop's effect down to pinocamphone. [10]\nWe did not find hyssop oil or pinocamphone by name in the IFRA Standards, 51st Amendment. Linalool and limonene must meet a purity specification. [7]\nThe EU requires pinene, limonene and linalool to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [8]\nThe same three are on the Saudi Food and Drug Authority's list of restricted substances. [9]"
+ ]
+}

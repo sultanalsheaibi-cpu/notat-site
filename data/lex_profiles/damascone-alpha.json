@@ -1,0 +1,87 @@
+{
+ "id": "damascone-alpha",
+ "src": [
+  [
+   "ScenTree (perfumery database): (E/Z)-Alpha-damascone",
+   "https://www.scentree.co/en/(E_Z)-Alpha-damascone%C2%AE.html"
+  ],
+  [
+   "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+  ],
+  [
+   "The Good Scents Company (perfumery database): alpha-damascone",
+   "https://www.thegoodscentscompany.com/data/rw1418831.html"
+  ],
+  [
+   "dsm-firmenich (maker): Damascone Alpha",
+   "https://studio.dsm-firmenich.com/product/damascone-alpha-pe-937470"
+  ],
+  [
+   "Fehr and Galindo (Firmenich), patent US 5041678, first filed 1988",
+   "https://patents.google.com/patent/US5041678"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Vigon (seller): Damascone Alpha",
+   "https://www.vigon.com/product/damascone-alpha/"
+  ],
+  [
+   "EFSA (2019), Flavouring Group Evaluation 210 Revision 3 (abstract)",
+   "https://europepmc.org/article/PMC/PMC7009152"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل أصفر فاتح",
+  "The synthetic material itself: a pale yellow liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "المادة الصافية تبقى على ورقة الشم 66 ساعة، يعني قرابة 3 أيام، حسب قاعدة Good Scents. [3]",
+  "Undiluted, it lasts 66 hours on a smelling strip, close to 3 days, according to the Good Scents database. [3]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الألفا داماسكون",
+    "alpha-Damascone"
+   ],
+   "f": "C13H20O",
+   "smiles": "C/C=C/C(=O)C1C(C)=CCCC1(C)C",
+   "d": [
+    "ريحتها تفاح وبتلات ورد، ووراها شوي برقوق. [4] وفيها لمسة نعناع ولمسة معدنية. [3] وخشمك يلقطها لو كانت قليلة مرة: قرابة 0.14 نانوغرام في لتر الهوا، والنانوغرام جزء من مليار من الغرام. [2]",
+    "It smells of apple and rose petals, with a little plum behind. [4] There is a touch of mint and a metallic edge. [3] A little is enough for your nose: about 0.14 nanograms in a litre of air, a nanogram being a billionth of a gram. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,86.2 L 60.0,117.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 60.0,117.4 L 105.0,101.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.5,109.3 L 102.7,95.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 105.0,101.9 L 141.0,133.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.8,130.4 L 130.0,170.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.9,131.7 L 137.1,172.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 141.0,133.1 L 186.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 186.0,117.5 L 222.0,148.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 222.0,148.7 L 212.9,195.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 222.0,148.7 L 267.0,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 223.5,140.6 L 260.7,127.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 267.0,133.2 L 276.0,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 276.0,86.4 L 240.0,55.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 240.0,55.2 L 195.0,70.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 195.0,70.8 L 147.4,70.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 195.0,70.8 L 187.5,23.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-11 atom-5' d='M 195.0,70.8 L 186.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 58.2,115.9 L 60.0,117.4 L 62.2,116.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 102.7,102.6 L 105.0,101.9 L 106.8,103.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.2,131.5 L 141.0,133.1 L 143.2,132.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 264.7,133.9 L 267.0,133.2 L 267.4,130.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.5,88.7 L 276.0,86.4 L 274.2,84.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 241.8,56.8 L 240.0,55.2 L 237.8,56.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-4' d='M 125.7 179.9\nQ 125.7 176.6, 127.3 174.8\nQ 128.9 173.0, 131.9 173.0\nQ 134.9 173.0, 136.5 174.8\nQ 138.1 176.6, 138.1 179.9\nQ 138.1 183.1, 136.5 185.0\nQ 134.9 186.9, 131.9 186.9\nQ 129.0 186.9, 127.3 185.0\nQ 125.7 183.2, 125.7 179.9\nM 131.9 185.3\nQ 134.0 185.3, 135.1 184.0\nQ 136.2 182.6, 136.2 179.9\nQ 136.2 177.2, 135.1 175.9\nQ 134.0 174.5, 131.9 174.5\nQ 129.9 174.5, 128.7 175.9\nQ 127.6 177.2, 127.6 179.9\nQ 127.6 182.6, 128.7 184.0\nQ 129.9 185.3, 131.9 185.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المادة اللي تنباع عادةً خليط من نسختين متعاكستين مثل اليد اليمين واليسار، [1] واليسارية أقواهم. [5] ورسمة الجزيء هنا تنفع للثنتين. والمصادر ما تتفق وش كثر ريحة الورد فيها: الشركة الصانعة تقول إنها أكثر العايلة ورد، [4] وفيه وصف ثاني في موقع Good Scents يقول إن وردها أقل من البيتا داماسكون. [3]",
+  "What is usually sold is a mix of two mirror-image versions, like a right and a left hand, [1] and the left-handed one is the stronger. [5] The molecule drawn here stands for both. Sources disagree on how rosy it is: the maker calls it the rosiest of the family, [4] while another description in Good Scents finds it less rosy than beta-damascone. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. المادة المركّزة ممكن تسبب حساسية في الجلد، [1] عشان كذا لها حد أعلى عند IFRA. [6]\nحد IFRA يشمل كيتونات الورد كلها مع بعض: مجموعها ما يتعدى 0.043٪ من العطر الجاهز (الفئة 4)، والسبب تحسيس الجلد. المعيار من التعديل 49، ومكتوب في التعديل 51. [6] وما لقينا اسمها في رسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026. [7]\nوحد الاتحاد الأوروبي أقل من رقم IFRA للعطر: مجموع كيتونات الورد اللي في المدخل 157 من الملحق الثالث ما يتعدى 0.02٪ من المنتج الجاهز، ومنتجات الفم لها سطر لحالها. وينكتب على العبوة «Rose Ketones» إذا زادت عن 0.001٪ في منتج يبقى على الجلد، أو 0.01٪ في منتج ينغسل. والمنتجات اللي نزلت السوق إلى 31 يوليو 2026 وتمشي على شروط 15 أغسطس 2023، مسموح بيعها إلى 31 يوليو 2028. [8]\nوفي السعودية، المادة موجودة في قائمة المقيّد عند هيئة الغذاء والدواء، ونسختنا من القائمة ما فيها رقم الحد. [9] وما لقيناها في قائمة المحظور، حسب نسختنا المقروءة في ديسمبر 2026. [10]\nوالمادة المركّزة ضارة إذا انبلعت، وسامة جدًا للكائنات اللي في الموية، حسب المورّد Vigon. [11]\nوعن استعمالها كنكهة في الأكل، قالت الهيئة الأوروبية لسلامة الغذاء في 2019 إنها ما تقدر تستبعد إنها تضر المادة الوراثية، لأن نتائج التجارب ما حسمت السؤال. هذا تقييم للأكل، مو للعطر. [12]",
+  "These lines concern perfume and cosmetics, not food. The concentrated material may cause a skin allergy, [1] so IFRA sets a maximum for it. [6]\nThe IFRA limit covers all rose ketones together: their sum may not exceed 0.043% of the finished perfume (category 4), and the reason is skin sensitisation. The standard dates from Amendment 49 and stands in Amendment 51. [6] We did not find the name in IFRA's letter on the 52nd Amendment, dated 31 August 2026. [7]\nThe European Union's limit is lower than IFRA's figure for perfume: the rose ketones in entry 157 of Annex III may not together exceed 0.02% of the finished product, and oral products have a line of their own. The label must say “Rose Ketones” above 0.001% in a product left on the skin, or 0.01% in one rinsed off. Products placed on the market by 31 July 2026 that meet the rules of 15 August 2023 may be sold until 31 July 2028. [8]\nIn Saudi Arabia the material is on the Food and Drug Authority's restricted list; our copy of the list does not show the limit. [9] We did not find it on the prohibited list, in our copy read in December 2026. [10]\nThe concentrated material is harmful if swallowed and very toxic to aquatic life, according to the supplier Vigon. [11]\nOn its use as a food flavouring, the European Food Safety Authority said in 2019 that it could not rule out harm to genetic material, because the test results did not settle the question. That assessment is about food, not perfume. [12]"
+ ]
+}

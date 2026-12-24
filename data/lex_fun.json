@@ -5172,5 +5172,719 @@
     "key": "can_arc"
    }
   ]
+ },
+ "spike-lavender": {
+  "hook": [
+   "الإسبان يسمّون أنواع من اللافندر alhucema، وأصلها كلمة «الخزامى» بالعربي.",
+   "A Spanish name for several lavenders is alhucema, and it comes from the Arabic al-khuzama.",
+   "spl_rae"
+  ],
+  "near": [
+   "افرك زهرة منه بين أصابعك: كأنك تشم لافندر، ومعه لمحة كافور.",
+   "Rub one of its flowers between your fingers: it is like smelling lavender with a touch of camphor.",
+   "spl_bea"
+  ],
+  "myth": [
+   "تحسب الرسام ما يخفف ألوانه الزيتية إلا بالتربنتين؟ زيت هالنبتة يسوي نفس الشغلة من القرن السادس عشر.",
+   "Think turpentine is the only thinner for oil colours? This plant's oil has done the same job since the sixteenth century.",
+   "spl_cam"
+  ],
+  "clues": [
+   [
+    "كنت في قارورة على طاولة الرسام، أخفف ألوانه",
+    "I sat in a bottle on the painter's table, thinning the colours",
+    "spl_cam"
+   ],
+   [
+    "ريحتي أعشاب وكافور، وتحتها خشب ناشف",
+    "I smell of herbs and camphor, over dry wood",
+    "spl_arc"
+   ],
+   [
+    "افرك زهرتي وتقول هذا لافندر، لين يطلع لك الكافور",
+    "Rub my flower and you would say lavender, until the camphor comes through",
+    "spl_bea"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "clove",
+    "why": [
+     "أركتاندر ذكر زيت القرنفل بالاسم بين البهارات اللي تناسبه.",
+     "Arctander names clove oil among the spices that suit it."
+    ],
+    "key": "spl_arc"
+   },
+   {
+    "id": "patchouli",
+    "why": [
+     "من المواد اللي يقول أركتاندر إنها ضرورية عشان تثبّت ريحته.",
+     "One of the materials Arctander calls necessary to make its smell last."
+    ],
+    "key": "spl_arc"
+   }
+  ]
+ },
+ "spearmint": {
+  "hook": [
+   "قرابة 8 من كل 100 شخص ما يشمّون المادة الأساسية في ريحة هالنعناع.",
+   "About 8 in every 100 people cannot smell the main compound behind this mint.",
+   "spm_pel"
+  ],
+  "near": [
+   "علكة سبيرمنت؟ هذا اسم النبتة بالإنجليزي، والعلكة موجودة من عام 1893.",
+   "Spearmint gum? That is the plant's own name, and the gum has been around since 1893.",
+   "spm_wri"
+  ],
+  "myth": [
+   "تحسب كل نعناع يبرّد؟ البرودة من المنثول، والكارفون في السنبلي ما يعطيها.",
+   "Think every mint feels cold? The cold comes from menthol; the carvone in spearmint does not give it.",
+   "spm_cla"
+  ],
+  "clues": [
+   [
+    "ممكن تصنع ريحتي من برتقالة.",
+    "My smell can be made starting from an orange.",
+    "spm_cla"
+   ],
+   [
+    "لي توأم في المرآة، ريحته كراوية.",
+    "I have a mirror twin that smells of caraway.",
+    "spm_cla"
+   ],
+   [
+    "أهل المدينة يخلطوني مع الشاهي ويسمّوني البلدي.",
+    "People in Madinah mix me with tea and call me baladi.",
+    "spm_far"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "Arctander يقول إن العطارين يستخدمونه أحيانًا في عطور اللافندر العشبية، واسمها الفوجير",
+     "Arctander says perfumers sometimes use it in herbal lavender perfumes, called fougères"
+    ],
+    "key": "spm_arc"
+   },
+   {
+    "id": "jasmine",
+    "why": [
+     "Arctander يقول إن الكارفون يركب مع جوانب من ريحة الياسمين",
+     "Arctander says carvone blends well with certain sides of jasmine"
+    ],
+    "key": "spm_arc"
+   }
+  ]
+ },
+ "hyssop": {
+  "hook": [
+   "ابن سينا كتب عن زوفتين: وحدة نبات، والثانية وسخ يتجمع على صوف الغنم.",
+   "Ibn Sina described two zufas: one a plant, the other the grime that gathers on sheep's wool.",
+   "hys_can"
+  ],
+  "near": [
+   "ورق الزوفا الطازج ريحته حلوة وقريبة من النعناع.",
+   "Fresh hyssop leaves have a pleasant smell, close to mint.",
+   "hys_tso"
+  ],
+  "myth": [
+   "تحسب كل كيس عليه «زوفا» هو الزوفا؟ في محلات أعشاب إيران طلع أغلبه نبتة ثانية.",
+   "Think every bag marked “zufa” is hyssop? In Iran's herb shops most of it turned out to be another plant.",
+   "hys_tum"
+  ],
+  "clues": [
+   [
+    "ريحتي كافور حلو فيه حدّة، وتحته بهار دافي",
+    "I am sharp, sweet camphor with warm spice beneath",
+    "hys_arc"
+   ],
+   [
+    "فيه شي اسمه مثل اسمي، وهو من صوف الغنم مو نبات",
+    "Something shares my name, and it is no plant: it comes from sheep's wool",
+    "hys_can"
+   ],
+   [
+    "ورقي الطازج ريحته قريبة من النعناع، وزهري أزرق بنفسجي",
+    "My fresh leaves smell close to mint, and my flowers are bluish purple",
+    "hys_tso"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "Arctander يقول إنه يركب مع زيت الزوفا",
+     "Arctander lists it among the oils that suit hyssop"
+    ],
+    "key": "hys_arc"
+   },
+   {
+    "id": "rosemary",
+    "why": [
+     "في نفس القائمة عند Arctander",
+     "On the same list in Arctander"
+    ],
+    "key": "hys_arc"
+   }
+  ]
+ },
+ "verbena": {
+  "hook": [
+   "اللويزة اللي تنشرب شاي، أهداها علماء النبات في مدريد لأميرة عام 1779، وسمّوها على اسمها.",
+   "In 1779 Madrid's botanists dedicated the louiza tea plant to a princess and named it after her.",
+   "ver_gom"
+  ],
+  "near": [
+   "افتح علبة شاي مغربي مكتوب عليها «لويزة» وشم الورق: ليمون بدون ليمونة.",
+   "Open a box of Moroccan tea labelled louiza and smell the leaves: lemon without a lemon.",
+   "ver_jaw"
+  ],
+  "myth": [
+   "تحسب كل زيت طبيعي مسموح في العطر؟ زيت اللويزة المقطّر ممنوع، والمسموح المطلق، وبكمية محددة.",
+   "Think every natural oil is allowed in perfume? Distilled verbena oil is prohibited; only the absolute is allowed, in a limited amount.",
+   "ver_ifra"
+  ],
+  "clues": [
+   [
+    "أبو سكارليت ينتظر ريحتي وعينه على الباب",
+    "Scarlett's father waits for my scent, eyes on the door",
+    "ver_gwtw"
+   ],
+   [
+    "أنا ورقة، واسمي من اسم أميرة",
+    "I am a leaf with a princess's name",
+    "ver_gom"
+   ],
+   [
+    "ريحتي ليمون، وتلقاني في شاي مغربي",
+    "I smell of lemon, and you find me in Moroccan tea",
+    "ver_mar"
+   ]
+  ],
+  "pair": null
+ },
+ "myrtle": {
+  "hook": [
+   "النبتة اللي تنباع عندنا باسم «مسك المدينة» هي نفس نبتة السياج في قصر الحمراء بغرناطة.",
+   "The plant sold in Saudi Arabia as \"Madinah musk\" is the same one that makes the hedges of the Alhambra in Granada.",
+   "myr_and"
+  ],
+  "near": [
+   "في المشتل اطلب «مسك المدينة»، افرك ورقة بين أصابعك وشمّها.",
+   "At a plant nursery, ask for \"Madinah musk\", rub a leaf between your fingers and smell.",
+   "myr_nab"
+  ],
+  "myth": [
+   "تحسب «فناء الريحان» في قصر الحمراء فيه ريحان؟ سياجه آس.",
+   "Think the Alhambra's \"Court of the Rayhan\" is planted with basil? Its hedges are myrtle.",
+   "myr_and"
+  ],
+  "clues": [
+   [
+    "زيتي في جيوب مقفولة داخل ورقتي",
+    "My oil sits in closed pockets inside my leaf",
+    "myr_cav"
+   ],
+   [
+    "أبدأ كافور وبهار، ومعي حلاوة أعشاب",
+    "I am camphor and spice, with a herbal sweetness",
+    "myr_arc"
+   ],
+   [
+    "لي غصن في باقات عرايس العايلة المالكة البريطانية",
+    "A sprig of mine goes into British royal brides' bouquets",
+    "myr_eh"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "Arctander، صاحب مرجع قديم في مواد العطور، يقول إن زيت الآس يركب بشكل ممتاز مع البرغموت، ويشوفه مناسب للكولونيا.",
+     "Arctander, author of an old reference on perfume materials, says myrtle oil blends excellently with bergamot, and finds it interesting for colognes."
+    ],
+    "key": "myr_arc"
+   },
+   {
+    "id": "lavender",
+    "why": [
+     "Arctander يعدّ اللافندر من المواد اللي تركب معه بشكل ممتاز.",
+     "Arctander counts lavender among the materials it blends with excellently."
+    ],
+    "key": "myr_arc"
+   }
+  ]
+ },
+ "bay-rum": {
+  "hook": [
+   "سانت توماس اشتهرت بكولونيا البي رَم، وأغلب زيتها كان من جزيرة صغيرة جنبها.",
+   "St Thomas was famous for bay rum cologne, but most of its oil came from a small island next door.",
+   "bay_verr"
+  ],
+  "near": [
+   "شم حبة قرنفل من درج البهارات: ريحة زيت الباي قريبة منها.",
+   "Smell a clove from the spice drawer: bay oil smells close to it.",
+   "bay_fw"
+  ],
+  "myth": [
+   "تحسب ورق الباي هو ورق الغار حق المطبخ؟ لا، شجرتين من عايلتين مختلفتين.",
+   "Think West Indian bay is the kitchen bay leaf? No, they are two trees from different families.",
+   "bay_stj"
+  ],
+  "clues": [
+   [
+    "ناس يشوفون ريحتي منعشة وحلوة، وناس ما يطيقونها",
+    "Some find my smell fresh and pleasant, others cannot stand it",
+    "bay_arc"
+   ],
+   [
+    "كانوا يغلون ورقي في موية البحر",
+    "They used to boil my leaves in sea water",
+    "bay_fra"
+   ],
+   [
+    "اسمي بالإنجليزي يلخبط الناس مع ورق الغار",
+    "My English name gets me mixed up with laurel",
+    "bay_plm"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "أركتاندر يقول إن النوع اللي شالوا منه المواد الخفيفة يركب ممتاز مع اللافندر.",
+     "Arctander says terpeneless bay oil blends excellently with lavender."
+    ],
+    "key": "bay_arct"
+   }
+  ]
+ },
+ "allspice": {
+  "hook": [
+   "في 1881 طلعت من جامايكا أكثر من 521,000 شجرة بهار حلو صغيرة، انزرعت عشان تصير عصي ومقابض مظلات.",
+   "In 1881 more than 521,000 young allspice trees left Jamaica, grown to become walking sticks and umbrella handles.",
+   "als_gle"
+  ],
+  "near": [
+   "في محل عطارة سعودي اسمه «بهار حلو حب». اجرش حبة وشمها قبل ما تنحط في القدر.",
+   "A Saudi spice shop sells it whole as \"bahar helw\". Crush a berry and smell it before it goes in the pot.",
+   "als_ats"
+  ],
+  "myth": [
+   "تحسب البهار الحلو خلطة بهارات؟ لا، حبة وحدة من شجرة وحدة، ريحتها تجمع القرفة وجوزة الطيب والقرنفل والفلفل.",
+   "Think allspice is a blend? No, it is one berry from one tree, with cinnamon, nutmeg, clove and pepper in its smell.",
+   "als_giv"
+  ],
+  "clues": [
+   [
+    "زمان باعوني عند الصيادلة على إني بلسم",
+    "Druggists once sold me as balsam",
+    "als_pha"
+   ],
+   [
+    "اللي يقطفني يكسر الغصن بيده، ويبعد الحديد عني",
+    "My picker breaks the branch by hand and keeps iron away from me",
+    "als_giv"
+   ],
+   [
+    "اجرشني وتطلع لك أربع روايح: قرفة وجوزة طيب وقرنفل وفلفل",
+    "Crush me and four smells come out: cinnamon, nutmeg, clove and pepper",
+    "als_giv"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "ginger",
+    "why": [
+     "أركتندر يقول إن زيت الاثنين يركب على بعض",
+     "Arctander says their oils blend very well"
+    ],
+    "key": "als_arc"
+   },
+   {
+    "id": "lavender",
+    "why": [
+     "أركتندر يعدّه من الزيوت اللي تركب زين مع البهار الحلو",
+     "Arctander lists it among the oils that blend well with allspice"
+    ],
+    "key": "als_arc"
+   }
+  ]
+ },
+ "davana": {
+  "hook": [
+   "حسب مقال متخصص، أغلب الدافانون، وهو أكثر مادة في الزيت، ما له ريحة. اللي تشمه جاي من مواد كميتها قليلة.",
+   "According to a trade article, most of the davanone, the main compound in the oil, has no smell. What you smell comes from compounds present in small amounts.",
+   "dav_vig"
+  ],
+  "near": [
+   "شم حبة مشمش مجفف: فيها جانب من ريحة زيت الدافانا.",
+   "Smell a dried apricot: it holds one side of the smell of davana oil.",
+   "dav_iff"
+  ],
+  "myth": [
+   "تحسب الدافانا فاكهة من ريحتها؟ لا، عشبة من جنس الشيح.",
+   "Think davana is a fruit because of its smell? No, it is a herb of the wormwood genus.",
+   "dav_kew"
+  ],
+  "clues": [
+   [
+    "موية مالحة تساعد زيتي ينفصل عن الموية",
+    "Salt water helps my oil part from the water",
+    "dav_vig"
+   ],
+   [
+    "واحد شمّني قال جبن، وواحد قال مربى فراولة",
+    "One who smelled me said cheese, another strawberry jam",
+    "dav_doc"
+   ],
+   [
+    "أنا عشبة من جنس الشيح، وريحة زيتي فيها مشمش",
+    "I am a herb of the wormwood genus, and my oil has a touch of apricot",
+    "dav_iff"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "geranium",
+    "why": [
+     "صانعة عطور تشتغل بالمواد الطبيعية تخلطه مع زيت الجيرانيوم عشان تقرّب من ريحة الورد",
+     "A perfumer who works with natural materials blends it with geranium oil to come close to rose"
+    ],
+    "key": "dav_vig"
+   },
+   {
+    "id": "labdanum",
+    "why": [
+     "أركتاندر يقول إنه يركب مع مواد عطور الشيبر والفوجير، ومنها اللابدنوم",
+     "Arctander says it blends with the materials of chypre and fougère perfumes, labdanum among them"
+    ],
+    "key": "dav_arc"
+   }
+  ]
+ },
+ "star-anise": {
+  "hook": [
+   "للنجمة شبيه سام في اليابان. طحنوا ورقه وسوّوه أعواد بخور، وكانوا يعرفون الوقت من احتراقها.",
+   "The star has a poisonous lookalike in Japan. Its leaves were ground into incense sticks, and their burning told the time.",
+   "stn_eykman"
+  ],
+  "near": [
+   "علبة البهارات في مطبخكم: اكسر ذراع من النجمة وافركها، الزيت في خشبها.",
+   "The spice jar in your kitchen: snap an arm off the star and rub it. The oil is in its wood.",
+   "stn_katzer"
+  ],
+  "myth": [
+   "تحسب الريحة في البذرة اللي تلمع؟ لا، الزيت في القشرة الخشبية حولها.",
+   "Think the smell is in the shiny seed? No, the oil sits in the woody shell around it.",
+   "stn_katzer"
+  ],
+  "clues": [
+   [
+    "سمّوني على سيبيريا وأنا أحب الدفا",
+    "They named me after Siberia, though I like it warm",
+    "stn_pharma"
+   ],
+   [
+    "كمية بسيطة مني تخرّب عطر الورد",
+    "A trace of me can ruin a rose perfume",
+    "stn_arc"
+   ],
+   [
+    "تلقاني نجمة خشبية وسط البرياني",
+    "You find me as a woody star in biryani",
+    "stn_katzer"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "orange",
+    "why": [
+     "زيته مع زيت البرتقال الحلو يغطي الروايح الكريهة، في كتاب أركتاندر.",
+     "With sweet orange oil it covers foul smells, in the book by Arctander."
+    ],
+    "key": "stn_arc"
+   }
+  ]
+ },
+ "cassia": {
+  "hook": [
+   "كلمة «دارسين» اللي على كيس القرفة معناها «خشب الصين».",
+   "The word darseen on a Saudi bag of cinnamon means “Chinese wood”.",
+   "cas_ira"
+  ],
+  "near": [
+   "الكولا: مجلة لصنّاع العطور كتبت في 1994 إن زيتها مادة ثمينة في مشروبات الكولا.",
+   "Cola: a perfumers' magazine wrote in 1994 that its oil is a highly valued ingredient of cola drinks.",
+   "cas_pf"
+  ],
+  "myth": [
+   "تحسب زيتها من الأعواد؟ أغلبه من الورق والأغصان.",
+   "Think the oil comes from the sticks? Most of it comes from leaves and branches.",
+   "cas_pf"
+  ],
+  "clues": [
+   [
+    "زيتي ما يطفو، ينزل تحت الموية",
+    "My oil does not float, it sinks under water",
+    "cas_gil"
+   ],
+   [
+    "غشوني قبل أكثر من قرن بصمغ الصنوبر والبترول",
+    "Over a century ago they cut me with pine rosin and petroleum",
+    "cas_gil"
+   ],
+   [
+    "عودي طبقة وحدة سميكة، وقريبتي طبقات رقيقة",
+    "My stick is one thick layer; my cousin's is many thin ones",
+    "cas_nus"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "موقع كتاب Arctander يذكر زيتها من المواد اللي ينخلط معها زيت الباتشولي",
+     "The online edition of Arctander lists its oil among the blend partners of patchouli"
+    ],
+    "key": "cas_arc"
+   }
+  ]
+ },
+ "angelica-root": {
+  "hook": [
+   "في جذر الأنجليكا مسك طبيعي، ما له علاقة بأي حيوان.",
+   "Angelica root holds a natural musk that has nothing to do with any animal.",
+   "ang_arc"
+  ],
+  "near": [
+   "في عطر «أنجليك نوار» من جيرلان: خلاصة من بذور النبتة وخلاصة من جذورها.",
+   "In Guerlain's Angélique Noire: one extract from the plant's seeds and one from its roots.",
+   "ang_gue"
+  ],
+  "myth": [
+   "تحسب زيت الأنجليكا واحد؟ لا، زيت الجذر غير زيت البذور، والمسك في الجذر أكثر.",
+   "Think there is only one angelica oil? No, root and seed oils differ, and the root holds more musk.",
+   "ang_mus"
+  ],
+  "clues": [
+   [
+    "رمتني ملكة لما أهداني لها الملك",
+    "A queen threw me away when the king gave me to her",
+    "ang_hei"
+   ],
+   [
+    "أطلع من التراب، وفيني مسك ما جا من حيوان",
+    "I come out of the soil, with a musk from no animal",
+    "ang_arc"
+   ],
+   [
+    "اسمي من اللاتيني، ومعناه ملاك",
+    "My name is from Latin and means angel",
+    "ang_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "Arctander يذكره من المواد اللي تركب مع زيت الجذر",
+     "Arctander lists it among the materials that blend well with the root oil"
+    ],
+    "key": "ang_arc"
+   },
+   {
+    "id": "vetiver",
+    "why": [
+     "جذر مع جذر: Arctander يذكره من اللي يركبون مع زيت الأنجليكا",
+     "Root with root: Arctander lists it as a good partner"
+    ],
+    "key": "ang_arc"
+   }
+  ]
+ },
+ "ionone-alpha": {
+  "hook": [
+   "زبادي مكتوب عليه «نكهة طبيعية»، وانكشف إن نكهته من مصنع بسبب مادة ريحتها بنفسج.",
+   "A yoghurt labelled “natural flavour” was traced to a factory by a material that smells of violets.",
+   "iona_dk"
+  ],
+  "near": [
+   "اهرس حبة راسبيري وقرّبها من خشمك. هالمادة طلعت من أعلى قمتين لما حللوا هواه بجهاز.",
+   "Crush a raspberry and bring it to your nose. This material gave one of the two tallest peaks when its air was analysed.",
+   "iona_dk"
+  ],
+  "myth": [
+   "تحسب فيه ناس ما يشمون البنفسج أبد؟ في التجربة كان الضعف مع أختها البيتا، مو معها.",
+   "Do you think some people cannot smell violets at all? In the experiment the weakness was with its sister beta, not with it.",
+   "iona_pl"
+  ],
+  "clues": [
+   [
+    "خنفسة تاكل الورد تجيني وتترك أختي",
+    "A rose-eating beetle comes to me and leaves my sister",
+    "iona_us"
+   ],
+   [
+    "لي توأم يعكسني مثل المراية",
+    "I have a twin who is my mirror image",
+    "iona_th"
+   ],
+   [
+    "ريحتي بنفسج، وتلقاني في الراسبيري",
+    "I smell of violets and hide in raspberries",
+    "iona_dk"
+   ]
+  ],
+  "pair": null
+ },
+ "damascone-alpha": {
+  "hook": [
+   "مادة ما عجبت صنّاع العطور في Firmenich أول ما شمّوها، وصارت بعدين من مواد ريحة الورد.",
+   "Firmenich's perfumers disliked this material when they first smelled it, and it later became part of the smell of rose in perfume.",
+   "dma_pf"
+  ],
+  "near": [
+   "في الشاهي الأحمر، موجودة فيه طبيعيًا.",
+   "In black tea, where it occurs naturally.",
+   "dma_pf"
+  ],
+  "myth": [
+   "تحسب «Rose Ketones» على العلبة يعني زيت ورد؟ لا، هذا اسم عايلة مواد فيها جوانب من ريحة الورد، وممكن تكون مصنّعة.",
+   "Think “Rose Ketones” on a label means rose oil? No, it is a family of materials that each smell of a part of the rose, and they may be synthetic.",
+   "dma_lu"
+  ],
+  "clues": [
+   [
+    "لي نسختين في المراية: وحدة ريحتها فلّين، والثانية بتلات ورد",
+    "I have two mirror versions: one smells of cork, the other of rose petals",
+    "dma_pt"
+   ],
+   [
+    "وهم يصنعوني طلعت معي بالغلط مادة ثانية، وصارت مادة عطر",
+    "While I was being made another material formed by accident, and it became a perfume material",
+    "dma_pf"
+   ],
+   [
+    "ريحتي تفاح وورد، ونسخة مني في الشاهي",
+    "I smell of apple and rose, and one version of me is in tea",
+    "dma_pf"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "tuberose",
+    "why": [
+     "ScenTree يذكر إنها تدخل في خلطات التيوبروز",
+     "ScenTree lists it for tuberose notes"
+    ],
+    "key": "dma_sc"
+   },
+   {
+    "id": "rose",
+    "why": [
+     "تعطي خلطات الورد جانب فاكهي وزهري",
+     "It brings a floral, fruity side to rose accords"
+    ],
+    "key": "dma_ds"
+   }
+  ]
+ },
+ "damascenone-beta": {
+  "hook": [
+   "مادة نسبتها 0.14٪ من زيت الورد، وتعطيه 70٪ من قوة ريحته في حسبة كيميائية.",
+   "One material makes up 0.14% of rose oil and, by one chemical calculation, 70% of its smelling power.",
+   "dme_br"
+  ],
+  "near": [
+   "اطبخ تفاح: الحرارة تطلّعه من التفاح نفسه.",
+   "Cook some apples: heat brings it out of the fruit itself.",
+   "dme_ap"
+  ],
+  "myth": [
+   "تحسب إن أكثر مادة في زيت الورد هي سر ريحته؟ في الحسبة، 38٪ من الزيت ما تعطي إلا 4.3٪ من القوة.",
+   "Think the most plentiful material gives rose oil its smell? In one calculation, 38% of the oil gives only 4.3% of the power.",
+   "dme_br"
+  ],
+  "clues": [
+   [
+    "ما تلقاني في البتلات، وتلقاني في زيتها",
+    "You will not find me in the petals, only in their oil",
+    "dme_br"
+   ],
+   [
+    "أزيد في حبة القهوة إذا انحمست",
+    "I grow in the coffee bean when it is roasted",
+    "dme_cz"
+   ],
+   [
+    "ريحتي ورد وتفاح مطبوخ",
+    "I smell of rose and cooked apple",
+    "dme_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose-damask",
+    "why": [
+     "يخلي خلطة الورد أقرب للطبيعي وأوسع",
+     "It makes a rose blend fuller and more natural"
+    ],
+    "key": "dme_pf"
+   }
+  ]
+ },
+ "rose-oxide": {
+  "hook": [
+   "فيه خنفسا ترش مادة موجودة في دهن الورد على اللي يضايقها، ورشتها توصل أبعد من نص متر.",
+   "One beetle sprays a compound found in rose oil at anything that bothers it, and the spray reaches more than half a metre.",
+   "rox_bg"
+  ],
+  "near": [
+   "قشّر حبة ليتشي وشمّها. أكسيد الورد من أهم المواد في ريحتها.",
+   "Peel a lychee and smell it. Rose oxide is one of the main materials in its scent.",
+   "rox_ly"
+  ],
+  "myth": [
+   "تحسب إن فيه معدن لأن اسمه أكسيد؟ جزيئه كربون وهيدروجين وأكسجين بس.",
+   "Think it holds metal because it is called an oxide? Its molecule is only carbon, hydrogen and oxygen.",
+   "rox_st"
+  ],
+  "clues": [
+   [
+    "رسموا شكلي غلط، وما صلّحوه إلا بعد عشر سنين",
+    "They drew my shape wrong, and it took ten years to correct",
+    "rox_ch"
+   ],
+   [
+    "فيه خنفسا ترشني على اللي يضايقها",
+    "A beetle sprays me at anything that bothers it",
+    "rox_bg"
+   ],
+   [
+    "أجيب للعطر ريحة ساق الوردة الأخضر",
+    "I bring the smell of a green rose stem to a perfume",
+    "rox_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose-damask",
+    "why": [
+     "موقع ScenTree يقول إنه يدخل في تركيب ريحة الورد، ويعطيها لمسة الساق الأخضر.",
+     "ScenTree says it is used to rebuild the smell of rose, for its green stem."
+    ],
+    "key": "rox_st"
+   },
+   {
+    "id": "geranium",
+    "why": [
+     "موقع ScenTree يقول إنه يعطي ريحة الجيرانيوم لمسة فاكهة.",
+     "ScenTree says it gives geranium notes a fruity nuance."
+    ],
+    "key": "rox_st"
+   }
+  ]
  }
 }

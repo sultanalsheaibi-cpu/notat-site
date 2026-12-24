@@ -1,0 +1,120 @@
+{
+ "id": "marigold",
+ "src": [
+  [
+   "ScenTree (perfumery database): Tagetes minuta oil",
+   "https://www.scentree.co/en/Tagetes_minuta_oil.html"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Tagetes Absolute and Tagetes Oil",
+   "https://arctanderonline.com/material/ARC-0474"
+  ],
+  [
+   "Identification of odor impact compounds of Tagetes minuta L. essential oil (2009), J. Agric. Food Chem.",
+   "https://doi.org/10.1021/jf9016509"
+  ],
+  [
+   "Foliar micromorphology of Tagetes minuta L. leaves (2021), Micron",
+   "https://doi.org/10.1016/j.micron.2021.103125"
+  ],
+  [
+   "Soule (1993), Tagetes minuta: a potential new herb from South America, Purdue University",
+   "https://hort.purdue.edu/newcrop/proceedings1993/V2-649.html"
+  ],
+  [
+   "Eden Botanicals (seller): Tagetes EO",
+   "https://www.edenbotanicals.com/tagetes.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "الزيت المقطّر من القطيفة البرية Tagetes minuta، ومطلقها",
+  "Distilled oil of wild marigold, Tagetes minuta, and its absolute"
+ ],
+ "layers": {
+  "top": null,
+  "heart": [
+   "ScenTree يحط الزيت في قلب العطر، ويصنّف ريحته فاكهة صفراء، ومعها عشب ولمسة تخمّر. [1]",
+   "ScenTree places the oil in the middle of a perfume, its heart, and classes the smell as yellow fruit, grassy and boozy. [1]"
+  ],
+  "base": [
+   "Arctander يقول إن ريحة المطلق تنتهي بأعشاب فيها مرارة خفيفة. [2]",
+   "The absolute dries down to herbs with a slight bitterness, according to Arctander. [2]"
+  ]
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "الأوراق والزهور والسيقان",
+   "Leaves, flowers and stems"
+  ],
+  "d": [
+   "في الورقة جيوب صغيرة تحت سطحها، يتجمع فيها اللي تفرزه النبتة. [4] وتنشاف من تحت الورقة نقط برتقالية، ومثلها على الساق وكاس الزهرة. [5]",
+   "The leaf holds small pockets under its surface where the plant's secretions gather. [4] They show as orange dots on the underside, and the stem and the cup of the flower carry them too. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "إيثيل 2-ميثيل بروبانوات",
+    "Ethyl 2-methylpropanoate"
+   ],
+   "f": "C6H12O2",
+   "smiles": "CCOC(=O)C(C)C",
+   "d": [
+    "في دراسة شمّت الزيت بطريقتين، طلعت هالمادة في المرتين من أقوى الروائح اللي فيه، ومن اللي يعطونه ريحة الفاكهة. وفيه مواد شمّوها بالأنف وأول جهاز استعملوه ما لقطها. [3]",
+    "A study that sniffed the oil by two methods ranked it among the strongest smells both times, and it is one source of the fruitiness. Noses also picked up some compounds that the first instrument missed. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 259.8,87.1 L 216.7,114.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 216.7,114.3 L 179.9,94.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 163.3,95.8 L 128.4,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 124.5,115.7 L 126.2,159.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 132.2,115.4 L 133.9,159.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 128.4,117.7 L 83.3,94.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 83.3,94.0 L 40.2,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 83.3,94.0 L 81.3,43.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 218.9,112.9 L 216.7,114.3 L 214.9,113.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 130.2,116.6 L 128.4,117.7 L 126.2,116.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 164.9 90.6\nQ 164.9 87.1, 166.7 85.2\nQ 168.4 83.2, 171.6 83.2\nQ 174.8 83.2, 176.5 85.2\nQ 178.2 87.1, 178.2 90.6\nQ 178.2 94.1, 176.5 96.1\nQ 174.7 98.1, 171.6 98.1\nQ 168.4 98.1, 166.7 96.1\nQ 164.9 94.1, 164.9 90.6\nM 171.6 96.4\nQ 173.8 96.4, 175.0 94.9\nQ 176.2 93.5, 176.2 90.6\nQ 176.2 87.7, 175.0 86.3\nQ 173.8 84.9, 171.6 84.9\nQ 169.4 84.9, 168.2 86.3\nQ 167.0 87.7, 167.0 90.6\nQ 167.0 93.5, 168.2 94.9\nQ 169.4 96.4, 171.6 96.4\n' fill='currentColor'/>\n<path class='atom-4' d='M 123.8 168.7\nQ 123.8 165.3, 125.5 163.3\nQ 127.2 161.4, 130.4 161.4\nQ 133.6 161.4, 135.3 163.3\nQ 137.0 165.3, 137.0 168.7\nQ 137.0 172.2, 135.3 174.2\nQ 133.6 176.2, 130.4 176.2\nQ 127.2 176.2, 125.5 174.2\nQ 123.8 172.3, 123.8 168.7\nM 130.4 174.6\nQ 132.6 174.6, 133.8 173.1\nQ 135.0 171.6, 135.0 168.7\nQ 135.0 165.9, 133.8 164.5\nQ 132.6 163.0, 130.4 163.0\nQ 128.2 163.0, 127.0 164.4\nQ 125.8 165.9, 125.8 168.7\nQ 125.8 171.6, 127.0 173.1\nQ 128.2 174.6, 130.4 174.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "(E)-تاجيتون",
+    "(E)-Tagetone"
+   ],
+   "f": "C10H16O",
+   "smiles": "CC(C)CC(=O)/C=C(\\C)/C=C",
+   "d": [
+    "التاجيتون اسمه جاي من اسم النبتة. ScenTree يقدّره بين 40 و50٪ من الزيت، [1] وArctander يرجّح إنه ورا ريحته الغريبة. [2]",
+    "Tagetone is named after the plant. ScenTree puts it at 40 to 50% of the oil, [1] and Arctander thinks it is probably behind the peculiar smell. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,74.8 L 59.8,96.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 59.8,96.0 L 59.4,137.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 59.8,96.0 L 96.1,75.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 96.1,75.5 L 131.9,96.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 128.8,94.8 L 128.5,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 135.0,94.9 L 134.7,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 131.9,96.6 L 168.1,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 168.1,76.2 L 203.9,97.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 168.0,83.4 L 197.7,100.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 203.9,97.3 L 203.6,138.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 203.9,97.3 L 240.2,76.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 240.2,76.8 L 276.0,98.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 240.1,84.0 L 272.8,103.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 94.2,76.5 L 96.1,75.5 L 97.8,76.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 130.1,95.6 L 131.9,96.6 L 133.7,95.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 166.3,77.2 L 168.1,76.2 L 169.9,77.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.4,77.9 L 240.2,76.8 L 242.0,77.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 126.1 138.3\nQ 126.1 135.4, 127.5 133.9\nQ 128.9 132.3, 131.5 132.3\nQ 134.1 132.3, 135.5 133.9\nQ 136.9 135.4, 136.9 138.3\nQ 136.9 141.1, 135.5 142.8\nQ 134.1 144.4, 131.5 144.4\nQ 128.9 144.4, 127.5 142.8\nQ 126.1 141.1, 126.1 138.3\nM 131.5 143.0\nQ 133.3 143.0, 134.3 141.8\nQ 135.2 140.6, 135.2 138.3\nQ 135.2 136.0, 134.3 134.8\nQ 133.3 133.6, 131.5 133.6\nQ 129.7 133.6, 128.7 134.8\nQ 127.8 135.9, 127.8 138.3\nQ 127.8 140.6, 128.7 141.8\nQ 129.7 143.0, 131.5 143.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "للتاجيتون شكلين، والرسمة لواحد منهم.",
+  "Tagetone has two forms, and the drawing shows one of them."
+ ],
+ "price": {
+  "fig": "$577.25",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر الزيت، مو الزهور، عند Eden Botanicals بالدولار الأمريكي. والصفحة ما تذكر الضريبة، ولا تحدد البلد اللي جا منه. [6]",
+   "The price of a 1 kg pack of the oil, not the flowers, at Eden Botanicals, in US dollars. The page does not mention tax or name a single country of origin. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "في العطور ومستحضرات التجميل: الاتحاد الأوروبي ما يسمح بزيت القطيفة البرية في كريمات الشمس ولا في منتجات مخصصة للتعرض للشمس، [8] لأن الجلد ممكن يتأذى إذا تعرض للشمس وهو عليه. ولهالسبب المسموح منه في العطر كمية قليلة جدًا. [7]\nIFRA، التعديل 51: حده 0.01٪ من العطر الجاهز كله (الفئة 4). ومادة ألفا تيرثينيل داخل الزيت أو المطلق ما تتعدى 0.35٪. والقطيفة كبيرة الزهرة Tagetes erecta ممنوعة في العطور كلها. [7]\nالاتحاد الأوروبي: 0.01٪ في منتج يبقى على البشرة، و0.1٪ في منتج ينغسل، مع نفس حد الألفا تيرثينيل. ويمنع Tagetes erecta. والليمونين ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى، أو 0.01٪ في منتج ينغسل. [8] والليمونين من مواد هالزيت. [1]\nهيئة الغذاء والدواء السعودية: زيت Tagetes minuta ومستخلصها في قائمة المواد المقيّدة، [9] وTagetes erecta في قائمة المحظورة. [10]",
+  "In perfume and cosmetics, the EU does not allow wild marigold oil in sunscreens or in products meant for sun exposure, [8] because skin can react badly to sunlight with the oil on it. For the same reason only a tiny amount is allowed in perfume. [7]\nIFRA, 51st Amendment: the limit is 0.01% of the whole finished perfume (category 4). Alpha-terthienyl in the oil or absolute must not exceed 0.35%. The large-flowered marigold, Tagetes erecta, is banned from all perfume. [7]\nEU: 0.01% in leave-on products and 0.1% in rinse-off products, with the same alpha-terthienyl limit. Tagetes erecta is banned there. Limonene must be named on the label above 0.001% in leave-on or 0.01% in rinse-off products. [8] Limonene is one of the components of this oil. [1]\nSaudi Food and Drug Authority: Tagetes minuta oil and extract are on the restricted list, [9] and Tagetes erecta is on the prohibited list. [10]"
+ ]
+}

@@ -1869,6 +1869,36 @@
   }
  },
  {
+  "id": "rose-oxide",
+  "t": "أكسيد الورد",
+  "lat": "Rose oxide",
+  "d": "مادة في دهن الورد ريحتها ورد أخضر ومعدني، مثل ساق الوردة، وفيه خنفسا ترشها عشان تدافع عن نفسها.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Rose oxide",
+    "https://www.scentree.co/en/Rose_oxide.html"
+   ],
+   [
+    "Seidel and Stoll (1961), Konstitution und Synthese des Oxyds C10H18O aus bulgarischem Rosenöl, CHIMIA 15",
+    "https://www.chimia.ch/chimia/article/view/1961_311"
+   ],
+   [
+    "Chemical defensive behaviour and glands of the longhorn beetle Aromia bungii (2026)",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12841808/fullTextXML"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rose-oxide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-Methyl-2-(2-methylprop-1-enyl)oxane",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "phenethyl-alcohol",
   "t": "كحول الفينيل إيثيل",
   "lat": "Phenethyl alcohol",
@@ -2083,6 +2113,36 @@
   }
  },
  {
+  "id": "ionone-alpha",
+  "t": "الألفا أيونون",
+  "lat": "Alpha-Ionone",
+  "d": "مادة ريحتها بنفسج فيه توت. موجودة في الراسبيري وزهر البنفسج، والأغلب في العطور مصنّع.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Alpha-ionone",
+    "https://www.scentree.co/en/Alpha-ionone.html"
+   ],
+   [
+    "Hansen, Frandsen and Fromberg (Technical University of Denmark, 2015), Authenticity of raspberry flavor, Food Science & Nutrition",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867754"
+   ],
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry, Chimia 55, 379",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ionone-alpha.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(E)-4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-3-buten-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "damascone-beta",
   "t": "البيتا داماسكون",
   "lat": "Beta-Damascone",
@@ -2106,6 +2166,66 @@
    "cr": "",
    "crl": "",
    "sci": "(E)-1-(2,6,6-trimethylcyclohexen-1-yl)but-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "damascone-alpha",
+  "t": "الألفا داماسكون",
+  "lat": "Alpha-Damascone",
+  "d": "مادة كيميائية أحادية ريحتها تفاح أخضر وورد. ما عجبت صنّاع العطور في Firmenich أول مرة، ثم دخلت بكثرة في عطر Nahéma.",
+  "src": [
+   [
+    "dsm-firmenich (maker): Damascone Alpha",
+    "https://studio.dsm-firmenich.com/product/damascone-alpha-pe-937470"
+   ],
+   [
+    "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/damascone-alpha.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2E)-1-(2,6,6-trimethylcyclohex-2-en-1-yl)but-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "damascenone-beta",
+  "t": "الداماسكينون",
+  "lat": "Beta-Damascenone",
+  "d": "مادة ريحتها ورد وبرقوق وتفاح مطبوخ. نسبتها في زيت الورد 0.14٪ بس، وفي حسبة كيميائية طلعت أقوى المواد المحسوبة على الخشم.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Damascenone",
+    "https://www.scentree.co/en/Damascenone.html"
+   ],
+   [
+    "Simon Cotton, University of Birmingham (2015): Beta-Damascenone, Molecule of the Month",
+    "https://www.chm.bris.ac.uk/motm/damascenone/damascenoneh.htm"
+   ],
+   [
+    "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/damascenone-beta.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-(2,6,6-trimethylcyclohexa-1,3-dienyl)-2-buten-1-one",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3077,6 +3197,32 @@
   }
  },
  {
+  "id": "star-anise",
+  "t": "اليانسون النجمي",
+  "lat": "Star anise",
+  "d": "ثمر شجرة آسيوية على شكل نجمة، يتقطر منه زيت حلو قريب من ريحة اليانسون.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Illicium verum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554553-1"
+   ],
+   [
+    "ScenTree (perfumery database): Star anise oil",
+    "https://www.scentree.co/en/Star_anise_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/star-anise.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Illicium verum",
+   "part": "الثمرة",
+   "origin": "من جنوب الصين إلى شمال فيتنام",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pink-pepper",
   "t": "الفلفل الوردي",
   "lat": "Pink pepper",
@@ -3155,6 +3301,32 @@
   }
  },
  {
+  "id": "cassia",
+  "t": "القرفة الصينية",
+  "lat": "Cassia",
+  "d": "شجرة من عايلة الغار: قشرها السميك أعواد، وورقها وأغصانها يتقطر منها زيت بهاري دافي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cinnamomum aromaticum (the accepted name; also cited as Cinnamomum cassia)",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463288-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cassia Oil",
+    "https://arctanderonline.com/material/ARC-0085"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cassia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cinnamomum cassia",
+   "part": "الورق والأغصان للزيت، والقشرة للأعواد",
+   "origin": "جنوب شرق الصين وفيتنام",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coriander",
   "t": "الكزبرة",
   "lat": "Coriander",
@@ -3228,6 +3400,58 @@
    "sci": "Syzygium aromaticum",
    "part": "برعم الزهرة",
    "origin": "جزر الملوك، شرق إندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "allspice",
+  "t": "البهار الحلو",
+  "lat": "Allspice",
+  "d": "حب مجفف من شجرة موطنها الكاريبي وأمريكا الوسطى، يتقطر منه زيت بهاري حلو قريب من القرنفل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pimenta dioica",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196799-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Pimenta Berry Oil",
+    "https://arctanderonline.com/material/ARC-0410"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/allspice.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pimenta dioica",
+   "part": "الحب (الثمر الأخضر المجفف)",
+   "origin": "جنوب المكسيك وأمريكا الوسطى والكاريبي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "bay-rum",
+  "t": "ورق الباي",
+  "lat": "West Indian Bay",
+  "d": "شجرة كاريبية من عايلة الآس، يتقطر من ورقها زيت بهاري. وهي غير ورق الغار.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pimenta racemosa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196820-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bay Leaf Oil",
+    "https://arctanderonline.com/material/ARC-0040"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bay-rum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pimenta racemosa",
+   "part": "الورق",
+   "origin": "الكاريبي لين فنزويلا",
    "steps": [],
    "src": []
   }
@@ -3445,6 +3669,40 @@
   }
  },
  {
+  "id": "spearmint",
+  "t": "النعناع السنبلي",
+  "lat": "Spearmint",
+  "d": "هو النعناع البلدي في المدينة المنورة. زيته دافي وعشبي، ومادته الأساسية الكارفون.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Mentha spicata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:451162-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spearmint Oil",
+    "https://arctanderonline.com/material/ARC-0460"
+   ],
+   [
+    "Farouk et al. (2021), aromatic plants cultivated in Madinah, Molecules 26, 4145",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308032"
+   ],
+   [
+    "ScenTree (perfumery database): Mentha spearmint oil",
+    "https://www.scentree.co/en/Mentha_spearmint_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spearmint.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Mentha spicata",
+   "part": "الورق والقمم المزهرة",
+   "origin": "من أوروبا إلى الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "citronella",
   "t": "السترونيلا",
   "lat": "Citronella",
@@ -3492,6 +3750,32 @@
    "sci": "Cymbopogon flexuosus, C. citratus",
    "part": "الورق",
    "origin": "الهند وجنوب شرق آسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "verbena",
+  "t": "اللويزة",
+  "lat": "Lemon verbena",
+  "d": "شجيرة ورقها ريحته ليمون، ويدخل مطلقها في العطور. تعرفها العطور باسم فيربينا.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Aloysia citrodora",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1015994-1"
+   ],
+   [
+    "Mosciano (1992), Perfumer & Flavorist 17, quoted by The Good Scents Company: verbena absolute",
+    "https://www.thegoodscentscompany.com/data/ab1051641.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/verbena.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Aloysia citrodora",
+   "part": "الورق",
+   "origin": "من جنوب بوليفيا إلى شمال غرب الأرجنتين",
    "steps": [],
    "src": []
   }
@@ -3691,6 +3975,32 @@
   }
  },
  {
+  "id": "myrtle",
+  "t": "الآس",
+  "lat": "Myrtle",
+  "d": "شجيرة خضراء طول السنة، نعرفها باسم مسك المدينة، يتقطر من ورقها زيت منعش فيه كافور وبهار.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Myrtus communis",
+    "https://www.gbif.org/species/207353172"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrtle Oil",
+    "https://arctanderonline.com/material/ARC-0338"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/myrtle.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myrtus communis",
+   "part": "الورق والأغصان الصغيرة",
+   "origin": "المتوسط وغرب آسيا، ومنها السعودية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pine",
   "t": "الصنوبر",
   "lat": "Pine",
@@ -3743,6 +4053,32 @@
   }
  },
  {
+  "id": "davana",
+  "t": "الدافانا",
+  "lat": "Davana",
+  "d": "عشبة هندية من جنس الشيح، يتقطر منها زيت ريحته فاكهة مجففة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia pallens",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77300221-1"
+   ],
+   [
+    "Hellivan (2011), Davana Oil, Perfumer & Flavorist (the author works at Vigon, a supplier)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/10/pf.PF_36_11_038_06.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/davana.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia pallens",
+   "part": "العشبة المزهرة",
+   "origin": "جنوب الهند",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "sage",
   "t": "المرمية",
   "lat": "Sage",
@@ -3764,6 +4100,32 @@
    "sci": "Salvia officinalis",
    "part": "الورق",
    "origin": "من جنوب غرب ألمانيا إلى جنوب أوروبا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hyssop",
+  "t": "الزوفا",
+  "lat": "Hyssop",
+  "d": "شجيرة عطرية من عائلة النعناع، يتقطر من رؤوسها المزهرة زيت ريحته كافور حلو وبهار.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: genus Dracocephalum, with Hyssopus as a synonym",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331573-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Hyssop Oil",
+    "https://arctanderonline.com/material/ARC-0229"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hyssop.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Hyssopus officinalis",
+   "part": "الرؤوس المزهرة",
+   "origin": "من أوروبا إلى إيران",
    "steps": [],
    "src": []
   }
@@ -3816,6 +4178,32 @@
    "sci": "Lavandula × intermedia",
    "part": "الزهر والسيقان",
    "origin": "من جنوب شرق فرنسا إلى شمال شرق إسبانيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "spike-lavender",
+  "t": "لافندر السنبلة",
+  "lat": "Spike lavender",
+  "d": "قريب اللافندر من جبال إسبانيا، زيته أعشاب منعشة فيها كافور، ومنه ومن اللافندر طلع اللافندين.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lavandula latifolia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449051-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spike Lavender Oil",
+    "https://arctanderonline.com/material/ARC-0461"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spike-lavender.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula latifolia",
+   "part": "الأطراف المزهرة",
+   "origin": "من إسبانيا إلى شمال وسط إيطاليا",
    "steps": [],
    "src": []
   }
@@ -3958,6 +4346,32 @@
    "sci": "Daucus carota",
    "part": "البذور",
    "origin": "أوروبا وشمال أفريقيا إلى جنوب الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "angelica-root",
+  "t": "جذر الأنجليكا",
+  "lat": "Angelica root",
+  "d": "جذر نبتة شمالية اسمها حشيشة الملاك، يتقطر منه زيت ريحته فلفل وتراب وخشب ومسك.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Angelica archangelica",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837560-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Angelica Root Oil",
+    "https://arctanderonline.com/material/ARC-0018"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/angelica-root.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Angelica archangelica",
+   "part": "الجذر",
+   "origin": "من غرينلاند وأوروبا إلى غرب سيبيريا",
    "steps": [],
    "src": []
   }

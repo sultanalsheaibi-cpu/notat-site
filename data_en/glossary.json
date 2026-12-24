@@ -1869,6 +1869,36 @@
   }
  },
  {
+  "id": "rose-oxide",
+  "t": "Rose oxide",
+  "lat": "أكسيد الورد",
+  "d": "A compound in rose oil that smells of green, metallic rose, like the stem. One beetle sprays it to defend itself.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Rose oxide",
+    "https://www.scentree.co/en/Rose_oxide.html"
+   ],
+   [
+    "Seidel and Stoll (1961), Konstitution und Synthese des Oxyds C10H18O aus bulgarischem Rosenöl, CHIMIA 15",
+    "https://www.chimia.ch/chimia/article/view/1961_311"
+   ],
+   [
+    "Chemical defensive behaviour and glands of the longhorn beetle Aromia bungii (2026)",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12841808/fullTextXML"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rose-oxide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-Methyl-2-(2-methylprop-1-enyl)oxane",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "phenethyl-alcohol",
   "t": "Phenethyl alcohol",
   "lat": "كحول الفينيل إيثيل",
@@ -2083,6 +2113,36 @@
   }
  },
  {
+  "id": "ionone-alpha",
+  "t": "Alpha-Ionone",
+  "lat": "الألفا أيونون",
+  "d": "A material that smells of violets with berries. It occurs in raspberries and violet flowers, though most of it in perfume is synthetic.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Alpha-ionone",
+    "https://www.scentree.co/en/Alpha-ionone.html"
+   ],
+   [
+    "Hansen, Frandsen and Fromberg (Technical University of Denmark, 2015), Authenticity of raspberry flavor, Food Science & Nutrition",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867754"
+   ],
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry, Chimia 55, 379",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ionone-alpha.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(E)-4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-3-buten-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "damascone-beta",
   "t": "Beta-Damascone",
   "lat": "البيتا داماسكون",
@@ -2106,6 +2166,66 @@
    "cr": "",
    "crl": "",
    "sci": "(E)-1-(2,6,6-trimethylcyclohexen-1-yl)but-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "damascone-alpha",
+  "t": "Alpha-Damascone",
+  "lat": "الألفا داماسكون",
+  "d": "A single chemical that smells of green apple and rose. Firmenich's perfumers disliked it at first, and later it went heavily into the perfume Nahéma.",
+  "src": [
+   [
+    "dsm-firmenich (maker): Damascone Alpha",
+    "https://studio.dsm-firmenich.com/product/damascone-alpha-pe-937470"
+   ],
+   [
+    "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/damascone-alpha.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(2E)-1-(2,6,6-trimethylcyclohex-2-en-1-yl)but-2-en-1-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "damascenone-beta",
+  "t": "Damascenone",
+  "lat": "الداماسكينون",
+  "d": "A material that smells of rose, plum and cooked apple. It is just 0.14% of rose oil, yet in one calculation it came out as the strongest of those counted.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Damascenone",
+    "https://www.scentree.co/en/Damascenone.html"
+   ],
+   [
+    "Simon Cotton, University of Birmingham (2015): Beta-Damascenone, Molecule of the Month",
+    "https://www.chm.bris.ac.uk/motm/damascenone/damascenoneh.htm"
+   ],
+   [
+    "Williams (Firmenich, 2002), Rose Ketones: Celebrating 30 Years of Success, Perfumer & Flavorist 27",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2006/05/pf.PF_27_02_018_11.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/damascenone-beta.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-(2,6,6-trimethylcyclohexa-1,3-dienyl)-2-buten-1-one",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3077,6 +3197,32 @@
   }
  },
  {
+  "id": "star-anise",
+  "t": "Star anise",
+  "lat": "اليانسون النجمي",
+  "d": "Star-shaped fruit of an Asian tree, distilled into a sweet oil close to anise.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Illicium verum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554553-1"
+   ],
+   [
+    "ScenTree (perfumery database): Star anise oil",
+    "https://www.scentree.co/en/Star_anise_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/star-anise.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Illicium verum",
+   "part": "Fruit",
+   "origin": "Southern China to northern Vietnam",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pink-pepper",
   "t": "Pink pepper",
   "lat": "الفلفل الوردي",
@@ -3155,6 +3301,32 @@
   }
  },
  {
+  "id": "cassia",
+  "t": "Cassia (Chinese cinnamon)",
+  "lat": "القرفة الصينية",
+  "d": "A laurel-family tree: its thick bark makes sticks, and its leaves and twigs give a warm, spicy oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Cinnamomum aromaticum (the accepted name; also cited as Cinnamomum cassia)",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463288-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cassia Oil",
+    "https://arctanderonline.com/material/ARC-0085"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cassia.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cinnamomum cassia",
+   "part": "Leaves and twigs for the oil, bark for the sticks",
+   "origin": "South-east China and Vietnam",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "coriander",
   "t": "Coriander",
   "lat": "الكزبرة",
@@ -3228,6 +3400,58 @@
    "sci": "Syzygium aromaticum",
    "part": "Flower bud",
    "origin": "Maluku Islands, eastern Indonesia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "allspice",
+  "t": "Allspice",
+  "lat": "البهار الحلو",
+  "d": "Dried berries of a tree native to the Caribbean and Central America, distilled into a sweet, spicy oil close to clove.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pimenta dioica",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196799-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Pimenta Berry Oil",
+    "https://arctanderonline.com/material/ARC-0410"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/allspice.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pimenta dioica",
+   "part": "Berries (dried unripe fruit)",
+   "origin": "Southern Mexico, Central America and the Caribbean",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "bay-rum",
+  "t": "West Indian Bay",
+  "lat": "ورق الباي",
+  "d": "A Caribbean tree of the myrtle family whose leaves give a spicy oil. Not the kitchen bay leaf.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Pimenta racemosa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196820-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Bay Leaf Oil",
+    "https://arctanderonline.com/material/ARC-0040"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bay-rum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pimenta racemosa",
+   "part": "Leaves",
+   "origin": "The Caribbean to Venezuela",
    "steps": [],
    "src": []
   }
@@ -3445,6 +3669,40 @@
   }
  },
  {
+  "id": "spearmint",
+  "t": "Spearmint",
+  "lat": "النعناع السنبلي",
+  "d": "The mint called baladi in Madinah. Its oil is warm and herbal, and its main compound is carvone.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Mentha spicata",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:451162-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spearmint Oil",
+    "https://arctanderonline.com/material/ARC-0460"
+   ],
+   [
+    "Farouk et al. (2021), aromatic plants cultivated in Madinah, Molecules 26, 4145",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308032"
+   ],
+   [
+    "ScenTree (perfumery database): Mentha spearmint oil",
+    "https://www.scentree.co/en/Mentha_spearmint_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spearmint.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Mentha spicata",
+   "part": "Leaves and flowering tops",
+   "origin": "Europe to China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "citronella",
   "t": "Citronella",
   "lat": "السترونيلا",
@@ -3492,6 +3750,32 @@
    "sci": "Cymbopogon flexuosus, C. citratus",
    "part": "Leaves",
    "origin": "India and South-East Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "verbena",
+  "t": "Lemon verbena",
+  "lat": "اللويزة",
+  "d": "A shrub with lemon-scented leaves whose absolute goes into perfume, where the note is called verbena.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Aloysia citrodora",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1015994-1"
+   ],
+   [
+    "Mosciano (1992), Perfumer & Flavorist 17, quoted by The Good Scents Company: verbena absolute",
+    "https://www.thegoodscentscompany.com/data/ab1051641.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/verbena.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Aloysia citrodora",
+   "part": "Leaves",
+   "origin": "Southern Bolivia to north-west Argentina",
    "steps": [],
    "src": []
   }
@@ -3691,6 +3975,32 @@
   }
  },
  {
+  "id": "myrtle",
+  "t": "Myrtle",
+  "lat": "الآس",
+  "d": "An evergreen shrub, known in Saudi Arabia as Madinah musk, whose leaves give a fresh, camphor-spicy oil.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Myrtus communis",
+    "https://www.gbif.org/species/207353172"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Myrtle Oil",
+    "https://arctanderonline.com/material/ARC-0338"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/myrtle.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Myrtus communis",
+   "part": "Leaves and twigs",
+   "origin": "The Mediterranean and western Asia, Saudi Arabia included",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "pine",
   "t": "Pine",
   "lat": "الصنوبر",
@@ -3743,6 +4053,32 @@
   }
  },
  {
+  "id": "davana",
+  "t": "Davana",
+  "lat": "الدافانا",
+  "d": "An Indian herb of the wormwood genus, distilled into an oil that smells of dried fruit.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Artemisia pallens",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77300221-1"
+   ],
+   [
+    "Hellivan (2011), Davana Oil, Perfumer & Flavorist (the author works at Vigon, a supplier)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/10/pf.PF_36_11_038_06.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/davana.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Artemisia pallens",
+   "part": "Flowering herb",
+   "origin": "Southern India",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "sage",
   "t": "Sage",
   "lat": "المرمية",
@@ -3764,6 +4100,32 @@
    "sci": "Salvia officinalis",
    "part": "Leaves",
    "origin": "South-west Germany to southern Europe",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hyssop",
+  "t": "Hyssop",
+  "lat": "الزوفا",
+  "d": "An aromatic bush of the mint family; its flowering tops give an oil that smells of sweet camphor and spice.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: genus Dracocephalum, with Hyssopus as a synonym",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331573-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Hyssop Oil",
+    "https://arctanderonline.com/material/ARC-0229"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hyssop.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Hyssopus officinalis",
+   "part": "Flowering tops",
+   "origin": "Europe to Iran",
    "steps": [],
    "src": []
   }
@@ -3816,6 +4178,32 @@
    "sci": "Lavandula × intermedia",
    "part": "Flowers and stems",
    "origin": "South-east France to north-east Spain",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "spike-lavender",
+  "t": "Spike lavender",
+  "lat": "لافندر السنبلة",
+  "d": "A relative of lavender from the mountains of Spain, whose oil smells of fresh herbs and camphor; a parent of lavandin.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Lavandula latifolia",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449051-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spike Lavender Oil",
+    "https://arctanderonline.com/material/ARC-0461"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spike-lavender.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Lavandula latifolia",
+   "part": "Flowering tops",
+   "origin": "Spain to north central Italy",
    "steps": [],
    "src": []
   }
@@ -3958,6 +4346,32 @@
    "sci": "Daucus carota",
    "part": "Seeds",
    "origin": "Europe and North Africa to southern China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "angelica-root",
+  "t": "Angelica root",
+  "lat": "جذر الأنجليكا",
+  "d": "Root of a northern plant, distilled into an oil that smells of pepper, soil, wood and musk.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Angelica archangelica",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837560-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Angelica Root Oil",
+    "https://arctanderonline.com/material/ARC-0018"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/angelica-root.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Angelica archangelica",
+   "part": "Root",
+   "origin": "Greenland and Europe to western Siberia",
    "steps": [],
    "src": []
   }

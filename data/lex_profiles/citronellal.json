@@ -1,0 +1,95 @@
+{
+ "id": "citronellal",
+ "src": [
+  [
+   "ScenTree (perfumery database): Citronellal",
+   "https://www.scentree.co/en/Citronellal.html"
+  ],
+  [
+   "The Good Scents Company (trade database): citronellal",
+   "https://www.thegoodscentscompany.com/data/rw1032651.html"
+  ],
+  [
+   "Leffingwell (perfumery chemist): the two mirror forms of citronellal",
+   "http://www.leffingwell.com/chirality/citronellal.htm"
+  ],
+  [
+   "Fraterworks (seller): Citronellal",
+   "https://fraterworks.com/products/citronellal"
+  ],
+  [
+   "PCW (seller, France): Citronellal",
+   "https://directpcw.com/en/products/citall-1"
+  ],
+  [
+   "PCW (seller, France): natural citronellal from lemon eucalyptus",
+   "https://directpcw.com/en/products/citallnat-1"
+  ],
+  [
+   "IFRA Standards, 51st Amendment, p. 532-533",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "PubChem: hazard reports from companies to the European Chemicals Agency, citronellal",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/7794/JSON?heading=GHS+Classification"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون من مادة وحدة، منه الطبيعي المفصول من الزيوت ومنه الصناعي",
+  "A colourless liquid made of one compound, either isolated from natural oils or synthetic"
+ ],
+ "layers": null,
+ "lasting": [
+  "كم تثبت؟ الأرقام متقاربة: قاعدة بيانات The Good Scents Company تكتب 16 ساعة للمادة الصافية، [2] ومتجر Fraterworks يكتب 20 ساعة على شريط الشم، وهو ورقة يغمسونها فيه ويشمونها. [4] وما لقينا رقم على البشرة.",
+  "How long does it last? The figures are close: The Good Scents Company database lists 16 hours for the pure material, [2] and the seller Fraterworks lists 20 hours on a smelling strip, a piece of paper dipped in it. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "السيترونيلال",
+    "Citronellal"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(CCC=C(C)C)CC=O",
+   "d": [
+    "ريحته حمضيات خضرا وحادة، حسب موقع ScenTree المتخصص في مواد العطور. [1] وقاعدة بيانات The Good Scents Company تزيد عليها ورد وشمع وأعشاب. [2]",
+    "It smells of sharp, green citrus, says ScenTree, a site on perfumery materials. [1] The Good Scents Company database adds rose, wax and herbs. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,27.1 L 237.7,57.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 237.7,57.8 L 192.0,39.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 192.0,39.9 L 153.7,70.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 153.7,70.5 L 108.0,52.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 108.0,52.7 L 69.7,83.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 109.3,61.1 L 77.6,86.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 69.7,83.3 L 24.0,65.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 69.7,83.3 L 77.1,131.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-1 atom-8' d='M 237.7,57.8 L 245.1,106.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.1,106.3 L 206.8,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 206.8,136.9 L 212.8,176.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 214.7,140.0 L 220.1,175.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.3,40.8 L 192.0,39.9 L 190.1,41.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.6,69.0 L 153.7,70.5 L 151.4,69.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.3,53.6 L 108.0,52.7 L 106.1,54.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.7,103.8 L 245.1,106.3 L 243.2,107.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 208.7,135.4 L 206.8,136.9 L 207.1,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 211.4 184.9\nQ 211.4 181.5, 213.1 179.7\nQ 214.7 177.8, 217.8 177.8\nQ 220.9 177.8, 222.5 179.7\nQ 224.2 181.5, 224.2 184.9\nQ 224.2 188.3, 222.5 190.2\nQ 220.8 192.1, 217.8 192.1\nQ 214.7 192.1, 213.1 190.2\nQ 211.4 188.3, 211.4 184.9\nM 217.8 190.5\nQ 219.9 190.5, 221.0 189.1\nQ 222.2 187.7, 222.2 184.9\nQ 222.2 182.2, 221.0 180.8\nQ 219.9 179.4, 217.8 179.4\nQ 215.7 179.4, 214.5 180.8\nQ 213.4 182.1, 213.4 184.9\nQ 213.4 187.7, 214.5 189.1\nQ 215.7 190.5, 217.8 190.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "له نسختين، كأن وحدة صورة الثانية في المراية. الكيميائي Leffingwell يقول إن ريحة الثنتين قوية ومنعشة، حمضيات مع أعشاب، ووحدة منهم أصفى. ويكفي 25 جزء منه في كل مليار جزء موية عشان ينشم. [3]",
+  "It comes in two versions, each the mirror image of the other. The chemist Leffingwell describes both as powerful and fresh, citrus with herbs, one of them brighter and cleaner. It takes only 25 parts in every billion parts of water to smell it. [3]"
+ ],
+ "price": {
+  "fig": "€58 / €152.50",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "PCW (صناعي / synthetic)",
+   "PCW (طبيعي / natural)"
+  ],
+  "basis": [
+   "سعر عبوة كيلو من المادة نفسها عند البائع الفرنسي PCW، شامل الضريبة: الصناعي هو الأرخص، [5] والأغلى هو الطبيعي المفصول من زيت الكينا الليمونية. [6]",
+   "The price of a 1 kg pack of the material itself from the French seller PCW, tax included: the synthetic is the cheaper one, [5] and the dearer is the natural, isolated from lemon eucalyptus oil. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "في العطور ومستحضرات التجميل، السيترونيلال ممكن يسبب حساسية في الجلد، عشان كذا المنظمة الدولية للعطور تحط له حد أعلى في المنتج الجاهز. [7]\nحد المنظمة (IFRA) في التعديل 51: 0.49٪ من العطر الجاهز اللي ينحط على البشرة (الفئة 4)، وللمنتجات الثانية حدود غيرها. والأسباب المكتوبة: تحسس الجلد، والسمّية على الجسم ككل. [7]\nالاتحاد الأوروبي: ما لقيناه بالاسم ولا بالرقم في لائحة 1223/2009، نسخة 1 مايو 2026. [9]\nالسعودية: ما لقيناه في اللي انفتح لنا من قوائم هيئة الغذاء والدواء للمحظور والمقيّد، بتاريخ 22 ديسمبر 2026. [10]\nالمادة الصافية بدون تخفيف: تهيّج الجلد (H315)، وممكن تسبب حساسية فيه (H317)، وتهيّج العين بشدة (H319)، حسب ScenTree [1] وأغلب بلاغات الشركات للوكالة الأوروبية للمواد الكيميائية. [8] ويضيف ScenTree إنها تشتعل (H227) ومضرة إذا انبلعت (H302). [1]",
+  "In perfume and cosmetics, citronellal may cause skin allergy, which is why the International Fragrance Association sets a maximum for it in the finished product. [7]\nThe association's (IFRA) limit in the 51st Amendment is 0.49% of a finished perfume applied to the skin (category 4), with other limits for other products. The stated reasons are skin sensitisation and systemic toxicity, meaning harm to the body as a whole. [7]\nEuropean Union: we did not find it, by name or number, in Regulation 1223/2009, version of 1 May 2026. [9]\nSaudi Arabia: we did not find it in the parts we could open of the Food and Drug Authority's prohibited and restricted lists, read on 22 December 2026. [10]\nThe pure, undiluted material irritates the skin (H315), may cause skin allergy (H317) and causes serious eye irritation (H319), according to ScenTree [1] and most company reports to the European Chemicals Agency. [8] ScenTree adds that it is combustible (H227) and harmful if swallowed (H302). [1]"
+ ]
+}

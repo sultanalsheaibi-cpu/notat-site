@@ -1,0 +1,146 @@
+{
+ "id": "spearmint",
+ "src": [
+  [
+   "Première Peau (perfume house): Spearmint",
+   "https://premierepeau.com/pages/glossary-terms/spearmint"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Spearmint Oil",
+   "https://arctanderonline.com/material/ARC-0460"
+  ],
+  [
+   "ScenTree (perfumery database): Mentha spearmint oil",
+   "https://www.scentree.co/en/Mentha_spearmint_oil.html"
+  ],
+  [
+   "Kelley and Cadwallader (2018), Identification and Quantitation of Potent Odorants in Spearmint Oils (abstract)",
+   "https://doi.org/10.1021/acs.jafc.6b04852"
+  ],
+  [
+   "Farouk et al. (2021), aromatic plants cultivated in Madinah, Molecules 26, 4145",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308032"
+  ],
+  [
+   "George S. Clark (1989), An Aroma Chemical Profile: Carvone, Perfumer & Flavorist 14",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8917.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Spearmint, Organic",
+   "https://www.edenbotanicals.com/spearmint-organic.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA, 52nd Amendment: End of Consultation Letter (31 August 2026)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت النعناع السنبلي، مقطّر بالبخار",
+  "Spearmint oil, steam distilled"
+ ],
+ "layers": {
+  "top": [
+   "تفتح نعناعية خضراء وفيها برودة، عند دار العطور Première Peau. [1] أما Arctander فيقول إن الزيت كله دافي وعشبي وقوي، وفيه خضرة خفيفة، ويذكّر بالنعناع المهروس. [2] والمادة الأساسية في الزيت، الكارفون، ما فيها برودة المنثول. [6]",
+   "Minty, green and cooling at first, says the perfume house Première Peau. [1] Arctander calls the whole oil warm: herbal, slightly green, powerful, and like the crushed herb. [2] The oil's main compound, carvone, does not have the cooling of menthol. [6]"
+  ],
+  "heart": [
+   "بعد كم ساعة تبقى نعناعية وفيها حلاوة خفيفة. [1]",
+   "After a few hours it is still minty, with a light sweetness. [1]"
+  ],
+  "base": [
+   "بعد كم يوم يبقى منها شي بهاري. [1]",
+   "After a few days something spicy is left. [1]"
+  ]
+ },
+ "lasting": [
+  "36 ساعة، حسب Première Peau. طريقة القياس مو مذكورة. [1]",
+  "36 hours, according to Première Peau. How it was measured is not stated. [1]"
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "النعناع يطلع زيته من ورقه. [3] ووقت التقطير ياخذون معه القمم المزهرة. [2]",
+   "Mint gives its oil from its leaves. [3] For distilling, the flowering tops are taken with them. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الكارفون (النوع اللي في النعناع)",
+    "Carvone (the mint form)"
+   ],
+   "f": "C10H14O",
+   "smiles": "C=C(C)[C@@H]1CC=C(C)C(=O)C1",
+   "d": [
+    "أقوى ريحة في ثلاث زيوت سبيرمنت، في دراسة شم بالأجهزة. [4] وهو الأكثر كمية، من 60 إلى 70٪ من الزيت. [3]",
+    "The strongest smell in three spearmint oils, in an instrument-and-nose study. [4] It is also the most abundant, 60 to 70% of the oil. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 268.2,66.6 L 235.3,108.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 262.2,61.9 L 229.2,103.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 233.6,104.3 L 252.5,151.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 183.2,96.9 L 232.1,100.3 L 235.3,108.6 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-3 atom-3 atom-4' d='M 183.2,96.9 L 164.3,49.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 164.3,49.5 L 113.8,42.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 113.8,42.1 L 82.2,82.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 117.1,50.3 L 91.0,83.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 82.2,82.1 L 31.8,74.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 82.2,82.1 L 101.1,129.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 99.4,125.4 L 73.6,158.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 105.4,130.2 L 79.6,162.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 101.1,129.5 L 151.5,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 151.5,136.9 L 183.2,96.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 182.2,94.5 L 183.2,96.9 L 181.6,98.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 165.3,51.9 L 164.3,49.5 L 161.8,49.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 116.4,42.5 L 113.8,42.1 L 112.3,44.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 100.1,127.2 L 101.1,129.5 L 103.6,129.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 149.0,136.5 L 151.5,136.9 L 153.1,134.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 62.8 169.6\nQ 62.8 166.1, 64.5 164.2\nQ 66.3 162.2, 69.5 162.2\nQ 72.7 162.2, 74.4 164.2\nQ 76.1 166.1, 76.1 169.6\nQ 76.1 173.1, 74.3 175.1\nQ 72.6 177.1, 69.5 177.1\nQ 66.3 177.1, 64.5 175.1\nQ 62.8 173.1, 62.8 169.6\nM 69.5 175.4\nQ 71.7 175.4, 72.8 174.0\nQ 74.0 172.5, 74.0 169.6\nQ 74.0 166.8, 72.8 165.3\nQ 71.7 163.9, 69.5 163.9\nQ 67.3 163.9, 66.0 165.3\nQ 64.9 166.7, 64.9 169.6\nQ 64.9 172.5, 66.0 174.0\nQ 67.3 175.4, 69.5 175.4\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الليمونين",
+    "Limonene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC1=CCC(CC1)C(=C)C",
+   "d": [
+    "الثاني في الكمية، من 15 إلى 20٪. [3] وفي زيت النعناع البلدي من المدينة وصل 27.11٪. [5] ومنه تصنع المصانع الكارفون. [6] واخترناه لكميته، مو لقوة ريحته.",
+    "Second in quantity, 15 to 20%. [3] In the oil of baladi mint from Madinah it reached 27.11%. [5] Factories make carvone from it. [6] It is here for its quantity, not for the strength of its smell."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 266.4,108.6 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 215.4,108.6 L 189.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 206.6,108.6 L 185.5,72.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 189.9,64.5 L 138.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 138.9,64.5 L 113.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 113.4,108.6 L 138.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,152.8 L 189.9,152.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 113.4,108.6 L 62.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 60.2,104.8 L 33.6,150.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.8,108.6 L 40.2,154.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 62.4,108.6 L 36.9,64.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-6 atom-1' d='M 189.9,152.8 L 215.4,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 191.2,66.7 L 189.9,64.5 L 187.4,64.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.5,64.5 L 138.9,64.5 L 137.6,66.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.6,150.6 L 138.9,152.8 L 141.5,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.4,152.8 L 189.9,152.8 L 191.2,150.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 65.0,108.6 L 62.4,108.6 L 61.1,106.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "1,8-سينيول (اليوكالبتول)",
+    "1,8-Cineole (eucalyptol)"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC1(C)OC2(C)CCC1CC2",
+   "d": [
+    "طلع من أقوى الروائح في الزيت، لأن كميته أكبر بكثير من أقل كمية ينشم عندها. [4]",
+    "Among the strongest smells in the oil, because it holds many times the least amount a nose can detect. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 125.9,168.5 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 137.1,136.4 L 103.6,130.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 137.1,136.4 L 136.8,110.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 144.4,97.5 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.0,84.7 L 165.5,50.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 166.0,84.7 L 196.0,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 196.0,101.3 L 196.4,135.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 196.4,135.8 L 166.8,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 166.8,153.1 L 178.9,128.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 178.9,128.1 L 156.7,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-8 atom-1' d='M 166.8,153.1 L 137.1,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 156.7,108.8 L 166.0,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.5,100.5 L 196.0,101.3 L 196.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.4,134.0 L 196.4,135.8 L 194.9,136.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.3,129.3 L 178.9,128.1 L 177.8,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,109.8 L 156.7,108.8 L 157.2,107.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 130.1 102.1\nQ 130.1 98.6, 131.8 96.7\nQ 133.5 94.7, 136.7 94.7\nQ 139.9 94.7, 141.6 96.7\nQ 143.4 98.6, 143.4 102.1\nQ 143.4 105.6, 141.6 107.6\nQ 139.9 109.5, 136.7 109.5\nQ 133.5 109.5, 131.8 107.6\nQ 130.1 105.6, 130.1 102.1\nM 136.7 107.9\nQ 138.9 107.9, 140.1 106.4\nQ 141.3 105.0, 141.3 102.1\nQ 141.3 99.2, 140.1 97.8\nQ 138.9 96.3, 136.7 96.3\nQ 134.5 96.3, 133.3 97.8\nQ 132.1 99.2, 132.1 102.1\nQ 132.1 105.0, 133.3 106.4\nQ 134.5 107.9, 136.7 107.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "نسبة الكارفون تتغير من زيت لزيت: 60 إلى 70٪ عند ScenTree، [3] و35.14٪ في عينة البلدي من المدينة. [5] ودراسة الشم قرينا ملخصها بس. [4]",
+  "The share of carvone changes from oil to oil: 60 to 70% at ScenTree, [3] and 35.14% in the baladi sample from Madinah. [5] We read only the abstract of the smell study. [4]"
+ ],
+ "price": {
+  "fig": "$198.75",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Eden Botanicals (عضوي / organic)"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو من الزيت العضوي بالدولار الأمريكي، مو سعر النعناع نفسه. والصفحة ما تذكر الضريبة. [7]",
+   "List price of a 1 kg pack of the organic oil in US dollars, not of the herb. The page does not mention tax. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل، مو النعناع اللي في الشاهي. والزيت المركّز ممكن يسبب حساسية في الجلد، حسب تصنيفه عند ScenTree. [3]\nتصنيف الخطر في ScenTree: H317 حساسية الجلد، وH411 سام للأحياء المائية وأثره يطول. [3]\nزيت النعناع السنبلي ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن الكارفون عليه حد: 0.59٪ من العطر الجاهز اللي ينرش على الجلد (الفئة 4)، وأقل بكثير في منتجات ثانية. [8] وإذا الكارفون من 60 إلى 70٪ من الزيت، [3] فالزيت لحاله يوصل الحد عند 0.84 إلى 0.98٪ من العطر الجاهز. هذا حسابنا، والحساب الفعلي على شهادة الدفعة.\nوحد الكارفون بيتعدّل في التعديل 52. [9]\nوفي الزيت مواد ثانية لها حدود في الفئة 4: اليوجينول 2.5٪، والداماسينون مع باقي كيتونات الورد 0.043٪، وأسيتات الكارفيل 0.24٪. [8] الأول والثاني طلعوا في دراسة الشم، [4] والثالث في زيت المدينة. [5]\nالليمونين واللينالول لازم تكون قيمة البيروكسيد فيهم، وهي مقياس الأكسدة، أقل من 20 مليمول في اللتر عند IFRA. [8] والاتحاد الأوروبي يطلب نفس الرقم لليمونين، و10 للبينين والتيربينولين والتيربينين. [10]\nالاتحاد الأوروبي يطلب كتابة اسم زيت النعناع السنبلي والكارفون والليمونين والبيتا كاريوفيلين واليوجينول واللينالول والبينين والألفا تيربينين والتيربينولين وكيتونات الورد على الملصق، إذا زاد الواحد عن 0.001٪ في منتج يبقى على البشرة أو 0.01٪ في منتج ينغسل. والمنتج اللي نزل السوق في 31 يوليو 2026 أو قبله ممكن ينباع لين 31 يوليو 2028 بدون الأسماء الجديدة، ومنها الزيت والكارفون والبيتا كاريوفيلين والبينين. وكيتونات الورد لها حد أوروبي كذلك: 0.02٪ من المنتج الجاهز، غير منتجات الفم. [10]\nوزيت النعناع السنبلي نفسه، والكارفون والليمونين والبيتا كاريوفيلين واليوجينول واللينالول والداماسينون والبينين، كلهم في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [11]",
+  "These lines concern perfume and cosmetics, not the mint in your tea. The concentrated oil may cause a skin allergy, according to its classification at ScenTree. [3]\nHazard classes at ScenTree: H317, skin allergy, and H411, toxic to aquatic life with long-lasting effects. [3]\nWe did not find spearmint oil by name in the IFRA Standards, 51st Amendment. Carvone, though, has a limit: 0.59% of the finished perfume sprayed on skin (category 4), and far less in some other products. [8] If carvone is 60 to 70% of the oil, [3] the oil alone reaches that limit at 0.84 to 0.98% of the finished perfume. This is our own sum; the real one is done on the batch certificate.\nThe carvone limit is to be revised in the 52nd Amendment. [9]\nOther compounds in the oil have category 4 limits: eugenol 2.5%, damascenone together with the other rose ketones 0.043%, and carvyl acetate 0.24%. [8] The first two turned up in the smell study, [4] the third in the Madinah oil. [5]\nIFRA requires limonene and linalool to have a peroxide value, a measure of oxidation, below 20 millimoles per litre. [8] The EU asks for the same figure for limonene, and 10 for pinene, terpinolene and terpinene. [10]\nThe EU requires spearmint oil, carvone, limonene, beta-caryophyllene, eugenol, linalool, pinene, alpha-terpinene, terpinolene and the rose ketones to be named on the label when any of them exceeds 0.001% in leave-on products or 0.01% in rinse-off products. Products placed on the market by 31 July 2026 may be sold until 31 July 2028 without the newly added names, among them the oil, carvone, beta-caryophyllene and pinene. The rose ketones also have an EU limit: 0.02% of the finished product, oral products aside. [10]\nSpearmint oil itself, carvone, limonene, beta-caryophyllene, eugenol, linalool, damascenone and pinene are all on the Saudi Food and Drug Authority's list of restricted substances. [11]"
+ ]
+}

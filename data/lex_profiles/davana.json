@@ -1,0 +1,121 @@
+{
+ "id": "davana",
+ "src": [
+  [
+   "IFF, LMR Compendium (perfume house): Davana Oil",
+   "https://www.iff.com/?p=8838"
+  ],
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Davana Oil",
+   "https://arctanderonline.com/material/ARC-0149"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Davana Oil",
+   "https://premierepeau.com/pages/glossary-terms/davana-oil"
+  ],
+  [
+   "Perfume Project NW (a perfumer's blog, 2012): The Davana Report",
+   "https://perfumenw.blogspot.com/2012/04/davana-report.html"
+  ],
+  [
+   "Hellivan (2011), Davana Oil, Perfumer & Flavorist (the author works at Vigon, a supplier)",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2011/10/pf.PF_36_11_038_06.pdf"
+  ],
+  [
+   "TNAU lecture notes (Tamil Nadu agriculture course HORT282): Davana",
+   "https://eagriorg.github.io/eagri50/HORT282/pdf/lec13.pdf"
+  ],
+  [
+   "Eden Botanicals (seller): Davana EO",
+   "https://edenbotanicals.com/davana.html"
+  ],
+  [
+   "IFF LMR Naturals, safety data sheet: Davana Oil LMR CSM (26 June 2025)",
+   "https://parfclub.shop/wp-content/uploads/2025/07/davana_oil_lmr_csm_sds.pdf"
+  ],
+  [
+   "ScenTree (perfumery database): Davana oil",
+   "https://www.scentree.co/en/Davana_oil.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "الزيت العطري المقطّر من العشبة المزهرة",
+  "Essential oil distilled from the flowering herb"
+ ],
+ "layers": {
+  "top": [
+   "أول ما تشمه حلو وفاكهي، فيه مشمش وبرقوق مجفف ولمسة شاهي، حسب دار Première Peau. [3] وIFF توصف الزيت كله بأنه فاكهة مجففة فيها مشمش وقش دافي. [1]",
+   "At first it is sweet and fruity, with dried apricot and prune and a touch of tea, says the perfume house Première Peau. [3] IFF describes the whole oil as dried fruit with apricot and warm hay. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة تطلع خضرة عشبية، وتزيد حلاوته الثقيلة، ومعها لمسة خفيفة دافية فيها بهار، حسب الدار نفسها. [3]",
+   "After a few hours a green, herbal side comes up, and the heavy sweetness grows, with a slight, warm hint of spice, according to the same house. [3]"
+  ],
+  "base": [
+   "بعد أيام يبقى أثر بلسمي، يعني حلو وثقيل مثل صمغ الشجر، ومعه جلد مدبوغ وخشب خفيف. [3]",
+   "After some days a balsamic trace stays, sweet and heavy like tree resin, with leather and a little wood. [3]"
+  ]
+ },
+ "lasting": [
+  "طويل. أركتاندر يقول إن أثره ثابت، [2] وPremière Peau تكتب 128 ساعة وما توضح كيف قاستها. [3] أما الناس اللي جربوه في 2012، فواحد منهم قال إن ريحة الفاكهة بقت على جلده خفيفة قرابة 5 ساعات، وعلى القماش لليوم الثاني. [4]",
+  "Long. Arctander calls its undertone tenacious, [2] and Première Peau gives 128 hours without saying how it was measured. [3] Among the people who tried it in 2012, one said the fruity smell stayed faintly on the skin for about 5 hours, and on fabric until the next day. [4]"
+ ],
+ "part": {
+  "t": [
+   "رؤوس الزهر",
+   "The flower heads"
+  ],
+  "d": [
+   "في رؤوس الزهر لحالها ضعف الزيت اللي في الورق والسيقان، حسب مقال Vigon. [5]",
+   "The flower heads alone hold twice as much oil as the leaves and stems, according to the Vigon article. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الدافانون",
+    "Davanone"
+   ],
+   "f": "C15H24O2",
+   "smiles": "C=CC1(C)CCC(C(C)C(=O)CC=C(C)C)O1",
+   "d": [
+    "أكثر مادة في الزيت، والزيت الجيد غالبًا نصفه أو أكثر منها. [5] والغريب إن نوعها الغالب، واسمه cis، ما له ريحة حسب المقال نفسه. [5]",
+    "The most abundant compound: in a good oil it usually makes up half or more. [5] Oddly, its main form, called cis, has no smell according to the same article. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 212.1,169.2 L 241.8,152.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1' d='M 209.5,164.7 L 236.7,149.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 241.8,152.0 L 241.8,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 241.8,117.7 L 276.0,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 241.8,117.7 L 249.0,84.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 249.0,84.1 L 219.3,66.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 219.3,66.9 L 193.7,89.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 193.7,89.9 L 160.2,82.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 160.2,82.7 L 149.6,50.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 160.2,82.7 L 137.2,108.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 134.3,107.6 L 143.3,135.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 139.2,106.0 L 148.2,134.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 137.2,108.2 L 103.6,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 103.6,101.0 L 80.6,126.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 80.6,126.5 L 47.0,119.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 78.7,120.9 L 51.0,115.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 47.0,119.4 L 24.0,144.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 47.0,119.4 L 36.4,86.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-6 atom-16' d='M 193.7,89.9 L 205.0,115.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-2' d='M 213.3,120.7 L 241.8,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 240.3,152.9 L 241.8,152.0 L 241.8,150.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.7,85.8 L 249.0,84.1 L 247.5,83.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 220.8,67.8 L 219.3,66.9 L 218.0,68.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 138.3,106.9 L 137.2,108.2 L 135.5,107.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.3,101.4 L 103.6,101.0 L 102.4,102.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 81.7,125.3 L 80.6,126.5 L 78.9,126.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 143.3 140.9\nQ 143.3 138.6, 144.4 137.3\nQ 145.6 136.0, 147.8 136.0\nQ 149.9 136.0, 151.1 137.3\nQ 152.2 138.6, 152.2 140.9\nQ 152.2 143.3, 151.1 144.6\nQ 149.9 145.9, 147.8 145.9\nQ 145.6 145.9, 144.4 144.6\nQ 143.3 143.3, 143.3 140.9\nM 147.8 144.8\nQ 149.2 144.8, 150.0 143.9\nQ 150.8 142.8, 150.8 140.9\nQ 150.8 139.0, 150.0 138.0\nQ 149.2 137.1, 147.8 137.1\nQ 146.3 137.1, 145.5 138.0\nQ 144.7 139.0, 144.7 140.9\nQ 144.7 142.9, 145.5 143.9\nQ 146.3 144.8, 147.8 144.8\n' fill='currentColor'/>\n<path class='atom-16' d='M 203.2 121.3\nQ 203.2 118.9, 204.4 117.6\nQ 205.5 116.3, 207.7 116.3\nQ 209.9 116.3, 211.0 117.6\nQ 212.2 118.9, 212.2 121.3\nQ 212.2 123.6, 211.0 125.0\nQ 209.8 126.3, 207.7 126.3\nQ 205.6 126.3, 204.4 125.0\nQ 203.2 123.6, 203.2 121.3\nM 207.7 125.2\nQ 209.2 125.2, 210.0 124.2\nQ 210.8 123.2, 210.8 121.3\nQ 210.8 119.4, 210.0 118.4\nQ 209.2 117.4, 207.7 117.4\nQ 206.2 117.4, 205.4 118.4\nQ 204.6 119.3, 204.6 121.3\nQ 204.6 123.2, 205.4 124.2\nQ 206.2 125.2, 207.7 125.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الريحة نفسها ينسبها مقال Vigon لمواد كميتها قليلة، مثل إيثر الدافانا (davana ether). [5] وفيه مذكرة زراعية هندية تنسبها مرة لعايلة مواد اسمها الإسترات، ومرة للدافانون نفسه. [6] وللدافانون أكثر من شكل، ورسمة الجزيء هنا تبيّن الشكل العام.",
+  "The Vigon article puts the smell down to minor compounds such as davana ether. [5] An Indian farming handout credits the esters, a family of compounds, in one place and davanone itself in another. [6] Davanone has more than one form, and the molecule drawn here shows the general one."
+ ],
+ "price": {
+  "fig": "$1,460",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت مو العشبة. معلن لعبوة كيلو عند Eden Botanicals، زيت من الهند، والصفحة ما تذكر الضريبة. وأصغر عبوة عندهم 1 مل بـ4.75 دولار. [7] وبحسابنا الكيلو قرابة 5,475 ريال، بدون الشحن.",
+   "The price of the oil, not of the herb. List price of a 1 kg pack at Eden Botanicals, oil from India; the page does not mention tax. Their smallest pack is 1 ml at $4.75. [7] By our sum the kilo is about 5,475 riyals, without shipping."
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "زيت الدافانا المركّز ممكن يسبب حساسية للجلد، حسب نشرة السلامة من شركة IFF. [8] وكلام السلامة هنا عن العطور ومستحضرات التجميل بس.\nنشرة IFF تصنّفه: سائل قابل للاشتعال (H227)، وممكن يسبب حساسية للجلد (H317)، ومضر للأحياء المائية وأثره يطوّل (H412). [8] وScenTree تكتب بدل الأخيرة H400، يعني سام جدًا للأحياء المائية. [9]\nما لقينا الدافانا باسمها ولا برقمها (CAS 8016-03-3) في معايير IFRA، التعديل 51. [10] لكن في جداول تركيب الزيت [5] ونشرة IFF [8] وScenTree [9] مواد لها حد في العطر الجاهز اللي ينرش على الجلد: الجيرانيول 4.7٪، والفارنيسول 1.2٪، والسيدرين 1.5٪، والبنزالدهيد 0.25٪. واللينالول عليه شرط نقاوة: البيروكسيد فيه لازم يكون أقل من 20 ملي مول في اللتر. [10] ولباقي المنتجات حدود ثانية.\nوالاتحاد الأوروبي يلزم بكتابة اسم الجيرانيول واللينالول والفارنيسول وأسيتات الجيرانيل والبيتا كاريوفيلين والبنزالدهيد على العبوة، إذا زادت المادة عن 0.001٪ في منتج يبقى على الجلد أو 0.01٪ في منتج ينغسل. والمنتجات اللي نزلت السوق إلى 31 يوليو 2026 لها مهلة لين 31 يوليو 2028 في آخر ثلاث مواد. [11]\nوالمواد الست هذي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [12]",
+  "Concentrated davana oil may cause a skin allergy, according to IFF's safety data sheet. [8] The safety notes here are only about perfumes and cosmetics.\nIFF's sheet classes it as a combustible liquid (H227) that may cause an allergic skin reaction (H317) and is harmful to aquatic life with long-lasting effects (H412). [8] ScenTree gives H400 instead of the last one: very toxic to aquatic life. [9]\nWe did not find davana by name or number (CAS 8016-03-3) in the IFRA Standards, 51st Amendment. [10] But the oil's composition tables, [5] IFF's sheet [8] and ScenTree [9] name compounds that have a limit in a finished perfume sprayed on skin: geraniol 4.7%, farnesol 1.2%, cedrene 1.5% and benzaldehyde 0.25%. Linalool has a purity condition: its peroxides must be below 20 millimoles per litre. [10] Other products have other limits.\nThe EU requires geraniol, linalool, farnesol, geranyl acetate, beta-caryophyllene and benzaldehyde to be named on the pack above 0.001% in leave-on products or 0.01% in rinse-off products. Products placed on the market by 31 July 2026 have until 31 July 2028 for the last three. [11]\nAll six are on the Saudi Food and Drug Authority's list of restricted substances. [12]"
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "ionone-alpha",
+ "src": [
+  [
+   "ScenTree (perfumery database): Alpha-ionone",
+   "https://www.scentree.co/en/Alpha-ionone.html"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Alpha-Ionone",
+   "https://premierepeau.com/pages/glossary-terms/alpha-ionone"
+  ],
+  [
+   "Fraterworks (seller): Ionone Alpha Natural",
+   "https://fraterworks.com/products/ionone-alpha-natural"
+  ],
+  [
+   "Plotto, Barnes and Goodner (2006), Specific Anosmia Observed for β-Ionone, but not for α-Ionone, Journal of Food Science (abstract)",
+   "https://doi.org/10.1111/j.1750-3841.2006.00047.x"
+  ],
+  [
+   "Krackeler Scientific (seller): α-Ionone, Sigma-Aldrich W259403",
+   "https://krackeler.com/catalog/sigma/ALDRICH/W259403"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry, Chimia 55, 379",
+   "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "الأرقام بعيدة عن بعض. دار العطور Première Peau تقول 48 ساعة، [2] ومتجر Fraterworks يقول 112 ساعة على ورقة الشم للنوع الطبيعي منها. [3] وما ذكروا كيف قاسوها.",
+  "The figures are far apart. The perfume house Première Peau says 48 hours, [2] and the shop Fraterworks 112 hours on a smelling strip for its natural grade. [3] Neither says how it was measured."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الألفا أيونون",
+    "alpha-Ionone"
+   ],
+   "f": "C13H20O",
+   "smiles": "CC1=CCCC(C)(C)C1/C=C/C(C)=O",
+   "d": [
+    "بنفسج بودري فيه توت. [1] وتحس فيها دفا وخشب خفيف. [2] ولما حللوا الهوا حول البنفسج المفتّح، لقوها أكثر من ثلث مواد الريحة اللي فيه. [10]",
+    "Powdery violet with berries, [1] and a warm, lightly woody side. [2] When the air around violets in bloom was analysed, this material made up more than a third of its scent materials. [10]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 205.3,196.4 L 217.6,150.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 217.6,150.2 L 263.7,137.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 219.7,142.3 L 257.8,132.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 263.7,137.8 L 276.0,91.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 276.0,91.7 L 242.2,58.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 242.2,58.0 L 196.1,70.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 196.1,70.4 L 148.5,66.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 196.1,70.4 L 191.9,22.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 196.1,70.4 L 183.8,116.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 183.8,116.5 L 137.7,128.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 137.7,128.9 L 103.9,95.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 139.8,120.9 L 109.0,90.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 103.9,95.2 L 57.8,107.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 57.8,107.6 L 24.0,73.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 54.9,104.7 L 44.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 61.8,106.5 L 51.2,146.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-1' d='M 183.8,116.5 L 217.6,150.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 261.4,138.5 L 263.7,137.8 L 264.3,135.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.4,94.0 L 276.0,91.7 L 274.3,90.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 243.9,59.7 L 242.2,58.0 L 239.9,58.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 140.0,128.3 L 137.7,128.9 L 136.0,127.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.6,96.9 L 103.9,95.2 L 101.6,95.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 60.1,107.0 L 57.8,107.6 L 56.1,105.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-13' d='M 39.3 153.7\nQ 39.3 150.5, 40.9 148.7\nQ 42.5 146.9, 45.5 146.9\nQ 48.5 146.9, 50.1 148.7\nQ 51.7 150.5, 51.7 153.7\nQ 51.7 157.0, 50.1 158.9\nQ 48.4 160.8, 45.5 160.8\nQ 42.5 160.8, 40.9 158.9\nQ 39.3 157.1, 39.3 153.7\nM 45.5 159.2\nQ 47.5 159.2, 48.6 157.9\nQ 49.8 156.5, 49.8 153.7\nQ 49.8 151.1, 48.6 149.8\nQ 47.5 148.4, 45.5 148.4\nQ 43.4 148.4, 42.3 149.7\nQ 41.2 151.1, 41.2 153.7\nQ 41.2 156.5, 42.3 157.9\nQ 43.4 159.2, 45.5 159.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "اللي ينباع منها يكون معه شوي من مادتين قريبات منها: البيتا أيونون والغاما أيونون. [2] وفي تجربة سنة 2006 اختلف الناس كثير في شم البيتا، أما هذي فلا. [4]",
+  "What is sold also holds a little of two close relatives, beta-ionone and gamma-ionone. [2] In a 2006 experiment people differed widely in how well they smelled beta, but not in how well they smelled this one. [4]"
+ ],
+ "price": {
+  "fig": "$360.57",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Krackeler Scientific"
+  ],
+  "basis": [
+   "هذا سعر المصنّعة اللي للعطور، من Sigma-Aldrich، ونقاوتها 90٪ أو أكثر. البائع متجر لمواد المختبرات، والصفحة تقول إنها مو للبيع بالتجزئة، وما تذكر الضريبة. [5]",
+   "This is the price of the synthetic fragrance grade from Sigma-Aldrich, which is 90% pure or more. The seller is a laboratory supplier; the page says the product is not for retail sale and does not mention tax. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. ما لقينا لها حد في القوائم الدولية والأوروبية والسعودية اللي فتحناها، [6] [7] [8] [9] بس المادة المركّزة، قبل ما تنخلط في عطر، تضر الكائنات اللي في الموية وأثرها يطوّل، حسب ScenTree. [1]\nدوّرنا بالاسم وبالرقم 127-41-3: ما لقيناها في معايير IFRA، التعديل 51، [6] ولا في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026، [7] ولا في قائمة المقيّد [8] وقائمة المحظور [9] عند هيئة الغذاء والدواء السعودية. وفيه صفحتين من قائمة المحظور ما فتحت معنا.\nالسودو أيونون (141-10-6)، وهو المرحلة اللي قبلها في التصنيع، ممنوع كمادة عطرية في أوروبا [7] والسعودية. [9] وIFRA تقبله كشائبة في الأيونونات إلى 2٪. [6]\nScenTree ما يعدّها من مسببات الحساسية. [1] بس نوع Sigma-Aldrich المركّز عليه في صفحة البائع كلمة «خطر» والرمز H334، ومعناه إنه ممكن يسبب أعراض حساسية أو ربو أو ضيق نفس إذا انشم. يعني المصدرين مختلفين، والتحذير عن المادة المركّزة. [5]",
+  "These lines concern perfume and cosmetics, not food. We found no limit for it in the international, European and Saudi lists we opened, [6] [7] [8] [9] but in concentrated form, before it is blended into a perfume, it harms life in water, with long-lasting effects, says ScenTree. [1]\nWe searched by name and by the number 127-41-3: we did not find it in the IFRA Standards, Amendment 51, [6] nor in the annexes of the EU cosmetics regulation, version of 1 May 2026, [7] nor on the restricted list [8] and prohibited list [9] of the Saudi Food and Drug Authority. Two pages of the prohibited list would not open for us.\nPseudoionone (141-10-6), the stage before it in manufacture, is banned as a fragrance ingredient in Europe [7] and Saudi Arabia. [9] IFRA accepts it as an impurity in ionones up to 2%. [6]\nScenTree does not class it as an allergen. [1] The seller's page for the concentrated Sigma-Aldrich grade, however, carries the word “Danger” and the code H334, meaning it may cause allergy or asthma symptoms or breathing difficulties if inhaled. So the two do not agree, and the warning is about the concentrated material. [5]"
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "star-anise",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Star Anise Oil",
+   "https://arctanderonline.com/material/ARC-0465"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Star Anise",
+   "https://premierepeau.com/pages/glossary-terms/star-anise"
+  ],
+  [
+   "ScenTree (perfumery database): Star anise oil",
+   "https://www.scentree.co/en/Star_anise_oil.html"
+  ],
+  [
+   "Gernot Katzer's Spice Pages: Star Anise",
+   "https://gernot-katzers-spice-pages.com/engl/Illi_ver.html"
+  ],
+  [
+   "Flückiger & Hanbury, Pharmacographia (1879): Fructus Anisi Stellati",
+   "https://www.gutenberg.org/cache/epub/67691/pg67691.txt"
+  ],
+  [
+   "Aroma Profile of Star Anise and the Structure-Odor Relationship of Anethole, Natural Product Communications (2014), abstract",
+   "https://doi.org/10.1177/1934578x1400900230"
+  ],
+  [
+   "EFSA (European Food Safety Authority): opinion on star anise oil",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10388226/"
+  ],
+  [
+   "Impact of Drying-Induced Structural Modifications on Flavor Release of Star Anise During Boiling, Foods (2025)",
+   "https://doi.org/10.3390/foods14101802"
+  ],
+  [
+   "Eden Botanicals (seller): Star Anise essential oil",
+   "https://edenbotanicals.com/star-anise.html"
+  ],
+  [
+   "Tokyo Food Safety Information Center: Illicium anisatum",
+   "https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/eng/dokusou/11.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر بالبخار من ثمر اليانسون النجمي",
+  "Oil steam-distilled from star anise fruit"
+ ],
+ "layers": {
+  "top": [
+   "حلوة وقريبة من اليانسون وعرق السوس من أول شمة، بوصف دار العطور Première Peau. [2] وأركتاندر يصف الزيت كله بأنه حلو بقوة. [1]",
+   "Sweet, close to anise and liquorice from the first breath, in the words of the perfume house Première Peau. [2] Arctander describes the oil as a whole as intensely sweet. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة تبقى ريحة اليانسون، بس أنظف، حسب الدار نفسها. [2]",
+   "After a few hours the anise smell stays, only cleaner, says the same house. [2]"
+  ],
+  "base": [
+   "بعد كم يوم تصفها الدار بأنها راتنجية، يعني قريبة من ريحة صمغ الشجر. [2]",
+   "After a few days the house calls it resinous, that is, close to the smell of tree resin. [2]"
+  ]
+ },
+ "lasting": [
+  "الدار نفسها تعطي ثباته 68 ساعة، وما توضّح كيف قاستها. [2]",
+  "The same house gives 68 hours, without saying how it was measured. [2]"
+ ],
+ "part": {
+  "t": [
+   "قشرة الثمرة الخشبية",
+   "The woody shell of the fruit"
+  ],
+  "d": [
+   "الزيت في القشرة الخشبية، مو في البذرة. [4] ولو شفت القشرة بالمجهر تلقى في طبقتها الخارجية خلايا كبيرة فيها زيت أصفر فاتح. [5]",
+   "The oil is in the woody shell, not the seed. [4] Under a microscope the outer layer of the shell shows large cells holding a pale yellow oil. [5]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "الأنيثول",
+    "trans-Anethole"
+   ],
+   "f": "C10H12O",
+   "smiles": "C/C=C/c1ccc(OC)cc1",
+   "d": [
+    "المادة الأساسية في ريحة النجمة، حسب دراسة على مستخلصها. [6] وهي أغلب الزيت: من 89.33٪ إلى 91.75٪ في سبع دفعات. [7]",
+    "The key compound in the smell of the star, in a study of its extract. [6] It is also most of the oil: 89.33% to 91.75% in seven batches. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,106.9 L 63.4,97.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.4,97.9 L 90.9,127.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.3,104.6 L 86.4,131.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 90.9,127.6 L 130.3,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 130.3,118.6 L 157.8,148.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 157.8,148.2 L 197.2,139.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 159.8,141.5 L 192.4,134.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 197.2,139.2 L 209.1,100.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 209.1,100.6 L 241.9,93.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 255.1,98.7 L 276.0,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 209.1,100.6 L 181.6,71.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 202.3,102.2 L 179.6,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 181.6,71.0 L 142.2,80.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 142.2,80.0 L 130.3,118.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-3' d='M 147.0,85.1 L 137.1,117.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 61.4,98.4 L 63.4,97.9 L 64.8,99.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 89.5,126.1 L 90.9,127.6 L 92.9,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.4,146.7 L 157.8,148.2 L 159.8,147.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 195.2,139.7 L 197.2,139.2 L 197.8,137.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 183.0,72.5 L 181.6,71.0 L 179.7,71.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 144.2,79.5 L 142.2,80.0 L 141.6,81.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 243.3 91.7\nQ 243.3 88.9, 244.6 87.4\nQ 246.0 85.8, 248.5 85.8\nQ 251.1 85.8, 252.4 87.4\nQ 253.8 88.9, 253.8 91.7\nQ 253.8 94.4, 252.4 96.0\nQ 251.0 97.6, 248.5 97.6\nQ 246.0 97.6, 244.6 96.0\nQ 243.3 94.5, 243.3 91.7\nM 248.5 96.3\nQ 250.3 96.3, 251.2 95.1\nQ 252.2 94.0, 252.2 91.7\nQ 252.2 89.4, 251.2 88.3\nQ 250.3 87.1, 248.5 87.1\nQ 246.8 87.1, 245.8 88.3\nQ 244.9 89.4, 244.9 91.7\nQ 244.9 94.0, 245.8 95.1\nQ 246.8 96.3, 248.5 96.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ألدهيد الأنيس (الأنيسالدهيد)",
+    "Anisaldehyde (4-methoxybenzaldehyde)"
+   ],
+   "f": "C8H8O2",
+   "smiles": "COc1ccc(C=O)cc1",
+   "d": [
+    "كميته في الزيت قليلة، من 0.25٪ إلى 0.53٪. [7] ومع كذا طلع هو والأنيثول أبرز مادتين لما غلوا النجمة في الموية. [8]",
+    "There is little of it in the oil, 0.25% to 0.53%. [7] Yet it and anethole were the two main aroma compounds in water boiled with the star. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,94.7 L 48.2,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.5,128.0 L 102.0,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 102.0,119.6 L 133.8,154.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 133.8,154.6 L 180.0,144.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 136.3,146.8 L 174.5,138.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 180.0,144.6 L 194.5,99.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 194.5,99.6 L 240.7,89.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 240.7,89.5 L 264.9,116.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 238.2,97.3 L 259.7,121.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 194.5,99.6 L 162.7,64.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-5 atom-8' d='M 186.5,101.3 L 160.2,72.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 162.7,64.6 L 116.4,74.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-2' d='M 116.4,74.6 L 102.0,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-2' d='M 121.9,80.7 L 110.0,117.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 132.2,152.9 L 133.8,154.6 L 136.1,154.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.7,145.1 L 180.0,144.6 L 180.8,142.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.4,90.0 L 240.7,89.5 L 241.9,90.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 164.2,66.3 L 162.7,64.6 L 160.3,65.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 118.7,74.1 L 116.4,74.6 L 115.7,76.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 49.7 129.7\nQ 49.7 126.5, 51.2 124.7\nQ 52.8 122.9, 55.8 122.9\nQ 58.8 122.9, 60.4 124.7\nQ 61.9 126.5, 61.9 129.7\nQ 61.9 133.0, 60.3 134.8\nQ 58.7 136.7, 55.8 136.7\nQ 52.9 136.7, 51.2 134.8\nQ 49.7 133.0, 49.7 129.7\nM 55.8 135.1\nQ 57.8 135.1, 58.9 133.8\nQ 60.1 132.4, 60.1 129.7\nQ 60.1 127.1, 58.9 125.8\nQ 57.8 124.4, 55.8 124.4\nQ 53.8 124.4, 52.6 125.7\nQ 51.5 127.1, 51.5 129.7\nQ 51.5 132.4, 52.6 133.8\nQ 53.8 135.1, 55.8 135.1\n' fill='currentColor'/>\n<path class='atom-7' d='M 263.7 127.0\nQ 263.7 123.7, 265.3 121.9\nQ 266.9 120.1, 269.9 120.1\nQ 272.8 120.1, 274.4 121.9\nQ 276.0 123.7, 276.0 127.0\nQ 276.0 130.2, 274.4 132.1\nQ 272.8 133.9, 269.9 133.9\nQ 266.9 133.9, 265.3 132.1\nQ 263.7 130.2, 263.7 127.0\nM 269.9 132.4\nQ 271.9 132.4, 273.0 131.0\nQ 274.1 129.6, 274.1 127.0\nQ 274.1 124.3, 273.0 123.0\nQ 271.9 121.7, 269.9 121.7\nQ 267.8 121.7, 266.7 123.0\nQ 265.6 124.3, 265.6 127.0\nQ 265.6 129.7, 266.7 131.0\nQ 267.8 132.4, 269.9 132.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الأنيثول لحاله ما يعطي ريحة النجمة كاملة. الدراسة نفسها تقول إن مواد تركيبها قريب منه تكمّل الريحة. [6]",
+  "Anethole alone does not smell like the whole star. The same study says compounds of similar shape complete the smell. [6]"
+ ],
+ "price": {
+  "fig": "$172",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "سعر الزيت، مو النجوم الناشفة. معلن لعبوة كيلو عند Eden Botanicals في أمريكا، وما توضّح الصفحة الضريبة ولا تحدد بلد المصدر. [9]",
+   "The price of the oil, not of dried stars. List price of a 1 kg pack at Eden Botanicals in the United States; the page mentions no tax and names no country of origin. [9]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن الزيت المركّز، مو عن نجمة البهارات: يهيّج البشرة والعين وممكن يسبب حساسية للجلد والتنفس، حسب هيئة سلامة الغذاء الأوروبية، [7] وتصنيفه «يُشتبه» إنه يسبب السرطان ويضر الجينات. [3] أما النجمة نفسها فلها شبيه ياباني سام، ومركز سلامة الغذاء في طوكيو يقول إن الناس ممكن تخلط بينهم. [10]\nوتذكر قاعدة ScenTree كذلك إن الزيت ضار بالأحياء المائية وأثره يطوّل. [3]\nكلام الهيئة الأوروبية جا في تقييمها للزيت كمضاف لعلف الحيوان، وتقصد اللي يتعامل معه وهو مركّز. وسبب التصنيف مادة اسمها الإستراغول: كانت من 2.67٪ إلى 4.09٪ من الزيت في سبع دفعات، ومواصفة الشركة تسمح لين 6٪. ومراجع ثانية ذكرتها الهيئة تبدأ من 0.34٪ وتوصل 14.4٪. [7]\nزيت اليانسون النجمي ما لقيناه باسمه ولا برقمه في معايير IFRA، التعديل 51. لكن فيه مواد لها حد ينحسب من العطر الجاهز اللي ينرش على البشرة، ولباقي المنتجات حدود ثانية: الإستراغول 0.014٪، وألدهيد الأنيس 1.4٪. [11] وحسبناها: لو كان الإستراغول 6٪ من الزيت، فالزيت كله ما يتعدى قرابة 0.23٪ من العطر الجاهز.\nتحليلين منشورين ذكرتهم الهيئة لقوا كذلك ميثيل يوجينول 0.12٪ وسافرول 0.21٪، وما لقت هي السافرول في الدفعات السبع. [7] حد IFRA للميثيل يوجينول 0.011٪ في العطر الجاهز، والسافرول ممنوع يُضاف لحاله، ومسموح منه لين 0.01٪ في المنتج الجاهز إذا جا مع زيت طبيعي. [11] والاتحاد الأوروبي يحدد الميثيل يوجينول بـ0.01٪ في العطر و0.004٪ في الأو دي تواليت و0.002٪ في الكريم المعطّر و0.0002٪ في باقي المنتجات اللي تبقى على البشرة ومنتجات الفم و0.001٪ في اللي ينغسل. والسافرول ممنوع عنده إلا الموجود طبيعيًا في الزيوت، ولين 100 جزء في المليون من المنتج الجاهز، و50 في منتجات الأسنان والفم، وممنوع في معجون الأطفال. [12]\nوالاتحاد يطلب كتابة الأنيثول واللينالول والليمونين والبيتا كاريوفيلين والتيربينيول والبينين والتيربينولين على الملصق، إذا زادت نسبة أي مادة منها عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. ولازم رقم البيروكسيد، وهو مقياس تأكسد المادة، يكون أقل من 20 ملي مول في اللتر لليمونين، وأقل من 10 للبينين والكارين والتيربينولين والغاما تيربينين. [12]\nكتابة الأنيثول والبيتا كاريوفيلين والتيربينيول والبينين مطلب جديد: المنتجات اللي نزلت السوق الأوروبي إلى 31 يوليو 2026 تنباع بدونها لين 31 يوليو 2028. [12]\nوهيئة الغذاء والدواء السعودية تحط الأنيثول واللينالول والليمونين والبيتا كاريوفيلين والتيربينيول والبينين والتيربينولين والكارين والغاما تيربينين والميثيل يوجينول في قائمة المواد المقيّدة. [13] والسافرول عندها في المحظورة، إلا الموجود طبيعيًا في الزيوت ولين 100 جزء في المليون من المنتج الجاهز. [14]",
+  "This is about the concentrated oil, not the spice: it irritates skin and eyes and can cause allergy of the skin and airways, says the European Food Safety Authority, [7] and it is classed as \"suspected\" of causing cancer and genetic damage. [3] The dried star itself has a poisonous Japanese lookalike, and Tokyo's food safety centre says people may mistake one for the other. [10]\nThe ScenTree database adds that the oil is harmful to aquatic life, with long-lasting effects. [3]\nThe European authority wrote this in its assessment of the oil as an animal-feed additive, with people who handle it concentrated in mind. The class comes from a compound called estragole: it made up 2.67% to 4.09% of the oil in seven batches, and the company's specification allows up to 6%. Other references the authority mentions start at 0.34% and reach 14.4%. [7]\nWe did not find star anise oil by name or number in the IFRA Standards, 51st Amendment. It does contain compounds with a limit counted on the finished perfume sprayed on skin, with other limits for other products: estragole 0.014% and anisaldehyde 1.4%. [11] By our sum, if estragole is 6% of the oil, the whole oil cannot pass about 0.23% of the finished perfume.\nTwo published analyses the authority mentions also found methyl eugenol at 0.12% and safrole at 0.21%; it did not detect safrole in the seven batches. [7] IFRA's limit for methyl eugenol is 0.011% in finished perfume; safrole may not be added as such, and up to 0.01% is accepted in the finished product when it comes with a natural oil. [11] The EU limits methyl eugenol to 0.01% in fine fragrance, 0.004% in eau de toilette, 0.002% in fragrance cream, 0.0002% in other leave-on and oral products, and 0.001% in rinse-off products. It bans safrole except for what occurs naturally in oils, up to 100 parts per million in the finished product and 50 in dental and oral products, and never in children's toothpaste. [12]\nThe EU asks for anethole, linalool, limonene, beta-caryophyllene, terpineol, pinene and terpinolene to be named on the label when any one passes 0.001% in leave-on products or 0.01% in rinse-off products. The peroxide value, a measure of oxidation, must be under 20 millimoles per litre for limonene, and under 10 for pinene, carene, terpinolene and gamma-terpinene. [12]\nNaming anethole, beta-caryophyllene, terpineol and pinene is a new demand: products placed on the EU market up to 31 July 2026 may be sold without it until 31 July 2028. [12]\nThe Saudi Food and Drug Authority puts anethole, linalool, limonene, beta-caryophyllene, terpineol, pinene, terpinolene, carene, gamma-terpinene and methyl eugenol on its list of restricted substances. [13] It lists safrole as prohibited, except for what occurs naturally in oils and up to 100 parts per million in the finished product. [14]"
+ ]
+}
