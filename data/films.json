@@ -1,13 +1,14 @@
 [
  {
   "id": "rosemen",
-  "status": "upcoming",
+  "status": "out",
+  "yt": "EPu_uCA20N4",
   "title": "رجال الورد",
   "en": "The Rosemen",
   "tag": "قبل أن تشرق الشمس على الطائف",
   "place": "الطائف",
   "premiere": "العرض الأول: الأربعاء 16 ديسمبر 2026 · 7:30 مساءً · مركز سرد الثقافي",
-  "poster": "rosemen/poster.jpg",
+  "poster": "yt/EPu_uCA20N4.jpg",
   "stills": [
    "rosemen/laqta_08.jpg",
    "rosemen/laqta_01.jpg",
