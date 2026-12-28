@@ -3,28 +3,28 @@
   "hook": [
    "قشرة الهيل شبه بدون ريحة. كل اللي تشمه جاي من الحب الصغير اللي داخلها.",
    "The cardamom husk has almost no smell. All you smell comes from the small seeds inside it.",
-   "car_arc"
+   "cardamom__car_arc"
   ],
   "near": [
    "قبل ما تنزل الحبة في الدلة، افتحها وشم الحب لحاله ثم القشرة لحالها.",
    "Before the pod goes into the coffee pot, open it and smell the seeds, then the husk, on their own.",
-   "car_arc"
+   "cardamom__car_arc"
   ],
   "myth": [
    "تحسب زيته من القشرة الخضراء؟ لا، من الحب اللي داخلها.",
    "Think the oil comes from the green husk? No, it comes from the seeds inside.",
-   "car_arc"
+   "cardamom__car_arc"
   ],
   "clues": [
    [
     "أبدأ باردة مثل الكافور، وأنتهي قريبة من الزهور",
     "I open cool like camphor and end close to flowers",
-    "car_arc"
+    "cardamom__car_arc"
    ],
    [
     "قشرتي شبه بدون ريحة، والسر داخلها",
     "My husk has almost no smell; the secret is inside",
-    "car_arc"
+    "cardamom__car_arc"
    ],
    [
     "أنا والبن أساس القهوة السعودية",
@@ -370,7 +370,7 @@
    [
     "أتجمد في الغرفة الباردة، وأذوب عند 27 درجة",
     "I set in a cool room and melt at 27 degrees",
-    "cas_st"
+    "cashmeran__cas_st"
    ],
    [
     "أجمع ريحة الصنوبر مع المسك",
@@ -380,7 +380,7 @@
    [
     "اسمي من شال الشتا، وما فيني خيط صوف",
     "My name comes from a winter shawl, yet I hold no thread of wool",
-    "cas_pp"
+    "cashmeran__cas_pp"
    ]
   ],
   "pair": [
@@ -618,7 +618,7 @@
      "Arctander يعدّ اللافندر من المواد اللي تركب معه.",
      "Arctander lists lavender among the materials it blends well with."
     ],
-    "key": "bor_arc"
+    "key": "bitter_orange__bor_arc"
    },
    {
     "id": "labdanum",
@@ -626,7 +626,7 @@
      "اللابدانوم راتنج، وArctander يحطه في نفس القائمة.",
      "Labdanum, a resin, is on Arctander's list too."
     ],
-    "key": "bor_arc"
+    "key": "bitter_orange__bor_arc"
    }
   ]
  },
@@ -1028,7 +1028,7 @@
   "hook": [
    "ورا كيلو واحد من دهن الورد مليون وردة تقريبًا أو أكثر، على تقديرنا.",
    "Behind a single kilo of rose oil there are about a million roses or more, by our estimate.",
-   "ros_giv"
+   "rose_damask__ros_giv"
   ],
   "near": [
    "افتح قارورة ماء ورد مقطّر في المطبخ وشمّها. ماء الورد أصله من بتلات الورد الدمشقي، حسب هيئة الغذاء والدواء.",
@@ -1371,7 +1371,7 @@
   "myth": [
    "تحسب الأمبروكسان يستخرجونه من الحوت؟ لا، يصنعونه من نبتة قريبة من الميرمية، أو من السكر.",
    "Think Ambroxan is extracted from whales? No, it is made from a plant related to sage, or from sugar.",
-   "amb_sc"
+   "ambroxan__amb_sc"
   ],
   "clues": [
    [
@@ -1387,7 +1387,7 @@
    [
     "مادة بيضاء ريحتها خشبية عنبرية، وصرت بديل كنز الحوت",
     "A white solid with a woody, ambery smell, and I replaced the whale's treasure",
-    "amb_sc"
+    "ambroxan__amb_sc"
    ]
   ],
   "pair": [
@@ -1886,7 +1886,7 @@
   "hook": [
    "«صابون العسل» في 1857 ما كان في وصفته عسل. ريحته كانت من عشبة السترونيلا.",
    "The 'honey soap' of 1857 had no honey in its recipe. Its scent came from citronella grass.",
-   "cit_pie"
+   "citronella__cit_pie"
   ],
   "near": [
    "شمعة طرد البعوض اللي تنولع برا: فيه نوع منها ريحته سترونيلا.",
@@ -1907,7 +1907,7 @@
    [
     "عطّرت صابون سموه على العسل",
     "I scented a soap that was named after honey",
-    "cit_pie"
+    "citronella__cit_pie"
    ],
    [
     "ليمون وورد من عشبة، وتلقاني في شمعة البعوض",
@@ -2014,7 +2014,7 @@
   "near": [
    "يمكن في شامبوك أو منعّم ملابسك: الشركة اللي تصنعه تذكره لهم، وللصابون والشموع.",
    "It may be in your shampoo or fabric softener: its maker lists it for both, and for soap and candles.",
-   "cal_pp"
+   "calone__cal_pp"
   ],
   "myth": [
    "تحسب ريحة البحر في العطر جاية من البحر؟ الكالون مصنّع، وما فيه مصدر طبيعي يجي منه.",
@@ -2030,7 +2030,7 @@
    [
     "على ورقة الشم أبدأ بشي، وبعد كم يوم أصير شمام",
     "On a smelling strip I start as one thing, and days later I am melon",
-    "cal_pp"
+    "calone__cal_pp"
    ],
    [
     "مادة مصنّعة، ريحتي بحر وهوا منعش",
@@ -2758,7 +2758,7 @@
   "near": [
    "عندك عطر إيريس؟ ممكن تكون فيه بذور جزر، لأنها تدعم ريحته وتقلل تكلفته.",
    "Own an iris perfume? It may hold carrot seed, which supports the iris and saves money.",
-   "cs_sc"
+   "carrot_seed__cs_sc"
   ],
   "myth": [
    "تحسب زيت بذور الجزر هو زيت الجزر الدهني؟ لا. هذا يتقطّر، وذاك ينعصر أو ينقع.",
@@ -2774,7 +2774,7 @@
    [
     "أساعد زبدة الإيريس، وأحيانًا آخذ مكانها",
     "I help orris butter, and sometimes take its place",
-    "cs_sc"
+    "carrot_seed__cs_sc"
    ],
    [
     "المطبخ ياخذ جذري، والعطر ياخذ حبوبي",
@@ -2789,7 +2789,7 @@
      "يدعم زبدة الإيريس",
      "It supports orris butter"
     ],
-    "key": "cs_sc"
+    "key": "carrot_seed__cs_sc"
    },
    {
     "id": "violet-leaf",
@@ -2797,7 +2797,7 @@
      "يقوّي مطلق ورق البنفسج",
      "It lifts violet leaf absolute"
     ],
-    "key": "cs_sc"
+    "key": "carrot_seed__cs_sc"
    },
    {
     "id": "mimosa",
@@ -2805,7 +2805,7 @@
      "يقوّي مطلق الميموزا",
      "It lifts mimosa absolute"
     ],
-    "key": "cs_sc"
+    "key": "carrot_seed__cs_sc"
    }
   ]
  },
@@ -3022,7 +3022,7 @@
    [
     "يزرعوني صفوف في وجه الريح في شمال السعودية",
     "They plant me in rows against the wind in northern Saudi Arabia",
-    "cyp_jouf"
+    "cypress__cyp_jouf"
    ]
   ],
   "pair": [
@@ -3297,12 +3297,12 @@
    [
     "في زيتي ريحة ما تتوقعها: المشروم",
     "My oil has a note you would not expect: mushroom",
-    "myr_sc"
+    "myrrh__myr_sc"
    ],
    [
     "سمّوني من مرارة طعمي، وأنا صمغ عطري",
     "They named me for my bitter taste, and I am a fragrant gum",
-    "myr_lis"
+    "myrrh__myr_lis"
    ]
   ],
   "pair": [
@@ -3312,7 +3312,7 @@
      "زيت المر يخلي اللافندر في العطر أقرب لريحته في الطبيعة، حسب ScenTree",
      "ScenTree says myrrh oil makes the lavender in a perfume feel more natural"
     ],
-    "key": "myr_sc"
+    "key": "myrrh__myr_sc"
    }
   ]
  },
@@ -4149,7 +4149,7 @@
    [
     "ريحتي خشب، وفيها شي يذكّر بزهر الميموزا",
     "I smell of wood, with something that recalls mimosa flowers",
-    "ced_arc"
+    "cedar_atlas__ced_arc"
    ],
    [
     "القرود تقشّر جذعي، وأنا أصلًا مهدد بالانقراض",
@@ -4169,7 +4169,7 @@
      "Arctander يقول إن زيته يركب زين مع اللادن",
      "Arctander says its oil blends well with labdanum"
     ],
-    "key": "ced_arc"
+    "key": "cedar_atlas__ced_arc"
    }
   ]
  },
@@ -4798,7 +4798,7 @@
      "موقع ScenTree يقول إنهم كثير ينحطون مع بعض، في نوتات الكارنيشن والبهارات",
      "ScenTree says the two are often used together, in carnation and spicy notes"
     ],
-    "key": "iso_st"
+    "key": "isoeugenol__iso_st"
    }
   ]
  },
@@ -5891,7 +5891,7 @@
   "hook": [
    "اسمه من زيت زهر النارنج، مع إن دهن الورد فيه منه أكثر.",
    "It is named after bitter orange blossom oil, yet rose oil holds more of it.",
-   "ner_st"
+   "nerol__ner_st"
   ],
   "near": [
    "عندك دهن ورد طائفي؟ النيرول من المواد اللي فيه.",
@@ -5901,7 +5901,7 @@
   "myth": [
    "تحسب النيرول هو زيت النيرولي؟ النيرول مادة وحدة، والنيرولي زيت كامل فيه شي قليل منها.",
    "Think nerol is neroli oil? Nerol is one compound; neroli is a whole oil with a little of it.",
-   "ner_st"
+   "nerol__ner_st"
   ],
   "clues": [
    [
@@ -5917,7 +5917,7 @@
    [
     "سمّوني على زيت زهر النارنج، وفي دهن الورد مني أكثر",
     "I am named after bitter orange blossom oil, yet rose oil has more of me",
-    "ner_st"
+    "nerol__ner_st"
    ]
   ],
   "pair": [
@@ -5927,7 +5927,7 @@
      "موقع ScenTree يقول إن النيرول يدخل في تركيب ريحة الورد.",
      "ScenTree says nerol is used in rose notes."
     ],
-    "key": "ner_st"
+    "key": "nerol__ner_st"
    },
    {
     "id": "orange-blossom",
@@ -5935,7 +5935,7 @@
      "موقع ScenTree يقول إن النيرول يدخل في تركيب ريحة زهر البرتقال.",
      "ScenTree says nerol is used in orange blossom notes."
     ],
-    "key": "ner_st"
+    "key": "nerol__ner_st"
    }
   ]
  },
@@ -8846,7 +8846,7 @@
   "hook": [
    "مادة ريحتها ياسمين، وممكن تبدأ صناعتها من زيت الخروع.",
    "It smells of jasmine, and its making can start with castor oil.",
-   "ac_ar"
+   "amyl_cinnamal__ac_ar"
   ],
   "near": [
    "ممكن تلقى اسمها على ظهر علبة شامبو أو عطر عندك: Amyl Cinnamal.",
@@ -8856,13 +8856,13 @@
   "myth": [
    "تحسب ريحة الياسمين في العطر لازم جاية من زهرة؟ هالمادة تعطيها، وتنصنع بدون ولا زهرة.",
    "Think a jasmine smell in perfume must come from a flower? This material gives it without a single one.",
-   "ac_st"
+   "amyl_cinnamal__ac_st"
   ],
   "clues": [
    [
     "نظّفوني من الشوايب، فقال صانع العطور: ناقصك شي",
     "They cleaned me of impurities, and the perfumer said something was missing",
-    "ac_kr"
+    "amyl_cinnamal__ac_kr"
    ],
    [
     "إذا كبرت تصير ريحتي دهن قديم",
@@ -8882,7 +8882,7 @@
      "يستخدمونها في نوتات الياسمين",
      "It is used in jasmine notes"
     ],
-    "key": "ac_st"
+    "key": "amyl_cinnamal__ac_st"
    },
    {
     "id": "tuberose",
@@ -8890,7 +8890,7 @@
      "يستخدمونها في نوتات مسك الليل",
      "It is used in tuberose notes"
     ],
-    "key": "ac_st"
+    "key": "amyl_cinnamal__ac_st"
    }
   ]
  },
@@ -9904,7 +9904,7 @@
    [
     "أنصنع في المصنع، وريحتي خوخ كريمي، ودخلت ميتسوكو عام 1919",
     "Made in a factory, I smell of creamy peach, and I went into Mitsouko in 1919",
-    "ac_st"
+    "aldehyde_c14__ac_st"
    ]
   ],
   "pair": [
@@ -9914,7 +9914,7 @@
      "أركتاندر يقول إنها تركب مع التوبيروز ومادة ريحتها جوز هند",
      "Arctander says it blends very well into tuberose, beside a coconut-like material"
     ],
-    "key": "ac_gs"
+    "key": "aldehyde_c14__ac_gs"
    },
    {
     "id": "orange-blossom",
@@ -9922,7 +9922,7 @@
      "أركتاندر يقول إنها تعطي زهر البرتقال عمق",
      "Arctander says it gives orange blossom more depth"
     ],
-    "key": "ac_gs"
+    "key": "aldehyde_c14__ac_gs"
    }
   ]
  },
