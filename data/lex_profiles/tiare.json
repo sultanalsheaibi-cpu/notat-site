@@ -1,0 +1,128 @@
+{
+ "id": "tiare",
+ "src": [
+  [
+   "Hermitage Oils (seller): Tiare Absolute (Tahiti)",
+   "https://hermitageoils.com/?p=24416"
+  ],
+  [
+   "Première Peau (perfume house): Tiare flower, glossary",
+   "https://premierepeau.com/pages/glossary-terms/tiare-flower"
+  ],
+  [
+   "National Tropical Botanical Garden (Hawaii): Gardenia taitensis",
+   "https://ntbg.org/database/plants/detail/gardenia-taitensis"
+  ],
+  [
+   "Government of French Polynesia, parks and gardens service: Le Conservatoire Tiare Tahiti",
+   "https://www.service-public.pf/spjp/parcs-et-jardins/les-jardins-de-paofai/le-conservatoire-tiare-tahiti/"
+  ],
+  [
+   "Claude-Lafontaine et al. (1992), Volatile constituents of the flower concrete of Gardenia taitensis, Journal of Essential Oil Research 4 (abstract, FAO AGRIS)",
+   "https://agris.fao.org/search/en/providers/122535/records/65df88884c5aef494fe33d52"
+  ],
+  [
+   "ScenTree (perfumery database): Linalool",
+   "https://www.scentree.co/en/Linalool.html"
+  ],
+  [
+   "ScenTree (perfumery database): Methyl salicylate",
+   "https://www.scentree.co/en/Methyl_salicylate.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "مطلق التياريه: خلاصة الزهر بالمذيبات",
+  "Tiare absolute: a solvent extract of the flowers"
+ ],
+ "layers": {
+  "top": [
+   "خضرا وقوية وفيها موية، مثل غابة استوائية بعد المطر. هذا وصف متجر Hermitage للمطلق اللي يبيعه. [1]",
+   "Green, strong and watery, like a tropical jungle after rain. This is how the shop Hermitage describes the absolute it sells. [1]"
+  ],
+  "heart": [
+   "زهور بيضا وخضرة، وشي من الياسمين، ولمسة عسل من زهر البرتقال، عند نفس المتجر. [1] ودار Première Peau تصنف التياريه في القلب، وتقول إن ريحتها تصير كريمية وحلوة بعد كم ساعة. [2]",
+   "White flowers and greenness, some jasmine and a touch of orange blossom honey, says the same shop. [1] The house Première Peau places tiare in the heart, and says it turns creamy and sweet after a few hours. [2]"
+  ],
+  "base": [
+   "بعد كم يوم تبقى لمسة استوائية مشمسة، حسب Première Peau. [2] وHermitage يذكر شاي أخضر وحلاوة كريمية وفرانجيباني. [1]",
+   "After a few days a sunny, exotic touch remains, according to Première Peau. [2] Hermitage mentions green tea, a creamy sweetness and frangipani. [1]"
+  ]
+ },
+ "lasting": null,
+ "part": {
+  "t": [
+   "الزهرة",
+   "The flower"
+  ],
+  "d": [
+   "ريحتها قوية جدًا. [3] ومو البتلات بس: ساق الزهرة عطرية بعد، على كلام حكومة بولينيزيا الفرنسية. [4]",
+   "It is very fragrant. [3] And not only the petals: the stem of the flower is scented too, according to the government of French Polynesia. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "أسيتات الدايهيدروكونيفريل",
+    "Dihydroconiferyl acetate"
+   ],
+   "f": "C12H16O4",
+   "smiles": null,
+   "d": [
+    "الأكثر كمية بين المواد المذكورة: 12.2٪ في دراسة من 1992 على الكونكريت. ويقول الباحثين إن وجود مواد كثيرة من عائلتها يبدو إنه خاص بهالزهرة. هذا عن الكمية، مو عن قوة الريحة. [5]",
+    "The most abundant of the compounds listed: 12.2% in a 1992 study of the concrete. The researchers say having so many compounds of its family appears unique to this flower. This is about quantity, not strength of smell. [5]"
+   ],
+   "svg": ""
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "ريحته زهور طازجة وفيها حمضية خفيفة. [6] كانت نسبته 4.4٪ في نفس الدراسة. [5]",
+    "It smells of fresh flowers with a light zest. [6] It made up 4.4% in the same study. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ساليسيلات الميثيل",
+    "Methyl salicylate"
+   ],
+   "f": "C8H8O3",
+   "smiles": "COC(=O)c1ccccc1O",
+   "d": [
+    "زهرية، وفيها لمسة دوائية. [7] كانت نسبتها 2.5٪. [5]",
+    "Floral, with a medicinal touch. [7] It made up 2.5%. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 33.2,101.1 L 75.3,94.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 91.0,102.6 L 115.5,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 112.8,129.8 L 96.9,170.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 119.9,132.6 L 104.1,173.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 115.5,133.2 L 165.9,125.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 165.9,125.5 L 197.8,165.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 174.7,124.2 L 201.0,157.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 197.8,165.4 L 248.2,157.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 248.2,157.7 L 266.8,110.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 242.7,150.8 L 258.0,111.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 266.8,110.1 L 234.9,70.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 234.9,70.3 L 184.5,78.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 231.7,78.6 L 190.0,84.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 184.5,78.0 L 160.0,47.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-4' d='M 184.5,78.0 L 165.9,125.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 114.3,131.7 L 115.5,133.2 L 118.0,132.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.2,163.4 L 197.8,165.4 L 200.3,165.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 245.7,158.0 L 248.2,157.7 L 249.2,155.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 265.8,112.5 L 266.8,110.1 L 265.2,108.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 236.5,72.3 L 234.9,70.3 L 232.4,70.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 77.0 93.5\nQ 77.0 90.0, 78.7 88.1\nQ 80.4 86.1, 83.6 86.1\nQ 86.8 86.1, 88.6 88.1\nQ 90.3 90.0, 90.3 93.5\nQ 90.3 97.0, 88.5 99.0\nQ 86.8 101.0, 83.6 101.0\nQ 80.5 101.0, 78.7 99.0\nQ 77.0 97.0, 77.0 93.5\nM 83.6 99.3\nQ 85.8 99.3, 87.0 97.9\nQ 88.2 96.4, 88.2 93.5\nQ 88.2 90.6, 87.0 89.2\nQ 85.8 87.8, 83.6 87.8\nQ 81.4 87.8, 80.2 89.2\nQ 79.1 90.6, 79.1 93.5\nQ 79.1 96.4, 80.2 97.9\nQ 81.4 99.3, 83.6 99.3\n' fill='currentColor'/>\n<path class='atom-3' d='M 90.4 180.8\nQ 90.4 177.3, 92.1 175.4\nQ 93.8 173.5, 97.0 173.5\nQ 100.2 173.5, 101.9 175.4\nQ 103.6 177.3, 103.6 180.8\nQ 103.6 184.3, 101.9 186.3\nQ 100.1 188.3, 97.0 188.3\nQ 93.8 188.3, 92.1 186.3\nQ 90.4 184.3, 90.4 180.8\nM 97.0 186.6\nQ 99.2 186.6, 100.4 185.2\nQ 101.6 183.7, 101.6 180.8\nQ 101.6 178.0, 100.4 176.5\nQ 99.2 175.1, 97.0 175.1\nQ 94.8 175.1, 93.6 176.5\nQ 92.4 177.9, 92.4 180.8\nQ 92.4 183.7, 93.6 185.2\nQ 94.8 186.6, 97.0 186.6\n' fill='currentColor'/>\n<path class='atom-10' d='M 131.7 31.1\nL 133.7 31.1\nL 133.7 37.2\nL 141.1 37.2\nL 141.1 31.1\nL 143.0 31.1\nL 143.0 45.5\nL 141.1 45.5\nL 141.1 38.9\nL 133.7 38.9\nL 133.7 45.5\nL 131.7 45.5\nL 131.7 31.1\n' fill='currentColor'/>\n<path class='atom-10' d='M 146.0 38.3\nQ 146.0 34.8, 147.7 32.9\nQ 149.4 30.9, 152.6 30.9\nQ 155.8 30.9, 157.5 32.9\nQ 159.2 34.8, 159.2 38.3\nQ 159.2 41.8, 157.5 43.8\nQ 155.8 45.7, 152.6 45.7\nQ 149.4 45.7, 147.7 43.8\nQ 146.0 41.8, 146.0 38.3\nM 152.6 44.1\nQ 154.8 44.1, 156.0 42.6\nQ 157.2 41.2, 157.2 38.3\nQ 157.2 35.4, 156.0 34.0\nQ 154.8 32.6, 152.6 32.6\nQ 150.4 32.6, 149.2 34.0\nQ 148.0 35.4, 148.0 38.3\nQ 148.0 41.2, 149.2 42.6\nQ 150.4 44.1, 152.6 44.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة شم بالأجهزة على هالزهرة، فما نقدر نقول أي مادة هي الأقوى في ريحتها. وقرينا ملخص دراسة 1992 بس.",
+  "We found no GC-olfactometry study of this flower, so we cannot say which compound counts most in its smell. We read only the abstract of the 1992 study."
+ ],
+ "price": null,
+ "safety": [
+  "هالسطور عن العطور ومنتجات العناية. ما لقينا التياريه باسمها في القوائم اللي راجعناها، بس فيها مواد طبيعية عليها شروط.\nراجعنا معايير IFRA (التعديل 51)، [8] واللائحة الأوروبية، [9] وقائمة المقيّد [10] وقائمة المحظور [11] عند هيئة الغذاء والدواء السعودية. وصفحتين من قائمة المحظور ما انفتحت لنا.\nدراسة 1992 لقت في كونكريت الزهرة بنزوات البنزيل وساليسيلات البنزيل واللينالول وساليسيلات الميثيل. [5]\nعند IFRA حد بنزوات البنزيل 4.8٪ وساليسيلات البنزيل 7.3٪ في العطر الجاهز (الفئة 4). والحد ينحسب من العطر كله، مو من المطلق. واللينالول شرطه إن رقم البيروكسيد، وهو مقياس تأكسده، يكون أقل من 20 مليمول في اللتر. [8]\nوالاتحاد الأوروبي يطلب كتابة الأربع على الملصق إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. ولساليسيلات الميثيل حد بعد، وهو 0.6٪ في العطور الكحولية، وممنوع في مستحضرات الأطفال تحت 6 سنين إلا معجون الأسنان. [9]\nوالأربع في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، يعني مسموحة بشروط. [10]",
+  "These lines concern perfume and cosmetics. We did not find tiare by name in the lists we checked, but it holds natural compounds that carry conditions.\nWe checked the IFRA Standards (51st Amendment), [8] the EU regulation, [9] and the Saudi Food and Drug Authority's restricted [10] and prohibited [11] lists. Two pages of the prohibited list did not open for us.\nThe 1992 study found benzyl benzoate, benzyl salicylate, linalool and methyl salicylate in the flower's concrete. [5]\nIFRA limits benzyl benzoate to 4.8% and benzyl salicylate to 7.3% of the finished perfume (category 4). The limit is a share of the whole perfume, not of the absolute. For linalool the condition is a peroxide value, a measure of oxidation, below 20 millimoles per litre. [8]\nThe EU requires all four on the label above 0.001% in leave-on products or 0.01% in rinse-off products. Methyl salicylate also has a limit, 0.6% in alcohol-based perfumes, and is barred from preparations for children under 6, toothpaste excepted. [9]\nAll four are on the Saudi Food and Drug Authority's list of restricted substances, meaning they are allowed under conditions. [10]"
+ ]
+}

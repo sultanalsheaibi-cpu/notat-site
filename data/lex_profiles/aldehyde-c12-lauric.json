@@ -1,0 +1,98 @@
+{
+ "id": "aldehyde-c12-lauric",
+ "src": [
+  [
+   "ScenTree (perfumery database): Aldehyde C-12 Lauric",
+   "https://www.scentree.co/en/Aldehyde_C-12_Lauric.html"
+  ],
+  [
+   "The Good Scents Company: lauric aldehyde, quoting Gerard Mosciano, Givaudan and Bedoukian",
+   "https://www.thegoodscentscompany.com/data/rw1000371.html"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Dodecanal",
+   "https://premierepeau.com/pages/glossary-terms/dodecanal"
+  ],
+  [
+   "Fraterworks (seller): Aldehyde C-12 Lauric",
+   "https://fraterworks.com/products/aldehyde-c-12-lauric"
+  ],
+  [
+   "Kelkar Foods and Fragrances, India (seller): Aldehyde C 12 (Lauric)",
+   "https://kffindia.com/products/aldehyde-c-12-lauric"
+  ],
+  [
+   "PubChem: hazard notices sent by companies to the EU agency ECHA, dodecanal",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/8194"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة نفسها: سائل بدون لون أو أصفر باهت. أغلب الأوصاف وهي مخففة",
+  "The material itself: a colourless to pale yellow liquid, mostly described when diluted"
+ ],
+ "layers": null,
+ "lasting": [
+  "فوق أسبوعين للمادة لحالها، مو لعطر كامل. موقع Good Scents يكتب 368 ساعة للمادة بدون تخفيف. [2] ومتجر Fraterworks يكتب أكثر من 380 ساعة على ورقة الشم، وما يذكر التخفيف. [4]",
+  "More than two weeks for the material alone, not for a finished perfume. The Good Scents site gives 368 hours for the undiluted material. [2] The shop Fraterworks gives more than 380 hours on a smelling strip, with no dilution stated. [4]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الدوديكانال (الألدهيد C-12 اللوري)",
+    "Dodecanal (Aldehyde C-12 lauric)"
+   ],
+   "f": "C12H24O",
+   "smiles": "CCCCCCCCCCCC=O",
+   "d": [
+    "ريحته قشر برتقال وصابون وشمع، ومعها لمسة زهر، على وصف خبير النكهات جيرارد موسيانو في موقع Good Scents. وشركة Givaudan تسميها نظيفة ومنعشة وفيها خشب. [2] وScenTree يحطه في عايلة البرتقال. [1]",
+    "It smells of orange rind, soap and wax, with a floral touch, as the flavour expert Gerard Mosciano describes it on the Good Scents site. The company Givaudan calls it clean and fresh, with wood. [2] ScenTree files it under orange. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,113.1 L 44.8,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 44.8,101.0 L 65.6,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 65.6,113.1 L 86.4,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 86.4,101.0 L 107.3,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 107.3,113.1 L 128.1,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 128.1,101.0 L 148.9,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 148.9,113.1 L 169.7,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 169.7,101.0 L 190.5,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 190.5,113.1 L 211.3,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 211.3,101.0 L 232.1,113.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 232.1,113.1 L 253.0,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 253.0,101.0 L 269.9,110.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 253.0,105.2 L 268.1,113.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 43.8,101.6 L 44.8,101.0 L 45.9,101.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 64.6,112.5 L 65.6,113.1 L 66.7,112.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 85.4,101.6 L 86.4,101.0 L 87.5,101.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.2,112.5 L 107.3,113.1 L 108.3,112.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 127.0,101.6 L 128.1,101.0 L 129.1,101.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,112.5 L 148.9,113.1 L 149.9,112.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 168.7,101.6 L 169.7,101.0 L 170.7,101.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 189.5,112.5 L 190.5,113.1 L 191.6,112.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 210.3,101.6 L 211.3,101.0 L 212.4,101.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 231.1,112.5 L 232.1,113.1 L 233.2,112.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.9,101.6 L 253.0,101.0 L 253.8,101.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 269.8 114.6\nQ 269.8 113.0, 270.6 112.1\nQ 271.4 111.2, 272.9 111.2\nQ 274.4 111.2, 275.2 112.1\nQ 276.0 113.0, 276.0 114.6\nQ 276.0 116.3, 275.2 117.2\nQ 274.4 118.2, 272.9 118.2\nQ 271.4 118.2, 270.6 117.2\nQ 269.8 116.3, 269.8 114.6\nM 272.9 117.4\nQ 273.9 117.4, 274.5 116.7\nQ 275.0 116.0, 275.0 114.6\nQ 275.0 113.3, 274.5 112.6\nQ 273.9 111.9, 272.9 111.9\nQ 271.8 111.9, 271.3 112.6\nQ 270.7 113.3, 270.7 114.6\nQ 270.7 116.0, 271.3 116.7\nQ 271.8 117.4, 272.9 117.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "شف رسمة الجزيء: سلسلة مستقيمة فيها 12 ذرة كربون. قريبه C-12 MNA له نفس الصيغة بالضبط، بس شكله وريحته غير. [3]",
+  "Look at the molecule drawing: a straight chain of 12 carbon atoms. Its relative C-12 MNA has exactly the same formula, but another shape and another smell. [3]"
+ ],
+ "price": {
+  "fig": "₹1,135",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Kelkar Foods and Fragrances"
+  ],
+  "basis": [
+   "سعر المادة نفسها، عبوة كيلو من متجر في الهند، بالروبية الهندية وشامل الضريبة. المتجر ما يذكر الشركة اللي صنعتها. [5]",
+   "The price of the material itself, a 1 kg pack from a shop in India, in Indian rupees, tax included. The shop does not name the maker. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. المادة وهي مركّزة تهيّج الجلد، [1] وأغلب الشركات اللي بلّغت عنها في أوروبا تقول إنها كذلك تهيّج العين بشدة وممكن تسبب حساسية للجلد. [6]\nبلاغات الشركات لوكالة المواد الكيميائية الأوروبية: تهيّج الجلد 99.7٪، وحساسية الجلد 77.7٪، وتهيّج شديد للعين 77.7٪. [6] وScenTree يذكر تهيّج الجلد بس، ومعه إنها سامة للأحياء المائية. [1]\nوبحثنا عنها في قوائم ثلاث جهات وما لقيناها: IFRA في تعديلها رقم 51 [7] ورسالتها عن التعديل رقم 52 بتاريخ 31 أغسطس 2026، [8] ولائحة التجميل الأوروبية، نسخة 1 مايو 2026، [9] وقائمتي المقيّد [10] والمحظور [11] عند هيئة الغذاء والدواء السعودية.",
+  "These lines concern perfume and cosmetics. The concentrated material irritates skin, [1] and most companies that notified it in Europe say it also seriously irritates the eyes and may cause a skin allergy. [6]\nCompany notices to the European Chemicals Agency: skin irritation 99.7%, skin allergy 77.7%, serious eye irritation 77.7%. [6] ScenTree lists only skin irritation, and adds that it is toxic to aquatic life. [1]\nWe searched the lists of three bodies and did not find it: IFRA, in its 51st Amendment [7] and its letter on the 52nd dated 31 August 2026, [8] the EU cosmetics regulation, version of 1 May 2026, [9] and the restricted [10] and prohibited [11] lists of the Saudi Food and Drug Authority."
+ ]
+}

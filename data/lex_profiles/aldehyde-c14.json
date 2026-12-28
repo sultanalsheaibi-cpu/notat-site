@@ -1,0 +1,91 @@
+{
+ "id": "aldehyde-c14",
+ "src": [
+  [
+   "The Good Scents Company (materials database), with a passage from Steffen Arctander",
+   "https://www.thegoodscentscompany.com/data/rw1000822.html"
+  ],
+  [
+   "ScenTree (perfumery database): Aldehyde C-14",
+   "https://www.scentree.co/en/Aldehyde_C-14.html"
+  ],
+  [
+   "Study in European Archives of Oto-Rhino-Laryngology (2024): Propriety of various examinations for subjective symptoms of olfactory disorders",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11512881/"
+  ],
+  [
+   "Fraterworks (seller): Gamma-Undecalactone",
+   "https://fraterworks.com/products/gamma-undecalactone"
+  ],
+  [
+   "Scentspiracy (fragrance ingredient site): Undecalactone Gamma",
+   "https://scentspiracy.com/synthetics/undecalactone-gamma"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem: hazard notifications by companies to ECHA for gamma-undecalactone",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/7714/JSON?heading=GHS+Classification"
+  ],
+  [
+   "NIST Chemistry WebBook: 2(3H)-Furanone, 5-heptyldihydro-",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C104676"
+  ],
+  [
+   "Matvey Yudov, on Fragrantica (perfume magazine): Aldehydes in Perfumery Mythology",
+   "https://www.fragrantica.com/news/Aldehydes-in-Perfumery-Mythology-7836.html"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون أو أصفر فاتح",
+  "The synthetic material itself: a colourless to pale yellow liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "المادة الصافية تبقى على ورقة الشم قرابة 14 يوم: 338 ساعة حسب موقع Good Scents، [1] وأكثر من 340 حسب متجر Fraterworks [4] وموقع Scentspiracy. [5] هذا وهي لحالها على ورقة. أما في عطر على بشرتك، فالمدة تختلف.",
+  "The pure material stays about 14 days on a smelling strip: 338 hours says the Good Scents site, [1] more than 340 say the shop Fraterworks [4] and the site Scentspiracy. [5] That is the material alone on paper; a perfume on skin is another matter."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "غاما أنديكالاكتون (الألدهيد C-14)",
+    "gamma-Undecalactone (Aldehyde C-14)"
+   ],
+   "f": "C11H20O2",
+   "smiles": "CCCCCCCC1CCC(=O)O1",
+   "d": [
+    "ريحتها خوخ، ومعه دسم وكريمة ومشمش وجوز هند. [1] واختبار الشم الياباني يوصفها بالخوخ المعلّب. [3] ويكفي أنفك منها قليل: 60 جزء في المليار، حسب ScenTree. [2]",
+    "It smells of peach, with fat, cream, apricot and coconut. [1] The Japanese smell test describes it as tinned peach. [3] Your nose needs only a little: 60 parts per billion, says ScenTree. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,111.1 L 53.6,100.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.6,100.8 L 77.4,121.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 77.4,121.3 L 107.0,110.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 107.0,110.9 L 130.7,131.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 130.7,131.4 L 160.3,121.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 160.3,121.0 L 184.1,141.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 184.1,141.5 L 213.7,131.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 213.7,131.2 L 239.4,149.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 239.4,149.0 L 264.4,130.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 264.4,130.0 L 254.1,100.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 255.0,103.2 L 269.9,81.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 251.2,100.5 L 266.1,79.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 254.1,100.4 L 227.8,101.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-7' d='M 221.0,106.8 L 213.7,131.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 52.1,101.3 L 53.6,100.8 L 54.8,101.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 76.2,120.2 L 77.4,121.3 L 78.8,120.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.5,111.4 L 107.0,110.9 L 108.1,111.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 129.5,130.4 L 130.7,131.4 L 132.2,130.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.8,121.6 L 160.3,121.0 L 161.5,122.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 182.9,140.5 L 184.1,141.5 L 185.6,141.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.2,148.1 L 239.4,149.0 L 240.7,148.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 263.2,131.0 L 264.4,130.0 L 263.9,128.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 254.6,101.9 L 254.1,100.4 L 252.7,100.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-11' d='M 267.8 74.7\nQ 267.8 72.6, 268.9 71.4\nQ 270.0 70.2, 271.9 70.2\nQ 273.9 70.2, 274.9 71.4\nQ 276.0 72.6, 276.0 74.7\nQ 276.0 76.9, 274.9 78.1\nQ 273.9 79.3, 271.9 79.3\nQ 270.0 79.3, 268.9 78.1\nQ 267.8 76.9, 267.8 74.7\nM 271.9 78.3\nQ 273.3 78.3, 274.0 77.4\nQ 274.7 76.5, 274.7 74.7\nQ 274.7 72.9, 274.0 72.1\nQ 273.3 71.2, 271.9 71.2\nQ 270.6 71.2, 269.8 72.1\nQ 269.1 72.9, 269.1 74.7\nQ 269.1 76.5, 269.8 77.4\nQ 270.6 78.3, 271.9 78.3\n' fill='currentColor'/>\n<path class='atom-12' d='M 218.6 101.2\nQ 218.6 99.0, 219.7 97.8\nQ 220.7 96.6, 222.7 96.6\nQ 224.7 96.6, 225.7 97.8\nQ 226.8 99.0, 226.8 101.2\nQ 226.8 103.3, 225.7 104.5\nQ 224.7 105.8, 222.7 105.8\nQ 220.8 105.8, 219.7 104.5\nQ 218.6 103.3, 218.6 101.2\nM 222.7 104.8\nQ 224.1 104.8, 224.8 103.8\nQ 225.5 102.9, 225.5 101.2\nQ 225.5 99.4, 224.8 98.5\nQ 224.1 97.6, 222.7 97.6\nQ 221.4 97.6, 220.6 98.5\nQ 219.9 99.4, 219.9 101.2\nQ 219.9 102.9, 220.6 103.8\nQ 221.4 104.8, 222.7 104.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجزيء له نسختين مثل اليد اليمين واليسار. وحدة ريحتها خوخ، والثانية أقرب لريحة الشمع والصابون اللي في الألدهيدات الدهنية. واللي في العطور خليط من الاثنين. [2][13]",
+  "The molecule comes in two versions, like a right hand and a left. One smells of peach, the other is closer to the wax and soap smell of fatty aldehydes. Perfumery uses a mix of both. [2][13]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. المادة المركّزة، قبل ما تتخفف في العطر، تهيّج الجلد والعين، حسب موقع ScenTree. [2]\nعبارات الخطر عند ScenTree للمادة المركّزة: H315 تهيّج الجلد، وH319 تهيّج العين بشدة، وH335 ممكن تهيّج مجرى التنفس. [2]\nوالشركات ما اتفقت على تصنيفها. في بلاغاتها لوكالة المواد الكيميائية الأوروبية، 69.7٪ ما صنّفوها خطر، و19.3٪ كتبوا إنها ضارة للأحياء المائية (H412)، و10.3٪ كتبوا إنها سامة لها (H411). [11]\nما لقينا للمادة معيار في التعديل 51 من معايير IFRA، [6] ولا ذكر في رسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026. [7]\nوما لقيناها في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [8]\nوما لقيناها في قائمة المواد المقيّدة [9] ولا المحظورة [10] عند هيئة الغذاء والدواء السعودية. قرينا القائمتين يوم 22 ديسمبر 2026، وما قدرنا نفتح صفحتين من المحظورة.\nبحثنا برقمها 104-67-6. [12]",
+  "These lines concern perfume and cosmetics, not food. The concentrated, undiluted material irritates skin and eyes, says ScenTree. [2]\nScenTree's hazard statements for the concentrate: H315 irritates skin, H319 causes serious eye irritation, H335 may irritate the airways. [2]\nCompanies do not agree on how to class it. In their notifications to the European Chemicals Agency, 69.7% did not class it as hazardous, 19.3% called it harmful to aquatic life (H412) and 10.3% toxic to it (H411). [11]\nWe found no standard for this material in the 51st Amendment of the IFRA Standards, [6] nor any mention in IFRA's letter on the 52nd, dated 31 August 2026. [7]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [8]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [9] or of prohibited ones. [10] We read both lists on 22 December 2026, and two pages of the prohibited list would not open for us.\nWe searched by its number, 104-67-6. [12]"
+ ]
+}

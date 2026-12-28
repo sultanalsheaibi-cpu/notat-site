@@ -573,6 +573,194 @@
   }
  },
  {
+  "id": "aldehyde-c10",
+  "t": "Aldehyde C-10",
+  "lat": "الألدهيد C-10 (الديكانال)",
+  "d": "A single chemical that smells of waxy orange peel and turns floral when diluted. It occurs in coriander and citrus peel.",
+  "src": [
+   [
+    "LANXESS (a maker): Kalama C-10 Aldehyde",
+    "https://lanxess.com/en/products/products/k/kalama--c-10-aldehyde"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-10",
+    "https://www.scentree.co/en/Aldehyde_C-10.html"
+   ],
+   [
+    "NIST Chemistry WebBook: Decanal",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112312&Mask=4"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c10.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "decanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c11-undecylenic",
+  "t": "Aldehyde C-11 Undecylenic",
+  "lat": "الألدهيد C-11 أونديسيلينيك",
+  "d": "A single chemical that smells of flowers and of citrus like orange and mandarin, with wax and soap. It is made from an acid that comes from castor oil.",
+  "src": [
+   [
+    "Givaudan (a maker): Aldehyde C11 Undecylenic",
+    "https://www.givaudan.com/print/1314046"
+   ],
+   [
+    "The Good Scents Company: 10-undecen-1-al (aldehyde C-11 undecylenic)",
+    "https://www.thegoodscentscompany.com/data/rw1000331.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 3028, 3035, 3036 and 3049",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Arkema (maker of the raw material): Oleris undecylenic acid from castor oil",
+    "https://www.arkema.com/usa/en/product/technicalpolymers/oleris/oleris-undecylenic-acid"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c11-undecylenic.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "10-undecenal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c12-lauric",
+  "t": "Aldehyde C-12 Lauric",
+  "lat": "الألدهيد C-12 اللوري",
+  "d": "A single chemical that smells of orange rind and clean soap, one of the aldehydes in Chanel No. 5.",
+  "src": [
+   [
+    "NIST Chemistry WebBook: Dodecanal",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112549"
+   ],
+   [
+    "The Good Scents Company: lauric aldehyde, quoting Gerard Mosciano, Givaudan and Bedoukian",
+    "https://www.thegoodscentscompany.com/data/rw1000371.html"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, 2nd edition, Wiley-VCH, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c12-lauric.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "dodecanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c14",
+  "t": "Aldehyde C-14",
+  "lat": "الألدهيد C-14",
+  "d": "A single chemical that smells of creamy peach. Called an aldehyde but really a lactone, it went into Mitsouko in 1919.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Aldehyde C-14",
+    "https://www.scentree.co/en/Aldehyde_C-14.html"
+   ],
+   [
+    "The Good Scents Company (materials database), with a passage from Steffen Arctander",
+    "https://www.thegoodscentscompany.com/data/rw1000822.html"
+   ],
+   [
+    "Matvey Yudov, on Fragrantica (perfume magazine): Aldehydes in Perfumery Mythology",
+    "https://www.fragrantica.com/news/Aldehydes-in-Perfumery-Mythology-7836.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c14.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "5-heptyloxolan-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c16",
+  "t": "Aldehyde C-16",
+  "lat": "الألدهيد C-16",
+  "d": "A synthetic material that smells sweet and warm, like candy and strawberry syrup. It has not been found in nature, and it is not really an aldehyde.",
+  "src": [
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 1306 and entry 1573",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Clark (1996), An Aroma Chemical Profile: Ethyl Methyl Phenyl Glycidate, Perfumer & Flavorist 21",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9639.pdf"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-16",
+    "https://www.scentree.co/en/Aldehyde_C-16.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c16.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "ethyl methylphenylglycidate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c18",
+  "t": "Aldehyde C-18",
+  "lat": "الألدهيد C-18",
+  "d": "A single chemical that smells of coconut, cream and butter. Called an aldehyde, it is not one: it belongs to another family, the lactones.",
+  "src": [
+   [
+    "The Good Scents Company: gamma-nonalactone (aldehyde C-18, so-called)",
+    "https://www.thegoodscentscompany.com/data/rw1000532.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 2342, 2350 and 2391",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "ScenTree (perfumery database): Gamma-nonalactone",
+    "https://www.scentree.co/en/Gamma-nonalactone.html"
+   ],
+   [
+    "Pell Wall Perfumes (perfumer's blog, 2013): Aldehydes, identification and storage",
+    "https://pellwall-perfumes.blogspot.com/2013/02/aldehydes-identification-and-storage.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c18.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "gamma-nonalactone",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "musk",
   "t": "Musk",
   "lat": "المسك",
@@ -855,6 +1043,36 @@
    "cr": "",
    "crl": "",
    "sci": "4-hydroxy-3-methoxybenzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ethyl-vanillin",
+  "t": "Ethyl vanillin",
+  "lat": "الإيثيل فانيلين",
+  "d": "A man-made compound with a sweet, creamy vanilla smell, stronger than vanillin.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ethyl vanillin",
+    "https://www.scentree.co/en/Ethyl_vanillin.html"
+   ],
+   [
+    "Première Peau (perfume house): Ethylvanillin, glossary",
+    "https://premierepeau.com/pages/glossary-terms/ethylvanillin"
+   ],
+   [
+    "The Good Scents Company: ethyl vanillin",
+    "https://www.thegoodscentscompany.com/data/rw1002652.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ethyl-vanillin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-ethoxy-4-hydroxybenzaldehyde",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1464,6 +1682,32 @@
   }
  },
  {
+  "id": "liatris",
+  "t": "Liatris",
+  "lat": "ورق اللياتريس",
+  "d": "Leaves of a wild American plant that smell of sweet hay and tobacco once dried.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Deertongue",
+    "https://arctanderonline.com/material/ARC-0150"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Trilisa odoratissima",
+    "https://api.gbif.org/v1/species/206634610/distributions?limit=100"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/liatris.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Trilisa odoratissima",
+   "part": "Dried leaves",
+   "origin": "South-eastern United States",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "birch-tar",
   "t": "Birch tar",
   "lat": "قطران البتولا",
@@ -1485,6 +1729,32 @@
    "sci": "Betula pendula, Betula pubescens",
    "part": "Bark",
    "origin": "Europe and Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cade",
+  "t": "Cade (juniper tar)",
+  "lat": "الكاد",
+  "d": "A smoky oil from the wood of a western Mediterranean juniper shrub, purified from its tar.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cade Oil",
+    "https://arctanderonline.com/material/ARC-0063"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Juniperus oxycedrus",
+    "https://api.gbif.org/v1/species/2684451/distributions?limit=100"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cade.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus oxycedrus",
+   "part": "Wood",
+   "origin": "Western Mediterranean",
    "steps": [],
    "src": []
   }
@@ -1884,6 +2154,36 @@
    "cr": "",
    "crl": "",
    "sci": "benzyl 2-hydroxybenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hexenyl-salicylate-cis-3",
+  "t": "Cis-3-hexenyl salicylate",
+  "lat": "ساليسيلات سيس-3-هكسينيل",
+  "d": "A material that smells of white flowers and freshly cut grass, and gives floral perfumes a green touch.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cis-3-hexenyl salicylate",
+    "https://www.scentree.co/en/Cis-3-hexenyl_salicylate.html"
+   ],
+   [
+    "George S. Clark, Leaf Alcohol, Perfumer & Flavorist 15 (July/August 1990)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9027.pdf"
+   ],
+   [
+    "Plailly et al. (2019), odours, pictures and dreams, Scientific Reports 9",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821835/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hexenyl-salicylate-cis-3.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "cis-3-hexenyl 2-hydroxybenzoate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3491,6 +3791,32 @@
   }
  },
  {
+  "id": "jonquil",
+  "t": "Jonquil",
+  "lat": "النرجس الأسلي",
+  "d": "A small yellow flower of the narcissus family, whose absolute smells of heavy honey and green.",
+  "src": [
+   [
+    "Kew's World Checklist of Vascular Plants, on GBIF: range of Narcissus jonquilla",
+    "https://api.gbif.org/v1/species/206493622/distributions?limit=200"
+   ],
+   [
+    "Arctander (1960), Perfume and Flavor Materials of Natural Origin: Jonquil Absolute",
+    "https://arctanderonline.com/material/ARC-0239"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/jonquil.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Narcissus jonquilla",
+   "part": "Flowers",
+   "origin": "Portugal and Spain",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "hyacinth",
   "t": "Hyacinth",
   "lat": "الهياسنت",
@@ -3773,6 +4099,32 @@
   }
  },
  {
+  "id": "cedar-himalayan",
+  "t": "Himalayan Cedar",
+  "lat": "خشب أرز الهيمالايا",
+  "d": "The deodar, a pine-family tree of the western Himalayas, whose wood and roots give a sweet, woody oil.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Cedrus deodara",
+    "https://api.gbif.org/v1/species/207487279/distributions?limit=100"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Himalaya",
+    "https://arctanderonline.com/material/ARC-0092"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-himalayan.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedrus deodara",
+   "part": "Wood and roots",
+   "origin": "Western Himalayas",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "javanol",
   "t": "Javanol",
   "lat": "الجافانول",
@@ -3933,6 +4285,32 @@
   }
  },
  {
+  "id": "cedryl-acetate",
+  "t": "Cedryl acetate",
+  "lat": "أسيتات السيدريل",
+  "d": "A woody material made from cedrol, smelling of light cedar and vetiver.",
+  "src": [
+   [
+    "IFF (the maker): Cedryl Acetate",
+    "https://www.iff.com/scent/ingredients-compendium/cedryl-acetate/"
+   ],
+   [
+    "Sesquiterpenes in the perfumery industry (1974), Journal of the Society of Cosmetic Chemists 25, p. 221-223",
+    "https://library.scconline.org/v025n04/62"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedryl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedryl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "guaiac",
   "t": "Guaiac wood",
   "lat": "خشب الغاياك",
@@ -3954,6 +4332,32 @@
    "sci": "Bulnesia sarmientoi",
    "part": "Heartwood",
    "origin": "Argentina and Paraguay",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "palo-santo",
+  "t": "Palo santo",
+  "lat": "البالو سانتو",
+  "d": "A tree of the frankincense family, native from Mexico to Peru, whose wood is distilled into a sweet, balsamic oil.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Bursera graveolens",
+    "https://powo.science.kew.org/taxon/127138-1"
+   ],
+   [
+    "Yukawa et al. (2004), eudesmane sesquiterpenoids from Bursera graveolens, Journal of Oleo Science 53",
+    "https://www.jstage.jst.go.jp/article/jos/53/7/53_7_343/_pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/palo-santo.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Bursera graveolens",
+   "part": "Heartwood",
+   "origin": "Mexico to Peru",
    "steps": [],
    "src": []
   }
@@ -4041,6 +4445,36 @@
   }
  },
  {
+  "id": "hinoki",
+  "t": "Hinoki",
+  "lat": "الهينوكي",
+  "d": "An oil distilled from the wood of a Japanese tree of the cypress family. Dry, fine wood with a hint of herbs and lemon.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Chamaecyparis obtusa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261845-1"
+   ],
+   [
+    "THREE Holistic Research Center (Japanese cosmetics house, reviewed by Yamamoto Perfumery): Hinoki",
+    "https://hrc.threecosmetics.com/en/?p=918"
+   ],
+   [
+    "Eden Botanicals (seller): Hinoki Wood EO",
+    "https://www.edenbotanicals.com/hinoki-wood.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hinoki.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Chamaecyparis obtusa",
+   "part": "Wood",
+   "origin": "Japan and Taiwan",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "patchouli",
   "t": "Patchouli",
   "lat": "الباتشولي",
@@ -4061,6 +4495,32 @@
    "steps": [],
    "src": [],
    "ep": "https://www.youtube.com/watch?v=3UZmayUULsQ"
+  }
+ },
+ {
+  "id": "gurjun",
+  "t": "Gurjun balsam",
+  "lat": "بلسم الغورجون",
+  "d": "An oleoresin from tropical tree trunks whose mild woody oil is known for hiding in costlier ones.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Dipterocarpus turbinatus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320776-1"
+   ],
+   [
+    "Arctander (1960): Gurjun Balsam Oil",
+    "https://arctanderonline.com/material/ARC-0211"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/gurjun.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Dipterocarpus turbinatus",
+   "part": "Resin from the trunk",
+   "origin": "Eastern India to Indo-China",
+   "steps": [],
+   "src": []
   }
  },
  {
@@ -5151,6 +5611,32 @@
   }
  },
  {
+  "id": "mate",
+  "t": "Mate",
+  "lat": "المتة",
+  "d": "Leaf of a South American tree of the holly family, giving an absolute that smells of tea and tobacco.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ilex paraguariensis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315555-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Maté",
+    "https://arctanderonline.com/material/ARC-0312"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ilex paraguariensis",
+   "part": "Leaves",
+   "origin": "Brazil, Paraguay, north-east Argentina and Uruguay",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "basil",
   "t": "Basil",
   "lat": "الريحان",
@@ -5535,6 +6021,36 @@
   }
  },
  {
+  "id": "allyl-amyl-glycolate",
+  "t": "Allyl amyl glycolate",
+  "lat": "أليل أميل جليكولات",
+  "d": "A synthetic material that smells of tinned pineapple, green with a metallic glint.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Allyl (3-methylbutoxy)acetate",
+    "https://www.scentree.co/en/Allyl_(3-methylbutoxy)acetate.html"
+   ],
+   [
+    "Michael Zviely (2012), Allyl Fragrance and Flavor Ingredients, Perfumer & Flavorist 37",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/08/pf.PF_37_08_056_04.pdf"
+   ],
+   [
+    "Matvey Yudov (2020), Cool Water EdT vs Cool Water Intense, Fragrantica",
+    "https://www.fragrantica.com/news/Sometimes-They-Come-Back-Davidoff-Cool-Water-EdT-vs-Davidoff-Cool-Water-Intense-EdP-14480.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/allyl-amyl-glycolate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "prop-2-enyl 2-(3-methylbutoxy)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "elemi",
   "t": "Elemi",
   "lat": "الإيليمي",
@@ -5810,6 +6326,58 @@
    "sci": "Pinus sylvestris",
    "part": "Branches and needles",
    "origin": "Europe to the Russian Far East",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "fir-siberian",
+  "t": "Siberian fir",
+  "lat": "التنوب السيبيري",
+  "d": "A tree of the pine family from Russia's cold forests; its needles give an oil that smells of fresh woodland.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Abies sibirica",
+    "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Abies%20sibirica"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Siberian Fir Needle Oil",
+    "https://arctanderonline.com/material/ARC-0184"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/fir-siberian.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Abies sibirica",
+   "part": "Needles and twigs",
+   "origin": "Eastern Europe, Russia and western China",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "spruce-black",
+  "t": "Black spruce",
+  "lat": "الراتينجية السوداء",
+  "d": "A conifer of northern North America whose needles are distilled into a woody oil with zest and spice.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Picea mariana",
+    "https://powo.science.kew.org/taxon/195883-2"
+   ],
+   [
+    "ScenTree (perfumery database): Black spruce oil",
+    "https://www.scentree.co/en/Black_spruce_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spruce-black.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Picea mariana",
+   "part": "Needles and branches",
+   "origin": "Northern North America",
    "steps": [],
    "src": []
   }
@@ -6294,6 +6862,70 @@
    "sci": "Viola odorata",
    "part": "Leaves",
    "origin": "Europe to Iran and north-west Africa",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hexenol-cis-3",
+  "t": "cis-3-Hexenol",
+  "lat": "سيس-3-هكسينول",
+  "d": "Leaf alcohol: a compound that smells of freshly cut grass. Plants release it when wounded, and it gives perfume a green opening.",
+  "src": [
+   [
+    "ScenTree (perfumery database): (Z)-3-Hexenol",
+    "https://www.scentree.co/en/(Z)-3-Hexenol.html"
+   ],
+   [
+    "Nagasawa (1962), Chemical Studies on Mentha IV, Bulletin of Shimane University",
+    "https://ir.lib.shimane-u.ac.jp/4904/files/5556"
+   ],
+   [
+    "Cotton (2005), hexenal and the smell of green grass, Molecule of the Month, University of Bristol",
+    "https://www.chm.bris.ac.uk/motm/hexenal/hexenal%20-%20Molecule%20of%20the%20Month%20-%20March%202005.pdf"
+   ],
+   [
+    "McRae et al. (2012), OR2J3 and the ability to smell cis-3-hexen-1-ol, Chemical Senses",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408771/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hexenol-cis-3.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(Z)-Hex-3-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "triplal",
+  "t": "Triplal",
+  "lat": "تريبلال",
+  "d": "A synthetic material that smells of freshly cut grass with a metallic glint.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Triplal",
+    "https://www.scentree.co/en/Triplal%C2%AE.html"
+   ],
+   [
+    "Plailly et al. (2012), odor imagery in perfumers, Human Brain Mapping",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6870234/"
+   ],
+   [
+    "Givaudan (manufacturer): Cyclal C, its name for the same material",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/cyclal-c"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/triplal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2,4-dimethylcyclohex-3-ene-1-carbaldehyde",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

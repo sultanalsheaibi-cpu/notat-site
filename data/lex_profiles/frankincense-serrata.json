@@ -1,0 +1,107 @@
+{
+ "id": "frankincense-serrata",
+ "src": [
+  [
+   "New Directions Aromatics (seller): Frankincense Essential Oil, India",
+   "https://www.newdirectionsaromatics.com/frankincense-essential-oil-india-p-246.html"
+  ],
+  [
+   "Verghese (1988, of the Indian company Synthite), Olibanum in Focus, Perfumer & Flavorist 13",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8806.pdf"
+  ],
+  [
+   "HBNO (seller): Frankincense Oil (Serrata)",
+   "https://www.hbnobulk.com/products/frankincense-serrata-essential-oil"
+  ],
+  [
+   "Kim et al. (2000), Aroma-active compounds of Mosla dianthera, J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/jf000219x"
+  ],
+  [
+   "Singh et al. (2007), Volatile constituents of Boswellia serrata, Flavour and Fragrance Journal (abstract)",
+   "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/448634"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Hermitage Oils (seller): Frankincense Serrata Essential Oil",
+   "https://hermitageoils.com/product/frankincense-serrata-essential-oil/"
+  ],
+  [
+   "Species+ (UNEP-WCMC and CITES): Boswellia serrata",
+   "https://speciesplus.net/api/v1/taxon_concepts/99841"
+  ]
+ ],
+ "form": [
+  "زيت مقطّر من راتنج اللبان الهندي",
+  "Oil distilled from Indian frankincense resin"
+ ],
+ "layers": {
+  "top": null,
+  "heart": null,
+  "base": [
+   "بائع يحطه في القاعدة، يعني الريحة اللي تبقى آخر شي. وريحته عنده دافية وفيها بهار وخشب وشي بلسمي، يعني راتنجي دافي. [1] وبائع ثاني شمّ فيه كوز صنوبر وخشب ناشف وآخره ليمون، وما قال من أي طبقة. [9]",
+   "One seller files it as a base note, the part of a perfume that stays longest: warm and spicy, with wood and a balsamic, resin-like warmth. [1] Another seller finds pine cone, dry wood and a lemony finish, without naming a layer. [9]"
+  ]
+ },
+ "lasting": [
+  "الزيت يتبخر بسرعة نوعًا ما، حسب كاتب في مجلة عطور. واللي يثبّت العطر زين خلاصة ثانية من الراتنج، يطلعونها بمذيب. وما عطى رقم بالساعات. [2]",
+  "The oil evaporates fairly quickly, according to a writer in a perfumery journal. The good fixative is another extract of the resin, the resinoid, made with a solvent. He gives no figure in hours. [2]"
+ ],
+ "part": {
+  "t": [
+   "اللحاء",
+   "The bark"
+  ],
+  "d": [
+   "الراتنج في جيوب داخل لحاء الشجرة. إذا انجرح اللحاء طلع أبيض مثل الحليب، ثم ينشف حبات. [2]",
+   "The resin sits in pockets in the bark. When the bark is cut it comes out as a white emulsion, then dries into tears. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "ألفا ثوجين",
+    "alpha-Thujene"
+   ],
+   "f": "C10H16",
+   "smiles": "CC(C)C12CC=C(C)C1C2",
+   "d": [
+    "أكثر مادة في الزيت: من 55٪ لين 72٪ عند بائع. [3] وطلع من المواد الأساسية في 4 عينات درسها باحثين هنود. [5] وفي دراسة شم على عشبة ثانية، وصفوا ريحته بالعشب وصوص الصويا. [4]",
+    "The most abundant compound in the oil: 55% to 72%, according to a seller. [3] It was also a major compound in 4 samples studied by Indian researchers. [5] In a smelling study of a different herb, its odour was described as grassy and like soy sauce. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 43.0,75.4 L 74.9,115.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 74.9,115.2 L 56.4,162.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 74.9,115.2 L 125.3,107.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 125.3,107.4 L 138.3,156.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 138.3,156.8 L 189.2,159.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 189.2,159.7 L 207.7,112.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 184.1,151.7 L 198.5,114.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 207.7,112.1 L 257.0,99.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 207.7,112.1 L 168.2,79.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 168.2,79.9 L 122.9,56.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-3' d='M 168.2,79.9 L 125.3,107.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-3' d='M 122.9,56.5 L 125.3,107.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 137.6,154.3 L 138.3,156.8 L 140.8,156.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 186.6,159.5 L 189.2,159.7 L 190.1,157.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 125.1,57.7 L 122.9,56.5 L 123.0,59.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أقوى مادة ريحة في اللبان الهندي نفسه، فاخترنا الأكثر كمية.",
+  "We found no study that picks out the strongest-smelling compound in Indian frankincense itself, so this is the most abundant one."
+ ],
+ "price": {
+  "fig": "$101.54",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو من الزيت عند HBNO، مو سعر البخور. الضريبة تنحسب عند الدفع، والصفحة تذكر حد أدنى للطلب. [3]",
+   "The list price of a 1 kg pack of the oil at HBNO, not of the resin. Tax is worked out at checkout. The page also mentions a minimum order. [3]"
+  ],
+  "trade": null,
+  "date": "2026-12-28"
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل، مو عن حرق البخور. الزيت نفسه ما لقيناه باسمه في القوائم اللي فحصناها، لكن داخله مواد عليها حدود، منها الإستراغول.\nبائع يقول إن الإستراغول من 1.3٪ لين 3.5٪ من الزيت. [3] وحد IFRA (التعديل 51، الفئة 4 وهي العطور) 0.014٪ من العطر الجاهز كله، ويدخل في هالحد الإستراغول اللي جاي من الزيت. باقي الفئات لها حدود غير. [6]\nوفيه باينين. [3] الاتحاد الأوروبي يطلب ذكره على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [7] والباينين في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [8]\nوممكن يكون فيه مواد ثانية عليها حدود، والمرجع تحليل كل دفعة.\nوالشجرة ما لقيناها في ملاحق CITES (اتفاقية التجارة بالأحياء المهددة) في قاعدة Species+، لكن جنس اللبان كله في الملحق D من لائحة أوروبا للتجارة بالأحياء البرية. [10]",
+  "These lines concern perfume and cosmetics, not burning the resin. We did not find the oil by name in the lists we checked, but it contains compounds that have limits, estragole among them.\nA seller puts estragole at 1.3% to 3.5% of the oil. [3] The IFRA limit (51st Amendment, category 4, which is fine fragrance) is 0.014% of the whole finished perfume, and the oil's estragole counts towards it. Other categories have their own limits. [6]\nIt also contains pinene. [3] The EU asks for it to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [7] Pinene is on the Saudi Food and Drug Authority's list of restricted substances. [8]\nThe oil may contain other compounds with limits; the analysis of each batch is the reference.\nWe did not find the tree in the appendices of CITES, the treaty on trade in threatened species, in the Species+ database, but the whole frankincense genus is in Annex D of the EU wildlife trade regulation. [10]"
+ ]
+}
