@@ -8,6 +8,7 @@ It also adds the four-language menu, hreflang and language choice to the Arabic 
 import os, re, sys, json, html, glob, hashlib, datetime, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_seg import walk, norm, L
+import riyal  # riyal symbol and US dollar figures: taken out before translation, put back at the end
 R = next((a for a in sys.argv[1:] if not a.startswith('--')), '.'); B = 'https://notat.sa'
 rd = lambda p: open(f'{R}/{p}', encoding='utf-8').read()
 def wr(p, s): os.makedirs(os.path.dirname(f'{R}/{p}') or '.', exist_ok=True); open(f'{R}/{p}', 'w', encoding='utf-8').write(s)
@@ -162,6 +163,7 @@ pages = sorted(os.path.relpath(p, f'{R}/en') for p in glob.glob(f'{R}/en/**/*.ht
 out = {}; seen_num = set()
 EN_NAV = lambda h: re.sub(r'<nav class="dnav".*?</nav>', lambda m: m[0].replace('>The Notat Fragrance Lexicon</a>', '>Lexicon</a>'), h, flags=re.S)  # room for the language menu on wide screens
 def raw(h):  # English page as it was before the language menu was added
+    h = riyal.undo(h)
     h = re.sub(r'<style>/\*lm\*/.*?</style>', '', h, flags=re.S)
     return re.sub(r'<details class="lm">.*?</details>', '<a class="lang" href="#"></a>', h, count=1, flags=re.S).replace('>Lexicon</a></li>', '>The Notat Fragrance Lexicon</a></li>')
 LIVE = {os.path.relpath(p, R) for l in ('fr', 'es') for p in glob.glob(f'{R}/{l}/**/*.html', recursive=True)}
@@ -224,5 +226,6 @@ for l in ('fr', 'es'):  # site search index in the same order as the English one
         t = html.unescape(re.split(r'\s+\|\s+', re.search(r'<title>(.*?)</title>', h, re.S)[1])[0]); de = html.unescape((re.search(r'name="description" content="([^"]*)"', h) or ['', ''])[1])
         I.append({**o, 't': (look(l, o['t'], f, True) or t) if 'a' in o else t, 'u': path(l, f), 'k': look(l, o['k'], 'search', True) or o['k'], 'd': de, 'a': o.get('a', '') + ' ' + o['t'], 'x': ' '.join(dict.fromkeys(norm(re.sub(r'<[^>]+>', ' ', b)).split()))[:9000]})
     wr(f'search-{l}.json', json.dumps(I, ensure_ascii=False, separators=(',', ':')))
+riyal.run(R)
 n_new = smap(); llms()
 print('localized', len(pages), 'pages x fr, es; sitemap', n_new, 'urls')
