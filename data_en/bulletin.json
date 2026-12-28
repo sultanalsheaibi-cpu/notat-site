@@ -1,5 +1,51 @@
 [
  {
+  "no": "06",
+  "date": "2026-12-27",
+  "topic": "Saudi perfume exports: SAR 904m in 11 months of 2026, against SAR 671m in all of 2025",
+  "pdf": "assets/bulletin/notat-06.pdf",
+  "outlook": "Exports grow while local spending cools",
+  "kpis": [
+   [
+    "Perfume exports (Jan–Nov 2026)",
+    "SAR 903.6m",
+    ""
+   ],
+   [
+    "POS (13–19 Dec)",
+    "SAR 12.88bn",
+    "−7.5%"
+   ],
+   [
+    "Oud & incense wood imports (Jan–Nov 2026)",
+    "SAR 298m",
+    ""
+   ],
+   [
+    "Fragrance stocks up",
+    "7 of 15",
+    ""
+   ]
+  ],
+  "points": [
+   "The UAE is the largest destination for Saudi perfume, at about SAR 294m from January to November 2026. Notat estimates that about half moves on to other countries.",
+   "Saudi Arabia imported about SAR 298m of oud and incense wood from January to November 2026.",
+   "POS spending in Saudi Arabia fell 7.5% on the previous week, to SAR 12.88bn in the week of 13–19 December."
+  ],
+  "new": "Official figures for oud and incense wood imports and perfume exports.",
+  "cover": "assets/bulletin/cover-06-en.jpg",
+  "pages": 16,
+  "en_page": 9,
+  "topics": [
+   "العطور والعود",
+   "التجميل والعناية",
+   "الأزياء والمجوهرات",
+   "الإنفاق ونقاط البيع",
+   "الاقتصاد الكلي",
+   "نتائج الشركات"
+  ]
+ },
+ {
   "no": "05",
   "date": "2026-12-20",
   "topic": "Spending cools after White Friday but stays above last year, while wholesale prices outpace consumer prices",
