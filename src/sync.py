@@ -21,7 +21,7 @@ def youtube():
     ns = {'a':'http://www.w3.org/2005/Atom','yt':'http://www.youtube.com/xml/schemas/2015','m':'http://search.yahoo.com/mrss/'}
     r = ET.fromstring(xmls)
     pod, films, ing = load('podcast'), load('films'), load('ingredients')
-    known = {p['yt'] for p in pod} | {c['yt'] for p in pod for c in p.get('clips', [])} | {f.get('yt') for f in films} | {i.get('yt') for i in ing}
+    known = {p['yt'] for p in pod} | {c['yt'] for p in pod for c in p.get('clips', [])} | {f.get('yt') for f in films} | {i.get('yt') for i in ing} | {c['yt'] for i in ing for c in i.get('clips', [])}
     try: known |= set(load('yt_placed'))  # videos placed elsewhere on the site (e.g. about.html)
     except FileNotFoundError: pass
     for e in r.findall('a:entry', ns):
