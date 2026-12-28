@@ -660,6 +660,66 @@
   }
  },
  {
+  "id": "tonalide",
+  "t": "التوناليد",
+  "lat": "Tonalide",
+  "d": "مسك مصنّع، بلورات بيضا ريحتها مسك حلو وفيه خشب. يحلو لما يتخفف، وإذا زاد طلعت منه ريحة تراب.",
+  "src": [
+   [
+    "ScenTree: Tonalide",
+    "https://www.scentree.co/en/Tonalide%C2%AE.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 41 (Tonalid) and 3080 (Versalide)",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "US patent 3,045,047, Davidson and Lusskin (Trubek Laboratories, filed 1954)",
+    "https://patents.google.com/patent/US3045047A/en"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tonalide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "6-acetyl-1,1,2,4,4,7-hexamethyltetralin",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "musk-ketone",
+  "t": "كيتون المسك",
+  "lat": "Musk ketone",
+  "d": "مسك مصنّع حلو وبودري، من عايلة طلعت والكيميائي يدوّر متفجرات أقوى.",
+  "src": [
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan chemists, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55, 379",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ],
+   [
+    "Simon Cotton, Muscone, Molecule of the Month, University of Bristol (school of chemistry)",
+    "https://www.chm.bris.ac.uk/motm/muscone/musconec.htm"
+   ],
+   [
+    "PubChem: Musk ketone, with Hazardous Substances Data Bank records",
+    "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6669/JSON"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/musk-ketone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-(4-tert-butyl-2,6-dimethyl-3,5-dinitrophenyl)ethanone",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "muscone",
   "t": "الموسكون",
   "lat": "Muscone",
@@ -1741,6 +1801,66 @@
   }
  },
  {
+  "id": "hexyl-cinnamal",
+  "t": "هكسيل سينامال",
+  "lat": "Hexyl cinnamal",
+  "d": "مادة مصنّعة ريحتها زهرية قريبة من الياسمين، واسمها يطلع على ملصقات الشامبو.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Jasmonal H (hexyl cinnamal)",
+    "https://www.scentree.co/en/Jasmonal_H%C2%AE.html"
+   ],
+   [
+    "PubChem: alpha-Hexylcinnamaldehyde (CID 1550884)",
+    "https://pubchem.ncbi.nlm.nih.gov/compound/1550884"
+   ],
+   [
+    "AlQuadeib et al. (2018), Pharmaceutical evaluation of different shampoo brands in local Saudi market, Saudi Pharmaceutical Journal",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5783807/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hexyl-cinnamal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-benzylideneoctanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "amyl-cinnamal",
+  "t": "أميل سينامال",
+  "lat": "Amyl cinnamal",
+  "d": "مادة مصنّعة ريحتها قريبة من الياسمين، وممكن تبدأ صناعتها من زيت الخروع.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Jasmonal A (amyl cinnamal)",
+    "https://www.scentree.co/en/Jasmonal_A%C2%AE.html"
+   ],
+   [
+    "Kula and Wilczynska, Technical University of Lodz (1992), Aromatic Chemicals from Heptaldehyde, Perfumer & Flavorist 17",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9254.pdf"
+   ],
+   [
+    "Krajkeman (lecture of 8 December 1955), Some Aspects of Perfumery Chemicals, Journal of the Society of Cosmetic Chemists 7(1), p. 41",
+    "https://library.scconline.org/v007n01/42"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/amyl-cinnamal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-benzylideneheptanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "benzyl-salicylate",
   "t": "ساليسيلات البنزيل",
   "lat": "Benzyl salicylate",
@@ -1764,6 +1884,36 @@
    "cr": "",
    "crl": "",
    "sci": "benzyl 2-hydroxybenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "amyl-salicylate",
+  "t": "ساليسيلات الأميل",
+  "lat": "Amyl salicylate",
+  "d": "مادة حلوة وعشبية خضراء، تعطي العطر ريحة حقل برسيم مزهر.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Amyl salicylate",
+    "https://www.scentree.co/en/Amyl_salicylate.html"
+   ],
+   [
+    "The Good Scents Company: Amyl salicylate (quotes Arctander and suppliers)",
+    "https://www.thegoodscentscompany.com/data/rw1012551.html"
+   ],
+   [
+    "A smelling trip into the past (2008), Chemistry & Biodiversity (abstract)",
+    "https://doi.org/10.1002/cbdv.200890090"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/amyl-salicylate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "pentyl 2-hydroxybenzoate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1918,6 +2068,36 @@
    "cr": "",
    "crl": "",
    "sci": "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "terpinyl-acetate",
+  "t": "أسيتات التربينيل",
+  "lat": "Terpinyl acetate",
+  "d": "مادة حلوة عشبية بين البرغموت واللافندر، ومن أكثر المواد في زيت الهيل.",
+  "src": [
+   [
+    "dsm-firmenich (maker): Terpinyl Acetate PE",
+    "https://studio.dsm-firmenich.com/product/terpinyl-acetate-pe-902280"
+   ],
+   [
+    "IFF (maker): Terpinyl Acetate, ingredients compendium",
+    "https://www.iff.com/scent/ingredients-compendium/terpinyl-acetate/"
+   ],
+   [
+    "Blažeković et al. (2025), essential oil from cardamom, Croatica Chemica Acta",
+    "https://hrcak.srce.hr/file/484385"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/terpinyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-(4-methylcyclohex-3-en-1-yl)propan-2-yl acetate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2251,6 +2431,112 @@
   }
  },
  {
+  "id": "hydroxycitronellal",
+  "t": "الهيدروكسي سيترونيلال",
+  "lat": "Hydroxycitronellal",
+  "d": "مادة مصنّعة ريحتها زنبق الوادي، الزهرة اللي ما يطلع منها زيت بالتقطير. نزلت للعطور عام 1905، وللحين في عطور وكريمات.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Hydroxycitronellal",
+    "https://www.scentree.co/en/Hydroxycitronellal.html"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ],
+   [
+    "Goeke, Kraft and others (Givaudan), Perfumer & Flavorist (2018): Discovery of Nympheal, the Definitive Muguet Aldehyde",
+    "https://www.perfumerflavorist.com/fragrance/ingredients/article/21856694/discovery-of-nympheal-the-definitive-muguet-aldehyde"
+   ],
+   [
+    "Luca Turin (scientist and perfume critic, 2024): Lily of the Valley",
+    "https://lucaturin.substack.com/p/lily-of-the-valley"
+   ],
+   [
+    "NIVEA Middle East: NIVEA Creme, ingredient list",
+    "https://www.nivea-me.com/en-me/products/nivea-creme-40058081662130214.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hydroxycitronellal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "7-hydroxy-3,7-dimethyloctanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lyral",
+  "t": "الليرال",
+  "lat": "Lyral",
+  "d": "مادة صناعية ريحتها زهرية ناعمة تقلّد زنبق الوادي. كانت منتشرة في العطور، واليوم ممنوعة في منتجات التجميل في السعودية والاتحاد الأوروبي.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Lyral®",
+    "https://www.scentree.co/en/Lyral%C2%AE.html"
+   ],
+   [
+    "Goeke, Kraft and others (Givaudan), Perfumer & Flavorist (2018): Discovery of Nympheal, the Definitive Muguet Aldehyde",
+    "https://www.perfumerflavorist.com/fragrance/ingredients/article/21856694/discovery-of-nympheal-the-definitive-muguet-aldehyde"
+   ],
+   [
+    "Saudi Food and Drug Authority: circular on HICC (Lyral), 14/1/1443 AH",
+    "https://sfda.gov.sa/sites/default/files/2021-09/SFDALyral.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lyral.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-(4-hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lilial",
+  "t": "الليليال",
+  "lat": "Lilial",
+  "d": "مادة مصنّعة ريحتها زهر أخضر قريب من زنبق الوادي. كانت في عطور وصابون كثير، واليوم محظورة في مستحضرات التجميل في السعودية والاتحاد الأوروبي.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Lilial",
+    "https://www.scentree.co/en/Lilial%C2%AE.html"
+   ],
+   [
+    "US patent 2,875,131 (Givaudan, filed 1956, granted 1959)",
+    "https://patents.google.com/patent/US2875131"
+   ],
+   [
+    "UK Office for Product Safety and Standards (14 October 2024): reminder on banned chemical",
+    "https://www.gov.uk/government/news/opss-issues-cosmetics-reminder-on-banned-chemical"
+   ],
+   [
+    "Saudi Food and Drug Authority: list of prohibited cosmetic ingredients",
+    "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+   ],
+   [
+    "Commission Regulation (EU) 2021/1902",
+    "https://publications.europa.eu/resource/celex/32021R1902"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lilial.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-(4-tert-butylphenyl)-2-methylpropanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "rose-oxide",
   "t": "أكسيد الورد",
   "lat": "Rose oxide",
@@ -2308,6 +2594,74 @@
    "cr": "",
    "crl": "",
    "sci": "2-Phenylethanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "phenethyl-acetate",
+  "t": "أسيتات الفينيل إيثيل",
+  "lat": "Phenethyl acetate",
+  "d": "مادة ريحتها ورد وعسل، تطلع من الورد ومن التخمير، وكانت في 45٪ من عطور الصابون بنسبة فوق 1٪ في فحص من 1989.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Phenylethyl acetate",
+    "https://www.scentree.co/en/Phenylethyl_acetate.html"
+   ],
+   [
+    "The Good Scents Company (trade database): phenethyl acetate",
+    "https://thegoodscentscompany.com/data/rw1010031.html"
+   ],
+   [
+    "Swanson et al. (2009), Odorants that Induce Hygienic Behavior in Honeybees: Identification of Volatile Compounds in Chalkbrood-Infected Honeybee Larvae, Journal of Chemical Ecology (abstract)",
+    "https://link.springer.com/article/10.1007/s10886-009-9683-8"
+   ],
+   [
+    "Fenn (1989), Aroma Chemical Usage Trends in Modern Perfumery, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/phenethyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-Phenylethyl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "dmbca",
+  "t": "أسيتات DMBC",
+  "lat": "Dimethyl benzyl carbinyl acetate",
+  "d": "مادة ريحتها ورد وياسمين وكمثرى، ومنتشرة من سنين في ريحة الصابون.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Dimethyl benzyl carbinyl acetate",
+    "https://www.scentree.co/en/Dimethyl_benzyl_carbinyl_acetate.html"
+   ],
+   [
+    "The Good Scents Company (trade database): dimethyl benzyl carbinyl acetate",
+    "https://www.thegoodscentscompany.com/data/rw1004432.html"
+   ],
+   [
+    "Fenn, IFF (1989), Perfumer & Flavorist 14: Aroma Chemical Usage Trends in Modern Perfumery",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+   ],
+   [
+    "US patent 5,401,500 (28 March 1995), International Flavors & Fragrances and University of Florida: Insect attractant compositions and methods for using same",
+    "https://patents.google.com/patent/US5401500A/en"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/dmbca.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-Methyl-1-phenyl-2-propyl acetate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2706,6 +3060,66 @@
    "cr": "",
    "crl": "",
    "sci": "Methyl ionone (mixed isomers)",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "vertenex",
+  "t": "الفيرتينكس",
+  "lat": "Vertenex",
+  "d": "مادة صناعية ريحتها زهور وخشب ومعهم سوسن. تلقاها في الصابون ومنظّف الملابس أكثر من العطور الفاخرة.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Vertenex",
+    "https://www.scentree.co/en/Vertenex%C2%AE.html"
+   ],
+   [
+    "dsm-firmenich (a maker): Lorysia",
+    "https://studio.dsm-firmenich.com/product/lorysiar-pe-956256"
+   ],
+   [
+    "Fenn, Perfumer & Flavorist (1989): Aroma Chemical Usage Trends in Modern Perfumery",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8909.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vertenex.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-tert-butylcyclohexyl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cyclacet",
+  "t": "السايكلاسيت",
+  "lat": "Cyclacet",
+  "d": "مادة ريحتها فاكهة خضرا ويانسون، تنحط في الصابون ومنظفات الغسيل ومعطرات الجو.",
+  "src": [
+   [
+    "Givaudan (maker): Jasmacyclene",
+    "https://givaudan.com/fragrance-beauty/eindex/jasmacyclene"
+   ],
+   [
+    "ScenTree: Cyclacet",
+    "https://www.scentree.co/en/Cyclacet.html"
+   ],
+   [
+    "Belé et al. (2026), odour of polypropylene waste before and after washing, Global Challenges",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12860398/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cyclacet.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "8-tricyclo[5.2.1.0²,⁶]dec-3-enyl acetate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3155,6 +3569,32 @@
   }
  },
  {
+  "id": "strawberry-extract",
+  "t": "مستخلص الفراولة الطبيعي",
+  "lat": "Natural strawberry extract",
+  "d": "مستخلص عطري من ثمرة الفراولة نفسها، ينجمع من مصانع العصير، وريحته فاكهة حمرا ومربى.",
+  "src": [
+   [
+    "dsm-firmenich (fragrance house): Strawberry SFE",
+    "https://studio.dsm-firmenich.com/product/strawberry-sfe-pe-943787"
+   ],
+   [
+    "Kew, Plants of the World Online: Fragaria × ananassa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77231175-1"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/strawberry-extract.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Fragaria × ananassa",
+   "part": "الثمرة",
+   "origin": "بولندا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "luban",
   "t": "اللبان",
   "lat": "Frankincense",
@@ -3281,6 +3721,32 @@
   }
  },
  {
+  "id": "sandal-australian",
+  "t": "الصندل الأسترالي",
+  "lat": "Australian Sandalwood",
+  "d": "شجرة من صحاري أستراليا، قريبة الصندل الهندي، يتقطر من خشبها زيت خشبي ناعم.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Santalum spicatum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780643-1"
+   ],
+   [
+    "Givaudan (fragrance house): Sandalwood Oil Australia",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/sandalwood-oil-australia"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sandal-australian.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Santalum spicatum",
+   "part": "قلب الخشب والجذور",
+   "origin": "جنوب وغرب أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "cedar-atlas",
   "t": "خشب الأرز الأطلسي",
   "lat": "Atlas Cedar",
@@ -3332,6 +3798,32 @@
    "sci": "[1-methyl-2-[(1,2,2-trimethylbicyclo[3.1.0]hex-3-yl)methyl]cyclopropyl]methanol",
    "part": "",
    "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "amyris",
+  "t": "الأميريس",
+  "lat": "Amyris",
+  "d": "شجيرة من الكاريبي من عائلة الليمون، يتقطّر من خشبها زيت خشبي هادي كان ينباع باسم الصندل.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Amyris balsamifera",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:12146-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Amyris Oil",
+    "https://arctanderonline.com/material/ARC-0015"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/amyris.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Amyris balsamifera",
+   "part": "قلب الخشب",
+   "origin": "فلوريدا والمكسيك والكاريبي وشمال أمريكا الجنوبية",
    "steps": [],
    "src": []
   }
@@ -3408,6 +3900,32 @@
    "cr": "",
    "crl": "",
    "sci": "Cedrol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "vertofix",
+  "t": "فيرتوفيكس",
+  "lat": "Vertofix",
+  "d": "مادة خشبية دافية تنصنع من زيت خشب الأرز، واسمها على العلب Acetyl Cedrene.",
+  "src": [
+   [
+    "IFF (the maker): Vertofix Coeur",
+    "https://www.iff.com/scent/ingredients-compendium/vertofix-coeur/"
+   ],
+   [
+    "Sesquiterpenes in the perfumery industry (1974), Journal of the Society of Cosmetic Chemists 25, p. 222-223",
+    "https://library.scconline.org/v025n04/63"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/vertofix.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Acetyl Cedrene",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3567,6 +4085,32 @@
    "sci": "Evernia prunastri",
    "part": "الأشنة",
    "origin": "أوروبا وشمال أفريقيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tree-moss",
+  "t": "طحلب الشجر",
+  "lat": "Tree moss",
+  "d": "أشنة تنمو غالبًا على الصنوبر، ويطلع منها مستخلص ريحته خشب ناشف وغابة.",
+  "src": [
+   [
+    "British Lichen Society: Pseudevernia furfuracea s. lat.",
+    "https://britishlichensociety.org.uk/resources/species-accounts/pseudevernia-furfuracea-s-lat"
+   ],
+   [
+    "Joulain and Tabacchi (2009), Lichen extracts as raw materials in perfumery. Part 2: treemoss, Flavour and Fragrance Journal",
+    "https://libra.unine.ch/bitstreams/eba07d16-a121-439c-8788-fb9c096a923c/download"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tree-moss.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Pseudevernia furfuracea",
+   "part": "الأشنة",
+   "origin": "فرنسا والمغرب",
    "steps": [],
    "src": []
   }
@@ -4827,6 +5371,32 @@
   }
  },
  {
+  "id": "litsea",
+  "t": "الليتسيا",
+  "lat": "Litsea cubeba",
+  "d": "ثمر صغير مثل حبوب الفلفل من شجرة آسيوية من عايلة الغار، يتقطّر منه زيت ريحته ليمون قوي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Litsea cubeba",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465621-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Litsea Cubeba",
+    "https://arctanderonline.com/material/ARC-0293"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/litsea.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Litsea cubeba",
+   "part": "الثمرة",
+   "origin": "من نيبال إلى جنوب اليابان وإندونيسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "verbena",
   "t": "اللويزة",
   "lat": "Lemon verbena",
@@ -5047,6 +5617,32 @@
   }
  },
  {
+  "id": "eucalyptus-lemon",
+  "t": "اليوكالبتوس الليموني",
+  "lat": "Lemon eucalyptus",
+  "d": "زيت طبيعي أحادي من ورق شجرة أسترالية من عايلة الآس، ريحته ليمون ومعه ورد.",
+  "src": [
+   [
+    "Kew names backbone (World Checklist of Vascular Plants), copy on GBIF: Corymbia citriodora",
+    "https://www.gbif.org/species/207320089"
+   ],
+   [
+    "Robertet (perfume house): Eucalyptus citriodora oil",
+    "https://matieres-premieres.robertet.com/eucalyptus-citriodora-oil"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/eucalyptus-lemon.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Corymbia citriodora",
+   "part": "الورق",
+   "origin": "شرق أستراليا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "eucalyptol",
   "t": "اليوكالبتول (السينيول)",
   "lat": "Eucalyptol (1,8-cineole)",
@@ -5102,6 +5698,36 @@
    "sci": "Camphora officinarum (Cinnamomum camphora)",
    "part": "الخشب",
    "origin": "اليابان وتايوان وجزيرة جيجو",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "isobornyl-acetate",
+  "t": "أسيتات الإيزوبورنيل",
+  "lat": "Isobornyl acetate",
+  "d": "مادة ريحتها صنوبر وكافور، تنصنع من مادة في تربنتين الصنوبر، وتلقاها أكثر شي في المنظفات.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Isobornyl acetate",
+    "https://www.scentree.co/en/Isobornyl_acetate.html"
+   ],
+   [
+    "Première Peau (perfume house): Isobornyl acetate, glossary (Arabic)",
+    "https://premierepeau.com/ar/pages/glossary-terms/isobornyl-acetate"
+   ],
+   [
+    "Synthesis of camphor from renewable starting materials (2021), ChemBioChem",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596451"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/isobornyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "exo-1,7,7-trimethylbicyclo[2.2.1]hept-2-yl acetate",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

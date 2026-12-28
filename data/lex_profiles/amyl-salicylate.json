@@ -1,0 +1,104 @@
+{
+ "id": "amyl-salicylate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Amyl salicylate",
+   "https://www.scentree.co/en/Amyl_salicylate.html"
+  ],
+  [
+   "The Good Scents Company: Amyl salicylate (quotes Arctander and suppliers)",
+   "https://www.thegoodscentscompany.com/data/rw1012551.html"
+  ],
+  [
+   "The Good Scents Company: Isoamyl salicylate",
+   "https://www.thegoodscentscompany.com/data/rw1006772.html"
+  ],
+  [
+   "Première Peau (perfume house): Amyl salicylate, glossary",
+   "https://premierepeau.com/pages/glossary-terms/amyl-salicylate"
+  ],
+  [
+   "Vigon (seller): Amyl Salicylate FCC (Mixed Isomers 35/65)",
+   "https://www.vigon.com/product/amyl-salicylate/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): letter at the end of the 52nd Amendment consultation",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: company hazard notifications to ECHA for pentyl salicylate",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/16299/JSON?heading=GHS+Classification"
+  ]
+ ],
+ "form": [
+  "سائل كيميائي بدون لون",
+  "A colourless chemical liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "124 ساعة على ورقة الشم، يعني قرابة 5 أيام، حسب موقع Good Scents، [2] وتذكره كذلك دار العطور Première Peau. [4] هذا للمادة بدون تخفيف، وما لقينا رقم على البشرة.",
+  "124 hours on a smelling strip, about 5 days, according to the Good Scents site, [2] a figure the perfume house Première Peau also lists. [4] That is for the undiluted material; we found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "ساليسيلات الأميل",
+    "Amyl salicylate"
+   ],
+   "f": "C12H16O3",
+   "smiles": "CCCCCOC(=O)c1ccccc1O",
+   "d": [
+    "عشب أخضر وبرسيم مزهر، وفيها حلاوة ولمسة شوكولاتة. [2] ويقول الخبير Arctander إنها تثبت كثير، ولما تنشف تطلع منها حلاوة ولمسة خشبية ترابية. [2] وموقع ScenTree يشم فيها ياسمين واضح. [1]",
+    "Green herbs and clover in flower, with sweetness and a touch of chocolate. [2] The expert Arctander says it is very long-lasting and dries down sweet and somewhat woody and earthy. [2] The site ScenTree finds clear jasmine in it. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,102.0 L 53.5,90.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.5,90.2 L 78.5,109.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 78.5,109.8 L 108.0,97.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 108.0,97.9 L 133.0,117.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 133.0,117.5 L 157.3,107.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 167.7,109.7 L 187.5,125.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 185.4,123.6 L 181.5,150.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 190.1,124.2 L 186.2,151.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 187.5,125.3 L 217.0,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 217.0,113.4 L 242.0,133.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 222.1,111.3 L 242.8,127.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 242.0,133.0 L 271.5,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 271.5,121.1 L 276.0,89.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 267.2,117.7 L 270.9,91.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 276.0,89.7 L 251.0,70.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 251.0,70.1 L 221.5,81.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 250.2,75.5 L 225.8,85.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 221.5,81.9 L 201.7,66.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-8' d='M 221.5,81.9 L 217.0,113.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 52.0,90.8 L 53.5,90.2 L 54.7,91.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 77.3,108.8 L 78.5,109.8 L 80.0,109.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.5,98.5 L 108.0,97.9 L 109.3,98.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 131.8,116.5 L 133.0,117.5 L 134.2,117.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 186.5,124.5 L 187.5,125.3 L 189.0,124.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.8,132.0 L 242.0,133.0 L 243.5,132.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 270.1,121.7 L 271.5,121.1 L 271.8,119.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.8,91.2 L 276.0,89.7 L 274.7,88.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 252.2,71.0 L 251.0,70.1 L 249.5,70.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 158.4 105.7\nQ 158.4 103.5, 159.4 102.3\nQ 160.5 101.1, 162.5 101.1\nQ 164.5 101.1, 165.6 102.3\nQ 166.6 103.5, 166.6 105.7\nQ 166.6 107.9, 165.6 109.1\nQ 164.5 110.4, 162.5 110.4\nQ 160.5 110.4, 159.4 109.1\nQ 158.4 107.9, 158.4 105.7\nM 162.5 109.3\nQ 163.9 109.3, 164.6 108.4\nQ 165.4 107.5, 165.4 105.7\nQ 165.4 103.9, 164.6 103.0\nQ 163.9 102.1, 162.5 102.1\nQ 161.1 102.1, 160.4 103.0\nQ 159.6 103.9, 159.6 105.7\nQ 159.6 107.5, 160.4 108.4\nQ 161.1 109.3, 162.5 109.3\n' fill='currentColor'/>\n<path class='atom-7' d='M 178.9 156.8\nQ 178.9 154.6, 180.0 153.4\nQ 181.1 152.2, 183.1 152.2\nQ 185.1 152.2, 186.1 153.4\nQ 187.2 154.6, 187.2 156.8\nQ 187.2 158.9, 186.1 160.2\nQ 185.0 161.4, 183.1 161.4\nQ 181.1 161.4, 180.0 160.2\nQ 178.9 159.0, 178.9 156.8\nM 183.1 160.4\nQ 184.4 160.4, 185.2 159.5\nQ 185.9 158.6, 185.9 156.8\nQ 185.9 155.0, 185.2 154.1\nQ 184.4 153.2, 183.1 153.2\nQ 181.7 153.2, 180.9 154.1\nQ 180.2 155.0, 180.2 156.8\nQ 180.2 158.6, 180.9 159.5\nQ 181.7 160.4, 183.1 160.4\n' fill='currentColor'/>\n<path class='atom-14' d='M 183.4 57.9\nL 184.7 57.9\nL 184.7 61.7\nL 189.3 61.7\nL 189.3 57.9\nL 190.5 57.9\nL 190.5 66.9\nL 189.3 66.9\nL 189.3 62.7\nL 184.7 62.7\nL 184.7 66.9\nL 183.4 66.9\nL 183.4 57.9\n' fill='currentColor'/>\n<path class='atom-14' d='M 192.3 62.3\nQ 192.3 60.2, 193.4 59.0\nQ 194.5 57.8, 196.5 57.8\nQ 198.5 57.8, 199.5 59.0\nQ 200.6 60.2, 200.6 62.3\nQ 200.6 64.5, 199.5 65.8\nQ 198.4 67.0, 196.5 67.0\nQ 194.5 67.0, 193.4 65.8\nQ 192.3 64.5, 192.3 62.3\nM 196.5 66.0\nQ 197.8 66.0, 198.6 65.1\nQ 199.3 64.2, 199.3 62.3\nQ 199.3 60.6, 198.6 59.7\nQ 197.8 58.8, 196.5 58.8\nQ 195.1 58.8, 194.3 59.7\nQ 193.6 60.6, 193.6 62.3\nQ 193.6 64.2, 194.3 65.1\nQ 195.1 66.0, 196.5 66.0\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "ساليسيلات الإيزوأميل",
+    "Isoamyl salicylate"
+   ],
+   "f": "C12H16O3",
+   "smiles": "CC(C)CCOC(=O)c1ccccc1O",
+   "d": [
+    "أختها في الصيغة. ريحتها زهر وعشب وخشب، وفيها أوركيد وشي معدني. [3]",
+    "Its sister, with the same formula. It smells of flowers, herbs and wood, with orchid and something metallic. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,77.7 L 50.9,101.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 50.9,101.8 L 43.6,137.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 50.9,101.8 L 85.2,90.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 85.2,90.5 L 112.1,114.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 112.1,114.5 L 140.5,105.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 152.2,108.4 L 173.2,127.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 170.9,125.1 L 164.6,155.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 176.2,126.2 L 169.9,156.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 173.2,127.2 L 207.5,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 207.5,115.9 L 234.4,139.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 213.4,113.9 L 235.7,133.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 234.4,139.9 L 268.7,128.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 268.7,128.6 L 276.0,93.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 264.0,124.4 L 270.1,95.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 276.0,93.3 L 249.1,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 249.1,69.3 L 214.8,80.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 247.8,75.4 L 219.5,84.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 214.8,80.6 L 193.8,61.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-8' d='M 214.8,80.6 L 207.5,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 83.5,91.0 L 85.2,90.5 L 86.5,91.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.7,113.3 L 112.1,114.5 L 113.5,114.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.2,126.2 L 173.2,127.2 L 175.0,126.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 233.1,138.7 L 234.4,139.9 L 236.1,139.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 266.9,129.2 L 268.7,128.6 L 269.0,126.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.6,95.0 L 276.0,93.3 L 274.7,92.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 250.4,70.5 L 249.1,69.3 L 247.4,69.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 141.6 103.2\nQ 141.6 100.7, 142.9 99.4\nQ 144.1 98.0, 146.3 98.0\nQ 148.6 98.0, 149.8 99.4\nQ 151.0 100.7, 151.0 103.2\nQ 151.0 105.7, 149.8 107.1\nQ 148.6 108.5, 146.3 108.5\nQ 144.1 108.5, 142.9 107.1\nQ 141.6 105.7, 141.6 103.2\nM 146.3 107.3\nQ 147.9 107.3, 148.7 106.3\nQ 149.6 105.2, 149.6 103.2\nQ 149.6 101.2, 148.7 100.2\nQ 147.9 99.2, 146.3 99.2\nQ 144.8 99.2, 143.9 100.2\nQ 143.1 101.2, 143.1 103.2\nQ 143.1 105.3, 143.9 106.3\nQ 144.8 107.3, 146.3 107.3\n' fill='currentColor'/>\n<path class='atom-7' d='M 161.2 162.5\nQ 161.2 160.1, 162.4 158.7\nQ 163.6 157.3, 165.9 157.3\nQ 168.2 157.3, 169.4 158.7\nQ 170.6 160.1, 170.6 162.5\nQ 170.6 165.0, 169.4 166.4\nQ 168.1 167.8, 165.9 167.8\nQ 163.7 167.8, 162.4 166.4\nQ 161.2 165.0, 161.2 162.5\nM 165.9 166.7\nQ 167.5 166.7, 168.3 165.6\nQ 169.1 164.6, 169.1 162.5\nQ 169.1 160.5, 168.3 159.5\nQ 167.5 158.5, 165.9 158.5\nQ 164.3 158.5, 163.5 159.5\nQ 162.7 160.5, 162.7 162.5\nQ 162.7 164.6, 163.5 165.6\nQ 164.3 166.7, 165.9 166.7\n' fill='currentColor'/>\n<path class='atom-14' d='M 173.1 51.5\nL 174.5 51.5\nL 174.5 55.8\nL 179.8 55.8\nL 179.8 51.5\nL 181.1 51.5\nL 181.1 61.7\nL 179.8 61.7\nL 179.8 57.0\nL 174.5 57.0\nL 174.5 61.7\nL 173.1 61.7\nL 173.1 51.5\n' fill='currentColor'/>\n<path class='atom-14' d='M 183.2 56.6\nQ 183.2 54.1, 184.4 52.8\nQ 185.7 51.4, 187.9 51.4\nQ 190.2 51.4, 191.4 52.8\nQ 192.6 54.1, 192.6 56.6\nQ 192.6 59.1, 191.4 60.5\nQ 190.2 61.9, 187.9 61.9\nQ 185.7 61.9, 184.4 60.5\nQ 183.2 59.1, 183.2 56.6\nM 187.9 60.7\nQ 189.5 60.7, 190.3 59.7\nQ 191.2 58.6, 191.2 56.6\nQ 191.2 54.6, 190.3 53.6\nQ 189.5 52.5, 187.9 52.5\nQ 186.4 52.5, 185.5 53.5\nQ 184.7 54.6, 184.7 56.6\nQ 184.7 58.6, 185.5 59.7\nQ 186.4 60.7, 187.9 60.7\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المنتج الواحد في السوق ممكن يكون خليط من نسختين متقاربة من المادة. والرسمتين هنا لساليسيلات الأميل وأختها. [4]",
+  "One product on the market may be a mix of two close forms of the material. The two drawings here are amyl salicylate and its sister. [4]"
+ ],
+ "price": {
+  "fig": "$251",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر عبوة الكيلو عند البائع الأمريكي Vigon، وفيها أكثر من شكل من المادة. وما ذكر إذا السعر شامل الضريبة. ومع الكمية ينزل كثير: في عبوة 5 كيلو يصير الكيلو بـ61 دولار، وفي عبوة 10 كيلو يصير الكيلو بـ28 دولار. [5]",
+   "A single 1 kg pack from the US seller Vigon, a mix of forms of the same material; tax is not mentioned. It drops a lot with quantity: a kilo costs $61 in a 5 kg pack and $28 in a 10 kg pack. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. هالمادة ممكن تسبب حساسية لبعض الناس، فأوروبا تلزم الشركات تكتب اسمها على العبوة. [1][6]\nفي الاتحاد الأوروبي لازم ينكتب اسمها إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. وهذا ملزم للمنتجات الجديدة من 31 يوليو 2026، والقديمة لها مهلة لين 31 يوليو 2028. [6]\nما لقينا لها حد في التعديل 51 من معايير IFRA. [7] وأختها ساليسيلات الإيزوأميل كان لها معيار مقترح، وقالت IFRA في 31 أغسطس 2026 إنه تأجل وما راح ينزل مع التعديل 52. [8]\nوهي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والقائمة اللي قريناها ما توضّح نوع القيد. [9]\nالمادة المركّزة قبل التخفيف: بعض الشركات تصنّفها ضارة إذا انبلعت، وأغلبها تصنّفها سامة للكائنات المائية وأثرها يقعد مدة طويلة. [10] والبائع Vigon يكتب عنها «سامة جدًا» للكائنات المائية. [5]",
+  "These lines concern perfume and cosmetics. This material can cause allergy in some people, so Europe makes companies name it on the pack. [1][6]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. This binds new products from 31 July 2026; older ones have until 31 July 2028. [6]\nWe found no limit for it in the 51st Amendment of the IFRA Standards. [7] A standard was proposed for its sister, isoamyl salicylate; IFRA said on 31 August 2026 that it is postponed and will not come with the 52nd Amendment. [8]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; the list as we read it does not show the kind of restriction. [9]\nThe concentrated material, before dilution: some companies report it as harmful if swallowed, and most report it as toxic to aquatic life with long-lasting effects. [10] The seller Vigon calls it \"very toxic\" to aquatic life. [5]"
+ ]
+}

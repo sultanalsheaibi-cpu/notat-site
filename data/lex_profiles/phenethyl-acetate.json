@@ -1,0 +1,90 @@
+{
+ "id": "phenethyl-acetate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Phenylethyl acetate",
+   "https://www.scentree.co/en/Phenylethyl_acetate.html"
+  ],
+  [
+   "The Good Scents Company (trade database): phenethyl acetate",
+   "https://thegoodscentscompany.com/data/rw1010031.html"
+  ],
+  [
+   "Fraterworks (seller of perfumery materials): Phenyl Ethyl Acetate",
+   "https://fraterworks.com/products/phenyl-ethyl-acetate"
+  ],
+  [
+   "Vigon (seller): Phenyl Ethyl Acetate FCC",
+   "https://www.vigon.com/product/phenyl-ethyl-acetate-fcc/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA (31 August 2026), end of consultation letter, 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "PubChem: company hazard reports to ECHA for 2-phenylethyl acetate",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/7654"
+  ]
+ ],
+ "form": [
+  "سائل صافي بدون لون، من مادة وحدة",
+  "A clear, colourless liquid of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "16 ساعة على شريط الشم (ورقة يغمسونها في المادة ويشمونها)، حسب متجر Fraterworks، [3] وقاعدة The Good Scents Company تعطي نفس الرقم. [2] ما لقينا رقم على الجلد.",
+  "16 hours on a smelling strip (paper dipped in the material), says the shop Fraterworks, [3] and the Good Scents Company database gives the same figure. [2] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الفينيل إيثيل",
+    "Phenethyl acetate"
+   ],
+   "f": "C10H12O2",
+   "smiles": "CC(=O)OCCc1ccccc1",
+   "d": [
+    "ورد حلو معه عسل وفاكهة، حسب قاعدة بيانات The Good Scents Company. [2] وموقع ScenTree المتخصص في مواد العطور يقارنها بكحول الفينيل إيثيل: العسل فيها أوضح، والفاكهة قريبة من الكمثرى. [1]",
+    "Sweet rose with honey and fruit, says the Good Scents Company database. [2] ScenTree, a site on perfumery materials, compares it with phenethyl alcohol: the honey is clearer and the fruit is close to pear. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,128.2 L 61.4,112.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 64.2,114.3 L 68.3,79.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 58.1,113.6 L 62.3,78.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 61.4,112.2 L 87.3,131.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 100.6,133.7 L 131.3,120.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 131.3,120.5 L 163.9,144.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 163.9,144.9 L 201.2,128.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 201.2,128.9 L 233.8,153.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 207.7,126.1 L 234.6,146.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 233.8,153.2 L 271.2,137.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 271.2,137.2 L 276.0,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 265.5,133.0 L 269.5,99.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 276.0,96.8 L 243.4,72.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 243.4,72.5 L 206.1,88.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 242.6,79.5 L 211.7,92.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-6' d='M 206.1,88.5 L 201.2,128.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 59.5,113.0 L 61.4,112.2 L 62.7,113.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 129.8,121.2 L 131.3,120.5 L 132.9,121.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 162.2,143.7 L 163.9,144.9 L 165.7,144.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 232.2,152.0 L 233.8,153.2 L 235.7,152.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 269.3,138.0 L 271.2,137.2 L 271.4,135.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.8,98.8 L 276.0,96.8 L 274.4,95.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 245.1,73.7 L 243.4,72.5 L 241.6,73.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 207.9,87.7 L 206.1,88.5 L 205.8,90.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 60.9 71.8\nQ 60.9 69.1, 62.3 67.5\nQ 63.6 66.0, 66.2 66.0\nQ 68.7 66.0, 70.1 67.5\nQ 71.5 69.1, 71.5 71.8\nQ 71.5 74.6, 70.1 76.2\nQ 68.7 77.8, 66.2 77.8\nQ 63.7 77.8, 62.3 76.2\nQ 60.9 74.7, 60.9 71.8\nM 66.2 76.5\nQ 67.9 76.5, 68.9 75.3\nQ 69.8 74.1, 69.8 71.8\nQ 69.8 69.6, 68.9 68.4\nQ 67.9 67.3, 66.2 67.3\nQ 64.4 67.3, 63.5 68.4\nQ 62.5 69.6, 62.5 71.8\nQ 62.5 74.2, 63.5 75.3\nQ 64.4 76.5, 66.2 76.5\n' fill='currentColor'/>\n<path class='atom-3' d='M 88.7 136.6\nQ 88.7 133.8, 90.0 132.3\nQ 91.4 130.7, 93.9 130.7\nQ 96.5 130.7, 97.9 132.3\nQ 99.2 133.8, 99.2 136.6\nQ 99.2 139.4, 97.8 141.0\nQ 96.5 142.5, 93.9 142.5\nQ 91.4 142.5, 90.0 141.0\nQ 88.7 139.4, 88.7 136.6\nM 93.9 141.2\nQ 95.7 141.2, 96.6 140.1\nQ 97.6 138.9, 97.6 136.6\nQ 97.6 134.3, 96.6 133.2\nQ 95.7 132.0, 93.9 132.0\nQ 92.2 132.0, 91.2 133.2\nQ 90.3 134.3, 90.3 136.6\nQ 90.3 138.9, 91.2 140.1\nQ 92.2 141.2, 93.9 141.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "وغيرهم يوصفها بكلام قريب: جيرارد موسيانو زاد لمحة خميرة وكاكاو في وصف منشور في مجلة أهل العطور عام 2001، [2] ومتجر Fraterworks يذكر خوخ وتوت أحمر. [3]",
+  "Others describe it much the same way: Gerard Mosciano adds a hint of yeast and cocoa in a description published in a perfumers' magazine in 2001, [2] and the shop Fraterworks mentions peach and raspberry. [3]"
+ ],
+ "price": {
+  "fig": "$262",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Vigon"
+  ],
+  "basis": [
+   "هذا سعر عبوة كيلو وحدة عند البائع الأمريكي Vigon، وما يذكر الضريبة. وكل ما كبرت العبوة رخص الكيلو: $72 في عبوة 5 كيلو، و$21 في عبوة 200 كيلو. [4]",
+   "The price of a single 1 kg pack from the US seller Vigon, tax not mentioned. The larger the pack, the cheaper the kilo: $72 in a 5 kg pack and $21 in a 200 kg one. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "السائل المركّز، قبل ما يتخفف، يسبب ضرر خطير للعين، حسب ScenTree. [1] أما العطور ومستحضرات التجميل الجاهزة، فما لقينا فيها منع ولا حد لهالمادة في القوائم اللي راجعناها، [5][6][7] وScenTree ما يعدّها من مسببات الحساسية. [1]\nبحثنا بالاسم وبالرقم 103-45-7 في التعديل 51 من معايير IFRA، [5] وفي اللائحة الأوروبية 1223/2009، [6] وفي الصفحات اللي انفتحت لنا من قوائم هيئة الغذاء والدواء السعودية (ثلاث صفحات ما انفتحت). [7] وما لقيناها في رسالة IFRA عن التعديل 52 الجاي. [8]\nعبارة الخطر للسائل الصافي: H318 (يسبب ضرر خطير للعين)، عند ScenTree [1] وعند البائع Vigon. [4] وفي بلاغات الشركات في أوروبا 79.9٪ يكتبون H318، و18.6٪ يكتبون الأخف H319 (يهيّج العين بشدة). [9] وقاعدة The Good Scents Company تذكر H302 (ضار إذا انبلع)، مع إن أرقام تجارب الفيران بالبلع في نفس الصفحة (3670 ملغ لكل كيلو وأكثر) أعلى من حد هالتصنيف. [2]\nأما كحول الفينيل إيثيل، المادة اللي تنصنع منها، فله معيار جديد متوقع مع التعديل 52. [8]\nوانتبه من اسم قريب منها على العبوات: Dimethyl Phenethyl Acetate، ورقمه 151-05-3. هذي مادة ثانية، وفي أوروبا لازم ينكتب اسمها إذا زادت عن 0.001٪ في المنتج اللي يبقى على الجلد، أو 0.01٪ في اللي ينغسل. [6]",
+  "The pure liquid, before dilution, causes serious eye damage, says ScenTree. [1] For finished perfumes and cosmetics, we found neither a ban nor a limit on it in the lists we checked, [5][6][7] and ScenTree does not count it as an allergen. [1]\nWe searched by name and by the number 103-45-7 in the 51st Amendment of the IFRA Standards, [5] in EU Regulation 1223/2009 [6] and in the pages we could open of the Saudi Food and Drug Authority lists (three pages did not open). [7] Nor did we find it in IFRA's letter on the coming 52nd Amendment. [8]\nHazard statement for the pure liquid: H318 (causes serious eye damage), at ScenTree [1] and at the seller Vigon. [4] In filings by companies in Europe 79.9% give H318 and 18.6% the milder H319 (causes serious eye irritation). [9] The Good Scents Company database gives H302 (harmful if swallowed), although the oral rat figures on the same page (3670 mg/kg and higher) are above the limit for that class. [2]\nPhenethyl alcohol, the material it is made from, has a new standard expected with the 52nd Amendment. [8]\nDo not confuse it with a similar name on packs: Dimethyl Phenethyl Acetate, number 151-05-3. That is a different substance, and in Europe it must be named above 0.001% in products left on the skin, or 0.01% in those rinsed off. [6]"
+ ]
+}

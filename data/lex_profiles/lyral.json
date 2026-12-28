@@ -1,0 +1,71 @@
+{
+ "id": "lyral",
+ "src": [
+  [
+   "ScenTree (perfumery database): Lyral®",
+   "https://www.scentree.co/en/Lyral%C2%AE.html"
+  ],
+  [
+   "Fraterworks (seller): Lyral",
+   "https://fraterworks.com/products/lyral"
+  ],
+  [
+   "Première Peau (perfume house), Arabic glossary: Lyral",
+   "https://premierepeau.com/ar/pages/glossary-terms/lyral"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: circular on HICC (Lyral), 14/1/1443 AH",
+   "https://sfda.gov.sa/sites/default/files/2021-09/SFDALyral.pdf"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Commission Regulation (EU) 2017/1410 of 2 August 2017",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1410"
+  ]
+ ],
+ "form": [
+  "المادة الصناعية نفسها: سائل ما له لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "فوق 400 ساعة على ورقة الشم، يعني أكثر من أسبوعين. هذا كلام متجر Fraterworks، [2] ودار Première Peau تكتب 400 ساعة. [3] والاثنين ما ذكروا كيف قاسوها.",
+  "Over 400 hours on a smelling strip, more than two weeks. That is what the shop Fraterworks says, [2] and the house Première Peau gives 400 hours. [3] Neither says how it was measured."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الليرال",
+    "Lyral"
+   ],
+   "f": "C13H22O2",
+   "smiles": "CC(C)(CCCC1=CCC(CC1)C=O)O",
+   "d": [
+    "ريحته زهرية ناعمة تشبه زنبق الوادي. موقع ScenTree يقول إن العطّارين يحطونه في نوتات الزهور البيضا والليلك، [1] ومتجر Fraterworks يشم فيه لمسة بودرة. [2]",
+    "A soft floral smell like lily of the valley. ScenTree says perfumers use it in white flower and lilac notes, [1] and the shop Fraterworks finds a powdery touch in it. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 79.4,79.7 L 60.1,103.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 60.1,103.2 L 40.8,126.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 60.1,103.2 L 83.7,122.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 83.7,122.6 L 112.2,111.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 112.2,111.8 L 135.8,131.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 135.8,131.1 L 164.3,120.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 164.3,120.4 L 187.9,139.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 169.3,118.5 L 188.8,134.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 187.9,139.7 L 216.4,128.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 216.4,128.9 L 221.4,98.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 221.4,98.8 L 197.8,79.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 197.8,79.5 L 169.3,90.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-9 atom-12' d='M 221.4,98.8 L 249.9,88.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 249.9,88.1 L 268.5,103.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 249.0,93.3 L 265.6,106.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-1 atom-14' d='M 60.1,103.2 L 41.5,88.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-11 atom-6' d='M 169.3,90.3 L 164.3,120.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 82.5,121.6 L 83.7,122.6 L 85.1,122.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.8,112.3 L 112.2,111.8 L 113.4,112.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 134.6,130.2 L 135.8,131.1 L 137.2,130.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 186.7,138.7 L 187.9,139.7 L 189.3,139.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.0,129.5 L 216.4,128.9 L 216.7,127.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.0,80.5 L 197.8,79.5 L 196.4,80.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 170.7,89.7 L 169.3,90.3 L 169.0,91.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.5,88.6 L 249.9,88.1 L 250.8,88.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-13' d='M 268.1 109.2\nQ 268.1 107.1, 269.1 106.0\nQ 270.1 104.8, 272.0 104.8\nQ 274.0 104.8, 275.0 106.0\nQ 276.0 107.1, 276.0 109.2\nQ 276.0 111.3, 275.0 112.5\nQ 273.9 113.7, 272.0 113.7\nQ 270.1 113.7, 269.1 112.5\nQ 268.1 111.3, 268.1 109.2\nM 272.0 112.7\nQ 273.4 112.7, 274.1 111.8\nQ 274.8 110.9, 274.8 109.2\nQ 274.8 107.5, 274.1 106.6\nQ 273.4 105.8, 272.0 105.8\nQ 270.7 105.8, 270.0 106.6\nQ 269.3 107.5, 269.3 109.2\nQ 269.3 110.9, 270.0 111.8\nQ 270.7 112.7, 272.0 112.7\n' fill='currentColor'/>\n<path class='atom-14' d='M 24.0 79.7\nL 25.2 79.7\nL 25.2 83.3\nL 29.6 83.3\nL 29.6 79.7\nL 30.8 79.7\nL 30.8 88.3\nL 29.6 88.3\nL 29.6 84.3\nL 25.2 84.3\nL 25.2 88.3\nL 24.0 88.3\nL 24.0 79.7\n' fill='currentColor'/>\n<path class='atom-14' d='M 32.5 83.9\nQ 32.5 81.9, 33.6 80.7\nQ 34.6 79.6, 36.5 79.6\nQ 38.4 79.6, 39.4 80.7\nQ 40.5 81.9, 40.5 83.9\nQ 40.5 86.0, 39.4 87.2\nQ 38.4 88.4, 36.5 88.4\nQ 34.6 88.4, 33.6 87.2\nQ 32.5 86.1, 32.5 83.9\nM 36.5 87.4\nQ 37.8 87.4, 38.5 86.6\nQ 39.2 85.7, 39.2 83.9\nQ 39.2 82.2, 38.5 81.4\nQ 37.8 80.5, 36.5 80.5\nQ 35.2 80.5, 34.5 81.4\nQ 33.7 82.2, 33.7 83.9\nQ 33.7 85.7, 34.5 86.6\nQ 35.2 87.4, 36.5 87.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "فيه مادة ثانية لها نفس عدد الذرات ونوعها، اسمها جيرانيل بروبيونات، وريحتها أقرب بكثير للورد. الفرق في ترتيب الذرات بس. [1]",
+  "Another material, geranyl propionate, has the same number and kinds of atoms, yet it smells far more of rose. Only the arrangement differs. [1]"
+ ],
+ "price": null,
+ "safety": [
+  "الليرال ممنوع في منتجات التجميل، ومنها العطور، عند هيئة الغذاء والدواء السعودية [6][7] وفي الاتحاد الأوروبي. [5] وأوروبا تقول إن السبب حساسية الجلد. [8]\nالسعودية: المادة في قائمة المحظور، [7] والهيئة أعطت الشركات مهلة لين 1 يوليو 2022 تعدّل وضع منتجاتها اللي في السوق. [6]\nالاتحاد الأوروبي: الملحق الثاني، رقم 1380. [5]\nIFRA ما منعته، حطت له حد 0.20% من العطر الجاهز (الفئة 4، والمعيار مؤرخ بالتعديل 49 عام 2020، وموجود في نسخة التعديل 51). [4] وحد IFRA ما يلغي المنع الرسمي.\nالمادة الصافية ممكن تسبب حساسية جلد، وتضر الكائنات المائية على المدى الطويل. [1]\nوما نحط سعر لمادة ممنوعة.",
+  "Lyral is banned in cosmetics, perfume included, by the Saudi Food and Drug Authority [6][7] and in the European Union. [5] Europe gives skin allergy as the reason. [8]\nSaudi Arabia: it is on the prohibited list, [7] and the circular gave companies until 1 July 2022 to put right the products already on the market. [6]\nEuropean Union: Annex II, entry 1380. [5]\nIFRA did not ban it; it set a limit of 0.20% of the finished perfume (category 4; the standard is dated Amendment 49, 2020, and is part of the Amendment 51 text). [4] The IFRA limit does not cancel an official ban.\nThe pure material may cause an allergic skin reaction and harms aquatic life in the long term. [1]\nWe give no price for a banned material."
+ ]
+}

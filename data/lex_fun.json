@@ -8282,5 +8282,948 @@
     "key": "wj_arc"
    }
   ]
+ },
+ "sandal-australian": {
+  "hook": [
+   "الباحث عن الذهب في أستراليا كان إذا خلص أكله قطع صندل وبدّله بمونة.",
+   "When an Australian prospector ran out of food, he cut sandalwood and traded it for supplies.",
+   "sau_sta"
+  ],
+  "near": [
+   "في متجر العود والبخور: اطلب تشم دهن الصندل الهندي والأسترالي جنب بعض.",
+   "In an oud and incense shop: ask to smell Indian and Australian sandalwood oil side by side.",
+   "sau_os"
+  ],
+  "myth": [
+   "تحسب كل صندل مكتوب عليه «أسترالي» من هالنوع؟ ممكن يكون هندي مزروع هناك. الاسم اللاتيني يفصل.",
+   "Think every sandalwood marked \"Australian\" is this one? It may be the Indian species grown there. The Latin name settles it.",
+   "sau_epc"
+  ],
+  "clues": [
+   [
+    "أبدأ ناشف مثل صمغ المُرّ، وأنتهي ناعم",
+    "I open dry like myrrh and end up soft",
+    "sau_arc"
+   ],
+   [
+    "حيوان صغير يدفن بذوري عشان ياكلها بعدين",
+    "A small animal buries my seeds to eat them later",
+    "sau_bet"
+   ],
+   [
+    "خشب عطري، لي قريب هندي أشهر مني",
+    "A scented wood with a more famous Indian cousin",
+    "sau_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "labdanum",
+    "why": [
+     "Arctander يذكر اللادن من المواد اللي تركب معه.",
+     "Arctander lists labdanum among the materials it blends with."
+    ],
+    "key": "sau_arc"
+   },
+   {
+    "id": "vetiver",
+    "why": [
+     "Arctander يذكر الفيتيفر من المواد اللي تركب معه.",
+     "Arctander lists vetiver among the materials it blends with."
+    ],
+    "key": "sau_arc"
+   }
+  ]
+ },
+ "amyris": {
+  "hook": [
+   "صيادين الكاريبي يولّعون خشبه مشاعل ويسمّونه «خشب الشمعة»، وزيته يدخل في العطور.",
+   "Caribbean fishermen light its wood as torches and call it candlewood, and its oil goes into perfume.",
+   "amy_mfk"
+  ],
+  "near": [
+   "في متجر عطور: شم عطر Amyris من Maison Francis Kurkdjian، ودوّر على الخشب الهادي ورا السوسن.",
+   "In a perfume shop: smell Amyris by Maison Francis Kurkdjian and look for the quiet wood behind the iris.",
+   "amy_mfk"
+  ],
+  "myth": [
+   "تحسب «صندل الهند الغربية» من الهند؟ لا هو من الهند ولا هو صندل. هو من الكاريبي.",
+   "Think West Indian sandalwood is from India? It is neither from India nor a sandalwood. It is Caribbean.",
+   "amy_arc"
+  ],
+  "clues": [
+   [
+    "ريحتي بين الفيتيفر والصندل",
+    "I smell between vetiver and sandalwood",
+    "amy_rob"
+   ],
+   [
+    "الصيادين يولّعون خشبي مشاعل",
+    "Fishermen light my wood as torches",
+    "amy_mfk"
+   ],
+   [
+    "سمّوني صندل، وأنا من الكاريبي",
+    "They called me sandalwood, yet I am Caribbean",
+    "amy_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "coumarin",
+    "why": [
+     "Arctander يقول إن الكومارين ينخلط معه زين في العطر.",
+     "Arctander says coumarin blends well with it in a perfume."
+    ],
+    "key": "amy_arc"
+   },
+   {
+    "id": "oakmoss",
+    "why": [
+     "Arctander يقول إن طحلب البلوط ينخلط معه زين في العطر.",
+     "Arctander says oakmoss blends well with it in a perfume."
+    ],
+    "key": "amy_arc"
+   }
+  ]
+ },
+ "tree-moss": {
+  "hook": [
+   "باحثين يقولون إن المصريين القدامى حنّطوا بطحلب الشجر قبل أكثر من 3000 سنة، وغالبًا جاهم من اليونان.",
+   "Researchers say ancient Egyptians used tree moss in mummification more than 3000 years ago, and it probably reached them from Greece.",
+   "tm_sea"
+  ],
+  "near": [
+   "اقلب علبة عطرك ودوّر بين المكوّنات عن Evernia Furfuracea. إذا لقيته، فهو طحلب الشجر.",
+   "Turn your perfume box over and look for Evernia Furfuracea in the ingredients. If it is there, that is tree moss.",
+   "tm_bf"
+  ],
+  "myth": [
+   "تحسب ريحته من الأشنة لحالها؟ لا، خشب الصنوبر اللي ينجمع معها يعطيه ريحة قطران.",
+   "Think the smell comes from the lichen alone? No, the pine twigs gathered with it add a touch of tar.",
+   "tm_jt"
+  ],
+  "clues": [
+   [
+    "ريحتي تتغير على حسب الشجرة اللي عشت عليها",
+    "My smell changes with the tree I lived on",
+    "tm_jt"
+   ],
+   [
+    "بدايتي شبه غايبة، وريحتي غابة ناشفة",
+    "My opening is almost missing, and I smell of dry forest",
+    "tm_arc"
+   ],
+   [
+    "يقولون إني دخلت في تحنيط المصريين القدامى، وغالبًا جيتهم من اليونان",
+    "They say I was used to embalm ancient Egyptians, and probably came from Greece",
+    "tm_sea"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "tobacco",
+    "why": [
+     "يدخل في التركيبات اللي ريحتها تبغ.",
+     "It is used to build tobacco accords."
+    ],
+    "key": "tm_bio"
+   }
+  ]
+ },
+ "eucalyptus-lemon": {
+  "hook": [
+   "عالم نبات سمّى هالشجرة من ريحة الليمون فيها، بدون ما يكون عنده لا زهرة ولا ثمرة منها.",
+   "A botanist named this tree from its lemon smell, with neither a flower nor a fruit of it to go on.",
+   "leu_mit"
+  ],
+  "near": [
+   "ما عندك شجرته؟ نبتة العِطرة (إبرة الراعي الليموني) تنزرع في حدائق الرياض، وورقها يطلّع ريحة ليمون.",
+   "No such tree nearby? Lemon geranium, itra, is planted in Riyadh gardens, and its leaves give off a lemon smell.",
+   "leu_ger"
+  ],
+  "myth": [
+   "تحسب الزيت العطري هو نفسه طارد البعوض؟ لا، الطارد مادة ثانية ياخذونها من الشجرة أو يصنّعونها.",
+   "Think the essential oil is the mosquito repellent itself? No, the repellent is another material, taken from the tree or synthesised.",
+   "leu_cdp"
+  ],
+  "clues": [
+   [
+    "شركة أوروبية طلّعت من زيتي منثول، وأنا مو نعناع",
+    "A European company made menthol from my oil, and I am not mint",
+    "leu_arc"
+   ],
+   [
+    "اسمي العلمي يقول لك وش ريحتي",
+    "My scientific name tells you what I smell of",
+    "leu_agr"
+   ],
+   [
+    "كينا أنا، بس افرك ورقتي وشم الليمون",
+    "A gum tree, but crush my leaf and you smell lemon",
+    "leu_agr"
+   ]
+  ],
+  "pair": null
+ },
+ "litsea": {
+  "hook": [
+   "ورق شجرة الليتسيا كان يأكله دود حرير، وحريره في آسام كان لبس العوايل الملكية بس.",
+   "Silkworms once fed on litsea leaves, and in Assam only royal families wore their silk.",
+   "lit_sen"
+  ],
+  "near": [
+   "المنظف أو منتج الأسنان اللي ريحته ليمون ممكن يكون فيه زيت الليتسيا.",
+   "The detergent or oral care product that smells of lemon may contain litsea oil.",
+   "lit_giv"
+  ],
+  "myth": [
+   "تحسب زيت الليمون ليمون وبس؟ ممكن يقوّونه بسيترال طبيعي من الليتسيا.",
+   "Think lemon oil is only lemon? It may be strengthened with natural citral from litsea.",
+   "lit_giv"
+  ],
+  "clues": [
+   [
+    "أنا حبة يقطفوني قبل ما أحمر",
+    "I am a berry picked before I turn red",
+    "lit_pros"
+   ],
+   [
+    "شكلي فلفل، وعايلتي الغار",
+    "I look like pepper, but my family is laurel",
+    "lit_sc"
+   ],
+   [
+    "ريحتي ليمون قوي، وما أنا من الحمضيات",
+    "I smell strongly of lemon, but I am no citrus",
+    "lit_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "petitgrain",
+    "why": [
+     "Arctander يقول إن زيت الليتسيا ينسجم مع زيوت البيتيغرين",
+     "Arctander says litsea oil blends well with petitgrain oils"
+    ],
+    "key": "lit_arc"
+   }
+  ]
+ },
+ "strawberry-extract": {
+  "hook": [
+   "بخار الفواكه اللي تنطبخ للمربى كان يضيع. اليوم فيه شركة تمسكه وتطلّع منه ريحة طبيعية للعطور.",
+   "The steam from fruit cooked for jam used to be lost. Now a company catches it and draws natural scent for perfume.",
+   "sx_nez"
+  ],
+  "near": [
+   "فراولة تقطفها بيدك في مزرعة بالهدا، فوق الطائف. موسمها من أبريل إلى يونيو.",
+   "Strawberries you pick yourself on a farm in Al-Hada, above Taif. The season is April to June.",
+   "sx_arn"
+  ],
+  "myth": [
+   "تحسب ما فيه فراولة طبيعية للعطور؟ شركة Symrise نزّلت مستخلص طبيعي من الفراولة في 2022.",
+   "Think there is no natural strawberry for perfume? Symrise launched a natural strawberry extract in 2022.",
+   "sx_pbn"
+  ],
+  "clues": [
+   [
+    "مكاني البراد وعمري 6 شهور، وأنا مادة عطر",
+    "I keep for 6 months in the fridge, and I am a perfume material",
+    "sx_tds"
+   ],
+   [
+    "ينعصر أهلي للعصير، وأنا الريحة اللي بقت",
+    "My family is pressed for juice, and I am the scent left behind",
+    "sx_dsm"
+   ],
+   [
+    "أطلع من فاكهة حمرا، ولوني شفاف",
+    "I come from a red fruit, yet I am clear",
+    "sx_tds"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "dsm-firmenich تقول إن مستخلصها يقدر يطلّع ريحة المربى والفاكهة الحمرا اللي في الياسمين الطبيعي",
+     "dsm-firmenich says its extract can bring out the jam and red-fruit side of natural jasmine"
+    ],
+    "key": "sx_dsm"
+   }
+  ]
+ },
+ "phenethyl-acetate": {
+  "hook": [
+   "ريحة ورد وعسل، وفيه نحل إذا شمّها على يرقة مريضة شال اليرقة من الخلية.",
+   "It smells of rose and honey, and some bees that catch it on a sick larva carry the larva out of the nest.",
+   "pha_sw"
+  ],
+  "near": [
+   "خلاصة الورد الدمشقي المركّزة فيها 2٪ على الأقل من هالمادة، حسب موقع ScenTree.",
+   "The concentrated extract of damask rose holds at least 2% of it, says the site ScenTree.",
+   "pha_st"
+  ],
+  "myth": [
+   "تحسب لمحة العسل في العطر لازم تجي من عسل؟ هالمادة تعطيها وهي مصنوعة من كحول الفينيل إيثيل وحمض الخل.",
+   "Think a touch of honey in perfume must come from honey? This compound gives it, made from phenethyl alcohol and acetic acid.",
+   "pha_st"
+  ],
+  "clues": [
+   [
+    "إذا فاحت ريحتي من يرقة مريضة، فيه نحل يبدأ ينظّف",
+    "When my scent rises from a sick larva, some bees start cleaning",
+    "pha_sw"
+   ],
+   [
+    "وهم يصنعون الشوكولاتة تطير ريحة الموز، ويبقى مني قرابة النصف",
+    "As chocolate is made the banana smell flies off; about half of me stays",
+    "pha_me"
+   ],
+   [
+    "أصلي من مادة ريحتها ورد، وأزيد عليها بالعسل والكمثرى",
+    "I come from a rose-scented material, with honey and pear added",
+    "pha_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "phenethyl-alcohol",
+    "why": [
+     "يحطونهم مع بعض في تركيبات الورد والليلك",
+     "Used together in rose and lilac accords"
+    ],
+    "key": "pha_st"
+   }
+  ]
+ },
+ "dmbca": {
+  "hook": [
+   "مادة عطر تسيح بين 29.5 و31 درجة: ممكن تكون بلورات في غرفة مكيفة، وسائل في الحر.",
+   "A perfume material that melts between 29.5 and 31 °C: it can be crystals in an air-conditioned room and liquid in the heat.",
+   "dm_gs"
+  ],
+  "near": [
+   "عطر «مضاوي» من العربية للعود: اسمها مكتوب في مكوناته.",
+   "Madawi by Arabian Oud: its name is in the ingredient list.",
+   "dm_ma"
+  ],
+  "myth": [
+   "تحسب كل ريحة كمثرى أو ورد في العطر جت من نبتة؟ هالمادة فيها من الريحتين، وما توجد في الطبيعة.",
+   "Think every pear or rose scent in a perfume came from a plant? This material has both, and is not found in nature.",
+   "dm_gs"
+  ],
+  "clues": [
+   [
+    "في تجربة أمريكية حسبوا كل ساعة كم ذبابة جتها",
+    "A material around which a US experiment counted flies every hour",
+    "dm_fl"
+   ],
+   [
+    "دخلت مع أختها في وصفة ريحة تفاح أخضر",
+    "She and her sister went into a recipe for green apple scent",
+    "dm_ac"
+   ],
+   [
+    "لقوها في 40٪ من روائح الصابون في فحص من 1989",
+    "It was in 40% of the soap scents in a survey from 1989",
+    "dm_fe"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "تدخل مع تركيبات الورد",
+     "Used with rose accords"
+    ],
+    "key": "dm_st"
+   },
+   {
+    "id": "lavender",
+    "why": [
+     "تدخل مع تركيبات اللافندر",
+     "Used with lavender accords"
+    ],
+    "key": "dm_st"
+   }
+  ]
+ },
+ "hydroxycitronellal": {
+  "hook": [
+   "كيميائيين لقوا في كريم نيفيا 1911 مادة ريحتها زنبق الوادي، والزهرة نفسها ما يطلع منها زيت بالتقطير.",
+   "Chemists found a lily of the valley material in the NIVEA Creme of 1911, though the flower itself yields no oil when distilled.",
+   "hyc_gi"
+  ],
+  "near": [
+   "في كريم العلبة الزرقا: دوّر اسم Hydroxycitronellal بين مكوّنات نيفيا.",
+   "In the cream in the blue tin: look for Hydroxycitronellal among the NIVEA ingredients.",
+   "hyc_nm"
+  ],
+  "myth": [
+   "تحسب خلاصة زنبق الوادي (absolute) اللي في النت طبيعية؟ لوكا تورين، عالم وناقد عطور، يقول إنها مغشوشة.",
+   "Think the lily of the valley absolute (an extract) sold online is natural? Luca Turin, a scientist and perfume critic, says it is fake.",
+   "hyc_lt"
+  ],
+  "clues": [
+   [
+    "أنا بدون لون، ولو اجتمعت مع مادة ثانية طلع لون برتقالي أو أحمر",
+    "I am colourless, but with another material we turn orange or red",
+    "hyc_au"
+   ],
+   [
+    "طرف مني ليمون وطرف ورد",
+    "One end of me is lemon, the other rose",
+    "hyc_lt"
+   ],
+   [
+    "ريحتي زنبق الوادي، وتلقاني في ديوريسيمو",
+    "I smell of lily of the valley, and you will find me in Diorissimo",
+    "hyc_gi"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "أول الخلطات اللي قلّدت زنبق الوادي كان فيها ياسمين مع هالمادة",
+     "The early lily of the valley blends set it beside jasmine"
+    ],
+    "key": "hyc_an"
+   },
+   {
+    "id": "rose",
+    "why": [
+     "وكانوا يكمّلون الخلطة نفسها بريحة الورد",
+     "A rose note completed the same early blends"
+    ],
+    "key": "hyc_an"
+   }
+  ]
+ },
+ "lyral": {
+  "hook": [
+   "قرابة واحد من كل تسعة ما شم هالريحة في دراسة ألمانية، مع إن خشمه سليم.",
+   "About one in nine people in a German study did not smell this scent, though their noses were healthy.",
+   "lyr_cr"
+  ],
+  "near": [
+   "الليرال كان مكتوب على 13.5% من مزيلات العرق في فحص بالدنمارك في 2015 و2016، قبل المنع.",
+   "Lyral was listed on 13.5% of deodorants in a Danish check in 2015 and 2016, before the ban.",
+   "lyr_dk"
+  ],
+  "myth": [
+   "تحسب إن ريحة ما تشمها يعني خشمك فيه شي؟ ناس شمهم سليم ما شموا الليرال، وبالتدريب تحسنوا.",
+   "Think missing one smell means something is wrong with your nose? People with healthy noses missed Lyral, and training helped.",
+   "lyr_cr"
+  ],
+  "clues": [
+   [
+    "قرابة واحد من كل تسعة ما قدر يشمني في دراسة ألمانية",
+    "About one in nine people in a German study could not smell me",
+    "lyr_cr"
+   ],
+   [
+    "شالوني من عطر Fahrenheit، واللي عدّله قال إن مثل هالتغيير صعب",
+    "I was taken out of Fahrenheit, and the perfumer who reworked it said such changes are hard",
+    "lyr_re"
+   ],
+   [
+    "أقلّد ريحة زنبق الوادي، بس أنا طالع من مصنع",
+    "I copy the smell of lily of the valley, but I come from a factory",
+    "lyr_re"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "phenethyl-alcohol",
+    "why": [
+     "كحول الفينيل إيثيل يعطي ريحة الورد، والليرال زنبق الوادي. والاثنين اجتمعوا في عطر Rive Gauche عام 1971",
+     "Phenethyl alcohol brings the rose, Lyral the lily of the valley. They met in Rive Gauche in 1971"
+    ],
+    "key": "lyr_rg"
+   }
+  ]
+ },
+ "lilial": {
+  "hook": [
+   "الزهرة اللي يقلّدها الليليال بخيلة: زهر 20,000 غصن من زنبق الوادي طلّع 3 مل بس.",
+   "The flower Lilial imitates is stingy: the blossom of 20,000 stems of lily of the valley gave just 3 ml.",
+   "lil_lt"
+  ],
+  "near": [
+   "اقلب علبة عطر أو جل استحمام قديم، ودوّر الاسم: Butylphenyl Methylpropional.",
+   "Turn over an old perfume or shower gel and look for the name: Butylphenyl Methylpropional.",
+   "lil_uk"
+  ],
+  "myth": [
+   "تحسب ريحة زنبق الوادي في عطرك طالعة من الزهرة؟ الزهرة ما تعطي زيت ينفع، والريحة تركيب.",
+   "Think the lily of the valley in your perfume comes from the flower? It gives no useful oil; the scent is built.",
+   "lil_lt"
+  ],
+  "clues": [
+   [
+    "باحثين لقوا إني أبعد البعوض",
+    "Researchers found that I drive mosquitoes off",
+    "lil_mos"
+   ],
+   [
+    "جرّبوني في صابونة وظلّت ريحتها حلوة 6 شهور",
+    "They tried me in a soap, and it stayed sweet for 6 months",
+    "lil_pat"
+   ],
+   [
+    "ريحتي مثل زنبق الوادي، واليوم محظور في الاتحاد الأوروبي",
+    "I smell like lily of the valley, and the EU has banned me",
+    "lil_cb"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "كانوا يحطونه في قلب العطر لما يركّبون ريحة الياسمين",
+     "It used to fill the heart of a perfume when perfumers rebuilt jasmine"
+    ],
+    "key": "lil_st"
+   }
+  ]
+ },
+ "hexyl-cinnamal": {
+  "hook": [
+   "6 ماركات شامبو من سوق الرياض، و5 منها مكتوب عليها اسم نفس مادة الريحة.",
+   "Of 6 shampoo brands from the Riyadh market, 5 name the same scent material on the label.",
+   "hx_sh"
+  ],
+  "near": [
+   "اقلب علبة الشامبو ودوّر على Hexyl Cinnamal بين المكوّنات.",
+   "Turn your shampoo bottle over and look for Hexyl Cinnamal in the ingredients.",
+   "hx_sh"
+  ],
+  "myth": [
+   "تحسب اللي اسمها من القرفة لازم ريحتها قرفة؟ مو شرط، موقع ScenTree يحط هالمادة مع الزهور البيضا.",
+   "Think a material named after cinnamon must smell of it? Not necessarily: ScenTree files this one under white flowers.",
+   "hx_st"
+  ],
+  "clues": [
+   [
+    "موجودة في الرز بكمية قليلة جدًا",
+    "I turn up in rice, but only in traces",
+    "hx_st"
+   ],
+   [
+    "اسمي من القرفة وريحتي تشبه الياسمين",
+    "My name comes from a spice, but I smell like jasmine",
+    "hx_pc"
+   ],
+   [
+    "دوّر عليّ بين مكوّنات الشامبو",
+    "Look for me in the shampoo ingredients",
+    "hx_sh"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "صنّاع العطور يستخدمونها في ريحة الياسمين",
+     "Perfumers use it in jasmine notes"
+    ],
+    "key": "hx_st"
+   },
+   {
+    "id": "narcissus",
+    "why": [
+     "لمستها الشمعية قريبة من النرجس",
+     "Its waxy side is close to narcissus"
+    ],
+    "key": "hx_st"
+   }
+  ]
+ },
+ "amyl-cinnamal": {
+  "hook": [
+   "مادة ريحتها ياسمين، وممكن تبدأ صناعتها من زيت الخروع.",
+   "It smells of jasmine, and its making can start with castor oil.",
+   "ac_ar"
+  ],
+  "near": [
+   "ممكن تلقى اسمها على ظهر علبة شامبو أو عطر عندك: Amyl Cinnamal.",
+   "You may find its name on the back of a shampoo or perfume you own: Amyl Cinnamal.",
+   "ac_eu"
+  ],
+  "myth": [
+   "تحسب ريحة الياسمين في العطر لازم جاية من زهرة؟ هالمادة تعطيها، وتنصنع بدون ولا زهرة.",
+   "Think a jasmine smell in perfume must come from a flower? This material gives it without a single one.",
+   "ac_st"
+  ],
+  "clues": [
+   [
+    "نظّفوني من الشوايب، فقال صانع العطور: ناقصك شي",
+    "They cleaned me of impurities, and the perfumer said something was missing",
+    "ac_kr"
+   ],
+   [
+    "إذا كبرت تصير ريحتي دهن قديم",
+    "When I get old I smell of rancid fat",
+    "ac_tg"
+   ],
+   [
+    "ريحتي ياسمين، ولي أخت أصغر مني اسمها هكسيل",
+    "I smell of jasmine, and my younger sister is called hexyl",
+    "ac_sh"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "يستخدمونها في نوتات الياسمين",
+     "It is used in jasmine notes"
+    ],
+    "key": "ac_st"
+   },
+   {
+    "id": "tuberose",
+    "why": [
+     "يستخدمونها في نوتات مسك الليل",
+     "It is used in tuberose notes"
+    ],
+    "key": "ac_st"
+   }
+  ]
+ },
+ "vertofix": {
+  "hook": [
+   "اسمها جا من السيدرين، لكن مراجعة من 1974 تقول إن اللي ينصنع من سيدرين صافي ريحته ضعيفة.",
+   "It is named after cedrene, yet a 1974 review says the version made from pure cedrene has little smell.",
+   "ver_sc"
+  ],
+  "near": [
+   "مكتوبة في قائمة مكوّنات Fahrenheit Parfum من ديور، باسم Acetyl Cedrene.",
+   "It is in the ingredient list of Dior's Fahrenheit Parfum, as Acetyl Cedrene.",
+   "ver_dio"
+  ],
+  "myth": [
+   "تحسب زيت خشب الأرز دايم من شجر الأرز؟ شجر فرجينيا وتكساس اللي يسمونه أرز طلع من جنس العرعر.",
+   "Think cedarwood oil always comes from true cedars? The Virginia and Texas trees called cedar are junipers.",
+   "ver_st"
+  ],
+  "clues": [
+   [
+    "في 1989 كانوا يحطوني بأكثر من 1٪ في أربعة من كل عشرة عطور راقية درسوها",
+    "In a 1989 study I made up more than 1% of four in ten fine perfumes",
+    "ver_fen"
+   ],
+   [
+    "أبدأ خشب ناشف مصقول، وبعد ساعات أدفى وأصير مسكي",
+    "I start as dry, polished wood and turn warm and musky hours later",
+    "ver_pp"
+   ],
+   [
+    "خشب دافي، وبدايتي من زيت خشب الأرز",
+    "Warm wood that starts from cedarwood oil",
+    "ver_sc"
+   ]
+  ],
+  "pair": null
+ },
+ "tonalide": {
+  "hook": [
+   "التوناليد والجالاكسولايد من نفس الذرات وبنفس العدد، وريحتهم قريبة، بس ترتيب الذرات غير.",
+   "Tonalide and Galaxolide are made of the same atoms in the same number and smell alike, but the atoms are arranged differently.",
+   "ton_st"
+  ],
+  "near": [
+   "في منظفات الغسيل ومعطرات الجو.",
+   "In laundry detergents and air fresheners.",
+   "ton_ub"
+  ],
+  "myth": [
+   "تحسب كل ما زاد المسك صارت ريحته أحلى؟ هذا يحلو لما تخففه.",
+   "Think more musk always smells better? This one gets nicer when you dilute it.",
+   "ton_arc"
+  ],
+  "clues": [
+   [
+    "براءة قديمة كتبت ترتيب ذراتي غلط",
+    "An old patent wrote down my atoms in the wrong order",
+    "ton_su"
+   ],
+   [
+    "إذا زوّدوني في العطر طلعت مني ريحة تراب",
+    "Use too much of me in a perfume and I smell of earth",
+    "ton_st"
+   ],
+   [
+    "بلورات بيضا ريحتها مسك، وقريبي مسك الغسيل المشهور",
+    "White crystals that smell of musk, and a relative of the famous laundry musk",
+    "ton_st"
+   ]
+  ],
+  "pair": null
+ },
+ "musk-ketone": {
+  "hook": [
+   "صانع عطور اشتغل على مسك من هالعايلة، فجهاز التفتيش في المطار حسبه مغبّر بمتفجرات.",
+   "A perfumer handled musks of this family, and the airport machine took him to be dusted with explosives.",
+   "mke_lt"
+  ],
+  "near": [
+   "في معطّر جو: باحثين من جامعة الشارقة لقوه في واحد من أربع بخاخات فحصوها.",
+   "In an air freshener: University of Sharjah researchers found it in one of the four sprays they tested.",
+   "mke_sh"
+  ],
+  "myth": [
+   "تحسب المسك المصنّع شي جديد؟ هذا من سنة 1894.",
+   "Think synthetic musk is something new? This one dates from 1894.",
+   "mke_ch"
+  ],
+  "clues": [
+   [
+    "نفس القطعة الصغيرة في أنفك تلقطني وتلقط مسك الأيل، وشكلنا ما يتشابه",
+    "One receptor in your nose picks up both me and deer musk, though our shapes are nothing alike",
+    "mke_ah"
+   ],
+   [
+    "أنا وعايلتي ما نتحمّل الضوء، يغيّر لوننا",
+    "My family and I cannot stand light; it changes our colour",
+    "mke_ch"
+   ],
+   [
+    "مسك مصنّع، وعايلتي طلعت والكيميائي يدوّر متفجرات",
+    "A synthetic musk whose family was found on a hunt for explosives",
+    "mke_br"
+   ]
+  ],
+  "pair": null
+ },
+ "vertenex": {
+  "hook": [
+   "ممكن غسلت يدك فيه وما عرفت اسمه: مسح عام 1989 لقاه في 66٪ من عطور الصابون، بتركيز يزيد على 1٪.",
+   "You may have washed your hands with it and never known its name: a 1989 survey found it above the 1% level in 66% of soap scents.",
+   "vx_fe"
+  ],
+  "near": [
+   "تشمه في رغوة الصابون، وتخف ريحته كثير بعد ما تنشف يدك.",
+   "You meet it in soap lather, and it fades a lot once your hand is dry.",
+   "vx_ds"
+  ],
+  "myth": [
+   "تحسب ريحة الصابون زهور من البستان؟ كثير من عطور الصابون في مسح 1989 كان فيها هالمادة الصناعية.",
+   "Think soap smells of garden flowers? Many soap scents in a 1989 survey held this synthetic material.",
+   "vx_fe"
+  ],
+  "clues": [
+   [
+    "أصلي مادة ريحتها عفنة مثل الكافور",
+    "I come from a material that smells musty, like camphor",
+    "vx_by"
+   ],
+   [
+    "قارورتي فيها توأم، وواحد منهم ريحته أقوى",
+    "My bottle holds twins, and one smells stronger",
+    "vx_kr"
+   ],
+   [
+    "تلقاني في رغوة الصابون، زهور وخشب",
+    "Find me in soap lather, flowers and wood",
+    "vx_ds"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "sandal",
+    "why": [
+     "براءة باير نفسها فيها خلطة بريحة الصندل تجمعه مع زيت الصندل الهندي",
+     "Bayer's own patent has a sandalwood blend that joins it with Indian sandalwood oil"
+    ],
+    "key": "vx_by"
+   }
+  ]
+ },
+ "cyclacet": {
+  "hook": [
+   "كيميائي كان يصنع سوائل تليّن المطاط، وطلع له سائل ريحته شمام.",
+   "A chemist was making liquids to soften rubber, and one of them came out smelling of melon.",
+   "cy_bru"
+  ],
+  "near": [
+   "في معطر الجو ومنظف الحمام. قاعدة رسمية في أمريكا ربطتها بـ88 معطر جو هناك.",
+   "In air freshener and bathroom cleaner. An official database in the US links it to 88 air fresheners there.",
+   "cy_epa"
+  ],
+  "myth": [
+   "تحسب العلبة إذا انغسلت راحت ريحتها؟ باحثين غسلوا بلاستيك علب مفروم بموية حارة، وريحة السايكلاسيت بقت فيها.",
+   "Think washing a bottle removes its smell? Researchers washed shredded bottle plastic in hot water, and the smell of Cyclacet stayed.",
+   "cy_rec"
+  ],
+  "clues": [
+   [
+    "انصنعت من مادة ريحتها كافور مزعج",
+    "I am made from something that smells like nasty camphor",
+    "cy_niosh"
+   ],
+   [
+    "أول واحد وصفني قال ريحتي شمام، وكان يشتغل على المطاط",
+    "The man who described me said melon, and he was working on rubber",
+    "cy_bru"
+   ],
+   [
+    "ريحة خضرا تشمها في الصابون ومعطر الجو",
+    "A green smell you meet in soap and air freshener",
+    "cy_scen"
+   ]
+  ],
+  "pair": null
+ },
+ "terpinyl-acetate": {
+  "hook": [
+   "المادة اللي في هيل قهوتك ممكن تنصنع للعطور من شجر الصنوبر.",
+   "The compound in your coffee's cardamom can be made for perfume from pine trees.",
+   "ta_dsm"
+  ],
+  "near": [
+   "افتح حبة هيل وافركها: أسيتات التربينيل من أكثر المواد في زيتها.",
+   "Open a cardamom pod and rub it: terpinyl acetate is one of the main compounds in its oil.",
+   "ta_bla"
+  ],
+  "myth": [
+   "تحسب ريحة الهيل من مادة وحدة؟ لا، أساسها مادتين: وحدة باردة ووحدة حلوة عشبية.",
+   "Think cardamom's smell comes from one compound? No, it rests on two: one cool, one sweet and herbal.",
+   "ta_nou"
+  ],
+  "clues": [
+   [
+    "أجيب فراشة البساتين للفخ إذا خلطوني مع سكر بني",
+    "Mixed with brown sugar, I lure orchard moths into a trap",
+    "ta_pad"
+   ],
+   [
+    "كانوا يخلطوني مع زيت البرغموت ويغشّون",
+    "People once faked bergamot oil with me",
+    "ta_g3"
+   ],
+   [
+    "تشمني كل ما فتحت علبة الهيل",
+    "You smell me whenever you open the cardamom tin",
+    "ta_bla"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "bergamot",
+    "why": [
+     "يعيدون فيها ريحة البرغموت بتكلفة أقل",
+     "It recreates the bergamot smell at a lower cost"
+    ],
+    "key": "ta_dsm"
+   },
+   {
+    "id": "lavender",
+    "why": [
+     "صنّاع العطور يستخدمونها بكثرة في عطور اللافندر",
+     "Perfumers use it heavily in lavender perfumes"
+    ],
+    "key": "ta_pp"
+   }
+  ]
+ },
+ "amyl-salicylate": {
+  "hook": [
+   "في 1928 حط باحثين ساليسيلات الأميل مع زهور صناعية، فجت الفراشات تدوّر فيها أكل.",
+   "In 1928 researchers put amyl salicylate with artificial flowers, and moths came to them looking for food.",
+   "asal_mo"
+  ],
+  "near": [
+   "ممكن تشمها وأنت تتروّش: في الشامبو، أو بخاخ الشعر، أو منعّم الملابس.",
+   "You may meet it in the shower or the laundry: in shampoo, hair spray or fabric softener.",
+   "asal_ps"
+  ],
+  "myth": [
+   "تحسب عطر «البرسيم القرمزي» معصور من البرسيم؟ أساسه مادة صنعها الكيميائيين.",
+   "Think the perfume \"Crimson Clover\" was pressed from clover? It was built on a lab-made material.",
+   "asal_pm"
+  ],
+  "clues": [
+   [
+    "صادوا فيني فراشات التبغ",
+    "I was bait for tobacco moths",
+    "asal_mo"
+   ],
+   [
+    "دوّرني في الصابون القديم وعطور الفوجير",
+    "Look for me in old soaps and fougère perfumes",
+    "asal_fe"
+   ],
+   [
+    "ريحتي حقل برسيم في عز الصيف",
+    "I smell of a clover field in high summer",
+    "asal_mi"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "oakmoss",
+    "why": [
+     "مع بعض ممكن يعطون ريحة الفوجير، حسب Arctander",
+     "Together they can give the fougère note, according to Arctander"
+    ],
+    "key": "asal_ar"
+   },
+   {
+    "id": "coumarin",
+    "why": [
+     "هو وياها وطحلب البلوط يعطون ريحة الفوجير، حسب Arctander",
+     "It completes the fougère note alongside it and oakmoss, according to Arctander"
+    ],
+    "key": "asal_ar"
+   }
+  ]
+ },
+ "isobornyl-acetate": {
+  "hook": [
+   "جنود دخلوا المدائن سنة 637 حسبوا الكافور ملح، وعجنوا فيه خبزهم.",
+   "Soldiers who entered al-Mada'in in 637 took camphor for salt and kneaded it into their bread.",
+   "iso_ir"
+  ],
+  "near": [
+   "منظف البيت اللي ريحته صنوبر. أكثر استخدام هالمادة في المنظفات.",
+   "The pine-scented cleaner at home. Detergents are this material's main use.",
+   "iso_st"
+  ],
+  "myth": [
+   "تحسب ريحة الصنوبر في المنظف لازم تجي من زيت الشجرة؟ ممكن تكون مادة وحدة مصنّعة.",
+   "Think the pine smell in a cleaner must come from the tree's oil? It may be a single man-made compound.",
+   "iso_st"
+  ],
+  "clues": [
+   [
+    "أدخل مع روائح الفواكه الحمرا، وأنا أصلي من شجرة ما لها توت",
+    "I join red fruit scents, though I start from a tree with no berries",
+    "iso_st"
+   ],
+   [
+    "فيني صنوبر، وفيني كافور",
+    "There is pine in me, and camphor too",
+    "iso_pp"
+   ],
+   [
+    "من التربنتين أجي، ومني يصنعون الكافور",
+    "I come from turpentine, and camphor is made from me",
+    "iso_ca"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "luban",
+    "why": [
+     "ScenTree يقول إنها تنفع في نوتات البخور، يعني مع روائح مثل اللبان",
+     "ScenTree says it is useful in incense notes, that is, with smells such as frankincense"
+    ],
+    "key": "iso_st"
+   }
+  ]
  }
 }

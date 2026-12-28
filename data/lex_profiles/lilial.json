@@ -1,0 +1,79 @@
+{
+ "id": "lilial",
+ "src": [
+  [
+   "ScenTree (perfumery database): Lilial",
+   "https://www.scentree.co/en/Lilial%C2%AE.html"
+  ],
+  [
+   "Zviely (2012), aromatic aldehydes, Perfumer & Flavorist 37",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/02/pf.PF_37_03_052_04.pdf"
+  ],
+  [
+   "The Good Scents Company (database): lilyall, CAS 80-54-6",
+   "https://www.thegoodscentscompany.com/data/rw1008611.html"
+  ],
+  [
+   "Première Peau (perfume house): Lilial, glossary (in Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/lilial"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of prohibited cosmetic ingredients",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Commission Regulation (EU) 2021/1902",
+   "https://publications.europa.eu/resource/celex/32021R1902"
+  ],
+  [
+   "UK Office for Product Safety and Standards (14 October 2024): reminder on banned chemical",
+   "https://www.gov.uk/government/news/opss-issues-cosmetics-reminder-on-banned-chemical"
+  ],
+  [
+   "IFRA Standards, 51st Amendment, p. 42-43",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "Al-Rai, Kuwait (23 November 2022): products withdrawn (in Arabic)",
+   "https://www.alraimedia.com/ampArticle/1616289"
+  ],
+  [
+   "Cosmetics Business (December 2022): ban in force in Great Britain",
+   "https://www.cosmeticsbusiness.com/news/article_page/Lilial_ingredient_ban_comes_into_force_in_Great_Britain/205690"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة",
+  "A liquid made of one compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "تثبت ريحته 236 ساعة، يعني قرابة 10 أيام، حسب قاعدة Good Scents. [3] القاعدة ما تشرح كيف قاسوه، وما لقينا رقم على البشرة.",
+  "The smell lasts 236 hours, or about 10 days, according to the Good Scents database. [3] The database does not explain the test, and we found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الليليال",
+    "Lilial"
+   ],
+   "f": "C14H20O",
+   "smiles": "CC(CC1=CC=C(C=C1)C(C)(C)C)C=O",
+   "d": [
+    "زهر أخضر خفيف ومنعش، وينتشر بقوة. [2] ScenTree تقول إنه قريب من زنبق الوادي، [1] وقاعدة Good Scents تضيف إنه مائي وبودري وفيه لمسة كمون. [3]",
+    "Light, fresh green flowers that spread strongly. [2] ScenTree calls it close to lily of the valley, [1] and the Good Scents database adds watery and powdery sides and a touch of cumin. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,133.5 L 61.3,122.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.3,122.4 L 89.5,149.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 89.5,149.2 L 126.8,138.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 126.8,138.1 L 155.1,164.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 155.1,164.8 L 192.4,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 156.6,158.3 L 187.5,149.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 192.4,153.7 L 201.4,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 201.4,115.9 L 173.2,89.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 195.0,117.8 L 171.6,95.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 173.2,89.2 L 135.9,100.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 201.4,115.9 L 238.7,104.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 238.7,104.8 L 249.8,142.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 238.7,104.8 L 227.6,67.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-9 atom-12' d='M 238.7,104.8 L 276.0,93.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-1 atom-13' d='M 61.3,122.4 L 70.3,84.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 70.3,84.6 L 48.4,63.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 63.9,86.5 L 44.4,68.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-8 atom-3' d='M 135.9,100.2 L 126.8,138.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-8 atom-3' d='M 140.8,104.9 L 133.3,136.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 88.1,147.8 L 89.5,149.2 L 91.4,148.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 153.7,163.5 L 155.1,164.8 L 156.9,164.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 190.5,154.3 L 192.4,153.7 L 192.8,151.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 174.6,90.5 L 173.2,89.2 L 171.3,89.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.7,99.7 L 135.9,100.2 L 135.4,102.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 69.9,86.5 L 70.3,84.6 L 69.2,83.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-14' d='M 35.0 60.0\nQ 35.0 57.3, 36.3 55.8\nQ 37.6 54.4, 40.1 54.4\nQ 42.5 54.4, 43.8 55.8\nQ 45.1 57.3, 45.1 60.0\nQ 45.1 62.6, 43.8 64.2\nQ 42.5 65.7, 40.1 65.7\nQ 37.7 65.7, 36.3 64.2\nQ 35.0 62.7, 35.0 60.0\nM 40.1 64.4\nQ 41.8 64.4, 42.7 63.3\nQ 43.6 62.2, 43.6 60.0\nQ 43.6 57.8, 42.7 56.7\nQ 41.8 55.6, 40.1 55.6\nQ 38.4 55.6, 37.5 56.7\nQ 36.6 57.8, 36.6 60.0\nQ 36.6 62.2, 37.5 63.3\nQ 38.4 64.4, 40.1 64.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الليليال عادةً خليط من شكلين، كل واحد صورة الثاني في المراية. [4] ScenTree تقول ريحتهم متشابهة، [1] ودار العطور Première Peau تقول إن واحد منهم يأثر في الريحة أكثر من الثاني. [4]",
+  "Lilial is usually a mix of two forms, each the mirror image of the other. [4] ScenTree says they smell alike, [1] and the perfume house Première Peau says one adds more to the smell than the other. [4]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، والمادة محظورة فيها في السعودية والاتحاد الأوروبي وبريطانيا والكويت. [5][6][7][9] والجهة البريطانية لسلامة المنتجات ربطتها بضرر على الجهاز التناسلي، وطلبت من الناس يتخلصون من أي منتج تجميل فيه اسمها. [7]\nالسعودية: في قائمة المواد المحظورة عند هيئة الغذاء والدواء، والقائمة ما تذكر السبب. [5]\nالاتحاد الأوروبي: البند 1666 في الملحق الثاني (الممنوعات)، والتطبيق من 1 مارس 2022. اللائحة عن مواد مصنّفة مسرطنة أو مسببة لطفرات أو سامة للإنجاب. [6]\nمعيار IFRA: التعديل 51 للحين حاط لها حد 1.4٪ من العطر الجاهز اللي ينحط على البشرة (الفئة 4)، ويمنعها في منتجات الشفايف والفم. الحظر القانوني يبقى ساري حتى لو المعيار فيه رقم. [8][5][6]\nالمادة الصافية: ممكن تسبب حساسية في الجلد، ومشتبه إنها تضر الخصوبة أو الجنين، وتضر لو انبلعت، وتهيّج الجلد، وسامّة للكائنات المائية وتأثيرها طويل، حسب ScenTree. [1] وتصنيفها القانوني في أوروبا وبريطانيا أشد: الفئة 1B من المواد المسرطنة أو المطفّرة أو السامة للإنجاب، [10] والسبب هنا الإنجاب. [7]",
+  "This is about perfume and cosmetics, where this material is prohibited in Saudi Arabia, the European Union, Great Britain and Kuwait. [5][6][7][9] Britain's product safety office linked it to harm to the reproductive system, and asked the public to dispose of any cosmetic that names it. [7]\nSaudi Arabia: on the Food and Drug Authority's list of prohibited ingredients; the list gives no reason. [5]\nEuropean Union: entry 1666 in Annex II (prohibited substances), applied from 1 March 2022. The regulation covers substances classified as carcinogenic, mutagenic or toxic for reproduction. [6]\nIFRA standard: the 51st Amendment still prints a limit of 1.4% of a finished perfume applied to skin (category 4), and bars it from lip and mouth products. The legal ban applies whatever the standard prints. [8][5][6]\nThe pure material: may cause skin allergy, is suspected of harming fertility or the unborn child, is harmful if swallowed, irritates skin and is toxic to aquatic life with long-lasting effects, says ScenTree. [1] Its legal class in the EU and Great Britain is stronger: category 1B of substances that are carcinogenic, mutagenic or toxic for reproduction, [10] here because of reproduction. [7]"
+ ]
+}
