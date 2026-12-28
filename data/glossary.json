@@ -573,6 +573,194 @@
   }
  },
  {
+  "id": "aldehyde-c10",
+  "t": "الألدهيد C-10",
+  "lat": "Aldehyde C-10 (Decanal)",
+  "d": "مادة كيميائية أحادية ريحتها قشر برتقال فيه شمع، وإذا تخففت طلع فيها زهر. موجودة في الكزبرة وقشور الحمضيات.",
+  "src": [
+   [
+    "LANXESS (a maker): Kalama C-10 Aldehyde",
+    "https://lanxess.com/en/products/products/k/kalama--c-10-aldehyde"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-10",
+    "https://www.scentree.co/en/Aldehyde_C-10.html"
+   ],
+   [
+    "NIST Chemistry WebBook: Decanal",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112312&Mask=4"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c10.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "decanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c11-undecylenic",
+  "t": "الألدهيد C-11 أونديسيلينيك",
+  "lat": "Aldehyde C-11 Undecylenic",
+  "d": "مادة كيميائية ريحتها زهر وحمضيات تذكّر بالبرتقال واليوسفي، ومعها شمع وصابون. تنصنع من حمض أصله زيت الخروع.",
+  "src": [
+   [
+    "Givaudan (a maker): Aldehyde C11 Undecylenic",
+    "https://www.givaudan.com/print/1314046"
+   ],
+   [
+    "The Good Scents Company: 10-undecen-1-al (aldehyde C-11 undecylenic)",
+    "https://www.thegoodscentscompany.com/data/rw1000331.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 3028, 3035, 3036 and 3049",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Arkema (maker of the raw material): Oleris undecylenic acid from castor oil",
+    "https://www.arkema.com/usa/en/product/technicalpolymers/oleris/oleris-undecylenic-acid"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c11-undecylenic.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "10-undecenal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c12-lauric",
+  "t": "الألدهيد C-12 اللوري",
+  "lat": "Aldehyde C-12 Lauric",
+  "d": "مادة كيميائية ريحتها قشر برتقال وصابون نظيف، ومن ألدهيدات شانيل رقم 5.",
+  "src": [
+   [
+    "NIST Chemistry WebBook: Dodecanal",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112549"
+   ],
+   [
+    "The Good Scents Company: lauric aldehyde, quoting Gerard Mosciano, Givaudan and Bedoukian",
+    "https://www.thegoodscentscompany.com/data/rw1000371.html"
+   ],
+   [
+    "Ohloff, Pickenhagen, Kraft and Grau (2022), Scent and Chemistry, 2nd edition, Wiley-VCH, chapter 1",
+    "https://application.wiley-vch.de/books/sample/3527348557_c01.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c12-lauric.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "dodecanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c14",
+  "t": "الألدهيد C-14",
+  "lat": "Aldehyde C-14",
+  "d": "مادة كيميائية وحدة ريحتها خوخ كريمي. اسمها ألدهيد وهي لاكتون، ودخلت عطر ميتسوكو عام 1919.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Aldehyde C-14",
+    "https://www.scentree.co/en/Aldehyde_C-14.html"
+   ],
+   [
+    "The Good Scents Company (materials database), with a passage from Steffen Arctander",
+    "https://www.thegoodscentscompany.com/data/rw1000822.html"
+   ],
+   [
+    "Matvey Yudov, on Fragrantica (perfume magazine): Aldehydes in Perfumery Mythology",
+    "https://www.fragrantica.com/news/Aldehydes-in-Perfumery-Mythology-7836.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c14.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "5-heptyloxolan-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c16",
+  "t": "الألدهيد C-16",
+  "lat": "Aldehyde C-16",
+  "d": "مادة مصنّعة ريحتها حلوة ودافية مثل الحلاوة وشراب الفراولة. ما لقوها في الطبيعة، واسمها ألدهيد وهي مو ألدهيد.",
+  "src": [
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 1306 and entry 1573",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Clark (1996), An Aroma Chemical Profile: Ethyl Methyl Phenyl Glycidate, Perfumer & Flavorist 21",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9639.pdf"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-16",
+    "https://www.scentree.co/en/Aldehyde_C-16.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c16.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "ethyl methylphenylglycidate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c18",
+  "t": "الألدهيد C-18",
+  "lat": "Aldehyde C-18",
+  "d": "مادة كيميائية ريحتها جوز هند وكريمة وزبدة. اسمها ألدهيد، وهي مو ألدهيد، من عايلة ثانية اسمها اللاكتونات.",
+  "src": [
+   [
+    "The Good Scents Company: gamma-nonalactone (aldehyde C-18, so-called)",
+    "https://www.thegoodscentscompany.com/data/rw1000532.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 2342, 2350 and 2391",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "ScenTree (perfumery database): Gamma-nonalactone",
+    "https://www.scentree.co/en/Gamma-nonalactone.html"
+   ],
+   [
+    "Pell Wall Perfumes (perfumer's blog, 2013): Aldehydes, identification and storage",
+    "https://pellwall-perfumes.blogspot.com/2013/02/aldehydes-identification-and-storage.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c18.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "gamma-nonalactone",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "musk",
   "t": "المسك",
   "lat": "Musk",
@@ -855,6 +1043,36 @@
    "cr": "",
    "crl": "",
    "sci": "4-hydroxy-3-methoxybenzaldehyde",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ethyl-vanillin",
+  "t": "الإيثيل فانيلين",
+  "lat": "Ethyl vanillin",
+  "d": "مادة مصنّعة ريحتها فانيلا حلوة كريمية، وأقوى من الفانيلين.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ethyl vanillin",
+    "https://www.scentree.co/en/Ethyl_vanillin.html"
+   ],
+   [
+    "Première Peau (perfume house): Ethylvanillin, glossary",
+    "https://premierepeau.com/pages/glossary-terms/ethylvanillin"
+   ],
+   [
+    "The Good Scents Company: ethyl vanillin",
+    "https://www.thegoodscentscompany.com/data/rw1002652.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ethyl-vanillin.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-ethoxy-4-hydroxybenzaldehyde",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1464,6 +1682,32 @@
   }
  },
  {
+  "id": "liatris",
+  "t": "ورق اللياتريس",
+  "lat": "Liatris",
+  "d": "ورق نبتة برية أمريكية، إذا نشف صارت ريحته حلوة مثل العشب الناشف والتبغ.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Deertongue",
+    "https://arctanderonline.com/material/ARC-0150"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Trilisa odoratissima",
+    "https://api.gbif.org/v1/species/206634610/distributions?limit=100"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/liatris.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Trilisa odoratissima",
+   "part": "الورق الناشف",
+   "origin": "جنوب شرق أمريكا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "birch-tar",
   "t": "قطران البتولا",
   "lat": "Birch Tar",
@@ -1485,6 +1729,32 @@
    "sci": "Betula pendula, Betula pubescens",
    "part": "قشر الشجرة",
    "origin": "أوروبا وآسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cade",
+  "t": "الكاد (قطران العرعر)",
+  "lat": "Cade",
+  "d": "زيت دخاني من خشب شجيرة عرعر تنبت حول غرب المتوسط، يتنقّى من قطرانها.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cade Oil",
+    "https://arctanderonline.com/material/ARC-0063"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Juniperus oxycedrus",
+    "https://api.gbif.org/v1/species/2684451/distributions?limit=100"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cade.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Juniperus oxycedrus",
+   "part": "الخشب",
+   "origin": "غرب المتوسط",
    "steps": [],
    "src": []
   }
@@ -1884,6 +2154,36 @@
    "cr": "",
    "crl": "",
    "sci": "benzyl 2-hydroxybenzoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hexenyl-salicylate-cis-3",
+  "t": "ساليسيلات سيس-3-هكسينيل",
+  "lat": "Cis-3-hexenyl salicylate",
+  "d": "مادة ريحتها زهر أبيض وعشب توّه مقصوص، تعطي العطور الزهرية لمسة خضرا.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cis-3-hexenyl salicylate",
+    "https://www.scentree.co/en/Cis-3-hexenyl_salicylate.html"
+   ],
+   [
+    "George S. Clark, Leaf Alcohol, Perfumer & Flavorist 15 (July/August 1990)",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9027.pdf"
+   ],
+   [
+    "Plailly et al. (2019), odours, pictures and dreams, Scientific Reports 9",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821835/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hexenyl-salicylate-cis-3.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "cis-3-hexenyl 2-hydroxybenzoate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3491,6 +3791,32 @@
   }
  },
  {
+  "id": "jonquil",
+  "t": "النرجس الأسلي",
+  "lat": "Jonquil",
+  "d": "زهرة صفراء صغيرة من عايلة النرجس، خلاصتها ريحتها عسل ثقيل وخضرة.",
+  "src": [
+   [
+    "Kew's World Checklist of Vascular Plants, on GBIF: range of Narcissus jonquilla",
+    "https://api.gbif.org/v1/species/206493622/distributions?limit=200"
+   ],
+   [
+    "Arctander (1960), Perfume and Flavor Materials of Natural Origin: Jonquil Absolute",
+    "https://arctanderonline.com/material/ARC-0239"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/jonquil.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Narcissus jonquilla",
+   "part": "الزهر",
+   "origin": "البرتغال وإسبانيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "hyacinth",
   "t": "الهياسنت",
   "lat": "Hyacinth",
@@ -3773,6 +4099,32 @@
   }
  },
  {
+  "id": "cedar-himalayan",
+  "t": "خشب أرز الهيمالايا",
+  "lat": "Himalayan Cedar",
+  "d": "شجرة صنوبرية من جبال الهيمالايا الغربية اسمها الديودار، يتقطر من خشبها وجذورها زيت خشبي حلو.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Cedrus deodara",
+    "https://api.gbif.org/v1/species/207487279/distributions?limit=100"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cedarwood Oil, Himalaya",
+    "https://arctanderonline.com/material/ARC-0092"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedar-himalayan.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedrus deodara",
+   "part": "الخشب والجذور",
+   "origin": "الهيمالايا الغربية",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "javanol",
   "t": "الجافانول",
   "lat": "Javanol",
@@ -3933,6 +4285,32 @@
   }
  },
  {
+  "id": "cedryl-acetate",
+  "t": "أسيتات السيدريل",
+  "lat": "Cedryl acetate",
+  "d": "مادة خشبية تنصنع من السيدرول، وريحتها أرز خفيف وفيتيفر.",
+  "src": [
+   [
+    "IFF (the maker): Cedryl Acetate",
+    "https://www.iff.com/scent/ingredients-compendium/cedryl-acetate/"
+   ],
+   [
+    "Sesquiterpenes in the perfumery industry (1974), Journal of the Society of Cosmetic Chemists 25, p. 221-223",
+    "https://library.scconline.org/v025n04/62"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cedryl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Cedryl acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "guaiac",
   "t": "خشب الغاياك",
   "lat": "Guaiac wood",
@@ -3954,6 +4332,32 @@
    "sci": "Bulnesia sarmientoi",
    "part": "خشب القلب",
    "origin": "الأرجنتين وباراغواي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "palo-santo",
+  "t": "البالو سانتو",
+  "lat": "Palo santo",
+  "d": "شجرة من عايلة اللبان تنبت من المكسيك إلى بيرو، يتقطر من خشبها زيت حلو وبلسمي.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Bursera graveolens",
+    "https://powo.science.kew.org/taxon/127138-1"
+   ],
+   [
+    "Yukawa et al. (2004), eudesmane sesquiterpenoids from Bursera graveolens, Journal of Oleo Science 53",
+    "https://www.jstage.jst.go.jp/article/jos/53/7/53_7_343/_pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/palo-santo.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Bursera graveolens",
+   "part": "قلب الخشب",
+   "origin": "من المكسيك إلى بيرو",
    "steps": [],
    "src": []
   }
@@ -4041,6 +4445,36 @@
   }
  },
  {
+  "id": "hinoki",
+  "t": "الهينوكي",
+  "lat": "Hinoki",
+  "d": "زيت يتقطّر من خشب شجرة يابانية من عايلة السرو. ريحته خشب ناشف ناعم، وفيه لمحة عشب وليمون.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Chamaecyparis obtusa",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261845-1"
+   ],
+   [
+    "THREE Holistic Research Center (Japanese cosmetics house, reviewed by Yamamoto Perfumery): Hinoki",
+    "https://hrc.threecosmetics.com/en/?p=918"
+   ],
+   [
+    "Eden Botanicals (seller): Hinoki Wood EO",
+    "https://www.edenbotanicals.com/hinoki-wood.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hinoki.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Chamaecyparis obtusa",
+   "part": "الخشب",
+   "origin": "اليابان وتايوان",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "patchouli",
   "t": "الباتشولي",
   "lat": "Patchouli",
@@ -4061,6 +4495,32 @@
    "steps": [],
    "src": [],
    "ep": "https://www.youtube.com/watch?v=3UZmayUULsQ"
+  }
+ },
+ {
+  "id": "gurjun",
+  "t": "بلسم الغورجون",
+  "lat": "Gurjun balsam",
+  "d": "راتنج زيتي من جذوع شجر استوائي، زيته خشبي هادي، ومعروف إنه ينخلط في زيوت أغلى منه.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Dipterocarpus turbinatus",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320776-1"
+   ],
+   [
+    "Arctander (1960): Gurjun Balsam Oil",
+    "https://arctanderonline.com/material/ARC-0211"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/gurjun.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Dipterocarpus turbinatus",
+   "part": "الراتنج اللي يطلع من الجذع",
+   "origin": "من شرق الهند إلى الهند الصينية",
+   "steps": [],
+   "src": []
   }
  },
  {
@@ -5151,6 +5611,32 @@
   }
  },
  {
+  "id": "mate",
+  "t": "المتة",
+  "lat": "Mate",
+  "d": "ورق شجرة من أمريكا الجنوبية من عايلة البهشية، يطلع منه مُطلَق ريحته شاهي وتوباكو.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ilex paraguariensis",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315555-2"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Maté",
+    "https://arctanderonline.com/material/ARC-0312"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/mate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ilex paraguariensis",
+   "part": "الورق",
+   "origin": "البرازيل وباراغواي وشمال شرق الأرجنتين وأوروغواي",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "basil",
   "t": "الريحان",
   "lat": "Basil",
@@ -5535,6 +6021,36 @@
   }
  },
  {
+  "id": "allyl-amyl-glycolate",
+  "t": "أليل أميل جليكولات",
+  "lat": "Allyl amyl glycolate",
+  "d": "مادة مصنّعة ريحتها أناناس معلّب، فيها خضرة ولمعة معدن.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Allyl (3-methylbutoxy)acetate",
+    "https://www.scentree.co/en/Allyl_(3-methylbutoxy)acetate.html"
+   ],
+   [
+    "Michael Zviely (2012), Allyl Fragrance and Flavor Ingredients, Perfumer & Flavorist 37",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/08/pf.PF_37_08_056_04.pdf"
+   ],
+   [
+    "Matvey Yudov (2020), Cool Water EdT vs Cool Water Intense, Fragrantica",
+    "https://www.fragrantica.com/news/Sometimes-They-Come-Back-Davidoff-Cool-Water-EdT-vs-Davidoff-Cool-Water-Intense-EdP-14480.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/allyl-amyl-glycolate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "prop-2-enyl 2-(3-methylbutoxy)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "elemi",
   "t": "الإيليمي",
   "lat": "Elemi",
@@ -5810,6 +6326,58 @@
    "sci": "Pinus sylvestris",
    "part": "الأغصان والإبر",
    "origin": "من أوروبا إلى أقصى شرق روسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "fir-siberian",
+  "t": "التنوب السيبيري",
+  "lat": "Siberian fir",
+  "d": "شجرة من عايلة الصنوبر تنبت في غابات روسيا الباردة، يتقطّر من إبرها زيت ريحته غابة منعشة.",
+  "src": [
+   [
+    "Kew, World Checklist of Vascular Plants (on GBIF): Abies sibirica",
+    "https://api.gbif.org/v1/species?datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2&name=Abies%20sibirica"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Siberian Fir Needle Oil",
+    "https://arctanderonline.com/material/ARC-0184"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/fir-siberian.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Abies sibirica",
+   "part": "الإبر والأغصان الصغيرة",
+   "origin": "شرق أوروبا وروسيا وغرب الصين",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "spruce-black",
+  "t": "الراتينجية السوداء",
+  "lat": "Black spruce",
+  "d": "شجرة صنوبرية من شمال أمريكا الشمالية، يتقطر من إبرها زيت خشبي فيه حمضية وبهار.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Picea mariana",
+    "https://powo.science.kew.org/taxon/195883-2"
+   ],
+   [
+    "ScenTree (perfumery database): Black spruce oil",
+    "https://www.scentree.co/en/Black_spruce_oil.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/spruce-black.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Picea mariana",
+   "part": "الإبر والأغصان",
+   "origin": "شمال أمريكا الشمالية",
    "steps": [],
    "src": []
   }
@@ -6294,6 +6862,70 @@
    "sci": "Viola odorata",
    "part": "الورق",
    "origin": "من أوروبا إلى إيران وشمال غرب أفريقيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hexenol-cis-3",
+  "t": "سيس-3-هكسينول",
+  "lat": "cis-3-Hexenol",
+  "d": "كحول الأوراق: مادة ريحتها عشب توّه مقصوص، النبات يطلّعها إذا انجرح، وتعطي العطر افتتاحية خضرا.",
+  "src": [
+   [
+    "ScenTree (perfumery database): (Z)-3-Hexenol",
+    "https://www.scentree.co/en/(Z)-3-Hexenol.html"
+   ],
+   [
+    "Nagasawa (1962), Chemical Studies on Mentha IV, Bulletin of Shimane University",
+    "https://ir.lib.shimane-u.ac.jp/4904/files/5556"
+   ],
+   [
+    "Cotton (2005), hexenal and the smell of green grass, Molecule of the Month, University of Bristol",
+    "https://www.chm.bris.ac.uk/motm/hexenal/hexenal%20-%20Molecule%20of%20the%20Month%20-%20March%202005.pdf"
+   ],
+   [
+    "McRae et al. (2012), OR2J3 and the ability to smell cis-3-hexen-1-ol, Chemical Senses",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408771/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hexenol-cis-3.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(Z)-Hex-3-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "triplal",
+  "t": "التريبلال",
+  "lat": "Triplal",
+  "d": "مادة مصنّعة ريحتها عشب توّه مقصوص وفيها لمعة معدن.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Triplal",
+    "https://www.scentree.co/en/Triplal%C2%AE.html"
+   ],
+   [
+    "Plailly et al. (2012), odor imagery in perfumers, Human Brain Mapping",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6870234/"
+   ],
+   [
+    "Givaudan (manufacturer): Cyclal C, its name for the same material",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/cyclal-c"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/triplal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2,4-dimethylcyclohex-3-ene-1-carbaldehyde",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

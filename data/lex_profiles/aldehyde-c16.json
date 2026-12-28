@@ -1,0 +1,107 @@
+{
+ "id": "aldehyde-c16",
+ "src": [
+  [
+   "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 1306 and entry 1573",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "ScenTree (perfumery database): Aldehyde C-16",
+   "https://www.scentree.co/en/Aldehyde_C-16.html"
+  ],
+  [
+   "Première Peau (perfume house), glossary: Aldehyde C-16",
+   "https://premierepeau.com/pages/glossary-terms/aldehyde-c-16-strawberry"
+  ],
+  [
+   "The Good Scents Company: strawberry glycidate 1",
+   "https://www.thegoodscentscompany.com/data/rw1001601.html"
+  ],
+  [
+   "PerfumersWorld (seller): Aldehyde C-16",
+   "https://www.perfumersworld.com/view.php?pro_id=4FC00176"
+  ],
+  [
+   "Matvey Yudov (chemist and perfumer), Fragrantica: Strawberry in Life and Perfume",
+   "https://www.fragrantica.com/news/Strawberry-in-Life-and-Perfume-18501.html"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Aldehyde C-16",
+   "https://shop.perfumersapprentice.com/p-5995-aldehyde-c-16-strawberry-so-called.aspx"
+  ],
+  [
+   "Vigon (seller): Aldehyde C-16",
+   "https://www.vigon.com/product/aldehyde-c-16-ethyl-methyl-phenyl-glycidate/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "يثبت، بس المصادر ما تتفق كم. موقع Good Scents يكتب 241 ساعة للمادة بدون تخفيف، يعني حول 10 أيام. [4] ومتجر PerfumersWorld يكتب 23 ساعة على ورقة الشم، وما يذكر التخفيف. [5]",
+  "It lasts, but sources do not agree on how long. The Good Scents site gives 241 hours for the undiluted material, about 10 days. [4] The shop PerfumersWorld gives 23 hours on a smelling strip, and does not state a dilution. [5]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الألدهيد C-16 (ألدهيد الفراولة)",
+    "Aldehyde C-16 (strawberry aldehyde)"
+   ],
+   "f": "C12H14O3",
+   "smiles": "CCOC(=O)C1C(O1)(C)c1ccccc1",
+   "d": [
+    "ريحته حلوة وفاكهية ودافية، مثل الحلاوة وشراب الفراولة، حسب أركتاندر. [1] ودار Première Peau تقول إنه بعد ساعات تبان فيه لمسة زهر، وبعد أيام عسل وشي دهني. [3] وصانع العطور جان كلود إلينا يشوفه أقرب للتفاح من الفراولة، على ما ينقل عنه موقع Fragrantica. [6]",
+    "It smells sweet, fruity and warm, like candy and strawberry syrup, says Arctander. [1] The perfume house Première Peau says a floral touch shows after a few hours, and honey with something fatty after a few days. [3] The perfumer Jean-Claude Ellena finds it closer to apple than strawberry, reports the site Fragrantica. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,78.5 L 49.7,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 49.7,101.3 L 76.7,92.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 87.8,95.4 L 107.9,113.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 105.7,111.3 L 99.8,140.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 110.7,112.3 L 104.8,141.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 107.9,113.2 L 140.5,102.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 140.5,102.4 L 174.1,109.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 174.1,109.3 L 165.3,82.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 174.1,109.3 L 173.2,143.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 174.1,109.3 L 208.1,104.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 208.1,104.2 L 229.4,131.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 214.0,103.4 L 231.6,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 229.4,131.1 L 263.4,126.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 263.4,126.1 L 276.0,94.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 259.7,121.4 L 270.1,95.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 276.0,94.2 L 254.7,67.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 254.7,67.3 L 220.7,72.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 252.5,72.8 L 224.4,77.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-7 atom-5' d='M 157.8,82.9 L 140.5,102.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-14 atom-9' d='M 220.7,72.3 L 208.1,104.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 48.4,100.2 L 49.7,101.3 L 51.0,100.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.9,112.3 L 107.9,113.2 L 109.6,112.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 228.4,129.8 L 229.4,131.1 L 231.1,130.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 261.7,126.3 L 263.4,126.1 L 264.0,124.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.4,95.8 L 276.0,94.2 L 274.9,92.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 255.7,68.6 L 254.7,67.3 L 253.0,67.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 222.4,72.1 L 220.7,72.3 L 220.1,73.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 77.8 90.5\nQ 77.8 88.1, 78.9 86.8\nQ 80.1 85.5, 82.2 85.5\nQ 84.4 85.5, 85.6 86.8\nQ 86.7 88.1, 86.7 90.5\nQ 86.7 92.8, 85.5 94.2\nQ 84.4 95.5, 82.2 95.5\nQ 80.1 95.5, 78.9 94.2\nQ 77.8 92.8, 77.8 90.5\nM 82.2 94.4\nQ 83.7 94.4, 84.5 93.4\nQ 85.3 92.4, 85.3 90.5\nQ 85.3 88.6, 84.5 87.6\nQ 83.7 86.6, 82.2 86.6\nQ 80.8 86.6, 80.0 87.6\nQ 79.2 88.5, 79.2 90.5\nQ 79.2 92.4, 80.0 93.4\nQ 80.8 94.4, 82.2 94.4\n' fill='currentColor'/>\n<path class='atom-4' d='M 96.6 146.9\nQ 96.6 144.5, 97.7 143.2\nQ 98.9 141.9, 101.0 141.9\nQ 103.2 141.9, 104.4 143.2\nQ 105.5 144.5, 105.5 146.9\nQ 105.5 149.2, 104.3 150.6\nQ 103.2 151.9, 101.0 151.9\nQ 98.9 151.9, 97.7 150.6\nQ 96.6 149.3, 96.6 146.9\nM 101.0 150.8\nQ 102.5 150.8, 103.3 149.8\nQ 104.1 148.8, 104.1 146.9\nQ 104.1 145.0, 103.3 144.0\nQ 102.5 143.0, 101.0 143.0\nQ 99.6 143.0, 98.7 144.0\nQ 98.0 145.0, 98.0 146.9\nQ 98.0 148.8, 98.7 149.8\nQ 99.6 150.8, 101.0 150.8\n' fill='currentColor'/>\n<path class='atom-7' d='M 158.8 76.7\nQ 158.8 74.4, 160.0 73.1\nQ 161.1 71.8, 163.3 71.8\nQ 165.4 71.8, 166.6 73.1\nQ 167.7 74.4, 167.7 76.7\nQ 167.7 79.1, 166.6 80.4\nQ 165.4 81.8, 163.3 81.8\nQ 161.1 81.8, 160.0 80.4\nQ 158.8 79.1, 158.8 76.7\nM 163.3 80.7\nQ 164.8 80.7, 165.6 79.7\nQ 166.4 78.7, 166.4 76.7\nQ 166.4 74.8, 165.6 73.9\nQ 164.8 72.9, 163.3 72.9\nQ 161.8 72.9, 161.0 73.8\nQ 160.2 74.8, 160.2 76.7\nQ 160.2 78.7, 161.0 79.7\nQ 161.8 80.7, 163.3 80.7\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المادة اللي تنباع خليط من 4 أشكال لنفس الجزيء، ولكل شكل ريحته، ومع بعض يعطون الريحة المعروفة. [2]",
+  "The material on sale is a mix of 4 forms of the same molecule. Each has its own smell, and together they give the familiar one. [2]"
+ ],
+ "price": {
+  "fig": "$95 / $264",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Perfumer's Apprentice",
+   "Vigon"
+  ],
+  "basis": [
+   "هذا سعر المادة المركّزة لصنّاع العطور، مو سعر عطر. عبوة كيلو من متجرين يبيعون بالدولار الأمريكي، وما يذكرون الضريبة. وفي Vigon ينزل سعر الكيلو كثير مع الكميات الأكبر. [7][8]",
+   "This is the price of the concentrated material for perfumers, not of a perfume: a 1 kg pack from two shops selling in US dollars, neither of which states the tax. At Vigon the price per kilo falls sharply for larger quantities. [7][8]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل، مو عن الأكل. المادة المركّزة، قبل ما تتخفف في العطر، ممكن تسبب حساسية في الجلد [2] وتهيّج العين. [4]\nحساسية الجلد من موقع ScenTree، [2] وتهيّج العين من موقع Good Scents. [4]\nوهي سامة للكائنات اللي في الموية وضررها يطوّل، حسب ScenTree [2] والمورّد Vigon. وVigon ما يذكر الحساسية بين أخطارها، بس ينصح بالقفازات. [8]\nما لقينا لهالمادة معيار في التعديل 51 من معايير IFRA، [9] ولا لقيناها في رسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026. [10]\nوما لقيناها في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [11]\nوما لقيناها في قائمة المواد المقيّدة [12] ولا المحظورة [13] عند هيئة الغذاء والدواء السعودية، بس فيه صفحتين من قائمة المحظورة ما انفتحت معنا.",
+  "These lines concern perfume and cosmetics, not food. The concentrated material, before it is diluted in a perfume, may cause a skin allergy [2] and irritate eyes. [4]\nThe skin allergy is stated by ScenTree, [2] and the eye irritation by the Good Scents site. [4]\nIt is toxic to aquatic life, with long-lasting effects, say ScenTree [2] and the supplier Vigon. Vigon does not list skin allergy among its hazards, but does advise gloves. [8]\nWe found no standard for this material in the 51st Amendment of the IFRA Standards, [9] nor is it in IFRA's letter on the 52nd, dated 31 August 2026. [10]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [11]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [12] or of prohibited ones [13], though two pages of the prohibited list would not open for us."
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "palo-santo",
+ "src": [
+  [
+   "Première Peau (perfume house): Palo Santo, glossary",
+   "https://premierepeau.com/pages/glossary-terms/palo-santo"
+  ],
+  [
+   "Yukawa et al. (2004), eudesmane sesquiterpenoids from Bursera graveolens, Journal of Oleo Science 53",
+   "https://www.jstage.jst.go.jp/article/jos/53/7/53_7_343/_pdf"
+  ],
+  [
+   "Yukawa and Iwabuchi (2003), terpenoids from Bursera graveolens, Journal of Oleo Science 52 (Japanese)",
+   "https://www.jstage.jst.go.jp/article/jos/52/9/52_9_483/_pdf"
+  ],
+  [
+   "Puescas Chully et al. (2026), natural formation of dry wood in Bursera graveolens, Manglar 23 (Spanish)",
+   "https://revistas.untumbes.edu.pe/index.php/manglar/es/article/download/999/1507/7929"
+  ],
+  [
+   "Eden Botanicals (supplier): Palo Santo essential oil",
+   "https://edenbotanicals.com/palo-santo.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت الخشب المقطّر بالبخار من Bursera graveolens",
+  "Steam-distilled wood oil of Bursera graveolens"
+ ],
+ "layers": {
+  "top": [
+   "يبدأ بحمضيات ولمسة نعناع، حسب دار العطور Première Peau. [1]",
+   "It opens with citrus and a touch of mint, according to the perfume house Première Peau. [1]"
+  ],
+  "heart": [
+   "بعد كم ساعة يصير فاكهي وبلسمي، يعني فيه حلاوة دافية، ومعه بهار خفيف. وهنا ريحته تذكّر شوي باللبان. [1]",
+   "After a few hours it turns fruity and balsamic, a warm sweetness, with a soft spice. At this stage it recalls frankincense a little. [1]"
+  ],
+  "base": [
+   "بعد أيام يبقى منه خشب حلو. [1]",
+   "After a few days, what is left is a sweet wood. [1]"
+  ]
+ },
+ "lasting": [
+  "أكثر من 24 ساعة حسب Première Peau، وما ذكرت كيف قاستها. [1]",
+  "Over 24 hours according to Première Peau, which does not say how it was measured. [1]"
+ ],
+ "part": {
+  "t": [
+   "قلب الخشب",
+   "The heartwood"
+  ],
+  "d": [
+   "الزيت يتركز في قلب الشجرة الميتة، وهو خشب أصفر قاسي. [4]",
+   "The oil is concentrated in the heart of the dead tree, a hard yellow wood. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "المنثوفوران",
+    "Menthofuran"
+   ],
+   "f": "C10H14O",
+   "smiles": "Cc1coc2c1CCC(C)C2",
+   "d": [
+    "ريحته نعناع فيه كتمة، وتلقاه كذلك في زيت النعناع الفلفلي. [5] وله دور كبير في ريحة الخشب. [2]",
+    "It smells minty and musty, and peppermint oil has it too. [5] It plays a large part in the wood's scent. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 267.3,49.6 L 234.9,89.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 234.9,89.0 L 247.7,138.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 228.9,96.3 L 238.9,134.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 247.7,138.3 L 213.0,160.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 196.3,158.9 L 165.3,133.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 165.3,133.3 L 184.0,85.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 174.5,130.9 L 189.1,93.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 184.0,85.8 L 152.2,45.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 152.2,45.9 L 101.8,53.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 101.8,53.5 L 83.1,100.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 83.1,100.9 L 32.7,108.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 83.1,100.9 L 114.9,140.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-5 atom-1' d='M 184.0,85.8 L 234.9,89.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-4' d='M 114.9,140.8 L 165.3,133.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 247.0,135.9 L 247.7,138.3 L 245.9,139.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 153.8,47.9 L 152.2,45.9 L 149.7,46.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 104.3,53.1 L 101.8,53.5 L 100.9,55.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 113.3,138.8 L 114.9,140.8 L 117.4,140.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 198.0 165.8\nQ 198.0 162.3, 199.7 160.4\nQ 201.5 158.4, 204.7 158.4\nQ 207.9 158.4, 209.6 160.4\nQ 211.3 162.3, 211.3 165.8\nQ 211.3 169.3, 209.6 171.3\nQ 207.8 173.3, 204.7 173.3\nQ 201.5 173.3, 199.7 171.3\nQ 198.0 169.3, 198.0 165.8\nM 204.7 171.6\nQ 206.9 171.6, 208.0 170.2\nQ 209.2 168.7, 209.2 165.8\nQ 209.2 162.9, 208.0 161.5\nQ 206.9 160.1, 204.7 160.1\nQ 202.5 160.1, 201.2 161.5\nQ 200.1 162.9, 200.1 165.8\nQ 200.1 168.7, 201.2 170.2\nQ 202.5 171.6, 204.7 171.6\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "الكارفون",
+    "Carvone"
+   ],
+   "f": "C10H14O",
+   "smiles": "CC1=CCC(CC1=O)C(C)=C",
+   "d": [
+    "من أكثر المواد الموجودة في خلاصة الخشب، ومن اللي يصنعون ريحته. [2]",
+    "Among the most plentiful compounds in the wood extract, and it also plays a large part in the scent. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 33.3,144.3 L 83.7,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 83.7,136.9 L 115.3,177.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 92.5,135.7 L 118.6,168.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 115.3,177.0 L 165.8,169.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 165.8,169.6 L 184.7,122.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 184.7,122.2 L 153.0,82.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 153.0,82.2 L 102.6,89.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 106.9,88.9 L 81.2,56.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 100.9,93.7 L 75.2,61.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 184.7,122.2 L 235.1,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 235.1,114.8 L 266.7,154.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 237.9,118.3 L 257.5,68.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 230.7,115.5 L 250.4,66.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-1' d='M 102.6,89.6 L 83.7,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 113.8,175.0 L 115.3,177.0 L 117.9,176.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.3,170.0 L 165.8,169.6 L 166.8,167.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 154.6,84.2 L 153.0,82.2 L 150.5,82.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.1,89.2 L 102.6,89.6 L 101.6,91.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 232.6,115.2 L 235.1,114.8 L 236.7,116.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-7' d='M 64.3 49.6\nQ 64.3 46.1, 66.0 44.2\nQ 67.8 42.2, 71.0 42.2\nQ 74.2 42.2, 75.9 44.2\nQ 77.6 46.1, 77.6 49.6\nQ 77.6 53.1, 75.9 55.1\nQ 74.1 57.1, 71.0 57.1\nQ 67.8 57.1, 66.0 55.1\nQ 64.3 53.1, 64.3 49.6\nM 71.0 55.4\nQ 73.2 55.4, 74.3 54.0\nQ 75.5 52.5, 75.5 49.6\nQ 75.5 46.7, 74.3 45.3\nQ 73.2 43.9, 71.0 43.9\nQ 68.8 43.9, 67.5 45.3\nQ 66.4 46.7, 66.4 49.6\nQ 66.4 52.5, 67.5 54.0\nQ 68.8 55.4, 71.0 55.4\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "المينتلاكتون",
+    "Mintlactone"
+   ],
+   "f": "C10H14O2",
+   "smiles": "CC1CCC2=C(C)C(=O)OC2C1",
+   "d": [
+    "هو اللي من جهة الحلاوة: ريحته حلوة وبلسمية، [3] ويبان بوضوح في ريحة الخشب. [2]",
+    "This one is on the sweet side: it smells sweet and balsamic, [3] and it shows clearly in the wood's scent. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,131.0 L 230.7,118.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 230.7,118.1 L 219.3,72.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 219.3,72.5 L 174.0,59.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 174.0,59.6 L 140.2,92.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 140.2,92.3 L 93.3,89.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 134.6,99.0 L 97.9,96.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 93.3,89.1 L 68.3,49.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 93.3,89.1 L 75.7,132.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 77.4,128.8 L 36.9,138.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 79.1,135.6 L 38.6,145.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 75.7,132.8 L 104.2,156.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 119.5,158.2 L 151.7,138.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 151.7,138.0 L 197.0,150.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-1' d='M 197.0,150.8 L 230.7,118.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-10 atom-4' d='M 151.7,138.0 L 140.2,92.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 219.8,74.7 L 219.3,72.5 L 217.0,71.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 176.3,60.2 L 174.0,59.6 L 172.3,61.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 76.6,130.6 L 75.7,132.8 L 77.2,134.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 194.7,150.2 L 197.0,150.8 L 198.7,149.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 24.0 144.3\nQ 24.0 141.1, 25.6 139.3\nQ 27.2 137.5, 30.1 137.5\nQ 33.1 137.5, 34.7 139.3\nQ 36.2 141.1, 36.2 144.3\nQ 36.2 147.5, 34.6 149.4\nQ 33.0 151.2, 30.1 151.2\nQ 27.2 151.2, 25.6 149.4\nQ 24.0 147.6, 24.0 144.3\nM 30.1 149.7\nQ 32.1 149.7, 33.2 148.4\nQ 34.4 147.0, 34.4 144.3\nQ 34.4 141.7, 33.2 140.4\nQ 32.1 139.0, 30.1 139.0\nQ 28.1 139.0, 27.0 140.4\nQ 25.9 141.7, 25.9 144.3\nQ 25.9 147.0, 27.0 148.4\nQ 28.1 149.7, 30.1 149.7\n' fill='currentColor'/>\n<path class='atom-9' d='M 105.7 163.0\nQ 105.7 159.8, 107.3 158.0\nQ 108.9 156.2, 111.9 156.2\nQ 114.8 156.2, 116.4 158.0\nQ 118.0 159.8, 118.0 163.0\nQ 118.0 166.2, 116.4 168.1\nQ 114.8 169.9, 111.9 169.9\nQ 108.9 169.9, 107.3 168.1\nQ 105.7 166.3, 105.7 163.0\nM 111.9 168.4\nQ 113.9 168.4, 115.0 167.1\nQ 116.1 165.7, 116.1 163.0\nQ 116.1 160.4, 115.0 159.1\nQ 113.9 157.7, 111.9 157.7\nQ 109.8 157.7, 108.7 159.1\nQ 107.6 160.4, 107.6 163.0\nQ 107.6 165.7, 108.7 167.1\nQ 109.8 168.4, 111.9 168.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "اللي انشمّ في الدراسة خلاصة خشب من بيرو، مو الزيت المقطّر، وشمّها شخص واحد. [2]",
+  "What was smelled in the study was an extract of Peruvian wood, not the distilled oil, and one person did the smelling. [2]"
+ ],
+ "price": null,
+ "safety": [
+  "زيت البالو سانتو فيه مواد لها حدود أو شروط في العطور، ويراعيها المصنّع. وهالكلام ما يشمل دخان الأعواد.\nما لقينا زيت البالو سانتو باسمه في معايير IFRA (التعديل 51) [6] ولا في لائحة الاتحاد الأوروبي [7] ولا في القائمة السعودية اللي فتحناها. [8]\nالمينتلاكتون: IFRA تمنع إضافته كمادة عطرية، وتقول إن المصادر الثانية ما يدخل منها إلا آثار بسيطة. [6] وهو موجود في خلاصة الخشب، [3] وما لقينا نسبته في الزيت المقطّر.\nالكارفون: حده 0.59٪ من العطر الجاهز (الفئة 4). والليمونين: له شرط نقاوة. [6]\nالليمونين والتربينيول موجودين في زيت الخشب، [5] والكارفون في خلاصة الخشب. [2] الاتحاد الأوروبي يلزم بكتابة أسماء الثلاثة على الملصق إذا زاد الواحد منهم عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [7]\nالليمونين والتربينيول والكارفون في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. [8]",
+  "Palo santo oil contains fragrance compounds that have limits or conditions in perfume, and it is up to the manufacturer to follow them. This does not cover the smoke of the sticks.\nWe did not find palo santo oil by name in the IFRA Standards (51st Amendment), [6] the EU regulation [7] or the Saudi list we opened. [8]\nMintlactone: IFRA bars adding it as a fragrance ingredient, and says there is nothing beyond traces to count from other sources. [6] It is present in the wood extract; [3] we found no figure for the distilled oil.\nCarvone: limited to 0.59% of the finished perfume (category 4). Limonene: it has a purity rule. [6]\nLimonene and terpineol are found in the wood oil, [5] and carvone in the wood extract. [2] The European Union requires each of the three to be named on the label when above 0.001% in a leave-on product or 0.01% in a rinse-off product. [7]\nLimonene, terpineol and carvone are on the Saudi Food and Drug Authority's list of restricted substances. [8]"
+ ]
+}

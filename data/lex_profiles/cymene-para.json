@@ -1,0 +1,83 @@
+{
+ "id": "cymene-para",
+ "src": [
+  [
+   "Arctander's smell notes on aroma chemicals, in the Pyrfume data archive: para-Cymene",
+   "https://raw.githubusercontent.com/pyrfume/pyrfume-data/main/arctander_1960/behavior_2.csv"
+  ],
+  [
+   "dsm-firmenich (maker): Paracymene Perf",
+   "https://studio.dsm-firmenich.com/product/paracymene-perf-pe-970354"
+  ],
+  [
+   "The Good Scents Company: para-cymene",
+   "https://www.thegoodscentscompany.com/data/rw1032712.html"
+  ],
+  [
+   "Terpenes in Brazilian spices, smell words and thresholds (2026), npj Science of Food",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887069/"
+  ],
+  [
+   "NIST Chemistry WebBook: p-Cymene",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=99-87-6&Units=SI"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: lists of prohibited and restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "European Commission: request to the SCCS on the safety of p-cymene (2026)",
+   "https://health.ec.europa.eu/latest-updates/sccs-request-scientific-opinion-safety-p-cymene-2026-07-30_en"
+  ],
+  [
+   "PubChem: p-Cymene, GHS classification",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/7463"
+  ],
+  [
+   "HSE (UK): Article 37 technical report on p-cymene and the cyclamal group (2026)",
+   "https://www.hse.gov.uk/chemical-classification/assets/docs/mcl-abgc-1096.pdf"
+  ]
+ ],
+ "form": [
+  "سائل صافي ما له لون، من جزيء واحد",
+  "A clear, colourless liquid, a single molecule"
+ ],
+ "layers": null,
+ "lasting": [
+  "قصير: أقل من ساعتين على ورقة الشم (شريط ورق يجربون عليه الريحة) وهو صافي بدون تخفيف، حسب موقع The Good Scents Company. [3] وما لقينا رقم على البشرة.",
+  "Short: under two hours on a smelling strip (the paper strip used to test a smell), undiluted, says The Good Scents Company. [3] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "بارا سيمين",
+    "p-Cymene"
+   ],
+   "f": "C10H14",
+   "smiles": "Cc1ccc(C(C)C)cc1",
+   "d": [
+    "النقي جدًا منه حمضي ومنعش، مثل افتتاحية الليمون والبرغموت، والتجاري العادي يذكّر بالكاز، حسب Arctander، خبير مواد العطور. [1] وشركة dsm-firmenich تشم فيه صنوبر، ومعه زعتر وكافور. [2] وموقع The Good Scents Company ينقل عن الخبير Gerard Mosciano إن ريحته كيميائية حادة وخشبية وتذكّر بالتربنتين، ومعها ليمون متأكسد وتوابل تذكّر بالكمون والأوريغانو والكزبرة. [3] وقاعدة بيانات الروائح Flavornet، حسب ما نقلته دراسة على توابل برازيلية، تعطيه كلمتين: مذيب وبنزين. [4]",
+    "Highly purified, it is citrusy and fresh, like the opening of lemon and bergamot; ordinary commercial grades recall kerosene, says Arctander, an expert on perfume materials. [1] dsm-firmenich smells conifer, with thyme and camphor. [2] The Good Scents Company quotes the expert Gerard Mosciano, who found it harsh and chemical, woody and terpene-like, with an oxidised lemon note and spices recalling cumin, oregano and cilantro. [3] The smell database Flavornet, as quoted in a study of Brazilian spices, gives it two words: solvent and gasoline. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 264.8,109.6 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 213.8,109.6 L 188.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 188.2,65.4 L 137.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 183.8,73.1 L 141.7,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.2,65.4 L 111.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 111.8,109.6 L 60.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 60.8,109.6 L 35.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 60.8,109.6 L 35.3,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 111.8,109.6 L 137.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 120.6,109.6 L 141.7,146.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 137.2,153.8 L 188.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-1' d='M 188.2,153.8 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-1' d='M 183.8,146.1 L 204.9,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 189.5,67.6 L 188.2,65.4 L 185.7,65.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.8,65.4 L 137.2,65.4 L 136.0,67.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.0,151.6 L 137.2,153.8 L 139.8,153.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.7,153.8 L 188.2,153.8 L 189.5,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كلمة «بارا» في اسمه تحدد مكان الأجزاء على حلقة الجزيء. وتأكدنا من شكله في الرسمة من قاعدة بيانات NIST الأمريكية. [5]",
+  "The word \"para\" in its name says where the parts sit on the ring of the molecule. The shape in the drawing was checked against the US NIST database. [5]"
+ ],
+ "price": null,
+ "safety": [
+  "في أوروبا يراجعون سلامة هالمادة في العطور ومستحضرات التجميل، لأن وكالة الكيماويات هناك أوصت بتصنيفها مادة ممكن تضر الخصوبة، ويُشتبه إنها تضر الجنين. [9][11] القرار النهائي ما لقيناه لين ديسمبر 2026، والمراجعة عن العطور والتجميل، مو حكم على الكمون والزعتر في الأكل. [9]\nالتوصية بتصنيفها «سامة للتكاثر» فئة 1B، ورمزها H360Fd. [9] ولو انعتمد التصنيف، الأصل في قانون التجميل الأوروبي إن المادة تنمنع، إلا إذا ثبت استثناء. والشركات تقترح يبقى مسموح إذا جا طبيعي داخل الزيوت، ويكون 0.3٪ بالكثير من العطر الجاهز. ولمنتجات الكبار الثانية نسب أقل. ولمنتجات الأطفال تحت 10 سنين نسب أقل بكثير، منها 0.00005٪ بس لعطورهم. وهذا اقتراح، مو حد معتمد. [9]\nIFRA، الاتحاد الدولي للعطور: ما لقيناه في التعديل 51. [6] الاتحاد الأوروبي: ما لقيناه في لائحة 1223/2009، نسخة 1 مايو 2026، [7] والمفوضية تقول إن اللائحة ما فيها حكم عليه إلى الآن. [9] هيئة الغذاء والدواء السعودية: ما لقيناه في قوائم المحظور والمقيّد حسب قراءتنا في ديسمبر 2026، وما قدرنا نفتح صفحتين من قائمة المحظور. [8]\nالمادة الصافية قبل التخفيف: التصنيف الأوروبي الحالي يقول إنها تشتعل، وسامة إذا استنشق أحد بخارها، وممكن تموّت إذا انبلعت ودخلت مجرى التنفس، وسامة للكائنات المائية وضررها يقعد مدة طويلة. وبعض الشركات بلّغت كذلك إنها تهيّج الجلد والعين. [10]",
+  "Europe is reviewing the safety of this substance in perfume and cosmetics, because the chemicals agency there recommended classifying it as one that may damage fertility and is suspected of harming the unborn child. [9][11] We had found no final decision by December 2026, and the review is about perfume and cosmetics, not a ruling on cumin and thyme in food. [9]\nThe recommendation is \"toxic to reproduction\", category 1B, code H360Fd. [9] If the classification is adopted, EU cosmetics law prohibits the substance by default unless an exemption is established. Companies propose that it stay allowed when it occurs naturally in oils, at no more than 0.3% of the finished perfume. Other adult products get lower levels. Levels for children under 10 are far lower, only 0.00005% for their perfumes. That is a proposal, not an adopted limit. [9]\nIFRA, the International Fragrance Association: not found in the 51st Amendment. [6] European Union: not found in Regulation 1223/2009, version of 1 May 2026, [7] and the Commission says that regulation has no rule on it yet. [9] Saudi Food and Drug Authority: not found in the prohibited and restricted lists as read in December 2026; we could not open two pages of the prohibited list. [8]\nThe pure material before dilution: the current EU classification says it is flammable, toxic if its vapour is inhaled, may be fatal if swallowed and drawn into the airways, and is toxic to aquatic life with lasting effects. Some companies also report that it irritates skin and eyes. [10]"
+ ]
+}

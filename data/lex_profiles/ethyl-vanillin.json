@@ -1,0 +1,71 @@
+{
+ "id": "ethyl-vanillin",
+ "src": [
+  [
+   "ScenTree (perfumery database): Ethyl vanillin",
+   "https://www.scentree.co/en/Ethyl_vanillin.html"
+  ],
+  [
+   "Première Peau (perfume house): Ethylvanillin, glossary",
+   "https://premierepeau.com/pages/glossary-terms/ethylvanillin"
+  ],
+  [
+   "The Good Scents Company: ethyl vanillin",
+   "https://www.thegoodscentscompany.com/data/rw1002652.html"
+  ],
+  [
+   "PerfumersWorld (seller): Ethyl Vanillin",
+   "https://www.perfumersworld.com/view.php?pro_id=1VV00179"
+  ],
+  [
+   "Vigon (seller): Ethyl Vanillin",
+   "https://www.vigon.com/product/ethyl-vanillin/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "بودرة بيضاء من مادة مفردة",
+  "White powder of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "المصادر ما تتفق على مدة ثباته. موقع The Good Scents Company يقول 400 ساعة لمحلول تركيزه 20٪، يعني قرابة 17 يوم. [3] والبائع PerfumersWorld يقول 270 ساعة على ورقة الشم، وهي ورقة يغمسونها في العطر ويشمونها، يعني قرابة 11 يوم. [4] وعلى البشرة ما لقينا رقم.",
+  "Sources do not agree on how long it lasts. The Good Scents Company says 400 hours for a 20% solution, about 17 days. [3] The seller PerfumersWorld says 270 hours on a smelling strip, a paper dipped in the scent, about 11 days. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الإيثيل فانيلين",
+    "Ethyl vanillin"
+   ],
+   "f": "C9H10O3",
+   "smiles": "CCOC1=C(C=CC(=C1)C=O)O",
+   "d": [
+    "ريحته فانيلا حلوة وناعمة، كريمية وفيها كراميل. [3] ومكانه في القاعدة، يعني الجزء اللي يبقى لآخر العطر. [1] ودار العطور Première Peau تقول إن الكراميل يبان بعد كم ساعة، وبعد كم يوم يصير فانيلا حلوة مع الكراميل. [2]",
+    "Sweet, smooth vanilla with cream and caramel. [3] It sits in the base, the part of a perfume that stays to the end. [1] The perfume house Première Peau says the caramel comes through after a few hours, and after a few days you are left with sweet vanilla and caramel. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,180.5 L 232.5,171.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 232.5,171.5 L 221.2,137.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 211.4,127.9 L 175.1,120.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 175.1,120.3 L 161.2,78.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 167.6,118.8 L 156.1,83.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 161.2,78.2 L 117.7,69.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 117.7,69.2 L 88.2,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 120.1,76.5 L 95.7,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 88.2,102.3 L 102.1,144.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 102.1,144.5 L 145.6,153.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 107.2,138.7 L 143.2,146.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 102.1,144.5 L 72.6,177.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 72.6,177.6 L 36.3,170.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 70.2,170.3 L 37.7,163.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-4 atom-11' d='M 161.2,78.2 L 183.6,53.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-8 atom-3' d='M 145.6,153.5 L 175.1,120.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 234.7,172.0 L 232.5,171.5 L 232.0,169.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 119.9,69.6 L 117.7,69.2 L 116.2,70.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 89.6,100.7 L 88.2,102.3 L 88.9,104.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.4,153.0 L 145.6,153.5 L 147.1,151.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 74.0,176.0 L 72.6,177.6 L 70.8,177.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 212.8 129.4\nQ 212.8 126.4, 214.3 124.7\nQ 215.8 123.0, 218.6 123.0\nQ 221.4 123.0, 222.9 124.7\nQ 224.4 126.4, 224.4 129.4\nQ 224.4 132.4, 222.9 134.2\nQ 221.3 135.9, 218.6 135.9\nQ 215.8 135.9, 214.3 134.2\nQ 212.8 132.5, 212.8 129.4\nM 218.6 134.5\nQ 220.5 134.5, 221.5 133.2\nQ 222.6 131.9, 222.6 129.4\nQ 222.6 126.9, 221.5 125.7\nQ 220.5 124.4, 218.6 124.4\nQ 216.7 124.4, 215.6 125.7\nQ 214.6 126.9, 214.6 129.4\nQ 214.6 131.9, 215.6 133.2\nQ 216.7 134.5, 218.6 134.5\n' fill='currentColor'/>\n<path class='atom-10' d='M 24.0 165.4\nQ 24.0 162.4, 25.5 160.7\nQ 27.0 159.0, 29.8 159.0\nQ 32.6 159.0, 34.1 160.7\nQ 35.5 162.4, 35.5 165.4\nQ 35.5 168.4, 34.0 170.2\nQ 32.5 171.9, 29.8 171.9\nQ 27.0 171.9, 25.5 170.2\nQ 24.0 168.5, 24.0 165.4\nM 29.8 170.5\nQ 31.7 170.5, 32.7 169.2\nQ 33.8 167.9, 33.8 165.4\nQ 33.8 162.9, 32.7 161.7\nQ 31.7 160.4, 29.8 160.4\nQ 27.9 160.4, 26.8 161.7\nQ 25.8 162.9, 25.8 165.4\nQ 25.8 167.9, 26.8 169.2\nQ 27.9 170.5, 29.8 170.5\n' fill='currentColor'/>\n<path class='atom-11' d='M 184.9 45.1\nQ 184.9 42.1, 186.4 40.4\nQ 187.9 38.7, 190.7 38.7\nQ 193.5 38.7, 195.0 40.4\nQ 196.5 42.1, 196.5 45.1\nQ 196.5 48.1, 195.0 49.9\nQ 193.5 51.6, 190.7 51.6\nQ 188.0 51.6, 186.4 49.9\nQ 184.9 48.2, 184.9 45.1\nM 190.7 50.2\nQ 192.6 50.2, 193.7 48.9\nQ 194.7 47.6, 194.7 45.1\nQ 194.7 42.6, 193.7 41.4\nQ 192.6 40.1, 190.7 40.1\nQ 188.8 40.1, 187.8 41.4\nQ 186.7 42.6, 186.7 45.1\nQ 186.7 47.6, 187.8 48.9\nQ 188.8 50.2, 190.7 50.2\n' fill='currentColor'/>\n<path class='atom-11' d='M 198.4 38.8\nL 200.2 38.8\nL 200.2 44.2\nL 206.6 44.2\nL 206.6 38.8\nL 208.3 38.8\nL 208.3 51.4\nL 206.6 51.4\nL 206.6 45.6\nL 200.2 45.6\nL 200.2 51.4\nL 198.4 51.4\nL 198.4 38.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كمية قليلة جدًا تكفي عشان تشمه: جزء واحد من كل 10 مليون جزء. [1]",
+  "A tiny amount is enough to smell it: one part in 10 million. [1]"
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن البودرة الصافية اللي يشتغل فيها صانع العطر، مو عن العطر الجاهز ولا الأكل. البودرة تهيّج العين بشكل خطير وتهيّج الجلد، وتضر إذا انبلعت، حسب ScenTree. [1]\nوممكن البودرة تهيّج مجرى التنفس، وضررها على كائنات الموية يطوّل. [1] والبائع Vigon يحذّر بعد من بلعها ومن تهيّج التنفس ومن نفس الضرر. [5]\nما لقينا له معيار باسمه أو برقمه في التعديل 51 من معايير IFRA. [6] وموقع ScenTree يقول نفس الشي. [1]\nوما لقيناه في ملاحق اللائحة الأوروبية لمستحضرات التجميل، [7] ولا في قوائم هيئة الغذاء والدواء السعودية اللي قدرنا نفتحها. [8]",
+  "This is about the pure powder a perfumer handles, not a finished perfume or food. The powder seriously irritates eyes, irritates skin and is harmful if swallowed, says ScenTree. [1]\nThe powder may also irritate the airways, and it does long-lasting harm to aquatic life. [1] The seller Vigon also warns about swallowing it, irritated airways and the same harm. [5]\nWe found no standard under its name or number in the 51st Amendment of the IFRA Standards. [6] The ScenTree site says the same. [1]\nNor did we find it in the annexes of the EU cosmetics regulation, [7] or in the Saudi Food and Drug Authority lists we were able to open. [8]"
+ ]
+}

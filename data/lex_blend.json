@@ -1951,5 +1951,203 @@
    "من الصنوبر أجي، ومني ينصنع الكافور",
    "From pine I come, and camphor from me"
   ]
+ },
+ {
+  "id": "jonquil",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي من نبات ينسجون منه الحصير",
+   "My name comes from a mat-weaving plant"
+  ]
+ },
+ {
+  "id": "cade",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ريحتي نار مخيّم طفت وبقى رمادها",
+   "I smell like a campfire gone out"
+  ]
+ },
+ {
+  "id": "liatris",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "ورقة تفوح إذا نشفت",
+   "A leaf that turns fragrant as it dries"
+  ]
+ },
+ {
+  "id": "hinoki",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشب ياباني، كان قطع شجرته يكلّف الراس",
+   "Cutting this Japanese tree could cost a head"
+  ]
+ },
+ {
+  "id": "cedar-himalayan",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشبي يشيل جامع، وزيتي من جذوري",
+   "Mosque columns from my wood, oil from roots"
+  ]
+ },
+ {
+  "id": "fir-siberian",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "يبيعوني باسم الصنوبر، وأنا مو صنوبر",
+   "Sold as pine, though I am no pine"
+  ]
+ },
+ {
+  "id": "spruce-black",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "بذوري مقفولة بالراتنج، والنار تفتحها بسرعة",
+   "Resin seals my seeds; fire frees them fast"
+  ]
+ },
+ {
+  "id": "gurjun",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "زيت خشبي هادي، يتخفى داخل زيت الباتشولي",
+   "A quiet woody oil that hides in patchouli"
+  ]
+ },
+ {
+  "id": "palo-santo",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ياكل النمل الأبيض قشرتي ويبقى قلبي العطري",
+   "Termites eat my bark; my scented heart remains"
+  ]
+ },
+ {
+  "id": "mate",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أعطي الزهور خضرة هادية، وأنا ورق تشربونه",
+   "Calm green in bouquets; you drink my leaves"
+  ]
+ },
+ {
+  "id": "cedryl-acetate",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بلورات بيضا، وبدايتي زيت خشب",
+   "White crystals that begin in a wood oil"
+  ]
+ },
+ {
+  "id": "aldehyde-c10",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "فيه بعوضة تعرفك من ريحتي",
+   "One mosquito knows you by my smell"
+  ]
+ },
+ {
+  "id": "aldehyde-c11-undecylenic",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "بدايتي زيت الخروع، وآخرتي صابون ريحته زينة",
+   "I start as castor oil, end in soap"
+  ]
+ },
+ {
+  "id": "aldehyde-c12-lauric",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "في زيت الحزاء وفي شانيل رقم 5",
+   "In desert haza and in Chanel No. 5"
+  ]
+ },
+ {
+  "id": "aldehyde-c14",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "اسمي ألدهيد، وأنا مو ألدهيد",
+   "They call me an aldehyde; I am not"
+  ]
+ },
+ {
+  "id": "aldehyde-c16",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي ألدهيد وأنا مو ألدهيد، وريحتي حلاوة حمرا",
+   "Called an aldehyde but not one; red candy"
+  ]
+ },
+ {
+  "id": "aldehyde-c18",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "يسمّوني ألدهيد وأنا مو ألدهيد",
+   "Called an aldehyde, I am not one"
+  ]
+ },
+ {
+  "id": "ethyl-vanillin",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "قطرات مني في عطر قديم، وطلع شاليمار",
+   "A few drops of me made Shalimar"
+  ]
+ },
+ {
+  "id": "hexenol-cis-3",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "النبات يطلّعني إذا انجرح",
+   "Plants release me when they are wounded"
+  ]
+ },
+ {
+  "id": "triplal",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي عشب ومكينة قص",
+   "I smell of grass and its mower"
+  ]
+ },
+ {
+  "id": "hexenyl-salicylate-cis-3",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "خبير توقع إني بختفي، وللحين أنباع",
+   "An expert foresaw my end; I still sell"
+  ]
+ },
+ {
+  "id": "allyl-amyl-glycolate",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي أناناس، بس من العلبة",
+   "I smell of pineapple, but from the tin"
+  ]
  }
 ]

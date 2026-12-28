@@ -1,0 +1,130 @@
+{
+ "id": "mate",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Maté",
+   "https://arctanderonline.com/material/ARC-0312"
+  ],
+  [
+   "Robertet (perfume materials house): Mate absolute",
+   "https://matieres-premieres.robertet.com/mate-absolute"
+  ],
+  [
+   "IFF-LMR (perfume materials house): Mate Abs 40% TEC",
+   "https://www.iff.com/?p=8881"
+  ],
+  [
+   "Firmenich (perfume materials house): Mate Abs CTX",
+   "https://www.firmenich.com/product/mate-abs-ctx-pe-957218-0"
+  ],
+  [
+   "Biolandes (perfume materials house): mate extracts",
+   "https://biolandes.com/en/mate-extracts-for-perfumery-and-cosmetics/"
+  ],
+  [
+   "Eden Botanicals (seller): Mate Absolute",
+   "https://www.edenbotanicals.com/articles-and-education/mate-absolute--the-aroma-of-green-tea-tobacco-and-sun-dried-hay"
+  ],
+  [
+   "Hermitage Oils (seller): Mate Absolute",
+   "https://hermitageoils.com/product/mate-absolute/"
+  ],
+  [
+   "Márquez et al. (2013), aroma-impact compounds in yerba mate by GC-olfactometry, Food Research International (abstract)",
+   "https://doi.org/10.1016/j.foodres.2013.02.016"
+  ],
+  [
+   "Screening of Volatile Compounds in Mate Tea, Brazilian Chimarrão Type (2021), Separations",
+   "https://www.mdpi.com/2297-8739/8/9/131"
+  ],
+  [
+   "ScenTree (perfumery database): Mate absolute",
+   "https://www.scentree.co/en/Mate_absolute.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المُطلَق المستخلص من الورق",
+  "The absolute extracted from the leaves"
+ ],
+ "layers": {
+  "top": [
+   "يبدأ بريحة شاهي أخضر غنية وغامقة، عند البائع Eden Botanicals. [6] وواحد من مُطلَقات Biolandes أوله شاهي أخضر كذلك. [5]",
+   "It opens on a deep, rich green tea, says the seller Eden Botanicals. [6] One of the absolutes from Biolandes starts on green tea too. [5]"
+  ],
+  "heart": [
+   "بعدها يطلع التوباكو في مُطلَق Biolandes، ويبقى الشاهي واضح معه. [5] وفي مُطلَق Eden معه عشب نشف في الشمس. [6] وشركة IFF تقول إن في الريحة كلها لمسة زهور بودرية. [3]",
+   "Tobacco comes next in the Biolandes absolute, with the tea still clear. [5] In Eden's it comes with sun-dried hay. [6] IFF finds a powdery floral touch in the scent as a whole. [3]"
+  ],
+  "base": [
+   "جلد وخشب بلسمي، يعني قريب من ريحة الراتنج، ومعه دخان خفيف يبقى لين آخر الريحة، عند Eden. [6]",
+   "Leather and a balsamic, resinous wood, with a light smoke that stays to the end, says Eden. [6]"
+  ]
+ },
+ "lasting": [
+  "أكثر من 7 ساعات على ورقة تجربة العطر، عند البائع Hermitage Oils، لنسخة مخففة 50٪. [7] وFirmenich تقول إن ريحته قوية جدًا. [4]",
+  "More than 7 hours on a smelling strip, says the seller Hermitage Oils, for a version diluted to 50%. [7] Firmenich calls the smell very powerful. [4]"
+ ],
+ "part": {
+  "t": [
+   "الورق",
+   "The leaves"
+  ],
+  "d": [
+   "Arctander يقول إن ريحة المُطلَق تشبه ريحة الورق نفسه، والمُطلَق يُستخلص من الورق الناشف. [1] وRobertet تكتب إن الجزء المستخدم هو الورق. [2]",
+   "Arctander says the absolute smells like the leaves themselves, and that it is extracted from the dried leaf. [1] Robertet also gives the leaves as the part used. [2]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "البيتا أيونون",
+    "beta-Ionone"
+   ],
+   "f": "C13H20O",
+   "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "d": [
+    "باحثين فصلوا مواد نوع واحد من المتة بجهاز، وانشمّت مادة مادة. ويرجّحون إن هالمادة وأخواتها، ومعها مواد تطلع لما تتكسّر دهون الورق، لها دور كبير في الريحة. [8] ريحتها بنفسج وتوت عليق وخشب، ويكفي منها أثر بسيط مرة عشان تنشم. [9]",
+    "People smelled the compounds of one brand of mate one by one, after a machine had separated them. The researchers think beta-ionone and its relatives, along with products of fatty-acid breakdown, plays a big part in the aroma. [8] It smells of violet, raspberry and wood, and you can smell even a tiny trace. [9]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 141.8,184.2 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 105.3,153.7 L 113.5,106.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 98.9,148.4 L 105.7,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 113.5,106.7 L 76.9,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 76.9,76.2 L 32.2,92.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 32.2,92.6 L 24.0,139.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 24.0,139.5 L 60.5,170.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-3 atom-7' d='M 76.9,76.2 L 53.0,35.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-3 atom-8' d='M 76.9,76.2 L 113.4,45.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-2 atom-9' d='M 113.5,106.7 L 158.2,90.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 158.2,90.4 L 194.7,120.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 156.8,98.5 L 190.1,126.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 194.7,120.9 L 239.5,104.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 242.6,107.2 L 249.7,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 235.6,106.0 L 242.6,65.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-11 atom-13' d='M 239.5,104.6 L 276.0,135.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-6 atom-1' d='M 60.5,170.0 L 105.3,153.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 34.4,91.7 L 32.2,92.6 L 31.8,94.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.4,137.1 L 24.0,139.5 L 25.8,141.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.7,168.5 L 60.5,170.0 L 62.8,169.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.0,91.2 L 158.2,90.4 L 160.0,91.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 192.9,119.4 L 194.7,120.9 L 197.0,120.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.2,105.4 L 239.5,104.6 L 241.3,106.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 241.5 57.7\nQ 241.5 54.4, 243.1 52.6\nQ 244.7 50.8, 247.6 50.8\nQ 250.6 50.8, 252.2 52.6\nQ 253.8 54.4, 253.8 57.7\nQ 253.8 60.9, 252.2 62.8\nQ 250.6 64.7, 247.6 64.7\nQ 244.7 64.7, 243.1 62.8\nQ 241.5 61.0, 241.5 57.7\nM 247.6 63.1\nQ 249.7 63.1, 250.8 61.8\nQ 251.9 60.4, 251.9 57.7\nQ 251.9 55.0, 250.8 53.7\nQ 249.7 52.3, 247.6 52.3\nQ 245.6 52.3, 244.5 53.7\nQ 243.4 55.0, 243.4 57.7\nQ 243.4 60.4, 244.5 61.8\nQ 245.6 63.1, 247.6 63.1\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "أكثر مادة في زيت قطّره باحثين من متة برازيلية: 18.1٪ في المتوسط. [9] الرقم عن الزيت المقطّر مو عن المُطلَق، ويقيس كميتها، مو قوة ريحتها.",
+    "The most abundant compound in an oil that researchers distilled from Brazilian mate: 18.1% on average. [9] The figure is for the distilled oil, not the absolute, and measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة مثلها على مُطلَق المتة نفسه، والدراستين هنا على ورق المتة اللي ينشرب.",
+  "We found no such study of mate absolute itself; both studies here are on the leaf sold for drinking."
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور والكريمات، مو عن المتة اللي تشربها. والمُطلَق المركّز قابل للاشتعال وضار إذا انبلع، حسب ScenTree. [10]\nما لقينا مُطلَق المتة باسمه ولا برقمه (68916-96-1) في معايير IFRA، التعديل 51، [11] ولا في اللائحة الأوروبية، [12] ولا في قائمتي هيئة الغذاء والدواء السعودية للمقيّد [13] والمحظور، [14] وثلاث صفحات من موقع الهيئة ما انفتحت لنا وقت الفحص.\nوفيه من مسببات الحساسية اللينالول والتربينيول، حسب ScenTree. [10] في الاتحاد الأوروبي لازم ينكتبون على الملصق فوق 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل، [12] وهم في قائمة المواد المقيّدة عند الهيئة. [13] وIFRA لها مواصفة نقاوة للينالول. [11]\nودراسة على متة برازيلية للشرب لقت فيها جيرانيول وداماسكينون وإستراغول، وسافرول في عينة وحدة. [9] الثلاثة الأوائل لهم حد عند IFRA في العطر الجاهز: 4.7٪ للجيرانيول، و0.014٪ للإستراغول، و0.043٪ لمجموع الداماسكينون وأخواته. [11] والسافرول محظور، إلا نسبته العادية في الخلاصات الطبيعية المستخدمة، بشرط ما يزيد عن 100 جزء في المليون في المنتج الجاهز. [12][14] وما لقينا تحليل منشور يقول كم منها في المُطلَق.",
+  "These lines concern perfume and cosmetics, not mate as a drink. ScenTree labels the concentrated absolute as flammable and harmful if swallowed. [10]\nWe did not find mate absolute by name or by number (68916-96-1) in the IFRA Standards, 51st Amendment, [11] in the EU regulation, [12] or in the Saudi Food and Drug Authority's lists of restricted [13] and prohibited substances; [14] three pages of the Authority's lists did not open for us when we checked.\nIts fragrance allergens include linalool and terpineol, according to ScenTree. [10] The EU requires both to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products, [12] and both are on the Saudi restricted list. [13] IFRA sets a purity specification for linalool. [11]\nA study of Brazilian drinking mate found geraniol, damascenone and estragole in it, and safrole in one sample. [9] The first three have an IFRA limit in the finished perfume: 4.7% for geraniol, 0.014% for estragole, and 0.043% for damascenone and its sister compounds added together. [11] Safrole is prohibited, except for its normal content in the natural essences used, provided it does not exceed 100 parts per million in the finished product. [12][14] We found no published analysis of how much of each is in the absolute."
+ ]
+}

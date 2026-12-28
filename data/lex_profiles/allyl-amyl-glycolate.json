@@ -1,0 +1,106 @@
+{
+ "id": "allyl-amyl-glycolate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Allyl (3-methylbutoxy)acetate",
+   "https://www.scentree.co/en/Allyl_(3-methylbutoxy)acetate.html"
+  ],
+  [
+   "The Good Scents Company (trade database): allyl amyl glycolate",
+   "https://www.thegoodscentscompany.com/data/rw1001842.html"
+  ],
+  [
+   "Michael Zviely (2012), Allyl Fragrance and Flavor Ingredients, Perfumer & Flavorist 37",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/08/pf.PF_37_08_056_04.pdf"
+  ],
+  [
+   "AromaX (perfume materials blog, 2009): Allyl Amyl Glycolate",
+   "https://aromax-on-line.blogspot.com/2009/05/allyl-amyl-glycolate.html"
+  ],
+  [
+   "Première Peau (perfume house): Allyl Amyl Glycolate, glossary",
+   "https://premierepeau.com/pages/glossary-terms/allyl-amyl-glycolate"
+  ],
+  [
+   "PubChemLite: compound 106729",
+   "https://pubchemlite.lcsb.uni.lu/e/compound/106729"
+  ],
+  [
+   "Vigon (seller): Allyl Amyl Glycolate",
+   "https://www.vigon.com/product/allyl-amyl-glycolate/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of prohibited ingredients",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of restricted substances",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem (US National Library of Medicine): compound 106729, GHS Classification",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/106729"
+  ],
+  [
+   "The Fragrance Foundry (seller): Allyl Amyl Glycolate",
+   "https://thefragrancefoundry.com/products/allyl-amyl-glycolate"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون من مادة مصنّعة",
+  "A colourless liquid, a synthetic material"
+ ],
+ "layers": null,
+ "lasting": [
+  "كم تقعد ريحتها؟ المصادر تختلف كثير. موقع Good Scents يكتب 84 ساعة للمادة الصافية، [2] ودار العطور Première Peau تذكر نفس الرقم. [5] ومدونة AromaX تنقل 6 ساعات عن شركة IFF، و10 ساعات عن PerfumersWorld. [4] وما لقينا رقم على البشرة.",
+  "How long does the smell last? The sources differ widely. Good Scents gives 84 hours for the pure material, [2] and the perfume house Première Peau gives the same figure. [5] The blog AromaX quotes 6 hours from IFF and 10 hours from PerfumersWorld. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أليل أميل جليكولات",
+    "Allyl amyl glycolate"
+   ],
+   "f": "C10H18O3",
+   "smiles": "CC(C)CCOCC(=O)OCC=C",
+   "d": [
+    "فاكهي وأخضر، مثل الفواكه الاستوائية. [1] ومقال في مجلة Perfumer & Flavorist يضيف: خضرة أعشاب وقنة، وفيها تفاح وأناناس. [3] وإذا شمّيتها مركّزة تلقاها حادّة ولاذعة، حسب متجر The Fragrance Foundry، وأناناسها الأخضر يطلع إذا خفّفتها كثير. [13]",
+    "Fruity and green, like tropical fruit. [1] An article in Perfumer & Flavorist adds a green, herbal side with galbanum, plus apple and pineapple. [3] Pure, it is very acrid, says the shop The Fragrance Foundry, and its green pineapple appears once it is heavily diluted. [13]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,99.1 L 48.3,115.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 48.3,115.2 L 46.6,144.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 48.3,115.2 L 74.4,102.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 74.4,102.1 L 98.7,118.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 98.7,118.2 L 120.0,107.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 129.6,108.3 L 149.1,121.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 149.1,121.2 L 175.2,108.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 177.3,109.6 L 178.8,84.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 172.9,109.3 L 174.4,84.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 175.2,108.2 L 194.8,121.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 204.3,121.9 L 225.6,111.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 225.6,111.2 L 249.9,127.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 249.9,127.3 L 276.0,114.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 250.2,122.2 L 274.0,110.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 73.1,102.8 L 74.4,102.1 L 75.6,103.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 97.5,117.4 L 98.7,118.2 L 99.8,117.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 148.2,120.6 L 149.1,121.2 L 150.4,120.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 173.9,108.8 L 175.2,108.2 L 176.2,108.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 224.5,111.7 L 225.6,111.2 L 226.8,112.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.7,126.5 L 249.9,127.3 L 251.2,126.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 121.0 105.2\nQ 121.0 103.2, 122.0 102.1\nQ 123.0 101.0, 124.8 101.0\nQ 126.6 101.0, 127.6 102.1\nQ 128.6 103.2, 128.6 105.2\nQ 128.6 107.2, 127.6 108.3\nQ 126.6 109.5, 124.8 109.5\nQ 123.0 109.5, 122.0 108.3\nQ 121.0 107.2, 121.0 105.2\nM 124.8 108.5\nQ 126.1 108.5, 126.7 107.7\nQ 127.4 106.8, 127.4 105.2\nQ 127.4 103.6, 126.7 102.8\nQ 126.1 101.9, 124.8 101.9\nQ 123.5 101.9, 122.9 102.7\nQ 122.2 103.6, 122.2 105.2\nQ 122.2 106.9, 122.9 107.7\nQ 123.5 108.5, 124.8 108.5\n' fill='currentColor'/>\n<path class='atom-8' d='M 173.2 79.1\nQ 173.2 77.1, 174.1 76.0\nQ 175.1 74.9, 176.9 74.9\nQ 178.8 74.9, 179.8 76.0\nQ 180.7 77.1, 180.7 79.1\nQ 180.7 81.1, 179.7 82.3\nQ 178.7 83.4, 176.9 83.4\nQ 175.1 83.4, 174.1 82.3\nQ 173.2 81.1, 173.2 79.1\nM 176.9 82.5\nQ 178.2 82.5, 178.9 81.6\nQ 179.6 80.8, 179.6 79.1\nQ 179.6 77.5, 178.9 76.7\nQ 178.2 75.8, 176.9 75.8\nQ 175.7 75.8, 175.0 76.7\nQ 174.3 77.5, 174.3 79.1\nQ 174.3 80.8, 175.0 81.6\nQ 175.7 82.5, 176.9 82.5\n' fill='currentColor'/>\n<path class='atom-9' d='M 195.7 124.3\nQ 195.7 122.3, 196.7 121.2\nQ 197.7 120.1, 199.5 120.1\nQ 201.4 120.1, 202.3 121.2\nQ 203.3 122.3, 203.3 124.3\nQ 203.3 126.3, 202.3 127.4\nQ 201.3 128.5, 199.5 128.5\nQ 197.7 128.5, 196.7 127.4\nQ 195.7 126.3, 195.7 124.3\nM 199.5 127.6\nQ 200.8 127.6, 201.5 126.8\nQ 202.2 125.9, 202.2 124.3\nQ 202.2 122.6, 201.5 121.8\nQ 200.8 121.0, 199.5 121.0\nQ 198.3 121.0, 197.6 121.8\nQ 196.9 122.6, 196.9 124.3\nQ 196.9 125.9, 197.6 126.8\nQ 198.3 127.6, 199.5 127.6\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الرسمة للمركّب اللي رقمه 67634-00-8، [6] وبعض الشركات تبيعه خليط من أشكال متقاربة. [2]",
+  "The drawing shows the compound with CAS number 67634-00-8; [6] some companies sell it as a mix of closely related forms. [2]"
+ ],
+ "price": {
+  "fig": "$278",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "basis": [
+   "هذا سعر المادة المصنّعة، عبوة كيلو وحدة من متجر Vigon، بالدولار، وما يذكر الضريبة. واللي ياخذ عبوة 5 كيلو يدفع 88 دولار بس لكل كيلو. [7]",
+   "This is the price of the synthetic material, a single 1 kg pack from Vigon, in US dollars, with no mention of tax. A buyer of the 5 kg pack pays only 88 dollars per kilo. [7]"
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "Vigon"
+  ]
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. لا تحط المادة المركّزة على بشرتك، لأنها تهيّج الجلد وهي صافية. [12] وفي العطر الجاهز، الشرط على نقاوة المادة، وصانع العطر هو اللي يلتزم فيها، مو أنت. [8]\nIFRA (التعديل 51) عندها مواصفة نقاوة لكل المواد اللي من عايلتها (إسترات الأليل): كحول الأليل الحر، وهو بقايا من الصناعة، لازم يكون أقل من 0.1٪ من المادة نفسها، لأنه ممكن يهيّج الجلد بعد وقت. وهذي مواصفة نقاوة، مو حد لكمية المادة في العطر. [8]\nونفس الشرط في لائحة التجميل الأوروبية، نسخة 1 مايو 2026، الملحق الثالث، البند 147. [9]\nوهي مذكورة في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، [11] ونسختنا من القائمة ما فيها نص الشرط. وما لقيناها في قائمة المحظورة، [10] حسب قراءتنا في ديسمبر 2026، وصفحتين منها ما انفتحت لنا.\nعبارات الخطر للمادة الصافية، حسب أغلب الشركات اللي بلّغت عنها: ضارة إذا انبلعت (H302)، وتهيّج الجلد (H315). [12]",
+  "These lines concern perfume and cosmetics. Do not put the concentrated material on your skin: undiluted, it irritates the skin. [12] In a finished perfume the requirement is about how pure the material is, and keeping to it is the perfume maker's job, not yours. [8]\nIFRA (51st Amendment) has a purity specification for all materials of its family (allyl esters): free allyl alcohol, a leftover from production, must be below 0.1% of the material itself, because it may irritate the skin after a delay. This is a purity rule, not a limit on how much of the material a perfume may hold. [8]\nThe same condition is in the EU cosmetics regulation, version of 1 May 2026, Annex III, entry 147. [9]\nIt is named on the Saudi Food and Drug Authority's list of restricted substances; [11] our copy of the list does not hold the text of the condition. We did not find it on the prohibited list, [10] as we read it in December 2026; two of its pages did not open for us.\nHazard statements for the pure material, in most company reports: harmful if swallowed (H302) and causes skin irritation (H315). [12]"
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "cascarilla",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Cascarilla Oil",
+   "https://arctanderonline.com/material/ARC-0084"
+  ],
+  [
+   "The Good Scents Company: croton eluteria bark oil",
+   "https://www.thegoodscentscompany.com/data/es1021531.html"
+  ],
+  [
+   "Fraterworks (seller): Cascarilla Bark Oil",
+   "https://fraterworks.com/products/cascarilla-bark-oil"
+  ],
+  [
+   "William Lewis, An Experimental History of the Materia Medica (18th century): Cascarilla",
+   "https://chestofbooks.com/health/materia-medica-drugs/Experimental-History-Materia-Medica/Cascarilla.html"
+  ],
+  [
+   "Hagedorn and Brown (1991), analysis of cascarilla oil, table at The Good Scents Company",
+   "https://www.thegoodscentscompany.com/gca/gc1440861.html"
+  ],
+  [
+   "Nelixia (supplier): Cascarilla Bark Oil safety data sheet, 2023",
+   "https://shop.perfumersapprentice.com/msds/10072.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "زيت قشر الكاسكاريلا المجفف، مقطّر بالبخار",
+  "Steam-distilled oil of dried cascarilla bark"
+ ],
+ "layers": {
+  "top": [
+   "آركتاندر، خبير المواد العطرية، يقول إن ريحته أول ما تفتحه مو حلوة مرة، لكن قوتها وانتشارها غير عادي. [1]",
+   "Arctander, an expert on perfume materials, finds the opening not quite pleasant, but unusual in its power and its spread. [1]"
+  ],
+  "heart": [
+   "بهار قوي وخشب دافي وشوية فلفل، ويذكّر بجوزة الطيب. هذا وصف آركتاندر للزيت كله. [1] وخبير النكهات موسيانو (Mosciano) لقى فيه كذلك لبان وزنجبيل وقرفة. [2] والبائع Fraterworks يحطه في قلب العطر. [3]",
+   "Strong spice, warm wood and a little pepper, recalling nutmeg: that is Arctander on the oil as a whole. [1] The flavour expert Mosciano also found frankincense, ginger and cinnamon in it. [2] The seller Fraterworks places it in the heart of a perfume. [3]"
+  ],
+  "base": null
+ },
+ "lasting": [
+  "الزيت بدون تخفيف تثبت ريحته 248 ساعة، يعني فوق 10 أيام، حسب قاعدة The Good Scents Company. طريقة القياس مو مذكورة. [2]",
+  "The undiluted oil lasts 248 hours, more than 10 days, according to The Good Scents Company database. How it was measured is not stated. [2]"
+ ],
+ "part": {
+  "t": [
+   "القشر",
+   "The bark"
+  ],
+  "d": [
+   "الريحة في القشر نفسه. أما الطبقة البيضا الخشنة اللي تغطيه من برّا، فما لها ريحة ولا طعم. [4]",
+   "The smell is in the bark itself. The rough white layer that covers it on the outside has neither smell nor taste. [4]"
+  ]
+ },
+ "mols": [
+  {
+   "n": [
+    "بارا سيمين",
+    "p-Cymene"
+   ],
+   "f": "C10H14",
+   "smiles": "Cc1ccc(C(C)C)cc1",
+   "d": [
+    "أكثر مادة في تحليل للزيت من 1991: 9.91٪. [5] الرقم يقيس الكمية، مو قوة الريحة.",
+    "The most abundant compound in a 1991 analysis of the oil: 9.91%. [5] The figure measures quantity, not smell strength."
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 264.8,109.6 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 213.8,109.6 L 188.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 188.2,65.4 L 137.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 183.8,73.1 L 141.7,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 137.2,65.4 L 111.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 111.8,109.6 L 60.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 60.8,109.6 L 35.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 60.8,109.6 L 35.3,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 111.8,109.6 L 137.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 120.6,109.6 L 141.7,146.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 137.2,153.8 L 188.2,153.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-1' d='M 188.2,153.8 L 213.8,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-1' d='M 183.8,146.1 L 204.9,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 189.5,67.6 L 188.2,65.4 L 185.7,65.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 139.8,65.4 L 137.2,65.4 L 136.0,67.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 136.0,151.6 L 137.2,153.8 L 139.8,153.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.7,153.8 L 188.2,153.8 L 189.5,151.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n</svg>\n"
+  },
+  {
+   "n": [
+    "اللينالول",
+    "Linalool"
+   ],
+   "f": "C10H18O",
+   "smiles": "CC(=CCCC(C)(C=C)O)C",
+   "d": [
+    "الثاني في الكمية في نفس التحليل: 5.12٪. [5]",
+    "Second by quantity in the same analysis: 5.12%. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,88.9 L 67.5,108.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 67.5,108.8 L 106.5,81.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 75.0,112.3 L 107.3,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 106.5,81.2 L 150.0,101.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 150.0,101.2 L 189.0,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 189.0,73.5 L 232.5,93.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 232.5,93.5 L 276.0,113.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 232.5,93.5 L 212.5,137.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 212.5,137.0 L 240.2,176.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 220.8,136.2 L 246.1,171.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-5 atom-9' d='M 232.5,93.5 L 248.5,58.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-1 atom-10' d='M 67.5,108.8 L 71.9,156.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 104.6,82.6 L 106.5,81.2 L 108.7,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.8,100.2 L 150.0,101.2 L 152.0,99.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.1,74.9 L 189.0,73.5 L 191.2,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 213.5,134.8 L 212.5,137.0 L 213.9,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 246.3 50.1\nQ 246.3 46.8, 247.9 45.0\nQ 249.5 43.2, 252.5 43.2\nQ 255.5 43.2, 257.1 45.0\nQ 258.7 46.8, 258.7 50.1\nQ 258.7 53.4, 257.1 55.2\nQ 255.5 57.1, 252.5 57.1\nQ 249.5 57.1, 247.9 55.2\nQ 246.3 53.4, 246.3 50.1\nM 252.5 55.6\nQ 254.6 55.6, 255.7 54.2\nQ 256.8 52.8, 256.8 50.1\nQ 256.8 47.4, 255.7 46.1\nQ 254.6 44.7, 252.5 44.7\nQ 250.4 44.7, 249.3 46.0\nQ 248.2 47.4, 248.2 50.1\nQ 248.2 52.8, 249.3 54.2\nQ 250.4 55.6, 252.5 55.6\n' fill='currentColor'/>\n<path class='atom-9' d='M 260.8 43.3\nL 262.7 43.3\nL 262.7 49.1\nL 269.6 49.1\nL 269.6 43.3\nL 271.4 43.3\nL 271.4 56.9\nL 269.6 56.9\nL 269.6 50.6\nL 262.7 50.6\nL 262.7 56.9\nL 260.8 56.9\nL 260.8 43.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ما لقينا دراسة تحدد أي مادة هي اللي تعطي الزيت ريحته، فاخترنا الأكثر كمية. والتحليل نفسه عدّ فوق 100 مادة، وما فيها وحدة وصلت 10٪.",
+  "We found no study that shows which compound gives the oil its smell, so these are the most abundant. The same analysis lists over 100 compounds, and none reaches 10%."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص الزيت المركّز والعطور. نشرة السلامة من المورّد Nelixia تقول إن الزيت المركّز قابل للاشتعال، وممكن يحسّس الجلد، وممكن يقتل إذا انبلع ودخل مجرى التنفس. [6]\nالزيت ما لقيناه باسمه في معايير IFRA، التعديل 51. لكن فيه ميثيل يوجينول، 0.22٪ من الزيت في تحليل 1991، [5] وهالمادة حدها 0.011٪ من العطر الجاهز كله. [7]\nوالاتحاد الأوروبي يحدد نفس المادة بـ0.01٪ في العطر و0.004٪ في ماء التواليت، والحد أقل في الكريمات. ويطلب ذكر مواد ثانية على العبوة، منها اللينالول والبينين والتربينيول والليمونين والبيتا كاريوفيلين، إذا زادت المادة عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [8] وكل هالمواد طلعت في التحليل. [5]\nوكل هالمواد، ومعها الميثيل يوجينول، في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية. والزيت نفسه ما لقيناه فيها. [9]",
+  "These lines concern the concentrated oil and perfumes. The supplier Nelixia's safety sheet says the concentrated oil is flammable, may cause a skin allergy, and may be fatal if swallowed and it enters the airways. [6]\nWe did not find the oil by name in the IFRA Standards, 51st Amendment. It does contain methyl eugenol, 0.22% of the oil in the 1991 analysis, [5] and that compound is limited to 0.011% of the whole finished perfume. [7]\nThe EU limits the same compound to 0.01% in fine fragrance and 0.004% in eau de toilette, with lower limits for creams. It also requires other compounds to be named on the pack, among them linalool, pinene, terpineol, limonene and beta-caryophyllene, when one exceeds 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. [8] All of these appear in the analysis. [5]\nAll of these, and methyl eugenol, are on the Saudi Food and Drug Authority's list of restricted substances. We did not find the oil itself there. [9]"
+ ]
+}

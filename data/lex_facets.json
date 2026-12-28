@@ -5080,6 +5080,471 @@
    "kind": "molecule",
    "alt": "isobornyl acetate iso bornyl acetate isobornylacetate iso-bornyl acetate isobornil acetate isobornyl acetat pichtosin pichtosine isoborneol acetate 2-camphanyl acetate exo-bornyl acetate 125-12-2 أسيتات الإيزوبورنيل أسيتات الأيزوبورنيل اسيتات الايزوبورنيل أسيتات ايزوبورنيل ايزوبورنيل أسيتات إيزوبورنيل أسيتيت بيكتوسين ريحة الصنوبر المصنعة",
    "film": []
+  },
+  "jonquil": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا",
+    "France"
+   ],
+   "kind": "natural",
+   "alt": "jonquil jonquille jonquilla jonquile johnquil narcissus jonquilla rush narcissus rush daffodil common jonquil junquillo junquilho giunchiglia fulya жонкиль النرجس الأسلي نرجس أسلي نرجس اسلي نرجس الأسل نرجس الاسل جونكيل الجونكيل جونكويل جونكيلا جنكيل نرجس أصفر عطري",
+   "film": []
+  },
+  "cade": {
+   "fam": [
+    "smoky",
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا وإسبانيا والمغرب",
+    "France, Spain and Morocco"
+   ],
+   "kind": "natural",
+   "alt": "cade cade oil cade wood rectified cade juniper tar juniper tar oil juniperus oxycedrus oxycedrus prickly juniper cade juniper huile de cade bois de cade genevrier cade genévrier cade cadier miera ginepro rosso crvena kleka qatrane ketrane lketrane gatran oleum cadinum 8013-10-3 90046-02-9 الكاد كاد زيت الكاد زيت كاد قطران العرعر العرعر الشوكي خشب الكاد قطران مغربي",
+   "film": []
+  },
+  "liatris": {
+   "fam": [
+    "herbal",
+    "gourmand"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "جنوب شرق أمريكا",
+    "South-eastern United States"
+   ],
+   "kind": "natural",
+   "alt": "liatris liatrix liatrix absolute liatris absolute deertongue deer tongue deer's tongue deers tongue vanilla leaf vanillaleaf vanilla plant carolina vanilla wild vanilla dog tongue lacinaria trilisa odoratissima carphephorus odoratissimus liatris odoratissima لياتريس اللياتريس لياتريكس ليتريس ورق اللياتريس",
+   "film": []
+  },
+  "hinoki": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "easia"
+   ],
+   "land": [
+    "اليابان",
+    "Japan"
+   ],
+   "kind": "natural",
+   "alt": "hinoki hinoki wood hinoky hinoki cypress japanese cypress chamaecyparis obtusa هينوكي الهينوكي خشب الهينوكي هنوكي السرو الياباني سرو ياباني سرو الهينوكي 檜 桧 ヒノキ ひのき 檜木 91745-97-0",
+   "film": []
+  },
+  "cedar-himalayan": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "sasia"
+   ],
+   "land": [
+    "الهند وباكستان وأفغانستان",
+    "India, Pakistan and Afghanistan"
+   ],
+   "kind": "natural",
+   "alt": "himalayan cedar himalayan cedarwood himalaya cedarwood deodar deodara deodora devdar devadaru cedrus deodara indian cedar देवदार ヒマラヤスギ ديودار الديودار ديودارا أرز الهيمالايا ارز الهيمالايا أرز هيمالايا أرز دوداري ارز دوداري أرز هندي خشب ارز الهملايا 68991-36-6",
+   "film": []
+  },
+  "fir-siberian": {
+   "fam": [
+    "woody",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [],
+   "land": [
+    "روسيا",
+    "Russia"
+   ],
+   "kind": "natural",
+   "alt": "siberian fir fir needle oil siberian abies sibirica siberian pine needle oil pin de siberie sibirische edeltanne pikhta пихта сибирская пихтовое масло تنوب التنوب التنوب السيبيري تنوب سيبيريا التنوب السيبري تنوب سيبيري صنوبر سيبيريا زيت التنوب زيت ابر الصنوبر السيبيري",
+   "film": []
+  },
+  "spruce-black": {
+   "fam": [
+    "woody",
+    "balsamic"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "كندا",
+    "Canada"
+   ],
+   "kind": "natural",
+   "alt": "black spruce blackspruce spruce oil picea mariana picea nigra bog spruce swamp spruce épinette noire epinette noire kara ladin schwarz-fichte نوئل سیاه راتينجية سوداء الراتينجية السوداء راتينجيه سودا بلاك سبروس سبروس اسود التنوب الأسود تنوب اسود تنوب مارياني",
+   "film": []
+  },
+  "gurjun": {
+   "fam": [
+    "woody",
+    "balsamic"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "distil",
+    "raw"
+   ],
+   "reg": [
+    "seasia",
+    "sasia"
+   ],
+   "land": [
+    "إندونيسيا وماليزيا وكمبوديا",
+    "Indonesia, Malaysia and Cambodia"
+   ],
+   "kind": "natural",
+   "alt": "gurjun gurjum gurjon goorjun gurjun balsam gurjum balsam gurjun oil gurgina balsam east indian copaiba dipterocarpus turbinatus yang na cheuteal gurjan غورجون الغورجون بلسم الغورجون بلسم غورجون غرجون الغرجون بلسم الغرجون جورجون جورجن زيت جورجن غورجن يانغ نا",
+   "film": []
+  },
+  "palo-santo": {
+   "fam": [
+    "woody",
+    "balsamic"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "distil"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "الإكوادور وبيرو",
+    "Ecuador and Peru"
+   ],
+   "kind": "natural",
+   "alt": "palo santo palosanto palo santo wood holy wood bursera graveolens elaphrium graveolens パロサント بالو سانتو البالو سانتو بالوسانتو الخشب المقدس خشب مقدس اعواد بالو سانتو",
+   "film": []
+  },
+  "mate": {
+   "fam": [
+    "herbal",
+    "green",
+    "smoky"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "americas"
+   ],
+   "land": [
+    "البرازيل والأرجنتين وباراغواي",
+    "Brazil, Argentina and Paraguay"
+   ],
+   "kind": "natural",
+   "alt": "mate maté yerba mate yerba maté mate absolute erva-mate erva mate ka'a chimarrão chimarrao tereré terere paraguayan tea ilex paraguariensis ilex paraguayensis mata متة المتة مته المته مشروب المتة شاي المتة عشبة المتة يربا ماتي يربا متة شيماراو تيريري بهشية باراغوائية",
+   "film": []
+  },
+  "cedryl-acetate": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "cedryl acetate cedrylacetate cedryl acetat cedrol acetate cedranyl acetate cedryl acetate crystals أسيتات السيدريل اسيتات السيدريل أسيتات سيدريل اسيتات سيدريل سيدريل اسيتات أسيتات السيدرول أسيتات السيدرانيل 77-54-3",
+   "film": []
+  },
+  "aldehyde-c10": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-10 aldehyde c10 c-10 c10 decanal n-decanal decyl aldehyde decylic aldehyde decaldehyde capraldehyde capric aldehyde caprinaldehyde 112-31-2 aldéhyde c-10 décanal デカナール الدهيد ألدهيد الالدهيد الألدهيد سي 10 ديكانال الديكانال ن-ديكانال 1-ديكانال كابرينألدهيد ديسيل ألدهيد ديسيل الدهيد ديكنال ريحة قشر البرتقال",
+   "film": []
+  },
+  "aldehyde-c11-undecylenic": {
+   "fam": [
+    "citrus",
+    "floral"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-11 undecylenic aldehyde c11 undecylenic c11 undecylenic c-11 undecylenic undecylenic aldehyde undecylenal undecenal 10-undecenal undec-10-enal hendecenal aldehyde c11 enic intreleven aldehyde c-11 iso 112-45-8 pekleol ambrolione aldéhyde c-11 undécylénique aldehido 10-undecilenico aldeido undecilenico undecilenic undecylenik ألدهيد C-11 الدهيد c11 الألدهيد C-11 الأنديسيليني أونديسيلينيك اونديسيلينيك انديسيليني أونديسينال 10-أونديسينال اونديسينال ألدهيد أونديسيلين ألدهيد الخروع ريحة صابون ريحة نظافة",
+   "film": []
+  },
+  "aldehyde-c12-lauric": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-12 lauric aldehyde c12 lauric c12 lauric c-12 lauric aldehyde c-12 lauryl lauric aldehyde lauraldehyde lauryl aldehyde laurinaldehyde dodecanal n-dodecanal dodecyl aldehyde aldehyde c12 laurique aldehyde laurique 112-54-9 ألدهيد اللوريك الدهيد اللوريك الدهيد لوريك لورالدهيد ألدهيد اللوريل ألدهيد الدوديسيل دوديكانال الالدهيد c12 اللوري الدهيد c12 لوريك",
+   "film": []
+  },
+  "aldehyde-c14": {
+   "fam": [
+    "fruit",
+    "gourmand"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-14 aldehyde c14 c14 c-14 gamma-undecalactone gamma undecalactone γ-undecalactone undecalactone 4-undecanolide undecan-4-olide 5-heptyloxolan-2-one 104-67-6 peach aldehyde peach lactone peach pure pêche pure abricéine abriceine persicol aldehyd aldehide ウンデカラクトン γ-ウンデカラクトン ألدهيد الدهيد الالدهيد ألدهايد C-14 ألدهيد الخوخ ألدهايد الخوخ لاكتون الخوخ جاما-أنديكالاكتون جاما-أونديكالاكتون غاما أنديكالاكتون خوخ معلب ريحة خوخ",
+   "film": []
+  },
+  "aldehyde-c16": {
+   "fam": [
+    "fruit",
+    "gourmand"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-16 aldehyde c16 aldehyde c 16 c-16 c16 strawberry aldehyde strawberry glycidate strawberry pure ethyl methylphenylglycidate ethyl methyl phenyl glycidate ethyl 3-methyl-3-phenylglycidate empg 77-83-8 fraise fraise pure fraiseol fraisal aldéhyde fraise aldéhyde c-16 aldehide aldehyd strawbery ألدهيد الفراولة الدهيد الفراولة ألدهيد c-16 الدهيد سي 16 ألدهيد سي 16 إيثيل ميثيلفينيل غليسيدات ايثيل ميثيل فينيل جليسيدات جلايسيدات الفراولة ريحة فراولة ريحة حلاوة",
+   "film": []
+  },
+  "aldehyde-c18": {
+   "fam": [
+    "gourmand",
+    "fruit"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-18 aldehyde c18 aldehyde c 18 so-called aldehyde c-18 coconut aldehyde coconut lactone cocos aldehyde gamma-nonalactone gamma nonalactone nonalactone gamma γ-nonalactone y-nonalactone nonalacton nonanolide gamma-nonanolactone 4-nonanolide nonan-4-olide prunolide abricolin apricolin gamma-pelargolactone 5-pentyloxolan-2-one 104-61-0 fema 2781 aldéhyde c18 aldéhyde c-18 coconut coconut note ألدهيد C-18 الدهيد c18 الدهايد c18 الألدهيد C-18 الالدهيد سي 18 ألدهيد جوز الهند لاكتون جوز الهند جاما-نونالاكتون جاما نونالاكتون غاما نونالاكتون نونالاكتون ريحة جوز الهند جوز الهند جوز هند نارجيل النارجيل مشلي المشلي",
+   "film": []
+  },
+  "ethyl-vanillin": {
+   "fam": [
+    "gourmand",
+    "balsamic"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ethyl vanillin ethylvanillin ethyl vanilin ethyl vanilline ethylvanilline bourbonal ethavan ethovan vanillal rhodiarome rhodiascent quantrovanil 121-32-4 3-ethoxy-4-hydroxybenzaldehyde إيثيل فانيلين ايثيل فانيلين الايثيل فانيلين الإيثيل فانيلين إيثيلفانيلين اثيل فانيلين إثيل فانيلين ايثايل فانيلين بوربونال",
+   "film": []
+  },
+  "hexenol-cis-3": {
+   "fam": [
+    "green"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "cis-3-hexenol cis 3 hexenol cis-3-hexen-1-ol (z)-3-hexenol (z)-3-hexen-1-ol z-3-hexenol leaf alcohol green leaf alcohol blätteralkohol blatteralkohol aoba alcohol 青葉アルコール pipol aleol hexenol cis3 cut grass 928-96-1 سيس-3-هكسينول سيس 3 هكسينول سيس-3-هيكسينول هكسينول هيكسينول كحول الأوراق كحول الاوراق كحول الورقة كحول الورق الأخضر كحول الورق الاخضر ريحة العشب المقصوص عشب مقصوص",
+   "film": []
+  },
+  "triplal": {
+   "fam": [
+    "green",
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "triplal tripal triplale triplall ligustral cyclal c cyclal vertocitral vertocitral c hivertal tricyclal trivertal trigustral zestover lantral acroval citrulan cyclogreenal ivy carbaldehyde 2,4-ivy carbaldehyde 2,4-dimethyl-3-cyclohexene carboxaldehyde 2,4-dimethylcyclohex-3-ene-1-carbaldehyde 68039-49-6 تريبلال التريبلال تربلال التربلال تريبال ليغوسترال ليجوسترال سيكلال فيرتوسيترال عشب مقصوص معدني",
+   "film": []
+  },
+  "hexenyl-salicylate-cis-3": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "cis-3-hexenyl salicylate cis 3 hexenyl salicylate hexenyl salicylate (Z)-3-hexenyl salicylate z-3-hexenyl salicylate leaf salicylate pipol salicylate cis-3-hexenyl 2-hydroxybenzoate hexenyl salicilate hexenyl salycilate 65405-77-8 ساليسيلات سيس-3-هكسينيل سيس-3-هكسينيل ساليسيلات ساليسيلات الهكسينيل هكسينيل ساليسيلات سالسيلات الهكسينيل ساليسيلات الورق",
+   "film": []
+  },
+  "allyl-amyl-glycolate": {
+   "fam": [
+    "fruit",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "allyl amyl glycolate allyl amyl glycollate allyl isoamyl glycolate alyl amyl glycolate allyl amil glicolate aag galbanum glycolate isogalbanate isoamyl allylglycolate allyl isoamyloxyacetate allyl (3-methylbutoxy)acetate 67634-00-8 67634-01-9 أليل أميل جليكولات أليل أميل غليكولات أليل أميل قليكولات اليل اميل جليكولات اليل اميل غليكولات اليل اميل جلايكولات جليكولات الأليل أميل أناناس معلب اناناس معلب ريحة علبة الأناناس canned pineapple tinned pineapple",
+   "film": []
   }
  }
 }

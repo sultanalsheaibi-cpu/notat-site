@@ -1,0 +1,102 @@
+{
+ "id": "aldehyde-c10",
+ "src": [
+  [
+   "LANXESS (a maker): Kalama C-10 Aldehyde",
+   "https://lanxess.com/en/products/products/k/kalama--c-10-aldehyde"
+  ],
+  [
+   "ScenTree (perfumery database): Aldehyde C-10",
+   "https://www.scentree.co/en/Aldehyde_C-10.html"
+  ],
+  [
+   "NIST Chemistry WebBook: Decanal",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C112312&Mask=4"
+  ],
+  [
+   "The Good Scents Company: Decanal",
+   "https://www.thegoodscentscompany.com/data/rw1000171.html"
+  ],
+  [
+   "Vigon (seller): Aldehyde C-10 FCC (Decanal)",
+   "https://www.vigon.com/product/aldehyde-c-10/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Aroma active compounds in orange essence oil (2003), study abstract",
+   "https://europepmc.org/article/MED/12862384"
+  ],
+  [
+   "Feng et al. (2018), Differentiation between flavors of sweet orange and mandarin, J. Agric. Food Chem.",
+   "https://doi.org/10.1021/acs.jafc.7b04968"
+  ]
+ ],
+ "form": [
+  "المادة نفسها، سائل بدون لون، وأغلب الوصف من الشركة اللي تصنعها",
+  "The material itself, a colourless liquid, mostly as described by a company that makes it"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم يبقى 224 ساعة، يعني أكثر من 9 أيام، وهو صافي بدون تخفيف. الرقم من موقع Good Scents، وما يذكر كيف قاسوه. [4] في عطر جاهز كميته قليلة، فلا تقيس عليه.",
+  "On a smelling strip it lasts 224 hours, more than 9 days, when undiluted. The figure is from the Good Scents site, which does not say how it was measured. [4] A finished perfume holds only a little of it, so do not expect the same."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الديكانال (الألدهيد C-10)",
+    "Decanal (Aldehyde C-10)"
+   ],
+   "f": "C10H20O",
+   "smiles": "CCCCCCCCCC=O",
+   "d": [
+    "شمّه وهو مركّز، وتلقى قشر برتقال عليه شمع ودهن، ومعه لمحة شمام أخضر. خففه، ويروح الدهن وتبقى حمضيات منعشة فيها زهر، على كلام LANXESS اللي تصنعه. [1] وكميته في زيت البرتقال قليلة جدًا، ومع هذا طلع من أقوى الروايح لما شمّوا مواد الزيت وحدة وحدة. [11]",
+    "Smell it undiluted and you find orange peel coated in wax and fat, with a hint of green melon. Dilute it, and the fat gives way to fresh citrus with flowers, says LANXESS, which makes it. [1] Orange oil holds very little of it, yet it was among the strongest smells when the oil's substances were sniffed one by one. [11]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,113.7 L 48.9,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 48.9,99.3 L 73.9,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 73.9,113.7 L 98.8,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 98.8,99.3 L 123.7,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 123.7,113.7 L 148.7,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 148.7,99.3 L 173.6,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 173.6,113.7 L 198.5,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 198.5,99.3 L 223.5,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 223.5,113.7 L 248.4,99.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 248.4,99.3 L 268.6,111.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 248.4,104.3 L 266.5,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 47.7,100.1 L 48.9,99.3 L 50.2,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 72.6,113.0 L 73.9,113.7 L 75.1,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 97.6,100.1 L 98.8,99.3 L 100.0,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.5,113.0 L 123.7,113.7 L 125.0,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.4,100.1 L 148.7,99.3 L 149.9,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.4,113.0 L 173.6,113.7 L 174.8,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 197.3,100.1 L 198.5,99.3 L 199.8,100.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 222.2,113.0 L 223.5,113.7 L 224.7,113.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 247.2,100.1 L 248.4,99.3 L 249.4,99.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 268.5 115.6\nQ 268.5 113.7, 269.5 112.6\nQ 270.4 111.5, 272.3 111.5\nQ 274.1 111.5, 275.0 112.6\nQ 276.0 113.7, 276.0 115.6\nQ 276.0 117.6, 275.0 118.7\nQ 274.0 119.9, 272.3 119.9\nQ 270.5 119.9, 269.5 118.7\nQ 268.5 117.6, 268.5 115.6\nM 272.3 118.9\nQ 273.5 118.9, 274.2 118.1\nQ 274.8 117.3, 274.8 115.6\nQ 274.8 114.0, 274.2 113.2\nQ 273.5 112.4, 272.3 112.4\nQ 271.0 112.4, 270.3 113.2\nQ 269.7 114.0, 269.7 115.6\nQ 269.7 117.3, 270.3 118.1\nQ 271.0 118.9, 272.3 118.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الرسمة سلسلة من 10 ذرات كربون، ومنها جا الرقم 10 في اسمه. [3] ودراسة على البرتقال واليوسفي حطته من المواد الأساسية لريحة البرتقال. [12]",
+  "The drawing is a chain of 10 carbon atoms, which is where the 10 in its name comes from. [3] A study of oranges and mandarins counted it among the materials essential to an orange smell. [12]"
+ ],
+ "price": {
+  "fig": "$256",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Vigon"
+  ],
+  "basis": [
+   "هذا سعر أصغر عبوة عند Vigon في أمريكا، وهي كيلو واحد، والصفحة ما تذكر الضريبة. [5] والعبوات الأكبر أرخص بكثير: الكيلو بـ$66 إذا أخذت 5 كيلو. [5]",
+   "The price of the smallest pack, 1 kg, at Vigon in the United States. The page does not mention tax. [5] Larger packs cost far less: $66 per kilo if you buy 5 kg. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن البرتقال ولا الكزبرة. المادة وهي مركّزة تهيّج الجلد والعين، حسب موقع ScenTree. [2]\nوVigon تكتب إن المركّزة تهيّج العين بقوة، وإنها ضارة للأحياء المائية وضررها يبقى مدة طويلة. [5]\nما لقينا للديكانال معيار في التعديل 51 من معايير IFRA، [6] ولا لقيناه في رسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026. [7]\nوما لقيناه في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [8]\nوما لقيناه عند هيئة الغذاء والدواء السعودية في قائمة المواد المقيّدة [9] ولا المحظورة. [10]",
+  "These lines concern perfume and cosmetics, not oranges or coriander. The concentrated material irritates skin and eyes, says the ScenTree site. [2]\nVigon writes that the concentrate seriously irritates eyes, and that it is harmful to aquatic life with long lasting effects. [5]\nWe found no standard for decanal in the 51st Amendment of the IFRA Standards, [6] nor is it in IFRA's letter on the 52nd, dated 31 August 2026. [7]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [8]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [9] or of prohibited ones. [10]"
+ ]
+}
