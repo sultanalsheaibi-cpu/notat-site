@@ -1,0 +1,79 @@
+{
+ "id": "hexyl-cinnamal",
+ "src": [
+  [
+   "ScenTree (perfumery database): Jasmonal H (hexyl cinnamal)",
+   "https://www.scentree.co/en/Jasmonal_H%C2%AE.html"
+  ],
+  [
+   "Première Peau (perfume house): Hexyl cinnamal, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/hexyl-cinnamal"
+  ],
+  [
+   "PerfumersWorld (supplier): Hexyl Cinnamic Aldehyde",
+   "https://www.perfumersworld.com/view.php?pro_id=3JJ00217"
+  ],
+  [
+   "PubChem: alpha-Hexylcinnamaldehyde (CID 1550884)",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/1550884"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of restricted substances",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Basketter et al. (2015), Hexyl cinnamal: consideration of skin-sensitizing properties and suitability as a positive control (abstract)",
+   "https://doi.org/10.3109/15569527.2014.933973"
+  ],
+  [
+   "LANXESS (maker): KALAMA Hexyl Cinnamic Aldehyde",
+   "https://lanxess.com/en/products-and-brands/products/k/kalama--hexyl-cinnamic-aldehyd"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة، مصنّع",
+  "A liquid of a single compound, synthetic"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم (شريط يغمسونه في السائل) تقعد 400 ساعة حسب المورّد PerfumersWorld، يعني أكثر من أسبوعين. [3] وما لقينا رقم على البشرة.",
+  "On a smelling strip (paper dipped in the liquid) it lasts 400 hours according to the supplier PerfumersWorld, which is over two weeks. [3] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "هكسيل سينامال",
+    "Hexyl cinnamal"
+   ],
+   "f": "C15H20O",
+   "smiles": "CCCCCC/C(=C\\C1=CC=CC=C1)/C=O",
+   "d": [
+    "ريحتها زهر أبيض مع لمسة شمع قريبة من النرجس، [1] وتشبه الياسمين. [4] لا تحكم عليها من أول شمّة: تبدأ خفيفة وحلوة، وبعد كم ساعة يبان الياسمين ومعه ريحة خضرا، حسب دار العطور Première Peau. [2] وتقول شركة LANXESS اللي تبيعها إن ريحتها أنعم من قريبتها «أميل سينامال» وأقل دهنية. [10]",
+    "A white-flower smell, with a waxy touch close to narcissus, [1] and jasmine-like. [4] Do not judge it at the first sniff: it starts light and sweet, and after a few hours the jasmine grows clearer, with some green, says the perfume house Première Peau. [2] LANXESS, which sells it, finds it more delicate and less fatty than its sister amyl cinnamal. [10]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,62.0 L 57.3,59.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 57.3,59.8 L 76.0,87.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 76.0,87.5 L 109.3,85.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 109.3,85.2 L 128.0,112.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 128.0,112.9 L 161.3,110.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 161.3,110.7 L 179.9,138.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 179.9,138.4 L 213.3,136.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 182.5,133.2 L 210.0,131.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 213.3,136.1 L 228.0,106.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 228.0,106.1 L 261.3,103.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 230.5,100.9 L 258.1,99.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 261.3,103.8 L 276.0,73.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 276.0,73.8 L 257.4,46.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 270.2,74.2 L 254.8,51.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 257.4,46.1 L 224.0,48.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 224.0,48.4 L 209.3,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 227.2,53.2 L 215.1,78.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-6 atom-14' d='M 179.9,138.4 L 165.2,168.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 165.2,168.4 L 137.4,170.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 162.0,163.6 L 137.0,165.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-13 atom-8' d='M 209.3,78.4 L 228.0,106.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 55.7,59.9 L 57.3,59.8 L 58.3,61.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 75.0,86.1 L 76.0,87.5 L 77.6,87.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 107.7,85.3 L 109.3,85.2 L 110.2,86.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 127.0,111.6 L 128.0,112.9 L 129.6,112.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 159.6,110.8 L 161.3,110.7 L 162.2,112.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 211.6,136.2 L 213.3,136.1 L 214.0,134.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 259.6,103.9 L 261.3,103.8 L 262.0,102.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.3,75.3 L 276.0,73.8 L 275.1,72.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 258.3,47.5 L 257.4,46.1 L 255.7,46.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 225.7,48.2 L 224.0,48.4 L 223.3,49.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 210.1,76.9 L 209.3,78.4 L 210.3,79.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 166.0,166.9 L 165.2,168.4 L 163.9,168.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 127.4 168.2\nQ 127.4 165.9, 128.5 164.7\nQ 129.6 163.4, 131.7 163.4\nQ 133.8 163.4, 135.0 164.7\nQ 136.1 165.9, 136.1 168.2\nQ 136.1 170.5, 134.9 171.8\nQ 133.8 173.1, 131.7 173.1\nQ 129.7 173.1, 128.5 171.8\nQ 127.4 170.5, 127.4 168.2\nM 131.7 172.0\nQ 133.2 172.0, 134.0 171.1\nQ 134.7 170.1, 134.7 168.2\nQ 134.7 166.4, 134.0 165.4\nQ 133.2 164.5, 131.7 164.5\nQ 130.3 164.5, 129.5 165.4\nQ 128.7 166.3, 128.7 168.2\nQ 128.7 170.1, 129.5 171.1\nQ 130.3 172.0, 131.7 172.0\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "جزيء هالمادة له شكلين، واللي يدخل العطور خليط من الاثنين حسب ScenTree. [1] والرسمة فيها واحد منهم، ويسمّيه أهل الكيميا «الشكل E». [4]",
+  "The molecule comes in two forms, and perfumery uses a mixture of them, says ScenTree. [1] The drawing shows one of them, which chemists call the E form. [4]"
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. المادة ممكن تسبب حساسية جلد لبعض الناس، فإذا تعرف إنك تتحسس منها دوّر اسمها على العبوة. [1][5]\nفي الاتحاد الأوروبي لازم ينكتب اسمها إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [5]\nوالحد الأعلى لها عند IFRA في العطور 9.9٪ من المنتج الجاهز، وفي المنتجات اللي تنحط تحت الإبط 0.53٪ بس، ولباقي المنتجات حدود ثانية. والسبب حساسية الجلد. [4][6] ومعيارها من المعايير اللي راح تتعدل في تحديث IFRA رقم 52، ومتوقع يصدر في يناير 2027. [7]\nوهي في قائمة المواد المقيّدة عند هيئة الغذاء والدواء السعودية، والقائمة اللي قريناها ما توضّح نوع القيد. [8]\nعبارات الخطر للسائل الصافي قبل تخفيفه: ممكن يسبب حساسية للجلد (H317)، وسام جدًا للكائنات المائية (H400)، وسام لها وضرره يطول (H411). [1][4]\nومراجعة علمية نُشرت في 2015 تقول إنها فعلًا تقدر تسبب حساسية، بس البيانات عن الناس قليلة نسبيًا، وتدل على إن قدرتها ضعيفة في الاستعمال العادي. [9]",
+  "These lines concern perfume and cosmetics. The material can cause skin allergy in some people, so if you know you react to it, look for its name on the pack. [1][5]\nIn the EU it must be named above 0.001% in leave-on products or 0.01% in rinse-off products. [5]\nIFRA's limit in perfume is 9.9% of the finished product, but only 0.53% in products applied under the arms, with other limits for other products. The reason is skin allergy. [4][6] It is among the standards to be revised in the 52nd Amendment, expected in January 2027. [7]\nIt is on the Saudi Food and Drug Authority's list of restricted substances; the list as we read it does not show the kind of restriction. [8]\nHazard statements for the pure liquid, before dilution: may cause an allergic skin reaction (H317), very toxic to aquatic life (H400), and toxic to aquatic life with long lasting effects (H411). [1][4]\nA scientific review published in 2015 says it can indeed cause allergy, but that the human data are fairly sparse and point to a low potency in ordinary consumer use. [9]"
+ ]
+}

@@ -23,6 +23,7 @@ def kpi(l, x):  # one figure: 903.6 مليون ريال | SAR 903.6m | 903,6 M S
     if l == 'en': return re.sub(r'SAR (\d[\d.,]*(?:bn|m)?)', lambda m: svg(l) + NB + m[1], x)
     return re.sub(r'(\d[\d.,]*(?:[ \u00a0]Md?)?)[ \u00a0]SAR', lambda m: svg(l) + NB + m[1], x)
 def fix(l, k, h):
+    if 'bulletin' in k: h = re.sub(r'(notat-06\.pdf|cover-06(?:-en)?\.jpg)(?=")', r'\1?v=2', h)  # new files of 28 Dec 2026 under the same names
     if l == 'en': h = undo(h)
     if k == 'oud-index.html':
         if l == 'ar': h = re.sub(r'(<div class="oxm"><b>[\d,]+</b> <span>)ريال ', lambda m: m[1] + svg(l) + ' ', h)

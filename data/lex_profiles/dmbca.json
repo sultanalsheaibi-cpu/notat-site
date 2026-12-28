@@ -1,0 +1,83 @@
+{
+ "id": "dmbca",
+ "src": [
+  [
+   "The Good Scents Company (trade database): dimethyl benzyl carbinyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1004432.html"
+  ],
+  [
+   "ScenTree (perfumery database): Dimethyl benzyl carbinyl acetate",
+   "https://www.scentree.co/en/Dimethyl_benzyl_carbinyl_acetate.html"
+  ],
+  [
+   "Fraterworks (seller): Dimethyl Benzyl Carbinyl Acetate",
+   "https://fraterworks.com/products/dimethyl-benzyl-carbinyl-acetate"
+  ],
+  [
+   "Vigon (seller): Dimethyl Benzyl Carbinyl Acetate FCC",
+   "https://www.vigon.com/product/dimethyl-benzyl-carbinyl-acetate-fcc/"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026), end of consultation letter, 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون، أو بلورات فاتحة إذا كان المكان بارد",
+  "A colourless liquid, or pale crystals when the room is cool"
+ ],
+ "layers": null,
+ "lasting": [
+  "إذا حطيتها على ورقة، تبقى ريحتها 44 ساعة، يعني قرابة يومين. جرّبوها وهي مخففة إلى 20٪، حسب قاعدة The Good Scents Company. [1] أما على الجلد فما لقينا رقم.",
+  "Put on paper, its smell lasts 44 hours, close to two days. It was tried diluted to 20%, according to the Good Scents Company database. [1] For skin we found no figure."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات DMBC",
+    "Dimethyl benzyl carbinyl acetate (DMBCA)"
+   ],
+   "f": "C12H16O2",
+   "smiles": "CC(=O)OC(C)(C)Cc1ccccc1",
+   "d": [
+    "ورد وياسمين، ومعهم كمثرى وتوت. وفيها لمسة بودرة، وريحة أوراق شجر خضرا. وقوتها متوسطة. هذا وصف قاعدة The Good Scents Company. [1] وموقع ScenTree يلقى فيها ريحة حمضيات قريبة من البرغموت. [2] ومتجر Fraterworks يقول إنها منعشة مثل التفاح الأخضر أو الكمثرى. [3]",
+    "Rose and jasmine with pear and berry, plus a powdery touch and a leafy green one. Its strength is medium, says the Good Scents Company database. [1] The site ScenTree finds a citrus freshness close to bergamot in it. [2] The shop Fraterworks likens its freshness to green apple or pear. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,60.3 L 67.4,75.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 68.1,79.7 L 97.2,54.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 63.6,74.4 L 92.7,49.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 67.4,75.7 L 74.2,112.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 83.2,123.7 L 119.1,136.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 119.1,136.5 L 134.5,93.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-4 atom-6' d='M 119.1,136.5 L 103.6,179.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-4 atom-7' d='M 119.1,136.5 L 162.5,152.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 162.5,152.0 L 197.5,122.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 197.5,122.1 L 240.9,137.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 203.6,117.0 L 239.5,129.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 240.9,137.6 L 276.0,107.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 276.0,107.7 L 267.7,62.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 268.5,105.1 L 261.6,67.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 267.7,62.4 L 224.3,47.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 224.3,47.0 L 189.2,76.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 225.8,54.8 L 196.7,79.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-8' d='M 189.2,76.8 L 197.5,122.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 65.2,75.0 L 67.4,75.7 L 67.7,77.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 160.3,151.2 L 162.5,152.0 L 164.2,150.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 238.7,136.8 L 240.9,137.6 L 242.7,136.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 274.2,109.2 L 276.0,107.7 L 275.6,105.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 268.1,64.7 L 267.7,62.4 L 265.5,61.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.5,47.8 L 224.3,47.0 L 222.6,48.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 191.0,75.3 L 189.2,76.8 L 189.6,79.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 96.5 45.9\nQ 96.5 42.8, 98.0 41.1\nQ 99.6 39.3, 102.5 39.3\nQ 105.4 39.3, 106.9 41.1\nQ 108.5 42.8, 108.5 45.9\nQ 108.5 49.1, 106.9 50.9\nQ 105.3 52.7, 102.5 52.7\nQ 99.6 52.7, 98.0 50.9\nQ 96.5 49.1, 96.5 45.9\nM 102.5 51.2\nQ 104.5 51.2, 105.5 49.9\nQ 106.6 48.6, 106.6 45.9\nQ 106.6 43.4, 105.5 42.1\nQ 104.5 40.8, 102.5 40.8\nQ 100.5 40.8, 99.4 42.1\nQ 98.3 43.4, 98.3 45.9\nQ 98.3 48.6, 99.4 49.9\nQ 100.5 51.2, 102.5 51.2\n' fill='currentColor'/>\n<path class='atom-3' d='M 69.7 121.1\nQ 69.7 118.0, 71.2 116.2\nQ 72.8 114.5, 75.7 114.5\nQ 78.6 114.5, 80.1 116.2\nQ 81.7 118.0, 81.7 121.1\nQ 81.7 124.3, 80.1 126.1\nQ 78.5 127.8, 75.7 127.8\nQ 72.8 127.8, 71.2 126.1\nQ 69.7 124.3, 69.7 121.1\nM 75.7 126.4\nQ 77.7 126.4, 78.7 125.0\nQ 79.8 123.7, 79.8 121.1\nQ 79.8 118.5, 78.7 117.2\nQ 77.7 115.9, 75.7 115.9\nQ 73.7 115.9, 72.6 117.2\nQ 71.5 118.5, 71.5 121.1\nQ 71.5 123.7, 72.6 125.0\nQ 73.7 126.4, 75.7 126.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": null,
+ "price": {
+  "fig": "$289",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Vigon"
+  ],
+  "basis": [
+   "السعر للمادة الصافية، مو للعطر، من البائع الأمريكي Vigon في عبوة كيلو. الضريبة مو مذكورة. وفي عبوة 200 كيلو ينزل الكيلو إلى $48. [4]",
+   "The price is for the pure material, not for perfume, from the US seller Vigon in a 1 kg pack. Tax is not mentioned. In a 200 kg pack the kilo drops to $48. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "ممكن تسبب حساسية لبعض الناس، ولهذا أوروبا تلزم الشركات تكتب اسمها على العبوة إذا زادت عن نسبة بسيطة. [2][5] اللي يعرف إنه يتحسس منها يدوّر على الملصق: Dimethyl Phenethyl Acetate. [5]\nالكتابة على العبوة في أوروبا لازمة إذا زادت عن 0.001٪ في المنتج اللي يبقى على الجلد، أو 0.01٪ في المنتج اللي ينغسل. وهذي نسب للملصق، مو حد أقصى للاستخدام. والمنتجات اللي نزلت السوق إلى 31 يوليو 2026 بدون الاسم مسموح تنباع لين 31 يوليو 2028. [5]\nوفي السعودية اسمها في قائمة هيئة الغذاء والدواء للمواد المقيّدة، وهذي قائمة مستقلة عن قائمة الممنوع. [8] يعني وجودها فيها مو منع. ونسختنا من القائمة فيها الاسم والرقم بس، وما يظهر فيها الشرط المطلوب. وقائمة الممنوع بحثنا فيها وما لقيناها، إلا إن فيه صفحتين منها ما قدرنا نفتحها.\nوما لقيناها في التعديل 51 من معايير IFRA، [6] ولا في رسالتها عن التعديل 52 الجاي. [7]\nوالمادة الصافية قبل التخفيف: ScenTree يكتب لها H412 (تضر الكائنات المائية وأثرها طويل) وEUH208 (ممكن تسبب رد فعل تحسسي). [2] وقاعدة The Good Scents Company تزيد H315 وH319 (تهيّج الجلد، وتهيّج العين بقوة). [1]",
+  "It may cause an allergic reaction in some people, which is why Europe makes companies print its name on the pack above a small level. [2][5] Anyone who knows they react to it can look for this on the label: Dimethyl Phenethyl Acetate. [5]\nThe name is required on the pack in Europe above 0.001% in products left on the skin, or 0.01% in products rinsed off. These are labelling levels, not a maximum for use. Products put on the market by 31 July 2026 without the name may be sold until 31 July 2028. [5]\nIn Saudi Arabia it is on the Food and Drug Authority's list of restricted substances, which is separate from the list of banned ones. [8] So being on it is not a ban. Our copy of the list shows only the name and number, not the condition that applies. We searched the banned list and did not find it, though two of its pages would not open.\nWe did not find it in the 51st Amendment of the IFRA Standards, [6] or in its letter on the coming 52nd Amendment. [7]\nFor the pure material before dilution, ScenTree gives H412 (harmful to aquatic life with long lasting effects) and EUH208 (may produce an allergic reaction). [2] The Good Scents Company database adds H315 and H319 (irritates skin, and seriously irritates eyes). [1]"
+ ]
+}

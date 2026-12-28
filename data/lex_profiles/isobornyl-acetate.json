@@ -1,0 +1,79 @@
+{
+ "id": "isobornyl-acetate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Isobornyl acetate",
+   "https://www.scentree.co/en/Isobornyl_acetate.html"
+  ],
+  [
+   "Première Peau (perfume house): Isobornyl acetate, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/isobornyl-acetate"
+  ],
+  [
+   "The Good Scents Company (reference database): Isobornyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1006792.html"
+  ],
+  [
+   "PerfumersWorld (seller): Isobornyl Acetate",
+   "https://www.perfumersworld.com/view.php?pro_id=3KH00065"
+  ],
+  [
+   "NIST Chemistry WebBook: Isobornyl acetate",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C125122&Mask=20"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: lists of restricted and prohibited substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: hazard notifications for isobornyl acetate (ECHA)",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/637531"
+  ],
+  [
+   "PCW (supplier): safety data sheet, isobornyl acetate IBA-1, April 2025 (PDF)",
+   "https://scentfriends.com/wp-content/uploads/2026/10/isobornyl_acetate_-_iba1l_-_sds_-_2025-04.pdf"
+  ]
+ ],
+ "form": [
+  "مادة وحدة سائلة، تنباع مصنّعة",
+  "A single liquid compound, sold as a synthetic"
+ ],
+ "layers": null,
+ "lasting": [
+  "من 8 إلى 15 ساعة على شريط الشم (ورقة يغمسونها في الريحة ويشمونها): 8 عند دار Première Peau، [2] و15 عند البائع PerfumersWorld. [4] وما لقينا رقم على الجلد.",
+  "8 to 15 hours on a smelling strip (paper dipped in the scent): 8 at the perfume house Première Peau, [2] and 15 at the seller PerfumersWorld. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الإيزوبورنيل",
+    "Isobornyl acetate"
+   ],
+   "f": "C12H20O2",
+   "smiles": "CC(=O)O[C@@H]1C[C@H]2CC[C@@]1(C2(C)C)C",
+   "d": [
+    "أول ما تشمها يطلع لك صنوبر وكافور، ومعهم برودة خفيفة تذكّر بالنعناع. وبعد كم ساعة تهدى وتصير خشب ناشف. هذا وصف دار العطور Première Peau. [2] ولما خففها خبير الشم موشيانو إلى 1٪، لقى فيها كافور وخشب وحلاوة، ومعهم حمضيات وأعشاب ولمحة صابون. [3] وScenTree يحطها مع روائح الصنوبر، ويقول إنها تطلع في أول العطر. [1]",
+    "At first you get pine and camphor with a light, minty coolness. After some hours it settles into dry wood, as the perfume house Première Peau describes it. [2] When the smell expert Mosciano diluted it to 1%, he found camphor, wood and sweetness, with citrus, herbs and a touch of soap. [3] ScenTree files it with the conifers and places it at the opening of a perfume. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.6,123.4 L 72.8,107.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 76.1,109.8 L 84.5,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 68.7,108.4 L 77.2,65.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 72.8,107.0 L 102.9,133.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-4 atom-3' d='M 159.5,124.0 L 122.4,140.7 L 119.9,133.6 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-4 atom-4 atom-5' d='M 159.5,124.0 L 201.2,153.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 201.2,153.4 L 242.0,122.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 242.0,122.8 L 257.0,74.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 257.0,74.1 L 215.3,44.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 215.3,44.7 L 174.5,75.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 174.5,75.3 L 191.0,123.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 191.0,123.6 L 193.5,174.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 191.0,123.6 L 145.5,146.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-9 atom-13' d='M 174.5,75.3 L 124.7,63.8 L 126.9,56.7 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='bond-13 atom-9 atom-4' d='M 174.5,75.3 L 159.5,124.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-10 atom-6' d='M 191.0,123.6 L 242.0,122.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-6 atom-14' d='M 242.0,122.8 L 263.0,133.0 L 258.7,139.1 Z' style='fill:currentColor;fill-rule:evenodd;fill-opacity:1;stroke:currentColor;stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 70.4,107.8 L 72.8,107.0 L 74.3,108.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 161.6,125.5 L 159.5,124.0 L 160.2,121.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.1,151.9 L 201.2,153.4 L 203.2,151.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 256.3,76.5 L 257.0,74.1 L 254.9,72.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 217.4,46.2 L 215.3,44.7 L 213.3,46.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 76.0 57.0\nQ 76.0 53.5, 77.8 51.6\nQ 79.5 49.6, 82.7 49.6\nQ 85.9 49.6, 87.6 51.6\nQ 89.3 53.5, 89.3 57.0\nQ 89.3 60.5, 87.6 62.5\nQ 85.8 64.5, 82.7 64.5\nQ 79.5 64.5, 77.8 62.5\nQ 76.0 60.5, 76.0 57.0\nM 82.7 62.8\nQ 84.9 62.8, 86.1 61.4\nQ 87.3 59.9, 87.3 57.0\nQ 87.3 54.1, 86.1 52.7\nQ 84.9 51.3, 82.7 51.3\nQ 80.5 51.3, 79.3 52.7\nQ 78.1 54.1, 78.1 57.0\nQ 78.1 59.9, 79.3 61.4\nQ 80.5 62.8, 82.7 62.8\n' fill='currentColor'/>\n<path class='atom-3' d='M 104.6 140.6\nQ 104.6 137.1, 106.3 135.2\nQ 108.0 133.2, 111.2 133.2\nQ 114.4 133.2, 116.1 135.2\nQ 117.9 137.1, 117.9 140.6\nQ 117.9 144.1, 116.1 146.1\nQ 114.4 148.0, 111.2 148.0\nQ 108.0 148.0, 106.3 146.1\nQ 104.6 144.1, 104.6 140.6\nM 111.2 146.4\nQ 113.4 146.4, 114.6 144.9\nQ 115.8 143.5, 115.8 140.6\nQ 115.8 137.7, 114.6 136.3\nQ 113.4 134.8, 111.2 134.8\nQ 109.0 134.8, 107.8 136.3\nQ 106.6 137.7, 106.6 140.6\nQ 106.6 143.5, 107.8 144.9\nQ 109.0 146.4, 111.2 146.4\n' fill='currentColor'/>\n<path class='atom-14' d='M 264.1 135.1\nL 266.1 135.1\nL 266.1 141.3\nL 273.5 141.3\nL 273.5 135.1\nL 275.4 135.1\nL 275.4 149.6\nL 273.5 149.6\nL 273.5 142.9\nL 266.1 142.9\nL 266.1 149.6\nL 264.1 149.6\nL 264.1 135.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "المادة اللي تنباع خليط من شكلين، كل واحد عكس الثاني مثل اليد اليمين واليسار. [1] ورسمة الجزيء هنا لشكل واحد منهم، وصيغته الكيميائية مطابقة لقاعدة NIST الأمريكية. [5]",
+  "What is sold is a mix of two forms, each the reverse of the other, like a right and a left hand. [1] The molecule drawing here shows one of them, and its formula matches the US NIST database. [5]"
+ ],
+ "price": null,
+ "safety": [
+  "في العطور ومستحضرات التجميل، ما لقينا منع ولا حد يخص هالمادة باسمها، لا عند IFRA ولا في اللائحة الأوروبية. [6][7] والسائل المركز اللي عند المصانع قابل للاشتعال، وينحفظ بعيد عن الحرارة. [1]\nبحثنا باسمها وبرقمها 125-12-2 في تعديل IFRA رقم 51، [6] وفي ملاحق اللائحة الأوروبية 1223/2009 بنسخة 1 مايو 2026، [7] وفي قائمتي المقيّد والمحظور عند هيئة الغذاء والدواء السعودية، [8] وما لقيناها. وثلاث صفحات من القائمتين السعوديتين ما انفتحت لنا.\nالشركات أرسلت 1887 بلاغ عنها للوكالة الأوروبية للكيماويات، و1857 منها تقول إنها ما توصل لمعايير الخطورة. والتصنيف اللي تذكره جهات ثانية هو إن السائل قابل للاشتعال (H227). [9]\nالشوائب تختلف من مورّد لمورّد: ورقة سلامة PCW تذكر بارا كريسول بنسبة من 0 إلى 1٪ من المادة الخام. [10] وحد IFRA للبارا كريسول 0.005٪ من العطر الجاهز اللي ينرش على الجلد (الفئة 4)، وفي منتجات ثانية أقل. [6] يعني لو كان في المادة الخام 1٪ منه، ما ينحط من المادة أكثر من 0.5٪ في العطر الجاهز. عشان كذا الحساب يكون من شهادة تحليل الدفعة نفسها.",
+  "In perfume and cosmetics, we found no ban or limit under this material's name, either from IFRA or in the EU regulation. [6][7] The concentrated liquid handled in factories is combustible and is kept away from heat. [1]\nWe searched its name and its number 125-12-2 in IFRA's 51st Amendment, [6] in the annexes of EU Regulation 1223/2009 as of 1 May 2026, [7] and in the Saudi Food and Drug Authority's restricted and prohibited lists, [8] and did not find it. Three pages of the two Saudi lists did not open for us.\nOf 1887 company reports to the European Chemicals Agency, 1857 said it does not meet the hazard criteria. The classification other bodies give is combustible liquid (H227). [9]\nImpurities vary by supplier: PCW's safety sheet lists p-cresol at 0 to 1% of the raw material. [10] IFRA's limit for p-cresol is 0.005% of the finished perfume sprayed on skin (category 4), and lower in some other products. [6] So if the raw material held 1% of it, the material could make up at most 0.5% of the finished perfume; the sum is done from the analysis certificate of the batch itself."
+ ]
+}

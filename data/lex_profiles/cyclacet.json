@@ -1,0 +1,83 @@
+{
+ "id": "cyclacet",
+ "src": [
+  [
+   "Givaudan (maker): Jasmacyclene",
+   "https://givaudan.com/fragrance-beauty/eindex/jasmacyclene"
+  ],
+  [
+   "The Good Scents Company: verdyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1002152.html"
+  ],
+  [
+   "Belé et al. (2026), odour of polypropylene waste before and after washing, Global Challenges",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12860398/"
+  ],
+  [
+   "Leitmannová et al. (2004), addition of acetic acid to dicyclopentadiene, Perfumer & Flavorist 29",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_29_03_020_06.pdf"
+  ],
+  [
+   "ScenTree: Cyclacet",
+   "https://www.scentree.co/en/Cyclacet.html"
+  ],
+  [
+   "RIFM safety assessment: tricyclodecenyl acetate, Food and Chemical Toxicology 122 (2018)",
+   "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/5413-60-5.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA: 52nd Amendment, end of consultation letter (31 August 2026)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: verdyl acetate, company hazard notifications to ECHA",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/110655"
+  ]
+ ],
+ "form": [
+  "المادة نفسها مثل ما تنباع لصنّاع العطور: سائل بدون لون، فيه أشكال متقاربة من نفس الجزيء",
+  "The material as sold to perfumers: a colourless liquid holding close variants of the same molecule"
+ ],
+ "layers": null,
+ "lasting": [
+  "شركة Givaudan تقول إن ريحتها تبقى عدة أيام على شريط ورق. [1] وموقع The Good Scents Company يقول إنها تقعد 100 ساعة وهي مركّزة، بس ما قال كيف قاسها. [2]",
+  "Givaudan says its smell stays for several days on a paper strip. [1] The Good Scents Company gives 100 hours for the undiluted material and does not say how that was measured. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "جزيء السايكلاسيت",
+    "Cyclacet molecule"
+   ],
+   "f": "C12H16O2",
+   "smiles": "CC(=O)OC1CC2CC1C3C2C=CC3",
+   "d": [
+    "رسمة المادة. في تجربة شمّ على بلاستيك مرمي (بولي بروبيلين) طلعت من أقوى ثلاث روايح من بين 32، ووصفوها فاكهة وموز. [3]",
+    "The shape of the material. In a sniffing test on discarded plastic (polypropylene) it was among the strongest three smells of 32, described as fruit and banana. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,130.6 L 231.2,127.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 229.4,124.4 L 208.9,155.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 235.1,128.1 L 214.5,159.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 231.2,127.9 L 215.2,95.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 203.8,87.3 L 166.3,85.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 166.3,85.0 L 142.1,47.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 142.1,47.2 L 98.7,58.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 98.7,58.5 L 140.5,74.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 140.5,74.9 L 137.8,119.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 137.8,119.7 L 94.3,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 94.3,131.0 L 70.2,93.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 70.2,93.1 L 26.7,104.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 26.7,104.4 L 24.0,149.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 33.1,109.7 L 31.0,144.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 24.0,149.2 L 65.8,165.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-4' d='M 137.8,119.7 L 166.3,85.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-10 atom-6' d='M 70.2,93.1 L 98.7,58.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-13 atom-9' d='M 65.8,165.7 L 94.3,131.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 233.4,128.0 L 231.2,127.9 L 230.4,126.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.4,49.1 L 142.1,47.2 L 140.0,47.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 138.4,74.1 L 140.5,74.9 L 140.3,77.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 28.9,103.9 L 26.7,104.4 L 26.6,106.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.1,147.0 L 24.0,149.2 L 26.1,150.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 63.7,164.8 L 65.8,165.7 L 67.2,163.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 200.6 165.4\nQ 200.6 162.4, 202.1 160.6\nQ 203.6 158.9, 206.4 158.9\nQ 209.3 158.9, 210.8 160.6\nQ 212.3 162.4, 212.3 165.4\nQ 212.3 168.5, 210.7 170.3\nQ 209.2 172.0, 206.4 172.0\nQ 203.6 172.0, 202.1 170.3\nQ 200.6 168.5, 200.6 165.4\nM 206.4 170.6\nQ 208.4 170.6, 209.4 169.3\nQ 210.5 168.0, 210.5 165.4\nQ 210.5 162.9, 209.4 161.7\nQ 208.4 160.4, 206.4 160.4\nQ 204.5 160.4, 203.4 161.6\nQ 202.4 162.9, 202.4 165.4\nQ 202.4 168.0, 203.4 169.3\nQ 204.5 170.6, 206.4 170.6\n' fill='currentColor'/>\n<path class='atom-3' d='M 205.3 87.8\nQ 205.3 84.7, 206.8 83.0\nQ 208.3 81.3, 211.1 81.3\nQ 213.9 81.3, 215.4 83.0\nQ 217.0 84.7, 217.0 87.8\nQ 217.0 90.9, 215.4 92.6\nQ 213.9 94.4, 211.1 94.4\nQ 208.3 94.4, 206.8 92.6\nQ 205.3 90.9, 205.3 87.8\nM 211.1 92.9\nQ 213.1 92.9, 214.1 91.6\nQ 215.2 90.3, 215.2 87.8\nQ 215.2 85.3, 214.1 84.0\nQ 213.1 82.8, 211.1 82.8\nQ 209.2 82.8, 208.1 84.0\nQ 207.1 85.3, 207.1 87.8\nQ 207.1 90.4, 208.1 91.6\nQ 209.2 92.9, 211.1 92.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "اللي ينباع فيه كذا شكل من هالمادة، ورسمنا واحد منها. [4] وموقع ScenTree يقول إن واحد من الأشكال ريحته خشبية أكثر وتميل للصنوبريات. [5]",
+  "What is sold holds more than one form of this molecule, and we drew one of them. [4] ScenTree says one of the forms smells woodier and more of conifers. [5]"
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر عن العطور ومنتجات التجميل. معهد RIFM لأبحاث مواد العطور درس المادة، وشافها آمنة بمستويات الاستخدام الحالية. [6]\nتقييم RIFM من 2018، ويقول إن ما منها خوف على حساسية الجلد بمستويات الاستخدام المعلنة، واعتمد في هالنقطة على بيانات المادة وبيانات مادة قريبة منها. [6]\nمعايير IFRA: ما لقينا للمادة معيار في التعديل 51، [7] ولا لقيناها في قائمة المعايير المتوقعة مع التعديل 52. [8] وما لقيناها في ملاحق اللائحة الأوروبية للتجميل، نسخة 1 مايو 2026، [9] ولا في الصفحات اللي قدرنا نفتحها من قوائم هيئة الغذاء والدواء السعودية. [10]\nوالأرقام الجاية عن المادة المركّزة قبل ما تنحط في أي منتج، مو عن صابونتك ولا عطرك. الشركات في أوروبا ما اتفقت عليها: 52.3٪ من بلاغاتها تقول إنها ما تنحسب خطرة، و47.7٪ تكتب إنها ضارة للكائنات المائية وأثرها طويل (H412)، و24.5٪ تكتب إنها سائل قابل للاشتعال (H226)، والبلاغ الواحد ممكن يذكر أكثر من خطر. [11] وScenTree يكتب درجة وميضها 111 مئوية، يعني أبخرتها تحتاج هالحرارة عشان تشتعل. [5] وموقع The Good Scents Company يذكر إنها تهيّج الجلد شوي (H316) وممكن تضر إذا انبلعت (H303). [2]",
+  "These lines concern perfume and cosmetics. RIFM, a research institute for fragrance materials, reviewed the material and found it safe at current levels of use. [6]\nThe RIFM assessment dates from 2018. It says the material raises no skin allergy concern at declared levels of use, and on this point it used data on the material and on a close relative. [6]\nIFRA Standards: we found no standard for the material in the 51st Amendment, [7] nor did we find it among the standards expected with the 52nd. [8] We did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026, [9] or in the pages of the Saudi Food and Drug Authority lists that opened for us. [10]\nThe rest concerns the concentrated material before it goes into any product, not your soap or perfume. Companies in Europe do not agree on it: 52.3% of their reports say it does not meet hazard criteria, 47.7% say it is harmful to aquatic life with long-lasting effects (H412), and 24.5% call it a flammable liquid (H226); one report can name more than one hazard. [11] ScenTree gives its flash point as 111°C, the heat its vapour needs before it can catch fire. [5] The Good Scents Company also passes on mild skin irritation (H316) and possible harm if swallowed (H303). [2]"
+ ]
+}

@@ -182,7 +182,7 @@ BCSS = """<style>
 @media(max-width:900px){.bk{grid-template-columns:repeat(2,minmax(0,1fr))}.feat-b{grid-template-columns:minmax(0,1fr)}.feat-b img.cv{max-width:220px}.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.arch li{grid-template-columns:64px minmax(0,1fr)}.arch li .btn{grid-column:2}.arch img{width:64px}.bgrid{grid-template-columns:minmax(0,1fr)}}
 </style>"""
-def _kpis(b): return '<div class="bk">'+''.join(f'<div><span>{l}</span><b>{v}</b>'+(f'<i class="{"up" if t=="up" or t.startswith("+") else "down" if t=="down" or t.startswith("−") else ""}">{t if t not in ("up","down") else ""}</i>' if t else '')+'</div>' for l,v,t in b['kpis'])+'</div>'
+def _kpis(b): return '<div class="bk">'+''.join(f'<div><span>{l}</span><b>{v}</b>'+(f'<i style="color:inherit;font-style:normal;font-weight:400">{t}</i>' if len(t or '')>9 else f'<i class="{"up" if t=="up" or t.startswith("+") else "down" if t=="down" or t.startswith("−") else ""}">{t if t not in ("up","down") else ""}</i>' if t else '')+'</div>' for l,v,t in b['kpis'])+'</div>'
 def _meta(b): return f'<p class="bmeta"><span>العدد {b["no"]}</span><span>{dt(b["date"])}</span><span>{b["pages"]} صفحة</span><span>عربي، ومعه النسخة الإنجليزية من ص{b["en_page"]}</span></p>'
 def _dl(b,cls="btn"): return f'<a class="{cls}" href="{b["pdf"]}" download>تحميل PDF</a>'
 def bull_v(v):
