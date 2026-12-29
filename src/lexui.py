@@ -223,7 +223,7 @@ def text(h):
     t=re.sub(r'<(script|style|svg|ol class="srcs")\b.*?</(script|style|svg|ol)>',' ',t,flags=re.S); return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',t))).strip()
 idx={'ar':[],'en':[]}; n=0
 for d,ds,fs in os.walk(R):
-    ds[:]=sorted(x for x in ds if x not in ('.git','src','data','data_en','assets','fr','es'))
+    ds[:]=sorted(x for x in ds if x not in ('.git','src','data','data_en','assets','fr','es','survey'))  # survey: standalone form page without site nav
     for f in sorted(fs):
         if not f.endswith('.html'): continue
         p=os.path.relpath(os.path.join(d,f),R); h=rd(p)
