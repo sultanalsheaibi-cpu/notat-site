@@ -1,0 +1,95 @@
+{
+ "id": "evernyl",
+ "src": [
+  [
+   "ScenTree (perfumery database): Evernyl",
+   "https://www.scentree.co/en/Evernyl%C2%AE.html"
+  ],
+  [
+   "Zviely (2011), Methyl 2,4-dihydroxy-3,6-dimethylbenzoate, Perfumer & Flavorist 36",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2010/12/pf.PF_36_01_054_04.pdf"
+  ],
+  [
+   "Première Peau (perfume house): Evernyl, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/evernyl"
+  ],
+  [
+   "Vigon (seller): Evernyl (Methyl Atrarate)",
+   "https://www.vigon.com/product/evernyl/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA letter on the 52nd Amendment, 31 August 2026 (PDF)",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: hazard notifications from ECHA for CID 78435",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/78435#section=GHS-Classification"
+  ],
+  [
+   "Joulain and Tabacchi (2009), Lichen extracts in perfumery, part 1: oakmoss, Flavour and Fragrance Journal",
+   "https://libra.unine.ch/bitstreams/2ab5aaf3-0936-4005-8b9e-c3f9d8e7938a/download"
+  ]
+ ],
+ "form": [
+  "مسحوق أبيض بلوري، مادة وحدة مو خلطة",
+  "A white crystalline powder, one compound and not a blend"
+ ],
+ "layers": null,
+ "lasting": [
+  "تقعد ريحته أكثر من 10 أيام حتى وهو مخفف إلى 10٪، حسب مجلة Perfumer & Flavorist المتخصصة. [2] المجلة ما قالت وين قاسوه، وما لقينا رقم على البشرة.",
+  "The smell lasts more than 10 days even when diluted to 10%, says the trade magazine Perfumer & Flavorist. [2] It does not say what surface was tested, and we found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الإيفرنيل",
+    "Evernyl"
+   ],
+   "f": "C10H12O4",
+   "smiles": "COC(=O)c1c(C)cc(O)c(C)c1O",
+   "d": [
+    "تخيّل أرض غابة. [1] خشب، ومعه بودرة وحلاوة خفيفة. [2] ودار العطور Première Peau تشبّه ريحته بورق قديم وغبار غابة. [3] وهو أكثر مادة تعطي طحلب البلوط ريحته. [11]",
+    "Picture a forest floor. [1] There is wood, with powder and a light sweetness. [2] The perfume house Première Peau likens it to old paper and forest dust. [3] It contributes more than any other compound to the smell of oakmoss. [11]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,146.2 L 240.2,145.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 229.1,137.6 L 212.7,107.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 214.5,110.8 L 233.1,80.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 209.0,107.4 L 227.6,77.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 212.7,107.5 L 169.9,106.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 169.9,106.4 L 149.5,68.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 149.5,68.8 L 171.8,32.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 149.5,68.8 L 106.7,67.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 145.6,75.2 L 110.2,74.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 106.7,67.8 L 84.3,104.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 84.3,104.3 L 48.5,103.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 84.3,104.3 L 104.8,141.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 91.7,104.5 L 108.7,135.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 104.8,141.9 L 82.5,178.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 104.8,141.9 L 147.6,143.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 147.6,143.0 L 164.0,173.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-4' d='M 147.6,143.0 L 169.9,106.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-4' d='M 144.1,136.5 L 162.5,106.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 213.5,109.0 L 212.7,107.5 L 210.6,107.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 108.8,67.8 L 106.7,67.8 L 105.5,69.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-1' d='M 227.6 145.1\nQ 227.6 142.2, 229.1 140.6\nQ 230.5 139.0, 233.2 139.0\nQ 235.9 139.0, 237.3 140.6\nQ 238.8 142.2, 238.8 145.1\nQ 238.8 148.1, 237.3 149.8\nQ 235.9 151.4, 233.2 151.4\nQ 230.5 151.4, 229.1 149.8\nQ 227.6 148.1, 227.6 145.1\nM 233.2 150.1\nQ 235.1 150.1, 236.0 148.8\nQ 237.1 147.6, 237.1 145.1\nQ 237.1 142.8, 236.0 141.6\nQ 235.1 140.3, 233.2 140.3\nQ 231.4 140.3, 230.3 141.5\nQ 229.3 142.7, 229.3 145.1\nQ 229.3 147.6, 230.3 148.8\nQ 231.4 150.1, 233.2 150.1\n' fill='currentColor'/>\n<path class='atom-3' d='M 229.5 71.0\nQ 229.5 68.1, 230.9 66.5\nQ 232.4 64.9, 235.1 64.9\nQ 237.7 64.9, 239.2 66.5\nQ 240.6 68.1, 240.6 71.0\nQ 240.6 74.0, 239.2 75.6\nQ 237.7 77.3, 235.1 77.3\nQ 232.4 77.3, 230.9 75.6\nQ 229.5 74.0, 229.5 71.0\nM 235.1 75.9\nQ 236.9 75.9, 237.9 74.7\nQ 238.9 73.4, 238.9 71.0\nQ 238.9 68.6, 237.9 67.4\nQ 236.9 66.2, 235.1 66.2\nQ 233.2 66.2, 232.2 67.4\nQ 231.2 68.6, 231.2 71.0\nQ 231.2 73.5, 232.2 74.7\nQ 233.2 75.9, 235.1 75.9\n' fill='currentColor'/>\n<path class='atom-9' d='M 24.0 97.2\nL 25.6 97.2\nL 25.6 102.4\nL 31.8 102.4\nL 31.8 97.2\nL 33.5 97.2\nL 33.5 109.4\nL 31.8 109.4\nL 31.8 103.8\nL 25.6 103.8\nL 25.6 109.4\nL 24.0 109.4\nL 24.0 97.2\n' fill='currentColor'/>\n<path class='atom-9' d='M 36.0 103.3\nQ 36.0 100.4, 37.4 98.7\nQ 38.9 97.1, 41.5 97.1\nQ 44.2 97.1, 45.7 98.7\nQ 47.1 100.4, 47.1 103.3\nQ 47.1 106.2, 45.6 107.9\nQ 44.2 109.5, 41.5 109.5\nQ 38.9 109.5, 37.4 107.9\nQ 36.0 106.2, 36.0 103.3\nM 41.5 108.2\nQ 43.4 108.2, 44.4 106.9\nQ 45.4 105.7, 45.4 103.3\nQ 45.4 100.9, 44.4 99.7\nQ 43.4 98.5, 41.5 98.5\nQ 39.7 98.5, 38.7 99.7\nQ 37.7 100.9, 37.7 103.3\nQ 37.7 105.7, 38.7 106.9\nQ 39.7 108.2, 41.5 108.2\n' fill='currentColor'/>\n<path class='atom-13' d='M 162.5 180.6\nQ 162.5 177.7, 164.0 176.1\nQ 165.4 174.4, 168.1 174.4\nQ 170.8 174.4, 172.2 176.1\nQ 173.6 177.7, 173.6 180.6\nQ 173.6 183.5, 172.2 185.2\nQ 170.7 186.9, 168.1 186.9\nQ 165.4 186.9, 164.0 185.2\nQ 162.5 183.6, 162.5 180.6\nM 168.1 185.5\nQ 169.9 185.5, 170.9 184.3\nQ 171.9 183.0, 171.9 180.6\nQ 171.9 178.2, 170.9 177.0\nQ 169.9 175.8, 168.1 175.8\nQ 166.2 175.8, 165.2 177.0\nQ 164.2 178.2, 164.2 180.6\nQ 164.2 183.1, 165.2 184.3\nQ 166.2 185.5, 168.1 185.5\n' fill='currentColor'/>\n<path class='atom-13' d='M 175.5 174.6\nL 177.2 174.6\nL 177.2 179.7\nL 183.4 179.7\nL 183.4 174.6\nL 185.0 174.6\nL 185.0 186.7\nL 183.4 186.7\nL 183.4 181.1\nL 177.2 181.1\nL 177.2 186.7\nL 175.5 186.7\nL 175.5 174.6\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "ممكن تلقاه باسم «حمض الأتراريك». الاسم يلخبط، لأن المادة إستر، وهو حمض ارتبط بكحول وصار شي ثاني. [3]",
+  "You may see it called \"atraric acid\". The name misleads, because the compound is an ester: an acid joined to an alcohol, which makes it something else. [3]"
+ ],
+ "price": {
+  "fig": "$461",
+  "unit": [
+   "لعبوة الكيلو",
+   "for a 1 kg pack"
+  ],
+  "basis": [
+   "هذا سعر المادة الصافية لصنّاع العطور عند البائع الأمريكي Vigon، وما يذكر الضريبة. وفي عبوة 5 كيلو ينزل الكيلو إلى 271 دولار. [4]",
+   "This is the price of the pure material, for perfume makers, from the US seller Vigon, which does not mention tax. In a 5 kg pack the kilo drops to $271. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "في العطور ومستحضرات التجميل، ما لقينا على الإيفرنيل منع ولا قيد في القوائم اللي فتحناها. [5][7][8][9] التحذير للمسحوق الصافي قبل ما يخففونه: يهيّج العين بشدة، [4] وممكن يسبب حساسية للبشرة. [1]\nIFRA: ما لقينا له معيار في التعديل 51، [5] ولا اسمه في رسالتها عن التعديل 52 بتاريخ 31 أغسطس 2026. [6]\nالاتحاد الأوروبي: ما لقيناه في لائحة مستحضرات التجميل، نسخة 1 مايو 2026. [7]\nهيئة الغذاء والدواء السعودية: ما لقيناه في قائمة المحظور [8] ولا قائمة المقيّد [9] في ديسمبر 2026.\nالمادة المركّزة: ScenTree تذكر عبارة الخطر H317، يعني ممكن تسبب حساسية جلدية. [1] والمورّد Vigon يذكر إنها تهيّج العين بشدة، وتهيّج البشرة، وممكن تهيّج التنفس. [4] وفي بلاغات الشركات للوكالة الأوروبية للكيميائيات، الأغلب ما يصنّفها خطرة (1537 من 1706). [10]\nوهو غير مستخلص طحلب البلوط الطبيعي، اللي له حد عند IFRA. [5]",
+  "In perfume and cosmetics, we found no ban or limit on Evernyl in the lists we opened. [5][7][8][9] The warning is for the pure powder before it is diluted: it causes serious eye irritation [4] and may cause a skin allergy. [1]\nIFRA: we found no standard for it in the 51st Amendment, [5] nor its name in the letter of 31 August 2026 on the 52nd. [6]\nEuropean Union: we did not find it in the cosmetics regulation, version of 1 May 2026. [7]\nSaudi Food and Drug Authority: we did not find it in the list of prohibited [8] or restricted substances [9] in December 2026.\nThe undiluted material: ScenTree gives H317, meaning it may cause an allergic skin reaction. [1] The supplier Vigon says it causes serious eye irritation, irritates skin and may irritate the airways. [4] In company reports to the European Chemicals Agency, most do not class it as hazardous (1537 of 1706). [10]\nIt is not the same as natural oakmoss extract, which does have an IFRA limit. [5]"
+ ]
+}
