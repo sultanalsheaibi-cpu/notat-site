@@ -5646,6 +5646,66 @@
    "kind": "molecule",
    "alt": "florol florosa pyranol floral pyranol floriffol florosol florotyl flowerol frescoflor keflorol muguetol muguet alcohol 4-methyl-2-(2-methylpropyl)oxan-4-ol 2-isobutyl-4-methyltetrahydro-2h-pyran-4-ol isobutyl methyl tetrahydropyranol 63500-71-0 florole فلورول الفلورول فلوروسا بيرانول كحول الموغيه",
    "film": []
+  },
+  "bacdanol": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "bacdanol bagdanol bacdenol bakdanol bagdenol bacdanix sandranol sanjinol sanderol sandolene levosandol dartanol radjanol bangalol balinol sandalrome sandenol 28219-61-6 106185-75-5 ethyl trimethylcyclopentene butenol synthetic sandalwood iff aextra باكدانول الباكدانول باكدنول الباكدنول بكدانول باغدانول باقدانول ساندرانول سانجينول دارتانول ليفوساندول صندل صناعي صندل مصنع بديل الصندل",
+   "film": []
+  },
+  "styrallyl-acetate": {
+   "fam": [
+    "green",
+    "fruit",
+    "floral"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "styrallyl acetate styralyl acetate styrallylacetate styralylacetate styrolyl acetate gardenol 1-phenylethyl acetate alpha-methylbenzyl acetate methylbenzyl acetate methyl phenyl carbinyl acetate styrallyl ethanoate acetate de styrallyle acétate de styrallyle 93-92-5 أسيتات الستيراليل اسيتات الستيراليل أسيتات ستيراليل اسيتات ستيراليل أسيتات الستيرالايل ستيراليل اسيتيت جاردينول غاردينول",
+   "film": []
+  },
+  "bourgeonal": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "bourgeonal burgeonal bourgenal burgenal bourjeonal isolilial lilional liliphenal langeonal ligeonal 18127-01-0 butylphenyl propanal tert-butyl dihydrocinnamaldehyde lily of the valley muguet بورجونال البورجونال بورجيونال بورجينال بورغونال برجونال زنبق الوادي ريحة زنبق الوادي",
+   "film": []
   }
  }
 }

@@ -28,6 +28,18 @@
   [
    "CITES CoP19 Inf. 5 (Rev. 1): agarwood in CITES",
    "https://cites.org/sites/default/files/documents/E-CoP19-Inf-05-R1.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=22"
   ]
  ],
  "form": [
@@ -36,16 +48,16 @@
  ],
  "layers": {
   "top": [
-   "تختلف من دهن لدهن. مراجعة مستقلة لقت دهن هاينان 2005 حيواني وترابي وفيه جبن معتّق، ولقت كينام روج عسلي وزهري. [1]",
-   "It varies from oil to oil. One independent reviewer found Hainan 2005 animal-like and earthy with aged cheese, and Kinam Rouge honeyed and floral. [1]"
+   "تختلف من دهن لدهن. مراجع مستقل جرّب ستة أدهان عود من بائع واحد: دهن اسمه «هاينان 2005» لقاه حيواني وترابي وفيه ريحة جبن معتّق، ودهن اسمه «كينام روج» لقاه عسلي وزهري. [1]",
+   "It varies from oil to oil. One independent reviewer tried six oud oils from a single seller: the one named Hainan 2005 was animal-like and earthy with aged cheese, and the one named Kinam Rouge honeyed and floral. [1]"
   ],
   "heart": [
    "في هاينان 2005، بعد ساعة و45 دقيقة تقريبًا، يروح الجبن ويبقى عود مدخّن وجلد. [1]",
    "In Hainan 2005 the cheese goes after about 1 hour 45 minutes, leaving smoky oud and leather. [1]"
   ],
   "base": [
-   "هاينان 2005 ينتهي بليلك ناعم وكريمي ولمسة خوخ، وغرين بابوا ينتهي بخشب كريمي فيه نعناع. [1]",
-   "Hainan 2005 ends as soft, creamy lilac with a hint of peach; Green Papua ends as creamy wood with mint. [1]"
+   "هاينان 2005 ينتهي بليلك ناعم وكريمي ولمسة خوخ، ودهن ثاني اسمه «غرين بابوا» ينتهي بخشب كريمي فيه نعناع. [1]",
+   "Hainan 2005 ends as soft, creamy lilac with a hint of peach; another oil, named Green Papua, ends as creamy wood with mint. [1]"
   ]
  },
  "lasting": [
@@ -109,7 +121,7 @@
  ],
  "price": null,
  "safety": [
-  "تقييم حكومي أسترالي عام 2020 لزيت Aquilaria crassna صنّفه مادة تحرق الجلد وهو مركّز، بسبب أحماض فيه. واختباره على 103 أشخاص بتركيز 16٪ ما سبب حساسية. [6] والتقييم لنوع واحد، ما ينطبق على كل دهن.\nودهن العود من أشجار مدرجة في الملحق الثاني من CITES، وتجارته بين الدول تحتاج تصاريح، مع إعفاءات محدودة. [7] اسأل قبل ما تنقله من دولة لدولة.",
-  "A 2020 Australian government assessment of Aquilaria crassna oil classed it as corrosive to skin when undiluted, because of acids it contains. A test on 103 people at 16% caused no sensitisation. [6] It covers one species, not every oud oil.\nOud oil comes from trees listed in CITES Appendix II, so international trade needs permits, with limited exemptions. [7] Ask before you carry it across borders."
+  "انتبه: دهن العود المركّز ممكن يكون قاسي على الجلد. وفيه تقييم لنوع واحد منه، محسوب بدون اختبار على الجلد، صنّفه مادة تحرق الجلد. [6]\nالتصنيف من تقييم حكومي أسترالي عام 2020 لزيت Aquilaria crassna، محسوب من نسبة أحماض فيه، بدون اختبار تهيّج على الجلد. واختباره على 103 أشخاص بتركيز 16٪ ما سبب حساسية. [6] وهو لنوع واحد، ما ينطبق على كل دهن.\nللمصنّعين: ما لقينا معيار في IFRA للعود باسمه، [8] ولا مدخل له في لائحة مستحضرات التجميل الأوروبية [9] أو قوائم هيئة الغذاء والدواء السعودية (وفيه صفحتين منها ما قدرنا نفتحها).\nلكن البنزالدهيد، وهو من مكوّناته، له حد عند IFRA (0.25٪ في العطر)، [8] وينكتب على الملصق في أوروبا فوق 0.001٪ فيما يبقى على البشرة و0.01٪ فيما ينغسل، [9] وهو في قائمة المواد المقيّدة السعودية، يعني لاستخدامه شروط. [10]\nودهن العود من أشجار مدرجة في الملحق الثاني من CITES، وتجارته بين الدول تحتاج تصاريح، مع إعفاءات محدودة. [7] اسأل قبل ما تنقله من دولة لدولة.",
+  "Take care: concentrated oud oil can be harsh on skin. One assessment of one species, calculated without a skin irritation test, classed it as corrosive to skin. [6]\nThe classing comes from a 2020 Australian government assessment of one Aquilaria crassna oil, calculated from the acids in it, with no skin irritation test. A test on 103 people at 16% caused no sensitisation. [6] It covers one species, not every oud oil.\nFor makers: we found no IFRA standard for agarwood by name, [8] and no entry for it in the EU Cosmetics Regulation [9] or the Saudi Food and Drug Authority lists (two pages of which we could not open).\nBenzaldehyde, one of its compounds, is limited by IFRA (0.25% in fine fragrance), [8] must be named on EU labels above 0.001% in leave-on or 0.01% in rinse-off products, [9] and is on the Saudi restricted list, which means its use has conditions. [10]\nOud oil comes from trees listed in CITES Appendix II, so international trade needs permits, with limited exemptions. [7] Ask before you carry it across borders."
  ]
 }

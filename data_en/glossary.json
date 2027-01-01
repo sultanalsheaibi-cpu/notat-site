@@ -3,11 +3,15 @@
   "id": "notes",
   "t": "Fragrance notes",
   "lat": "النوتات العطرية",
-  "d": "A note is a single scent within a perfume. Notes fall into three layers by when they appear after application: top (head), heart and base. The split goes back to a 1955 paper by the English perfumer W. A. Poucher, who ranked fragrance materials by how quickly they evaporate on a coefficient from 1 to 100: top 1–14, heart 15–60, base 61–100.",
+  "d": "A note is a single scent within a perfume. Notes fall into three layers by when they appear after application: top (head), heart and base. The split is older than 1955: the perfumer Jean Carles, who directed a perfumery school in Grasse in 1946, taught it as a pyramid. In 1955 the English perfumer W. A. Poucher published a paper that ranked fragrance materials by how quickly they evaporate on a coefficient from 1 to 100: top 1–14, heart 15–60, base 61–100.",
   "src": [
    [
     "Poucher, W. A. (1955), A Classification of Odours and its Uses, Journal of the Society of Cosmetic Chemists 6(2)",
     "https://library.scconline.org/v006n02/4"
+   ],
+   [
+    "French Ministry of Culture, Joconde: the desk of Jean Carles (French)",
+    "https://pop.culture.gouv.fr/notice/joconde/08770047186"
    ]
   ]
  },
@@ -15,7 +19,7 @@
   "id": "pyramid",
   "t": "Fragrance pyramid",
   "lat": "الهرم العطري",
-  "d": "A three-tier picture of how a perfume’s scent changes over time: top notes on application, heart notes after a few minutes, and base notes that last for hours. It rests on the same idea as Poucher’s classification: the most volatile materials at the top, the slowest at the bottom.",
+  "d": "A three-tier picture of how a perfume’s scent changes over time: top notes on application, heart notes after a few minutes, and base notes that last for hours. It rests on the same idea of volatility as Poucher’s classification: the most volatile materials at the top, the slowest at the bottom.",
   "src": [
    [
     "Poucher (1955), Journal of the Society of Cosmetic Chemists",
@@ -31,7 +35,7 @@
   "id": "families",
   "t": "Olfactory families",
   "lat": "العائلات العطرية",
-  "d": "A classification that groups perfumes by their dominant character. The best known is by the Société Française des Parfumeurs (SFP): its first edition, in 1984, covered only feminine fragrances, and its 2001 edition lists seven families: citrus, floral, fougère, chypre, woody, amber (oriental) and leather.",
+  "d": "A classification that groups perfumes by their dominant character. A well-known one is by the Société Française des Parfumeurs (SFP): its first edition, in 1984, covered only feminine fragrances, and its 2001 edition lists seven families: citrus, floral, fougère, chypre, woody, amber (oriental) and leather.",
   "src": [
    [
     "NST: Classification des Parfums et Terminologie (SFP, 2001)",
@@ -71,7 +75,7 @@
   "id": "chypre",
   "t": "Chypre",
   "lat": "الشيبر",
-  "d": "A family built on the accord of bergamot, labdanum and oakmoss: freshness at the top, resinous and mossy depth at the base. It takes its name from Chypre, launched by François Coty in 1917 and now preserved at the Osmothèque. Perfumes of that name existed before Coty’s, but his became the reference for the family.",
+  "d": "A family built on the accord of bergamot, labdanum and oakmoss: freshness at the top, resinous and mossy depth at the base. It takes its name from Chypre, launched by François Coty in 1917 and now preserved at the Osmothèque, a perfume archive in France. Perfumes of that name existed before Coty’s, but his became the reference for the family.",
   "src": [
    [
     "Wikipedia: Chypre",
@@ -103,7 +107,7 @@
   "id": "niche",
   "t": "Niche perfumery",
   "lat": "عطور النيش",
-  "d": "Perfumes made by houses that make only fragrance, rather than fashion or beauty brands that offer fragrance alongside other products. They are usually made in smaller batches and sold in selected places. The term has broadened as some niche lines became as widespread as designer perfume.",
+  "d": "Perfumes made by houses whose main work is perfume, rather than fashion or beauty brands that offer fragrance alongside other products. They are usually made in smaller batches and sold in selected places. The term has broadened as some niche lines became as widespread as designer perfume.",
   "src": [
    [
     "NST: What is niche perfume",
@@ -119,15 +123,15 @@
   "id": "concentration",
   "t": "Concentration",
   "lat": "تركيز العطر",
-  "d": "The share of aromatic material in a perfume, which gives the names eau de cologne, eau de toilette, eau de parfum and extrait (parfum). These names are trade conventions with no binding international standard for their percentages, so they vary from house to house. Amouage, for example, cites industry averages of 3–10% for eau de toilette, 5–15% for eau de parfum and 20–30% for extrait.",
+  "d": "The share of aromatic material in a perfume, which gives the names eau de cologne, eau de toilette, eau de parfum and extrait (parfum). These names are trade conventions with no binding international standard for their percentages, so they vary from house to house. For example, IFRA, the International Fragrance Association, gives typical ranges of 5–15% for eau de toilette, 10–20% for eau de parfum and 15–40% for extrait.",
   "src": [
    [
     "Gulf News, citing IFRA: no international standard",
     "https://gulfnews.com/best-buys/why-eau-de-parfum-usually-lasts-longer-than-eau-de-toilette-1.500645424"
    ],
    [
-    "Amouage: EDT, EDP and Extrait",
-    "https://intercom.help/amouage/en/articles/5655709-the-difference-between-eau-de-toilette-eau-de-parfum-and-extrait-de-parfum"
+    "IFRA: About the IFRA Transparency List (typical concentration ranges)",
+    "https://ifrafragrance.org/transparency-list/about-the-ifra-transparency-list"
    ]
   ]
  },
@@ -171,7 +175,7 @@
   "src": [
    [
     "Blakeway et al. (1987), Chemical reactions in perfume ageing, International Journal of Cosmetic Science",
-    "https://europepmc.org/article/MED/19456979"
+    "https://doi.org/10.1111/j.1467-2494.1987.tb00475.x"
    ],
    [
     "Al-Khalil ibn Ahmad (d. 786), Kitab al-Ayn, entry ʿ-t-q",
@@ -2022,7 +2026,7 @@
   "id": "jasmine",
   "t": "Jasmine",
   "lat": "الياسمين",
-  "d": "A white flower picked by hand before dawn and made into an absolute. Sambac, or full, is another species of the genus.",
+  "d": "A white flower picked by hand before dawn and made into an absolute, a concentrated aromatic extract. Sambac, known in Arabic as ful, is another species of the genus.",
   "src": [
    [
     "Kew, Plants of the World Online: Jasminum grandiflorum",
@@ -2832,7 +2836,7 @@
   "id": "citronellal",
   "t": "Citronellal",
   "lat": "السيترونيلال",
-  "d": "A compound with a green lemon smell, found in makrut lime leaves and citronella oil, from which menthol is made.",
+  "d": "A green-lemon compound found in makrut lime leaves and citronella oil; menthol can be made from it.",
   "src": [
    [
     "ScenTree (perfumery database): Citronellal",
@@ -7318,6 +7322,100 @@
    "sci": "Acorus calamus",
    "part": "Rhizome",
    "origin": "The Irtysh river valley, Central Asia",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "bourgeonal",
+  "t": "Bourgeonal",
+  "lat": "البورجونال",
+  "d": "A synthetic material that smells of lily of the valley, green and watery. It is used in perfume and soap, currently up to a set limit.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Bourgeonal™",
+    "https://www.scentree.co/en/Bourgeonal%E2%84%A2.html"
+   ],
+   [
+    "Zviely (2012), aromatic aldehydes, Perfumer & Flavorist 37",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/02/pf.PF_37_03_052_04.pdf"
+   ],
+   [
+    "US patent 2,976,321 (Givaudan, filed 1959, granted 1961)",
+    "https://patents.google.com/patent/US2976321"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bourgeonal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-(4-tert-butylphenyl)propanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "bacdanol",
+  "t": "Bacdanol",
+  "lat": "الباكدانول",
+  "d": "A synthetic material that smells of sandalwood and starts from pine. In a German test, about one in five people could not detect it.",
+  "src": [
+   [
+    "IFF (maker): Bacdanol, Ingredients Compendium",
+    "https://www.iff.com/scent/ingredients-compendium/bacdanol/"
+   ],
+   [
+    "ScenTree (perfumery database): Bacdanol",
+    "https://www.scentree.co/en/Bacdanol%C2%AE.html"
+   ],
+   [
+    "Croy et al. (2015), Peripheral adaptive filtering in human olfaction? Three studies on prevalence and effects of olfactory training in specific anosmia in more than 1600 participants, Cortex 73",
+    "https://doi.org/10.1016/j.cortex.2015.08.018"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bacdanol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-ethyl-4-(2,2,3-trimethylcyclopent-3-en-1-yl)but-2-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "styrallyl-acetate",
+  "t": "Styrallyl acetate",
+  "lat": "أسيتات الستيراليل",
+  "d": "A green, rhubarb-like material used to build gardenia scents, with a small trace of it in cloves.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Styrallyl acetate",
+    "https://www.scentree.co/en/Styrallyl_acetate.html"
+   ],
+   [
+    "Symrise (maker): Styrallyl Acetate, product data sheet (PDF)",
+    "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_ohnePC_Datenblaetter/SYM_P_Styrallyl_Acetate.pdf"
+   ],
+   [
+    "John Wright (2014), Flavor Bites: alpha-Methylbenzyl acetate, Perfumer & Flavorist",
+    "https://www.perfumerflavorist.com/flavor/article/21857729/flavor-bites-alpha-methylbenzyl-acetate"
+   ],
+   [
+    "Gassenmeier, Schwager, Houben and Clery (2017), Unequivocal Identification of 1-Phenylethyl Acetate in Clove Buds and Clove Essential Oil, Foods",
+    "https://doi.org/10.3390/foods6070046"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/styrallyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-Phenylethyl acetate",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

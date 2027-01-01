@@ -44,6 +44,14 @@
   [
    "IFRA Standards, 51st Amendment",
    "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=7"
+  ],
+  [
+   "Species+ (CITES species database): Dipteryx",
+   "https://speciesplus.net/api/v1/taxon_concepts/13170"
   ]
  ],
  "form": [
@@ -52,8 +60,8 @@
  ],
  "layers": null,
  "lasting": [
-  "البائعين يختلفون في ثباته على شريط الشم: PerfumersWorld يقول 85 ساعة، [2] وEvocative Perfumes يقول 364. [8]",
-  "Sellers disagree on how long it lasts on a blotter: PerfumersWorld says 85 hours, [2] Evocative Perfumes says 364. [8]"
+  "الباعة يختلفون في ثباته على شريط الشم: PerfumersWorld يقول 85 ساعة، [2] وEvocative Perfumes يقول 364 ساعة. [8]",
+  "Sellers disagree on how long it lasts on a blotter: PerfumersWorld says 85 hours, [2] Evocative Perfumes says 364 hours. [8]"
  ],
  "part": {
   "t": [
@@ -102,7 +110,7 @@
   ]
  },
  "safety": [
-  "عليه حد استخدام من IFRA في العطور، لأنه ممكن يسبب حساسية للجلد، وبسبب سمّيته بكميات عالية. [1] وحدّه في العطر 1.5٪ من المنتج. [11]\nوالاتحاد الأوروبي يعدّه من مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10]",
-  "IFRA limits its use in perfume because it may cause skin allergy and is toxic in large amounts. [1] The limit in perfume is 1.5% of the product. [11]\nThe EU also lists it as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [10]"
+  "الكومارين ممكن يسبب حساسية للجلد عند بعض الناس. [1]\nIFRA تحدّ استخدامه في العطور بسبب الحساسية، وبسبب سمّيته بكميات عالية. [1] وحدّه في العطر 1.5٪ من المنتج. [11]\nوالاتحاد الأوروبي يعدّه من مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [10]\nوهو كذلك في قائمة المواد المقيدة عند هيئة الغذاء والدواء السعودية، يعني استخدامه له شروط، مو ممنوع. [12]\nأما شجرة التونكا، من مصادره الطبيعية، فهي في الملحق الثاني من اتفاقية CITES لتجارة الأنواع المهددة، والإدراج يخص الخشب ومنتجاته، مو البذور. [13]",
+  "Coumarin can cause skin allergy in some people. [1]\nIFRA limits its use in perfume because of that allergy and because it is toxic in large amounts. [1] The limit in perfume is 1.5% of the product. [11]\nThe EU also lists it as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [10]\nIt is also on the Saudi Food and Drug Authority's restricted list, which means its use has conditions, not that it is banned. [12]\nThe tonka tree, one of its natural sources, is in Appendix II of CITES; the listing covers its wood and wood products, not the seeds. [13]"
  ]
 }

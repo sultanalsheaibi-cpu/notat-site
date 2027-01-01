@@ -36,6 +36,22 @@
   [
    "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
    "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=8"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=35"
+  ],
+  [
+   "CITES: Annexes I, II et III, valid from 5 March 2026 (French edition)",
+   "https://cites.org/sites/default/files/fra/app/2026/F-Appendices-2026-03-05.pdf"
   ]
  ],
  "form": [
@@ -112,8 +128,8 @@
   }
  ],
  "molnote": [
-  "أكثر مركّب في زيت ظفار هو الليمونين، 33.5٪، [4] وما هو من المركّبات الأساسية اللي سمّتها دراسة الشم. [3]",
-  "The most abundant compound in the Dhofar oil is limonene, 33.5%, [4] but the smelling study does not name it as a key odorant. [3]"
+  "أكثر مركّب في الزيت اللي حللته دراسة 2008 هو الليمونين، 33.5٪، [4] وما هو من المركّبات الأساسية اللي سمّتها دراسة الشم. [3]",
+  "The most abundant compound in the oil analysed in the 2008 study is limonene, 33.5%, [4] but the smelling study does not name it as a key odorant. [3]"
  ],
  "price": {
   "fig": "€1,900",
@@ -129,7 +145,7 @@
   "date": "2026-12-22"
  },
  "safety": [
-  "زيت Boswellia sacra المركّز يهيّج الجلد، وممكن يسبب حساسية، حسب نشرة السلامة عند Bulk Naturals. [8]\nوالاتحاد الأوروبي يعدّ البينين، وهو من مكوّناته، من مسببات حساسية العطور. لازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]",
-  "Undiluted Boswellia sacra oil irritates skin and may cause an allergic reaction, according to the Bulk Naturals safety data sheet. [8]\nThe EU lists pinene, one of its components, as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9]"
+  "زيت اللبان المركّز يهيّج الجلد وممكن يسبب حساسية، فلا تحطه على بشرتك صرف. [8]\nللمصنّعين: ما لقينا معيار في IFRA باسم اللبان، لكن زيته ممكن يكون غني بالليمونين، [4] وIFRA تطلب لليمونين والمواد الطبيعية الغنية فيه قيمة بيروكسيد (مقياس تأكسد الزيت) أقل من 20 ملّي مول للتر. [10]\nالاتحاد الأوروبي يلزم بكتابة الليمونين والبينين على الملصق إذا زاد الواحد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nهيئة الغذاء والدواء السعودية: الليمونين [11] والألفا-بينين والبيتا-بينين [12] في قائمة المواد المقيّدة، يعني لاستخدامها شروط، مو إنها ممنوعة. وما لقينا مدخل باسم اللبان.\nوما لقينا البوسويليا المذكورة هنا (sacra) في ملاحق CITES. [13]",
+  "Undiluted frankincense oil irritates skin and may cause an allergic reaction, so do not put it on your skin neat. [8]\nFor makers: we found no IFRA standard for frankincense by name, but the oil can be rich in limonene, [4] and IFRA asks that limonene and natural materials rich in it have a peroxide value (a measure of oxidation) below 20 mmol per litre. [10]\nThe EU requires limonene and pinene to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nSaudi Food and Drug Authority: limonene [11], alpha-pinene and beta-pinene [12] are on the restricted list, which means their use has conditions, not that they are banned. We found no entry for frankincense by name.\nWe did not find Boswellia sacra in the appendices of CITES. [13]"
  ]
 }
