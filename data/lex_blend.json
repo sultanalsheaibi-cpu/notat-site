@@ -2149,5 +2149,50 @@
    "ريحتي أناناس، بس من العلبة",
    "I smell of pineapple, but from the tin"
   ]
+ },
+ {
+  "id": "helional",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "من 100 ريحة، أنا اللي فتحت القفل",
+   "Of 100 smells, I alone opened the lock"
+  ]
+ },
+ {
+  "id": "evernyl",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "قالوا بدون ريحة، وطلعت ريحتي غابة",
+   "They called me odourless; I smell of forest"
+  ]
+ },
+ {
+  "id": "ethyl-linalool",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "قريبي مكتوب على علبة عطرك، وأنا لا",
+   "My relative is on the box, I'm not"
+  ]
+ },
+ {
+  "id": "tetrahydrolinalool",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أربع ذرات زيادة خلّتني أصمد بالكلور",
+   "Four extra atoms let me survive bleach"
+  ]
+ },
+ {
+  "id": "florol",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "قالوا إني في جادور، وأنا في معطر الجو",
+   "Reported in J’adore, found in air fresheners"
+  ]
  }
 ]

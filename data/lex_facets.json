@@ -5545,6 +5545,107 @@
    "kind": "molecule",
    "alt": "allyl amyl glycolate allyl amyl glycollate allyl isoamyl glycolate alyl amyl glycolate allyl amil glicolate aag galbanum glycolate isogalbanate isoamyl allylglycolate allyl isoamyloxyacetate allyl (3-methylbutoxy)acetate 67634-00-8 67634-01-9 أليل أميل جليكولات أليل أميل غليكولات أليل أميل قليكولات اليل اميل جليكولات اليل اميل غليكولات اليل اميل جلايكولات جليكولات الأليل أميل أناناس معلب اناناس معلب ريحة علبة الأناناس canned pineapple tinned pineapple",
    "film": []
+  },
+  "helional": {
+   "fam": [
+    "marine",
+    "floral"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "helional helionel hellional helionale ocean propanal tropional aquanal heliogan heliobouquet floramelon florial neohelial heliofresh helionix heliofolal MMDHCA methylenedioxyphenyl methylpropanal 1205-17-0 هيليونال الهيليونال هليونال الهليونال هيليونال ألدهيد هيلونال شمام مائي بحري",
+   "film": []
+  },
+  "evernyl": {
+   "fam": [
+    "earthy",
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "evernyl evernil everniyl veramoss vera moss verymoss atralone everniate mousse cristal crystal moss synthetic oakmoss oakmoss synthetic methyl atratate methyl atrarate methyl beta-orcinolcarboxylate atraric acid methyl 2,4-dihydroxy-3,6-dimethylbenzoate 4707-47-5 الإيفرنيل إيفرنيل ايفرنيل الايفرنيل إيفيرنايل ايفيرنايل إيفرنايل حمض الأتراريك حمض الاتراريك ميثيل 2,4-ديهيدروكسي-3,6-ديميثيل بنزوات",
+   "film": []
+  },
+  "ethyl-linalool": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ethyl linalool ethyllinalool ethyl linalol ethyl-linalool etyl linalool homolinalool homolinalol 10339-55-6 3,7-dimethyl-1,6-nonadien-3-ol 3,7-dimethylnona-1,6-dien-3-ol إيثيل لينالول الإيثيل لينالول ايثيل لينالول الايثيل لينالول اثيل لينالول ايثايل لينالول إيثيل اللينالول هومولينالول",
+   "film": []
+  },
+  "tetrahydrolinalool": {
+   "fam": [
+    "floral",
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "tetrahydrolinalool tetrahydro linalool tetra hydro linalool tetrahydrolinalol tétrahydrolinalol thl linalool tetrahydride 3,7-dimethyloctan-3-ol 3,7-dimethyl-3-octanol 2,6-dimethyl-6-octanol 78-69-3 تتراهيدرو لينالول التتراهيدرو لينالول تتراهيدرولينالول التتراهيدرولينالول تتراهايدرو لينالول تترا هيدرو لينالول تتراهيدرو لينلول ريحة المنظفات ريحة الغسيل",
+   "film": []
+  },
+  "florol": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "florol florosa pyranol floral pyranol floriffol florosol florotyl flowerol frescoflor keflorol muguetol muguet alcohol 4-methyl-2-(2-methylpropyl)oxan-4-ol 2-isobutyl-4-methyltetrahydro-2h-pyran-4-ol isobutyl methyl tetrahydropyranol 63500-71-0 florole فلورول الفلورول فلوروسا بيرانول كحول الموغيه",
+   "film": []
   }
  }
 }

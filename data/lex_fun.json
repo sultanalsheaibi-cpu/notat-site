@@ -10256,5 +10256,224 @@
     "key": "aag_bc"
    }
   ]
+ },
+ "helional": {
+  "hook": [
+   "حطوا خلطة من 100 مادة على مستقبل واحد من أنف الإنسان، وما شغّله منها إلا الهيليونال.",
+   "They put a mix of 100 materials on one receptor from the human nose, and only one of them switched it on: Helional.",
+   "hn_wz"
+  ],
+  "near": [
+   "يمكن تلقاه في صابون يدين أو بلسم شعر. الاسم على العلبة: Methylenedioxyphenyl Methylpropanal.",
+   "You may find it in a hand soap or a hair conditioner. The name on the pack: Methylenedioxyphenyl Methylpropanal.",
+   "hn_in"
+  ],
+  "myth": [
+   "تحسب ريحة الشمام في العطر لازم تجي من شمام؟ الهيليونال يعطيها، وهو مصنّع ومو موجود في الطبيعة.",
+   "Think a melon smell in perfume must come from a melon? Helional gives it, and it is synthetic and not found in nature.",
+   "hn_st"
+  ],
+  "clues": [
+   [
+    "بويضة ضفدع حسّت فيني في المختبر",
+    "A frog's egg sensed me in the lab",
+    "hn_wz"
+   ],
+   [
+    "ناس يقولون ريحتي زهر، وناس يقولون بحر",
+    "Some say I smell of flowers, some say the sea",
+    "hn_tg"
+   ],
+   [
+    "ريحتي مائية وخضرا، وفيها شمام",
+    "I smell watery and green, with melon",
+    "hn_tg"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "hedione",
+    "why": [
+     "صانع عطور قال إن الاثنين، مع مواد ثانية، خلّوا ريحة Diorella طبيعية بشكل مو عادي",
+     "A perfumer said that Helional and Hedione, with other materials, gave Diorella an exceptional naturalness"
+    ],
+    "key": "hn_tg"
+   }
+  ]
+ },
+ "evernyl": {
+  "hook": [
+   "أول وصف علمي للإيفرنيل قال إنه بدون ريحة، وطلع أهم مادة في ريحة طحلب البلوط.",
+   "The first scientific description said Evernyl had no smell; it turned out to be the key to the smell of oakmoss.",
+   "ev_jt"
+  ],
+  "near": [
+   "ممكن تشمه وأنت ما تدري: يدخل في منعّم الملابس والشموع والبخور.",
+   "You may be smelling it without knowing: it goes into fabric softener, candles and incense.",
+   "ev_pf"
+  ],
+  "myth": [
+   "تحسب ريحة طحلب البلوط في عطرك من الطحلب نفسه؟ ممكن تكون من مسحوق مصنّع حطوه بدله.",
+   "Think the oakmoss smell in your perfume comes from the moss? It may be a synthetic powder used in its place.",
+   "evernyl__ev_st"
+  ],
+  "clues": [
+   [
+    "أول من وصفني قال عني: ما له ريحة",
+    "The first to describe me said: no smell",
+    "ev_jt"
+   ],
+   [
+    "شكلي مسحوق أبيض، وريحتي خشب وبودرة",
+    "I look like white powder and smell of wood and powder",
+    "ev_pf"
+   ],
+   [
+    "أدخل العطر بدل طحلب البلوط",
+    "I go into perfume in place of oakmoss",
+    "evernyl__ev_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "الباتشولي من أساسات عطور الشيبر (Chypre)، وفيها ممكن تلقى الإيفرنيل بدل طحلب البلوط.",
+     "Patchouli is one of the foundations of chypre perfumes, where Evernyl can stand in for oakmoss."
+    ],
+    "key": "ev_pf"
+   },
+   {
+    "id": "tonka",
+    "why": [
+     "التونكا والإيفرنيل يلتقون في قاعدة عطر Legend من Montblanc.",
+     "Tonka and Evernyl meet in the base of Montblanc's Legend."
+    ],
+    "key": "ev_mb"
+   }
+  ]
+ },
+ "ethyl-linalool": {
+  "hook": [
+   "ممكن يكون في عطرك وما تدري: قانون أوروبا يطلب اسم قريبه اللينالول، أما هو فتكفي عنه كلمة Parfum.",
+   "It may be in your perfume without you knowing: EU law asks for its relative linalool by name, while the word Parfum covers it.",
+   "etl_eu"
+  ],
+  "near": [
+   "في منعّم الملابس. صانع العطور بوا كامبس يقول إنه يدخل فيه كثير.",
+   "In fabric softener. The perfumer Boix Camps says it is widely used there.",
+   "etl_b99"
+  ],
+  "myth": [
+   "تحسب «إيثيل» يعني الكحول اللي في العطر؟ لا، هذا اسم قطعة صغيرة في طرف الجزيء.",
+   "Think “ethyl” means the alcohol in perfume? No, it names a small piece at the end of the molecule.",
+   "etl_pe"
+  ],
+  "clues": [
+   [
+    "لي توأم نفس ذراتي، بس ريحته أضعف مني بكثير",
+    "I have a twin with my very atoms, but its smell is far weaker",
+    "etl_y"
+   ],
+   [
+    "خميرة في مختبر تعلمت تصنعني عام 2025",
+    "A laboratory yeast learned to make me in 2025",
+    "etl_y"
+   ],
+   [
+    "ريحتي زهور وبرغموت، وأحلى من قريبي المشهور في العطور",
+    "I smell of flowers and bergamot, sweeter than my famous relative",
+    "etl_giv"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "dihydromyrcenol",
+    "why": [
+     "بوا كامبس يقول إن الإيثيل لينالول يطلع مرة حلو معه",
+     "Boix Camps says ethyl linalool combines extremely well with it"
+    ],
+    "key": "etl_b99"
+   }
+  ]
+ },
+ "tetrahydrolinalool": {
+  "hook": [
+   "عطر فيه هالمادة قعد 14 شهر داخل الكلور، وريحته للحين قوية.",
+   "A perfume with this material sat in bleach for 14 months and still smelled strong.",
+   "thl_bl"
+  ],
+  "near": [
+   "في سائل الغسيل وجل غسالة الصحون ومعطّر الجو، حسب قاعدة بيانات للمنتجات في أمريكا وكندا.",
+   "In laundry liquid, dishwasher gel and air freshener, according to a database of US and Canadian products.",
+   "thl_cp"
+  ],
+  "myth": [
+   "تحسب الكلور يخرّب كل العطور؟ لا، فيه مواد عطرية قليلة تصمد معه، وهذي وحدة منها.",
+   "Think bleach ruins every perfume? No, some scent materials survive it, and this is one.",
+   "thl_bl"
+  ],
+  "clues": [
+   [
+    "لقوني في ريحة أنثى الليمور، بس في موسم التزاوج",
+    "They found me in a female lemur’s scent, but only in the breeding season",
+    "thl_lem"
+   ],
+   [
+    "غسلوا البلاستيك بثلاث طرق، وبقت ريحتي",
+    "They washed the plastic in three ways, and my smell stayed",
+    "thl_pe"
+   ],
+   [
+    "أخوي في اللافندر، وأنا زدت عليه أربع ذرات هيدروجين",
+    "My brother lives in lavender; I have four more hydrogen atoms",
+    "thl_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "lavender",
+    "why": [
+     "يدخل في خلطات اللافندر عشان يضبط ريحتها ويمزج موادها",
+     "It goes into lavender blends to adjust the smell and bring the materials together"
+    ],
+    "key": "thl_arc"
+   }
+  ]
+ },
+ "florol": {
+  "hook": [
+   "مادة وحدة تلقاها في 349 معطر جو في قاعدة بيانات أمريكية، ومعها شامبوهات وواقي شمس.",
+   "One material: a US database lists it in 349 air fresheners, and in shampoos and sunscreen as well.",
+   "flo_ep"
+  ],
+  "near": [
+   "في معطرات الجو: ريحة الزهر الناعم النظيف ممكن تكون منه.",
+   "In air fresheners: that soft, clean flower smell may be coming from it.",
+   "flo_ep"
+  ],
+  "myth": [
+   "تحسب عطر الموغيه فيه زيت الزهرة؟ جيرلان تقول إن ريحتها ما تُستخلص.",
+   "Think a muguet perfume holds the flower's oil? Guerlain says its scent cannot be extracted.",
+   "flo_gu"
+  ],
+  "clues": [
+   [
+    "ذرّاتي نفس ذرّات مادة أقدم مني، بس ترتيبي غير",
+    "My atoms match an older material's, in another order",
+    "flo_st"
+   ],
+   [
+    "أختي الكبيرة مسمّينها على مغني فرنسي",
+    "My elder sister is named after a French singer",
+    "flo_bm"
+   ],
+   [
+    "ريحتي زنبق وادي نظيف، وما طلعت من زهرة",
+    "I smell of clean lily of the valley, yet no flower made me",
+    "flo_bm"
+   ]
+  ],
+  "pair": null
  }
 }

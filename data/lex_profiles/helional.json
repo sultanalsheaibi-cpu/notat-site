@@ -1,0 +1,83 @@
+{
+ "id": "helional",
+ "src": [
+  [
+   "ScenTree (perfumery database): Helional",
+   "https://www.scentree.co/en/Helional%C2%AE.html"
+  ],
+  [
+   "The Good Scents Company (trade database): ocean propanal, quoting perfumer Arcadi Boix Camps",
+   "https://www.thegoodscentscompany.com/data/rw1007732.html"
+  ],
+  [
+   "Première Peau (perfume house): Helional, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/helional"
+  ],
+  [
+   "Cometto-Muñiz and Abraham (2010), Odor detection by humans of aliphatic aldehydes and helional, Chemical Senses",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2912639/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "PubChem (US National Library of Medicine): compound 64805, GHS Classification",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/64805"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of prohibited ingredients",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of restricted substances",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "NITE (Japan): GHS classification of 1205-17-0, fiscal year 2022",
+   "https://www.chem-info.nite.go.jp/chem/english/ghs/22-jniosh-2026e.html"
+  ],
+  [
+   "PubChemLite: compound 64805",
+   "https://pubchemlite.lcsb.uni.lu/e/compound/64805"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة، مصنّع",
+  "A liquid of a single compound, synthetic"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم (شريط يغمسونه في السائل) يقعد حوالي 60 ساعة إذا كان مخفف إلى 1٪، حسب دار العطور Première Peau. [3] وموقع Good Scents يكتب 64 ساعة للمادة الصافية. [2] وما لقينا رقم على البشرة.",
+  "On a smelling strip (paper dipped in the liquid) it lasts about 60 hours when diluted to 1%, says the perfume house Première Peau. [3] Good Scents gives 64 hours for the pure material. [2] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الهيليونال",
+    "Helional"
+   ],
+   "f": "C11H12O3",
+   "smiles": "CC(CC1=CC2=C(C=C1)OCO2)C=O",
+   "d": [
+    "غمّس ورقة الشم فيه وقرّبها: أول شي شمام منعش ومائي. ارجع لها بعد كم ساعة وتلقاها صارت زهر حلو. وبعد كم يوم تطلع ريحة تبن، ومعها لوز ناعم. هذا وصف دار العطور Première Peau. [3] وموقع ScenTree يقارنه بالكالون، المادة المشهورة بريحة البحر، ويقول إن الهيليونال أهدى منه وأقل بحرية. [1] ومع إنه هادي، أنفك يلقطه لو كان شوي مرة: في تجربة على 6 مواد، هو ومادة ثانية اسمها أوكتانال انشمّوا من أقل كمية. [4]",
+    "Dip a smelling strip in it and bring it close: first comes fresh, watery melon. Go back after a few hours and it has turned sweet and floral. After a few days come hay and soft almond. That is how the perfume house Première Peau describes it. [3] ScenTree compares it with Calone, the material famous for its sea smell, and says Helional is quieter and less marine. [1] Quiet as it is, a tiny amount can be smelled: in a test of 6 materials, it and another called octanal were smelled at the lowest amounts. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,128.1 L 68.0,119.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 68.0,119.9 L 97.0,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 97.0,153.9 L 141.0,145.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 141.0,145.7 L 155.9,103.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 148.6,144.2 L 160.9,109.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 155.9,103.5 L 199.8,95.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 199.8,95.3 L 228.9,129.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 197.2,102.6 L 221.3,130.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 228.9,129.3 L 214.0,171.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 214.0,171.4 L 170.1,179.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 209.0,165.5 L 172.7,172.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 228.9,129.3 L 262.9,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 269.6,104.2 L 266.6,67.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 266.6,67.5 L 230.4,58.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-1 atom-12' d='M 68.0,119.9 L 82.8,77.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 82.8,77.8 L 60.7,51.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 75.2,79.2 L 55.6,56.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-3' d='M 170.1,179.6 L 141.0,145.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-11 atom-5' d='M 218.2,65.2 L 199.8,95.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 95.6,152.2 L 97.0,153.9 L 99.2,153.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 155.1,105.6 L 155.9,103.5 L 158.1,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.8,169.3 L 214.0,171.4 L 211.8,171.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.3,179.2 L 170.1,179.6 L 168.6,177.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 266.8,69.3 L 266.6,67.5 L 264.8,67.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 82.1,79.9 L 82.8,77.8 L 81.7,76.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 264.4 112.1\nQ 264.4 109.1, 265.9 107.4\nQ 267.4 105.7, 270.2 105.7\nQ 273.0 105.7, 274.5 107.4\nQ 276.0 109.1, 276.0 112.1\nQ 276.0 115.2, 274.5 116.9\nQ 273.0 118.7, 270.2 118.7\nQ 267.4 118.7, 265.9 116.9\nQ 264.4 115.2, 264.4 112.1\nM 270.2 117.3\nQ 272.1 117.3, 273.2 116.0\nQ 274.2 114.7, 274.2 112.1\nQ 274.2 109.6, 273.2 108.4\nQ 272.1 107.1, 270.2 107.1\nQ 268.3 107.1, 267.2 108.4\nQ 266.2 109.6, 266.2 112.1\nQ 266.2 114.7, 267.2 116.0\nQ 268.3 117.3, 270.2 117.3\n' fill='currentColor'/>\n<path class='atom-11' d='M 217.3 57.2\nQ 217.3 54.1, 218.8 52.4\nQ 220.3 50.7, 223.1 50.7\nQ 225.9 50.7, 227.4 52.4\nQ 228.9 54.1, 228.9 57.2\nQ 228.9 60.2, 227.4 62.0\nQ 225.9 63.7, 223.1 63.7\nQ 220.3 63.7, 218.8 62.0\nQ 217.3 60.3, 217.3 57.2\nM 223.1 62.3\nQ 225.1 62.3, 226.1 61.0\nQ 227.1 59.7, 227.1 57.2\nQ 227.1 54.7, 226.1 53.4\nQ 225.1 52.2, 223.1 52.2\nQ 221.2 52.2, 220.1 53.4\nQ 219.1 54.7, 219.1 57.2\nQ 219.1 59.7, 220.1 61.0\nQ 221.2 62.3, 223.1 62.3\n' fill='currentColor'/>\n<path class='atom-13' d='M 45.4 46.0\nQ 45.4 43.0, 46.9 41.3\nQ 48.4 39.6, 51.2 39.6\nQ 54.0 39.6, 55.5 41.3\nQ 57.0 43.0, 57.0 46.0\nQ 57.0 49.1, 55.5 50.8\nQ 54.0 52.6, 51.2 52.6\nQ 48.4 52.6, 46.9 50.8\nQ 45.4 49.1, 45.4 46.0\nM 51.2 51.1\nQ 53.1 51.1, 54.2 49.9\nQ 55.2 48.5, 55.2 46.0\nQ 55.2 43.5, 54.2 42.3\nQ 53.1 41.0, 51.2 41.0\nQ 49.3 41.0, 48.2 42.3\nQ 47.2 43.5, 47.2 46.0\nQ 47.2 48.6, 48.2 49.9\nQ 49.3 51.1, 51.2 51.1\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "جزيء الهيليونال له شكلين، والرسمة تمثّل الشكلين مع بعض، [11] لأن اللي في العطور غالبًا خليط منهم. [1]",
+  "The molecule has two forms and the drawing stands for both, [11] because what goes into perfume is mostly a mix of the two. [1]"
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. المادة ممكن تسبب حساسية جلد لبعض الناس. [6] ورابطة العطور الدولية IFRA حاطة حد لكميتها في العطر، وصانع العطر هو اللي يلتزم فيه، مو أنت. [5]\nحد IFRA (التعديل 51) هو 2.6٪ من العطر الجاهز، ولباقي المنتجات حدود ثانية أقل أو أعلى. والسبب حساسية الجلد، واحتمال ضرر على الجسم لو زادت الكمية. [5]\nما لقينا المادة في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [7]\nوما لقيناها في اللي قريناه من قائمة المواد المحظورة [8] والمقيّدة [9] عند هيئة الغذاء والدواء السعودية، وباقي ثلاث صفحات ما فتحت لنا.\nعبارات الخطر للمادة الصافية قبل تخفيفها: ممكن تسبب حساسية للجلد (H317)، وسامّة للكائنات اللي تعيش في الموية، وضررها يطوّل (H411). [1][6]\nواليابان صنّفت المادة الصافية في 2022 «مشتبه بضررها على الخصوبة أو الجنين» (H361). السبب تجربة على جرذان، بجرعات أتعبت الجرذان الكبار نفسهم. وهذا عن المادة الصافية، مو عن عطر جاهز. [10]",
+  "These lines concern perfume and cosmetics. The material can cause skin allergy in some people. [6] The International Fragrance Association, IFRA, sets a limit on how much goes into a perfume, and keeping to it is the perfume maker's job, not yours. [5]\nThe IFRA limit (51st Amendment) is 2.6% of the finished perfume, with other limits, lower or higher, for other products. The reasons are skin allergy and possible harm to the body at high amounts. [5]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [7]\nWe did not find it on the Saudi Food and Drug Authority's list of prohibited ingredients [8] or of restricted ones [9], though three pages would not open for us.\nHazard statements for the pure material, before dilution: may cause an allergic skin reaction (H317), and toxic to aquatic life with long lasting effects (H411). [1][6]\nIn 2022 Japan classed the pure material as \"suspected of damaging fertility or the unborn child\" (H361). This rests on a study in rats, at doses that made the adult rats themselves unwell. It is about the pure material, not a finished perfume. [10]"
+ ]
+}
