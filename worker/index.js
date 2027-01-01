@@ -1,4 +1,5 @@
 // Exact files are served by Cloudflare before this code runs. This keeps the addresses the site already uses:
+// Entry pages have one address: /lexicon/kadi.html moves to /lexicon/kadi for good (the same pages were listed twice in Google).
 // /lexicon/kadi -> lexicon/kadi.html, / and /lisan/ -> index.html, /lisan -> /lisan/, anything else -> 404.
 const page = async (request, env, path) => {
   const url = new URL(request.url); url.pathname = path; url.search = "";
@@ -10,6 +11,8 @@ export default {
     const url = new URL(request.url);
     if (url.hostname === "www.notat.sa") { url.hostname = "notat.sa"; return Response.redirect(url, 301); }
     const p = url.pathname;
+    const old = /^((?:\/(?:en|fr|es))?\/lexicon\/[a-z0-9-]+)\.html$/.exec(p);
+    if (old && (await page(new Request(request.url), env, p))) { url.pathname = old[1]; return Response.redirect(url, 301); }
     if (p.endsWith("/")) { const r = await page(request, env, p + "index.html"); if (r) return r; }
     else if (!/\.[a-z0-9]{2,5}$/i.test(p)) {
       const r = await page(request, env, p + ".html"); if (r) return r;

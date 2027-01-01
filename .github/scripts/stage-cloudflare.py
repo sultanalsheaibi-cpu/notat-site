@@ -75,7 +75,7 @@ def main():
     if missing:
         raise SystemExit(f'Required assets missing: {sorted(missing)}')
     print(f'share button on {shared} of {sum(n.endswith(".html") for n in copied)} pages')
-    config = dict(name='notat-site', main='worker/index.js', compatibility_date='2026-12-17', workers_dev=True, preview_urls=False, assets={'directory': './public', 'binding': 'ASSETS', 'html_handling': 'none', 'not_found_handling': 'none'})
+    config = dict(name='notat-site', main='worker/index.js', compatibility_date='2026-12-17', workers_dev=True, preview_urls=False, assets={'directory': './public', 'binding': 'ASSETS', 'html_handling': 'none', 'not_found_handling': 'none', 'run_worker_first': ['/lexicon/*.html', '/en/lexicon/*.html', '/fr/lexicon/*.html', '/es/lexicon/*.html']})
     write_new(out, 'wrangler.jsonc', (json.dumps(config, indent=2) + '\n').encode())
     write_new(out, 'public-files.txt', ('\n'.join(sorted(copied - {'worker/index.js'})) + '\n').encode())
     print(f'{len(copied) - 1} allowlisted public-tree files from commit {commit}. Version/preview URLs explicitly disabled.')
