@@ -44,6 +44,14 @@
   [
    "SFDA: قائمة المواد المقيدة في منتجات التجميل (restricted cosmetic substances, in Arabic)",
    "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=10"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=15"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=34"
   ]
  ],
  "form": [
@@ -120,12 +128,12 @@
   }
  ],
  "molnote": [
-  "رقم الداماسكينون محسوب من حد الشم وعلى ورد بلغاري. ما لقينا قياسه في الورد الطائفي.",
-  "The damascenone figure is calculated from smell thresholds, and for Bulgarian rose. We found no measurement of it in Taif rose."
+  "رقم الداماسكينون مو مقاس بالأنف مباشرة: محسوب من «حد الشم» (أقل كمية يلقطها الأنف)، وعلى ورد بلغاري. ما لقينا قياسه في الورد الطائفي.",
+  "The damascenone figure is calculated from smell thresholds (the smallest amount the nose can detect), and for Bulgarian rose. We found no measurement of it in Taif rose."
  ],
  "price": null,
  "safety": [
-  "ScenTree ما لقت معيار من IFRA للزيت نفسه، [3] لكن IFRA تقيّد مكوّنات فيه، مثل السيترونيلول والجيرانيول. [8] والاتحاد الأوروبي يحط زيت الورد الدمشقي في قائمة مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nوفي زيت الورد مادة اسمها الميثيل يوجينول، وحدّها في العطر 0.011٪ من المنتج عند IFRA، [8] و0.01٪ في الاتحاد الأوروبي [10] وفي قائمة هيئة الغذاء والدواء السعودية. [11]\nوالداماسكينون من مجموعة الروز كيتونات، ومجموعها حدّه 0.043٪ في العطر عند IFRA، [8] و0.02٪ في الاتحاد الأوروبي. [10]",
-  "ScenTree finds no IFRA standard for the oil itself, [3] but IFRA restricts components of it, such as citronellol and geraniol. [8] The EU lists Rosa damascena flower oil as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nRose oil contains methyl eugenol. Its limit in perfume is 0.011% of the product under IFRA, [8] and 0.01% in the EU [10] and on the Saudi Food and Drug Authority list. [11]\nDamascenone belongs to the rose ketones, whose total is capped at 0.043% in perfume by IFRA [8] and at 0.02% in the EU. [10]"
+  "انتبه: دهن الورد من مسببات حساسية العطور، وممكن يحسّس جلد بعض الناس.\nقاعدة بيانات العطور ScenTree ما لقت معيار من IFRA للزيت نفسه، [3] لكن IFRA تقيّد مكوّنات فيه، مثل السيترونيلول والجيرانيول. [8] والاتحاد الأوروبي يحط زيت الورد الدمشقي في قائمة مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9] وهيئة الغذاء والدواء السعودية مدرجته في قائمة المواد المقيّدة، ومعنى «مقيّدة» إن استخدامها له شروط، مو إنها ممنوعة. [13]\nوفي زيت الورد مادة اسمها الميثيل يوجينول، وحدّها في العطر 0.011٪ من المنتج عند IFRA، [8] و0.01٪ في الاتحاد الأوروبي [10] وعند الهيئة السعودية. [11]\nوالداماسكينون من مجموعة الروز كيتونات، ومجموعها حدّه 0.043٪ في العطر عند IFRA، [8] و0.02٪ في الاتحاد الأوروبي، [10] وهي كذلك في القائمة السعودية المقيّدة. [12]",
+  "Take care: rose oil is a known fragrance allergen and can sensitise some people's skin.\nThe fragrance database ScenTree finds no IFRA standard for the oil itself, [3] but IFRA restricts components of it, such as citronellol and geraniol. [8] The EU lists Rosa damascena flower oil as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [9] The Saudi Food and Drug Authority has it on its restricted list; “restricted” means its use has conditions, not that it is banned. [13]\nRose oil contains methyl eugenol. Its limit in perfume is 0.011% of the product under IFRA, [8] and 0.01% in the EU [10] and in Saudi Arabia. [11]\nDamascenone belongs to the rose ketones, whose total is capped at 0.043% in perfume by IFRA [8] and at 0.02% in the EU; [10] they are on the Saudi restricted list too. [12]"
  ]
 }

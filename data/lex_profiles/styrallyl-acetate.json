@@ -1,0 +1,102 @@
+{
+ "id": "styrallyl-acetate",
+ "src": [
+  [
+   "Symrise (maker): Styrallyl Acetate, product data sheet (PDF)",
+   "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_ohnePC_Datenblaetter/SYM_P_Styrallyl_Acetate.pdf"
+  ],
+  [
+   "The Good Scents Company (trade database): styralyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1011092.html"
+  ],
+  [
+   "ScenTree (perfumery database): Styrallyl acetate",
+   "https://www.scentree.co/en/Styrallyl_acetate.html"
+  ],
+  [
+   "John Wright (2014), Flavor Bites: alpha-Methylbenzyl acetate, Perfumer & Flavorist",
+   "https://www.perfumerflavorist.com/flavor/article/21857729/flavor-bites-alpha-methylbenzyl-acetate"
+  ],
+  [
+   "The Perfumer's Apprentice (seller): Styrallyl acetate",
+   "https://shop.perfumersapprentice.com/p-6225-styrallyl-acetate.aspx"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem: company hazard reports to ECHA for 1-phenylethyl acetate",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/62341"
+  ],
+  [
+   "Api et al. (2016), RIFM fragrance ingredient safety assessment, α-methylbenzyl acetate, Food and Chemical Toxicology (abstract)",
+   "https://doi.org/10.1016/j.fct.2016.01.020"
+  ],
+  [
+   "Fraterworks (seller of perfumery materials): Styrallyl Acetate",
+   "https://fraterworks.com/products/styrallyl-acetate"
+  ]
+ ],
+ "form": [
+  "سائل صافي ما له لون، من مادة وحدة",
+  "A clear, colourless liquid of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "8 ساعات على شريط الشم (ورقة يغمسونها في المادة ويشمونها)، حسب قاعدة بيانات The Good Scents Company. [2] ومتجر Fraterworks يقول أكثر من 8. [12] ما لقينا رقم على الجلد.",
+  "8 hours on a smelling strip (paper dipped in the material), says the Good Scents Company database. [2] The shop Fraterworks says more than 8. [12] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الستيراليل",
+    "Styrallyl acetate"
+   ],
+   "f": "C10H12O2",
+   "smiles": "CC(OC(C)=O)c1ccccc1",
+   "d": [
+    "زهر وغاردينيا وراوند وخضرة، حسب شركة Symrise اللي تصنعها. [1] وقاعدة بيانات The Good Scents Company تزيد ورق أخضر وشوي ريحة كتمة مثل المكان المقفّل. [2] وتطلع لك أول ما ترش العطر، حسب موقع ScenTree. [3]",
+    "Floral, gardenia, rhubarb and green, says Symrise, which makes it. [1] The Good Scents Company database adds green leaves and a slight mustiness, like a closed room. [2] You smell it as soon as you spray a perfume, says the site ScenTree. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 180.2,164.9 L 165.1,119.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 165.1,119.3 L 189.3,92.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 204.9,85.1 L 244.1,93.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 244.1,93.2 L 276.0,57.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 240.0,92.4 L 252.9,131.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 246.8,90.1 L 259.8,129.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-1 atom-6' d='M 165.1,119.3 L 118.1,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 118.1,109.6 L 103.0,64.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 109.9,107.9 L 97.4,70.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 103.0,64.0 L 55.9,54.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 55.9,54.3 L 24.0,90.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 58.6,62.2 L 32.1,91.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 24.0,90.1 L 39.1,135.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 39.1,135.7 L 86.1,145.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 44.6,129.5 L 83.5,137.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-6' d='M 86.1,145.5 L 118.1,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 242.1,92.8 L 244.1,93.2 L 245.7,91.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 103.7,66.3 L 103.0,64.0 L 100.6,63.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 58.3,54.8 L 55.9,54.3 L 54.3,56.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 25.6,88.3 L 24.0,90.1 L 24.8,92.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 38.3,133.5 L 39.1,135.7 L 41.4,136.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 83.8,145.0 L 86.1,145.5 L 87.7,143.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 190.8 83.5\nQ 190.8 80.2, 192.4 78.4\nQ 194.0 76.6, 197.0 76.6\nQ 200.0 76.6, 201.7 78.4\nQ 203.3 80.2, 203.3 83.5\nQ 203.3 86.8, 201.6 88.7\nQ 200.0 90.6, 197.0 90.6\nQ 194.0 90.6, 192.4 88.7\nQ 190.8 86.8, 190.8 83.5\nM 197.0 89.0\nQ 199.1 89.0, 200.2 87.6\nQ 201.4 86.2, 201.4 83.5\nQ 201.4 80.8, 200.2 79.5\nQ 199.1 78.1, 197.0 78.1\nQ 195.0 78.1, 193.8 79.5\nQ 192.7 80.8, 192.7 83.5\nQ 192.7 86.3, 193.8 87.6\nQ 195.0 89.0, 197.0 89.0\n' fill='currentColor'/>\n<path class='atom-5' d='M 252.9 138.8\nQ 252.9 135.6, 254.5 133.7\nQ 256.1 131.9, 259.1 131.9\nQ 262.2 131.9, 263.8 133.7\nQ 265.4 135.6, 265.4 138.8\nQ 265.4 142.1, 263.8 144.0\nQ 262.1 145.9, 259.1 145.9\nQ 256.1 145.9, 254.5 144.0\nQ 252.9 142.2, 252.9 138.8\nM 259.1 144.3\nQ 261.2 144.3, 262.3 143.0\nQ 263.5 141.6, 263.5 138.8\nQ 263.5 136.2, 262.3 134.8\nQ 261.2 133.5, 259.1 133.5\nQ 257.1 133.5, 255.9 134.8\nQ 254.8 136.1, 254.8 138.8\nQ 254.8 141.6, 255.9 143.0\nQ 257.1 144.3, 259.1 144.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "للجزيء شكلين، واحد عكس الثاني مثل يدك اليمين ويدك اليسار، ولكل واحد ريحة. واحد زهري قريب من الياسمين والغاردينيا، والثاني أقرب للفراولة وفيه خضرة. وصنّاع العطور يستخدمون خليط الاثنين. [3] وخبير النكهات John Wright يشم الراوند فيها قبل الغاردينيا. [4]",
+  "The molecule has two forms, mirrored like your right and left hands, and each has its own smell. One is floral, close to jasmine and gardenia; the other is nearer to strawberry, with a green note. Perfumers use the mixture of both. [3] The flavour expert John Wright smells rhubarb in it before gardenia. [4]"
+ ],
+ "price": {
+  "fig": "$95",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "The Perfumer's Apprentice"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة من المادة نفسها عند البائع الأمريكي The Perfumer's Apprentice، وما ذكر الضريبة. [5]",
+   "The price of a single 1 kg pack of the material itself from the US seller The Perfumer's Apprentice, tax not mentioned. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: ما لقينا إن هالمادة ممنوعة ولا لها حد أقصى في القوائم اللي راجعناها. [6][7][8][9] والشركات اللي سجّلت بياناتها في أوروبا ما صنّفتها مادة خطرة. [10]\nبحثنا بالاسم وبالرقم 93-92-5 في التعديل 51 من معايير IFRA، [6] وفي اللائحة الأوروبية 1223/2009، [7] وفي الصفحات اللي قدرنا نفتحها من قوائم هيئة الغذاء والدواء السعودية (صفحتين من قائمة المحظور وصفحة من قائمة المقيّد ما فتحت معنا). [8][9]\nوتقييم من معهد أبحاث المواد العطرية RIFM في 2016 يقول إن المعلومات الموجودة تدعم استعمالها في العطور مثل ما تنستعمل اليوم. [11]",
+  "This is about perfumes and cosmetics: we found neither a ban nor a limit on this material in the lists we checked. [6][7][8][9] Companies that reported on it in Europe did not classify it as hazardous. [10]\nWe searched by name and by the number 93-92-5 in the 51st Amendment of the IFRA Standards, [6] in EU Regulation 1223/2009 [7] and in the pages we could open of the Saudi Food and Drug Authority lists (two pages of the prohibited list and one of the restricted list did not open). [8][9]\nA 2016 assessment by RIFM, the Research Institute for Fragrance Materials, says the existing information supports its use in fragrance as it is used today. [11]"
+ ]
+}

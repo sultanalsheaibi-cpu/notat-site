@@ -6,8 +6,8 @@
  ],
  "layers": {
   "top": [
-   "الخشب البارد: ريحته خفيفة. [2] الخشب المسخّن، أول التسخين: حلاوة عسل وفواكه مجففة وزهور، وأحيانًا برودة نعناع. هذا وصف بائع للكيارا، وتسمى الكينام بعد: صنف نادر من العود، [2] مو كل عود. [1]",
-   "Cold wood: only a faint smell. [2] Heated wood, at the start: honey, dried fruit and flowers, sometimes a minty coolness. This is one seller's description of kyara, also called kynam, a rare kind of oud; [2] it does not apply to all oud. [1]"
+   "الخشب البارد: ريحته خفيفة. [2] الخشب المسخّن، أول التسخين: حلاوة عسل وفواكه مجففة وزهور، وأحيانًا برودة نعناع. هذا وصف بائع لصنف نادر من العود اسمه «كيارا»، ويسمّونه «كينام» بعد، [2] مو كل عود. [1]",
+   "Cold wood: only a faint smell. [2] Heated wood, at the start: honey, dried fruit and flowers, sometimes a minty coolness. This is one seller's description of a rare kind of oud called kyara, also known as kynam; [2] it does not apply to all oud. [1]"
   ],
   "heart": [
    "الخشب المسخّن: بهار دافي مثل القرفة أو الهيل، وفانيلا كريمية وعنبر، وبعضهم يشم فيه جلد أو تراب. الوصف للكيارا. [1]",
@@ -66,8 +66,8 @@
  ],
  "price": null,
  "safety": [
-  "شجر العود (Aquilaria وGyrinops) مدرج في الملحق الثاني من اتفاقية CITES، وتجارته بين الدول تحتاج تصاريح، مع إعفاءات محدودة. [5] وأنظمة الدول تختلف، فاسأل قبل ما تجيب عود من برّا المملكة. وما حطينا سعر للعود، لأنه يختلف كثير حسب المصدر والدرجة.",
-  "Oud trees (Aquilaria and Gyrinops) are listed in CITES Appendix II, so international trade needs permits, with limited exemptions. [5] National rules differ, so ask before you bring oud in from abroad. We give no price for oud, because it varies widely with origin and grade."
+  "قبل ما تشتري عود أو تنقله من دولة لدولة، اسأل عن التصاريح: شجره محمي وتجارته بين الدول مقيّدة. [5]\nشجر العود (Aquilaria وGyrinops) مدرج في الملحق الثاني من اتفاقية CITES، وتجارته بين الدول تحتاج تصاريح، مع إعفاءات محدودة. [5] وأنظمة الدول تختلف، فاسأل قبل ما تجيب عود من برّا المملكة. وما حطينا سعر للعود، لأنه يختلف كثير حسب المصدر والدرجة.\nللمصنّعين: ما لقينا معيار في IFRA للعود باسمه، [6] ولا مدخل له في لائحة مستحضرات التجميل الأوروبية [7] أو قوائم هيئة الغذاء والدواء السعودية (وفيه صفحتين منها ما قدرنا نفتحها).\nلكن البنزالدهيد، وهو من مركّبات دخان العود المسخّن، [2] له حد عند IFRA (0.25٪ في العطر)، [6] وينكتب على الملصق في أوروبا فوق 0.001٪ فيما يبقى على البشرة و0.01٪ فيما ينغسل، [7] وهو في قائمة المواد المقيّدة السعودية، يعني لاستخدامه شروط. [8]",
+  "Before you buy oud or carry it across borders, ask about permits: its trees are protected and international trade is controlled. [5]\nOud trees (Aquilaria and Gyrinops) are listed in CITES Appendix II, so international trade needs permits, with limited exemptions. [5] National rules differ, so ask before you bring oud in from abroad. We give no price for oud, because it varies widely with origin and grade.\nFor makers: we found no IFRA standard for agarwood by name, [6] and no entry for it in the EU Cosmetics Regulation [7] or the Saudi Food and Drug Authority lists (two pages of which we could not open).\nBenzaldehyde, found in the smoke of heated oud, [2] is limited by IFRA (0.25% in fine fragrance), [6] must be named on EU labels above 0.001% in leave-on or 0.01% in rinse-off products, [7] and is on the Saudi restricted list, which means its use has conditions. [8]"
  ],
  "src": [
   [
@@ -89,6 +89,18 @@
   [
    "CITES CoP19 Inf. 5 (Rev. 1): agarwood in CITES",
    "https://cites.org/sites/default/files/documents/E-CoP19-Inf-05-R1.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=22"
   ]
  ]
 }

@@ -1,0 +1,107 @@
+{
+ "id": "bacdanol",
+ "src": [
+  [
+   "Fraterworks (seller): Bacdanol",
+   "https://fraterworks.com/products/bacdanol"
+  ],
+  [
+   "The Good Scents Company (trade database): sandalrome (Bacdanol)",
+   "https://www.thegoodscentscompany.com/data/rw1009652.html"
+  ],
+  [
+   "IFF (maker): Bacdanol, Ingredients Compendium",
+   "https://www.iff.com/scent/ingredients-compendium/bacdanol/"
+  ],
+  [
+   "ScenTree (perfumery database): Bacdanol",
+   "https://www.scentree.co/en/Bacdanol%C2%AE.html"
+  ],
+  [
+   "Arcadi Boix Camps (perfumer, 1985), Perfumer & Flavorist 10",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.8524.pdf"
+  ],
+  [
+   "PubChem record 6438196 (NCBI)",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pccompound&id=6438196&retmode=json"
+  ],
+  [
+   "Bierling et al. (2021), Olfactory Perception in Relation to the Physicochemical Odor Space, Brain Sciences 11",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146962/"
+  ],
+  [
+   "IFF: Bacdanol safety data sheet (17 April 2015), hosted by the seller Fraterworks",
+   "https://cdn.shopify.com/s/files/1/0682/1448/9400/files/Bacdanol_IFF_SDS.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem 6438196: hazards notified by companies to the European Chemicals Agency",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6438196/JSON?heading=GHS+Classification"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل لزج بدون لون",
+  "The synthetic material itself: a thick, colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم، متجر Fraterworks يقول إنه يبقى أكثر من 336 ساعة، يعني أسبوعين وزيادة. [1] وموقع The Good Scents Company يعطيه 400 ساعة وهو صافي بدون تخفيف. [2]",
+  "On a smelling strip, the seller Fraterworks says it lasts more than 336 hours, which is over two weeks. [1] The Good Scents Company gives 400 hours for it undiluted. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الباكدانول",
+    "Bacdanol"
+   ],
+   "f": "C14H24O",
+   "smiles": "CCC(=CCC1CC=C(C)C1(C)C)CO",
+   "d": [
+    "ريحته صندل قوي وأصيل، حسب الشركة صاحبة الاسم IFF. [3] وموقع ScenTree يقول إن فيه ريحة حليبية ولمسة جريب فروت. [4] وإذا خففوه إلى 10٪ بانت فيه ريحة دهنية وشمعية. [2] وصانع العطور أركادي بوا كامبس قارنه في 1985 بوحدة من مواد زيت الصندل الطبيعي، وقال إن الباكدانول أقوى منها ومسكي أكثر، بس ناقصه جانبها الزهري. [5]",
+    "It has a powerful, true sandalwood smell, according to IFF, which owns the name. [3] ScenTree describes a milky note and a touch of grapefruit. [4] Diluted to 10%, it shows a greasy, waxy side. [2] In 1985 the perfumer Arcadi Boix Camps compared it with one of the materials in natural sandalwood oil and said Bacdanol was stronger and muskier but lacked its floral side. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 34.1,76.4 L 71.9,73.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 71.9,73.3 L 93.5,104.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 93.5,104.5 L 131.3,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 97.2,109.9 L 128.5,107.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 131.3,101.3 L 152.9,132.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 152.9,132.5 L 190.7,129.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 190.7,129.3 L 215.4,158.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 215.4,158.1 L 250.4,143.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 250.4,143.4 L 247.3,105.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 244.4,139.8 L 241.9,110.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 247.3,105.6 L 276.0,80.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 247.3,105.6 L 210.4,96.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 210.4,96.9 L 176.1,80.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 210.4,96.9 L 222.9,61.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-2 atom-13' d='M 93.5,104.5 L 77.3,138.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 77.3,138.7 L 45.7,141.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-10 atom-5' d='M 210.4,96.9 L 190.7,129.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 70.0,73.5 L 71.9,73.3 L 73.0,74.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 129.4,101.5 L 131.3,101.3 L 132.4,102.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 151.8,130.9 L 152.9,132.5 L 154.8,132.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 214.2,156.6 L 215.4,158.1 L 217.2,157.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.7,144.1 L 250.4,143.4 L 250.3,141.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 78.1,137.0 L 77.3,138.7 L 75.7,138.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-14' d='M 24.0 136.6\nL 25.5 136.6\nL 25.5 141.1\nL 30.9 141.1\nL 30.9 136.6\nL 32.4 136.6\nL 32.4 147.3\nL 30.9 147.3\nL 30.9 142.4\nL 25.5 142.4\nL 25.5 147.3\nL 24.0 147.3\nL 24.0 136.6\n' fill='currentColor'/>\n<path class='atom-14' d='M 34.6 141.9\nQ 34.6 139.3, 35.9 137.9\nQ 37.2 136.5, 39.5 136.5\nQ 41.9 136.5, 43.2 137.9\nQ 44.5 139.3, 44.5 141.9\nQ 44.5 144.5, 43.2 146.0\nQ 41.9 147.5, 39.5 147.5\nQ 37.2 147.5, 35.9 146.0\nQ 34.6 144.5, 34.6 141.9\nM 39.5 146.3\nQ 41.2 146.3, 42.1 145.2\nQ 42.9 144.1, 42.9 141.9\nQ 42.9 139.8, 42.1 138.7\nQ 41.2 137.7, 39.5 137.7\nQ 37.9 137.7, 37.0 138.7\nQ 36.1 139.8, 36.1 141.9\nQ 36.1 144.1, 37.0 145.2\nQ 37.9 146.3, 39.5 146.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "جزيء الباكدانول يجي بأكثر من شكل، [4] والرسمة تبيّن الهيكل اللي يجمعها. [6] وخلطة هالأشكال ممكن تختلف من منتج لمنتج حتى لو الرقم الكيميائي نفسه. [7]",
+  "The Bacdanol molecule comes in more than one form, [4] and the drawing shows the frame they share. [6] The mix of forms can differ from one product to another even under the same chemical number. [7]"
+ ],
+ "price": {
+  "fig": "$297.50",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "basis": [
+   "سعر متجر Fraterworks بالدولار الأمريكي لعبوة وزنها كيلو. الصفحة ما وضّحت هل الضريبة داخلة. [1]",
+   "The seller Fraterworks's price in US dollars for a 1 kg pack. The page does not say whether tax is included. [1]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "المادة المركّزة قبل ما تتخفف، مو العطر أو الكريم الجاهز، تهيّج العين وسامة جدًا للكائنات اللي تعيش في الموية، والمصادر تختلف هل تهيّج الجلد. [4] [8] وما لقيناها في قوائم المنع والتقييد اللي فتحناها للعطور ومستحضرات التجميل. [9] [10] [11] [12]\nعبارات الخطر للمادة المركّزة عند ScenTree هي H315 (يهيّج الجلد) وH319 (يهيّج العين بشدة) وH410 (سام جدًا للكائنات المائية وضرره يطول). [4] ونشرة السلامة من IFF بتاريخ 2015 فيها H319 وH410 بس، وتقول إن اختبار اللصقة على ناس ما طلّع تهيّج في الجلد. [8] وبلاغات الشركات للوكالة الأوروبية للمواد الكيميائية فيها H319 وH411. [13]\nوعن الحساسية، ScenTree ما يصنّف المادة من مسببات الحساسية. [4]\nبحثنا بالرقم وبالاسم في أربع قوائم: معايير IFRA في التعديل 51، [9] ولائحة الاتحاد الأوروبي 1223/2009 بنسخة 1 مايو 2026، [10] وقائمتي المقيّد [11] والمحظور [12] عند هيئة الغذاء والدواء السعودية، وناقص من نسختنا ثلاث صفحات من القائمتين ما قدرنا نفحصها.\nورسالة IFRA عن التعديل 52، بتاريخ 31 أغسطس 2026، فيها معايير جاية لمواد قريبة منه، وما لقينا الباكدانول بينها. [14]",
+  "The concentrated material before dilution, not the finished perfume or lotion, irritates the eyes and is very toxic to life in water, and the sources differ on whether it irritates skin. [4] [8] We did not find it on the banned and restricted lists we opened for perfume and cosmetics. [9] [10] [11] [12]\nThe hazard statements for the concentrated material on ScenTree are H315 (irritates skin), H319 (seriously irritates eyes) and H410 (very toxic to aquatic life with long lasting effects). [4] IFF's safety data sheet of 2015 has only H319 and H410, and says a patch test on people showed no skin irritation. [8] Company notices to the European Chemicals Agency list H319 and H411. [13]\nOn allergy, ScenTree does not class the material as an allergen. [4]\nWe searched four lists by number and by name: the IFRA Standards at Amendment 51, [9] EU Regulation 1223/2009 as of 1 May 2026, [10] and the Saudi Food and Drug Authority's restricted [11] and prohibited [12] lists, but our copy lacks three pages of the two lists, which we could not check.\nIFRA's letter on the 52nd Amendment, dated 31 August 2026, lists coming standards for materials related to it, but we did not find Bacdanol among them. [14]"
+ ]
+}

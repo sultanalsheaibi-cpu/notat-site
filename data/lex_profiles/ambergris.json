@@ -28,11 +28,27 @@
   [
    "SFDA (May 2022): دليل تنظيم منتجات المسك والعنبر (guide to musk and ambergris products, in Arabic)",
    "https://beta.sfda.gov.sa/sites/default/files/2022-05/%D8%AF%D9%84%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D9%83-%D9%88-%D8%A7%D9%84%D8%B9%D9%86%D8%A8%D8%B1.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: قائمة المواد المحظورة (prohibited cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
   ]
  ],
  "form": [
-  "مادة معتّقة من حوت العنبر، تُستخدم كصبغة كحولية",
-  "Aged sperm whale material, used as an alcohol tincture"
+  "مادة معتّقة من حوت العنبر. ما تنحط في العطر على طول: ينقعونها في كحول لين ياخذ ريحتها، ويسمّونها صبغة",
+  "Aged sperm whale material. It does not go into perfume as it is: it is steeped in alcohol until the alcohol takes its smell, which is called a tincture"
  ],
  "layers": {
   "top": [
@@ -49,7 +65,7 @@
   ]
  },
  "lasting": [
-  "Arctander يقول إن انتشاره ضعيف وثباته هائل، وما ذكر رقم. [2] وPremiere Peau توصف ريحته بعد أيام. [1]",
+  "Arctander يقول إن انتشاره ضعيف وثباته هائل، وما ذكر رقم. [2] وPremiere Peau تصف ريحته حتى بعد أيام. [1]",
   "Arctander says it spreads little but holds on enormously, without a figure. [2] Premiere Peau still describes its smell after days. [1]"
  ],
  "part": {
@@ -65,8 +81,8 @@
  "mols": [
   {
    "n": [
-    "الأمبروكسايد",
-    "Ambroxide"
+    "الأمبروكسايد (أمبروكس)",
+    "Ambroxide (ambrox)"
    ],
    "f": "C16H28O",
    "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
@@ -96,7 +112,7 @@
  ],
  "price": null,
  "safety": [
-  "اتفاقية CITES ما تشمل العنبر اللي أخرجه الحوت طبيعيًا، لأنه يعتبر من المخلفات. [6] لكن أمريكا تمنعه بقانونها: NOAA تقول ما يجوز جمعه ولا الاحتفاظ به ولا بيعه، لأنه من حيوان مهدد بالانقراض. [5]\nفي السعودية، دليل هيئة الغذاء والدواء (مايو 2022) يشمل العطور اللي فيها عنبر، ويمنع الادعاءات الطبية عليها. [7]",
-  "CITES does not cover ambergris that the whale has passed naturally, as it counts as waste. [6] The United States bans it under its own law: NOAA says it may not be collected, kept or sold, as it comes from an endangered animal. [5]\nIn Saudi Arabia, the Food and Drug Authority guide (May 2022) covers perfumes that contain ambergris and bars medical claims for them. [7]"
+  "العنبر من حوت مهدد بالانقراض، وأمريكا مثلًا تمنع جمعه والاحتفاظ به وبيعه. [5]\nالمنع هذا بقانون أمريكا، وتشرحه NOAA (الإدارة الأمريكية للمحيطات والجو). [5] أما اتفاقية CITES، الخاصة بالتجارة الدولية في الأنواع المهددة، فما تشمل العنبر اللي أخرجه الحوت طبيعيًا، لأنه يعتبر من المخلفات. [6]\nما لقينا للعنبر معيار في IFRA، [8] ولا مدخل باسمه في لائحة التجميل الأوروبية، [9] ولا في قائمتي المواد المقيدة والمحظورة عند هيئة الغذاء والدواء السعودية. [10] [11]\nوفي السعودية، دليل هيئة الغذاء والدواء (مايو 2022) يشمل العطور المصنوعة محليًا اللي فيها عنبر، ويمنع الادعاءات الطبية عليها. [7]",
+  "Ambergris comes from an endangered whale, and the United States, for one, bans collecting, keeping and selling it. [5]\nThe ban is under United States law, as NOAA (the National Oceanic and Atmospheric Administration) explains. [5] CITES does not cover ambergris that the whale has passed naturally, as it counts as waste. [6]\nWe found no IFRA standard for ambergris, [8] no entry under its name in the EU Cosmetics Regulation, [9] and none on the Saudi Food and Drug Authority's restricted or prohibited lists. [10] [11]\nIn Saudi Arabia, the Food and Drug Authority guide (May 2022) covers locally made perfumes that contain ambergris and bars medical claims for them. [7]"
  ]
 }

@@ -1,0 +1,84 @@
+{
+ "id": "bourgeonal",
+ "src": [
+  [
+   "ScenTree (perfumery database): Bourgeonal™",
+   "https://www.scentree.co/en/Bourgeonal%E2%84%A2.html"
+  ],
+  [
+   "Zviely (2012), aromatic aldehydes, Perfumer & Flavorist 37",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/02/pf.PF_37_03_052_04.pdf"
+  ],
+  [
+   "Fraterworks (seller): Bourgeonal",
+   "https://fraterworks.com/products/bourgeonal"
+  ],
+  [
+   "Première Peau (perfume house), Arabic glossary: Bourgeonal",
+   "https://premierepeau.com/ar/pages/glossary-terms/bourgeonal"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: hazard classes notified by companies to ECHA, Bourgeonal (CID 64832)",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/64832#section=GHS-Classification"
+  ],
+  [
+   "CTPA (UK cosmetics trade association, 14 August 2025): call for interest in defence, Bourgeonal",
+   "https://www.ctpa.org.uk/news/important-call-for-interest-in-defence-bourgeonal-8533"
+  ],
+  [
+   "IFRA (March 2026): General ingredient defence updates",
+   "https://ifrafragrance.org/latest-updates/general-ingredient-defence-updates"
+  ],
+  [
+   "AICIS (Australia, 30 September 2026): Lilial and Bourgeonal, draft evaluation statement EVA00189",
+   "https://www.industrialchemicals.gov.au/sites/default/files/2026-09/EVA00189%20-%20Draft%20Evaluation%20statement%20-%2030%20September%202026.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ]
+ ],
+ "form": [
+  "المادة الصناعية نفسها: سائل ما له لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "فوق 100 ساعة على ورقة الشم، يعني أكثر من أربعة أيام، على كلام متجر Fraterworks. [3] ودار Première Peau تكتب 104 ساعة. [4] وما أحد منهم ذكر كيف قاسها.",
+  "Over 100 hours on a smelling strip, more than four days, says the shop Fraterworks. [3] The house Première Peau gives 104 hours. [4] Neither says how it was measured."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "البورجونال",
+    "Bourgeonal"
+   ],
+   "f": "C13H18O",
+   "smiles": "CC(C)(C)C1=CC=C(C=C1)CCC=O",
+   "d": [
+    "ريحة زنبق وادي طازجة تنتشر في المكان، وفيها خضرة وموية، على وصف شركة Givaudan اللي تبيعه، مثل ما نقلته مجلة Perfumer & Flavorist. [2] وموقع ScenTree يحطه في قلب العطر، ويقول إن لمسته الخضرا هي اللي تفرقه عن أقاربه. [1]",
+    "A fresh lily-of-the-valley smell that spreads well, with something green and watery in it, in the words of Givaudan, which sells it, quoted in Perfumer & Flavorist. [2] ScenTree places it in the heart of a perfume and says its green touch sets it apart from its relatives. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 51.0,82.1 L 57.9,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 57.9,116.0 L 64.9,149.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 57.9,116.0 L 24.0,123.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-1 atom-4' d='M 57.9,116.0 L 91.8,109.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 91.8,109.1 L 114.8,135.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 114.8,135.0 L 148.7,128.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 116.7,129.3 L 144.7,123.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 148.7,128.0 L 159.7,95.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 159.7,95.2 L 136.7,69.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 153.8,96.4 L 134.8,75.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 136.7,69.3 L 102.8,76.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 159.7,95.2 L 193.6,88.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 193.6,88.2 L 216.6,114.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 216.6,114.1 L 250.5,107.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 250.5,107.2 L 268.0,127.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 248.6,112.9 L 264.1,130.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-4' d='M 102.8,76.2 L 91.8,109.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-4' d='M 106.7,80.7 L 97.7,107.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 113.7,133.7 L 114.8,135.0 L 116.5,134.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.0,128.4 L 148.7,128.0 L 149.3,126.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.8,70.6 L 136.7,69.3 L 135.0,69.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 104.5,75.9 L 102.8,76.2 L 102.2,77.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 191.9,88.6 L 193.6,88.2 L 194.7,89.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 215.4,112.8 L 216.6,114.1 L 218.2,113.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.8,107.5 L 250.5,107.2 L 251.3,108.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-13' d='M 267.0 134.8\nQ 267.0 132.5, 268.2 131.1\nQ 269.3 129.8, 271.5 129.8\nQ 273.7 129.8, 274.8 131.1\nQ 276.0 132.5, 276.0 134.8\nQ 276.0 137.2, 274.8 138.6\nQ 273.6 139.9, 271.5 139.9\nQ 269.3 139.9, 268.2 138.6\nQ 267.0 137.2, 267.0 134.8\nM 271.5 138.8\nQ 273.0 138.8, 273.8 137.8\nQ 274.6 136.8, 274.6 134.8\nQ 274.6 132.9, 273.8 131.9\nQ 273.0 130.9, 271.5 130.9\nQ 270.0 130.9, 269.2 131.9\nQ 268.4 132.9, 268.4 134.8\nQ 268.4 136.8, 269.2 137.8\nQ 270.0 138.8, 271.5 138.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": null,
+ "price": null,
+ "safety": [
+  "البورجونال مسموح في العطور بحد أعلى يلتزم فيه المصنّع. [5][6] وفي أوروبا فيه مقترح يصنّفه سام للتكاثر من الفئة 1B، يعني ممكن يضر الخصوبة والجنين، [9][10] وما لقينا إنه صار نظام رسمي لين 1 يناير 2027. والمادة الصافية ممكن تسبب حساسية جلد، وما تنحط على البشرة بدون تخفيف. [1][3]\nIFRA: الحد 0.47% من العطر الجاهز (الفئة 4، والمعيار مؤرخ بالتعديل 49 عام 2020، وموجود في نسخة التعديل 51). والسبب حساسية الجلد والسمية العامة. [5] وفي رسالة 31 أغسطس 2026 حطت IFRA البورجونال ضمن المعايير اللي بتتعدّل في التعديل 52، وما ذكرت الحد الجديد، فممكن الرقم يتغيّر. [12]\nالاتحاد الأوروبي: مقيّد في الملحق الثالث، رقم 155، وحده 0.6%. [6] ولجنة تقييم المخاطر في الوكالة الأوروبية للمواد الكيميائية اعتمدت رأيها فيه، [9] والتصنيف المقترح كان في مسودة التعديل رقم 25 للائحة التصنيف في أول 2026. [10]\nأستراليا: مسودة تقييم من جهة المواد الكيميائية الرسمية بتاريخ 30 سبتمبر 2026 تقترح تقييد تركيز الليليال والبورجونال في كريمات الجسم والعطور. [11]\nالسعودية: في قائمة هيئة الغذاء والدواء للمواد المقيّدة. [7] النسخة اللي قريناها فيها الاسم والرقم بس، بدون الحد.\nتحذيرات المادة الصافية حسب ScenTree: سامة إذا انبلعت، وممكن تسبب حساسية جلد، ويُشتبه إنها تضر الخصوبة أو الجنين، وسامة للكائنات المائية وأثرها طويل. [1]\nوفي بلاغات الشركات لوكالة المواد الكيميائية الأوروبية: أغلبها يذكر تهيّج الجلد واحتمال ضرر الأعضاء مع التعرض المتكرر، وقرابة 19% منها بس تقول إنها سامة إذا انبلعت. [8]",
+  "Bourgeonal is allowed in perfume up to a limit the maker has to keep to, [5][6] and its status in Europe is under review: a proposal would class it as toxic to reproduction, category 1B, covering both fertility and the unborn child. [9][10] As of 1 January 2027 we had found no report that it was adopted. The pure material may cause an allergic skin reaction and should not go on the skin undiluted. [1][3]\nIFRA: the limit is 0.47% of the finished perfume (category 4; the standard is dated Amendment 49, 2020, and is part of the Amendment 51 text). The reasons are skin allergy and general toxicity. [5] In its letter of 31 August 2026 IFRA lists bourgeonal among the standards to be revised in the 52nd Amendment, without giving the new limit, so the figure may change. [12]\nEuropean Union: restricted in Annex III, entry 155, with a limit of 0.6%. [6] The European Chemicals Agency's Committee for Risk Assessment has adopted its opinion on it, [9] and the proposed classification was in the draft 25th amendment to the classification regulation in early 2026. [10]\nAustralia: a draft evaluation by the official chemicals agency, dated 30 September 2026, proposes restricting the concentration of Lilial and bourgeonal in body lotions and perfumes. [11]\nSaudi Arabia: on the Food and Drug Authority's list of restricted substances. [7] The copy we read shows only the name and number, not the limit.\nHazard statements for the pure material on ScenTree: toxic if swallowed, may cause an allergic skin reaction, suspected of damaging fertility or the unborn child, and toxic to aquatic life with long-lasting effects. [1]\nIn company reports to the European Chemicals Agency, most add skin irritation and possible harm to organs with repeated exposure, and only about 19% call it toxic if swallowed. [8]"
+ ]
+}

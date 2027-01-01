@@ -40,6 +40,10 @@
   [
    "SFDA: list of restricted substances in cosmetics",
    "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "EU Regulation 2026/909 of 27 April 2026, Official Journal",
+   "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf"
   ]
  ],
  "form": [
@@ -70,7 +74,7 @@
    "The leaves"
   ],
   "d": [
-   "الريحة في شعيرات دقيقة على الورقة. لقى الباحثون منها خمسة أنواع على الأقل، وفيه مثلها على الغلاف الأخضر اللي يمسك الزهرة. [3]",
+   "الريحة مخزّنة في شعيرات دقيقة جدًا على الورقة، ولقوا الباحثين منها خمسة أنواع على الأقل، وفيه مثلها على الغلاف الأخضر اللي يمسك الزهرة. [3]",
    "The leaf carries tiny hairs that hold aromatic compounds. A study found at least five kinds, and the same ones on the calyx, the green cup that holds the flower. [3]"
   ]
  },
@@ -108,7 +112,7 @@
  ],
  "price": null,
  "safety": [
-  "الكلام هنا عن العطور والتجميل، مو عن شاي اللويزة. هيئة الغذاء والدواء السعودية تحظر الزيت المقطّر كمادة عطرية في منتجات التجميل، وتستثني المطلق. [7]\nIFRA تمنع الزيت لسببين: ممكن يسبب حساسية، ويتفاعل مع الضوء على الجلد. وتسمح بالمطلق، بس بحد لنفس السببين: 0.69٪ من العطر الجاهز (الفئة 4). [8]\nوالاتحاد الأوروبي يمنع الزيت كذلك كمادة عطرية، وحدّه للمطلق أقل: 0.2٪ من المنتج الجاهز. وينكتب اسم المطلق على العبوة إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nوفي السعودية المطلق مو محظور، بس مكتوب في قائمة المواد المقيّدة عند الهيئة. [10] وما تأكدنا من رقم الحد السعودي.\nوالسيترال، وهو من مواد ريحة اللويزة، [4] له حد خاص عند IFRA: 0.60٪ من العطر الجاهز، ومجموعه ينحسب من كل مكوّنات العطر (الفئة 4). [8]",
-  "These lines concern perfume and cosmetics, not verbena tea. Oil distilled from lemon verbena is prohibited as a fragrance ingredient in cosmetics by the Saudi Food and Drug Authority; the absolute is exempt from the ban. [7]\nIFRA prohibits the oil for two reasons: it may cause an allergy, and it reacts with light on the skin. It allows the absolute, but with a limit for the same two reasons: 0.69% of the finished perfume (category 4). [8]\nThe EU also prohibits the oil as a fragrance ingredient, and its limit for the absolute is lower: 0.2% of the finished product. The absolute must be named on the pack above 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nIn Saudi Arabia the absolute is not banned, but it is on the authority's list of restricted substances. [10] We have not checked the Saudi limit figure.\nCitral, one of the compounds in verbena's smell, [4] has its own IFRA limit: 0.60% of the finished perfume, added up from every ingredient in it (category 4). [8]"
+  "هذا عن العطر، مو الشاي: زيت اللويزة المقطّر ممكن يحسّس الجلد ويتفاعل مع الضوء، [8] ومحظور كعطر في منتجات التجميل بالسعودية. [7] أما المُطلَق (خلاصة بالمذيب) فمسموح بحدود. [8]\nIFRA تمنع الزيت لسببين: ممكن يسبب حساسية، ويتفاعل مع الضوء على الجلد. وتسمح بالمطلق، بس بحد لنفس السببين: 0.69٪ من العطر الجاهز (الفئة 4). [8]\nوالاتحاد الأوروبي يمنع الزيت كذلك كمادة عطرية، وحدّه للمطلق أقل: 0.2٪ من المنتج الجاهز. وينكتب اسم المطلق على العبوة إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [9]\nوفي السعودية، اللي يحظر الزيت هو هيئة الغذاء والدواء، والمطلق مو محظور، بس مكتوب في قائمة المواد المقيّدة عند الهيئة. [10] وما تأكدنا من رقم الحد السعودي.\nوالسيترال، وهو من مواد ريحة اللويزة، [4] له حد خاص عند IFRA: 0.60٪ من العطر الجاهز، ومجموعه ينحسب من كل مكوّنات العطر (الفئة 4). [8]\nومن 1 يناير 2027 صار للسيترال في الاتحاد الأوروبي حد للكمية كذلك، مو بس كتابة الاسم: 0.6٪ في العطور، ولباقي المنتجات حدود غيرها. [11]",
+  "This is about perfume, not tea: distilled verbena oil can cause skin allergy and react with light on the skin, [8] and it is banned as a fragrance in cosmetics in Saudi Arabia. [7] The absolute (a solvent extract) is allowed within limits. [8]\nIFRA prohibits the oil for two reasons: it may cause an allergy, and it reacts with light on the skin. It allows the absolute, but with a limit for the same two reasons: 0.69% of the finished perfume (category 4). [8]\nThe EU also prohibits the oil as a fragrance ingredient, and its limit for the absolute is lower: 0.2% of the finished product. The absolute must be named on the pack above 0.001% in leave-on products or 0.01% in rinse-off products. [9]\nIn Saudi Arabia it is the Food and Drug Authority that bans the oil; the absolute is not banned, but it is on the authority's list of restricted substances. [10] We have not checked the Saudi limit figure.\nCitral, one of the compounds in verbena's smell, [4] has its own IFRA limit: 0.60% of the finished perfume, added up from every ingredient in it (category 4). [8]\nFrom 1 January 2027 the EU also limits the amount of citral, beyond naming it on the label: 0.6% in perfumes, with other limits for other products. [11]"
  ]
 }

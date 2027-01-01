@@ -3,11 +3,15 @@
   "id": "notes",
   "t": "النوتات العطرية",
   "lat": "Notes",
-  "d": "النوتة رائحة واحدة داخل العطر، وتُقسَم النوتات إلى ثلاث طبقات حسب وقت ظهورها بعد الرش: العليا (الرأس)، والقلب، والقاعدة. وأصل التقسيم في ورقة العطّار الإنجليزي و. أ. بوشر المنشورة عام 1955، اللي رتّب فيها المواد العطرية حسب سرعة تطايرها على معامل من 1 إلى 100: العليا من 1 إلى 14، والقلب من 15 إلى 60، والقاعدة من 61 إلى 100.",
+  "d": "النوتة رائحة واحدة داخل العطر، وتُقسَم النوتات إلى ثلاث طبقات حسب وقت ظهورها بعد الرش: العليا (الرأس)، والقلب، والقاعدة. والتقسيم أقدم من 1955: العطّار جان كارل، اللي أدار مدرسة عطور في غراس عام 1946، كان يعلّمه على شكل هرم. وفي 1955 نشر العطّار الإنجليزي و. أ. بوشر ورقة رتّب فيها المواد العطرية حسب سرعة تطايرها على معامل من 1 إلى 100: العليا من 1 إلى 14، والقلب من 15 إلى 60، والقاعدة من 61 إلى 100.",
   "src": [
    [
     "Poucher, W. A. (1955), A Classification of Odours and its Uses, Journal of the Society of Cosmetic Chemists 6(2)",
     "https://library.scconline.org/v006n02/4"
+   ],
+   [
+    "French Ministry of Culture, Joconde: the desk of Jean Carles (French)",
+    "https://pop.culture.gouv.fr/notice/joconde/08770047186"
    ]
   ]
  },
@@ -15,7 +19,7 @@
   "id": "pyramid",
   "t": "الهرم العطري",
   "lat": "Fragrance pyramid",
-  "d": "رسم من ثلاث طبقات يوضّح كيف تتغيّر رائحة العطر مع الوقت: العليا تنحس أول ما ترش، والقلب يطلع بعد دقائق، والقاعدة تبقى ساعات. والهرم مبني على نفس فكرة بوشر: المواد الأسرع تطايرًا فوق، والأبطأ تحت.",
+  "d": "رسم من ثلاث طبقات يوضّح كيف تتغيّر رائحة العطر مع الوقت: العليا تنحس أول ما ترش، والقلب يطلع بعد دقائق، والقاعدة تبقى ساعات. والهرم مبني على نفس فكرة سرعة التبخر اللي رتّب عليها بوشر المواد: المواد الأسرع تطايرًا فوق، والأبطأ تحت.",
   "src": [
    [
     "Poucher (1955), Journal of the Society of Cosmetic Chemists",
@@ -31,7 +35,7 @@
   "id": "families",
   "t": "العائلات العطرية",
   "lat": "Olfactory families",
-  "d": "تصنيف يجمع العطور في مجموعات حسب الطابع الغالب عليها. أشهر تصنيف وضعته الجمعية الفرنسية للعطّارين (SFP): صدرت أول طبعة منه عام 1984 وكانت للعطور النسائية فقط، وفي طبعتها الصادرة عام 2001 سبع عائلات: الحمضيات، والزهرية، والفوجير، والشيبر، والخشبية، والعنبرية (الشرقية)، والجلدية.",
+  "d": "تصنيف يجمع العطور في مجموعات حسب الطابع الغالب عليها. من التصنيفات المعروفة تصنيف وضعته الجمعية الفرنسية للعطّارين (SFP): صدرت أول طبعة منه عام 1984 وكانت للعطور النسائية فقط، وفي طبعتها الصادرة عام 2001 سبع عائلات: الحمضيات، والزهرية، والفوجير، والشيبر، والخشبية، والعنبرية (الشرقية)، والجلدية.",
   "src": [
    [
     "NST: Classification des Parfums et Terminologie (SFP, 2001)",
@@ -71,7 +75,7 @@
   "id": "chypre",
   "t": "الشيبر",
   "lat": "Chypre",
-  "d": "عائلة عطرية تقوم على أكورد البرغموت واللادن وطحلب البلوط: انتعاش في الأعلى وعمق راتنجي وطحلبي في القاعدة. أخذت اسمها من عطر «شيبر» اللي أطلقه فرانسوا كوتي عام 1917، والعطر محفوظ اليوم في أرشيف الأوسموتيك. وقبل كوتي كانت فيه عطور بنفس الاسم، لكن عطره هو اللي صار المرجع للعائلة.",
+  "d": "عائلة عطرية تقوم على أكورد البرغموت واللادن وطحلب البلوط: انتعاش في الأعلى وعمق راتنجي وطحلبي في القاعدة. أخذت اسمها من عطر «شيبر» اللي أطلقه فرانسوا كوتي عام 1917، والعطر محفوظ اليوم في الأوسموتيك، وهو أرشيف عطور في فرنسا. وقبل كوتي كانت فيه عطور بنفس الاسم، لكن عطره هو اللي صار المرجع للعائلة.",
   "src": [
    [
     "Wikipedia: Chypre",
@@ -103,7 +107,7 @@
   "id": "niche",
   "t": "عطور النيش",
   "lat": "Niche perfumery",
-  "d": "عطور تصنعها دور متخصصة في العطر فقط، مو دور أزياء أو تجميل تصنع العطر إلى جانب منتجاتها. تُنتج عادة بكميات أصغر وتُباع في أماكن مختارة. والمصطلح صار أوسع من أول، لأن بعض دور النيش صارت منتشرة مثل العطور التجارية.",
+  "d": "عطور تصنعها دور شغلها الأساسي هو العطر، مو دور أزياء أو تجميل تصنع العطر إلى جانب منتجاتها. تُنتج عادة بكميات أصغر وتُباع في أماكن مختارة. والمصطلح صار أوسع من أول، لأن بعض دور النيش صارت منتشرة مثل العطور التجارية.",
   "src": [
    [
     "NST: What is niche perfume",
@@ -119,15 +123,15 @@
   "id": "concentration",
   "t": "تركيز العطر",
   "lat": "Concentration",
-  "d": "نسبة المواد العطرية في العطر، ومنها تجي التسميات: أو دو كولون، وأو دو تواليت، وأو دو بارفان، والإكستريه (البارفان). وهذه التسميات أعراف تجارية، ما لها معيار دولي ملزم يحدد نسبها، فالنسب تختلف من دار لدار. مثلًا تذكر أمواج أن المتوسط في الصناعة للتواليت 3 إلى 10٪، وللأو دو بارفان 5 إلى 15٪، وللإكستريه 20 إلى 30٪.",
+  "d": "نسبة المواد العطرية في العطر، ومنها تجي التسميات: أو دو كولون، وأو دو تواليت، وأو دو بارفان، والإكستريه (البارفان). وهذه التسميات أعراف تجارية، ما لها معيار دولي ملزم يحدد نسبها، فالنسب تختلف من دار لدار. مثلًا النطاقات المعتادة عند «إيفرا»، الرابطة الدولية للعطور: للتواليت 5 إلى 15٪، وللأو دو بارفان 10 إلى 20٪، وللإكستريه 15 إلى 40٪.",
   "src": [
    [
     "Gulf News, citing IFRA: no international standard",
     "https://gulfnews.com/best-buys/why-eau-de-parfum-usually-lasts-longer-than-eau-de-toilette-1.500645424"
    ],
    [
-    "Amouage: EDT, EDP and Extrait",
-    "https://intercom.help/amouage/en/articles/5655709-the-difference-between-eau-de-toilette-eau-de-parfum-and-extrait-de-parfum"
+    "IFRA: About the IFRA Transparency List (typical concentration ranges)",
+    "https://ifrafragrance.org/transparency-list/about-the-ifra-transparency-list"
    ]
   ]
  },
@@ -171,7 +175,7 @@
   "src": [
    [
     "Blakeway et al. (1987), Chemical reactions in perfume ageing, International Journal of Cosmetic Science",
-    "https://europepmc.org/article/MED/19456979"
+    "https://doi.org/10.1111/j.1467-2494.1987.tb00475.x"
    ],
    [
     "Al-Khalil ibn Ahmad (d. 786), Kitab al-Ayn, entry ʿ-t-q",
@@ -183,7 +187,7 @@
   "id": "sillage",
   "t": "الفوحان",
   "lat": "Sillage",
-  "d": "انتشار ريحة العطر في الهوا حول اللي لابسه، ويشمل الأثر اللي يتركه وراه إذا مشى، واسمه بالفرنسي سياج.",
+  "d": "انتشار ريحة العطر في الهوا حول اللي لابسه، ويشمل الأثر اللي يتركه وراه إذا مشى، واسم هالأثر بالفرنسي sillage (سي-ياج).",
   "src": [
    [
     "Rodrigues et al. (2021), Perfume and Flavor Engineering, Molecules",
@@ -2022,7 +2026,7 @@
   "id": "jasmine",
   "t": "الياسمين",
   "lat": "Jasmine",
-  "d": "زهر أبيض يُقطف باليد قبل الفجر، ويُستخلص منه المطلق. والفل نوع ثاني من نفس الجنس.",
+  "d": "زهر أبيض يُقطف باليد قبل الفجر، ويُستخلص منه المطلق، وهو خلاصة عطرية مركّزة. والفل نوع ثاني من نفس الجنس.",
   "src": [
    [
     "Kew, Plants of the World Online: Jasminum grandiflorum",
@@ -3066,7 +3070,7 @@
   "id": "dmbca",
   "t": "أسيتات DMBC",
   "lat": "Dimethyl benzyl carbinyl acetate",
-  "d": "مادة ريحتها ورد وياسمين وكمثرى، ومنتشرة من سنين في ريحة الصابون.",
+  "d": "مادة ريحتها ورد وياسمين وكمثرى، ومنتشرة من سنين في عطور الصابون.",
   "src": [
    [
     "ScenTree (perfumery database): Dimethyl benzyl carbinyl acetate",
@@ -4737,7 +4741,7 @@
   "id": "neroli",
   "t": "النارنج والنيرولي",
   "lat": "Bitter orange and neroli",
-  "d": "زهر أبيض بخمس بتلات وأسدية صفراء، ومنه يُقطّر النيرولي.",
+  "d": "زهر أبيض بخمس ورقات، وفي وسطه خيوط صفراء، ومنه يُقطّر النيرولي.",
   "src": [
    [
     "JIRCAS: Citrus aurantium",
@@ -7318,6 +7322,100 @@
    "sci": "Acorus calamus",
    "part": "الجذمور",
    "origin": "وادي نهر إرتيش، وسط آسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "bourgeonal",
+  "t": "البورجونال",
+  "lat": "Bourgeonal",
+  "d": "مادة صناعية ريحتها زنبق الوادي، خضرا وفيها موية. تدخل في العطور والصابون، ولها حاليًا حد أعلى يلتزم فيه المصنّعين.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Bourgeonal™",
+    "https://www.scentree.co/en/Bourgeonal%E2%84%A2.html"
+   ],
+   [
+    "Zviely (2012), aromatic aldehydes, Perfumer & Flavorist 37",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/02/pf.PF_37_03_052_04.pdf"
+   ],
+   [
+    "US patent 2,976,321 (Givaudan, filed 1959, granted 1961)",
+    "https://patents.google.com/patent/US2976321"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bourgeonal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-(4-tert-butylphenyl)propanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "bacdanol",
+  "t": "الباكدانول",
+  "lat": "Bacdanol",
+  "d": "مادة مصنّعة ريحتها صندل وبدايتها صنوبر. في تجربة ألمانية، واحد من كل خمسة تقريبًا ما لقط ريحتها.",
+  "src": [
+   [
+    "IFF (maker): Bacdanol, Ingredients Compendium",
+    "https://www.iff.com/scent/ingredients-compendium/bacdanol/"
+   ],
+   [
+    "ScenTree (perfumery database): Bacdanol",
+    "https://www.scentree.co/en/Bacdanol%C2%AE.html"
+   ],
+   [
+    "Croy et al. (2015), Peripheral adaptive filtering in human olfaction? Three studies on prevalence and effects of olfactory training in specific anosmia in more than 1600 participants, Cortex 73",
+    "https://doi.org/10.1016/j.cortex.2015.08.018"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/bacdanol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-ethyl-4-(2,2,3-trimethylcyclopent-3-en-1-yl)but-2-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "styrallyl-acetate",
+  "t": "أسيتات الستيراليل",
+  "lat": "Styrallyl acetate",
+  "d": "مادة ريحتها خضرا مثل الراوند، ويركّبون منها ريحة الغاردينيا، ومنها أثر بسيط في القرنفل.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Styrallyl acetate",
+    "https://www.scentree.co/en/Styrallyl_acetate.html"
+   ],
+   [
+    "Symrise (maker): Styrallyl Acetate, product data sheet (PDF)",
+    "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_ohnePC_Datenblaetter/SYM_P_Styrallyl_Acetate.pdf"
+   ],
+   [
+    "John Wright (2014), Flavor Bites: alpha-Methylbenzyl acetate, Perfumer & Flavorist",
+    "https://www.perfumerflavorist.com/flavor/article/21857729/flavor-bites-alpha-methylbenzyl-acetate"
+   ],
+   [
+    "Gassenmeier, Schwager, Houben and Clery (2017), Unequivocal Identification of 1-Phenylethyl Acetate in Clove Buds and Clove Essential Oil, Foods",
+    "https://doi.org/10.3390/foods6070046"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/styrallyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-Phenylethyl acetate",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

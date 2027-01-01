@@ -24,6 +24,26 @@
   [
    "Study on the anatomy of the root and the localization of the oil in Vetiveria zizanioides, Bragantia (SciELO)",
    "https://www.scielo.br/j/brag/a/gHcLKJn86mP9MX6qmySTWKq/abstract/?lang=en"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: قائمة المواد المحظورة (prohibited cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Species+: CITES search for Chrysopogon",
+   "https://speciesplus.net/api/v1/auto_complete_taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Chrysopogon&visibility=speciesplus"
   ]
  ],
  "form": [
@@ -40,8 +60,8 @@
    "Dry wood with earth, smoke and nuts. This is Givaudan's description of the whole oil, with no stage given. [2]"
   ],
   "base": [
-   "خشب وجذور وتراب، وفيه حلاوة خفيفة ودخان خفيف. وEden Botanicals تصنفه نوتة قاعدة ومثبّت. [3]",
-   "Wood, roots and earth, slightly sweet and lightly smoky. Eden Botanicals classes it as a base note and fixative. [3]"
+   "خشب وجذور وتراب، وفيه حلاوة خفيفة ودخان خفيف. والمورّد Eden Botanicals يصنّفه نوتة قاعدة ومثبّت (يعني يبطّئ تبخّر باقي العطر). [3]",
+   "Wood, roots and earth, slightly sweet and lightly smoky. The supplier Eden Botanicals classes it as a base note and fixative (it slows the rest of the perfume from evaporating). [3]"
   ]
  },
  "lasting": [
@@ -54,7 +74,7 @@
    "The roots"
   ],
   "d": [
-   "الزيت يتقطّر من جذور العشبة بعد تجفيفها، والكيلو من الجذور يعطي 2 إلى 3 غرام بس. [1] والمشمشي في الرسمة طبقة الخلايا الملاصقة لقلب الجذر، وفيها أغلب الزيت. [6]",
+   "الزيت يتقطّر من جذور العشبة بعد تجفيفها، والكيلو من الجذور يعطي 2 إلى 3 غرام بس. [1] والجزء الملوّن بالبرتقالي الفاتح في الرسمة هو طبقة الخلايا الملاصقة لقلب الجذر، وفيها أغلب الزيت. [6]",
    "The oil is distilled from the dried roots of the grass, and a kilo of roots gives only 2 to 3 grams. [1] The apricot in the drawing is the cell layer next to the core of the root, which holds most of the oil. [6]"
   ]
  },
@@ -67,8 +87,8 @@
    "f": "C15H22O",
    "smiles": null,
    "d": [
-    "أقوى دليل عندنا. دراسة عام 2021 شمّت مكونات زيت هايتي وحدة وحدة، ولقته من مصدرين لطابع الفيتيفر الخشبي العنبري. الأنف يلقطه من 29 بيكوغرام في لتر الهواء. [1]",
-    "The strongest evidence we have. A 2021 study smelled Haitian oil part by part and found it one of two sources of the woody, amber vetiver character. The nose picks it up from 29 picograms per litre of air. [1]"
+    "أقوى دليل عندنا. دراسة عام 2021 شمّت مكونات زيت هايتي وحدة وحدة، ولقت إنه واحد من شيئين يعطون الفيتيفر طابعه الخشبي العنبري. الأنف يلقطه لو كان منه 29 جزء من مليون مليون من الغرام بس في لتر هوا. [1]",
+    "The strongest evidence we have. A 2021 study smelled Haitian oil part by part and found it one of two sources of the woody, amber vetiver character. The nose picks it up from just 29 trillionths of a gram in a litre of air. [1]"
    ],
    "svg": ""
   },
@@ -100,8 +120,8 @@
   }
  ],
  "molnote": [
-  "ما رسمنا الكيتون لأن شكله الفراغي ما تأكد عندنا من قاعدة بيانات، وصورته المعكوسة ما لها ريحة. [1]",
-  "The ketone is not drawn because we could not confirm its spatial form in a database, and its mirror form has no smell. [1]"
+  "ما رسمنا الكيتون لأننا ما تأكدنا من شكله بالأبعاد الثلاثة من قاعدة بيانات. وهذا مهم، لأن نسخته المعكوسة (مثل اليد اليمين واليسار) ما لها ريحة. [1]",
+  "We did not draw the ketone because we could not confirm its three-dimensional shape in a database. That matters: its mirror-image twin, like a left and right hand, has no smell. [1]"
  ],
  "price": {
   "fig": "$885 / $1,310",
@@ -121,7 +141,7 @@
   ]
  },
  "safety": [
-  "Vigon تكتب على زيت هايتي المركّز إنه ممكن يسبب حساسية للجلد، ويهيّج الجلد والعين. [5]",
-  "Vigon states that its undiluted Haitian oil may cause an allergic skin reaction, and irritates skin and eyes. [5]"
+  "انتبه: زيت الفيتيفر المركّز ممكن يحسّس الجلد ويهيّج الجلد والعين، حسب المورّد. وما لقينا قيد رسمي على الزيت المقطّر.\nهذا اللي يكتبه المورّد Vigon على زيت هايتي. [5]\nوما لقينا معيار من IFRA لزيت الفيتيفر المقطّر، لكن عندها حد لمادة قريبة منه اسمها زيت الفيتيفر المؤستل (معدّل كيميائيًا): 0.90٪ من المنتج النهائي في الفئة 4 اللي فيها العطور. [7]\nوما لقينا مدخل للفيتيفر في لائحة التجميل الأوروبية، [8] ولا في قوائم هيئة الغذاء والدواء السعودية للمواد المقيّدة والمحظورة (صفحتين من قائمة المحظور ما انفتحت لنا). [9] [10]\nوما لقيناه في CITES. [11]",
+  "Take care: undiluted vetiver oil may sensitise skin and irritates skin and eyes, says the supplier. We found no official restriction on the distilled oil.\nThis is what the supplier Vigon states for its Haitian oil. [5]\nWe found no IFRA standard for distilled vetiver oil, but IFRA limits a related material, acetylated vetiver oil (chemically modified), to 0.90% of the finished product in Category 4, which covers fine fragrance. [7]\nWe found no entry for vetiver in the EU cosmetics regulation, [8] or in the Saudi Food and Drug Authority lists of restricted and prohibited substances (two pages of the prohibited list would not open). [9] [10]\nWe did not find it in CITES. [11]"
  ]
 }

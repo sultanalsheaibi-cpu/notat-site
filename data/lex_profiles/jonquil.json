@@ -52,6 +52,10 @@
   [
    "IFRA Standards, 51st Amendment",
    "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "SFDA: قائمة المواد المحظورة (prohibited cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList?page=42"
   ]
  ],
  "form": [
@@ -70,8 +74,8 @@
   ]
  },
  "lasting": [
-  "أكثر من 120 ساعة على ورقة الشم، يعني فوق 5 أيام، على كلام متجر Fraterworks. [3]",
-  "More than 120 hours on a smelling strip, over 5 days, according to the shop Fraterworks. [3]"
+  "يبقى أكثر من 5 أيام (120 ساعة) على ورقة الشم، وهي شريط ورق يغمسونه ويشمونه، على كلام متجر Fraterworks. [3]",
+  "More than 120 hours, over 5 days, on a smelling strip (a paper strip dipped in it and sniffed), according to the shop Fraterworks. [3]"
  ],
  "part": {
   "t": [
@@ -125,12 +129,12 @@
   }
  ],
  "molnote": [
-  "هالقياس من هوا الزهرة الطرية، مو من الخلاصة، ويقيس الكمية مو قوة الريحة. نقله متجر scent.vn عن بحث منشور في 1993. [6] والخلاصة شي ثاني: أكثر مادتين يذكرهم متجر eOil فيها أسيتات البنزيل وكحول البنزيل. [9]",
+  "وهالأرقام قاسوها من الهوا اللي حوالين الزهرة وهي طرية، مو من الخلاصة، وتبيّن الكمية مو قوة الريحة. نقله متجر scent.vn عن بحث منشور في 1993. [6] والخلاصة شي ثاني: أكثر مادتين يذكرهم متجر eOil فيها أسيتات البنزيل وكحول البنزيل. [9]",
   "This measurement is of the air around the fresh flower, not of the extract, and it shows quantity, not smell strength. The shop scent.vn quotes it from research published in 1993. [6] The extract is a different thing: the two largest compounds the shop eOil lists in it are benzyl acetate and benzyl alcohol. [9]"
  ],
  "price": null,
  "safety": [
-  "النبتة كلها سامة لو انأكلت، وبصلتها تشبه بصل الطبخ، فأبعدها عن الأطفال والحيوانات، حسب مركز السموم الأمريكي Poison Control. [10] أما خلاصة الجونكيل في العطور فمو ممنوعة، بس عليها شروط عند هيئة الغذاء والدواء السعودية، [11] وفي أوروبا لازم تنكتب على العبوة باسم Narcissus Extract إذا زادت عن حد معيّن. [12]\nهالأسطر تخص العطور ومستحضرات التجميل. في الاتحاد الأوروبي لازم تنكتب الخلاصة على العبوة باسم Narcissus Extract إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والمنتجات المخالفة اللي نزلت السوق إلى 31 يوليو 2026 يستمر بيعها إلى 31 يوليو 2028. [12]\nما لقينا معيار باسم الجونكيل في معايير IFRA، التعديل 51. [13] لكن متجر eOil يذكر في الخلاصة كحول البنزيل وبنزوات البنزيل وسيانيد البنزيل. [9] حد IFRA في العطر اللي ينرش على الجلد، محسوب من العطر الجاهز كله: كحول البنزيل 2.5٪، وبنزوات البنزيل 4.8٪. وسيانيد البنزيل ممنوع كمادة تنضاف، ومسموح وجوده الطبيعي في الخلاصات بشرط ما يزيد عن 0.01٪ من المنتج الجاهز. [13]\nوكحول البنزيل وبنزوات البنزيل واللينالول تنكتب على العبوة في أوروبا إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل، [12] وهي في القائمة السعودية المقيّدة كذلك. [11]",
-  "The whole plant is poisonous if eaten and its bulb looks like a kitchen onion, so keep it away from children and pets, says Poison Control in the United States. [10] Jonquil extract in perfume is not banned, but the Saudi Food and Drug Authority sets conditions on it, [11] and in Europe it must be listed on the pack as Narcissus Extract above a set level. [12]\nThese lines concern perfume and cosmetics. In the EU the extract must be named on the pack as Narcissus Extract above 0.001% in leave-on products or 0.01% in rinse-off products. Products that do not comply but reached the market by 31 July 2026 may go on being sold until 31 July 2028. [12]\nWe found no standard under the name of jonquil in the IFRA Standards, 51st Amendment. [13] The shop eOil does list benzyl alcohol, benzyl benzoate and benzyl cyanide in the absolute. [9] IFRA limits for perfume sprayed on skin, as a share of the whole finished perfume: benzyl alcohol 2.5%, benzyl benzoate 4.8%. Benzyl cyanide is banned as an added ingredient, and its natural presence in extracts is allowed as long as it stays within 0.01% of the finished product. [13]\nBenzyl alcohol, benzyl benzoate and linalool are also named on the pack in Europe above 0.001% in leave-on products or 0.01% in rinse-off products, [12] and they too are on the Saudi restricted list. [11]"
+  "النبتة كلها سامة لو انأكلت، وبصلتها تشبه بصل الطبخ، فأبعدها عن الأطفال والحيوانات، حسب مركز السموم الأمريكي Poison Control. [10]\nأما خلاصة الجونكيل في العطور فمو ممنوعة، بس عليها شروط عند هيئة الغذاء والدواء السعودية. [11]\nهالأسطر تخص العطور ومستحضرات التجميل. في الاتحاد الأوروبي لازم تنكتب الخلاصة على العبوة باسم Narcissus Extract إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. والمنتجات المخالفة اللي نزلت السوق إلى 31 يوليو 2026 يستمر بيعها إلى 31 يوليو 2028. [12]\nما لقينا معيار باسم الجونكيل في معايير IFRA، التعديل 51. [13] لكن متجر eOil يذكر في الخلاصة كحول البنزيل وبنزوات البنزيل وسيانيد البنزيل. [9] حد IFRA في العطر اللي ينرش على الجلد، محسوب من العطر الجاهز كله: كحول البنزيل 2.5٪، وبنزوات البنزيل 4.8٪. وسيانيد البنزيل ممنوع كمادة عطرية تنضاف عند IFRA [13] وفي الاتحاد الأوروبي [12] وعند هيئة الغذاء والدواء السعودية (قائمة المحظورات). [14] ووجوده الطبيعي في الخلاصات تسمح به IFRA بشرط ما يزيد عن 0.01٪ من المنتج الجاهز. [13]\nوكحول البنزيل وبنزوات البنزيل واللينالول تنكتب على العبوة في أوروبا إذا زادت عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل، [12] وهي في القائمة السعودية المقيّدة كذلك. [11]",
+  "The whole plant is poisonous if eaten and its bulb looks like a kitchen onion, so keep it away from children and pets, says Poison Control in the United States. [10]\nJonquil extract in perfume is not banned, but the Saudi Food and Drug Authority sets conditions on it. [11]\nThese lines concern perfume and cosmetics. In the EU the extract must be named on the pack as Narcissus Extract above 0.001% in leave-on products or 0.01% in rinse-off products. Products that do not comply but reached the market by 31 July 2026 may go on being sold until 31 July 2028. [12]\nWe found no standard under the name of jonquil in the IFRA Standards, 51st Amendment. [13] The shop eOil does list benzyl alcohol, benzyl benzoate and benzyl cyanide in the absolute. [9] IFRA limits for perfume sprayed on skin, as a share of the whole finished perfume: benzyl alcohol 2.5%, benzyl benzoate 4.8%. Benzyl cyanide is banned as an added fragrance ingredient by IFRA, [13] in the European Union [12] and by the Saudi Food and Drug Authority (prohibited list). [14] IFRA tolerates its natural presence in extracts up to 0.01% of the finished product. [13]\nBenzyl alcohol, benzyl benzoate and linalool are also named on the pack in Europe above 0.001% in leave-on products or 0.01% in rinse-off products, [12] and they too are on the Saudi restricted list. [11]"
  ]
 }

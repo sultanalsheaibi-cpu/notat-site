@@ -44,6 +44,22 @@
   [
    "IFRA, Guidance for the use of IFRA Standards, 51st Amendment",
    "https://cdn.shopify.com/s/files/1/0457/0333/1991/files/ifra-51st-amendment---guidance-for-the-use-of-ifra-standards.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated text of 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: قائمة المواد المحظورة (prohibited cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Species+: CITES search for Crocus",
+   "https://speciesplus.net/api/v1/auto_complete_taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Crocus&visibility=speciesplus"
   ]
  ],
  "form": [
@@ -52,21 +68,21 @@
  ],
  "layers": {
   "top": [
-   "ريحة طبية تشبه اليودوفورم، مع لمسة معدنية خفيفة، عند دار العطور Premiere Peau. [1]",
-   "Medicinal, like iodoform, with a slight metallic touch, says the perfume house Premiere Peau. [1]"
+   "دافية وغنية، فيها لمسة ترابية وشوي حلاوة ولمحة معدنية خفيفة، حسب وصف دار العطور Premiere Peau. [1]",
+   "Warm and rich, earthy, a touch sweet, with a slight metallic nuance, says the perfume house Premiere Peau. [1]"
   ],
   "heart": [
    "Arctander يصف الزعفران المجفف عمومًا: حلاوة قوية وبهار وزهر، وتحتها لمسة عشبية دهنية. [2]",
    "Arctander describes dried saffron overall: strongly sweet, spicy and floral, with a slightly fatty, herbal undertone. [2]"
   ],
   "base": [
-   "بعد أيام تبقى ريحة تبن ناشف. [1]",
-   "Days later a smell of dry hay remains. [1]"
+   "مع الوقت تلين اللمحة المعدنية، وتصير الريحة أهدى، تذكّر بالجلد العتيق أو الخشب. [1]",
+   "With time the metallic edge softens and the scent grows rounder, recalling aged leather or wood. [1]"
   ]
  },
  "lasting": [
-  "ما لقينا رقم لثبات الزعفران نفسه، وPremiere Peau توصف ريحته بعد أيام. [1] أما السافرالين المصنّع فتقول إنه يبقى لين 7 أيام على شريط الشم بتركيز 10٪. [6]",
-  "We found no figure for saffron itself; Premiere Peau describes its smell after days. [1] For the synthetic Safraleine it gives up to 7 days on a scent strip at 10%. [6]"
+  "ما لقينا رقم موثّق لثبات الزعفران نفسه. أما السافرالين المصنّع فتقول Premiere Peau إنه يبقى لين 7 أيام على شريط الشم بتركيز 10٪. [6]",
+  "We found no documented figure for saffron itself. For the synthetic Safraleine, Premiere Peau gives up to 7 days on a scent strip at 10%. [6]"
  ],
  "part": {
   "t": [
@@ -134,13 +150,13 @@
    "List price of a 1,000 g pack from one seller, Ana Saffron, with free shipping. The page does not say whether tax is included. [7] We found no kilo price for a saffron extract."
   ],
   "trade": [
-   "في يناير 2024 ذكرت مجلة Geographical أن متوسط الزعفران الإيراني في الأسواق العالمية يوصل أحيانًا 800 إلى 900 دولار للكيلو. [8]",
-   "In January 2024 Geographical magazine reported that Iranian saffron sometimes averaged $800 to $900 a kilo on world markets. [8]"
+   "في يناير 2024 ذكرت مجلة Geographical أن متوسط الزعفران الإيراني في الأسواق العالمية وصل أحيانًا 800 إلى 900 دولار للكيلو. هذا متوسط سوق، مو سعر علبة تشتريها. [8]",
+   "In January 2024 Geographical magazine reported that Iranian saffron sometimes averaged $800 to $900 a kilo on world markets. That is a market average, not the price of a pack you can buy. [8]"
   ],
   "date": "2026-12-22"
  },
  "safety": [
-  "IFRA تحدد السافرانال بسبب حساسية الجلد: الحد الأعلى 0.012٪ من المنتج النهائي في الفئة 4 اللي فيها العطور. [9] [11] وتقول إنه موجود في المستخلصات الطبيعية بكميات ضئيلة جدًا. [9]",
-  "IFRA restricts safranal because of skin sensitisation: at most 0.012% of the finished product in Category 4, which covers fine fragrance. [9] [11] It says safranal occurs in natural extracts only in traces. [9]"
+  "انتبه: السافرانال، من مواد الزعفران، ممكن يحسّس الجلد، وعشان كذا له حد في العطور. وما لقينا منع للزعفران في القوائم اللي راجعناها.\nIFRA تحدد السافرانال بحد أعلى 0.012٪ من المنتج النهائي في الفئة 4 اللي فيها العطور، [9] [11] وتقول إنه موجود في المستخلصات الطبيعية بكميات ضئيلة جدًا. [9]\nوما لقينا مدخل للزعفران ولا للسافرانال في لائحة التجميل الأوروبية، [12] ولا في قوائم هيئة الغذاء والدواء السعودية للمواد المقيّدة والمحظورة (صفحتين من قائمة المحظور ما انفتحت لنا). [13] [14]\nوما لقينا الزعفران في CITES. [15]",
+  "Take care: safranal, one of saffron's compounds, can sensitise skin, so it is limited in perfume. We found no ban on saffron in the lists we checked.\nIFRA caps safranal at 0.012% of the finished product in Category 4, which covers fine fragrance, [9] [11] and says it occurs in natural extracts only in traces. [9]\nWe found no entry for saffron or safranal in the EU cosmetics regulation, [12] or in the Saudi Food and Drug Authority lists of restricted and prohibited substances (two pages of the prohibited list would not open). [13] [14]\nWe did not find saffron in CITES. [15]"
  ]
 }

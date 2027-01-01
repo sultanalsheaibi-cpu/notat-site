@@ -28,6 +28,14 @@
   [
    "Species+: Vanilla (CITES listing)",
    "https://speciesplus.net/api/v1/taxon_concepts/13242"
+  ],
+  [
+   "SFDA: قائمة المواد المقيّدة (restricted cosmetic substances, in Arabic)",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList?page=32"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
   ]
  ],
  "form": [
@@ -58,8 +66,8 @@
    "The cured pods"
   ],
   "d": [
-   "دراسة عام 2006 استخلصت مواد الريحة من قرون فانيلا معالجة. [4] والمشمشي في الرسمة صفيحة داخل القرن حول البذور: فيها تتجمع المادة اللي يطلع منها الفانيلين. [6]",
-   "A 2006 study drew the odour compounds out of cured vanilla pods. [4] The apricot in the drawing is the placental tissue around the seeds, where the substance that turns into vanillin gathers. [6]"
+   "دراسة عام 2006 استخلصت مواد الريحة من قرون فانيلا معالجة. [4] والجزء الملوّن بالبرتقالي الفاتح في الرسمة هو اللب اللي داخل القرن حول البذور: فيه تتجمع المادة اللي يطلع منها الفانيلين. [6]",
+   "A 2006 study drew the odour compounds out of cured vanilla pods. [4] The apricot-coloured part of the drawing is the tissue inside the pod around the seeds, where the substance that turns into vanillin gathers. [6]"
   ]
  },
  "mols": [
@@ -91,12 +99,12 @@
   }
  ],
  "molnote": [
-  "الدراستان على القرون، مو على الأبسلوت. ودراسة 2006 لقت 26 مركّب له ريحة، فالفانيلين ما هو كل القصة. [4]",
-  "Both studies tested pods, not the absolute. The 2006 one found 26 compounds with a smell, so vanillin is not the whole story. [4]"
+  "الدراستان على القرون، مو على «المطلق» (الأبسلوت) المستخلص منها. ودراسة 2006 لقت 26 مركّب له ريحة، فالفانيلين ما هو كل القصة. [4]",
+  "Both studies tested pods, not the absolute extracted from them. The 2006 one found 26 compounds with a smell, so vanillin is not the whole story. [4]"
  ],
  "price": null,
  "safety": [
-  "الاتحاد الأوروبي يحط الفانيلين في قائمة مسببات حساسية العطور. لازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [5]\nونبتة الفانيلا مدرجة في الملحق الثاني من CITES، وثمار المزروع منها مستثناة. [7]",
-  "The EU lists vanillin as a fragrance allergen. It must be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [5]\nVanilla plants are listed in CITES Appendix II; the fruits of cultivated plants are exempt. [7]"
+  "انتبه: الفانيلين اللي في الفانيلا من مسببات حساسية العطور، وممكن يحسّس جلد بعض الناس.\nالاتحاد الأوروبي يحط الفانيلين في قائمة مسببات حساسية العطور، ولازم ينكتب على الملصق إذا زاد عن 0.001٪ في منتج يبقى على البشرة، أو 0.01٪ في منتج ينغسل. [5]\nوهيئة الغذاء والدواء السعودية مدرجته في قائمة المواد المقيّدة، ومعنى «مقيّدة» إن استخدامه له شروط، مو إنه ممنوع. [8] وما لقينا معيار من IFRA للفانيلا ولا للفانيلين. [9]\nونبتة الفانيلا مدرجة في الملحق الثاني من CITES، وثمار المزروع منها مستثناة. [7]",
+  "Take care: the vanillin in vanilla is a fragrance allergen and can sensitise some people's skin.\nThe EU lists vanillin as a fragrance allergen, to be named on the label above 0.001% in leave-on products or 0.01% in rinse-off products. [5]\nThe Saudi Food and Drug Authority has it on its restricted list; “restricted” means its use has conditions, not that it is banned. [8] We found no IFRA standard for vanilla or vanillin. [9]\nVanilla plants are listed in Appendix II of CITES; the fruits of cultivated plants are exempt. [7]"
  ]
 }
