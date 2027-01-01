@@ -40,7 +40,7 @@ def hub(h, l):
     h = h.replace('<p class="lxno" hidden>', '<p class="lxno" data-nosnippet hidden>')
     if 'rel="preload" as="image"' not in h and os.path.exists(f'{R}/assets/garden/m.webp'):
         h = h.replace('<meta charset="utf-8">', f'<meta charset="utf-8"><link rel="preload" as="image" fetchpriority="high" media="(max-width:720px)" href="{up}assets/garden/m.webp">', 1)
-    h = re.sub(r'(<a class="gd" id="gday".*?<img )(?!loading)', r'\1loading="lazy" ', h, count=1, flags=re.S)
+    h = re.sub(r'<a class="gd" id="gday".*?</a>', lambda m: m[0] if 'loading=' in m[0] else m[0].replace('<img ', '<img loading="lazy" ', 1), h, count=1, flags=re.S)
     if '/*late*/' not in h:  # the big picture first; the paper texture and the drawing behind a card right after it
         late = []
         def lazy(m):
