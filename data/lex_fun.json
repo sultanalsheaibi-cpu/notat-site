@@ -11316,5 +11316,197 @@
     "key": "bou_pat"
    }
   ]
+ },
+ "cyclamen-aldehyde": {
+  "hook": [
+   "ألدهيد السيكلامين ريحته زهر، مع إن طريقته في براءة الاختراع تبدأ بمادة من ريحة الكمون.",
+   "Cyclamen aldehyde smells of flowers, yet the method in its patent starts with a material in the smell of cumin.",
+   "cya_pat"
+  ],
+  "near": [
+   "فيه شامبوهات وغسولات تكتبه باسمه. اقلب العلبة ودوّر Cyclamen Aldehyde.",
+   "Some shampoos and cleansers list it by name. Turn the pack over and look for Cyclamen Aldehyde.",
+   "cya_ink"
+  ],
+  "myth": [
+   "تحسب إنه زيت زهرة السيكلامين؟ لا، ينصنع، وياخذ من الزهرة الاسم والشبه.",
+   "Think it is the oil of the cyclamen flower? No, it is made, and borrows the flower's name and likeness.",
+   "cya_st"
+  ],
+  "clues": [
+   [
+    "قبلي كان فيه سائل أصفر ريحته بهار",
+    "Before me came a yellow liquid that smelled of spice",
+    "cya_pat"
+   ],
+   [
+    "في تجربة شمّ، مثّلت كلمة «مائي»",
+    "In a smelling experiment I stood for “watery”",
+    "cya_fr"
+   ],
+   [
+    "اسمي على زهرة يسمونها بخور مريم",
+    "I am named after a flower Arabs call Mary's incense",
+    "cya_vn"
+   ]
+  ],
+  "pair": null
+ },
+ "romandolide": {
+  "hook": [
+   "زادوه على خلطة ريحتها تفاح، فصارت ريحة الفاكهة أوضح.",
+   "They added it to a mixture that smelled of apple, and the fruit came out clearer.",
+   "rom_pat"
+  ],
+  "near": [
+   "الشركة تقترحه لمنعّم الملابس والشامبو، فممكن تشم مثله في ثوب توّه مغسول.",
+   "The maker suggests it for fabric softener and shampoo, so you may meet something like it in freshly washed clothes.",
+   "rom_dsm"
+  ],
+  "myth": [
+   "تحسب المسك يغطي على الفاكهة؟ في تجربة الشركة صارت الفاكهة أوضح معه.",
+   "Think musk covers fruit? In the company's test the fruit came out clearer with it.",
+   "rom_pat"
+  ],
+  "clues": [
+   [
+    "غسلوا فيني القماش، وبقيت عليه",
+    "They washed cloth with me, and I stayed on it",
+    "rom_pat"
+   ],
+   [
+    "حطوني مع التفاح، فبان التفاح أكثر",
+    "They added me to an apple scent, and the apple grew",
+    "rom_pat"
+   ],
+   [
+    "أنا مسك، بس أول ريحتي توت",
+    "I am a musk, but I open on berries",
+    "rom_pp"
+   ]
+  ],
+  "pair": null
+ },
+ "exaltolide": {
+  "hook": [
+   "أول سعر لكيلو هالمسك كان 100,000 فرنك سويسري.",
+   "The first price of a kilo of this musk was 100,000 Swiss francs.",
+   "exa_ch"
+  ],
+  "near": [
+   "ممكن يكون في شامبو أو كريم عندك باسم Pentadecalactone.",
+   "It may be in a shampoo or cream you own, under the name Pentadecalactone.",
+   "exa_id"
+  ],
+  "myth": [
+   "تحسب «بدون ريحة» يعني ما فيه مادة عطر؟ لقينا هالمسك في قائمة مزيل عرق مكتوب عليه كذا، رفعها مستخدم.",
+   "Think “unscented” means no perfume material? We found this musk in a user-uploaded list for a deodorant with that label.",
+   "exa_se"
+  ],
+  "clues": [
+   [
+    "وصلوني بغيري في سلسلة، فقوّيت البلاستيك",
+    "They tied me to others in a chain, and I made plastic tougher",
+    "exa_sab"
+   ],
+   [
+    "ممكن تشمني وأخوك اللي جنبك ما يشمني",
+    "You may smell me while your brother beside you cannot",
+    "exa_ks2"
+   ],
+   [
+    "مسك أبيض صلب، ولقوني في جذر حشيشة الملاك",
+    "A white solid musk, found in the root of archangel",
+    "exa_ch"
+   ]
+  ],
+  "pair": null
+ },
+ "ambrettolide": {
+  "hook": [
+   "كيميائي لقى مسك في بذور، وشركته باعت الأمبريتوليد مصنوع من الشيلاك، إفراز حشرة صغيرة.",
+   "A chemist found a musk in seeds, and his company sold ambrettolide made from shellac, a tiny insect's secretion.",
+   "amt_iw"
+  ],
+  "near": [
+   "لمسته الفاكهية تذكّر صانع عطور بالكمثرى، فتخيّل كمثرى ومعها مسك.",
+   "Its fruity touch reminds one perfumer of pear, so picture a pear with musk.",
+   "amt_pf"
+  ],
+  "myth": [
+   "تحسب المسك ما يبان إلا آخر العطر؟ هذا أثره يبان من الافتتاحية.",
+   "Think musk shows only at the end of a perfume? This one shows from the opening.",
+   "amt_gi"
+  ],
+  "clues": [
+   [
+    "الكلاب طوّلت وهي تشمني",
+    "Dogs lingered when they sniffed me",
+    "amt_dg"
+   ],
+   [
+    "نفس الإفراز اللي يصنعوني منه شال أصوات المغنين زمان",
+    "The secretion I can be made from once carried singers' voices",
+    "amt_lh"
+   ],
+   [
+    "مسك مصنّع، وفيني شي من الكمثرى",
+    "A synthetic musk with a little pear in me",
+    "amt_pf"
+   ]
+  ],
+  "pair": null
+ },
+ "polysantol": {
+  "hook": [
+   "في براءة اختراعه جاب المركز الثاني عند الخبراء، والأول راح لمادة ثانية من نفس البراءة.",
+   "In its own patent the experts put it second; first place went to another material from the same patent.",
+   "pol_pat"
+  ],
+  "near": [
+   "في هوا البيت: باحثين لقوا ريحة صندل في تيشيرت ما لبسه أحد، ورجّحوا إنها منه.",
+   "In indoor air: researchers found a sandalwood smell in a T-shirt nobody wore, most likely from Polysantol.",
+   "pol_bo"
+  ],
+  "myth": [
+   "تحسب إن البديل المصنّع أضعف من الزيت؟ في خلطة جرّبوها ببراءته، 2٪ منه عطت أثر قريب من 3٪ من الزيت.",
+   "Think a synthetic must be weaker than the oil? In one test blend in its patent, 2% of it gave an effect close to 3% of the oil.",
+   "pol_pat"
+  ],
+  "clues": [
+   [
+    "يمكن أكون في قطن مغسول بمنظف بدون عطر",
+    "I may turn up in cotton washed with unscented detergent",
+    "pol_bo"
+   ],
+   [
+    "لي نفس ذرات الجافانول بالضبط، بس شكلي غير",
+    "I have exactly the same atoms as Javanol, in another shape",
+    "pol_sc"
+   ],
+   [
+    "ريحتي صندل كريمي، وبدايتي تربنتين من مصانع الورق",
+    "I smell of creamy sandalwood and start as turpentine from paper mills",
+    "pol_dsm"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "musk",
+    "why": [
+     "موقع ScenTree يقول إنهم يربطونه مع نوتات المسك في الخلطات الخشبية",
+     "ScenTree says it is linked with musky notes in woody blends"
+    ],
+    "key": "pol_sc"
+   },
+   {
+    "id": "jasmine",
+    "why": [
+     "في سمسارا اجتمع مع الياسمين والصندل الطبيعي",
+     "In Samsara it met jasmine and natural sandalwood"
+    ],
+    "key": "pol_osm"
+   }
+  ]
  }
 }

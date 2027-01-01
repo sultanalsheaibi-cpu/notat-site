@@ -2221,5 +2221,50 @@
    "زنبق أخضر من المعمل، وله اسمين",
    "Green lily from the lab, two names"
   ]
+ },
+ {
+  "id": "cyclamen-aldehyde",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "بدأت من ريحة بهار، وصرت زهرة",
+   "A spice smell that became a flower"
+  ]
+ },
+ {
+  "id": "romandolide",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "مسك أوله توت، ويبرز ريحة الفاكهة",
+   "A musk that lifts the smell of fruit"
+  ]
+ },
+ {
+  "id": "exaltolide",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "مسك لقوه في جذر نبتة",
+   "A musk found in a plant root"
+  ]
+ },
+ {
+  "id": "ambrettolide",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "قريب من لمعة التفاح والشوكولاتة",
+   "Close kin to the shine on apples"
+  ]
+ },
+ {
+  "id": "polysantol",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "جبت المركز الثاني، ثم دخلت سمسارا",
+   "I came second, then went into Samsara"
+  ]
  }
 ]

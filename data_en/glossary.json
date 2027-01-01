@@ -890,6 +890,36 @@
   }
  },
  {
+  "id": "ambrettolide",
+  "t": "Ambrettolide",
+  "lat": "الأمبريتوليد",
+  "d": "A warm synthetic musk with a pear-like fruitiness. One way to make it starts from shellac, the secretion of a tiny insect.",
+  "src": [
+   [
+    "Givaudan (maker): Ambrettolide",
+    "https://www.givaudan.com/fragrance-beauty/eindex/ambrettolide"
+   ],
+   [
+    "Shyndriayeva (King's College London, 2015), Perfume at the Forefront of Macrocyclic Compound Research: From Switzerland to Du Pont, IWHC Tokyo proceedings",
+    "https://www.euchems.eu/wp-content/uploads/2025/02/IWHC_2015_Tokyo_Proceedings-TRANSFORMATION-OF-CHEMISTRY-FROM-THE-1920S-TO-THE-1960S.pdf"
+   ],
+   [
+    "ScenTree (perfumery database): Ambrettolide",
+    "https://www.scentree.co/en/Ambrettolide.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ambrettolide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Oxacycloheptadec-10-en-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "galaxolide",
   "t": "Galaxolide",
   "lat": "الجالاكسولايد",
@@ -1033,6 +1063,66 @@
    "cr": "",
    "crl": "",
    "sci": "1,4-dioxacycloheptadecane-5,17-dione",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "exaltolide",
+  "t": "Exaltolide",
+  "lat": "الإكسالتوليد",
+  "d": "A fine synthetic musk with a touch of fruit, also found in angelica root oil. Some people cannot smell it.",
+  "src": [
+   [
+    "Shyndriayeva (King's College London, 2015), Perfume at the Forefront of Macrocyclic Compound Research, IWHC Tokyo proceedings",
+    "https://www.euchems.eu/wp-content/uploads/2025/02/IWHC_2015_Tokyo_Proceedings-TRANSFORMATION-OF-CHEMISTRY-FROM-THE-1920S-TO-THE-1960S.pdf"
+   ],
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan chemists, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55, 379",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ],
+   [
+    "ScenTree (perfumery database): Exaltolide",
+    "https://www.scentree.co/en/Exaltolide%C2%AE.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/exaltolide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "oxacyclohexadecan-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "romandolide",
+  "t": "Romandolide",
+  "lat": "الروماندوليد",
+  "d": "A synthetic musk from the Swiss company Firmenich, that opens on berries and, in the company's own test, made fruit smell clearer.",
+  "src": [
+   [
+    "ScenTree: Romandolide®",
+    "https://www.scentree.co/en/Romandolide%C2%AE.html"
+   ],
+   [
+    "US Patent 6,384,269 B1, Esters with musky odor and their use in perfumery (Alvin S. Williams, Firmenich, 2002)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6384269"
+   ],
+   [
+    "Première Peau (perfume house): Romandolide®",
+    "https://premierepeau.com/pages/glossary-terms/romandolide"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/romandolide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-(1-oxopropoxy)acetic acid, 1-(3,3-dimethylcyclohexyl)ethyl ester",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2072,6 +2162,36 @@
    "cr": "",
    "crl": "",
    "sci": "methyl 2-(3-oxo-2-pentylcyclopentyl)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "cyclamen-aldehyde",
+  "t": "Cyclamen aldehyde",
+  "lat": "ألدهيد السيكلامين",
+  "d": "A synthetic with a strong, fresh green floral smell, like the cyclamen flower but not extracted from it.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Cyclamen aldehyde",
+    "https://www.scentree.co/en/Cyclamen_aldehyde.html"
+   ],
+   [
+    "US patent 1,844,013 (Winthrop Chemical, filed 1929, granted 1932)",
+    "https://patents.google.com/patent/US1844013"
+   ],
+   [
+    "Givaudan (maker's page): Cyclamen Aldehyde Extra",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/cyclamen-aldehyde-extra"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/cyclamen-aldehyde.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2-methyl-3-(4-propan-2-ylphenyl)propanal",
    "part": "",
    "origin": "",
    "steps": [],
@@ -4280,6 +4400,40 @@
    "cr": "",
    "crl": "",
    "sci": "[1-methyl-2-[(1,2,2-trimethylbicyclo[3.1.0]hex-3-yl)methyl]cyclopropyl]methanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "polysantol",
+  "t": "Polysantol",
+  "lat": "البوليسانتول",
+  "d": "A synthetic material that smells of creamy sandalwood and spreads around you. It starts from pine turpentine and went into Guerlain's Samsara.",
+  "src": [
+   [
+    "dsm-firmenich (maker): Polysantol",
+    "https://studio.dsm-firmenich.com/product/polysantolr-pe-974656"
+   ],
+   [
+    "ScenTree (perfumery database): Polysantol",
+    "https://www.scentree.co/en/Polysantol%C2%AE.html"
+   ],
+   [
+    "US Patent 4,610,813: Hydroxylic campholenic aldehyde derivatives, their utilization as perfume ingredients (Schulte-Elte, Müller and Pamingle, Firmenich, 1986)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4610813"
+   ],
+   [
+    "Osmothèque (French perfume archive, 14 April 2016): Sandalwood, when precious wood becomes a perfume",
+    "https://www.osmotheque.fr/en/le-santal-lorsquun-bois-precieux-devient-parfum-2/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/polysantol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(E)-3,3-dimethyl-5-(2,2,3-trimethyl-3-cyclopenten-1-yl)-4-penten-2-ol",
    "part": "",
    "origin": "",
    "steps": [],

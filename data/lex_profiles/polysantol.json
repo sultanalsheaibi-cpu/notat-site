@@ -1,0 +1,91 @@
+{
+ "id": "polysantol",
+ "src": [
+  [
+   "dsm-firmenich (maker): Polysantol",
+   "https://studio.dsm-firmenich.com/product/polysantolr-pe-974656"
+  ],
+  [
+   "ScenTree (perfumery database): Polysantol",
+   "https://www.scentree.co/en/Polysantol%C2%AE.html"
+  ],
+  [
+   "US Patent 4,610,813: Hydroxylic campholenic aldehyde derivatives, their utilization as perfume ingredients (Schulte-Elte, Müller and Pamingle, Firmenich, 1986)",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4610813"
+  ],
+  [
+   "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55",
+   "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+  ],
+  [
+   "PubChem record 15984303 (NCBI)",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pccompound&id=15984303&retmode=json"
+  ],
+  [
+   "Firmenich (maker): Polysantol 974656, product sheet",
+   "https://www.firmenich.com/uploads/files/ingredients/marketing-sheet/perfumery/POLYSANTOL_974656.pdf"
+  ],
+  [
+   "Fraterworks (seller): Polysantol",
+   "https://fraterworks.com/products/polysantol"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Vigon (supplier): Polysantol",
+   "https://www.vigon.com/product/polysantol/"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "أسبوعين على ورقة الشم، حسب الشركة اللي تصنعه. [6] ومتجر Fraterworks يعطي رقم قريب: أكثر من 336 ساعة، يعني أكثر من أسبوعين. [7]",
+  "Two weeks on a smelling strip, according to its maker. [6] The shop Fraterworks gives a similar figure: more than 336 hours, or over two weeks. [7]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "البوليسانتول",
+    "Polysantol"
+   ],
+   "f": "C15H26O",
+   "smiles": "CC1=CCC(C1(C)C)/C=C/C(C)(C)C(C)O",
+   "d": [
+    "ريحته صندل كريمي عميق ينتشر حولك، [1] وفيه طابع حليبي وزبدي. [2] وبراءة اختراعه تصفه بأنه حلو وبلسمي كذلك، يعني فيه شي من ريحة الراتنج، وهو الصمغ اللي يطلع من الشجر. [3] وخشمك يبدأ يلقطه من 0.2 نانوغرام في لتر الهوا، والنانوغرام جزء من مليار من الغرام. [4]",
+    "It smells of deep, creamy sandalwood that spreads around you, [1] with a milky, buttery side. [2] Its patent also calls it sweet and balsamic, meaning something like resin, the gum that seeps from trees. [3] Your nose begins to notice it from 0.2 nanograms in a litre of air, a nanogram being a billionth of a gram. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,112.1 L 243.1,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 243.1,102.3 L 231.6,69.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 237.0,100.4 L 228.0,75.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 231.6,69.9 L 197.3,70.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 197.3,70.7 L 187.5,103.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 187.5,103.6 L 215.8,123.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 215.8,123.1 L 239.4,148.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 215.8,123.1 L 193.4,149.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 187.5,103.6 L 155.1,115.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 155.1,115.1 L 129.0,92.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 156.2,109.2 L 132.3,88.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 129.0,92.7 L 96.6,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 96.6,104.1 L 108.0,136.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 96.6,104.1 L 85.2,71.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-10 atom-13' d='M 96.6,104.1 L 64.2,115.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 64.2,115.6 L 57.9,149.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 64.2,115.6 L 43.7,98.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-5 atom-1' d='M 215.8,123.1 L 243.1,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 232.2,71.5 L 231.6,69.9 L 229.9,69.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.0,70.7 L 197.3,70.7 L 196.8,72.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.7,114.5 L 155.1,115.1 L 153.8,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 130.3,93.8 L 129.0,92.7 L 127.4,93.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 24.0 88.4\nL 25.3 88.4\nL 25.3 92.5\nL 30.3 92.5\nL 30.3 88.4\nL 31.6 88.4\nL 31.6 98.1\nL 30.3 98.1\nL 30.3 93.6\nL 25.3 93.6\nL 25.3 98.1\nL 24.0 98.1\nL 24.0 88.4\n' fill='currentColor'/>\n<path class='atom-15' d='M 33.6 93.2\nQ 33.6 90.9, 34.8 89.6\nQ 35.9 88.3, 38.1 88.3\nQ 40.2 88.3, 41.4 89.6\nQ 42.5 90.9, 42.5 93.2\nQ 42.5 95.6, 41.4 97.0\nQ 40.2 98.3, 38.1 98.3\nQ 35.9 98.3, 34.8 97.0\nQ 33.6 95.6, 33.6 93.2\nM 38.1 97.2\nQ 39.6 97.2, 40.4 96.2\nQ 41.2 95.2, 41.2 93.2\nQ 41.2 91.3, 40.4 90.4\nQ 39.6 89.4, 38.1 89.4\nQ 36.6 89.4, 35.8 90.4\nQ 35.0 91.3, 35.0 93.2\nQ 35.0 95.2, 35.8 96.2\nQ 36.6 97.2, 38.1 97.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "اللي ينباع منه خليط من نفس المادة بأشكال متقاربة، مثل اليد اليمين واليد اليسار. [2] والرسمة لشكل واحد عام منها. [5]",
+  "What is sold is a mix of close forms of the same material, much like a right hand and a left hand. [2] The drawing shows one general form of it. [5]"
+ ],
+ "price": null,
+ "safety": [
+  "هالسطور عن العطور ومستحضرات التجميل: IFRA تحط حد لكمية البوليسانتول في المنتج، لأسباب منها إن كثرته ممكن تسبب حساسية في الجلد. والحد يلتزم فيه اللي يصنع المنتج، مو شي تحسبه أنت. [8]\nالحد في العطر الجاهز اللي ينرش على الجسم 1.1٪، وفي مزيل عرق الإبط 0.057٪، حسب معايير IFRA في التعديل 51، وأساسها حساسية الجلد وأثر المادة على الجسم عمومًا. [8] وIFRA كتبت في 31 أغسطس 2026 إن معيار هالمادة من المعايير اللي بتراجعها في التعديل 52. [9]\nوما لقيناه في لائحة الاتحاد الأوروبي 1223/2009 بنسخة 1 مايو 2026، [10] ولا في قائمتي المقيّد [11] والمحظور [12] عند هيئة الغذاء والدواء السعودية. دوّرنا عليه برقمه واسمه، بس فيه صفحتين من قائمة المحظور ما فتحت معنا.\nوالمادة المركّزة تهيّج الجلد، وسامة جدًا للكائنات المائية وضررها يستمر فترة طويلة، حسب ScenTree [2] والمورّد Vigon. [13]",
+  "These lines concern perfume and cosmetics: IFRA limits the amount of Polysantol in a product, partly because too much of it may cause skin allergy. Keeping to the limit is the job of whoever makes the product, not something you need to work out. [8]\nThe limit is 1.1% in a finished perfume sprayed on the body and 0.057% in an underarm deodorant, under the IFRA Standards at Amendment 51, which rest on skin allergy and on effects on the body as a whole. [8] On 31 August 2026 IFRA wrote that this material's standard is among those being revised in the 52nd Amendment. [9]\nWe did not find it in EU Regulation 1223/2009 as of 1 May 2026, [10] nor on the restricted [11] and prohibited [12] lists of the Saudi Food and Drug Authority. We searched by number and by name, and two pages of the prohibited list would not open for us.\nThe concentrated material irritates skin and is very toxic to aquatic life with long lasting effects, according to ScenTree [2] and the supplier Vigon. [13]"
+ ]
+}

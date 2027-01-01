@@ -1,0 +1,94 @@
+{
+ "id": "cyclamen-aldehyde",
+ "src": [
+  [
+   "ScenTree (perfumery database): Cyclamen aldehyde",
+   "https://www.scentree.co/en/Cyclamen_aldehyde.html"
+  ],
+  [
+   "Zviely (2012), aromatic aldehydes, Perfumer & Flavorist 37",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2012/02/pf.PF_37_03_052_04.pdf"
+  ],
+  [
+   "The Good Scents Company (database): cyclamen aldehyde",
+   "https://www.thegoodscentscompany.com/data/rw1004112.html"
+  ],
+  [
+   "Givaudan (maker's page): Cyclamen Aldehyde Extra",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/cyclamen-aldehyde-extra"
+  ],
+  [
+   "DirectPCW: Cyclamen aldehyde",
+   "https://directpcw.com/en/products/cy-2"
+  ],
+  [
+   "IFRA Standards, 51st Amendment, p. 72-73",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "UK Health and Safety Executive (March 2026): technical report on the cyclamal group",
+   "https://www.hse.gov.uk/chemical-classification/assets/docs/mcl-abgc-1096.pdf"
+  ],
+  [
+   "EU Cosmetics Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of prohibited cosmetic ingredients",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Critical Catalyst (June 2026): European Commission requests an SCCS opinion on cyclamen aldehyde",
+   "https://criticalcatalyst.com/european-commission-requests-sccs-opinion-on-the-safety-of-cyclamen-aldehyde/"
+  ]
+ ],
+ "form": [
+  "سائل من مادة وحدة",
+  "A liquid made of one compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "تقول جيفودان إن ريحته تبقى على شريط الشم قرابة أسبوع. [4] وقاعدة Good Scents تكتب 72 ساعة للمادة الصافية، يعني 3 أيام. [3] ما لقينا رقم على البشرة.",
+  "Givaudan says the smell stays on a blotter for about a week. [4] The Good Scents database gives 72 hours for the pure material, or 3 days. [3] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "ألدهيد السيكلامين",
+    "Cyclamen aldehyde"
+   ],
+   "f": "C13H18O",
+   "smiles": "CC(C)C1=CC=C(C=C1)CC(C)C=O",
+   "d": [
+    "ريحته زهر سيكلامين، خضرا وقوية. [2] تقول ScenTree إنه يعطي العطر حجم ونفحة مثل هوا البحر. [1] وقاعدة Good Scents تشم فيه لمسة راوند، وهو نبات سيقانه حامضة، ومعها كتمة خفيفة. [3]",
+    "It smells of cyclamen flowers, green and powerful. [2] ScenTree says it gives a perfume volume and a side like sea air. [1] The Good Scents database finds a touch of rhubarb, a plant with sour stalks, and a little mustiness. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,89.1 L 53.7,116.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.7,116.4 L 44.8,155.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 53.7,116.4 L 92.2,104.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 92.2,104.4 L 121.9,131.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 121.9,131.8 L 160.4,119.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 123.4,125.0 L 155.3,115.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 160.4,119.8 L 169.3,80.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 169.3,80.4 L 139.6,53.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 162.6,82.5 L 138.1,59.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 139.6,53.0 L 101.1,65.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-9' d='M 169.3,80.4 L 207.8,68.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 207.8,68.4 L 237.5,95.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 237.5,95.7 L 276.0,83.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 237.5,95.7 L 228.6,135.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 228.6,135.1 L 251.7,156.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 235.3,133.0 L 255.8,151.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-3' d='M 101.1,65.0 L 92.2,104.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-8 atom-3' d='M 106.2,69.8 L 98.9,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 120.4,130.4 L 121.9,131.8 L 123.8,131.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.5,120.4 L 160.4,119.8 L 160.9,117.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.1,54.4 L 139.6,53.0 L 137.7,53.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 103.0,64.4 L 101.1,65.0 L 100.6,67.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 205.9,69.0 L 207.8,68.4 L 209.3,69.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 229.1,133.1 L 228.6,135.1 L 229.8,136.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-13' d='M 255.1 160.3\nQ 255.1 157.5, 256.4 156.0\nQ 257.8 154.4, 260.3 154.4\nQ 262.9 154.4, 264.2 156.0\nQ 265.6 157.5, 265.6 160.3\nQ 265.6 163.0, 264.2 164.6\nQ 262.8 166.2, 260.3 166.2\nQ 257.8 166.2, 256.4 164.6\nQ 255.1 163.1, 255.1 160.3\nM 260.3 164.9\nQ 262.1 164.9, 263.0 163.7\nQ 264.0 162.6, 264.0 160.3\nQ 264.0 158.0, 263.0 156.9\nQ 262.1 155.7, 260.3 155.7\nQ 258.6 155.7, 257.6 156.9\nQ 256.7 158.0, 256.7 160.3\nQ 256.7 162.6, 257.6 163.7\nQ 258.6 164.9, 260.3 164.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجزيء له شكلين متعاكسين، مثل اليد اليمين واليسار، واللي في العطور خليط من الاثنين. [1]",
+  "The molecule has two opposite forms, like a right and a left hand, and perfumery uses a mix of both. [1]"
+ ],
+ "price": {
+  "fig": "€58",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر عبوة كيلو عند متجر DirectPCW، شامل الضريبة. وهو سعر المادة، مو سعر عطر جاهز. [5]",
+   "List price of a 1 kg pack at DirectPCW, tax included. This is the price of the material, not of a finished perfume. [5]"
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "DirectPCW"
+  ]
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. ما لقينا ألدهيد السيكلامين ممنوع في القوائم السعودية والأوروبية اللي قريناها. [8] [9] بس صناعة العطور حاطة حد لكميته في العطر الجاهز، لأن زيادته ممكن تسبب حساسية في الجلد أو تضر الجسم. [6] وفي بريطانيا وأوروبا يراجعون تصنيفه، لأنه ممكن يضر الخصوبة والجنين. [7]\nمعيار IFRA، وهو معيار من صناعة العطور مو قانون: التعديل 51 يحدده بـ0.95٪ من العطر الجاهز (الفئة 4)، والحد أقل في منتجات مثل الكريمات ومنتجات الشفايف. ويشترط ما يزيد كحول السيكلامين داخل المادة عن 1.5٪. [6]\nكحول السيكلامين مادة ثانية قريبة منه، وهي محظورة كمكوّن عطري في الاتحاد الأوروبي (البند 425 في الملحق الثاني) [8] وعند هيئة الغذاء والدواء السعودية. [9]\nألدهيد السيكلامين نفسه ما لقيناه في ملاحق اللائحة الأوروبية بنسختها 1 مايو 2026، [8] ولا في اللي قريناه من قائمة المحظور السعودية. [9]\nالتصنيف: الجهة البريطانية للصحة والسلامة وافقت في مارس 2026 على رأي لجنة تقييم المخاطر في الوكالة الأوروبية للمواد الكيميائية، إنه ممكن يضر الخصوبة والجنين (الفئة 1B)، وما كان القرار معتمد في بريطانيا وقت النشر. [7]\nوفي يونيو 2026 طلبت المفوضية الأوروبية من لجنتها العلمية لسلامة المستهلك (SCCS) تقيّمه، وتشوف هل 0.4٪ منه في العطور و0.2٪ في لوشن الجسم آمنة. ورأيها الأولي متوقع خلال 9 شهور. [10]\nالمادة الصافية: تهيّج الجلد، وممكن تسبب حساسية، ومشتبه إنها تضر الخصوبة أو الجنين، وتضر الكائنات المائية لمدة طويلة، حسب ScenTree. [1] وكلمة «مشتبه» أخف من رأي بريطانيا واللجنة الأوروبية.",
+  "This is about perfume and cosmetics. We did not find cyclamen aldehyde banned in the Saudi and European lists we read. [8] [9] The perfume industry does limit how much of it may go into a finished perfume, because too much may cause skin allergy or harm the body. [6] Britain and Europe are reviewing its classification, because it may damage fertility and the unborn child. [7]\nIFRA standard, set by the perfume industry and not a law: the 51st Amendment caps it at 0.95% of a finished perfume (category 4), and lower in products such as creams and lip products. The material may hold no more than 1.5% cyclamen alcohol. [6]\nCyclamen alcohol is a separate, related material, prohibited as a fragrance ingredient in the European Union (entry 425 in Annex II) [8] and by the Saudi Food and Drug Authority. [9]\nWe did not find cyclamen aldehyde itself in the annexes of the EU regulation, version of 1 May 2026, [8] or in what we could read of the Saudi prohibited list. [9]\nClassification: in March 2026 Britain's Health and Safety Executive agreed with the risk committee of the European Chemicals Agency that it may damage fertility and the unborn child (category 1B). This was not yet adopted in Great Britain at the time of publication. [7]\nIn June 2026 the European Commission asked its scientific committee on consumer safety (SCCS) to assess it, and whether 0.4% in fine fragrance and 0.2% in body lotion is safe. A preliminary opinion is expected within 9 months. [10]\nThe pure material: irritates skin, may cause allergy, is suspected of harming fertility or the unborn child, and harms water life for a long time, says ScenTree. [1] “Suspected” is milder than the British and European opinion above."
+ ]
+}

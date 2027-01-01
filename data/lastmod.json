@@ -224,20 +224,20 @@
 "2027-01-01"
 ],
 "ingredients|ar": [
-"291a4dcc27fbd5a1d189bd60d48d6989",
-"2027-01-01"
+"ab0ef8b61cef15c12a344528a10fa62d",
+"2027-01-02"
 ],
 "ingredients|en": [
-"aaaa822c0b6eacf3a1dfdf65a02a1d99",
-"2027-01-01"
+"c44da23b4a38a448131768fde5c03525",
+"2027-01-02"
 ],
 "ingredients|es": [
-"4737a5058a4eb5c0e6dcde12c5e5da22",
-"2027-01-01"
+"34a5da13b9dc3534efde2f88291f7e75",
+"2027-01-02"
 ],
 "ingredients|fr": [
-"b18378a55678d56852339035b296deef",
-"2027-01-01"
+"a06f4e28630b3fd502bf93df81082a3f",
+"2027-01-02"
 ],
 "lexicon/accord|ar": [
 "341a36a8d1ad1170af9198abb8ed223b",
@@ -446,6 +446,22 @@
 "lexicon/ambrette|fr": [
 "5cf8b4c29ee22cb730ecb031d4160e4d",
 "2027-01-01"
+],
+"lexicon/ambrettolide|ar": [
+"e4045564358ab0f5caa93d84bd11f4e2",
+"2027-01-02"
+],
+"lexicon/ambrettolide|en": [
+"ccad2e5861a317a42b70b2867aabac49",
+"2027-01-02"
+],
+"lexicon/ambrettolide|es": [
+"338ea52567ded2756c4942eeb1ad4b43",
+"2027-01-02"
+],
+"lexicon/ambrettolide|fr": [
+"ad5498a7494154ac3f37527b19c53862",
+"2027-01-02"
 ],
 "lexicon/ambroxan|ar": [
 "96cd2cbe96158c8d313bb4df61410f9f",
@@ -856,12 +872,12 @@
 "2027-01-01"
 ],
 "lexicon/bourgeonal|es": [
-"202324b46c92f9f5d1d7b6e880796720",
-"2027-01-01"
+"8bbe04e9108234efe56c852c84a75954",
+"2027-01-02"
 ],
 "lexicon/bourgeonal|fr": [
-"952b166183916d4ab78b17845ddaeba1",
-"2027-01-01"
+"d21ce36c6e75624836d8af5b9290073b",
+"2027-01-02"
 ],
 "lexicon/broom|ar": [
 "8b91d814f79e631e445efbaa4a54fccb",
@@ -1599,6 +1615,22 @@
 "047d0d367619a987b8a841b085680959",
 "2027-01-01"
 ],
+"lexicon/cyclamen-aldehyde|ar": [
+"8346770354ee9a1dc4c400f57a7af28f",
+"2027-01-02"
+],
+"lexicon/cyclamen-aldehyde|en": [
+"b793698e541ec369024381cec4929a73",
+"2027-01-02"
+],
+"lexicon/cyclamen-aldehyde|es": [
+"b801445e6b072fc579a112c5d68f7aa7",
+"2027-01-02"
+],
+"lexicon/cyclamen-aldehyde|fr": [
+"5fe4f4014c82958d11aafae71641355f",
+"2027-01-02"
+],
 "lexicon/cypress|ar": [
 "57205b48cfc9e90bfd5238ff9d992816",
 "2027-01-01"
@@ -1902,6 +1934,22 @@
 "lexicon/evernyl|fr": [
 "7e98e79da01dfc604d0bfb244a0f0bb9",
 "2027-01-01"
+],
+"lexicon/exaltolide|ar": [
+"c56971afe7b729bd4ae81d3cab363288",
+"2027-01-02"
+],
+"lexicon/exaltolide|en": [
+"e910d077618dece44345acfb6fd7928b",
+"2027-01-02"
+],
+"lexicon/exaltolide|es": [
+"cc63cbeab1f6902b4b4549dbe4b327b6",
+"2027-01-02"
+],
+"lexicon/exaltolide|fr": [
+"ced656ce234f85dcf99a24a706fe44e7",
+"2027-01-02"
 ],
 "lexicon/families|ar": [
 "ec0e047892ffc9ec0c89793ec11b1d6a",
@@ -3615,6 +3663,22 @@
 "b4d7d6ddfbea08cfee5956dbbc029556",
 "2027-01-01"
 ],
+"lexicon/polysantol|ar": [
+"97e0606b4b0474c34504a783066fe7bd",
+"2027-01-02"
+],
+"lexicon/polysantol|en": [
+"6a96830d1b3fcf6c033ef3a41bf8c53f",
+"2027-01-02"
+],
+"lexicon/polysantol|es": [
+"5b5c69ef39d1e1144587922adff65dba",
+"2027-01-02"
+],
+"lexicon/polysantol|fr": [
+"e2aead7bacb6ac16606606d36c2d9c7d",
+"2027-01-02"
+],
 "lexicon/pyramid|ar": [
 "36cf5ea509ef4c8c4216e3146e5a34f6",
 "2027-01-01"
@@ -3630,6 +3694,22 @@
 "lexicon/pyramid|fr": [
 "1fe8555c1654b6a4b5c95b51f7ee7ee7",
 "2027-01-01"
+],
+"lexicon/romandolide|ar": [
+"bba89f7f863386f2d9be9267f9bcbc8e",
+"2027-01-02"
+],
+"lexicon/romandolide|en": [
+"dfc5b737db6fcb2a329f8b97388cb072",
+"2027-01-02"
+],
+"lexicon/romandolide|es": [
+"4eed32791616bb6fa1ee9290e51031e6",
+"2027-01-02"
+],
+"lexicon/romandolide|fr": [
+"d1c93b569ebb2d80f645220424ca2ff3",
+"2027-01-02"
 ],
 "lexicon/rose-centifolia|ar": [
 "0fe53fccf633ca698e9c8c45a52e9b7b",
@@ -4432,20 +4512,20 @@
 "2027-01-01"
 ],
 "lexicon|ar": [
-"36bbe7fa52b8f27674e1c49d9d506ed4",
-"2027-01-01"
+"5b171b96e8bb77fc9f45488d0b62f150",
+"2027-01-02"
 ],
 "lexicon|en": [
-"fda565d961ed740e3ed750a45e5bb052",
-"2027-01-01"
+"cace1c84e56bd4803e078cd6ee6fe4b7",
+"2027-01-02"
 ],
 "lexicon|es": [
-"41d90d492019ea3abf458ccdf5dae16d",
-"2027-01-01"
+"2610e952d57b8766d6d842527305afba",
+"2027-01-02"
 ],
 "lexicon|fr": [
-"f75ac5c2df5295f2855f031fb7a4a4a7",
-"2027-01-01"
+"aeedc4fb888c452d0edc6cdd39dafaa2",
+"2027-01-02"
 ],
 "lisan|ar": [
 "080fc80e07c0b4ff44f024ba63d7e558",
@@ -4672,20 +4752,20 @@
 "2026-12-22"
 ],
 "news|ar": [
-"3cd26b892c026a1f951061960e299b0d",
-"2027-01-01"
+"2ba59e4371f310cd18d54a751cdaa527",
+"2027-01-02"
 ],
 "news|en": [
-"6a5c80872fc7d6be27693570f8b01b84",
-"2027-01-01"
+"bf4b87f883deb83df39af16feca2af31",
+"2027-01-02"
 ],
 "news|es": [
-"9c3df322d3a612209aaf6138fadcc126",
-"2027-01-01"
+"15d5b79bc71b945e9f2b9a712f109cc2",
+"2027-01-02"
 ],
 "news|fr": [
-"497dea18c0305cb2cd24a2f34101ee1c",
-"2027-01-01"
+"c142bc483ec01de49d1b6c43e55b8041",
+"2027-01-02"
 ],
 "oud-index|ar": [
 "9d5efb127fe610adf802dcb7e95feedd",
