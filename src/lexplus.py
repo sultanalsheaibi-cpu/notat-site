@@ -72,3 +72,6 @@ for l in ('ar', 'en', 'fr', 'es'):
     if os.path.exists(f'{R}/{f}'):
         I = json.loads(rd(f)); open(f'{R}/search-{l}-lite.json', 'w', encoding='utf-8').write(json.dumps([{k: v for k, v in o.items() if k != 'x'} for o in I], ensure_ascii=False, separators=(',', ':')))
 print('lexplus', n, 'pages')
+# account links check: a batch that changes them must not be published
+import subprocess as _sp
+if os.path.exists(f'{R}/src/soclinks.py') and _sp.run([sys.executable, f'{R}/src/soclinks.py', R]).returncode: sys.exit(1)
