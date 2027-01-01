@@ -46,7 +46,7 @@ for p in PAGES:
     refs |= set(re.findall(r'(?:src|href)="(assets/[^"#?]+)"', h)) | set(re.findall(r"url\(\./(assets/[^)]+)\)", h))
     open(f'{REPO}/{p}.html', 'w', encoding='utf-8').write(h)
 import json
-refs |= {f'assets/yt/{c["yt"]}.jpg' for p in json.load(open(f'{SRC}/data/podcast.json', encoding='utf-8')) for c in p.get('clips', [])}  # covers of episode clips
+refs |= {f'assets/yt/{c["yt"]}.jpg' for q in ('podcast', 'films') for p in json.load(open(f'{SRC}/data/{q}.json', encoding='utf-8')) for c in p.get('clips', [])}  # covers of episode and film clips
 n = 0
 for r in refs:
     s, d = f'{SRC}/{r}', f'{REPO}/{r}'
@@ -81,7 +81,7 @@ subprocess.run(['python3', SRC + '/tidy.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/secure.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/icon.py', REPO], check=True)
 # French and Spanish mirrors, language menu, sitemap. Missing translations stop only these two languages, never the Arabic and English pages.
-if os.path.exists(f'{REPO}/src/localize.py'): subprocess.run(['python3', f'{REPO}/src/localize.py', REPO])
+if os.path.exists(f'{REPO}/src/localize.py'): subprocess.run(['python3', f'{REPO}/src/localize.py', REPO] + [x for x in sys.argv[2:] if x == '--reviewed'])  # --reviewed: only after the second reviewer has read to_review.json; localize.py can't run by itself once lexplus.py has changed the pages
 # last pass on the finished lexicon pages in the four languages: speed, clean links, headings, light search index
 if os.path.exists(f'{REPO}/src/lexplus.py'): subprocess.run(['python3', f'{REPO}/src/lexplus.py', REPO])
 # Notat's own account links must be right on every page; a wrong one stops the run before publishing
