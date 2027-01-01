@@ -1,0 +1,114 @@
+{
+ "id": "aldehyde-c9",
+ "src": [
+  [
+   "Arctander (1969), Perfume and Flavor Chemicals, entry 2343",
+   "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+  ],
+  [
+   "NIST Chemistry WebBook: Nonanal",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C124196&Mask=4"
+  ],
+  [
+   "Ramírez-Rodrigues et al. (2011), Hot and cold water infusion aroma profiles of Hibiscus sabdariffa, Journal of Food Science (abstract)",
+   "https://doi.org/10.1111/j.1750-3841.2010.01989.x"
+  ],
+  [
+   "Xiao et al. (2017), Key aroma compounds in five varieties of mandarins, J. Agric. Food Chem. (abstract)",
+   "https://doi.org/10.1021/acs.jafc.7b02703"
+  ],
+  [
+   "Xiao et al. (2017), Verification of key odorants in rose oil, Natural Product Research (abstract)",
+   "https://doi.org/10.1080/14786419.2017.1303693"
+  ],
+  [
+   "The Good Scents Company: Nonanal (aldehyde C-9)",
+   "https://www.thegoodscentscompany.com/data/rw1000291.html"
+  ],
+  [
+   "dsm-firmenich (a maker): Aldehyde C 9",
+   "https://firmenich.com/product/200093331"
+  ],
+  [
+   "Vigon (seller): Aldehyde C-9 FCC (Nonanal)",
+   "https://www.vigon.com/product/aldehyde-c-9/"
+  ],
+  [
+   "ScenTree (perfumery database): Aldehyde C-9",
+   "https://www.scentree.co/en/Aldehyde_C-9.html"
+  ],
+  [
+   "PubChem: Nonanal, hazard classes reported by companies to ECHA",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/31289"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة نفسها، سائل بدون لون. الوصف من كتاب أركتاندر المرجعي، عام 1969",
+  "The material itself, a colourless liquid, as described in Arctander's 1969 reference book"
+ ],
+ "layers": null,
+ "lasting": [
+  "في العطر تشمه أول ما ترش: dsm-firmenich تحطه في الافتتاحية. [7] أما المادة نفسها فأركتاندر يقول إن ثباتها متوسط، [1] وموقع Good Scents يعطيها وهي صافية 276 ساعة، يعني أكثر من 11 يوم، وما يذكر كيف قاسوها. [6]",
+  "In a perfume you smell it at the start: dsm-firmenich classes it as a top note. [7] As for the material itself, Arctander calls its staying power moderate, [1] while the Good Scents site gives it 276 hours undiluted, more than 11 days, without saying how that was measured. [6]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "النونانال (الألدهيد C-9)",
+    "Nonanal (Aldehyde C-9)"
+   ],
+   "f": "C9H18O",
+   "smiles": "CCCCCCCCC=O",
+   "d": [
+    "وهو مركّز يملا المكان بسرعة: دهن وشمع ووراهم زهر. وإذا تخفف زين هدأ الدهن وصار أحلى وأقرب للورد، وفيه انتعاش النيرولي، زيت زهر النارنج، على وصف أركتاندر. [1] ولما شمّوا مواد الكركديه وحدة وحدة طلع من أقواها. [3]",
+    "Undiluted, it fills the space fast: fat and wax, with flowers behind them. Diluted well, the fat calms down and it turns sweeter and closer to rose, with the freshness of neroli, the oil of orange blossom, in Arctander's description. [1] When the substances in hibiscus tea were sniffed one by one, it was among the strongest. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,116.8 L 51.9,101.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 51.9,101.3 L 79.3,117.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 79.3,117.7 L 107.2,102.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 107.2,102.3 L 134.5,118.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 134.5,118.7 L 162.5,103.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 162.5,103.2 L 189.8,119.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 189.8,119.7 L 217.7,104.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 217.7,104.2 L 245.1,120.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.1,120.7 L 267.8,108.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 245.2,115.1 L 265.5,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 50.5,102.1 L 51.9,101.3 L 53.3,102.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 77.9,116.9 L 79.3,117.7 L 80.7,117.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.8,103.0 L 107.2,102.3 L 108.6,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 133.2,117.9 L 134.5,118.7 L 135.9,117.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 161.1,104.0 L 162.5,103.2 L 163.8,104.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 188.5,118.9 L 189.8,119.7 L 191.2,118.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 216.3,105.0 L 217.7,104.2 L 219.1,105.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 243.7,119.8 L 245.1,120.7 L 246.2,120.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 267.7 103.1\nQ 267.7 101.0, 268.8 99.7\nQ 269.8 98.5, 271.9 98.5\nQ 273.9 98.5, 274.9 99.7\nQ 276.0 101.0, 276.0 103.1\nQ 276.0 105.3, 274.9 106.6\nQ 273.8 107.8, 271.9 107.8\nQ 269.9 107.8, 268.8 106.6\nQ 267.7 105.3, 267.7 103.1\nM 271.9 106.8\nQ 273.2 106.8, 274.0 105.9\nQ 274.7 104.9, 274.7 103.1\nQ 274.7 101.4, 274.0 100.5\nQ 273.2 99.6, 271.9 99.6\nQ 270.5 99.6, 269.7 100.4\nQ 269.0 101.3, 269.0 103.1\nQ 269.0 105.0, 269.7 105.9\nQ 270.5 106.8, 271.9 106.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الرسمة سلسلة من 9 ذرات كربون، ومنها الرقم 9 في اسمه. [2] ودراستين بالشم عدّته من المواد المهمة، وحدة في عصير اليوسفي [4] ووحدة في زيت الورد. [5]",
+  "The drawing is a chain of 9 carbon atoms, hence the 9 in its name. [2] Two studies that worked by smell counted it among the important materials, one in mandarin juice [4] and one in rose oil. [5]"
+ ],
+ "price": {
+  "fig": "$267",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Vigon"
+  ],
+  "basis": [
+   "هذا سعر أصغر عبوة عند Vigon في أمريكا، وهي كيلو واحد من الدرجة الغذائية FCC، والصفحة ما تذكر الضريبة. [8] والعبوات الأكبر أرخص بكثير: الكيلو بـ$77 إذا أخذت 5 كيلو. [8]",
+   "The price of the smallest pack, 1 kg, at Vigon in the United States, in the food grade FCC. The page does not mention tax. [8] Larger packs cost far less: $77 per kilo if you buy 5 kg. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الكركديه ولا اليوسفي. المادة الصافية المركّزة تهيّج الجلد والعين، حسب موقع ScenTree. [9]\nالشركات ما هي متفقة على التهيّج: في بلاغاتها المنشورة في PubChem، تهيّج الجلد مذكور في أقل من خُمسها، ومثله تهيّج العين. وأغلبها يكتب إن المركّزة تضر الأحياء المائية وضررها يطول. [10]\nIFRA هي الجهة الدولية اللي تحط حدود مواد العطور. ما لقينا للنونانال معيار في تعديلها رقم 51، [11] ولا لقيناه في رسالتها عن التعديل رقم 52، بتاريخ 31 أغسطس 2026. [12]\nوما لقيناه في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [13]\nوما لقيناه عند هيئة الغذاء والدواء السعودية في قائمة المواد المقيّدة [14] ولا المحظورة. [15]",
+  "These lines concern perfume and cosmetics, not hibiscus tea or mandarins. The pure, concentrated material irritates skin and eyes, says the ScenTree site. [9]\nCompanies disagree on the irritation: in their reports shown on PubChem, skin irritation appears in fewer than one in five, and so does eye irritation. Most say the concentrate harms aquatic life, with long lasting effects. [10]\nIFRA is the international body that sets limits for perfume materials. We found no standard for nonanal in its 51st Amendment, [11] nor is it in its letter on the 52nd, dated 31 August 2026. [12]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [13]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [14] or of prohibited ones. [15]"
+ ]
+}

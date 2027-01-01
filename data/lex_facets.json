@@ -5807,6 +5807,106 @@
    "kind": "molecule",
    "alt": "polysantol polysantal polysantole poly santol polisantol mysantol santol pentenol aquisantol lansantol megasantol nirvanol supersantol trimethyl cyclopentenyl dimethyl isopentenol 107898-54-4 firmenich 974656 synthetic sandalwood sandalwood البوليسانتول بوليسانتول بولي سانتول البولي سانتول بوليسنتول بوليصانتول ميسانتول ميغاسانتول سانتول بينتينول صندل صناعي صندل مصنع بديل الصندل ريحة الصندل",
    "film": []
+  },
+  "hexyl-acetate": {
+   "fam": [
+    "fruit",
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "hexyl acetate hexylacetate hexil acetate hexyl ethanoate acetate c6 acetate c-6 n-hexyl acetate capryl acetate acetic acid hexyl ester acetate d'hexyle acétate d'hexyle 142-92-7 أسيتات الهكسيل اسيتات الهكسيل أسيتات هكسيل اسيتات هكسيل خلات الهكسيل هكسيل أسيتات هكسيل اسيتات هكسيل اسيتيت",
+   "film": []
+  },
+  "isoamyl-acetate": {
+   "fam": [
+    "fruit"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "isoamyl acetate isoamylacetate iso amyl acetate iso-amyl acetate isopentyl acetate 3-methylbutyl acetate methylbutyl acetate 3-methyl-1-butyl acetate isopentyl ethanoate isoamyl ethanoate amyl acetate isoamil acetate banana oil banana essence pear oil jargonelle pear essence acetate d'isoamyle acétate d'isoamyle 123-92-2 أسيتات الأيزو أميل اسيتات الايزو اميل أسيتات الإيزوأميل اسيتات الايزواميل أسيتات الأيزوأميل أسيتات الإيزوبنتيل اسيتات الايزوبنتيل أسيتات 3-ميثيل بيوتيل زيت الموز زيت الكمثرى ريحة الموز",
+   "film": []
+  },
+  "decalactone-gamma": {
+   "fam": [
+    "fruit",
+    "gourmand"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "gamma-decalactone gamma decalactone γ-decalactone g-decalactone 4-decanolide decan-4-olide decanolide-1,4 decano-1,4-lactone gamma-decanolactone 5-hexyloxolan-2-one 706-14-9 peachtone γ-デカラクトン γ-ديكالاكتون غاما ديكالاكتون غاما-ديكالاكتون جاما ديكالاكتون جاما-ديكالاكتون غاما ديكالكتون قاما ديكالاكتون ريحة الخوخ الطبيعي",
+   "film": []
+  },
+  "aldehyde-c9": {
+   "fam": [
+    "citrus",
+    "floral"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-9 aldehyde c9 c-9 c9 nonanal n-nonanal 1-nonanal nonyl aldehyde nonylic aldehyde nonaldehyde nonanaldehyde pelargonaldehyde pelargonic aldehyde 124-19-6 aldéhyde c-9 ノナナール нонил альдегид الدهيد ألدهيد الالدهيد الألدهيد سي 9 نونانال النونانال نونانالديهيد نونالديهيد بيلارغونالديهيد بيلارغونالدهيد ألدهيد البيلارغونيك ألدهيد النونيل الدهيد النونيل ريحة الغسيل المنشور",
+   "film": []
+  },
+  "aldehyde-c8": {
+   "fam": [
+    "citrus"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "aldehyde c-8 aldehyde c8 c-8 c8 octanal n-octanal octyl aldehyde octaldehyde octylaldehyde caprylic aldehyde caprylaldehyde orange aldehyde oktanal oktanaali 124-13-0 オクタナール Октаналь 辛醛 اکتانال اوکٹینل الدهيد ألدهيد الالدهيد الألدهيد سي 8 سي-8 أوكتانال اوكتانال الأوكتانال الاوكتانال أوكتانالدهيد ألدهيد الأوكتيل ألدهيد الكابريليك اوكتنال",
+   "film": []
   }
  }
 }

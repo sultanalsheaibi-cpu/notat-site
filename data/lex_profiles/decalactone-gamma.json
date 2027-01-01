@@ -1,0 +1,106 @@
+{
+ "id": "decalactone-gamma",
+ "src": [
+  [
+   "The Good Scents Company (materials database): gamma-decalactone",
+   "https://www.thegoodscentscompany.com/data/rw1012282.html"
+  ],
+  [
+   "ScenTree (perfumery database): Gamma-Decalactone",
+   "https://www.scentree.co/en/Gamma-Decalactone.html"
+  ],
+  [
+   "Peng et al. (2020), Differences in PpAAT1 Activity in High- and Low-Aroma Peach Varieties Affect γ-Decalactone Production, Plant Physiology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7140946/"
+  ],
+  [
+   "Fraterworks (seller): Gamma Decalactone",
+   "https://fraterworks.com/products/gamma-decalactone"
+  ],
+  [
+   "Enantiomeric conservation of the male-produced sex pheromone facilitates monitoring of threatened European hermit beetles (2009), Entomologia Experimentalis et Applicata, abstract",
+   "https://doi.org/10.1111/j.1570-7458.2009.00923.x"
+  ],
+  [
+   "Scientific Laboratory Supplies (UK seller): gamma-Decalactone, 98% or more, FG, FCC, 1 kg",
+   "https://www.scientificlabs.com/en/product/ester/W236004-1KG-K"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem: hazard notifications by companies to ECHA for gamma-decalactone",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/12813/JSON?heading=GHS+Classification"
+  ],
+  [
+   "NIST Chemistry WebBook: 2(3H)-Furanone, 5-hexyldihydro-",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C706149"
+  ]
+ ],
+ "form": [
+  "المادة الصافية نفسها: سائل بدون لون أو أصفر فاتح",
+  "The pure material itself: a colourless to pale yellow liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "المادة الصافية تبقى على ورقة الشم أكثر من 10 أيام: 256 ساعة حسب موقع Good Scents، [1] وأكثر من 240 حسب متجر Fraterworks. [4] هذا وهي لحالها على ورقة. أما في عطر على بشرتك، فالمدة تختلف.",
+  "The pure material stays more than 10 days on a smelling strip: 256 hours says the Good Scents site, [1] more than 240 says the shop Fraterworks. [4] That is the material alone on paper; a perfume on skin is another matter."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الغاما ديكالاكتون",
+    "gamma-Decalactone"
+   ],
+   "f": "C10H18O2",
+   "smiles": "CCCCCCC1CCC(=O)O1",
+   "d": [
+    "ريحته خوخ حلو وكريمي، ومعه مشمش ولمسة دسم. [1] وهو أهم مادة في ريحة ثمرة الخوخ. [3] وأنفك يلقطه حتى لو كان قليل مرة: 11 جزء من كل مليار، حسب ScenTree. [2]",
+    "It smells of sweet, creamy peach, with apricot and a fatty touch. [1] It is the most important substance in the smell of the peach fruit. [3] Your nose needs very little: 11 parts per billion, says ScenTree. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,95.8 L 50.5,119.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 50.5,119.4 L 84.1,108.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 84.1,108.3 L 110.6,131.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 110.6,131.9 L 144.3,120.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 144.3,120.7 L 170.8,144.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 170.8,144.3 L 204.4,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 204.4,133.2 L 233.2,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 233.2,153.9 L 261.8,132.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 261.8,132.9 L 250.7,99.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 251.7,102.3 L 268.9,78.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 247.4,99.2 L 264.6,75.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-9 atom-11' d='M 250.7,99.2 L 221.0,99.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-6' d='M 213.2,105.8 L 204.4,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 49.2,118.2 L 50.5,119.4 L 52.2,118.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 82.5,108.8 L 84.1,108.3 L 85.5,109.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 109.3,130.7 L 110.6,131.9 L 112.3,131.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 142.6,121.3 L 144.3,120.7 L 145.6,121.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 169.5,143.1 L 170.8,144.3 L 172.5,143.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 231.8,152.8 L 233.2,153.9 L 234.7,152.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 260.4,133.9 L 261.8,132.9 L 261.3,131.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 251.3,100.9 L 250.7,99.2 L 249.2,99.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 266.8 70.4\nQ 266.8 68.0, 268.0 66.7\nQ 269.2 65.3, 271.4 65.3\nQ 273.6 65.3, 274.8 66.7\nQ 276.0 68.0, 276.0 70.4\nQ 276.0 72.9, 274.8 74.3\nQ 273.6 75.6, 271.4 75.6\nQ 269.2 75.6, 268.0 74.3\nQ 266.8 72.9, 266.8 70.4\nM 271.4 74.5\nQ 272.9 74.5, 273.7 73.5\nQ 274.6 72.4, 274.6 70.4\nQ 274.6 68.5, 273.7 67.5\nQ 272.9 66.5, 271.4 66.5\nQ 269.9 66.5, 269.0 67.5\nQ 268.2 68.4, 268.2 70.4\nQ 268.2 72.5, 269.0 73.5\nQ 269.9 74.5, 271.4 74.5\n' fill='currentColor'/>\n<path class='atom-11' d='M 210.6 99.4\nQ 210.6 97.0, 211.8 95.7\nQ 213.0 94.3, 215.2 94.3\nQ 217.5 94.3, 218.6 95.7\nQ 219.8 97.0, 219.8 99.4\nQ 219.8 101.9, 218.6 103.3\nQ 217.4 104.6, 215.2 104.6\nQ 213.0 104.6, 211.8 103.3\nQ 210.6 101.9, 210.6 99.4\nM 215.2 103.5\nQ 216.8 103.5, 217.6 102.5\nQ 218.4 101.4, 218.4 99.4\nQ 218.4 97.4, 217.6 96.5\nQ 216.8 95.4, 215.2 95.4\nQ 213.7 95.4, 212.9 96.4\nQ 212.0 97.4, 212.0 99.4\nQ 212.0 101.4, 212.9 102.5\nQ 213.7 103.5, 215.2 103.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجزيء له شكلين متعاكسين مثل اليد اليمين واليسار، واللي في العطور خليط من الاثنين. [2] وفيه خنفسا تستعمله عشان تلقى شريكها، وما تشم إلا واحد من الشكلين. [5]",
+  "The molecule comes in two mirrored forms, like a right hand and a left, and perfumery uses a mix of both. [2] One beetle uses it to find a mate, and can smell only one of the two. [5]"
+ ],
+ "price": {
+  "fig": "$117.39",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Scientific Laboratory Supplies"
+  ],
+  "basis": [
+   "سعر المادة الصافية، مو العطر. البائع بريطاني، والعبوة كيلو نقاوتها 98٪ أو أكثر، وما يذكر الضريبة، وما يبيعها خارج بريطانيا وأيرلندا. قرينا السعر من نسخة محفوظة لصفحته ما عليها تاريخ. [6]",
+   "The price of the pure material, not of perfume. The seller is British, the pack is 1 kg at 98% purity or more, tax is not mentioned, and it is not sold outside the UK and Ireland. We read the price on a saved copy of the page that carries no date. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن الأكل. أغلب الشركات اللي بلّغت وكالة المواد الكيميائية الأوروبية عن المادة ما صنّفتها خطر، والباقين كتبوا إنها تهيّج الجلد والعين. [12]\nفي بلاغات الشركات للوكالة: 1780 من 1930 ما صنّفوها خطر. و150 كتبوا عبارات خطر، منها H315 تهيّج الجلد وH319 تهيّج العين بشدة. وهذي بلاغات شركات، مو تقييم من الوكالة. [12]\nIFRA هي الجهة الدولية اللي تحط حدود مواد العطور، وما لقينا للمادة معيار في تعديلها رقم 51، [7] ولا ذكر في رسالتها عن التعديل رقم 52، بتاريخ 31 أغسطس 2026. [8]\nوما لقيناها في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [9]\nوما لقيناها في قائمة المواد المقيّدة [10] ولا المحظورة [11] عند هيئة الغذاء والدواء السعودية. قرينا القائمتين يوم 22 ديسمبر 2026، وما قدرنا نفتح صفحتين من المحظورة.\nودوّرنا في القوائم برقمها 706-14-9. [13]",
+  "These lines concern perfume and cosmetics, not food. Most companies that notified the European Chemicals Agency about the material did not class it as hazardous, and the rest wrote that it irritates skin and eyes. [12]\nIn the companies' notifications to the agency, 1780 of 1930 did not class it as hazardous. The other 150 gave hazard statements, among them H315, irritates skin, and H319, causes serious eye irritation. These are company notifications, not the agency's own assessment. [12]\nIFRA is the international body that sets limits for perfume materials, and we found no standard for this material in its 51st Amendment, [7] nor any mention in its letter on the 52nd, dated 31 August 2026. [8]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [9]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [10] or of prohibited ones. [11] We read both lists on 22 December 2026, and two pages of the prohibited list would not open for us.\nWe searched by its number, 706-14-9. [13]"
+ ]
+}

@@ -11508,5 +11508,233 @@
     "key": "pol_osm"
    }
   ]
+ },
+ "hexyl-acetate": {
+  "hook": [
+   "فيه حشرة إذا خافت أطلقت مادة من مواد ريحة التفاح، فتفرّقت جماعتها.",
+   "There is an insect that, when scared, releases a material found in the smell of apples, and its group scatters.",
+   "hxa_bu"
+  ],
+  "near": [
+   "قرّب تفاحة من أنفك قبل ما تقشرها. من اللي تشمه أسيتات الهكسيل.",
+   "Hold an apple to your nose before you peel it. Hexyl acetate is part of what you smell.",
+   "hxa_pe"
+  ],
+  "myth": [
+   "تحسب ريحة التفاح مادة وحدة؟ لا، تصنعها 20 إلى 30 مادة مع بعض.",
+   "Think the smell of apple is one substance? No, 20 to 30 of them make it together.",
+   "hxa_pe"
+  ],
+  "clues": [
+   [
+    "فيه حشرة تهرب من ريحتي، وأنا من ريحة إنذار النحل",
+    "One insect flees from my smell, and I am part of the bees' alarm",
+    "hxa_be"
+   ],
+   [
+    "كل ما طال تخزين التفاح قلّ وجودي فيه",
+    "The longer apples are stored, the less of me they hold",
+    "hxa_ga"
+   ],
+   [
+    "في قشرة التفاح، وفيه ناس يشمّون فيني كمثرى",
+    "I am in apple peel, and some smell pear in me",
+    "hxa_pe"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "تنفع في تركيب ريحة الياسمين",
+     "Useful in building jasmine scents"
+    ],
+    "key": "hxa_st"
+   }
+  ]
+ },
+ "isoamyl-acetate": {
+  "hook": [
+   "ريحة الموز هي نفسها إنذار النحل. أهم مادة تفوح وقت اللسعة هي أسيتات الأيزو أميل.",
+   "The smell of banana is also the bees' alarm. The main compound released with a sting is isoamyl acetate.",
+   "iaa_wa"
+  ],
+  "near": [
+   "في الموزة الناضجة. دراسة على نوعين ما لقت المادة فيهم وهم خضر توّهم مقطوفين، ولقتها لما نضجوا.",
+   "In a ripe banana. A study of two kinds found none of it in green, just-picked fruit, and found it once ripe.",
+   "iaa_ri"
+  ],
+  "myth": [
+   "تحسب طعم الموز المصنوع جا بعد ما عرف الناس الموز؟ في أمريكا كان ينباع والموز نفسه نادر.",
+   "Think made-up banana flavour came after people knew bananas? In America it was on sale while the fruit was still rare.",
+   "iaa_be"
+  ],
+  "clues": [
+   [
+    "كنت وقود لمبة قاسوا فيها قوة الضوء",
+    "I fuelled a lamp once used to measure light",
+    "iaa_nb"
+   ],
+   [
+    "نكّهت حلوى إنجليزية قديمة بطعم الكمثرى",
+    "I flavoured an old English pear sweet",
+    "iaa_pi"
+   ],
+   [
+    "إذا لسعتك نحلة، أنا ريحة الموز اللي تفوح",
+    "When a bee stings you, I am the banana smell that rises",
+    "iaa_wa"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "تعطي نوتات الياسمين لمحة موز أو كمثرى",
+     "Gives jasmine notes a hint of banana or pear"
+    ],
+    "key": "iaa_st"
+   }
+  ]
+ },
+ "decalactone-gamma": {
+  "hook": [
+   "فيه خنفسا ريحتها خوخ، والذكر يجذب الأنثى بنفس المادة اللي في الخوخ.",
+   "There is a beetle that smells of peach: the male attracts the female with the same material found in peaches.",
+   "gd_b3"
+  ],
+  "near": [
+   "قرّب مربى خوخ من أنفك: ريحتها تشبهه.",
+   "Sniff some peach jam: it smells much like this.",
+   "gd_pe"
+  ],
+  "myth": [
+   "تحسب نكهة الخوخ الطبيعية لازم تطلع من الخوخ؟ ممكن تصنعها خميرة من زيت الخروع.",
+   "Think a natural peach flavour must come from peaches? A yeast can make it from castor oil.",
+   "gd_br"
+  ],
+  "clues": [
+   [
+    "أبدأ زيت خروع، وتشتغل عليّ خميرة",
+    "I start as castor oil, and a yeast goes to work on me",
+    "gd_br"
+   ],
+   [
+    "ذكر خنفسا يفوح بريحتي من جوف شجرة",
+    "A male beetle gives off my smell from inside a hollow tree",
+    "gd_b3"
+   ],
+   [
+    "من دوني الخوخة شكلها حلو وريحتها خفيفة",
+    "Without me a peach looks good and smells faint",
+    "gd_pe"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "gardenia",
+    "why": [
+     "أركتاندر يقول إنهم يحطونها في عطور الغاردينيا",
+     "Arctander says it is used in gardenia perfumes"
+    ],
+    "key": "gd_ar"
+   },
+   {
+    "id": "aldehyde-c14",
+    "why": [
+     "ScenTree يذكر إنهم مع بعض يبنون نوتة الخوخ",
+     "ScenTree says the two together build a peach note"
+    ],
+    "key": "gd_st"
+   }
+  ]
+ },
+ "aldehyde-c9": {
+  "hook": [
+   "منشفة القطن المبلولة تصنع مادة عطرية وهي تنشف في الشمس، بدون ما يحطها أحد.",
+   "A wet cotton towel makes a perfume material as it dries in the sun; nobody adds it.",
+   "an_pu"
+  ],
+  "near": [
+   "في كوب الكركديه المنقوع من المجفف: هو من أقوى الروايح فيه.",
+   "In a cup steeped from dried hibiscus: it is among the strongest smells there.",
+   "an_hi"
+  ],
+  "myth": [
+   "تحسب النونانال ريحة كبار السن؟ هذيك مادة ثانية اسمها 2-نونينال.",
+   "Think nonanal is the smell of old age? That is another substance, 2-nonenal.",
+   "an_ha"
+  ],
+  "clues": [
+   [
+    "فيه زهرة يلقّحها البعوض، وأغلب ريحتها أنا وقريب لي",
+    "One flower smells mostly of me and my relative, and mosquitoes pollinate it",
+    "an_or"
+   ],
+   [
+    "أتكوّن في المنشفة إذا نشرتها مبلولة في الشمس",
+    "I form in a towel hung wet in the sun",
+    "an_pu"
+   ],
+   [
+    "إذا خففتني قربت من الورد، واسمي فيه رقم",
+    "Dilute me and I move closer to rose; there is a number in my name",
+    "an_ar"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "dsm-firmenich تقول إن الجرعة العالية منه أساسية في بناء ريحة الورد",
+     "dsm-firmenich says a heavy dose of it is crucial for building a rose smell"
+    ],
+    "key": "an_fi"
+   }
+  ]
+ },
+ "aldehyde-c8": {
+  "hook": [
+   "علماء كولومبيا كتبوا إن ريحته لحم، وصنّاع العطور يشمّونه برتقال.",
+   "Columbia's scientists wrote that it smells of meat; perfumers smell orange in it.",
+   "ac_cu"
+  ],
+  "near": [
+   "قرّب خشمك من صحن رز بسمتي توه مطبوخ، وهو من ضمن اللي تشمّه.",
+   "Lean over a plate of freshly cooked basmati; it is part of what you smell.",
+   "ac_ri"
+  ],
+  "myth": [
+   "تحسب إن الناس كلهم يشمّون الريحة بنفس القوة؟ مع هالمادة الفرق ممكن يكون أضعاف.",
+   "Think everyone smells a scent equally strongly? With this one the gap can be many times over.",
+   "ac_th"
+  ],
+  "clues": [
+   [
+    "اتركني يوم على ورقة، وتتغير ريحتي للأسوأ",
+    "Leave me on paper for a day and my smell turns for the worse",
+    "aldehyde_c8__ac_ar"
+   ],
+   [
+    "أدخل في صناعة مادة بريحة الياسمين، تلقى اسمها على الشامبو",
+    "I help make a jasmine smell named on shampoo labels",
+    "ac_hx"
+   ],
+   [
+    "أطير في وجهك إذا قشّرت برتقالة، واسمي فيه رقم",
+    "I spray into your face when you peel an orange, and my name has a number",
+    "ac_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "neroli",
+    "why": [
+     "يحطون منه أثر بسيط في افتتاحية النيرولي، حسب أركتاندر",
+     "A trace of it goes into the opening of neroli scents, says Arctander"
+    ],
+    "key": "aldehyde_c8__ac_ar"
+   }
+  ]
  }
 }

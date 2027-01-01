@@ -645,6 +645,70 @@
   }
  },
  {
+  "id": "aldehyde-c8",
+  "t": "Aldehyde C-8",
+  "lat": "الألدهيد C-8 (الأوكتانال)",
+  "d": "A single chemical that smells fatty when undiluted and of sweet orange when diluted. It occurs in orange peel.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 2397: n-Octanal",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-8",
+    "https://www.scentree.co/en/Aldehyde_C-8.html"
+   ],
+   [
+    "NIST Chemistry WebBook: Octanal",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C124130&Mask=4"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c8.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "octanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "aldehyde-c9",
+  "t": "Aldehyde C-9",
+  "lat": "الألدهيد C-9 (النونانال)",
+  "d": "A single chemical that smells of fat and wax, and closer to rose when diluted. It occurs in sweet orange oil, and forms in laundry as it dries in the sun.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 2343",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "ScenTree (perfumery database): Aldehyde C-9",
+    "https://www.scentree.co/en/Aldehyde_C-9.html"
+   ],
+   [
+    "NIST Chemistry WebBook: Nonanal",
+    "https://webbook.nist.gov/cgi/cbook.cgi?ID=C124196&Mask=4"
+   ],
+   [
+    "Pugliese et al. (2020), Chemical analysis and origin of the smell of line-dried laundry, Environmental Chemistry 17(5)",
+    "https://www.publish.csiro.au/EN/EN19206"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/aldehyde-c9.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "nonanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "aldehyde-c10",
   "t": "Aldehyde C-10",
   "lat": "الألدهيد C-10 (الديكانال)",
@@ -762,6 +826,36 @@
    "cr": "",
    "crl": "",
    "sci": "5-heptyloxolan-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "decalactone-gamma",
+  "t": "Gamma-Decalactone",
+  "lat": "الغاما ديكالاكتون",
+  "d": "A single chemical that smells of sweet, creamy peach, and the one that does most to give the peach fruit its smell.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Gamma-Decalactone",
+    "https://www.scentree.co/en/Gamma-Decalactone.html"
+   ],
+   [
+    "Peng et al. (2020), Differences in PpAAT1 Activity in High- and Low-Aroma Peach Varieties Affect γ-Decalactone Production, Plant Physiology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7140946/"
+   ],
+   [
+    "Characteristic odor of Osmoderma eremita identified as a male-released pheromone (2003), Journal of Chemical Ecology, abstract",
+    "https://doi.org/10.1023/a:1022850704500"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/decalactone-gamma.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "5-hexyloxolan-2-one",
    "part": "",
    "origin": "",
    "steps": [],
@@ -3316,6 +3410,40 @@
    "cr": "",
    "crl": "",
    "sci": "Benzyl ethanoate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "isoamyl-acetate",
+  "t": "Isoamyl acetate",
+  "lat": "أسيتات الأيزو أميل",
+  "d": "A compound that smells of banana and pear, long used in an English sweet, and the main part of the alarm bees raise when they sting.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Isoamyl acetate",
+    "https://www.scentree.co/en/Isoamyl_acetate.html"
+   ],
+   [
+    "The Good Scents Company (trade database): isoamyl acetate",
+    "https://www.thegoodscentscompany.com/data/rw1006711.html"
+   ],
+   [
+    "Wang and Tan (2019), Honey Bee Alarm Pheromone Mediates Communication in Plant-Pollinator-Predator Interactions, Insects",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835895/"
+   ],
+   [
+    "Piesse (1857), The Art of Perfumery, with Hofmann's letter in the appendix",
+    "https://www.gutenberg.org/files/16378/16378-h/16378-h.htm"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/isoamyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-Methylbutyl acetate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -7210,6 +7338,36 @@
    "cr": "",
    "crl": "",
    "sci": "(Z)-Hex-3-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hexyl-acetate",
+  "t": "Hexyl acetate",
+  "lat": "أسيتات الهكسيل",
+  "d": "A green, fruity material, among the main ones in the smell of apples, used to open apple and pear scents.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Hexyl acetate",
+    "https://www.scentree.co/en/Hexyl_acetate.html"
+   ],
+   [
+    "IFF (maker): Hexyl Acetate",
+    "https://www.iff.com/scent/ingredients-compendium/hexyl-acetate/"
+   ],
+   [
+    "Yang et al. (2021), Volatile Compounds in Peels of 40 Apple Cultivars, Foods",
+    "https://doi.org/10.3390/foods10051051"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hexyl-acetate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Hexyl ethanoate",
    "part": "",
    "origin": "",
    "steps": [],
