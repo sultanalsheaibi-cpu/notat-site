@@ -96,7 +96,7 @@ def frame(h, l, k):
     h = re.sub(r'<style>/\*lm\*/.*?</style>', '', h, flags=re.S)
     h = re.sub(r'<details class="lm">.*?</details>|<a class="lang"[^>]*>.*?</a>', lambda m: menu(l, k), h, count=1, flags=re.S)
     h = re.sub(r'(<link rel="alternate" hreflang="[^>]*>\s*)+', lambda m: alts(k), h, count=1)
-    h = re.sub(r'<script>(?:(?!</script>).)*notat-geo(?:(?!</script>).)*</script>', lambda m: DET % (l, json.dumps({x: path(x, k) for x in NAME if has(x, k)})) if l in ('ar', 'en') else '', h, count=1, flags=re.S)
+    h = re.sub(r'<script>(?:(?!</script>).)*notat-geo(?:(?!</script>).)*</script>', lambda m: DET % (l, json.dumps({x: path(x, k) for x in NAME if has(x, k)})) if l == 'ar' else '', h, count=1, flags=re.S)  # a link with a language in it (/en/, /fr/, /es/) always opens in that language (Sultan, 1 Jan 2027)
     h = re.sub(r'(<meta property="og:locale" content=")[^"]*(">)(<meta property="og:locale:alternate"[^>]*>)*', lambda m: m[1] + OGL[l] + m[2] + ''.join(f'<meta property="og:locale:alternate" content="{OGL[x]}">' for x in NAME if x != l and has(x, k)), h, count=1)
     return h.replace('</head>', CSS + '</head>', 1)
 def ld(l, h, w):
