@@ -23,9 +23,12 @@ window.NotatSearch={nz:nz,rank:rank,prep:prep};
 /* ---- site search ---- */
 var btn=D.querySelectorAll('[data-search]'),box,inp,out,st,IDX,busy;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function load(){if(IDX||busy)return busy;busy=fetch(TR?'/search-'+D.documentElement.lang+'.json':L('/search-ar.json','/search-en.json')).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){IDX=j.map(prep)});return busy}
+var FULL;
+function get(n){return fetch('/search-'+(TR?D.documentElement.lang:L('ar','en'))+n+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return j.map(prep)})}
+/* names and summaries first, the full page text after them */
+function load(){if(IDX||busy)return busy;busy=get('-lite').then(function(p){IDX=p;get('').then(function(f){IDX=f;FULL=1;if(box&&box.open)draw()}).catch(function(){})},function(){return get('').then(function(f){IDX=f;FULL=1})});return busy}
 function draw(){var q=inp.value.trim();if(!q){out.innerHTML='';st.textContent='';return}
- load().then(function(){if(inp.value.trim()!==q)return;var r=rank(IDX,q),n=r.length,G={},O=[];
+ load().then(function(){if(inp.value.trim()!==q)return;var r=rank(IDX,q),n=r.length,G={},O=[];if(!n&&!FULL)return;
   r.slice(0,24).forEach(function(p){var o=p.o;if(!G[o.k]){G[o.k]=[];O.push(o.k)}G[o.k].push(o)});
   st.textContent=n?L(n===1?'نتيجة وحدة':n===2?'نتيجتين':n<11?n+' نتائج':n+' نتيجة',n+(n===1?' result':' results')):'';
   out.innerHTML=n?O.map(function(k){return '<h3>'+esc(k)+'</h3><ul>'+G[k].map(function(o){return '<li><a href="'+esc(o.u)+'">'+(o.i?'<img src="'+esc(o.i)+'" alt="" loading="lazy" width="64" height="80">':'')+'<span><b>'+esc(o.t)+'</b><span>'+esc(o.d)+'</span></span></a></li>'}).join('')+'</ul>'}).join(''):'<p class="nsn"><b>'+L('ما لقينا نتيجة','No results')+'</b>'+L('جرّب كلمة أقصر، أو اسم المكوّن لحاله.','Try a shorter word, or the ingredient name alone.')+'</p>'

@@ -80,3 +80,5 @@ subprocess.run(['python3', SRC + '/secure.py', REPO], check=True)
 subprocess.run(['python3', SRC + '/icon.py', REPO], check=True)
 # French and Spanish mirrors, language menu, sitemap. Missing translations stop only these two languages, never the Arabic and English pages.
 if os.path.exists(f'{REPO}/src/localize.py'): subprocess.run(['python3', f'{REPO}/src/localize.py', REPO])
+# last pass on the finished lexicon pages in the four languages: speed, clean links, headings, light search index
+if os.path.exists(f'{REPO}/src/lexplus.py'): subprocess.run(['python3', f'{REPO}/src/lexplus.py', REPO])
