@@ -17,6 +17,7 @@ html[lang=en] .ephook{font-family:var(--font-latin)!important;font-style:italic;
 html[lang=en] .hero .ar{font-family:var(--font-display);font-style:normal;font-size:clamp(40px,6vw,72px);margin:0}
 </style>'''
 def tr(h):
+    h=h.replace('company/نوتات-notat','company/%D9%86%D9%88%D8%AA%D8%A7%D8%AA-notat')  # the dictionary must not turn the LinkedIn address into Notat-notat
     for a in sorted([k for k in T if k!="__keep__"],key=len,reverse=True):
         h=h.replace(a,T[a])
     for a,b in MON.items(): h=h.replace(a,b)

@@ -84,3 +84,5 @@ subprocess.run(['python3', SRC + '/icon.py', REPO], check=True)
 if os.path.exists(f'{REPO}/src/localize.py'): subprocess.run(['python3', f'{REPO}/src/localize.py', REPO])
 # last pass on the finished lexicon pages in the four languages: speed, clean links, headings, light search index
 if os.path.exists(f'{REPO}/src/lexplus.py'): subprocess.run(['python3', f'{REPO}/src/lexplus.py', REPO])
+# Notat's own account links must be right on every page; a wrong one stops the run before publishing
+if os.path.exists(f'{REPO}/src/soclinks.py'): subprocess.run(['python3', f'{REPO}/src/soclinks.py', REPO], check=True)
