@@ -1,0 +1,91 @@
+{
+ "id": "aldehyde-c8",
+ "src": [
+  [
+   "Arctander (1969), Perfume and Flavor Chemicals, entry 2397: n-Octanal",
+   "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+  ],
+  [
+   "The Good Scents Company: octanal (aldehyde C-8)",
+   "https://www.thegoodscentscompany.com/data/rw1000251.html"
+  ],
+  [
+   "ScenTree (perfumery database): Aldehyde C-8",
+   "https://www.scentree.co/en/Aldehyde_C-8.html"
+  ],
+  [
+   "NIST Chemistry WebBook: Octanal",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=C124130&Mask=4"
+  ],
+  [
+   "Cometto-Muñiz and Abraham (2010), Odor detection by humans of lineal aliphatic aldehydes and helional, Chemical Senses, abstract",
+   "https://doi.org/10.1093/chemse/bjq018"
+  ],
+  [
+   "PubChem: Octanal, GHS classification reported by companies",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/454"
+  ],
+  [
+   "Vigon (seller): Aldehyde C-8 FCC (Octanal), safety data",
+   "https://www.vigon.com/product/aldehyde-c-8/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Högnadóttir and Rouseff (2003), Aroma active compounds in orange essence oil, abstract",
+   "https://doi.org/10.1016/s0021-9673(03)00524-7"
+  ]
+ ],
+ "form": [
+  "المادة نفسها، سائل بدون لون، ووصفها من كتاب أركتاندر 1969",
+  "The material itself, a colourless liquid, as described in Arctander's 1969 book"
+ ],
+ "layers": null,
+ "lasting": [
+  "قصير: 7 ساعات على ورقة الشم وهو صافي، حسب موقع Good Scents، وما يذكر كيف قاسوه. [2] وأركتاندر يصف ثباته بأنه متوسط إلى ضعيف، وبعد يوم على الورقة يطلع منه حمض يغيّر الريحة. [1]",
+  "Short: 7 hours on a smelling strip when undiluted, according to the Good Scents site, which does not say how it was measured. [2] Arctander rates its staying power moderate to poor, and after a day on paper it gives an acid that changes the smell. [1]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الأوكتانال (الألدهيد C-8)",
+    "Octanal (Aldehyde C-8)"
+   ],
+   "f": "C8H16O",
+   "smiles": "CCCCCCCC=O",
+   "d": [
+    "ريحته تنقلب مع الكمية: المركّز دهن قاسي، والمخفف جدًا برتقال حلو فيه عسل ودهن خفيف. [1] ولما شمّوا مواد زيت البرتقال وحدة وحدة، طلع هو من أقوى الروايح مع إنه 0.3٪ بس منه. [13] وفي تجربة لقطه الخشم حتى وهو أقل من جزء في المليار من الهوا. [5]",
+    "Its smell flips with the amount: undiluted it is harsh fat, and in extreme dilution it is sweet orange with honey and a little fat. [1] When the substances of an orange oil were sniffed one by one, it was among the strongest although it made up only 0.3%. [13] In one experiment, noses caught it even at less than one part in a billion of air. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,114.8 L 55.1,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 55.1,96.8 L 86.2,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 86.2,114.8 L 117.3,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 117.3,96.8 L 148.3,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 148.3,114.8 L 179.4,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 179.4,96.8 L 210.5,114.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 210.5,114.8 L 241.6,96.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 241.6,96.8 L 266.8,111.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 241.6,103.0 L 264.1,116.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 53.5,97.7 L 55.1,96.8 L 56.6,97.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 84.6,113.9 L 86.2,114.8 L 87.7,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 115.7,97.7 L 117.3,96.8 L 118.8,97.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 146.8,113.9 L 148.3,114.8 L 149.9,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 177.9,97.7 L 179.4,96.8 L 181.0,97.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 209.0,113.9 L 210.5,114.8 L 212.1,113.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 240.0,97.7 L 241.6,96.8 L 242.9,97.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-8' d='M 266.7 117.1\nQ 266.7 114.7, 267.9 113.3\nQ 269.1 112.0, 271.3 112.0\nQ 273.6 112.0, 274.8 113.3\nQ 276.0 114.7, 276.0 117.1\nQ 276.0 119.6, 274.8 121.0\nQ 273.6 122.4, 271.3 122.4\nQ 269.1 122.4, 267.9 121.0\nQ 266.7 119.6, 266.7 117.1\nM 271.3 121.2\nQ 272.9 121.2, 273.7 120.2\nQ 274.6 119.2, 274.6 117.1\nQ 274.6 115.1, 273.7 114.1\nQ 272.9 113.1, 271.3 113.1\nQ 269.8 113.1, 268.9 114.1\nQ 268.1 115.1, 268.1 117.1\nQ 268.1 119.2, 268.9 120.2\nQ 269.8 121.2, 271.3 121.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الرسمة سلسلة من 8 ذرات كربون، ومنها جا الرقم 8 في اسمه. [4]",
+  "The drawing is a chain of 8 carbon atoms, which is where the 8 in its name comes from. [4]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل، مو عن البرتقال ولا الرز. المادة وهي مركّزة تهيّج الجلد والعين، حسب موقع ScenTree. [3]\nوأغلب الشركات اللي سجّلته، حسب PubChem، تقول نفس الشي وتزيد إنه سائل قابل للاشتعال. [6] وVigon تكتب إن المركّز سام للأحياء المائية وضرره يبقى مدة طويلة. [7]\nIFRA هي الجهة الدولية اللي تحط حدود مواد العطور. ما لقينا للأوكتانال حد ولا منع في تعديلها رقم 51، [8] ولا لقيناه في رسالتها عن التعديل رقم 52، بتاريخ 31 أغسطس 2026. [9]\nوما لقيناه في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [10]\nوما لقيناه عند هيئة الغذاء والدواء السعودية في قائمة المواد المقيّدة [11] ولا المحظورة. [12]",
+  "These lines concern perfume and cosmetics, not oranges or rice. The concentrated material irritates skin and eyes, says the ScenTree site. [3]\nMost company notifications in PubChem say the same, and add that it is a flammable liquid. [6] Vigon writes that the concentrate is toxic to aquatic life with long lasting effects. [7]\nIFRA is the international body that sets limits for perfume materials. We found no limit or ban for octanal in its 51st Amendment, [8] nor is it in its letter on the 52nd, dated 31 August 2026. [9]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [10]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [11] or of prohibited ones. [12]"
+ ]
+}

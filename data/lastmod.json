@@ -224,19 +224,19 @@
 "2027-01-01"
 ],
 "ingredients|ar": [
-"ab0ef8b61cef15c12a344528a10fa62d",
+"69393435df10f31c9f586f6410baaf4d",
 "2027-01-02"
 ],
 "ingredients|en": [
-"c44da23b4a38a448131768fde5c03525",
+"8d83fa8cddac089850572a2c1c9815c3",
 "2027-01-02"
 ],
 "ingredients|es": [
-"34a5da13b9dc3534efde2f88291f7e75",
+"65dd5fd50e5fe4eb3db1ba4a9f358772",
 "2027-01-02"
 ],
 "ingredients|fr": [
-"a06f4e28630b3fd502bf93df81082a3f",
+"7609a96ea91145573170bffad822bf79",
 "2027-01-02"
 ],
 "lexicon/accord|ar": [
@@ -382,6 +382,38 @@
 "lexicon/aldehyde-c18|fr": [
 "e958ecb5fffa5bb87c2b630dca376268",
 "2027-01-01"
+],
+"lexicon/aldehyde-c8|ar": [
+"6dc31160db85c0d12c45736997552816",
+"2027-01-02"
+],
+"lexicon/aldehyde-c8|en": [
+"8ae77182db08b209f474e3129c172ab8",
+"2027-01-02"
+],
+"lexicon/aldehyde-c8|es": [
+"f2f70a6f5546dc170201eec34c6f7e55",
+"2027-01-02"
+],
+"lexicon/aldehyde-c8|fr": [
+"abbb2a6fdffbf21d4969561337973c89",
+"2027-01-02"
+],
+"lexicon/aldehyde-c9|ar": [
+"c56bc92caf96d15ebe061c00dc8ae10a",
+"2027-01-02"
+],
+"lexicon/aldehyde-c9|en": [
+"94bbc86d180ce2c4481561b7ef050700",
+"2027-01-02"
+],
+"lexicon/aldehyde-c9|es": [
+"c57583e3d1f3e17e8463990eef1e8770",
+"2027-01-02"
+],
+"lexicon/aldehyde-c9|fr": [
+"1f390d0a154eb42d3d339fda66c22d18",
+"2027-01-02"
 ],
 "lexicon/allspice|ar": [
 "8103e1dce18c3e83ea125074e5a24b6e",
@@ -1727,6 +1759,22 @@
 "9cd9ca9c9499d63f270479c0be57d7f9",
 "2027-01-01"
 ],
+"lexicon/decalactone-gamma|ar": [
+"baf1eabc72b4b4a14372499b04187dad",
+"2027-01-02"
+],
+"lexicon/decalactone-gamma|en": [
+"ce00bd0d9a09defa801932b755725674",
+"2027-01-02"
+],
+"lexicon/decalactone-gamma|es": [
+"ad964d48da52b197d6ceb3d1b15764cc",
+"2027-01-02"
+],
+"lexicon/decalactone-gamma|fr": [
+"f3f1606ad5252f64bb40cc553dd92f93",
+"2027-01-02"
+],
 "lexicon/dihydromyrcenol|ar": [
 "667dbe2da24c12845a2afec17fc6f338",
 "2027-01-01"
@@ -2319,6 +2367,22 @@
 "d6171903a4edec50ecaf8943782189b0",
 "2027-01-01"
 ],
+"lexicon/hexyl-acetate|ar": [
+"6361e248e3b4d9e617ae47e89b2c6ca2",
+"2027-01-02"
+],
+"lexicon/hexyl-acetate|en": [
+"9ba6d84801f758d7ca176af54d24cf28",
+"2027-01-02"
+],
+"lexicon/hexyl-acetate|es": [
+"ff5a8853ebaac415773758d7e9bccf7d",
+"2027-01-02"
+],
+"lexicon/hexyl-acetate|fr": [
+"c65e0cf9d4be357f4b6c7388beb15606",
+"2027-01-02"
+],
 "lexicon/hexyl-cinnamal|ar": [
 "c60190122aa113f096c5df0c5368cd75",
 "2027-01-01"
@@ -2510,6 +2574,22 @@
 "lexicon/iso-e-super|fr": [
 "6e2db709e87c7cf2043e679db6464dff",
 "2027-01-01"
+],
+"lexicon/isoamyl-acetate|ar": [
+"d61fabfbfdbd08a1e53010bd14b808df",
+"2027-01-02"
+],
+"lexicon/isoamyl-acetate|en": [
+"cb5331429378cb3b094dfe213e08bbca",
+"2027-01-02"
+],
+"lexicon/isoamyl-acetate|es": [
+"1530bb9546c0d7fd667671c18ce51ce5",
+"2027-01-02"
+],
+"lexicon/isoamyl-acetate|fr": [
+"8730f7bacfe1df0735b963e1e996fb89",
+"2027-01-02"
 ],
 "lexicon/isobornyl-acetate|ar": [
 "6d430930bb1dc7efcd18f33da2cf4920",
@@ -3672,11 +3752,11 @@
 "2027-01-02"
 ],
 "lexicon/polysantol|es": [
-"5b5c69ef39d1e1144587922adff65dba",
+"0c41e9f2a7342f5d412293e9182d141c",
 "2027-01-02"
 ],
 "lexicon/polysantol|fr": [
-"e2aead7bacb6ac16606606d36c2d9c7d",
+"f54df4ccfaa0ed86b31745cce8c29046",
 "2027-01-02"
 ],
 "lexicon/pyramid|ar": [
@@ -4512,19 +4592,19 @@
 "2027-01-01"
 ],
 "lexicon|ar": [
-"5b171b96e8bb77fc9f45488d0b62f150",
+"04f9ba130e9644e1bc87ce4ba16f87e9",
 "2027-01-02"
 ],
 "lexicon|en": [
-"cace1c84e56bd4803e078cd6ee6fe4b7",
+"b9c9039ec1ffb6c200a7c64d3d500479",
 "2027-01-02"
 ],
 "lexicon|es": [
-"2610e952d57b8766d6d842527305afba",
+"551cca7127aaae0bd437e25c104ae973",
 "2027-01-02"
 ],
 "lexicon|fr": [
-"aeedc4fb888c452d0edc6cdd39dafaa2",
+"d02fb6b288da71113f339a2893622982",
 "2027-01-02"
 ],
 "lisan|ar": [
@@ -4752,19 +4832,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"2ba59e4371f310cd18d54a751cdaa527",
+"7da489129ee85ae2b898e31e010ff0a6",
 "2027-01-02"
 ],
 "news|en": [
-"bf4b87f883deb83df39af16feca2af31",
+"bafedbbdb130da913c22215916799763",
 "2027-01-02"
 ],
 "news|es": [
-"15d5b79bc71b945e9f2b9a712f109cc2",
+"08e9dad10bb445c1e0c1ff12ebf6674d",
 "2027-01-02"
 ],
 "news|fr": [
-"c142bc483ec01de49d1b6c43e55b8041",
+"97f59c760a879cfad2ce4aed3d5e395b",
 "2027-01-02"
 ],
 "oud-index|ar": [

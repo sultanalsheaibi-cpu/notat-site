@@ -1,0 +1,111 @@
+{
+ "id": "hexyl-acetate",
+ "src": [
+  [
+   "IFF (maker): Hexyl Acetate",
+   "https://www.iff.com/scent/ingredients-compendium/hexyl-acetate/"
+  ],
+  [
+   "John Wright (2019), Flavor Bites: Hexyl Acetate, Perfumer & Flavorist",
+   "https://www.perfumerflavorist.com/flavor/ingredients/article/21856975/flavor-bites-hexyl-acetate"
+  ],
+  [
+   "ScenTree (perfumery database): Hexyl acetate",
+   "https://www.scentree.co/en/Hexyl_acetate.html"
+  ],
+  [
+   "The Good Scents Company (trade database): hexyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1003201.html"
+  ],
+  [
+   "Fraterworks (seller of perfumery materials): Hexyl Acetate",
+   "https://fraterworks.com/products/hexyl-acetate"
+  ],
+  [
+   "Aroma Emissions in 'Gala' Apples Stored in Ethanol- and Hexanal-Enriched Controlled Atmosphere (2025), Foods",
+   "https://doi.org/10.3390/foods14060930"
+  ],
+  [
+   "Krackeler Scientific (seller): Sigma-Aldrich W256501, hexyl acetate",
+   "https://www.krackeler.com/catalog/sigma/ALDRICH/W256501"
+  ],
+  [
+   "Vigon (seller): Hexyl Acetate Natural",
+   "https://www.vigon.com/product/hexyl-acetate/"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Api et al. (2018), RIFM fragrance ingredient safety assessment, hexyl acetate, Food and Chemical Toxicology",
+   "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/142-92-7_0.pdf"
+  ],
+  [
+   "PubChem: Hexyl acetate",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/8908"
+  ]
+ ],
+ "form": [
+  "سائل صافي بدون لون، من مادة وحدة",
+  "A clear, colourless liquid of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "5 ساعات على شريط الشم (ورقة يغمسونها في المادة ويشمونها)، عند قاعدة بيانات The Good Scents Company [4] ومتجر Fraterworks. [5] ما لقينا رقم على الجلد.",
+  "5 hours on a smelling strip (paper dipped in the material), according to the Good Scents Company database [4] and the shop Fraterworks. [5] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الهكسيل",
+    "Hexyl acetate"
+   ],
+   "f": "C8H16O2",
+   "smiles": "CCCCCCOC(C)=O",
+   "d": [
+    "خضرا وفاكهية، تذكّر بالتفاح والكمثرى، حسب شركة IFF. [1] وخبير النكهات John Wright يشم فيها الكمثرى والموز. [2] وموقع ScenTree يقارنها بقريبتها أسيتات سيس-3-هكسينيل: هذي أقرب للياسمين وأقل خضرة. [3]",
+    "Green and fruity, recalling apple and pear, says IFF. [1] The flavour expert John Wright finds pear and banana in it. [2] ScenTree compares it with its relative cis-3-hexenyl acetate: this one is closer to jasmine and less green. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,124.4 L 56.6,108.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 56.6,108.1 L 87.0,128.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 87.0,128.2 L 119.6,111.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 119.6,111.9 L 150.0,132.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 150.0,132.0 L 182.6,115.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 182.6,115.7 L 207.1,131.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 218.9,132.9 L 245.6,119.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 245.6,119.6 L 276.0,139.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 248.2,121.3 L 250.1,89.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 242.8,121.0 L 244.7,89.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 55.0,108.9 L 56.6,108.1 L 58.1,109.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 85.5,127.2 L 87.0,128.2 L 88.6,127.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 118.0,112.7 L 119.6,111.9 L 121.1,112.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 148.5,131.0 L 150.0,132.0 L 151.6,131.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 181.0,116.6 L 182.6,115.7 L 183.8,116.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.3,120.2 L 245.6,119.6 L 247.1,120.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-6' d='M 208.3 135.9\nQ 208.3 133.4, 209.5 132.0\nQ 210.7 130.6, 213.0 130.6\nQ 215.3 130.6, 216.5 132.0\nQ 217.7 133.4, 217.7 135.9\nQ 217.7 138.4, 216.5 139.8\nQ 215.3 141.2, 213.0 141.2\nQ 210.7 141.2, 209.5 139.8\nQ 208.3 138.4, 208.3 135.9\nM 213.0 140.1\nQ 214.6 140.1, 215.4 139.0\nQ 216.3 137.9, 216.3 135.9\nQ 216.3 133.8, 215.4 132.8\nQ 214.6 131.8, 213.0 131.8\nQ 211.4 131.8, 210.6 132.8\nQ 209.7 133.8, 209.7 135.9\nQ 209.7 138.0, 210.6 139.0\nQ 211.4 140.1, 213.0 140.1\n' fill='currentColor'/>\n<path class='atom-9' d='M 243.1 83.2\nQ 243.1 80.7, 244.3 79.4\nQ 245.5 78.0, 247.8 78.0\nQ 250.1 78.0, 251.3 79.4\nQ 252.5 80.7, 252.5 83.2\nQ 252.5 85.7, 251.3 87.2\nQ 250.1 88.6, 247.8 88.6\nQ 245.5 88.6, 244.3 87.2\nQ 243.1 85.7, 243.1 83.2\nM 247.8 87.4\nQ 249.4 87.4, 250.2 86.4\nQ 251.1 85.3, 251.1 83.2\nQ 251.1 81.2, 250.2 80.2\nQ 249.4 79.1, 247.8 79.1\nQ 246.2 79.1, 245.4 80.2\nQ 244.5 81.2, 244.5 83.2\nQ 244.5 85.3, 245.4 86.4\nQ 246.2 87.4, 247.8 87.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الأنف يلقطها بكمية صغيرة. دراسة تفاح غالا تذكر إن ريحتها تنشم إذا كان في كل لتر موية 2 ميكروغرام منها، [6] يعني 2 غرام في مليون لتر موية. وScenTree يعطي مدى أوسع: من 2 إلى 480 جزء من المليار. [3]",
+  "The nose picks it up in small amounts. The Gala apple study gives a smell threshold in water of 2 micrograms per litre, [6] which is 2 grams in a million litres of water. ScenTree gives a wider range: 2 to 480 parts per billion. [3]"
+ ],
+ "price": {
+  "fig": "$85.14 / $343",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Krackeler (المصنّعة / synthetic)",
+   "Vigon (الطبيعية / natural)"
+  ],
+  "basis": [
+   "عبوة كيلو وحدة عند بائعين أمريكيين، وما ذكروا الضريبة. السعر للمادة الخام مو لعطر جاهز. المصنّعة من Sigma-Aldrich عند Krackeler، وصفحتهم تنبّه إن الأسعار تتحدّث للسنة الجديدة. [7] والثانية تنباع باسم «طبيعية» عند Vigon. [8]",
+   "A single 1 kg pack at two US sellers, neither mentioning tax. It is the price of the raw material, not of a finished perfume. The synthetic grade is Sigma-Aldrich's, sold by Krackeler, whose page warns that prices are being updated for the new year. [7] The grade sold as natural is Vigon's. [8]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: ما لقينا إن هالمادة ممنوعة ولا لها حد أقصى في القوائم اللي راجعناها. [9][10][11][12] ومعهد أبحاث المواد العطرية RIFM قيّمها في 2018، وقال إن المعلومات الموجودة تدعم استعمالها بالشكل الحالي. [13]\nبحثنا بالاسم وبالرقم 142-92-7 في التعديل 51 من معايير IFRA، [9] وفي اللائحة الأوروبية 1223/2009، [10] وفي الصفحات اللي قدرنا نفتحها من قوائم هيئة الغذاء والدواء السعودية (وفيه صفحات ما فتحت معنا: ثنتين من المحظور ووحدة من المقيّد). [11][12]\nوالمادة الصافية سائل يشتعل هو وبخاره (H226 في 98٪ من بلاغات الشركات)، وسامة للكائنات المائية وأثرها طويل (H411 في 85.5٪ من البلاغات). [14]",
+  "This is about perfumes and cosmetics: we found neither a ban nor a limit on this material in the lists we checked. [9][10][11][12] RIFM, the Research Institute for Fragrance Materials, assessed it in 2018 and said existing information supports its use under current conditions. [13]\nWe searched by name and by the number 142-92-7 in the 51st Amendment of the IFRA Standards, [9] in EU Regulation 1223/2009 [10] and in the pages we could open of the Saudi Food and Drug Authority lists (two pages of the prohibited list and one of the restricted list did not open). [11][12]\nThe pure material is a flammable liquid and vapour (H226 in 98% of company reports) and toxic to aquatic life with long-lasting effects (H411 in 85.5% of reports). [14]"
+ ]
+}

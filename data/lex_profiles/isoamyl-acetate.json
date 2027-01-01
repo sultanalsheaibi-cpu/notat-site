@@ -1,0 +1,99 @@
+{
+ "id": "isoamyl-acetate",
+ "src": [
+  [
+   "ScenTree (perfumery database): Isoamyl acetate",
+   "https://www.scentree.co/en/Isoamyl_acetate.html"
+  ],
+  [
+   "The Good Scents Company (trade database): isoamyl acetate",
+   "https://www.thegoodscentscompany.com/data/rw1006711.html"
+  ],
+  [
+   "Première Peau (perfume house), Arabic glossary: banana",
+   "https://premierepeau.com/ar/pages/glossary-terms/banana"
+  ],
+  [
+   "Vigon (seller): Isoamyl Acetate FCC (MI)",
+   "https://www.vigon.com/product/isoamyl-acetate/"
+  ],
+  [
+   "Krackeler Scientific (seller): Isoamyl acetate, Sigma-Aldrich W205508",
+   "https://www.krackeler.com/catalog/sigma/ALDRICH/W205508"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "IFRA (31 August 2026), end of consultation letter, 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "PubChem: hazard classifications for isoamyl acetate (company reports to ECHA, and Japan's NITE, 2014)",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/31276"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "سائل صافي بدون لون، من مادة وحدة",
+  "A clear, colourless liquid of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "تطير بسرعة. قاعدة The Good Scents Company تقول أقل من 4 ساعات، [2] ودار Première Peau تقول قرابة 3 ساعات على شريط الشم (ورقة يغمسونها في المادة ويشمونها). [3] ما لقينا رقم على الجلد.",
+  "It leaves quickly. The Good Scents Company database says under 4 hours, [2] and the house Première Peau about 3 hours on a smelling strip (paper dipped in the material). [3] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "أسيتات الأيزو أميل",
+    "Isoamyl acetate"
+   ],
+   "f": "C7H14O2",
+   "smiles": "CC(C)CCOC(C)=O",
+   "d": [
+    "موز حلو ناضج معه فاكهة، حسب وصف جيرارد موسيانو في قاعدة The Good Scents Company. [2] وموقع ScenTree المتخصص في مواد العطور يذكر الكمثرى مع الموز. [1]",
+    "Sweet, ripe banana with fruit, as Gerard Mosciano describes it in the Good Scents Company database. [2] ScenTree, a site on perfumery materials, mentions pear along with banana. [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,73.1 L 66.0,97.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 66.0,97.4 L 66.0,145.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 66.0,97.4 L 108.0,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 108.0,73.1 L 150.0,97.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 150.0,97.4 L 184.1,77.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 199.9,77.7 L 234.0,97.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 234.0,97.4 L 276.0,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 230.4,95.3 L 230.4,137.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-6 atom-8' d='M 237.6,95.3 L 237.6,137.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 105.9,74.3 L 108.0,73.1 L 110.1,74.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.9,96.2 L 150.0,97.4 L 151.7,96.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 232.3,96.4 L 234.0,97.4 L 236.1,96.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 185.7 73.2\nQ 185.7 69.9, 187.3 68.0\nQ 189.0 66.2, 192.0 66.2\nQ 195.0 66.2, 196.7 68.0\nQ 198.3 69.9, 198.3 73.2\nQ 198.3 76.5, 196.7 78.4\nQ 195.0 80.3, 192.0 80.3\nQ 189.0 80.3, 187.3 78.4\nQ 185.7 76.5, 185.7 73.2\nM 192.0 78.7\nQ 194.1 78.7, 195.2 77.3\nQ 196.4 75.9, 196.4 73.2\nQ 196.4 70.5, 195.2 69.1\nQ 194.1 67.7, 192.0 67.7\nQ 189.9 67.7, 188.8 69.1\nQ 187.6 70.4, 187.6 73.2\nQ 187.6 75.9, 188.8 77.3\nQ 189.9 78.7, 192.0 78.7\n' fill='currentColor'/>\n<path class='atom-8' d='M 227.7 145.9\nQ 227.7 142.6, 229.3 140.8\nQ 231.0 138.9, 234.0 138.9\nQ 237.0 138.9, 238.7 140.8\nQ 240.3 142.6, 240.3 145.9\nQ 240.3 149.2, 238.7 151.1\nQ 237.0 153.0, 234.0 153.0\nQ 231.0 153.0, 229.3 151.1\nQ 227.7 149.3, 227.7 145.9\nM 234.0 151.5\nQ 236.1 151.5, 237.2 150.1\nQ 238.4 148.7, 238.4 145.9\nQ 238.4 143.2, 237.2 141.9\nQ 236.1 140.5, 234.0 140.5\nQ 231.9 140.5, 230.8 141.8\nQ 229.6 143.2, 229.6 145.9\nQ 229.6 148.7, 230.8 150.1\nQ 231.9 151.5, 234.0 151.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "وهي مركّزة ممكن تطلع معها ريحة حادة تشبه المذيبات، حسب Première Peau. [3]",
+  "At high strength a sharp, solvent-like smell may come through, says Première Peau. [3]"
+ ],
+ "price": {
+  "fig": "$88.48 / $255",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Krackeler",
+   "Vigon"
+  ],
+  "basis": [
+   "سعر عبوة وزنها كيلو من بائعين أمريكيين، وما يذكرون الضريبة. Krackeler يبيع نسخة Sigma-Aldrich بنقاوة 95٪ أو أكثر. [5] وVigon يكتب «خليط» في خانة رقم CAS، وتنزل عنده إلى $14 للكيلو في عبوة 180 كيلو. [4]",
+   "The price of a 1 kg pack from two US sellers, tax not mentioned. Krackeler sells the Sigma-Aldrich grade, 95% pure or more. [5] Vigon writes “mixture” where the CAS number goes; there it falls to $14 a kilo in a 180 kg pack. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. ما لقينا لها منع ولا حد في القوائم اللي راجعناها. [6] [7] [8] والتحذير عن السائل المركّز: يشتعل بسهولة ويمكن ينشّف الجلد إذا تكرر عليه، [1] وتصنيف ياباني يقول إن بخاره ممكن يهيّج التنفس ويسبب نعاس أو دوخة، فلا تشمه من القارورة مباشرة. [10]\nما لقيناها بالاسم ولا بالرقم 123-92-2 في التعديل 51 من معايير IFRA، [6] ولا في اللائحة الأوروبية 1223/2009، [7] ولا في الصفحات اللي انفتحت لنا من قوائم هيئة الغذاء والدواء السعودية. [8][11] ولا ذكرتها رسالة IFRA عن التعديل 52 الجاي. [9] وScenTree ما يعدّها من مسببات الحساسية. [1]\nعبارات الخطر للسائل المركّز عند ScenTree: H226 (سائل وبخار قابل للاشتعال)، وEUH066 (تكرار التعرض ممكن يسبب جفاف الجلد أو تشققه). [1] والشركات اللي بلّغت أوروبا عن المادة تكتب H226. والتصنيف الياباني (2014) أشد: يزيد H315 وH319 (يهيّج الجلد والعين)، وH335 (ممكن يهيّج الجهاز التنفسي)، وH336 (ممكن يسبب نعاس أو دوخة)، وH372 (يضر العصب البصري إذا طال التعرض له أو تكرر)، والأخيرة قياسًا على خلطات من مواد قريبة منها. [10] وقاعدة The Good Scents Company تذكر H335 كذلك، وتزيد H402 (ضار بالكائنات المائية). [2]\nوانتبه من اسم قريب: Isoamyl Allylglycolate، ورقمه 67634-00-8. هذي مادة ثانية، وتشترط اللائحة الأوروبية إن كحول الأليل الحر فيها يكون أقل من 0.1٪. [7]",
+  "This is about perfumes and cosmetics. We found neither a ban nor a limit on it in the lists we checked. [6] [7] [8] The warnings are about the concentrated liquid: it catches fire easily and may dry the skin with repeated contact, [1] and a Japanese classification says its vapour may irritate the airways and cause drowsiness or dizziness, so do not sniff it straight from the bottle. [10]\nWe did not find it, by name or by the number 123-92-2, in the 51st Amendment of the IFRA Standards, [6] in EU Regulation 1223/2009, [7] or in the pages we could open of the Saudi Food and Drug Authority lists. [8][11] Nor is it in IFRA's letter on the coming 52nd Amendment. [9] ScenTree does not count it as an allergen. [1]\nHazard statements for the concentrated liquid at ScenTree: H226 (flammable liquid and vapour) and EUH066 (repeated exposure may cause skin dryness or cracking). [1] Companies reporting to Europe give H226. The Japanese classification (2014) is stricter: it adds H315 and H319 (irritates skin and eyes), H335 (may cause respiratory irritation), H336 (may cause drowsiness or dizziness) and H372 (damages the optic nerve through prolonged or repeated exposure), the last judged from mixtures of close relatives. [10] The Good Scents Company database also gives H335, and adds H402 (harmful to aquatic life). [2]\nDo not confuse it with a similar name: Isoamyl Allylglycolate, number 67634-00-8. That is a different substance, and the EU regulation requires its free allyl alcohol to stay below 0.1%. [7]"
+ ]
+}
