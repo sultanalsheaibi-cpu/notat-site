@@ -1,0 +1,107 @@
+{
+ "id": "ethyl-linalool",
+ "src": [
+  [
+   "Givaudan (a maker): Ethyl Linalool",
+   "https://www.givaudan.com/fragrance-beauty/eindex/ethyl-linalool"
+  ],
+  [
+   "ScenTree (perfumery database): Ethyl linalool",
+   "https://www.scentree.co/en/Ethyl_linalool.html"
+  ],
+  [
+   "Perfumer & Flavorist, April 2009: Formulating with Coumarin, Sandalwood and Ethyl Linalool",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/03/pf.PF_34_04_026_04.pdf"
+  ],
+  [
+   "Fraterworks (seller): Ethyl Linalool",
+   "https://fraterworks.com/products/ethyl-linalool"
+  ],
+  [
+   "Nature Communications (2025): Systematic biotechnological production of isoprenoid analogs",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873216/"
+  ],
+  [
+   "Perfumer's Apprentice (seller): Ethyl Linalool",
+   "https://shop.perfumersapprentice.com/p-6071-ethyl-linalool.aspx"
+  ],
+  [
+   "Vigon (seller): Ethyl Linalool",
+   "https://www.vigon.com/product/ethyl-linalool/"
+  ],
+  [
+   "PubChem: hazard classes companies reported to ECHA, 3,7-dimethylnona-1,6-dien-3-ol",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/25185/JSON?heading=GHS+Classification"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة الصناعية نفسها: سائل ما له لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "يثبت 16 ساعة على ورقة الشم، حسب شركة Givaudan اللي تبيعه. [1] ومتجر Fraterworks يكتب أكثر من 30 ساعة. [4] وما ذكروا كيف قاسوها، والورقة غير بشرتك.",
+  "It lasts 16 hours on a smelling strip, says Givaudan, which sells it. [1] The shop Fraterworks writes more than 30. [4] Neither says how it was measured, and paper is not your skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الإيثيل لينالول",
+    "Ethyl linalool"
+   ],
+   "f": "C11H20O",
+   "smiles": "CCC(C)=CCCC(C)(O)C=C",
+   "d": [
+    "ريحته زهور منعشة فيها برغموت، وأحلى من اللينالول، حسب Givaudan. [1] وموقع ScenTree يشمّ فيه فواكه أكثر. [2] أما صانع العطور بيير غيروس فيذكّره بزهر العسل وزهر الزيزفون. [3]",
+    "It smells of fresh flowers with bergamot, and is sweeter than linalool, says Givaudan. [1] The site ScenTree finds it fruitier. [2] The perfumer Pierre Gueros is reminded of honeysuckle and linden blossom. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,69.1 L 266.6,114.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 266.6,114.0 L 223.0,128.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 223.0,128.3 L 213.7,173.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 223.0,128.3 L 188.9,97.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 215.5,130.8 L 187.2,105.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 188.9,97.8 L 145.3,112.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 145.3,112.1 L 111.1,81.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 111.1,81.5 L 67.6,95.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 67.6,95.8 L 24.0,110.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 67.6,95.8 L 56.0,60.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 67.6,95.8 L 81.9,139.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 81.9,139.4 L 51.3,173.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 74.1,137.7 L 46.2,168.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 267.1,111.8 L 266.6,114.0 L 264.4,114.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 190.6,99.3 L 188.9,97.8 L 186.7,98.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 147.5,111.3 L 145.3,112.1 L 143.6,110.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 112.8,83.0 L 111.1,81.5 L 109.0,82.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 81.2,137.2 L 81.9,139.4 L 80.3,141.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 47.3 52.3\nQ 47.3 49.1, 48.8 47.4\nQ 50.4 45.7, 53.3 45.7\nQ 56.1 45.7, 57.7 47.4\nQ 59.2 49.1, 59.2 52.3\nQ 59.2 55.4, 57.7 57.2\nQ 56.1 59.0, 53.3 59.0\nQ 50.4 59.0, 48.8 57.2\nQ 47.3 55.4, 47.3 52.3\nM 53.3 57.5\nQ 55.2 57.5, 56.3 56.2\nQ 57.4 54.9, 57.4 52.3\nQ 57.4 49.7, 56.3 48.4\nQ 55.2 47.1, 53.3 47.1\nQ 51.3 47.1, 50.2 48.4\nQ 49.1 49.7, 49.1 52.3\nQ 49.1 54.9, 50.2 56.2\nQ 51.3 57.5, 53.3 57.5\n' fill='currentColor'/>\n<path class='atom-9' d='M 61.2 45.8\nL 63.0 45.8\nL 63.0 51.3\nL 69.6 51.3\nL 69.6 45.8\nL 71.4 45.8\nL 71.4 58.8\nL 69.6 58.8\nL 69.6 52.8\nL 63.0 52.8\nL 63.0 58.8\nL 61.2 58.8\nL 61.2 45.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "اللي ينباع توأمين مخلوطين: نفس الذرات، وواحد ريحته أقوى بكثير من الثاني. [5] ورسمتنا ما تفرّق بينهم.",
+  "What is sold is two twins mixed together: the same atoms, with one smelling much stronger than the other. [5] Our drawing does not tell them apart."
+ ],
+ "price": {
+  "fig": "$113 / $287",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "Perfumer's Apprentice",
+   "Vigon"
+  ],
+  "basis": [
+   "سعر عبوة كيلو وحدة بالدولار من متجرين في أمريكا: Perfumer's Apprentice [6] وVigon. [7] وهذا سعر المادة الخام، مو سعر عطر. وما ذكروا الضريبة في الصفحة.",
+   "The price of a single 1 kg pack in US dollars from two American sellers: Perfumer's Apprentice [6] and Vigon. [7] This is the price of the raw material, not of a perfume. Neither page mentions tax."
+  ],
+  "trade": null,
+  "date": "2026-12-23"
+ },
+ "safety": [
+  "السائل الصافي، قبل ما يدخل العطر، يهيّج الجلد والعين وممكن يسبب حساسية للجلد، حسب ScenTree. [2] أما في العطر الجاهز فما لقينا له حد في القوائم اللي راجعناها، وهي مكتوبة تحت.\nهالكلام عن العطور ومستحضرات التجميل. أغلب الشركات اللي بلّغت الوكالة الأوروبية للكيماويات عنه تكتب إن السائل الصافي يهيّج الجلد والعين. ومن الشركات اللي كتبت له خطر، قرابة 13٪ ذكرت حساسية الجلد. [8]\nوبائعه Vigon يكتب إنه سائل قابل للاحتراق، ومضر للكائنات المائية وأثره طويل. [7]\nما لقينا له حد ولا شرط عند IFRA في نسخة قواعدها 51، [9] ولا جابت طاريه في رسالتها عن التعديل 52 بتاريخ 31 أغسطس 2026. [10]\nوما لقيناه في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [11]\nوما لقيناه في قائمة المواد المقيّدة [12] ولا المحظورة [13] عند هيئة الغذاء والدواء السعودية، بس صفحتين من قائمة المحظورة ما فتحت معنا.",
+  "The pure liquid, before it goes into a perfume, irritates the skin and eyes and may cause a skin allergy, says ScenTree. [2] For finished perfume, we found no limit on it in the lists we checked, named below.\nThese lines concern perfume and cosmetics. Most of the companies that reported to the European Chemicals Agency write that the pure liquid irritates the skin and eyes. Of the companies that list a hazard for it, about 13% name skin allergy. [8]\nIts seller Vigon writes that it is a combustible liquid, and harmful to aquatic life with lasting effects. [7]\nWe found no limit or condition for it from IFRA in the 51st Amendment of its Standards, [9] and no mention in its letter of 31 August 2026 on the 52nd Amendment. [10]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [11]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [12] or of prohibited ones [13], though two pages of the prohibited list would not open for us."
+ ]
+}

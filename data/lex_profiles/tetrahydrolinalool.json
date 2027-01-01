@@ -1,0 +1,102 @@
+{
+ "id": "tetrahydrolinalool",
+ "src": [
+  [
+   "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 2913, 2918 and 2920",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "ScenTree (perfumery database): Tetrahydrolinalool",
+   "https://www.scentree.co/en/Tetrahydrolinalool.html"
+  ],
+  [
+   "Fraterworks (seller): Tetrahydrolinalool",
+   "https://fraterworks.com/products/tetrahydrolinalool"
+  ],
+  [
+   "BASF (a maker), March 2023: Technical Information Tetrahydrolinalool",
+   "https://download.basf.com/p1/EN_StaticDocuments_5924/en/Technical_Information_Tetrahydrolinalool"
+  ],
+  [
+   "Journal of Agricultural and Food Chemistry (2021): key odorants of Tartary buckwheat (abstract)",
+   "https://doi.org/10.1021/acs.jafc.1c03708"
+  ],
+  [
+   "Apollo Scientific (chemical supplier, UK): Tetrahydrolinalool",
+   "https://store.apolloscientific.co.uk/product/tetrahydrolinalool"
+  ],
+  [
+   "PubChem: hazard classes companies reported to ECHA, tetrahydrolinalool",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6548/JSON?heading=GHS+Classification"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة الصناعية نفسها: سائل ما له لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "شركة BASF اللي تصنعه تقول إن ريحته تقعد يومين على ورقة الشم، [4] ومتجر Fraterworks يقول 12 ساعة، [3] وما قالوا كيف قاسوها. وما لقينا رقم على الجلد.",
+  "BASF, which makes it, says it lasts 2 days on a smelling strip, [4] and the shop Fraterworks says 12 hours; [3] neither says how it was measured. We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "التتراهيدرو لينالول",
+    "Tetrahydrolinalool"
+   ],
+   "f": "C10H22O",
+   "smiles": "CCC(C)(CCCC(C)C)O",
+   "d": [
+    "زهور ناعمة حلوة فيها لمسة بودرة، وأقل خضرة وخشب من اللينالول، حسب خبير العطور ستيفن أركتاندر. [1] وScenTree تحطه مع الزهور المنعشة القريبة من الحمضيات. [2]",
+    "A soft, sweet floral with a powdery touch, less green and woody than linalool, says the perfumery expert Steffen Arctander. [1] ScenTree places it with fresh flowers close to citrus. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 227.6,51.2 L 246.8,93.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 246.8,93.0 L 220.2,130.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 220.2,130.5 L 193.7,168.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 220.2,130.5 L 182.7,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 182.7,103.9 L 140.9,123.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 140.9,123.1 L 103.4,96.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 103.4,96.5 L 61.5,115.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 61.5,115.8 L 24.0,89.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 61.5,115.8 L 57.3,161.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-2 atom-10' d='M 220.2,130.5 L 250.3,151.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 245.9,90.9 L 246.8,93.0 L 245.5,94.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 184.6,105.2 L 182.7,103.9 L 180.6,104.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 143.0,122.2 L 140.9,123.1 L 139.0,121.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 105.2,97.9 L 103.4,96.5 L 101.3,97.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 251.8 157.1\nQ 251.8 154.0, 253.4 152.3\nQ 254.9 150.5, 257.8 150.5\nQ 260.7 150.5, 262.2 152.3\nQ 263.8 154.0, 263.8 157.1\nQ 263.8 160.3, 262.2 162.1\nQ 260.6 163.9, 257.8 163.9\nQ 254.9 163.9, 253.4 162.1\nQ 251.8 160.3, 251.8 157.1\nM 257.8 162.4\nQ 259.8 162.4, 260.8 161.1\nQ 261.9 159.7, 261.9 157.1\nQ 261.9 154.6, 260.8 153.3\nQ 259.8 152.0, 257.8 152.0\nQ 255.8 152.0, 254.7 153.3\nQ 253.7 154.6, 253.7 157.1\nQ 253.7 159.8, 254.7 161.1\nQ 255.8 162.4, 257.8 162.4\n' fill='currentColor'/>\n<path class='atom-10' d='M 265.8 150.7\nL 267.6 150.7\nL 267.6 156.2\nL 274.2 156.2\nL 274.2 150.7\nL 276.0 150.7\nL 276.0 163.7\nL 274.2 163.7\nL 274.2 157.7\nL 267.6 157.7\nL 267.6 163.7\nL 265.8 163.7\nL 265.8 150.7\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "له شكلين متعاكسين، مثل يدك اليمين ويدك اليسار. وفي دراسة من 2021 طلع واحد منهم أقوى بكثير: تشمّه حتى لو كميته أقل بقرابة 130 مرة. [5]",
+  "It has two mirror-image forms, like your right and left hands. In a study from 2021 one of them proved far stronger: you can smell it at an amount about 130 times smaller. [5]"
+ ],
+ "price": {
+  "fig": "£104",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Apollo Scientific"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو عند مورّد كيماويات بريطاني، نقاوتها 97٪، بالجنيه الإسترليني. الصفحة ما تذكر الضريبة. [6]",
+   "List price of a 1 kg pack at a British chemical supplier, 97% purity, in pounds sterling. The page does not mention tax. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "المادة الصافية، قبل ما تتخفف في العطر، ممكن تهيّج الجلد والعين وتسبب حساسية، حسب بلاغات شركات لوكالة الكيماويات الأوروبية. [7] ومنظمة العطور الدولية IFRA ناوية تحدد أقصى كمية منها في العطور. [9]\nهالكلام عن العطور ومستحضرات التجميل. سلامتها في منظّفات البيت ما بحثناها.\nما لها حد في معايير IFRA الحالية، وهي التعديل 51. [8] لكن رسالة المنظمة بتاريخ 31 أغسطس 2026 تحطها في قائمة الحدود الجديدة، والإعلان متوقع في يناير 2027. [9]\nوما لقيناها في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [10]\nوما لقيناها في قائمة المواد المقيّدة [11] ولا المحظورة [12] عند هيئة الغذاء والدواء السعودية، بس ثلاث صفحات من القائمتين ما فتحت معنا.",
+  "The pure material, before it is diluted in a perfume, may irritate skin and eyes and cause an allergic reaction, according to company reports to the European Chemicals Agency. [7] The International Fragrance Association, IFRA, plans to set a maximum amount of it in perfume. [9]\nThese lines concern perfume and cosmetics. We did not look into its safety in household cleaners.\nIt has no limit in the current IFRA Standards, the 51st Amendment. [8] But the organisation’s letter of 31 August 2026 puts it on the list of new limits, expected to be announced in January 2027. [9]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [10]\nWe did not find it on the Saudi Food and Drug Authority’s list of restricted substances [11] or of prohibited ones, [12] though three pages of the two lists would not open for us."
+ ]
+}

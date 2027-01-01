@@ -487,6 +487,36 @@
   }
  },
  {
+  "id": "helional",
+  "t": "Helional",
+  "lat": "هيليونال",
+  "d": "A synthetic material with a watery, green, melon-like smell, used in marine notes.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Helional",
+    "https://www.scentree.co/en/Helional%C2%AE.html"
+   ],
+   [
+    "The Good Scents Company (trade database): ocean propanal, quoting perfumer Arcadi Boix Camps",
+    "https://www.thegoodscentscompany.com/data/rw1007732.html"
+   ],
+   [
+    "Wetzel et al. (1999), Specificity and sensitivity of a human olfactory receptor, Journal of Neuroscience 19(17)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6782526/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/helional.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-(1,3-benzodioxol-5-yl)-2-methylpropanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "seaweed",
   "t": "Seaweed",
   "lat": "الأعشاب البحرية",
@@ -536,6 +566,44 @@
    "cr": "",
    "crl": "",
    "sci": "2,6-dimethyloct-7-en-2-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "florol",
+  "t": "Florol",
+  "lat": "الفلورول",
+  "d": "A synthetic that smells of soft, clean flowers, like lily of the valley. Researchers report it in J’adore, and it is in hundreds of air fresheners.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Florol",
+    "https://www.scentree.co/en/Florol%C2%AE.html"
+   ],
+   [
+    "dsm-firmenich (maker): FLOROL, 966458",
+    "https://studio.dsm-firmenich.com/product/florolr-pe-966458"
+   ],
+   [
+    "Coulomb (Firmenich, 2018), Beyond Muguet, Perfumer & Flavorist",
+    "https://www.perfumerflavorist.com/fragrance/ingredients/article/21856705/beyond-muguet"
+   ],
+   [
+    "Jaśkowska, Chorabik and Majka, Efficient Methods for Synthesis of Florol and its Derivatives (Cracow University of Technology)",
+    "https://core.ac.uk/download/229220472.pdf"
+   ],
+   [
+    "US Environmental Protection Agency, ChemExpo: 63500-71-0",
+    "https://comptox.epa.gov/chemexpo/chemical/DTXSID2052318/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/florol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-methyl-2-(2-methylpropyl)oxan-4-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -2274,6 +2342,66 @@
    "cr": "",
    "crl": "",
    "sci": "3,7-dimethylocta-1,6-dien-3-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tetrahydrolinalool",
+  "t": "Tetrahydrolinalool",
+  "lat": "التتراهيدرو لينالول",
+  "d": "A synthetic with a soft floral smell that stays stable where linalool may not.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Tetrahydrolinalool",
+    "https://www.scentree.co/en/Tetrahydrolinalool.html"
+   ],
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 2913, 2918 and 2920",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "US patent 4,113,645 (DeSimone, Polak’s Frutal Works, 1978): bleach compositions containing perfume oils",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4113645"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tetrahydrolinalool.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-dimethyloctan-3-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ethyl-linalool",
+  "t": "Ethyl linalool",
+  "lat": "الإيثيل لينالول",
+  "d": "A single chemical that smells of fresh flowers with bergamot, sweeter than linalool. It goes into floral perfumes and fabric softeners.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Ethyl linalool",
+    "https://www.scentree.co/en/Ethyl_linalool.html"
+   ],
+   [
+    "Givaudan (a maker): Ethyl Linalool",
+    "https://www.givaudan.com/fragrance-beauty/eindex/ethyl-linalool"
+   ],
+   [
+    "Arcadi Boix Camps, Perfumer & Flavorist, 1999: Perfumery, Techniques in Evolution IV",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.9901.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ethyl-linalool.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3,7-dimethylnona-1,6-dien-3-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -4571,6 +4699,36 @@
    "sci": "Pseudevernia furfuracea",
    "part": "The lichen",
    "origin": "France and Morocco",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "evernyl",
+  "t": "Evernyl",
+  "lat": "الإيفرنيل",
+  "d": "A white powder that smells of the forest floor, and the key compound in the smell of oakmoss.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Evernyl",
+    "https://www.scentree.co/en/Evernyl%C2%AE.html"
+   ],
+   [
+    "Zviely (2011), Methyl 2,4-dihydroxy-3,6-dimethylbenzoate, Perfumer & Flavorist 36",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2010/12/pf.PF_36_01_054_04.pdf"
+   ],
+   [
+    "Joulain and Tabacchi (2009), Lichen extracts in perfumery, part 1: oakmoss, Flavour and Fragrance Journal",
+    "https://libra.unine.ch/bitstreams/2ab5aaf3-0936-4005-8b9e-c3f9d8e7938a/download"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/evernyl.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "methyl 2,4-dihydroxy-3,6-dimethylbenzoate",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
