@@ -5706,6 +5706,107 @@
    "kind": "molecule",
    "alt": "bourgeonal burgeonal bourgenal burgenal bourjeonal isolilial lilional liliphenal langeonal ligeonal 18127-01-0 butylphenyl propanal tert-butyl dihydrocinnamaldehyde lily of the valley muguet بورجونال البورجونال بورجيونال بورجينال بورغونال برجونال زنبق الوادي ريحة زنبق الوادي",
    "film": []
+  },
+  "cyclamen-aldehyde": {
+   "fam": [
+    "floral",
+    "green",
+    "marine"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "cyclamen aldehyde cyclamen aldehyd cyclaman aldehyde aldehyde cyclamen aldéhyde cyclamen cyclamal ciclamal cymal cyclosal cyclaviol cyclamen buhurmeryem 103-95-7 ألدهيد السيكلامين الدهيد السيكلامين سيكلامين ألدهيد سيكلامين السيكلامين سيكلمين سايكلامين بخور مريم صابون الراعي",
+   "film": []
+  },
+  "romandolide": {
+   "fam": [
+    "musk",
+    "fruit"
+   ],
+   "role": [
+    "base",
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "romandolide romandolid romandolyde musk methyl propionate ecomusk r romide alicyclic musk linear musk 236391-76-7 الروماندوليد روماندوليد روماندولايد الروماندولايد رومندوليد روماندوليد مسك التوت مسك مصنع",
+   "film": []
+  },
+  "exaltolide": {
+   "fam": [
+    "musk"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "exaltolide exaltolid exaltolide total exaltex pentadecanolide pentadecalactone omega-pentadecalactone 15-pentadecanolide cyclopentadecanolide oxacyclohexadecan-2-one 16-oxacyclohexadecan-1-one thibetolide pentalide macrolide muskalactone muscolactone hexaltolide angelica lactone 106-02-5 الإكسالتوليد اكسالتوليد إكسالتوليد إكزالتوليد اكزالتوليد",
+   "film": []
+  },
+  "ambrettolide": {
+   "fam": [
+    "musk",
+    "fruit"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ambrettolide ambretolide ambrettolid ambretollide isoambrettolide iso-ambrettolide iso ambrettolide ambrettozone lanbrettolide moschus lactone scentolide oxacycloheptadec-10-en-2-one hexadec-9-en-1,16-lactone 28645-51-4 7779-50-2 الأمبريتوليد أمبريتوليد امبريتوليد أمبرتوليد امبرتوليد الأمبريتولايد أمبريتولايد امبريتولايد أيزو أمبريتوليد ايزو امبريتوليد",
+   "film": []
+  },
+  "polysantol": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "polysantol polysantal polysantole poly santol polisantol mysantol santol pentenol aquisantol lansantol megasantol nirvanol supersantol trimethyl cyclopentenyl dimethyl isopentenol 107898-54-4 firmenich 974656 synthetic sandalwood sandalwood البوليسانتول بوليسانتول بولي سانتول البولي سانتول بوليسنتول بوليصانتول ميسانتول ميغاسانتول سانتول بينتينول صندل صناعي صندل مصنع بديل الصندل ريحة الصندل",
+   "film": []
   }
  }
 }

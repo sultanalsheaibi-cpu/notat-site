@@ -1,0 +1,99 @@
+{
+ "id": "ambrettolide",
+ "src": [
+  [
+   "Givaudan (maker): Ambrettolide",
+   "https://www.givaudan.com/fragrance-beauty/eindex/ambrettolide"
+  ],
+  [
+   "Première Peau (perfume house): Ambrettolide",
+   "https://premierepeau.com/pages/glossary-terms/ambrettolide"
+  ],
+  [
+   "Perfumer & Flavorist (2009): perfumers Annie Buzantian and Harry Frémont on Helvetolide",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/09/pf.PF_34_10_022_03.pdf"
+  ],
+  [
+   "Vigon (seller): Ambrettolide, item 500860",
+   "https://www.vigon.com/product/ambrettolide/"
+  ],
+  [
+   "PubChem compound 11851224 (NCBI record)",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pccompound&id=11851224,5355293,94396,5365703&retmode=json"
+  ],
+  [
+   "ScenTree (perfumery database): Ambrettolide",
+   "https://www.scentree.co/en/Ambrettolide.html"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA, 52nd Amendment end of consultation letter, 31 August 2026",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: compound 94396, company reports to ECHA",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/94396/JSON?heading=GHS+Classification"
+  ]
+ ],
+ "form": [
+  "المادة المصنّعة نفسها: سائل بدون لون",
+  "The synthetic material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "يثبت كثير: شهر على ورقة الشم حسب Givaudan. [1] ودار Première Peau تكتفي بـ«أكثر من 248 ساعة»، يعني 10 أيام على الأقل، وهذا ما يناقض كلام الشهر. [2] الرقمين عن المادة لحالها، مو عن عطر على جلدك.",
+  "Very long: a month on a smelling strip, says Givaudan. [1] Première Peau says only “more than 248 hours”, at least 10 days, which does not contradict the month. [2] Both are for the material alone, not for a perfume on your skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الأمبريتوليد",
+    "Ambrettolide"
+   ],
+   "f": "C16H28O2",
+   "smiles": "C1CCC/C=C/CCCCCCOC(=O)CCC1",
+   "d": [
+    "مسك دافي وقوي، فيه فاكهة وشي من ريحة بذور حب المسك، حسب شركة Givaudan اللي تصنعه. [1] في البداية تبان الكمثرى والليتشي، وبعد ساعات يطلع ورد خفيف مع جانب شمعي، وبعد أيام يبقى مسك ناعم وفيه خشب، على وصف دار العطور Première Peau. [2] ولمسة الكمثرى ذكرها كذلك صانع العطور هاري فريمونت. [3]",
+    "A warm, powerful musk with fruit and something of ambrette seed, says its maker Givaudan. [1] Pear and litchi show first, a light rose with a waxy side after some hours, and after days a soft musk with wood, as the perfume house Première Peau describes it. [2] The perfumer Harry Frémont mentions the pear touch too. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 155.9,201.6 L 189.8,199.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 189.8,199.5 L 220.7,185.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 220.7,185.4 L 244.4,161.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 244.4,161.0 L 245.5,127.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 245.5,127.0 L 258.7,95.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 250.5,128.1 L 263.4,97.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 258.7,95.7 L 247.4,63.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 247.4,63.7 L 225.4,37.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 225.4,37.9 L 195.4,21.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 195.4,21.8 L 161.7,17.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 161.7,17.6 L 128.8,25.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 128.8,25.9 L 101.0,45.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 101.0,45.5 L 86.2,67.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 80.9,79.9 L 75.0,107.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 75.5,104.4 L 46.6,103.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-14' d='M 75.4,109.5 L 46.5,108.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-15' d='M 75.0,107.0 L 80.2,140.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-15 atom-16' d='M 80.2,140.5 L 97.1,170.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-16 atom-17' d='M 97.1,170.0 L 123.6,191.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-17 atom-0' d='M 123.6,191.3 L 155.9,201.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 157.6,201.5 L 155.9,201.6 L 154.3,201.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 188.2,199.6 L 189.8,199.5 L 191.4,198.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 219.2,186.1 L 220.7,185.4 L 221.9,184.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 243.2,162.2 L 244.4,161.0 L 244.4,159.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 245.4,128.7 L 245.5,127.0 L 246.1,125.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 258.1,97.3 L 258.7,95.7 L 258.2,94.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.0,65.3 L 247.4,63.7 L 246.3,62.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 226.5,39.2 L 225.4,37.9 L 223.9,37.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 196.9,22.6 L 195.4,21.8 L 193.8,21.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.4,17.8 L 161.7,17.6 L 160.1,18.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 130.4,25.5 L 128.8,25.9 L 127.4,26.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 102.4,44.5 L 101.0,45.5 L 100.3,46.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 75.3,105.6 L 75.0,107.0 L 75.2,108.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 79.9,138.9 L 80.2,140.5 L 81.0,142.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.3,168.5 L 97.1,170.0 L 98.4,171.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 122.3,190.2 L 123.6,191.3 L 125.2,191.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-12' d='M 77.8 73.8\nQ 77.8 71.5, 79.0 70.2\nQ 80.1 68.9, 82.3 68.9\nQ 84.4 68.9, 85.5 70.2\nQ 86.7 71.5, 86.7 73.8\nQ 86.7 76.1, 85.5 77.5\nQ 84.4 78.8, 82.3 78.8\nQ 80.1 78.8, 79.0 77.5\nQ 77.8 76.2, 77.8 73.8\nM 82.3 77.7\nQ 83.7 77.7, 84.5 76.7\nQ 85.3 75.7, 85.3 73.8\nQ 85.3 71.9, 84.5 71.0\nQ 83.7 70.0, 82.3 70.0\nQ 80.8 70.0, 80.0 71.0\nQ 79.2 71.9, 79.2 73.8\nQ 79.2 75.8, 80.0 76.7\nQ 80.8 77.7, 82.3 77.7\n' fill='currentColor'/>\n<path class='atom-14' d='M 36.6 105.9\nQ 36.6 103.6, 37.7 102.3\nQ 38.9 101.0, 41.0 101.0\nQ 43.1 101.0, 44.3 102.3\nQ 45.4 103.6, 45.4 105.9\nQ 45.4 108.3, 44.3 109.6\nQ 43.1 110.9, 41.0 110.9\nQ 38.9 110.9, 37.7 109.6\nQ 36.6 108.3, 36.6 105.9\nM 41.0 109.8\nQ 42.5 109.8, 43.3 108.8\nQ 44.1 107.8, 44.1 105.9\nQ 44.1 104.0, 43.3 103.1\nQ 42.5 102.1, 41.0 102.1\nQ 39.5 102.1, 38.7 103.1\nQ 38.0 104.0, 38.0 105.9\nQ 38.0 107.9, 38.7 108.8\nQ 39.5 109.8, 41.0 109.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجزيء حلقة وحدة من 17 ذرة. واللي ينباع ممكن يكون خليط من شكلين متقاربين، [6] والرسمة تبيّن واحد منهم من سجله في PubChem. [5]",
+  "The molecule is a single ring of 17 atoms. What is sold can be a mixture of two close forms; [6] the drawing shows one of them from its PubChem record. [5]"
+ ],
+ "price": {
+  "fig": "$920",
+  "unit": [
+   "للكيلو، إذا شريت عبوة كيلو وحدة",
+   "per kilo, for a single 1 kg pack"
+  ],
+  "basis": [
+   "هذا السعر المعلن عند المورّد الأمريكي Vigon، وما ذكروا الضريبة. وفي عبوة الـ25 كيلو ينزل الكيلو إلى 679 دولار. [4]",
+   "This is the list price at the American supplier Vigon, which does not mention tax. In the 25 kg pack a kilo drops to $679. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالسطور تخص العطور ومستحضرات التجميل: ما لقينا الأمبريتوليد في قوائم الممنوع والمقيّد الأوروبية ولا السعودية، غير صفحتين من القائمة السعودية ما فتحت معنا، [9] [10] [11] وموقع ScenTree ما يعدّه من مواد الحساسية اللي ينظّمها القانون. [6] والتحذير اللي لقيناه عن الموية: البائع Vigon يقول إن المادة المركّزة، قبل ما تتخفف في العطر، تسمّم الكائنات اللي تعيش في الموية وضررها يقعد مدة طويلة. [4]\nIFRA: ما لقينا له معيار في التعديل 51، [7] ولا اسمه ولا رقمه في رسالة التعديل 52 (31 أغسطس 2026). [8]\nالسعودية: بحثنا بالاسم وبالأرقام 28645-51-4 و7779-50-2 و123-69-3 في قوائم هيئة الغذاء والدواء حسب قراءتها يوم 22 ديسمبر 2026، وما لقيناه، بس فيه صفحتين من قائمة المحظور ما فتحت معنا. [10] [11]\nأوروبا: بحثنا بالاسم وبنفس الأرقام في النص الموحّد بتاريخ 1 مايو 2026، وما لقيناه. [9]\nالتصنيف: 96.9٪ من بلاغات الشركات للوكالة الأوروبية للمواد الكيميائية (ECHA) تقول إن المادة ما ينطبق عليها أي تصنيف خطر. [12] بس البائع Vigon يصنفها خطرة على الموية، فالمصنّع يرجع لنشرة السلامة اللي مع مادته. [4]\nCITES: ما تنطبق عليها، لأنها مادة مصنّعة.",
+  "These lines concern perfume and cosmetics: we did not find ambrettolide in the European or Saudi lists of prohibited and restricted substances, apart from two pages of the Saudi list that would not open, [9] [10] [11] and the site ScenTree does not count it among the regulated allergens. [6] The warning we did find is about water: the seller Vigon says the concentrated material, before it is diluted in a perfume, is toxic to life in water, with long lasting effects. [4]\nIFRA: we found no standard for it in the 51st Amendment, [7] nor its name or number in the 52nd Amendment letter (31 August 2026). [8]\nSaudi Arabia: we searched the Food and Drug Authority lists, as read on 22 December 2026, by name and by the numbers 28645-51-4, 7779-50-2 and 123-69-3, and did not find it; two pages of the prohibited list would not open. [10] [11]\nEurope: we searched the consolidated text of 1 May 2026 by name and the same numbers and did not find it. [9]\nClassification: 96.9% of company reports to the European Chemicals Agency (ECHA) say the material meets no hazard class. [12] The seller Vigon, though, classes it as hazardous to water life, so makers should check the safety sheet that comes with their material. [4]\nCITES: does not apply, because it is a synthetic material."
+ ]
+}
