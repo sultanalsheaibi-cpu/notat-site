@@ -41,7 +41,7 @@
    "bas_saud"
   ],
   "near": [
-   "ادعك ورقة ريحان وشم اصبعك: دوّر على البهار الحلو واللمسة الخضراء.",
+   "ادعك ورقة ريحان وشم اصبعك: دوّر على التوابل الحلوة واللمسة الخضراء.",
    "Rub a basil leaf and smell your finger: look for the sweet spice and the green touch.",
    "bas_arc"
   ],
@@ -571,7 +571,7 @@
    {
     "id": "lavender",
     "why": [
-     "دار العطور dsm-firmenich تقول إنه يركب مع اللافندر والبهارات والحمضيات الثانية.",
+     "دار العطور dsm-firmenich تقول إنه يركب مع اللافندر والتوابل والحمضيات الثانية.",
      "The perfume house dsm-firmenich says it blends well with lavender, spices and other citrus."
     ],
     "key": "ora_dsm"
@@ -1736,7 +1736,7 @@
     "cly_giv"
    ],
    [
-    "أبدأ عشب منعش، وبعد ساعات أصير شاي وبهار",
+    "أبدأ عشب منعش، وبعد ساعات أصير شاي وتوابل",
     "I start as fresh herbs, and hours later I am tea and spice",
     "cly_pp"
    ]
@@ -2289,7 +2289,7 @@
    "clo_kam"
   ],
   "myth": [
-   "تحسب القرنفل البهار من ورد القرنفل (الكارنيشن)؟ لا، البهار برعم شجرة استوائية، والورد نبتة ثانية. بس يتشابهون في الريحة أحيانًا.",
+   "تحسب القرنفل التابل من ورد القرنفل (الكارنيشن)؟ لا، التابل برعم شجرة استوائية، والورد نبتة ثانية. بس يتشابهون في الريحة أحيانًا.",
    "Think the spice comes from the carnation, which shares its Arabic name? No: one is a tropical tree's bud, the other a garden flower. They do sometimes smell alike.",
    "clo_car"
   ],
@@ -2401,7 +2401,7 @@
     "nut_arc"
    ],
    [
-    "يلفّني غلاف قرمزي، وهو بهار لحاله",
+    "يلفّني غلاف قرمزي، وهو تابل لحاله",
     "I wear a crimson wrapping that is a spice of its own",
     "nut_pha"
    ]
@@ -2419,7 +2419,7 @@
  },
  "pink-pepper": {
   "hook": [
-   "الحب الوردي اللي ما يصلح للبيع كبهار ما يضيع: ممكن يصير مستخلص للعطور.",
+   "الحب الوردي اللي ما يصلح للبيع كتابل ما يضيع: ممكن يصير مستخلص للعطور.",
    "Pink berries that miss the food grade are not wasted: they can become a perfume extract.",
    "pin_dsm"
   ],
@@ -2556,7 +2556,7 @@
    "cor_doc"
   ],
   "near": [
-   "اهرس حبة كزبرة ناشفة قبل ما تدخل بهار الكبسة وشمّها: فيها ريحة زهور ما تتوقعها.",
+   "اهرس حبة كزبرة ناشفة قبل ما تدخل توابل الكبسة وشمّها: فيها ريحة زهور ما تتوقعها.",
    "Crush a dried coriander seed before it joins the kabsa spices and smell it: there are flowers you would not expect.",
    "cor_jjs"
   ],
@@ -2572,7 +2572,7 @@
     "cor_ph"
    ],
    [
-    "دار عطور قالت عني: بهار، بس بارد",
+    "دار عطور قالت عني: توابل، بس باردة",
     "A perfume house said of me: a spice, but cool",
     "cor_dsd"
    ],
@@ -3492,7 +3492,7 @@
    {
     "id": "vetiver",
     "why": [
-     "موقع ScenTree يقول إن السيبريول يعطي النوتات الخشبية مثل الفيتيفر لمسة بهار.",
+     "موقع ScenTree يقول إن السيبريول يعطي النوتات الخشبية مثل الفيتيفر لمسة توابل.",
      "ScenTree says cypriol brings a spicy effect to woody notes such as vetiver."
     ],
     "key": "cyp_sc"
@@ -3621,7 +3621,7 @@
   ],
   "clues": [
    [
-    "تبدأ ريحتي حادة، وبعدها زهر وبهار",
+    "تبدأ ريحتي حادة، وبعدها زهر وتوابل",
     "I open harsh, then turn to flowers and spice",
     "sty_arco"
    ],
@@ -3673,7 +3673,7 @@
   ],
   "clues": [
    [
-    "حطّني كولومبوس في رسالته مع الذهب والبهارات",
+    "حطّني كولومبوس في رسالته مع الذهب والتوابل",
     "Columbus put me in his letter beside gold and spices",
     "mas_pha"
    ],
@@ -4721,7 +4721,7 @@
    "eug_sp"
   ],
   "near": [
-   "حبة قرنفل من علبة البهارات: اكسرها وشمها، أكثر ريحتها أوجينول.",
+   "حبة قرنفل من علبة التوابل: اكسرها وشمها، أكثر ريحتها أوجينول.",
    "A clove from the spice tin: break it and smell. Most of its scent is eugenol.",
    "eug_st"
   ],
@@ -4751,7 +4751,7 @@
    {
     "id": "rose",
     "why": [
-     "موقع ScenTree يقول إنه يدخل في نوتات الورد، ويعطي الزهور لمسة بهار وفانيلا",
+     "موقع ScenTree يقول إنه يدخل في نوتات الورد، ويعطي الزهور لمسة توابل وفانيلا",
      "ScenTree says it is used in rose notes and gives flowers a touch of spice and vanilla"
     ],
     "key": "eug_st"
@@ -4795,7 +4795,7 @@
    {
     "id": "eugenol",
     "why": [
-     "موقع ScenTree يقول إنهم كثير ينحطون مع بعض، في نوتات الكارنيشن والبهارات",
+     "موقع ScenTree يقول إنهم كثير ينحطون مع بعض، في نوتات الكارنيشن والتوابل",
      "ScenTree says the two are often used together, in carnation and spicy notes"
     ],
     "key": "isoeugenol__iso_st"
@@ -4865,7 +4865,7 @@
     "cal_nc"
    ],
    [
-    "اسمي من بهار، وريحتي بلسم وعسل ولمحة هياسنت",
+    "اسمي من تابل، وريحتي بلسم وعسل ولمحة هياسنت",
     "Named after a spice, I smell of balsam, honey and a hint of hyacinth",
     "cal_wr"
    ]
@@ -5088,7 +5088,7 @@
    "cna_iff"
   ],
   "near": [
-   "مر على محل الورد وقرّب من القرنفل: إذا لقيته فاكهي مو بهاري، فأغلب اللي ينباع في اليابان كذلك.",
+   "مر على محل الورد وقرّب من القرنفل: إذا لقيته فاكهي مو تابلي، فأغلب اللي ينباع في اليابان كذلك.",
    "At the flower shop, lean in to a carnation: if it is fruity rather than spicy, so are most cut varieties in Japan.",
    "cna_jt"
   ],
@@ -5109,7 +5109,7 @@
     "cna_jn"
    ],
    [
-    "زهرة اسمي على اسم بهار تحطه في شايك",
+    "زهرة اسمي على اسم تابل تحطه في شايك",
     "A flower that shares its name with a spice you put in tea",
     "cna_dw"
    ]
@@ -5210,7 +5210,7 @@
    {
     "id": "clove",
     "why": [
-     "أركتاندر ذكر زيت القرنفل بالاسم بين البهارات اللي تناسبه.",
+     "أركتاندر ذكر زيت القرنفل بالاسم بين التوابل اللي تناسبه.",
      "Arctander names clove oil among the spices that suit it."
     ],
     "key": "spl_arc"
@@ -5295,7 +5295,7 @@
   ],
   "clues": [
    [
-    "ريحتي كافور حلو فيه حدّة، وتحته بهار دافي",
+    "ريحتي كافور حلو فيه حدّة، وتحته توابل دافية",
     "I am sharp, sweet camphor with warm spice beneath",
     "hys_arc"
    ],
@@ -5387,7 +5387,7 @@
     "myr_cav"
    ],
    [
-    "أبدأ كافور وبهار، ومعي حلاوة أعشاب",
+    "أبدأ كافور وتوابل، ومعي حلاوة أعشاب",
     "I am camphor and spice, with a herbal sweetness",
     "myr_arc"
    ],
@@ -5423,7 +5423,7 @@
    "bay_verr"
   ],
   "near": [
-   "شم حبة قرنفل من درج البهارات: ريحة زيت الباي قريبة منها.",
+   "شم حبة قرنفل من درج التوابل: ريحة زيت الباي قريبة منها.",
    "Smell a clove from the spice drawer: bay oil smells close to it.",
    "bay_fw"
   ],
@@ -5472,7 +5472,7 @@
    "als_ats"
   ],
   "myth": [
-   "تحسب البهار الحلو خلطة بهارات؟ لا، حبة وحدة من شجرة وحدة، ريحتها تجمع القرفة وجوزة الطيب والقرنفل والفلفل.",
+   "تحسب البهار الحلو خلطة توابل؟ لا، حبة وحدة من شجرة وحدة، ريحتها تجمع القرفة وجوزة الطيب والقرنفل والفلفل.",
    "Think allspice is a blend? No, it is one berry from one tree, with cinnamon, nutmeg, clove and pepper in its smell.",
    "als_giv"
   ],
@@ -5571,7 +5571,7 @@
    "stn_eykman"
   ],
   "near": [
-   "علبة البهارات في مطبخكم: اكسر ذراع من النجمة وافركها، الزيت في خشبها.",
+   "علبة التوابل في مطبخكم: اكسر ذراع من النجمة وافركها، الزيت في خشبها.",
    "The spice jar in your kitchen: snap an arm off the star and rub it. The oil is in its wood.",
    "stn_katzer"
   ],
@@ -6452,7 +6452,7 @@
    "cel_gbif"
   ],
   "near": [
-   "اشتر بذور كرفس من محل البهارات، واسحق شوي منها وشمها.",
+   "اشتر بذور كرفس من محل التوابل، واسحق شوي منها وشمها.",
    "Buy celery seeds from a spice shop, crush a few and smell them.",
    "cel_eit"
   ],
@@ -6512,7 +6512,7 @@
     "car_boe"
    ],
    [
-    "عطّرت صابون الإنجليز، ومكاني عندكم رف البهارات",
+    "عطّرت صابون الإنجليز، ومكاني عندكم رف التوابل",
     "I scented English soap, yet you keep me with the spices",
     "car_pie"
    ],
@@ -8151,7 +8151,7 @@
    "mac_pha"
   ],
   "near": [
-   "دوّر في محل البهارات الهندية عن كيس مكتوب عليه Javitri. هذي هي البسباسة.",
+   "دوّر في محل التوابل الهندية عن كيس مكتوب عليه Javitri. هذي هي البسباسة.",
    "Look in an Indian spice shop for a packet marked Javitri. That is mace.",
    "mac_kat"
   ],
@@ -8167,7 +8167,7 @@
     "mac_pha"
    ],
    [
-    "ريحتي حلوة وبهارية، وفيها فلفل وخشب",
+    "ريحتي حلوة وتابلية، وفيها فلفل وخشب",
     "I smell sweet and spicy, with pepper and wood",
     "mac_tg"
    ],
@@ -8191,7 +8191,7 @@
    "tur_ims"
   ],
   "myth": [
-   "تحسب «كركم» في المعاجم العربية القديمة هو البهار؟ «العين» و«الصحاح» يشرحونه بالزعفران.",
+   "تحسب «كركم» في المعاجم العربية القديمة هو التابل؟ «العين» و«الصحاح» يشرحونه بالزعفران.",
    "Think kurkum in old Arabic dictionaries means the spice? Al-Ayn and al-Sihah explain it as saffron.",
    "tur_krk"
   ],
@@ -8238,7 +8238,7 @@
    "wj_arc"
   ],
   "near": [
-   "افتح علبة حليب بودرة وشمها. زيت الوج الزين فيه شي منها، ومعه خشب وبهار.",
+   "افتح علبة حليب بودرة وشمها. زيت الوج الزين فيه شي منها، ومعه خشب وتوابل.",
    "Open a tin of powdered milk and smell it. Good calamus oil has something of it, with wood and spice.",
    "wj_arc"
   ],
@@ -11335,7 +11335,7 @@
   ],
   "clues": [
    [
-    "قبلي كان فيه سائل أصفر ريحته بهار",
+    "قبلي كان فيه سائل أصفر ريحته توابل",
     "Before me came a yellow liquid that smelled of spice",
     "cya_pat"
    ],

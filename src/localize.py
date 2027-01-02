@@ -31,7 +31,7 @@ for l in TM:
         if a and len(a) == len(b) and all(re.fullmatch(ED, x) or re.sub(r'\D', '', x) == re.sub(r'\D', '', y) for x, y in zip(a, b)):
             MASK.setdefault((l, re.sub(ED + '|(?<!<)(?<!/)' + NUM + '(?!>)', '#', k)), re.sub(LD + '|(?<!<)(?<!/)' + NUM + '(?!>)', '#', v))
 miss = {}
-NOMIRROR = {'blend.html', 'taste.html'}  # Arabic and English only: they read the visitor's own words, which the script knows in these two languages
+NOMIRROR = {'blend.html', 'taste.html'}  # blend.html has its own four-language builder (blend_arc.py); taste.html: Arabic and English only: they read the visitor's own words, which the script knows in these two languages
 JS = ['No results', 'Try a shorter word, or the ingredient name alone.', 'Search could not load. Check your connection and try again.', 'Search Notat', 'Search: oud, film, podcast…', 'Close', 'Show ', 'Try a shorter word, or clear the filters.',
       'Remove filter ', 'You got: ', '. What is it?', 'Right! ', 'It is ', 'Read about it', 'Another one', 'Notat pages', 'result', 'results', 'entries', 'No lexicon page yet. Find it in <a href="blend.html">Compose your perfume</a>: ']  # texts written by assets/search.js
 def look(l, k, where, soft=False):
@@ -140,7 +140,7 @@ def page(l, k, h):
     def form(m):
         T = json.loads(m[1]); return ',T=' + json.dumps({a: look(l, b, k + ' (form)') or b for a, b in T.items()}, ensure_ascii=False) + ';'
     h = re.sub(r',T=(\{"bad":.*?\});', form, h)
-    h = re.sub(r'href="(?:\.\./)*(blend|taste)\.html', r'href="/en/\1.html', h)
+    h = re.sub(r'href="(?:\.\./)*(taste)\.html', r'href="/en/\1.html', h)
     h = re.sub(r'(\sdata-l=")([^"]*)"', lambda m: m[1] + esc(look(l, norm(m[2]), k) or m[2]) + '"', h)
     def game(m):
         G = json.loads(m[2]); [x.__setitem__(i, look(l, x[i], k + ' (game)') or x[i]) for x in G for i in (1, 3)]; return m[1] + json.dumps(G, ensure_ascii=False) + m[3]
@@ -152,7 +152,7 @@ def page(l, k, h):
     if 'data-search' in h:
         ns = {}
         for x in JS:
-            v = look(l, norm(x), 'assets/search.js') or x.strip(); ns[x] = (v.replace('href="blend.html"', 'href="/en/blend.html"') + (' ' if x.endswith(' ') else ''))
+            v = look(l, norm(x), 'assets/search.js') or x.strip(); ns[x] = (v + (' ' if x.endswith(' ') else ''))
         h = h.replace('<script defer src="/assets/search.js', '<script type="application/json" id="nsi">' + json.dumps(ns, ensure_ascii=False).replace('</', '<\\/') + '</script><script defer src="/assets/search.js', 1)
     if 'data-q=' in h and 'ldc' not in h:  # search: any case, with or without accents
         def row(m): return m[1] + esc(' ' + fold(norm(re.sub(r'<[^>]+>', ' ', m[3])))) + m[2] + m[3]
@@ -212,6 +212,8 @@ if todo:
     print('WAITING FOR THE SECOND REVIEWER', len(todo), 'see src/i18n/to_review.json'); sys.exit(4)
 if os.path.exists(TR): os.remove(TR)
 for p, h in out.items(): wr(p, h)
+import subprocess; subprocess.run([sys.executable, f'{R}/src/blend_arc.py', R], check=True)  # «ركّب عطرك», written after the lexicon pages it reads
+for l in ('fr', 'es'): out[f'{l}/blend.html'] = rd(f'{l}/blend.html')
 for l in ('fr', 'es'):  # a page removed from English goes from the mirrors too
     for p in glob.glob(f'{R}/{l}/**/*.html', recursive=True):
         if os.path.relpath(p, R) not in out: os.remove(p)
