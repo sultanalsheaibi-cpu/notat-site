@@ -1,0 +1,94 @@
+{
+ "id": "manzanate",
+ "src": [
+  [
+   "The Good Scents Company (materials database): manzanate",
+   "https://www.thegoodscentscompany.com/data/rw1006801.html"
+  ],
+  [
+   "ScenTree (perfumery database): Manzanate",
+   "https://www.scentree.co/en/Manzanate%C2%AE.html"
+  ],
+  [
+   "Fraterworks (seller): Manzanate",
+   "https://fraterworks.com/products/manzanate"
+  ],
+  [
+   "PCW (French seller): Manzanate",
+   "https://directpcw.com/en/products/man-2"
+  ],
+  [
+   "PubChem: hazard notifications by companies to ECHA for ethyl 2-methylpentanoate",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/62902/JSON?heading=GHS+Classification"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة الصافية نفسها: سائل بدون لون",
+  "The pure material itself: a colourless liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "على ورقة الشم، وهي صافية: أكثر من 4 ساعات حسب موقع Good Scents، [1] وأكثر من 90 ساعة حسب متجر Fraterworks. [3] الرقمين بعيدين عن بعض، والموقعين ما يشرحون كيف قاسوا. وفي العطر هي من مواد الافتتاحية، يعني ريحتها تبان في البداية. [2]",
+  "Pure, on a smelling strip: more than 4 hours says the Good Scents site, [1] more than 90 hours says the shop Fraterworks. [3] The two figures are far apart, and neither explains how it measured. In a perfume it belongs to the opening, so it shows at the start. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "المانزانات",
+    "Manzanate"
+   ],
+   "f": "C8H16O2",
+   "smiles": "CCCC(C)C(=O)OCC",
+   "d": [
+    "ريحتها فاكهة خضرا منعشة: قشرة تفاح، وشمّام، وأناناس، ولمسة تشبه الشمع. [1] وGivaudan تقول إن فيها شي يذكّر بالتفاح المعصور (cider). [1] وقليل منها يعطي العطر لمسة خضرا وريحة تشبه المعدن. [2]",
+    "Fresh green fruit: apple skin, melon and pineapple, with a waxy touch. [1] Givaudan finds something of apple cider in it. [1] A little gives a perfume a green, slightly metallic edge. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,64.7 L 68.2,75.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 68.2,75.3 L 81.1,118.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 81.1,118.8 L 125.3,129.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 125.3,129.3 L 138.2,172.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-3 atom-5' d='M 125.3,129.3 L 156.5,96.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 160.3,97.3 L 149.2,60.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 153.8,99.2 L 142.7,62.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 156.5,96.4 L 193.2,105.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 208.0,99.1 L 231.8,73.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 231.8,73.9 L 276.0,84.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 65.9,74.7 L 68.2,75.3 L 68.8,77.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 80.5,116.6 L 81.1,118.8 L 83.3,119.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 154.9,98.0 L 156.5,96.4 L 158.3,96.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 230.7,75.2 L 231.8,73.9 L 234.1,74.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-6' d='M 137.6 52.9\nQ 137.6 49.8, 139.2 48.1\nQ 140.7 46.4, 143.5 46.4\nQ 146.4 46.4, 147.9 48.1\nQ 149.4 49.8, 149.4 52.9\nQ 149.4 56.0, 147.9 57.8\nQ 146.3 59.6, 143.5 59.6\nQ 140.7 59.6, 139.2 57.8\nQ 137.6 56.0, 137.6 52.9\nM 143.5 58.1\nQ 145.5 58.1, 146.5 56.8\nQ 147.6 55.5, 147.6 52.9\nQ 147.6 50.4, 146.5 49.1\nQ 145.5 47.8, 143.5 47.8\nQ 141.6 47.8, 140.5 49.1\nQ 139.4 50.3, 139.4 52.9\nQ 139.4 55.5, 140.5 56.8\nQ 141.6 58.1, 143.5 58.1\n' fill='currentColor'/>\n<path class='atom-7' d='M 194.7 106.9\nQ 194.7 103.9, 196.3 102.1\nQ 197.8 100.4, 200.6 100.4\nQ 203.5 100.4, 205.0 102.1\nQ 206.5 103.9, 206.5 106.9\nQ 206.5 110.1, 205.0 111.9\nQ 203.4 113.6, 200.6 113.6\nQ 197.8 113.6, 196.3 111.9\nQ 194.7 110.1, 194.7 106.9\nM 200.6 112.2\nQ 202.6 112.2, 203.6 110.9\nQ 204.7 109.5, 204.7 106.9\nQ 204.7 104.4, 203.6 103.2\nQ 202.6 101.9, 200.6 101.9\nQ 198.7 101.9, 197.6 103.1\nQ 196.5 104.4, 196.5 106.9\nQ 196.5 109.5, 197.6 110.9\nQ 198.7 112.2, 200.6 112.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجزيء له شكلين متعاكسين مثل اليد اليمين واليسار، والمادة اللي تنباع خليط من الاثنين. [2]",
+  "The molecule comes in two mirrored forms, like a right hand and a left, and what is sold is a mix of both. [2]"
+ ],
+ "price": {
+  "fig": "€52",
+  "unit": [
+   "للكيلو، سعر معلن",
+   "per kilo, list price"
+  ],
+  "by": [
+   "PCW"
+  ],
+  "basis": [
+   "سعر المادة الصافية، مو العطر. البائع فرنسي، والسعر شامل الضريبة، والمادة مصنوعة في الهند. الموقع يقول إن الطلبات تنشحن في يناير. [4]",
+   "The price of the pure material, not of perfume. The seller is French, tax is included, and the material is made in India. The site says orders ship in January. [4]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالكلام عن المادة الصافية اللي يشتغل فيها صنّاع العطور، مو عن العطر الجاهز. هي سائل يشتعل ومكانها بعيد عن النار، [2] وموقع Good Scents ينقل تحذير قديم إنها تهيّج الجلد. [1] وما لقينا لها منع ولا حد في قوائم IFRA والاتحاد الأوروبي والسعودية اللي راجعناها. [6] [8] [9] [10]\nفي بلاغات الشركات لوكالة المواد الكيميائية الأوروبية: 1861 بلاغ، وتقريبًا كلها كتبت H226، يعني سائل وبخار قابل للاشتعال، وما ذكرت تهيّج الجلد. هذي بلاغات شركات، مو تقييم من الوكالة. [5]\nIFRA هي الجهة الدولية اللي تحط حدود مواد العطور. ما لقينا للمادة معيار في تعديلها رقم 51، [6] ولا ذكر في رسالتها عن التعديل رقم 52، بتاريخ 31 أغسطس 2026. [7]\nوما لقيناها في ملاحق لائحة التجميل الأوروبية، نسخة 1 مايو 2026. [8]\nوما لقيناها في قائمة المواد المقيّدة [9] ولا المحظورة [10] عند هيئة الغذاء والدواء السعودية. راجعنا القائمتين يومي 22 و24 ديسمبر 2026.\nودوّرنا في كل هالقوائم برقم المادة 39255-32-8 وباسمها.",
+  "This is about the pure material perfumers work with, not a finished perfume. It is a flammable liquid, to be kept away from fire, [2] and the Good Scents site carries an old warning that it irritates skin. [1] We found no ban or limit for it in the IFRA, EU and Saudi lists we went through. [6] [8] [9] [10]\nCompany notifications to the European Chemicals Agency: 1861 reports, and almost all give H226, flammable liquid and vapour, and none mentions skin irritation. These are company notifications, not the agency's own assessment. [5]\nIFRA is the international body that sets limits for perfume materials. We found no standard for this material in its 51st Amendment, [6] nor any mention in its letter on the 52nd, dated 31 August 2026. [7]\nWe did not find it in the annexes of the EU cosmetics regulation, version of 1 May 2026. [8]\nWe did not find it on the Saudi Food and Drug Authority's list of restricted substances [9] or of prohibited ones. [10] We went through both lists on 22 and 24 December 2026.\nWe searched all these lists by its number, 39255-32-8, and by name."
+ ]
+}

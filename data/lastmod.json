@@ -208,35 +208,35 @@
 "2026-12-29"
 ],
 "index|ar": [
-"0d1dc667c7c7ce338d9bf43e6ffd5a8b",
-"2027-01-01"
+"1753d2648fbcc22dcabadc13259537f4",
+"2027-01-02"
 ],
 "index|en": [
-"fcdac7abf90425972565276614e800eb",
-"2027-01-01"
+"57b55f47c8c92bb185af935f903538df",
+"2027-01-02"
 ],
 "index|es": [
-"fcb9d09e9b948a6141d3f3e83ce4c653",
-"2027-01-01"
+"3725f5626f1353ad6291cbd9ba842691",
+"2027-01-02"
 ],
 "index|fr": [
-"0da9f07083ce6b2a869513ebb68e095f",
-"2027-01-01"
+"1e21992caea595bc6a2a80acc81a16b3",
+"2027-01-02"
 ],
 "ingredients|ar": [
-"64f0e8e5764593fcbb2069f06ad09e17",
+"08041bc0b8add1a479fab2acb9f45b3b",
 "2027-01-02"
 ],
 "ingredients|en": [
-"800fbca320b53cc31e595650367b2bd4",
+"c92ac7341861fa9bf9671abdf6fa240f",
 "2027-01-02"
 ],
 "ingredients|es": [
-"5a5cb445282bbc8d67d94f9e8d504fc2",
+"11192355f913a736338eaec203630b63",
 "2027-01-02"
 ],
 "ingredients|fr": [
-"42b6e0cb9736947f0e10d1b3279835e6",
+"dd30940839e881dd5894c313fdb8b4b8",
 "2027-01-02"
 ],
 "lexicon/accord|ar": [
@@ -2143,6 +2143,22 @@
 "9f7c1cade3615b9683f8e60f35cba815",
 "2027-01-01"
 ],
+"lexicon/furaneol|ar": [
+"d54739a9006d5d831cf371e6852f8890",
+"2027-01-02"
+],
+"lexicon/furaneol|en": [
+"794d57b4253382bc04e2af55b91676b1",
+"2027-01-02"
+],
+"lexicon/furaneol|es": [
+"458d0ec26ec8d37528eff22d1e530fc2",
+"2027-01-02"
+],
+"lexicon/furaneol|fr": [
+"2720bf0c358f265f75c3d438ce60994f",
+"2027-01-02"
+],
 "lexicon/galaxolide|ar": [
 "85f6f1e02e13255913925dea1759d95d",
 "2027-01-01"
@@ -2510,6 +2526,22 @@
 "lexicon/hydroxycitronellal|fr": [
 "21738dab656abbe1e3a454637e324b35",
 "2027-01-01"
+],
+"lexicon/hyraceum|ar": [
+"8bc0cf5752b4b37a2e8c45e943fb0f26",
+"2027-01-02"
+],
+"lexicon/hyraceum|en": [
+"1b18b7e44bc073fe9101cda75ee3389a",
+"2027-01-02"
+],
+"lexicon/hyraceum|es": [
+"b932ad1564ba80ad1504d7e5e8c6220e",
+"2027-01-02"
+],
+"lexicon/hyraceum|fr": [
+"feafab5012c38bc59a9744c7411eb859",
+"2027-01-02"
 ],
 "lexicon/hyssop|ar": [
 "1f64217fcd57d41717fe3557f5b868aa",
@@ -3055,6 +3087,22 @@
 "e83fc6592027b781dad7fc4c215b2683",
 "2027-01-01"
 ],
+"lexicon/manzanate|ar": [
+"69726d5b7ff6f67924f5bebe534ef43a",
+"2027-01-02"
+],
+"lexicon/manzanate|en": [
+"19a737f8d9874c4aa9a256f4ec2540b1",
+"2027-01-02"
+],
+"lexicon/manzanate|es": [
+"90a3168660a1251529ac2da69e66a0ed",
+"2027-01-02"
+],
+"lexicon/manzanate|fr": [
+"05e4ed6c7aac5c389cb57dc3b223da36",
+"2027-01-02"
+],
 "lexicon/marigold|ar": [
 "dd2c84d4d8d876769f9331ed980c6f29",
 "2027-01-01"
@@ -3118,6 +3166,22 @@
 "lexicon/mate|fr": [
 "71b33e794f92711cc943d5c002e7d44a",
 "2027-01-01"
+],
+"lexicon/melonal|ar": [
+"58f4b963a37bc7315a3abc82cd1e0bab",
+"2027-01-02"
+],
+"lexicon/melonal|en": [
+"dfeac8f0e54a223eac6b0658ae78480a",
+"2027-01-02"
+],
+"lexicon/melonal|es": [
+"efc69a03b9af1077aa94c432d2eada12",
+"2027-01-02"
+],
+"lexicon/melonal|fr": [
+"7391efc9e96f19dd25e7d38f003db298",
+"2027-01-02"
 ],
 "lexicon/menthol|ar": [
 "2cd08cb09c0ce72d39530aadcd20a49f",
@@ -3816,11 +3880,11 @@
 "2027-01-02"
 ],
 "lexicon/raspberry-ketone|es": [
-"eda108749cfc04e164b5c9e35b76a0ed",
+"6b77b491b2533f61f3a615eafb156f33",
 "2027-01-02"
 ],
 "lexicon/raspberry-ketone|fr": [
-"c697688647243b65b423e7bed4028a5c",
+"5614ffdb59dc6bba49e7b9e9528be55a",
 "2027-01-02"
 ],
 "lexicon/romandolide|ar": [
@@ -3837,6 +3901,22 @@
 ],
 "lexicon/romandolide|fr": [
 "d1c93b569ebb2d80f645220424ca2ff3",
+"2027-01-02"
+],
+"lexicon/rosalva|ar": [
+"a662d685da2294805b794edbabc64e5d",
+"2027-01-02"
+],
+"lexicon/rosalva|en": [
+"b3c4c5a5a41e2de65c4f486a67077447",
+"2027-01-02"
+],
+"lexicon/rosalva|es": [
+"c45889f294aca2a8017c9992c8343d09",
+"2027-01-02"
+],
+"lexicon/rosalva|fr": [
+"f8790adb511d580a59123d3e52651997",
 "2027-01-02"
 ],
 "lexicon/rose-centifolia|ar": [
@@ -4672,19 +4752,19 @@
 "2027-01-01"
 ],
 "lexicon|ar": [
-"f478d67de22f6797c5ac09fceb8b2f22",
+"2277fb29c8d3744fc5e7084c0d54a41f",
 "2027-01-02"
 ],
 "lexicon|en": [
-"f4d237b7820f8b41a090c8f481e9df69",
+"8cd69b8413d6a33fb8525a0f348d1781",
 "2027-01-02"
 ],
 "lexicon|es": [
-"b41e0100f8e3bc67e64e80eb0ddc43fe",
+"025ee47c79774acff67eb0936b40f806",
 "2027-01-02"
 ],
 "lexicon|fr": [
-"7dea7f2c3d1ed7e53bc6ac9d9b542f43",
+"22baa8f91e0b5cce3d851519945cddf7",
 "2027-01-02"
 ],
 "lisan|ar": [
@@ -4912,19 +4992,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"0b7c9d01132f3755bf23b46fa2fe2a0e",
+"c983c2c04824142106f5088b8f87d2e4",
 "2027-01-02"
 ],
 "news|en": [
-"95e242a32ecbf37b023914694400d7b6",
+"eb71187feedc0cf3fefd5f1426f6748c",
 "2027-01-02"
 ],
 "news|es": [
-"2c23655c1afc145a8b57243a8fc18d41",
+"db33fe49cf3b47cdae92bdae905650b3",
 "2027-01-02"
 ],
 "news|fr": [
-"8b50e93de4168315269952dc025a2b47",
+"0994e214b9fdd9ab3221f70e81904051",
 "2027-01-02"
 ],
 "oud-index|ar": [

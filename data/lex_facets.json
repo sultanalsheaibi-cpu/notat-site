@@ -6016,6 +6016,111 @@
    "kind": "molecule",
    "alt": "raspberry ketone raspberry ketones rasberry ketone raspbery ketone frambinone frambinon frambione oxyphenylon oxanone rasketone rheosmin corps n 112 p-hydroxybenzylacetone p-hydroxybenzyl acetone 4-(4-hydroxyphenyl)butan-2-one 4-(4-hydroxyphenyl)-2-butanone hydroxyphenyl butanone para-hydroxyphenylbutanone 5471-51-2 framboise ceton himbeer keton cétone de framboise كيتون التوت كيتون التوت الأحمر كيتون التوت الاحمر راسبيري كيتون راسبري كيتون فرامبينون ريحة توت العليق ريحة مربى التوت",
    "film": []
+  },
+  "manzanate": {
+   "fam": [
+    "fruit",
+    "green"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "film": [],
+   "alt": "manzanate manzanat mazanate manzanete ethyl 2-methylpentanoate ethyl 2-methyl pentanoate ethyl 2-methylvalerate ethyl 2-methyl valerate applinate melon valerate 39255-32-8 FEMA 3488 منزنت مینزا نیٹ Manzanát 2-メチル吉草酸エチル 2-甲基戊酸乙酯 المانزانات مانزانات مانزانيت منزانات منزانيت"
+  },
+  "hyraceum": {
+   "fam": [
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "raw",
+    "tincture",
+    "solvent"
+   ],
+   "reg": [
+    "africa"
+   ],
+   "land": [
+    "جنوب أفريقيا والصومال",
+    "South Africa and Somalia"
+   ],
+   "kind": "natural",
+   "alt": "hyraceum hyracium hiraceum hyraceum absolute hyraceum tincture hyraceum stone africa stone african stone hyrax rock hyrax dassiepis dasjespis dassie procavia capensis الهيراسيوم هيراسيوم هيراسيم صن الوبر الصن صن وبر روث الوبر صمغ الوبر بول الوبر الوبر الصخري الطبسون",
+   "film": []
+  },
+  "furaneol": {
+   "fam": [
+    "gourmand",
+    "fruit"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "furaneol furanéol furaneole furanol fraision alletone furonol strawberry furanone pineapple ketone DMHF HDMF 3658-77-3 4-hydroxy-2,5-dimethylfuran-3-one caramel strawberry jam فورانيول الفورانيول فيورانيول فورانول الفورانول فورانئول فیورانیول фуранеол フラネオール فورانون الفراولة كيتون الأناناس ريحة الفراولة مربى فراولة كراميل",
+   "film": []
+  },
+  "rosalva": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "rosalva rosalwa rozalva trepanol rosal 9-decen-1-ol 9-decenol dec-9-en-1-ol omega-decenol decylenic alcohol 9-decenyl alcohol decenol 13019-22-2 روزالفا الروزالفا روزلفا روسالفا تريبانول",
+   "film": []
+  },
+  "melonal": {
+   "fam": [
+    "fruit",
+    "green",
+    "marine"
+   ],
+   "role": [
+    "top"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "melonal melonale ميلونال الميلونال ميلونل ملونال ألدهيد الشمام الدهيد الشمام هيبتينال الشمام melon aldehyde melon heptenal bergamal elanal melolal melomor melonalox 2,6-dimethyl-5-heptenal 106-72-9",
+   "film": []
   }
  }
 }

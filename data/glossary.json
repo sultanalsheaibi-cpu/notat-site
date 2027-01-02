@@ -491,6 +491,36 @@
   }
  },
  {
+  "id": "melonal",
+  "t": "الميلونال",
+  "lat": "Melonal",
+  "d": "مادة كيميائية أحادية ريحتها خضرا ومايية، بين الشمام والخيار، يستخدمونها في نوتات البحر والفواكه.",
+  "src": [
+   [
+    "Arctander (1969), Perfume and Flavor Chemicals, entry 1011",
+    "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+   ],
+   [
+    "ScenTree (perfumery database): Melonal",
+    "https://www.scentree.co/en/Melonal%C2%AE.html"
+   ],
+   [
+    "Zviely (2009), Aldehydes and Acetals, part 1, Perfumer & Flavorist 34",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2009/07/pf.PF_34_08_022_04.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/melonal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "2,6-dimethyl-5-heptenal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "helional",
   "t": "الهيليونال",
   "lat": "Helional",
@@ -570,6 +600,36 @@
    "cr": "",
    "crl": "",
    "sci": "2,6-dimethyloct-7-en-2-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "manzanate",
+  "t": "المانزانات",
+  "lat": "Manzanate",
+  "d": "مادة كيميائية وحدة ريحتها تفاح أخضر وأناناس، تلقاها في عطور الرجال وفي الشامبو.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Manzanate",
+    "https://www.scentree.co/en/Manzanate%C2%AE.html"
+   ],
+   [
+    "The Good Scents Company (materials database): manzanate",
+    "https://www.thegoodscentscompany.com/data/rw1006801.html"
+   ],
+   [
+    "Sinding et al. (2017), New determinants of olfactory habituation, Scientific Reports",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5264389/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/manzanate.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "ethyl 2-methylpentanoate",
    "part": "",
    "origin": "",
    "steps": [],
@@ -1434,6 +1494,36 @@
   }
  },
  {
+  "id": "furaneol",
+  "t": "الفورانيول",
+  "lat": "Furaneol",
+  "d": "مادة أحادية ريحتها كراميل وفراولة، موجودة في الفراولة والقهوة والخبز، وأغلب اللي في العطور مصنّع.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Furaneol",
+    "https://www.scentree.co/en/Furaneol%C2%AE.html"
+   ],
+   [
+    "dsm-firmenich (maker): FURANEOL®, perfumery ingredients",
+    "https://studio.dsm-firmenich.com/product/furaneolr-pe-943881"
+   ],
+   [
+    "Leibniz Institute for Food Systems Biology, Munich (2021): \"Caramel receptor\" identified",
+    "https://www.leibniz-lsb.de/en/press-public-relations/translate-to-englisch-pressemitteilungen/pm-20211012-press-release-caramel-receptor-identified/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/furaneol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-hydroxy-2,5-dimethylfuran-3-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "labdanum",
   "t": "اللادن",
   "lat": "Labdanum",
@@ -2063,6 +2153,36 @@
    "sci": "Castor canadensis, Castor fiber",
    "part": "الكيسين المجففين",
    "origin": "كندا وسيبيريا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "hyraceum",
+  "t": "الهيراسيوم",
+  "lat": "Hyraceum",
+  "d": "صن الوبر: بول حيوان الوبر وبرازه إذا تحجروا بين الصخور، ريحته حيوانية قوية، ويدخل العطر بعد نقعه في الكحول.",
+  "src": [
+   [
+    "Holmes (2025), A Disgusting and Useless Substance? Hyraceum between Folk Medicine and Pharmacopoeia, Topics in the History of Medicine 5",
+    "https://bshm.org.uk/wp-content/uploads/2025/12/thom-v5-178-196.pdf"
+   ],
+   [
+    "The Good Scents Company (industry database), dsm-firmenich's description: Hyraceum absolute 948820",
+    "https://www.thegoodscentscompany.com/data/ab1093751.html"
+   ],
+   [
+    "Sylvaine Delacourte (perfume house), Fragrance Guide: Hyraceum",
+    "https://www.sylvaine-delacourte.com/en/guide/hyraceum"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/hyraceum.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Procavia capensis",
+   "part": "بول وبراز متحجر",
+   "origin": "جنوب أفريقيا والصومال",
    "steps": [],
    "src": []
   }
@@ -3266,6 +3386,32 @@
    "cr": "",
    "crl": "",
    "sci": "2-Phenylethanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "rosalva",
+  "t": "الروزالفا",
+  "lat": "Rosalva",
+  "d": "مادة مصنّعة ريحتها ورد وشمع، والورد يبان فيها إذا تخففت. اشتهرت في عطور الصابون.",
+  "src": [
+   [
+    "Steffen Arctander (1969), Perfume and Flavor Chemicals, entry 844 (omega-Decenol)",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "ScenTree (perfumery database): Rosalva",
+    "https://www.scentree.co/en/Rosalva%C2%AE.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/rosalva.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "9-Decen-1-ol",
    "part": "",
    "origin": "",
    "steps": [],
