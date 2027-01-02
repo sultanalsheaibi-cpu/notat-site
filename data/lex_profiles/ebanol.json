@@ -1,0 +1,91 @@
+{
+ "id": "ebanol",
+ "src": [
+  [
+   "Givaudan (maker): Ebanol",
+   "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/ebanoltm"
+  ],
+  [
+   "US Patent 4,696,766 (Naipawer, Givaudan, 1987)",
+   "https://patents.google.com/patent/US4696766"
+  ],
+  [
+   "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55",
+   "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+  ],
+  [
+   "ScenTree (perfumery database): Ebanol",
+   "https://www.scentree.co/en/Ebanol%C2%AE.html"
+  ],
+  [
+   "The Good Scents Company (trade database): sandal pentenol",
+   "https://www.thegoodscentscompany.com/data/rw1061371.html"
+  ],
+  [
+   "PubChem record 6437266 (NCBI)",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pccompound&id=6437266&retmode=json"
+  ],
+  [
+   "PubChem: hazards of Ebanol notified to ECHA",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/6437266"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "European Commission: Fragrance allergens labelling",
+   "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ]
+ ],
+ "form": [
+  "الإيبانول لحاله، قبل ما ينخلط في عطر",
+  "Ebanol on its own, before it is blended into a perfume"
+ ],
+ "layers": null,
+ "lasting": [
+  "ريحته تجلس على ورقة الشم 3 أسابيع، حسب شركة Givaudan المصنّعة. [1] وموقع The Good Scents Company يعطي رقم قريب: 400 ساعة، يعني قرابة 17 يوم. [5]",
+  "Its smell stays on a smelling strip for 3 weeks, according to its maker, Givaudan. [1] The Good Scents Company gives a similar figure: 400 hours, about 17 days. [5]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الإيبانول",
+    "Ebanol"
+   ],
+   "f": "C14H24O",
+   "smiles": "CC1=CCC(C1(C)C)C=CC(C)C(C)O",
+   "d": [
+    "أول ما تشمه يجيك صندل غني وقوي، ومعه مسك. [1] وبراءة اختراعه تقول إنه كريمي بعد. [2] وريحته قوية مرة: كمية أصغر بكثير من حبة ملح تكفي عشان يبدأ خشمك يلقطه في غرفة كاملة، لو تبخرت كلها فيها. هذا حسابنا من أرقام كيميائيين Givaudan. [3]",
+    "What you smell is rich, powerful sandalwood with musk. [1] Its patent calls it creamy too. [2] It is very strong: an amount far smaller than a grain of salt is enough for your nose to begin to notice it in a whole room, if it all evaporates there. That is our sum, from figures by Givaudan's chemists. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,115.3 L 239.5,100.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 239.5,100.7 L 229.9,62.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 232.8,98.0 L 225.2,68.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 229.9,62.7 L 190.7,60.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 190.7,60.1 L 176.2,96.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 176.2,96.6 L 206.3,121.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 206.3,121.7 L 230.7,152.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 206.3,121.7 L 178.2,149.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 176.2,96.6 L 138.1,106.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 138.1,106.3 L 110.7,78.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 140.0,99.7 L 114.9,74.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 110.7,78.1 L 72.7,87.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 72.7,87.8 L 45.3,59.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-10 atom-12' d='M 72.7,87.8 L 62.0,125.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 62.0,125.6 L 24.0,135.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 62.0,125.6 L 83.0,147.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-5 atom-1' d='M 206.3,121.7 L 239.5,100.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 230.4,64.6 L 229.9,62.7 L 227.9,62.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 192.7,60.3 L 190.7,60.1 L 190.0,62.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 140.0,105.8 L 138.1,106.3 L 136.8,104.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 112.1,79.6 L 110.7,78.1 L 108.8,78.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-14' d='M 84.3 153.7\nQ 84.3 151.1, 85.7 149.6\nQ 87.0 148.1, 89.4 148.1\nQ 91.9 148.1, 93.2 149.6\nQ 94.5 151.1, 94.5 153.7\nQ 94.5 156.4, 93.2 158.0\nQ 91.9 159.5, 89.4 159.5\nQ 87.0 159.5, 85.7 158.0\nQ 84.3 156.5, 84.3 153.7\nM 89.4 158.2\nQ 91.1 158.2, 92.0 157.1\nQ 93.0 156.0, 93.0 153.7\nQ 93.0 151.6, 92.0 150.5\nQ 91.1 149.3, 89.4 149.3\nQ 87.7 149.3, 86.8 150.4\nQ 85.9 151.5, 85.9 153.7\nQ 85.9 156.0, 86.8 157.1\nQ 87.7 158.2, 89.4 158.2\n' fill='currentColor'/>\n<path class='atom-14' d='M 96.3 148.2\nL 97.8 148.2\nL 97.8 152.9\nL 103.5 152.9\nL 103.5 148.2\nL 105.0 148.2\nL 105.0 159.3\nL 103.5 159.3\nL 103.5 154.2\nL 97.8 154.2\nL 97.8 159.3\nL 96.3 159.3\nL 96.3 148.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "للإيبانول أربع نسخ قريبة من بعض، [4] والرسمة تبيّن الشكل المشترك بينها. [6]",
+  "Ebanol has four closely related versions, [4] and the drawing shows the shape they share. [6]"
+ ],
+ "price": null,
+ "safety": [
+  "الإيبانول في العطور والكريمات ممكن يسبب حساسية جلد لبعض الناس. [8] [9] إذا كنت منهم، دوّر اسمه في المكوّنات وتجنبه، أما غيرك فوجود الاسم ما يعني إن المنتج خطر عليه، حسب المفوضية الأوروبية. [9] وفي السعودية هو من المواد المقيّدة، يعني مسموح بشروط. [10]\nفي لائحة الاتحاد الأوروبي 1223/2009 هو البند 339 في الملحق الثالث: ينكتب اسمه إذا زاد عن 0.001٪ في منتج يبقى على الجلد، أو 0.01٪ في منتج ينغسل. هذي حدود كتابة الاسم، مو حدود استعمال. [8] والمنتجات اللي نزلت السوق لين 31 يوليو 2026 بدون الاسم مسموح بيعها لين 31 يوليو 2028. [8] [9]\nوهيئة الغذاء والدواء السعودية تحطه في قائمة المواد المقيّدة، يعني المسموحة بشروط، وما قدرنا نقرا شرطه بالضبط. [10] وما لقيناه في قائمة المحظور، بس صفحتين منها ما انفتحت معنا. [11]\nأما IFRA، فما له معيار في تعديلها 51، [12] لكنه في قائمة المعايير الجديدة المتوقعة في التعديل 52، بسبب احتمال تحسس الجلد. الإعلان متوقع في يناير 2027، وما ذكروا الحد للحين. [13]\nعبارة الخطر للمادة المركّزة هي H411، يعني سامة للكائنات المائية وضررها يطوّل. [4] [7]",
+  "In perfumes and creams Ebanol can cause a skin allergy in some people. [8] [9] If you are one of them, look for its name in the ingredients and avoid it; for others, seeing the name does not mean the product is unsafe, the European Commission says. [9] In Saudi Arabia it is a restricted substance, meaning allowed under conditions. [10]\nIn EU Regulation 1223/2009 it is entry 339 of Annex III: it must be named above 0.001% in a product that stays on the skin, or 0.01% in one that is rinsed off. These are labelling levels, not limits of use. [8] Products placed on the market by 31 July 2026 without the name may be sold until 31 July 2028. [8] [9]\nThe Saudi Food and Drug Authority puts it on its list of restricted substances, meaning allowed under conditions, and we could not read its exact condition. [10] It is not on the pages of the prohibited list we opened, with two pages that would not open. [11]\nIFRA has no standard for it in its Amendment 51, [12] but it is on the list of new standards expected in Amendment 52, because of possible skin sensitisation. The announcement is expected in January 2027, and the limit has not been given yet. [13]\nThe hazard statement for the concentrated material is H411, meaning toxic to aquatic life with long lasting effects. [4] [7]"
+ ]
+}

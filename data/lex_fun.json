@@ -11736,5 +11736,224 @@
     "key": "aldehyde_c8__ac_ar"
    }
   ]
+ },
+ "ebanol": {
+  "hook": [
+   "طلع بدون قصد داخل مادة ثانية ريحتها صندل، وصار أقوى منها بقرابة 15 مرة.",
+   "It turned up unintended inside another sandalwood-smelling material, and proved about 15 times stronger than it.",
+   "eb_ch"
+  ],
+  "near": [
+   "معطّرات الجو: صانع عطور كتب في 2007 إنه يناسبها لأنه ينتشر في الهوا زين.",
+   "Air fresheners: a perfumer wrote in 2007 that it suits them because it spreads into the air well.",
+   "eb_pf"
+  ],
+  "myth": [
+   "تحسب إن المنتج خطر إذا شفت على عبوته مادة تسبب حساسية؟ المفوضية الأوروبية تقول لا، يكتبون الاسم عشان ينتبه اللي عنده حساسية.",
+   "Think an allergen named on the pack means the product is unsafe? The European Commission says no: the name is there to alert those who react to it.",
+   "eb_eu"
+  ],
+  "clues": [
+   [
+    "فيني نسختين رئيسيتين، وحدة أقوى من أختها بأكثر من 500 مرة",
+    "I have two main versions, one over 500 times stronger than its sister",
+    "eb_pt"
+   ],
+   [
+    "كنت مختبي في مادة ثانية، وطلعت أقوى منها",
+    "I was hiding in another material and proved stronger than it",
+    "eb_ch"
+   ],
+   [
+    "ريحتي صندل ومعه مسك، بس ما أعرف شجرة الصندل",
+    "I smell of sandalwood with musk, yet I never met the sandalwood tree",
+    "eb_g"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "musk",
+    "why": [
+     "في تجربة مكتوبة في براءة اختراعه، حطوه مع خلطة مسك فصارت أقوى وأحسن",
+     "In a trial in its patent, it made a musk blend stronger and improved its smell"
+    ],
+    "key": "eb_pt"
+   }
+  ]
+ },
+ "sweet-clover": {
+  "hook": [
+   "الفرنسي سمّاه «التاج الملكي» والإسباني «تاج الملك»، مع إنه عشبة زهرها أصفر.",
+   "The French call it the royal crown and the Spanish the king's crown, yet it is a yellow-flowered herb.",
+   "swc_epp"
+  ],
+  "near": [
+   "في موقع L'Occitane السعودي عطر اسمه Mélilot، ومستخلص الحندقوق مكتوب في مكوناته.",
+   "L'Occitane's Saudi site has a perfume called Mélilot, with sweet clover extract in its ingredients.",
+   "swc_loc"
+  ],
+  "myth": [
+   "تحسب العشب إذا نشف راحت ريحته؟ الحندقوق بالعكس، ريحته تقوى.",
+   "Think a herb loses its smell when it dries? Sweet clover's gets stronger.",
+   "swc_gri"
+  ],
+  "clues": [
+   [
+    "بلينيوس شبّه ريحة نبتة، والأرجح إنها أنا، بالزعفران",
+    "Pliny likened a plant, most probably me, to saffron",
+    "swc_pli"
+   ],
+   [
+    "ريحتي تبغ وعشب ناشف",
+    "I smell of tobacco and hay",
+    "swc_rob"
+   ],
+   [
+    "زهري أصفر، والنحل يحبني",
+    "My flowers are yellow and bees love me",
+    "swc_gri"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vanilla",
+    "why": [
+     "شركة Biolandes تقول إن خلاصته تمشي زين مع الفانيلا.",
+     "Biolandes says its absolute goes very well with vanilla."
+    ],
+    "key": "swc_bio"
+   }
+  ]
+ },
+ "fig-leaf": {
+  "hook": [
+   "فيه مستخلص طبيعي من ورق التين، لكن صانع العطر ما يقدر يستخدمه.",
+   "There is a natural fig leaf extract, but a perfumer cannot use it.",
+   "ff_pp"
+  ],
+  "near": [
+   "عند الطاهية Kiki Aranita، ورق التين آخر الصيف ريحته فانيلا حلوة وعشب مقصوص وجوز هند أخضر.",
+   "To the chef Kiki Aranita, late-summer fig leaves smell of sweet vanilla, cut grass and young coconut.",
+   "ff_fdl"
+  ],
+  "myth": [
+   "تحسب عطر التين فيه خلاصة التين؟ لا، ريحته مركّبة من مواد ثانية.",
+   "Think a fig perfume holds fig extract? No, its smell is built from other materials.",
+   "ff_epc"
+  ],
+  "clues": [
+   [
+    "أبدأ عشب أخضر، وبعد أيام أصير عسل",
+    "I start as green herbs and turn to honey days later",
+    "ff_pp"
+   ],
+   [
+    "وجهي خشن، وحليبي أبيض",
+    "My face is rough and my milk is white",
+    "ff_nc"
+   ],
+   [
+    "الثمرة اللي جنبي اسمها في الطائف الحماط",
+    "The fruit beside me is called hamat in Taif",
+    "ff_sp"
+   ]
+  ],
+  "pair": null
+ },
+ "tomato-leaf": {
+  "hook": [
+   "فيه نبتة طماطم اسمها «بدون ريحة»، وفي الحقل هجمت عليها الخنافس بسهولة.",
+   "There is a tomato plant named “odorless”, and in the field beetles attacked it easily.",
+   "tom_kang"
+  ],
+  "near": [
+   "افرك التاج الأخضر فوق حبة الطماطم وشم إصبعك، ثم شم الحبة نفسها.",
+   "Rub the green cap on top of a tomato and smell your finger, then smell the tomato itself.",
+   "tom_gb"
+  ],
+  "myth": [
+   "تحسب عطر ورق الطماطم ريحته سلطة؟ لا، أخضر وترابي وبدون حلاوة الثمرة.",
+   "Think a tomato leaf scent smells of salad? No, it is green and earthy, without the fruit's sweetness.",
+   "tom_pp"
+  ],
+  "clues": [
+   [
+    "كاتب إنجليزي في 1597 قال إن ريحتي كريهة",
+    "An English writer in 1597 said I smell foul",
+    "tom_smi"
+   ],
+   [
+    "ريحتي مخزنة في شعيرات صغيرة تنفجر إذا انلمست",
+    "My scent sits in tiny hairs that burst when touched",
+    "tom_kang"
+   ],
+   [
+    "تعرف ثمرتي الحمرا، بس ريحتي خضرا وتلزق في يدك",
+    "You know my red fruit, but my smell is green and sticks to your hand",
+    "tom_gb"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "basil",
+    "why": [
+     "سيسلي جمعتهم في عطر واحد: الريحان في الافتتاحية وورق الطماطم في القلب.",
+     "Sisley put them in one perfume: basil at the top and tomato leaves at the heart."
+    ],
+    "key": "tom_sis"
+   }
+  ]
+ },
+ "raspberry-ketone": {
+  "hook": [
+   "خبير قدّر إن 5 من كل 6 كيلو من كيتون التوت في 1992 راحت لصنع مادة تجذب الذباب.",
+   "An expert estimated that 5 of every 6 kilos of raspberry ketone in 1992 went into making a fly attractant.",
+   "rk_cl"
+  ],
+  "near": [
+   "تلقاه في توت العليق إذا سخّنته. الحرارة زادت المادة في التوت وقوّت ريحته.",
+   "You meet it in warmed raspberries. Heat raised the compound in the fruit and made it smell stronger.",
+   "rk_ro"
+  ],
+  "myth": [
+   "تحسب مادة وحدة هي كل ريحة توت العليق؟ الثمرة فيها أكثر من 200 مادة.",
+   "Think one compound is the whole smell of a raspberry? The fruit holds more than 200.",
+   "rk_br"
+  ],
+  "clues": [
+   [
+    "اللي صنعوني كانوا يدرسون الزنجبيل، وما ذكروا ريحتي",
+    "I was made by chemists studying ginger, who did not mention my smell",
+    "rk_cl"
+   ],
+   [
+    "ذكور ذباب الفاكهة تلحسني من زهرة أوركيد",
+    "Male fruit flies lick me from an orchid",
+    "rk_or"
+   ],
+   [
+    "ريحتي مربى أحمر، وأنا بلورات بيضا",
+    "I smell of red jam, yet I am white crystals",
+    "rk_ar"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "أركتاندر يذكره في خلطات الياسمين عشان لمسة فاكهة تحت الزهر",
+     "Arctander lists it in jasmine blends, for fruit beneath the flowers"
+    ],
+    "key": "rk_ar"
+   },
+   {
+    "id": "tuberose",
+    "why": [
+     "أركتاندر يذكر التوبيروز من الزهور اللي يدخل معها",
+     "Arctander names tuberose among the flowers it is used with"
+    ],
+    "key": "rk_ar"
+   }
+  ]
  }
 }

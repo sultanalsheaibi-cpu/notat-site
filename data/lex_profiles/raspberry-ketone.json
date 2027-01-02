@@ -1,0 +1,94 @@
+{
+ "id": "raspberry-ketone",
+ "src": [
+  [
+   "Arctander, Perfume and Flavor Chemicals (1969), entry 1760",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "Clark (1992), An Aroma Chemical Profile: Para-Hydroxy Phenyl Butanone, Perfumer & Flavorist",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9226.pdf"
+  ],
+  [
+   "The Good Scents Company (trade database): raspberry ketone",
+   "https://www.thegoodscentscompany.com/data/rw1020771.html"
+  ],
+  [
+   "Fraterworks (seller): raspberry ketone",
+   "https://fraterworks.com/products/raspberry-ketone"
+  ],
+  [
+   "Lee et al. (2016), Heterologous production of raspberry ketone in the wine yeast Saccharomyces cerevisiae, Microbial Cell Factories",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4779194/"
+  ],
+  [
+   "Krackeler Scientific (seller): Raspberry ketone, Sigma-Aldrich W258806",
+   "https://www.krackeler.com/catalog/sigma/ALDRICH/W258806"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem: hazard classification reported to ECHA for raspberry ketone",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/21648"
+  ]
+ ],
+ "form": [
+  "بلورات بيضا من مادة وحدة",
+  "White crystals of a single compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "ثباتها طويل على شريط الشم (ورقة يغمسونها في المادة ويشمونها). قاعدة The Good Scents Company تقول 400 ساعة لمحلول تركيزه 20٪، [3] والبائع Fraterworks يقول أكثر من 400 ساعة. [4] ما لقينا رقم على الجلد.",
+  "It lasts long on a smelling strip (paper dipped in the material). The Good Scents Company database gives 400 hours for a 20% solution, [3] and the seller Fraterworks says over 400 hours. [4] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "كيتون التوت",
+    "Raspberry ketone"
+   ],
+   "f": "C10H12O2",
+   "smiles": "CC(=O)CCc1ccc(O)cc1",
+   "d": [
+    "حلوة وفاكهية ودافية، تشبه مربى توت العليق، حسب ستيفن أركتاندر في مرجعه عن مواد العطور والنكهات. [1] وجيرارد موسيانو يزيد عليها لمحة خشب وبذور. [3]",
+    "Sweet, fruity and warm, like raspberry preserve, in Steffen Arctander's reference book on perfume and flavour materials. [1] Gerard Mosciano adds a touch of wood and seeds. [3]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,74.9 L 49.1,103.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 47.0,101.0 L 36.5,131.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 52.4,102.8 L 41.9,133.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 49.1,103.5 L 86.5,96.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 86.5,96.0 L 111.6,124.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 111.6,124.6 L 149.0,117.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 149.0,117.1 L 174.1,145.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 174.1,145.7 L 211.4,138.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 176.2,139.4 L 207.1,133.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 211.4,138.2 L 223.6,102.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 223.6,102.1 L 254.7,95.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 223.6,102.1 L 198.5,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-8 atom-10' d='M 217.1,103.4 L 196.3,79.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 198.5,73.5 L 161.1,81.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-5' d='M 161.1,81.0 L 149.0,117.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-5' d='M 165.5,86.0 L 155.4,115.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 47.9,102.1 L 49.1,103.5 L 51.0,103.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 84.6,96.4 L 86.5,96.0 L 87.7,97.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.4,123.1 L 111.6,124.6 L 113.5,124.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 172.8,144.2 L 174.1,145.7 L 176.0,145.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 209.6,138.6 L 211.4,138.2 L 212.0,136.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 199.7,75.0 L 198.5,73.5 L 196.6,73.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 163.0,80.6 L 161.1,81.0 L 160.5,82.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-2' d='M 32.0 139.6\nQ 32.0 137.0, 33.3 135.6\nQ 34.6 134.1, 37.0 134.1\nQ 39.4 134.1, 40.6 135.6\nQ 41.9 137.0, 41.9 139.6\nQ 41.9 142.2, 40.6 143.7\nQ 39.3 145.2, 37.0 145.2\nQ 34.6 145.2, 33.3 143.7\nQ 32.0 142.2, 32.0 139.6\nM 37.0 144.0\nQ 38.6 144.0, 39.5 142.9\nQ 40.4 141.7, 40.4 139.6\nQ 40.4 137.5, 39.5 136.4\nQ 38.6 135.3, 37.0 135.3\nQ 35.3 135.3, 34.4 136.4\nQ 33.5 137.5, 33.5 139.6\nQ 33.5 141.8, 34.4 142.9\nQ 35.3 144.0, 37.0 144.0\n' fill='currentColor'/>\n<path class='atom-9' d='M 256.0 94.7\nQ 256.0 92.1, 257.3 90.6\nQ 258.5 89.2, 260.9 89.2\nQ 263.3 89.2, 264.6 90.6\nQ 265.9 92.1, 265.9 94.7\nQ 265.9 97.3, 264.6 98.8\nQ 263.3 100.2, 260.9 100.2\nQ 258.6 100.2, 257.3 98.8\nQ 256.0 97.3, 256.0 94.7\nM 260.9 99.0\nQ 262.6 99.0, 263.5 97.9\nQ 264.4 96.8, 264.4 94.7\nQ 264.4 92.5, 263.5 91.5\nQ 262.6 90.4, 260.9 90.4\nQ 259.3 90.4, 258.4 91.5\nQ 257.5 92.5, 257.5 94.7\nQ 257.5 96.8, 258.4 97.9\nQ 259.3 99.0, 260.9 99.0\n' fill='currentColor'/>\n<path class='atom-9' d='M 267.6 89.3\nL 269.0 89.3\nL 269.0 93.9\nL 274.5 93.9\nL 274.5 89.3\nL 276.0 89.3\nL 276.0 100.1\nL 274.5 100.1\nL 274.5 95.1\nL 269.0 95.1\nL 269.0 100.1\nL 267.6 100.1\nL 267.6 89.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "قوتها محل خلاف. أركتاندر يقول إن طعمها مو قوي، [1] وجورج كلارك يقول إن غيره من أهل المهنة كثير يخالفونه، ويشوفونها قوية وهي مخففة. [2] وفي الموية تنشم من كمية صغيرة جدًا، بين 0.001 و0.01 ملغ في اللتر. [5]",
+  "Its strength is disputed. Arctander says its taste is not very powerful; [1] George Clark says others in the trade often disagree and find it strong when diluted. [2] In water a tiny amount can be noticed, between 0.001 and 0.01 mg per litre. [5]"
+ ],
+ "price": {
+  "fig": "$146.45",
+  "unit": [
+   "للكيلو",
+   "per kilo"
+  ],
+  "by": [
+   "Krackeler"
+  ],
+  "basis": [
+   "سعر عبوة كيلو من بائع أمريكي، والصفحة ما تذكر الضريبة. المنتج من Sigma-Aldrich بنقاوة 98٪ أو أكثر، والنسخة ما هي مكتوبة «طبيعية». وعبوة 5 كيلو بـ$394.91. [6]",
+   "The price of a 1 kg pack from a US seller; the page does not mention tax. It is the Sigma-Aldrich grade, 98% pure or more, and is not labelled natural. A 5 kg pack costs $394.91. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. IFRA ما منعتها، بس حطت لها حد في العطر الجاهز، لأن الزيادة منها ممكن تخلي الجلد يفقد لونه. [7]\nالتعديل 51 من معايير IFRA فيه معيار لها صدر سنة 2020، والحد في العطر الجاهز اللي ينرش على الجلد (الفئة 4) هو 1.0٪. وحدود فئات ثانية من المنتجات أقل بكثير، وتنزل لين 0.045٪. والسبب المكتوب في المعيار: فقدان صبغة الجلد. [7]\nما لقيناها بالاسم ولا بالرقم 5471-51-2 في اللائحة الأوروبية 1223/2009، [8] ولا في الصفحات اللي قدرنا نفتحها من قوائم هيئة الغذاء والدواء السعودية. [9]\nوالمادة الخام: 30.6٪ من بلاغات الشركات لوكالة المواد الكيميائية الأوروبية تصنفها H302 (ضارة إذا انبلعت). [10]",
+  "This is about perfumes and cosmetics. IFRA has not banned it but limits how much of it a finished perfume may hold, because too much could make skin lose its colour. [7]\nThe 51st Amendment of the IFRA Standards includes a standard for it issued in 2020; the limit in a finished perfume sprayed on skin (Category 4) is 1.0%. The limits for some other product categories are far lower, down to 0.045%. The reason given in the standard is loss of skin pigment. [7]\nWe did not find it, by name or by the number 5471-51-2, in EU Regulation 1223/2009, [8] or in the pages we could open of the Saudi Food and Drug Authority lists. [9]\nAs for the raw material, 30.6% of company reports to the European Chemicals Agency class it as H302 (harmful if swallowed). [10]"
+ ]
+}

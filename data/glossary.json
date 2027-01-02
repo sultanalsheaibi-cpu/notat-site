@@ -1964,6 +1964,32 @@
   }
  },
  {
+  "id": "sweet-clover",
+  "t": "الحندقوق",
+  "lat": "Sweet clover",
+  "d": "عشبة زهرها أصفر، يطلع منها مستخلص ريحته تبغ وعشب ناشف.",
+  "src": [
+   [
+    "Robertet (perfume house): Melilotus absolute",
+    "https://matieres-premieres.robertet.com/melilotus-absolute"
+   ],
+   [
+    "Kew, World Checklist of Vascular Plants, via GBIF: Melilotus officinalis",
+    "https://api.gbif.org/v1/species/207114867/distributions?limit=300"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/sweet-clover.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Melilotus officinalis",
+   "part": "الزهر أو النبتة كلها",
+   "origin": "من أوروبا إلى غرب الهيمالايا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "birch-tar",
   "t": "قطران البتولا",
   "lat": "Birch Tar",
@@ -3627,6 +3653,36 @@
   }
  },
  {
+  "id": "raspberry-ketone",
+  "t": "كيتون التوت",
+  "lat": "Raspberry ketone",
+  "d": "مادة أساسية في ريحة توت العليق المميزة، حلوة ودافية مثل المربى. أغلب اللي ينباع منها مصنوع، لأن الثمرة ما فيها إلا أثر.",
+  "src": [
+   [
+    "Arctander, Perfume and Flavor Chemicals (1969), entry 1760",
+    "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+   ],
+   [
+    "Clark (1992), An Aroma Chemical Profile: Para-Hydroxy Phenyl Butanone, Perfumer & Flavorist",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/03/pf.9226.pdf"
+   ],
+   [
+    "University of Bristol, Molecule of the Month (May 2012), Simon Cotton: Raspberry ketone",
+    "https://www.chm.bris.ac.uk/motm/raspberry-ketone/rkjm.htm"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/raspberry-ketone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "4-(4-Hydroxyphenyl)butan-2-one",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "damascone-beta",
   "t": "البيتا داماسكون",
   "lat": "Beta-Damascone",
@@ -4528,6 +4584,36 @@
    "cr": "",
    "crl": "",
    "sci": "[1-methyl-2-[(1,2,2-trimethylbicyclo[3.1.0]hex-3-yl)methyl]cyclopropyl]methanol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "ebanol",
+  "t": "الإيبانول",
+  "lat": "Ebanol",
+  "d": "مادة مصنّعة ريحتها صندل غني معه شوي مسك. لقوها أول مرة شائبة، يعني شي زايد ما قصدوه، داخل مادة ثانية ريحتها صندل، وطلعت أقوى منها.",
+  "src": [
+   [
+    "Givaudan (maker): Ebanol",
+    "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/fragrance-molecules/ebanoltm"
+   ],
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry: Milestones and Perspectives, CHIMIA 55",
+    "https://chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ],
+   [
+    "US Patent 4,696,766 (Naipawer, Givaudan, 1987)",
+    "https://patents.google.com/patent/US4696766"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ebanol.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-methyl-5-(2,2,3-trimethyl-3-cyclopenten-1-yl)pent-4-en-2-ol",
    "part": "",
    "origin": "",
    "steps": [],
@@ -7306,6 +7392,58 @@
    "sci": "Viola odorata",
    "part": "الورق",
    "origin": "من أوروبا إلى إيران وشمال غرب أفريقيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "tomato-leaf",
+  "t": "ورق الطماطم",
+  "lat": "Tomato leaf",
+  "d": "ورق نبتة الطماطم، يطلع منه بالمذيب مستخلص أخضر وترابي ما يشبه ريحة الثمرة.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Solanum lycopersicum",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316947-2"
+   ],
+   [
+    "Première Peau (perfume house), glossary: tomato leaf",
+    "https://premierepeau.com/pages/glossary-terms/tomato-leaf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/tomato-leaf.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Solanum lycopersicum",
+   "part": "الورق",
+   "origin": "بيرو",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "fig-leaf",
+  "t": "ورق التين",
+  "lat": "Fig leaf",
+  "d": "مستخلص أخضر من ورق شجرة التين، ممنوع اليوم في العطور، وريحته يركّبونها من مواد ثانية.",
+  "src": [
+   [
+    "Kew, Plants of the World Online: Ficus carica",
+    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852556-1"
+   ],
+   [
+    "Arctander, Perfume and Flavor Materials of Natural Origin (1960): Fig Leaf Absolute",
+    "https://arctanderonline.com/material/ARC-0181"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/fig-leaf.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Ficus carica",
+   "part": "الورق",
+   "origin": "شرق البحر المتوسط إلى وسط آسيا",
    "steps": [],
    "src": []
   }
