@@ -19,6 +19,7 @@ def key(n):
     k = re.sub(r'\(.*?\)', '', n.lower())
     for a, b in (('α', 'alpha'), ('β', 'beta'), ('γ', 'gamma'), ('δ', 'delta')): k = k.replace(a, b)
     k = re.sub(r'[^a-z0-9]', '', k); return ALIAS.get(k, k)
+bare = lambda x: re.sub(r'\s+\(.*?\)', '', x).strip()  # without the second name in brackets
 rd = lambda p: open(f'{R}/{p}', encoding='utf-8').read()
 F = json.loads(rd('data/lex_facets.json'))['items']
 ids = sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{R}/lexicon/*.html'))
@@ -78,23 +79,24 @@ done = 0
 for l in ('ar', 'en', 'fr', 'es'):
     d = '' if l == 'ar' else l + '/'; t = T[l]; hub = rd(d + 'lexicon.html')
     lab = {(g, v): html.unescape(x) for g, v, x in re.findall(r'data-g="([fr])" data-v="(\w+)" data-l="([^"]+)"', hub)}
+    if l == 'ar' and ('f', 'spice') in lab: lab['f', 'spice'] = 'تابلي'  # Sultan, 2 Jan 2027: not بهاري
     P = {i: OLD.sub('', rd(f'{d}lexicon/{i}.html')) for i in ids}
     name = {i: re.sub(r'<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', P[i], re.S)[1]).strip() for i in ids}
-    mn = {}
+    mn = collections.defaultdict(collections.Counter)
     for i in ing:  # molecule names as the page itself writes them
         f = f'data/lex_profiles/{i}.json'
         if not os.path.exists(f'{R}/{f}'): continue
         ms = json.loads(rd(f)).get('mols') or []; c = re.findall(r'<figcaption><b>(.*?)</b><i dir="ltr"', P[i], re.S)
         if len(c) == len(ms):
-            for m, x in zip(ms, c): mn.setdefault((i, key(m['n'][1])), re.sub(r'\s*\((?![EZ,0-9]).*?\)', '', x).strip())
-    def nm(k, a): return name[page[k]] if k in page else mn.get((a, k)) or mn[next(x for x in mn if x[1] == k)]
+            for m, x in zip(ms, c): mn[key(m['n'][1])][bare(x)] += 1
+    def nm(k): return bare(name[page[k]]) if k in page else max(mn[k].items(), key=lambda x: (x[1], x[0]))[0]  # one spelling per molecule
     def why(a, b):
         if a in term: return t[term[b]]
         c = sorted(set(mol[a]) & set(mol[b]), key=lambda k: (mol[a][k] + mol[b][k], k))[:2]
         if c:
             if any(page.get(k) == b for k in c) and nat(a): return t['inn'].format(name[a])
-            if any(page.get(k) == a for k in c) and nat(b): return t['has'].format(nm(c[0], a))
-            return (t['both1'] if len(c) == 1 and 'both1' in t else t['both']).format(t['a'].join(nm(k, a) for k in c))
+            if any(page.get(k) == a for k in c) and nat(b): return t['has'].format(nm(c[0]))
+            return (t['both1'] if len(c) == 1 and 'both1' in t else t['both']).format(t['a'].join(nm(k) for k in c))
         f = [x for x in F[a]['fam'] if x in F[b]['fam']][:2]; r = [x for x in F[a]['role'] if x in F[b]['role']]
         low = (lambda x: x) if l == 'ar' else str.lower
         rl = lambda x: re.sub(r'^(note de |nota de )| note$', '', low(lab['r', x]))
