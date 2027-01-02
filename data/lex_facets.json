@@ -6220,6 +6220,106 @@
    "kind": "molecule",
    "alt": "georgywood georgy wood georgiwood georgy-wood georgyone georgewood beta-georgywood 185429-83-8 جورجي وود الجورجي وود جورجيوود الجورجيوود جورجي ود الخشب الجورجي خشب جورجي",
    "film": []
+  },
+  "clearwood": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "clearwood clear wood clearwood prisma clarwood cleerwood firmenich clearwood biotech patchouli 1450625-49-6 84238-39-1 كليروود الكليروود كلير وود الكلير وود كليرود كليروود بريزما باتشولي نظيف",
+   "film": []
+  },
+  "akigalawood": {
+   "fam": [
+    "woody",
+    "spice"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "akigalawood akigala wood akigala akigalwood akigallawood akigalawod أكيغالا وود أكيغالاوود الأكيغالا وود اكيغالا وود اكيغالاوود أكيجالا وود أكيجالاوود اكيجالا وود اكيقالا وود",
+   "film": []
+  },
+  "nympheal": {
+   "fam": [
+    "floral",
+    "green",
+    "marine"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "nympheal nymphéal nymphal nimpheal nymfeal nympheol nymphial nimfeal 3-(4-isobutyl-2-methylphenyl)propanal 1637294-12-2 نيمفيال النيمفيال نيمفيل نمفيال نيمفال نيمفيول",
+   "film": []
+  },
+  "super-muguet": {
+   "fam": [
+    "floral"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "super muguet supermuguet super-muguet super mugget super mugue 6-ethyl-3-methyloct-6-en-1-ol 6-ethyl-3-methyl-6-octen-1-ol 6-octen-1-ol 6-ethyl-3-methyl 26330-65-4 سوبر موغيه السوبر موغيه سوبر موجيه سوبر موقيه سوبر ميوغيه سوبرموغيه",
+   "film": []
+  },
+  "lilybelle": {
+   "fam": [
+    "floral",
+    "green"
+   ],
+   "role": [
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "lilybelle lily belle lilybell lilibelle lilibell lillybelle лилибель symrise 633687 1378867-81-2 ليليبيل ليلي بيل الليلي بيل ليلي بل ليليبل ليلي بيلي الليليبيل زنبق الوادي موغيه muguet lily of the valley",
+   "film": []
   }
  }
 }

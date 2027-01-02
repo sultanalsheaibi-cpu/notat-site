@@ -637,6 +637,32 @@
   }
  },
  {
+  "id": "super-muguet",
+  "t": "Super Muguet",
+  "lat": "السوبر موغيه",
+  "d": "A synthetic material that smells of clean, crisp lily of the valley. It came out of an old mixture, remade without the part that turned it musty.",
+  "src": [
+   [
+    "Frater, Kraft and Müller (Givaudan), US patent 6,297,211 (2001): Odorant compositions",
+    "https://patents.google.com/patent/US6297211"
+   ],
+   [
+    "Boix Camps (2004), Perfumery: Techniques in Evolution, Perfumer & Flavorist 29, September",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_29_06_042_21.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/super-muguet.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "6-Ethyl-3-methyloct-6-en-1-ol",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "manzanate",
   "t": "Manzanate",
   "lat": "المانزانات",
@@ -2510,6 +2536,66 @@
    "cr": "",
    "crl": "",
    "sci": "methyl 2-(3-oxo-2-pentylcyclopentyl)acetate",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "lilybelle",
+  "t": "Lilybelle",
+  "lat": "الليلي بيل",
+  "d": "A synthetic with a green, fresh lily of the valley smell, made from the orange peel left after juicing.",
+  "src": [
+   [
+    "Symrise (the maker): Lilybelle data sheet (PDF)",
+    "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_PC_Datenblaetter/SYM_PC-Lilybelle.pdf"
+   ],
+   [
+    "Symrise (the maker): Lilybelle, the magic muguet",
+    "https://www.symrise.com/scent-and-care/aroma-molecules/lilybelle"
+   ],
+   [
+    "Symrise patent EP2578671B1 (filed 2011, granted 2015): lily of the valley note",
+    "https://patents.google.com/patent/EP2578671B1/en"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/lilybelle.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-[(4R)-4-(propan-2-yl)cyclohex-1-en-1-yl]propanal",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "nympheal",
+  "t": "Nympheal",
+  "lat": "النيمفيال",
+  "d": "A synthetic that smells of fresh lily of the valley with water and linden blossom. Named after Claude Monet's water lilies, and made to replace the prohibited Lilial.",
+  "src": [
+   [
+    "Givaudan (the maker): Nympheal",
+    "https://www.givaudan.com/fragrance-beauty/eindex/nympheal"
+   ],
+   [
+    "Goeke, Kraft and others (Givaudan), Perfumer & Flavorist (2018): Discovery of Nympheal, the Definitive Muguet Aldehyde",
+    "https://www.perfumerflavorist.com/fragrance/ingredients/article/21856694/discovery-of-nympheal-the-definitive-muguet-aldehyde"
+   ],
+   [
+    "Patent WO 2014/180945 A1 (Givaudan, 2014)",
+    "https://patents.google.com/patent/WO2014180945A1/en"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/nympheal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "3-(4-isobutyl-2-methylphenyl)propanal",
    "part": "",
    "origin": "",
    "steps": [],
@@ -5249,6 +5335,62 @@
    "steps": [],
    "src": [],
    "ep": "https://www.youtube.com/watch?v=3UZmayUULsQ"
+  }
+ },
+ {
+  "id": "akigalawood",
+  "t": "Akigalawood",
+  "lat": "الأكيغالا وود",
+  "d": "A Givaudan captive made from patchouli oil leftovers with an enzyme, smelling of pepper and wood.",
+  "src": [
+   [
+    "Givaudan (the maker): Biotechnology, making innovative ingredients",
+    "https://jp.givaudan.com/print/675896"
+   ],
+   [
+    "Fragroom (May 2026): interview with Jordi Fernández and Pierre Arnoux of Givaudan",
+    "https://fragroom.com/2026/05/17/akigalawood/"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/akigalawood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "clearwood",
+  "t": "Clearwood",
+  "lat": "الكليروود",
+  "d": "A perfume material fermented from cane sugar. It smells of clean patchouli and dark wood, with a fainter soil note.",
+  "src": [
+   [
+    "dsm-firmenich (the maker): Clearwood product page",
+    "https://studio.dsm-firmenich.com/product/clearwoodr-pe-970953"
+   ],
+   [
+    "ScenTree (perfumery database): Clearwood",
+    "https://www.scentree.co/en/Clearwood%C2%AE.html"
+   ],
+   [
+    "Perfumer & Flavorist (September 2014): World Perfumery Congress exhibition",
+    "https://img.perfumerflavorist.com/files/base/allured/all/document/2014/08/pf.PF_39_09_059_05.pdf"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/clearwood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
   }
  },
  {

@@ -12383,5 +12383,224 @@
     "key": "geo_ep"
    }
   ]
+ },
+ "clearwood": {
+  "hook": [
+   "أخذوا سر ريحة الباتشولي من نبتته، وصارت الخميرة تطلّعها من سكر القصب.",
+   "They took the secret of patchouli's smell from the plant, and now yeast makes it from cane sugar.",
+   "cw_pmc"
+  ],
+  "near": [
+   "في قاعدة عطر Hacivat من نيشاني، والدار نفسها كاتبته.",
+   "In the base of Nishane's Hacivat, listed by the house itself.",
+   "cw_nis"
+  ],
+  "myth": [
+   "تحسبه خشب من شجرة لأن اسمه وود؟ هو سكر قصب متخمّر.",
+   "Think it comes from a tree because of the name? It is fermented cane sugar.",
+   "cw_ds"
+  ],
+  "clues": [
+   [
+    "سوّتني خميرة، وما أنا خبز",
+    "Yeast made me, yet I am not bread",
+    "cw_pmc"
+   ],
+   [
+    "شركة منافسة شمّتني على القماش وقالت: خفيف وخشبي",
+    "A rival firm smelled me on cloth and said: weak and woody",
+    "cw_giv"
+   ],
+   [
+    "ريحتي تشبه ورقة مشهورة، بس ترابي أقل",
+    "I smell like a famous leaf, with less soil",
+    "cw_giv"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "الشركة تقول إنه يكمّل زيت الباتشولي في العطر",
+     "Its maker says it complements patchouli oil in a perfume"
+    ],
+    "key": "cw_ds"
+   }
+  ]
+ },
+ "akigalawood": {
+  "hook": [
+   "فيه ناس خشومهم سليمة وما يشمون جزيء الفلفل اللي داخل هالمادة.",
+   "Some people with a healthy nose cannot smell the pepper molecule inside this material.",
+   "ak_gab"
+  ],
+  "near": [
+   "اطحن حبة فلفل أسود وشمها على طول: ريحتها الحادة من جزيء موجود في هالمادة.",
+   "Grind a black peppercorn and smell it at once: its sharpness comes from a molecule found in this material.",
+   "ak_wood"
+  ],
+  "myth": [
+   "تحسبه خشب لأن اسمه «وود»؟ لا، يبدأ من زيت نبتة الباتشولي.",
+   "Think it is a wood because of its name? No, it starts from the oil of the patchouli plant.",
+   "ak_giv"
+  ],
+  "clues": [
+   [
+    "إنزيم وموية وملح، وطلعت أنا",
+    "An enzyme, water and salt, and here I am",
+    "ak_bor"
+   ],
+   [
+    "في اسمي خشب، وأصلي زيت نبتة",
+    "There is wood in my name, and a plant's oil in my origin",
+    "ak_giv"
+   ],
+   [
+    "تلقاني في قاعدة Guidance، وريحتي فلفل وخشب",
+    "Find me in the base of Guidance, smelling of pepper and wood",
+    "ak_amo"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "في عطر Bois Impérial حط معه كوينتن بيش الباتشولي، ويسميه «أبوه»، عشان يقوّي دفاه",
+     "In Bois Impérial, Quentin Bisch added patchouli, its \"father\", to bring out its warmth"
+    ],
+    "key": "ak_caf"
+   },
+   {
+    "id": "vetiver",
+    "why": [
+     "وفي نفس العطر حط الفيتيفر عشان تقوى ريحة الخشب والتراب",
+     "In the same perfume he added vetiver to bring out the wood and earth"
+    ],
+    "key": "ak_caf"
+   }
+  ]
+ },
+ "nympheal": {
+  "hook": [
+   "فيه مادة عطرية اسمها من لوحات النيلوفر اللي رسمها كلود مونيه.",
+   "There is a perfume material named after Claude Monet's paintings of water lilies.",
+   "nym_pf"
+  ],
+  "near": [
+   "قرّب من زهرة نيلوفر بيضا: زهر وموية ولمحة حبحب. هذا الجو اللي جا منه اسم النيمفيال.",
+   "Lean over a white water lily: flowers, water and a hint of watermelon. That is the mood behind the name Nympheal.",
+   "nym_pf"
+  ],
+  "myth": [
+   "تحسب النيمفيال مستخلص من زهر النيلوفر؟ لا، ينصنع في المختبر، واسمه من لوحات الزهرة.",
+   "Think Nympheal is extracted from water lilies? No, it is made in a laboratory. Its name comes from paintings of the flower.",
+   "nym_pat"
+  ],
+  "clues": [
+   [
+    "الكمبيوتر حسب أقل كمية تنشم مني، والأنف لقط أقل منها بقرابة 8 مرات",
+    "A computer worked out the least of me you could smell, but noses caught me at an amount about 8 times smaller",
+    "nym_pf"
+   ],
+   [
+    "كتبوا في براءتي: زهر وخضرة وموية، ولمسة مطاط",
+    "My patent says: flowers, green, water, and a touch of rubber",
+    "nym_pat"
+   ],
+   [
+    "ريحتي زنبق وادي، واسمي من لوحات مونيه",
+    "I smell of lily of the valley, and my name comes from Monet's paintings",
+    "nym_pf"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "patchouli",
+    "why": [
+     "جيفودان تقترح 70 منه إلى 30 من الباتشولي، وتقول يطلع منهم أثر غير متوقع",
+     "Givaudan suggests 70 parts of it to 30 of patchouli, and says the two create an unexpected effect"
+    ],
+    "key": "nym_giv"
+   }
+  ]
+ },
+ "super-muguet": {
+  "hook": [
+   "رابطة وحدة بين ذرتين، في غير مكانها، كانت تخلي ريحة الزهر مكتومة. سوّوه بدونها فصفت ريحته.",
+   "One bond between two atoms, in the wrong place, made the flower smell musty. They made it without that one and the smell came clean.",
+   "smu_pat"
+  ],
+  "near": [
+   "في عطر توم فورد نوار بور فام، حسب مدونة عطور.",
+   "In Tom Ford's Noir Pour Femme, according to a perfume blog.",
+   "smu_im"
+  ],
+  "myth": [
+   "تحسب ريحة زنبق الوادي في العطر من زيت الزهرة؟ زيتها ما ينباع أصلًا.",
+   "Think the lily of the valley in a perfume is the flower's oil? That oil is not even on sale.",
+   "smu_pp"
+  ],
+  "clues": [
+   [
+    "كنت مخلوط مع أخ لي يخرّب ريحتي",
+    "I was once mixed with a brother who spoiled my smell",
+    "smu_pat"
+   ],
+   [
+    "صانع عطور إسباني توقّع يشمني في مسحوق الغسيل",
+    "A Spanish perfumer expected to smell me in washing powder",
+    "smu_bc"
+   ],
+   [
+    "ريحتي زهرة بيضا صغيرة زيتها ما ينباع",
+    "I smell of a small white flower whose oil is not sold",
+    "smu_pp"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "florol",
+    "why": [
+     "جيفودان تقول إنه ممكن يقوّي زنبق الوادي في الفلورول",
+     "Givaudan says it may strengthen the lily of the valley in Florol"
+    ],
+    "key": "smu_pat"
+   }
+  ]
+ },
+ "lilybelle": {
+  "hook": [
+   "قشر البرتقال اللي يبقى من العصير، يصنعون منه ريحة زنبق الوادي.",
+   "The peel left over from orange juice is turned into the smell of lily of the valley.",
+   "lb_sym2"
+  ],
+  "near": [
+   "في أول رشّة من عطر Guess Iconic النسائي، والشركة نفسها كاتبته.",
+   "In the first spray of the women's perfume Guess Iconic; the brand itself lists it.",
+   "lb_glam"
+  ],
+  "myth": [
+   "تحسب «زنبق الوادي» على العطر زهر مقطّر؟ ريحة الزهرة شبه مستحيل ناخذها منها، وصانع العطور يركّبها.",
+   "Think “lily of the valley” on a perfume means distilled flowers? The flower's scent is almost impossible to capture, so perfumers build it.",
+   "lb_stories"
+  ],
+  "clues": [
+   [
+    "جرّبوني وتركوني في الأرشيف، وبعد عشرات السنين رجعوا لي",
+    "They tested me and left me in an archive, then came back decades later",
+    "lb_sym2"
+   ],
+   [
+    "على الغسيل المبلول قوية، وعلى الناشف أهدى",
+    "Strong on wet laundry, quieter once it dries",
+    "lb_sheet"
+   ],
+   [
+    "بدايتي قشر برتقال، وريحتي زهرة ثانية",
+    "I begin as orange peel and smell of another flower",
+    "lb_sym2"
+   ]
+  ],
+  "pair": null
  }
 }
