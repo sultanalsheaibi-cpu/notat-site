@@ -1,0 +1,111 @@
+{
+ "id": "furaneol",
+ "src": [
+  [
+   "ScenTree (perfumery database): Furaneol",
+   "https://www.scentree.co/en/Furaneol%C2%AE.html"
+  ],
+  [
+   "dsm-firmenich (maker): FURANEOL®, perfumery ingredients",
+   "https://studio.dsm-firmenich.com/product/furaneolr-pe-943881"
+  ],
+  [
+   "Première Peau (perfume house): Furaneol, glossary (Arabic)",
+   "https://premierepeau.com/ar/pages/glossary-terms/furaneol"
+  ],
+  [
+   "US patent 3,455,702 (Firmenich, 1969): hydrofurans as strawberry-like flavorings",
+   "https://patents.google.com/patent/US3455702A/en"
+  ],
+  [
+   "Perfumer & Flavorist (February 2024): Furaneol in fruit flavor formulations",
+   "https://www.perfumerflavorist.com/flavor/ingredients/article/22882110/furaneol-in-fruit-flavor-formulations"
+  ],
+  [
+   "Schwab (2013), Natural 4-hydroxy-2,5-dimethyl-3(2H)-furanone (Furaneol), Molecules",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269858/"
+  ],
+  [
+   "Sigma-Aldrich (seller): 4-hydroxy-2,5-dimethyl-3(2H)-furanone, W317403",
+   "https://www.sigmaaldrich.com/US/en/product/aldrich/w317403"
+  ],
+  [
+   "Thomas Scientific (seller): 4-hydroxy-2,5-dimethyl-3(2H)-furanone, 98%",
+   "https://www.thomassci.com/p/4-hydroxy-25-dimethyl-32h-furanone-98-fcc-fg"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "PubChem: hazard notices sent by companies to the EU agency ECHA, Furaneol",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/19309"
+  ],
+  [
+   "Fraterworks (seller): Strawberry furanone",
+   "https://fraterworks.com/products/strawberry-furanone"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "بلورات من مادة وحدة، ومحلولها المخفف",
+  "Crystals of a single compound, and its diluted solution"
+ ],
+ "layers": null,
+ "lasting": [
+  "320 ساعة، يعني قرابة 13 يوم، لمحلول تركيزه 20٪، حسب دار العطور Première Peau. [3] والمتجر Fraterworks يعطي نفس الرقم على شريط الشم (ورقة يغمسونها ويشمونها). [13] يعني يطوّل، بس ريحته تتغير بسهولة، وهذا تحذير ScenTree. [1] وما لقينا رقم على الجلد.",
+  "320 hours, about 13 days, for a 20% solution, says the perfume house Première Peau. [3] The shop Fraterworks gives the same figure on a smelling strip (paper dipped in the scent). [13] So it lasts, but its smell changes easily, as ScenTree warns. [1] We found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الفورانيول",
+    "Furaneol"
+   ],
+   "f": "C6H8O3",
+   "smiles": "CC1C(=O)C(=C(O1)C)O",
+   "d": [
+    "كراميل قوي وفاكهة، تذكّرك بغزل البنات، كذا تصفه الشركة اللي تصنعه. [2] وScenTree تضيف عليه المحروق والمربى. [1] وهو صافي وناشف ريحته خفيفة. [4] ومجلة Perfumer & Flavorist تقول إنه في أحسن حالاته أقوى من المالتول 25 مرة. [5]",
+    "Strong caramel and fruit, recalling cotton candy: that is how its maker describes it. [2] ScenTree adds burnt and jammy. [1] Pure and dry, it smells only faintly. [4] The trade magazine Perfumer & Flavorist says that at its best it is 25 times stronger than maltol. [5]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 239.8,155.1 L 191.3,139.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 191.3,139.4 L 175.5,90.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 177.0,95.4 L 201.9,61.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 170.8,90.9 L 195.7,56.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 175.5,90.9 L 124.5,90.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 124.5,90.9 L 108.7,139.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 130.1,98.5 L 117.7,136.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 108.7,139.4 L 141.7,163.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 108.7,139.4 L 60.2,155.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-4 atom-8' d='M 124.5,90.9 L 101.2,58.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-6 atom-1' d='M 158.3,163.3 L 191.3,139.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 176.3,93.3 L 175.5,90.9 L 172.9,90.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-3' d='M 198.8 49.7\nQ 198.8 46.2, 200.6 44.3\nQ 202.3 42.3, 205.5 42.3\nQ 208.7 42.3, 210.4 44.3\nQ 212.1 46.2, 212.1 49.7\nQ 212.1 53.2, 210.4 55.2\nQ 208.6 57.1, 205.5 57.1\nQ 202.3 57.1, 200.6 55.2\nQ 198.8 53.2, 198.8 49.7\nM 205.5 55.5\nQ 207.7 55.5, 208.9 54.0\nQ 210.1 52.6, 210.1 49.7\nQ 210.1 46.8, 208.9 45.4\nQ 207.7 43.9, 205.5 43.9\nQ 203.3 43.9, 202.1 45.4\nQ 200.9 46.8, 200.9 49.7\nQ 200.9 52.6, 202.1 54.0\nQ 203.3 55.5, 205.5 55.5\n' fill='currentColor'/>\n<path class='atom-6' d='M 143.4 169.4\nQ 143.4 165.9, 145.1 164.0\nQ 146.8 162.1, 150.0 162.1\nQ 153.2 162.1, 154.9 164.0\nQ 156.6 165.9, 156.6 169.4\nQ 156.6 172.9, 154.9 174.9\nQ 153.2 176.9, 150.0 176.9\nQ 146.8 176.9, 145.1 174.9\nQ 143.4 172.9, 143.4 169.4\nM 150.0 175.3\nQ 152.2 175.3, 153.4 173.8\nQ 154.6 172.3, 154.6 169.4\nQ 154.6 166.6, 153.4 165.1\nQ 152.2 163.7, 150.0 163.7\nQ 147.8 163.7, 146.6 165.1\nQ 145.4 166.5, 145.4 169.4\nQ 145.4 172.3, 146.6 173.8\nQ 147.8 175.3, 150.0 175.3\n' fill='currentColor'/>\n<path class='atom-8' d='M 73.6 42.5\nL 75.6 42.5\nL 75.6 48.6\nL 83.0 48.6\nL 83.0 42.5\nL 84.9 42.5\nL 84.9 56.9\nL 83.0 56.9\nL 83.0 50.2\nL 75.6 50.2\nL 75.6 56.9\nL 73.6 56.9\nL 73.6 42.5\n' fill='currentColor'/>\n<path class='atom-8' d='M 87.9 49.7\nQ 87.9 46.2, 89.6 44.3\nQ 91.3 42.3, 94.5 42.3\nQ 97.7 42.3, 99.4 44.3\nQ 101.2 46.2, 101.2 49.7\nQ 101.2 53.2, 99.4 55.2\nQ 97.7 57.1, 94.5 57.1\nQ 91.3 57.1, 89.6 55.2\nQ 87.9 53.2, 87.9 49.7\nM 94.5 55.5\nQ 96.7 55.5, 97.9 54.0\nQ 99.1 52.6, 99.1 49.7\nQ 99.1 46.8, 97.9 45.4\nQ 96.7 43.9, 94.5 43.9\nQ 92.3 43.9, 91.1 45.4\nQ 89.9 46.8, 89.9 49.7\nQ 89.9 52.6, 91.1 54.0\nQ 92.3 55.5, 94.5 55.5\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "كم يحتاج خشمك منه عشان تشمه؟ الدراسات بعيدة عن بعض مرة: من 0.03 إلى 1,700 ميكروغرام في اللتر. [6] والميكروغرام جزء من مليون من الغرام.",
+  "How much of it does your nose need? Studies are very far apart: from 0.03 to 1,700 micrograms per litre. [6] A microgram is a millionth of a gram."
+ ],
+ "price": {
+  "fig": "$837 / $1,048.09",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "by": [
+   "Sigma-Aldrich",
+   "Thomas Scientific"
+  ],
+  "basis": [
+   "هذا سعر عبوة كيلو من النوع المصنّع، بنقاوة 98٪ أو أكثر، عند بائعين في أمريكا: الأول سعر Sigma-Aldrich، [7] والثاني سعر Thomas Scientific، وهو يبيع نفس منتج Sigma. [8] الاثنين ما يذكرون الضريبة.",
+   "That is for a 1 kg pack of the synthetic grade, 98% pure or more, from two US sellers: the first price is Sigma-Aldrich's, [7] the second is from Thomas Scientific, which resells the Sigma product. [8] Neither mentions tax."
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل، مو الأكل. IFRA ما منعته، بس تحط حد لكميته في العطر، ومن الأسباب حساسية الجلد. [9]\nأقصى شي مسموح في العطر الجاهز 0.25٪، وهذي عندهم الفئة 4، والمعيار من التعديل 49 وباقي في التعديل 51. وأسبابه حساسية الجلد، وضررها المحتمل لو امتصها الجسم. [9]\nأما المادة المركّزة، فأغلب الشركات اللي بلّغت الوكالة الأوروبية ECHA كتبت إنها ممكن تسبب حساسية للجلد وتهيّج العين بقوة، وبعضها كتب إنها تضر إذا انبلعت. [12]\nوبحثنا برقم CAS في اللائحة الأوروبية 1223/2009، نسخة 1 مايو 2026، وما لقيناه. [10] ولا لقيناه في قوائم هيئة الغذاء والدواء السعودية كما قريناها يوم 22 ديسمبر 2026، وفيها صفحتين من قائمة المحظور ما انفتحت. [11][14]",
+  "These lines concern perfume and cosmetics, not food. IFRA has not banned it but sets a limit on how much of it a perfume may hold, skin allergy being one reason. [9]\nThe limit for perfumes (category 4) is 0.25% of the finished product; the standard dates from the 49th Amendment and still stands in the 51st. The reasons are skin allergy and possible harm if the body absorbs it. [9]\nAs for the concentrated substance, most companies that reported to the European agency ECHA wrote that it may cause a skin allergy and serious eye irritation, and some that it is harmful if swallowed. [12]\nWe searched by CAS number in EU Regulation 1223/2009, version of 1 May 2026, and did not find it. [10] Nor did we find it in the Saudi Food and Drug Authority lists as read on 22 December 2026, where two pages of the prohibited list did not open. [11][14]"
+ ]
+}

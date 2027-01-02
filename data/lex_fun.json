@@ -11955,5 +11955,215 @@
     "key": "rk_ar"
    }
   ]
+ },
+ "manzanate": {
+  "hook": [
+   "في دراسة، أسبوعين مع ريحة وحدة ضعّفت شم الناس لها، وبعد أسبوع راحة صار أدق من قبل.",
+   "In one study, two weeks with a single smell dulled people's sense of it; after a week's rest it was sharper than before.",
+   "mz_h21"
+  ],
+  "near": [
+   "شم تفاحة خضرا قبل ما تقشرها: قشر التفاح من أوصاف هالريحة.",
+   "Smell a green apple before you peel it: apple skin is one of the words used for it.",
+   "mz_gs"
+  ],
+  "myth": [
+   "تحسب عطرك راح لأنك ما عدت تشمه؟ ممكن أنفك تعوّد عليه بس.",
+   "Think your perfume has gone because you can't smell it? Your nose may simply have got used to it.",
+   "mz_h17"
+  ],
+  "clues": [
+   [
+    "اسمي قريب من كلمة إسبانية، وتصغيرها عندهم اسم البابونج",
+    "My name is close to a Spanish word whose diminutive is chamomile",
+    "mz_r2"
+   ],
+   [
+    "عُشر جزء يكفيني في خلطة من 100 جزء",
+    "A tenth of a part is all I need in a blend of 100",
+    "mz_dm"
+   ],
+   [
+    "ريحتي قشرة تفاح أخضر في الشامبو",
+    "I smell of green apple peel, and live in shampoo",
+    "mz_st"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "iso-e-super",
+    "why": [
+     "مع بعض في خلطة التفاح الأخضر من IFF",
+     "Together in IFF's green apple blend"
+    ],
+    "key": "mz_dm"
+   },
+   {
+    "id": "dihydromyrcenol",
+    "why": [
+     "في نفس خلطة التفاح الأخضر من IFF",
+     "In the same green apple blend from IFF"
+    ],
+    "key": "mz_dm"
+   }
+  ]
+ },
+ "hyraceum": {
+  "hook": [
+   "الشاعر جرير ضحك على وحدة تدهنت ببول الوبر، وهي تحسبه عطر.",
+   "The poet Jarir laughed at a woman who rubbed on hyrax urine, thinking it was perfume.",
+   "hyr_taj"
+  ],
+  "near": [
+   "في محل العطارة ممكن تلقاه باسم «صن الوبر».",
+   "In a herb shop you may find it under the name sinn al-wabr.",
+   "hyr_mey"
+  ],
+  "myth": [
+   "تحسب الوبر من الفيران؟ لا، قرابته البعيدة مع الفيل.",
+   "Think the hyrax is a kind of rat? No, its distant relative is the elephant.",
+   "hyr_spa"
+  ],
+  "clues": [
+   [
+    "ريحتي تذكّرك بالمسك والتبغ والعود، وأنا مو واحد منهم",
+    "I remind you of musk, tobacco and oud, and I am none of them",
+    "hyr_dsm"
+   ],
+   [
+    "العلماء يقرون طبقاتي عشان يعرفون الجو زمان",
+    "Scientists read my layers to learn about past climates",
+    "hyr_cord"
+   ],
+   [
+    "أصلي حيوان جبلي، تحسبه أرنب وهو قريب الفيل",
+    "I come from a mountain animal: a rabbit to look at, a relative of the elephant",
+    "hyr_spa"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "rose",
+    "why": [
+     "الورد يهدّي ريحته القوية، على كلام خبيرة العطور سيلفين دولاكورت",
+     "Rose calms its harsh smell, says the fragrance expert Sylvaine Delacourte"
+    ],
+    "key": "hyr_del"
+   }
+  ]
+ },
+ "furaneol": {
+  "hook": [
+   "فيه صرصور ذكره يجذب الأنثى بريحة كراميل، والفورانيول وحدة من المادتين اللي تطلّعها.",
+   "A male cockroach attracts the female with a caramel smell, and furaneol is one of the two substances behind it.",
+   "fu_bug"
+  ],
+  "near": [
+   "قرّب خشمك من فراولة مستوية أو فنجال قهوة: لمسة الكراميل فيهم من الفورانيول.",
+   "Hold a ripe strawberry or a cup of coffee to your nose: the hint of caramel comes from furaneol.",
+   "fu_lsb"
+  ],
+  "myth": [
+   "تحسب المادة كل ما كانت أصفى صارت ريحتها أقوى؟ الفورانيول الصافي الناشف ريحته خفيفة، وفي الأكل شوي منه يكفي.",
+   "Think the purer the substance, the stronger the smell? Pure dry furaneol smells faint, yet a trace in food is enough.",
+   "fu_pat"
+  ],
+  "clues": [
+   [
+    "إذا خربت، صارت ريحتي حلبة",
+    "When I spoil, I smell of fenugreek",
+    "fu_pf"
+   ],
+   [
+    "جرّبوني على مئات الأقفال في الخشم، وفتحت واحد بس",
+    "They tried me on hundreds of locks in the nose, and I opened just one",
+    "fu_lsb"
+   ],
+   [
+    "ريحتي كراميل، وتلقاني في الفراولة المستوية",
+    "I smell of caramel, and you find me in ripe strawberries",
+    "fu_lsb"
+   ]
+  ],
+  "pair": null
+ },
+ "rosalva": {
+  "hook": [
+   "زِدها يزيد الشمع والزيت، وقلّلها يبان لك الورد.",
+   "Add more and the wax and oil grow; use less and the rose shows.",
+   "ros_ar"
+  ],
+  "near": [
+   "نفس المادة موجودة في الهيل اللي في قهوتك.",
+   "The cardamom in your coffee contains the same compound.",
+   "ros_ri"
+  ],
+  "myth": [
+   "تحسب مادة الورد تنفع للورد بس؟ لا، يستخدمونها حتى في عطور ما هي ورد.",
+   "Think a rose material is only for rose? No, it is used in perfumes that are not rose at all.",
+   "ros_ar"
+  ],
+  "clues": [
+   [
+    "في ريحتي ورد ومعدن وفطر",
+    "Rose, metal and mushroom meet in my smell",
+    "ros_st"
+   ],
+   [
+    "نجحت في الصابون لين قالوا ما أصلح إلا له",
+    "I did so well in soap that they thought I was only for soap",
+    "ros_ar"
+   ],
+   [
+    "إذا زدتني زاد شمعي، وإذا خففتني بان وردي",
+    "Add more of me and I turn waxier; dilute me and my rose shows",
+    "ros_ar"
+   ]
+  ],
+  "pair": null
+ },
+ "melonal": {
+  "hook": [
+   "فيه مادة تعطي العطر ريحة قشر الشمام، ونفسها موجودة في عصير الجح الطازج.",
+   "One material that gives perfume a melon-skin smell is found in fresh watermelon juice too.",
+   "me_wat"
+  ],
+  "near": [
+   "قشرة الشمام من برا، وانت تقطّعه في المطبخ.",
+   "The outer skin of a melon, as you cut it in the kitchen.",
+   "me_arc"
+  ],
+  "myth": [
+   "تحسب الميلونال معصور من الشمام؟ لا، عادةً ينصنع في المصنع، والشمام ما فيه منه إلا القليل.",
+   "Think Melonal is pressed from melons? It is usually manufactured, and melon holds very little of it.",
+   "me_mel"
+  ],
+  "clues": [
+   [
+    "أختي ساكنة في راس نملة صفرا، والغالب إنها إنذار.",
+    "My sister sits in a yellow ant's head, probably as an alarm.",
+    "me_ant"
+   ],
+   [
+    "زمان كانوا يعطّرون فيني لوشن الخيار.",
+    "They used to scent cucumber lotion with me.",
+    "me_arc"
+   ],
+   [
+    "ريحتي قشر فاكهة الصيف، وإذا خففوني صرت أحلى.",
+    "I smell of a summer fruit's skin, and dilution makes me sweeter.",
+    "me_arc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "calone",
+    "why": [
+     "اجتمع مع الكالون في عطر رجالي منعش، حسب صانع العطور بوا كامبس",
+     "It meets Calone in a fresh men's scent, according to the perfumer Boix Camps"
+    ],
+    "key": "me_boix"
+   }
+  ]
  }
 }

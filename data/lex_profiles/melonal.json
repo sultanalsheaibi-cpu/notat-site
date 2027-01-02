@@ -1,0 +1,103 @@
+{
+ "id": "melonal",
+ "src": [
+  [
+   "Arctander (1969), Perfume and Flavor Chemicals, entry 1011",
+   "https://archive.org/details/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79"
+  ],
+  [
+   "ScenTree (perfumery database): Melonal",
+   "https://www.scentree.co/en/Melonal%C2%AE.html"
+  ],
+  [
+   "The Good Scents Company: melon heptenal",
+   "https://www.thegoodscentscompany.com/data/rw1019891.html"
+  ],
+  [
+   "US patent 9765003 (BASF): making 2,6-dimethyl-5-hepten-1-al",
+   "https://patents.google.com/patent/US9765003"
+  ],
+  [
+   "Krackeler Scientific (seller): Sigma-Aldrich W238902",
+   "https://www.krackeler.com/catalog/sigma/ALDRICH/W238902"
+  ],
+  [
+   "Hermitage Oils (seller): Melonal Natural Isolate",
+   "https://hermitageoils.com/product/melonal/"
+  ],
+  [
+   "Yang et al. (2020), aroma of fresh and heated watermelon juice, LWT (abstract)",
+   "https://europepmc.org/article/AGR/IND607159456"
+  ],
+  [
+   "RIFM safety assessment: 2,6-dimethyl-5-heptenal, Food and Chemical Toxicology 163 (2022)",
+   "https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/106-72-9_0.pdf"
+  ],
+  [
+   "NextSDS: 2,6-dimethylhept-5-enal, hazard class from the REACH registration",
+   "https://nextsds.com/substances/106-72-9"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "المادة نفسها مثل ما تنباع لصنّاع العطور: سائل خفيف، بدون لون أو أصفر باهت",
+  "The material as sold to perfumers: a thin liquid, colourless to pale yellow"
+ ],
+ "layers": null,
+ "lasting": [
+  "المركّز منه، حسب موقع The Good Scents Company، يقعد 144 ساعة، وما يقول الموقع كيف قاسها. [3] ولما خففوه في تجربة راح أسرع: شركة BASF خففت عيّنتها بالكحول على شريط ورق، وبعد ساعة ما بقى إلا ريحة غبار خفيفة، وبعد 24 ساعة راحت تقريبًا. [4] وما لقينا تجربة على الجلد.",
+  "Undiluted, according to The Good Scents Company, it stays for 144 hours, though the site does not say how that was measured. [3] Diluted, it went faster in one test: BASF thinned its sample with alcohol on a paper strip, and after an hour only a faint dusty smell was left, and after 24 hours it was almost gone. [4] We found no test on skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الميلونال",
+    "Melonal"
+   ],
+   "f": "C9H16O",
+   "smiles": "CC(CCC=C(C)C)C=O",
+   "d": [
+    "أركتاندر يقول إن ريحته قوية وخضرا مثل قشر الشمام، وتحلى إذا تخفف. [1] وخشمك يلقطه حتى لو كان قليل مرة: 1.3 جزء من مليار من الجرام في لتر هوا، حسب ScenTree. [2] والباحثين شمّوه في عصير حبحب طازج، وطلع من المواد اللي تعطيه ريحته. [7]",
+    "Arctander found it strong and green like melon skin, sweeter when diluted. [1] Your nose catches it even when there is hardly any: 1.3 billionths of a gram in a litre of air, according to ScenTree. [2] In fresh watermelon juice, researchers smelled it among the materials that give the juice its scent. [7]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,56.9 L 235.2,83.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 235.2,83.3 L 192.0,61.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 192.0,61.2 L 151.2,87.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 151.2,87.6 L 108.0,65.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 108.0,65.5 L 67.2,91.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 108.4,73.9 L 74.7,95.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 67.2,91.9 L 24.0,69.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-5 atom-7' d='M 67.2,91.9 L 69.7,140.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-1 atom-8' d='M 235.2,83.3 L 237.7,131.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 237.7,131.8 L 204.9,153.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 230.3,128.0 L 200.9,147.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 194.2,62.3 L 192.0,61.2 L 190.0,62.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 153.3,86.3 L 151.2,87.6 L 149.1,86.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 110.2,66.6 L 108.0,65.5 L 106.0,66.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 237.6,129.4 L 237.7,131.8 L 236.1,132.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-9' d='M 188.7 155.2\nQ 188.7 151.9, 190.3 150.0\nQ 192.0 148.2, 195.0 148.2\nQ 198.1 148.2, 199.7 150.0\nQ 201.3 151.9, 201.3 155.2\nQ 201.3 158.5, 199.7 160.4\nQ 198.0 162.3, 195.0 162.3\nQ 192.0 162.3, 190.3 160.4\nQ 188.7 158.5, 188.7 155.2\nM 195.0 160.8\nQ 197.1 160.8, 198.2 159.4\nQ 199.4 157.9, 199.4 155.2\nQ 199.4 152.5, 198.2 151.1\nQ 197.1 149.7, 195.0 149.7\nQ 192.9 149.7, 191.8 151.1\nQ 190.6 152.5, 190.6 155.2\nQ 190.6 158.0, 191.8 159.4\nQ 192.9 160.8, 195.0 160.8\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "جزيئه يجي بشكلين مثل اليد اليمين واليسار، والعطور تستخدمهم مخلوطين. [2]",
+  "The molecule comes in two forms, like a right and a left hand, and perfumery uses them mixed. [2]"
+ ],
+ "price": {
+  "fig": "$433.29",
+  "unit": [
+   "للكيلو من النوع المصنّع، بالتجزئة",
+   "per kilo, synthetic, retail"
+  ],
+  "basis": [
+   "سعر معلن لعبوة كيلو من المادة الخام عند الموزّع الأمريكي Krackeler، من Sigma-Aldrich، وما يذكر الضريبة. [5] والنسخة الطبيعية أغلى: 995 يورو للكيلو قبل الضريبة عند Hermitage. [6]",
+   "Listed for a 1 kg pack of the raw material, from Sigma-Aldrich, at the US distributor Krackeler; tax is not mentioned. [5] The natural version costs more: €995 per kilo before tax at Hermitage. [6]"
+  ],
+  "trade": null,
+  "date": "2026-12-24"
+ },
+ "safety": [
+  "هالأسطر عن العطور ومنتجات العناية، مو عن أكل الشمام. معهد RIFM، اللي يدرس سلامة مواد العطور، يقول إنه ممكن يسبب حساسية في الجلد، ويشوفه آمن إذا انحط بالحدود اللي وصفها. [8] وما لقينا له منع في القوائم اللي فتحناها. [10] [11] [12]\nهذا تقييم 2022، وحل محل تقييم أقدم من 2015. يحدد 1.1٪ من العطر الجاهز كأعلى نسبة، وللمنتجات الثانية حدود ثانية. والمستوى اللي ما يُنتظر منه تحسيس (NESIL) قدره 7000 ميكروجرام لكل سنتيمتر مربع، أخذه من مادة قريبة هي السيترونيلال. [8] وScenTree [2] وتسجيلها الأوروبي [9] يحطون عليه عبارة H317، يعني ممكن يسبب حساسية للجلد.\nوما لقينا له معيار خاص في تعديل IFRA رقم 51، [10] ولا لقينا رقمه في ملاحق اللائحة الأوروبية للتجميل، نسخة 1 مايو 2026، [11] ولا في الصفحات اللي انفتحت معنا من قوائم هيئة الغذاء والدواء السعودية. [12][13]",
+  "These lines concern perfume and care products, not eating melon. RIFM, an institute that studies the safety of fragrance materials, says it may cause skin allergy and found it safe within the limits it describes. [8] We found no ban on it in the lists we opened. [10] [11] [12]\nThis is the 2022 assessment, which replaced an older one from 2015. It gives 1.1% of the finished perfume as the highest share, with other limits for other products. The level not expected to cause sensitisation (NESIL) is 7000 micrograms per square centimetre, taken from a close relative, citronellal. [8] ScenTree [2] and its European registration [9] give it the phrase H317, meaning it may cause skin allergy.\nWe found no standard of its own in the IFRA 51st Amendment, [10] nor its number in the annexes of the EU cosmetics regulation, version of 1 May 2026, [11] nor in the pages we could open of the Saudi Food and Drug Authority lists. [12][13]"
+ ]
+}
