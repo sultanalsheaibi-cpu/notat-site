@@ -2311,5 +2311,50 @@
    "ناس قالوا ريحتي برتقال، وناس قالوا لحم",
    "Some say I smell of orange, some meat"
   ]
+ },
+ {
+  "id": "ebanol",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بديت شائبة داخل صندل مصنّع، وصرت أقوى منه",
+   "I began as an impurity in synthetic sandalwood"
+  ]
+ },
+ {
+  "id": "sweet-clover",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "اسمي تاج، وريحتي تقوى إذا نشفت",
+   "Named for a crown, sweeter once I dry"
+  ]
+ },
+ {
+  "id": "fig-leaf",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "أبدأ عشب أخضر، وأنتهي عسل",
+   "I start green and end as honey"
+  ]
+ },
+ {
+  "id": "tomato-leaf",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "ريحتي في ورقي، مو في ثمرتي",
+   "My smell lives in my leaves, not fruit"
+  ]
+ },
+ {
+  "id": "raspberry-ketone",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "اللي صنعوني كانوا يدرسون الزنجبيل، وما ذكروا ريحتي",
+   "Ginger researchers made me and skipped my smell"
+  ]
  }
 ]

@@ -5907,6 +5907,115 @@
    "kind": "molecule",
    "alt": "aldehyde c-8 aldehyde c8 c-8 c8 octanal n-octanal octyl aldehyde octaldehyde octylaldehyde caprylic aldehyde caprylaldehyde orange aldehyde oktanal oktanaali 124-13-0 オクタナール Октаналь 辛醛 اکتانال اوکٹینل الدهيد ألدهيد الالدهيد الألدهيد سي 8 سي-8 أوكتانال اوكتانال الأوكتانال الاوكتانال أوكتانالدهيد ألدهيد الأوكتيل ألدهيد الكابريليك اوكتنال",
    "film": []
+  },
+  "ebanol": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ebanol ebanol giv givaudan epanol matsunol mohanol muscosandrol prabanol sandal pentenol trimethylcyclopentenyl methylisopentenol 67801-20-1 synthetic sandalwood الإيبانول إيبانول ايبانول الايبانول ابانول إبانول صندل صناعي صندل مصنع صندل كيميائي بديل الصندل ريحة الصندل",
+   "film": []
+  },
+  "sweet-clover": {
+   "fam": [
+    "herbal",
+    "gourmand"
+   ],
+   "role": [
+    "heart",
+    "base"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "فرنسا وبلغاريا",
+    "France and Bulgaria"
+   ],
+   "kind": "natural",
+   "alt": "sweet clover yellow sweet clover sweetclover melilot melilotus officinalis melilotus absolute king's clover mélilot melilot couronne royale corona de rey meliloto steinklee honigklee kokulu yonca донник حندقوق الحندقوق حندقوقى حندقوق بستاني اكليل الملك إكليل الملك حنتم 8023-73-2",
+   "film": []
+  },
+  "fig-leaf": {
+   "fam": [
+    "green"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "med"
+   ],
+   "land": [
+    "غراس، جنوب فرنسا",
+    "Grasse, southern France"
+   ],
+   "kind": "natural",
+   "alt": "fig leaf fig leaves figleaf fig leaf absolute fig tree ficus carica figuier feuille de figuier higuera fico figueira feigenbaum ichijiku イチジク инжир ورق التين ورق تين ورقة التين ورقة تين شجرة التين تين التين حماط الحماط حماط بلس تين بري",
+   "film": []
+  },
+  "tomato-leaf": {
+   "fam": [
+    "green",
+    "herbal",
+    "earthy"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "solvent"
+   ],
+   "reg": [
+    "africa"
+   ],
+   "land": [
+    "مصر",
+    "Egypt"
+   ],
+   "kind": "natural",
+   "alt": "tomato leaf tomato leaves tomato leaf absolute tomatoe leaf tomato vine solanum lycopersicum lycopersicon esculentum feuille de tomate tomate feuille 90131-63-8 ورق الطماطم ورق طماطم ورق الطماط أوراق الطماطم ورق البندورة ورق بندورة ورق الطماطة ورق الأوطة طماطم طماطة بندورة أوطة مطلق ورق الطماطم",
+   "film": []
+  },
+  "raspberry-ketone": {
+   "fam": [
+    "fruit",
+    "gourmand"
+   ],
+   "role": [
+    "base",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "raspberry ketone raspberry ketones rasberry ketone raspbery ketone frambinone frambinon frambione oxyphenylon oxanone rasketone rheosmin corps n 112 p-hydroxybenzylacetone p-hydroxybenzyl acetone 4-(4-hydroxyphenyl)butan-2-one 4-(4-hydroxyphenyl)-2-butanone hydroxyphenyl butanone para-hydroxyphenylbutanone 5471-51-2 framboise ceton himbeer keton cétone de framboise كيتون التوت كيتون التوت الأحمر كيتون التوت الاحمر راسبيري كيتون راسبري كيتون فرامبينون ريحة توت العليق ريحة مربى التوت",
+   "film": []
   }
  }
 }
