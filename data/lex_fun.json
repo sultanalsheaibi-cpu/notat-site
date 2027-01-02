@@ -12165,5 +12165,223 @@
     "key": "me_boix"
    }
   ]
+ },
+ "isobutyl-quinoline": {
+  "hook": [
+   "مادة مشهورة لريحة الجلد، ولما شمّها الناس لحالها، 5٪ بس قالوا جلد.",
+   "A famous material for leather, yet when people smelled it alone, only 5% said leather.",
+   "ibq_dra"
+  ],
+  "near": [
+   "شم فلفل بارد أخضر أول ما تقصّه: واحد من كل خمسة تقريبًا لقى ريحته في هالمادة.",
+   "Smell a green pepper just as you cut it: about one in five found that smell in this material.",
+   "ibq_dra"
+  ],
+  "myth": [
+   "تحسب عطور الجلد طول عمرها رجالية؟ في عشرينات القرن الماضي وثلاثيناته كانت موجّهة للنساء.",
+   "Think leather perfumes were always for men? In the 1920s and 1930s they were aimed at women.",
+   "ibq_nez"
+  ],
+  "clues": [
+   [
+    "ناس شمّوني وقالوا فلفل بارد",
+    "Some smelled me and said green pepper",
+    "ibq_dra"
+   ],
+   [
+    "نزلت في عطر رفعته عارضات معهم سكاكين",
+    "I was in a perfume held up by models with knives",
+    "ibq_ano"
+   ],
+   [
+    "صانع العطور يناديني إذا بغى ريحة الجلد",
+    "A perfumer calls me when leather is wanted",
+    "ibq_sct"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "galbanum",
+    "why": [
+     "دار روبرت بيغيه تذكر القنة (الجالبانوم) والجلد مع بعض في Bandit",
+     "The house of Robert Piguet lists galbanum and leather together in Bandit"
+    ],
+    "key": "ibq_pig"
+   },
+   {
+    "id": "oakmoss",
+    "why": [
+     "أركتاندر يحط طحلب البلوط بين المواد اللي تثبّتها",
+     "Arctander names oakmoss among the materials that hold it down"
+    ],
+    "key": "ibq_arc"
+   }
+  ]
+ },
+ "galbascone": {
+  "hook": [
+   "كانت سبب رفض الإنتاج في فحص الجودة، وبعدين عزلوها وعطوها اسم.",
+   "It got batches turned away by quality control; later it was isolated and given a name.",
+   "gal_pf"
+  ],
+  "near": [
+   "تخيّل أناناسة لسا خضرا، وجنبها زهرة هياسنت.",
+   "Picture a pineapple that is still green, with a hyacinth flower beside it.",
+   "gal_ds"
+  ],
+  "myth": [
+   "تحسب ريحة الأناناس في العطر جاية من أناناس؟ هذي المادة ما هي موجودة في الطبيعة أصلًا.",
+   "Think a pineapple smell in perfume comes from pineapple? This material does not exist in nature at all.",
+   "galbascone__gal_sc"
+  ],
+  "clues": [
+   [
+    "أول ما عرفوني كنت ريحة دخيلة على مادة ثانية",
+    "They first knew me as a stray smell in another material",
+    "gal_wi"
+   ],
+   [
+    "جرام مني في الكيلو أكثر شي تنصح به الشركة",
+    "One gram per kilo is the most my maker advises",
+    "gal_sh"
+   ],
+   [
+    "ريحتي أناناس أخضر، وما عمري شفت أناناس",
+    "I smell of green pineapple, yet I never met one",
+    "gal_ds"
+   ]
+  ],
+  "pair": null
+ },
+ "karanal": {
+  "hook": [
+   "اسمها مأخوذ من اسم كيميائية اشتغلت عليها: كارين روسيتر. كارين، كارانال.",
+   "It is named after a chemist who worked on it, Karen Rossiter: Karen, Karanal.",
+   "kar_ss"
+  ],
+  "near": [
+   "كانت تنحط في الشامبو ومنعم الملابس، لأن ريحتها تمسك في الألياف.",
+   "It went into shampoos and fabric softeners, because its smell clings to fibres.",
+   "kar_ps"
+  ],
+  "myth": [
+   "تحسب كل الناس يشمون نفس الريحة؟ لوكا تورين يقول إن ناس قليلة تشم كارانال بول.",
+   "Think everyone smells the same thing? Luca Turin says a few people smell Karanal as urine.",
+   "kar_lt"
+  ],
+  "clues": [
+   [
+    "شيل مني فرعين صغار، وتصير ريحتي قشر قريب فروت",
+    "Take two small branches off me and I smell of grapefruit peel",
+    "kar_pat"
+   ],
+   [
+    "ناقد يقول إن ناس قليلة تشمني بول، والباقين خشب",
+    "One critic says a few people smell me as urine, the rest as wood",
+    "kar_lt"
+   ],
+   [
+    "خشب شائك يلسع الأنف، ومنعتني أوروبا في 2023",
+    "A spiky wood that stings the nose; Europe banned me in 2023",
+    "kar_reg"
+   ]
+  ],
+  "pair": null
+ },
+ "ambrocenide": {
+  "hook": [
+   "في تجربة صغيرة زادوا تركيزه 100 ضعف، وقوة ريحته بقت مثل ما هي تقريبًا.",
+   "In a small test its concentration rose 100 times, and its strength hardly changed.",
+   "amc_zy"
+  ],
+  "near": [
+   "نشرة الشركة تعطيه أعلى تقييم في مسحوق الغسيل ومنعّم الملابس.",
+   "Its maker gives it the top rating in washing powder and fabric softener.",
+   "amc_sym"
+  ],
+  "myth": [
+   "تحسبه زيت خشب أرز؟ يبدا منه، لكن الجزيء نفسه ما هو موجود في الطبيعة.",
+   "Think it is cedarwood oil? It starts there, but the molecule itself does not occur in nature.",
+   "amc_sym"
+  ],
+  "clues": [
+   [
+    "غسلوني في القطن، وبعد 18 يوم بقى مني أثر خفيف",
+    "Washed into cotton, I left a faint trace after 18 days",
+    "amc_us"
+   ],
+   [
+    "أصلي من زيت خشب، وآخرتي بلورات بيضا",
+    "I begin in the oil of a wood and end as white crystals",
+    "amc_lik"
+   ],
+   [
+    "ريحتي خشب وعنبر، وألسع الخشم ببرودة",
+    "I smell of wood and ambergris, with an icy prickle in the nose",
+    "amc_sc"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "jasmine",
+    "why": [
+     "في براءة المادة، خلّى خلطة الياسمين تفوح أكثر وتثبت أطول",
+     "In its patent it made a jasmine blend spread further and last longer"
+    ],
+    "key": "amc_ep"
+   },
+   {
+    "id": "musk",
+    "why": [
+     "الشركة تقول إنه يخلّي المسك ينشم من أول العطر",
+     "Its maker says it lets musk be noticed from the opening"
+    ],
+    "key": "amc_sym"
+   }
+  ]
+ },
+ "georgywood": {
+  "hook": [
+   "«الخشب الجورجي» في وصف عطرك ما هو من جورجيا: جاي من اسم رجّال كيميائي، غيورغ فراتر.",
+   "The \"Georgian wood\" in your perfume's notes is not from Georgia: it comes from the name of a chemist, Georg Fráter.",
+   "geo_ch"
+  ],
+  "near": [
+   "في عطر Bois Impérial: الدار تذكره بالاسم وتقول إن ريحته قريبة من خشب الأرز.",
+   "In the perfume Bois Impérial: the house names it and says it has cedar tones.",
+   "geo_ep"
+  ],
+  "myth": [
+   "تحسب كل «خشب» في وصف العطر جا من شجرة؟ هذا يطلع من المختبر، بدون ولا نشارة.",
+   "Think every \"wood\" in a perfume's notes came from a tree? This one comes from a lab, without a speck of sawdust.",
+   "geo_ch"
+  ],
+  "clues": [
+   [
+    "لي توأم في المراية، ريحته حادة ومعفّنة",
+    "I have a mirror twin that smells sharp and musty",
+    "geo_bj"
+   ],
+   [
+    "صنعوني وهم يدورون أقوى من مادة طلعت بالصدفة",
+    "They made me while looking for something stronger than a material found by accident",
+    "geo_ch"
+   ],
+   [
+    "اسمي يقول خشب، وهو على اسم كيميائي مو على اسم شجرة",
+    "My name says wood, yet I am named after a chemist, not a tree",
+    "geo_ch"
+   ]
+  ],
+  "pair": [
+   {
+    "id": "vetiver",
+    "why": [
+     "دار Essential Parfums حاطّته مع الفيتيفر في Bois Impérial: الأخضر الترابي مع نبرة الأرز.",
+     "Essential Parfums sets it beside vetiver in Bois Impérial: earthy green with cedar tones."
+    ],
+    "key": "geo_ep"
+   }
+  ]
  }
 }

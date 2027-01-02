@@ -208,35 +208,35 @@
 "2026-12-29"
 ],
 "index|ar": [
-"1753d2648fbcc22dcabadc13259537f4",
+"df78e146fa7ae880966fd31daea0f408",
 "2027-01-02"
 ],
 "index|en": [
-"57b55f47c8c92bb185af935f903538df",
+"396a43797404dbddf5a039a2c56f8796",
 "2027-01-02"
 ],
 "index|es": [
-"3725f5626f1353ad6291cbd9ba842691",
+"eefa8847d0865824bb27b0bdad743671",
 "2027-01-02"
 ],
 "index|fr": [
-"1e21992caea595bc6a2a80acc81a16b3",
+"121c9430fda2af97a438f272ef7e11d6",
 "2027-01-02"
 ],
 "ingredients|ar": [
-"08041bc0b8add1a479fab2acb9f45b3b",
+"2f7fc6aa3e02c7db021c55f6f8164511",
 "2027-01-02"
 ],
 "ingredients|en": [
-"c92ac7341861fa9bf9671abdf6fa240f",
+"5f2c9e554903e4c0eb8058ebbfac317e",
 "2027-01-02"
 ],
 "ingredients|es": [
-"11192355f913a736338eaec203630b63",
+"9f77c58ddb4fc830fbce40018d12e0c8",
 "2027-01-02"
 ],
 "ingredients|fr": [
-"dd30940839e881dd5894c313fdb8b4b8",
+"39f48c51293a62f47edc9b42f3d48ad7",
 "2027-01-02"
 ],
 "lexicon/accord|ar": [
@@ -493,6 +493,22 @@
 ],
 "lexicon/ambrettolide|fr": [
 "ad5498a7494154ac3f37527b19c53862",
+"2027-01-02"
+],
+"lexicon/ambrocenide|ar": [
+"a98e130a95a7243a7d87d1631a067404",
+"2027-01-02"
+],
+"lexicon/ambrocenide|en": [
+"dadc5af2389ed63f8447fe232a3eff39",
+"2027-01-02"
+],
+"lexicon/ambrocenide|es": [
+"a23981d14327b762590299a10e62e4b0",
+"2027-01-02"
+],
+"lexicon/ambrocenide|fr": [
+"8f4ffe9b12b389d4562c3e2d70ce80b4",
 "2027-01-02"
 ],
 "lexicon/ambroxan|ar": [
@@ -2072,11 +2088,11 @@
 "2027-01-02"
 ],
 "lexicon/fig-leaf|es": [
-"5bf98b380d373f4f1d381f5d833bd5de",
+"c184759bdeaa6e01c447b8ee8b29cbeb",
 "2027-01-02"
 ],
 "lexicon/fig-leaf|fr": [
-"7877d073d04afeb24d24cf2e6f69736c",
+"296086d73d4bc2aba0a493c8cb6dae85",
 "2027-01-02"
 ],
 "lexicon/fir-siberian|ar": [
@@ -2190,6 +2206,38 @@
 "lexicon/galbanum|fr": [
 "788146c4a5ed67ed34961e4d8cc03b00",
 "2027-01-01"
+],
+"lexicon/galbascone|ar": [
+"03b0ce1467549eb722f28b1822f1cbc5",
+"2027-01-02"
+],
+"lexicon/galbascone|en": [
+"c666e95949479052b35a186b700454d1",
+"2027-01-02"
+],
+"lexicon/galbascone|es": [
+"a077a68276f3332b641a0413cc469f0d",
+"2027-01-02"
+],
+"lexicon/galbascone|fr": [
+"ea4fc33b1d749c4f7bb1f847dc5268c5",
+"2027-01-02"
+],
+"lexicon/georgywood|ar": [
+"caa47f84fb101b70dfc62708d1415308",
+"2027-01-02"
+],
+"lexicon/georgywood|en": [
+"eda8fb6fac47c7fac34dd90e3b526725",
+"2027-01-02"
+],
+"lexicon/georgywood|es": [
+"2ae21f8d83fb213c126aefc0eb09bdea",
+"2027-01-02"
+],
+"lexicon/georgywood|fr": [
+"3cd2e89ca47b0df53da537fc71c1bcdc",
+"2027-01-02"
 ],
 "lexicon/geraniol|ar": [
 "4bda85dd569d458c99f6f06cc4ce8512",
@@ -2671,6 +2719,22 @@
 "a09f81f8bfc1c89cd2fbed409fe3997a",
 "2027-01-01"
 ],
+"lexicon/isobutyl-quinoline|ar": [
+"41dd38e33bad715a8c24933e6db54497",
+"2027-01-02"
+],
+"lexicon/isobutyl-quinoline|en": [
+"fe5c96248a5ebf599dc7efafb546c63e",
+"2027-01-02"
+],
+"lexicon/isobutyl-quinoline|es": [
+"0af1c19aac5c70332484f9396ee16f1f",
+"2027-01-02"
+],
+"lexicon/isobutyl-quinoline|fr": [
+"ffbef4460aa723b1e6840bef8ff5b6bf",
+"2027-01-02"
+],
 "lexicon/isoeugenol|ar": [
 "b5dda6c488b8170a55f4ab90cd5b6806",
 "2027-01-01"
@@ -2798,6 +2862,22 @@
 "lexicon/kaffir-lime|fr": [
 "3b7225a1e24e62e3bc368fd5e0cf702f",
 "2027-01-01"
+],
+"lexicon/karanal|ar": [
+"2da48762714c864dc343749ff5d4b541",
+"2027-01-02"
+],
+"lexicon/karanal|en": [
+"a720d1a178c50d741b5eecff38b6b4f0",
+"2027-01-02"
+],
+"lexicon/karanal|es": [
+"bc567cff4464d1d79eee899c699ac1aa",
+"2027-01-02"
+],
+"lexicon/karanal|fr": [
+"1e7476a830165c2489bbbb9fbcf1cba2",
+"2027-01-02"
 ],
 "lexicon/labdanum|ar": [
 "1c119b431f630190e65120525d44152f",
@@ -3176,11 +3256,11 @@
 "2027-01-02"
 ],
 "lexicon/melonal|es": [
-"efc69a03b9af1077aa94c432d2eada12",
+"d7e0991a69fd4f158af9a37d44a747c9",
 "2027-01-02"
 ],
 "lexicon/melonal|fr": [
-"7391efc9e96f19dd25e7d38f003db298",
+"dc780f0c2a7ebe95265d90347f151fd5",
 "2027-01-02"
 ],
 "lexicon/menthol|ar": [
@@ -3240,12 +3320,12 @@
 "2027-01-01"
 ],
 "lexicon/methyl-jasmonate|es": [
-"84914365d67f39ee82c9c3c03388cffa",
-"2027-01-01"
+"4d5e688b1548ecb92d72a35fe8c498b3",
+"2027-01-02"
 ],
 "lexicon/methyl-jasmonate|fr": [
-"e679d8a45cddcbfdd39daa56af4c62d9",
-"2027-01-01"
+"5133d1bde58ea835b4449df67be72d5c",
+"2027-01-02"
 ],
 "lexicon/methyl-salicylate|ar": [
 "0fa3886a20f852c372c7652929966dd6",
@@ -3912,11 +3992,11 @@
 "2027-01-02"
 ],
 "lexicon/rosalva|es": [
-"c45889f294aca2a8017c9992c8343d09",
+"a8f58d4bf5bd122ea8aa0903a684a239",
 "2027-01-02"
 ],
 "lexicon/rosalva|fr": [
-"f8790adb511d580a59123d3e52651997",
+"bb5f0a4789f383838302971fa716f102",
 "2027-01-02"
 ],
 "lexicon/rose-centifolia|ar": [
@@ -4752,19 +4832,19 @@
 "2027-01-01"
 ],
 "lexicon|ar": [
-"2277fb29c8d3744fc5e7084c0d54a41f",
+"fa2d324e96ab0991aab8791904df51c2",
 "2027-01-02"
 ],
 "lexicon|en": [
-"8cd69b8413d6a33fb8525a0f348d1781",
+"23d7c5dfe0f83abc35ce95d3d3c9ab84",
 "2027-01-02"
 ],
 "lexicon|es": [
-"025ee47c79774acff67eb0936b40f806",
+"b13b8bc90ff1efee406a2782f52fb50f",
 "2027-01-02"
 ],
 "lexicon|fr": [
-"22baa8f91e0b5cce3d851519945cddf7",
+"f762c78a07b216fc2829c44de9aec7f6",
 "2027-01-02"
 ],
 "lisan|ar": [
@@ -4992,19 +5072,19 @@
 "2026-12-22"
 ],
 "news|ar": [
-"c983c2c04824142106f5088b8f87d2e4",
+"c1fee86427fc5ecc56e670bf05acb653",
 "2027-01-02"
 ],
 "news|en": [
-"eb71187feedc0cf3fefd5f1426f6748c",
+"1ae154aae686e2fc241ea04a349fcca4",
 "2027-01-02"
 ],
 "news|es": [
-"db33fe49cf3b47cdae92bdae905650b3",
+"b69040efdfdb9c7e5cb0e4155fd7d428",
 "2027-01-02"
 ],
 "news|fr": [
-"0994e214b9fdd9ab3221f70e81904051",
+"5f6b885fd1ea8c32c395113c771af489",
 "2027-01-02"
 ],
 "oud-index|ar": [

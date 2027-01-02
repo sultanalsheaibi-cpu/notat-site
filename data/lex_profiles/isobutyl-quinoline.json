@@ -1,0 +1,124 @@
+{
+ "id": "isobutyl-quinoline",
+ "src": [
+  [
+   "Perflavory: isobutyl quinoline, suppliers' descriptions",
+   "https://www.perflavory.com/docs/doc1006851.html"
+  ],
+  [
+   "Première Peau (perfume house) glossary: Isobutyl quinoline",
+   "https://premierepeau.com/pages/glossary-terms/isobutyl-quinoline"
+  ],
+  [
+   "ScenTree (perfumery database): Isobutyl quinoline",
+   "https://www.scentree.co/en/Isobutyl_quinoline.html"
+  ],
+  [
+   "Steffen Arctander (1969), Perfume and Flavor Chemicals, entries 523 to 525 (Butyl quinolines)",
+   "https://archive.org/download/336871454-perfume-and-flavor-chemicals-by-steffen-arctander-79/336871454-Perfume-and-Flavor-Chemicals-by-Steffen-Arctander79_djvu.txt"
+  ],
+  [
+   "Dravnieks (1985), Atlas of Odor Character Profiles, data table in the Pyrfume archive",
+   "https://raw.githubusercontent.com/pyrfume/pyrfume-data/main/dravnieks_1985/behavior_2.csv"
+  ],
+  [
+   "NIST Chemistry WebBook: 6-sec-butylquinoline",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=65442-31-1&Units=SI"
+  ],
+  [
+   "NIST Chemistry WebBook: 2-isobutylquinoline",
+   "https://webbook.nist.gov/cgi/cbook.cgi?ID=93-19-6&Units=SI"
+  ],
+  [
+   "PCW (seller): Iso-butyl quinoline 2, Givaudan",
+   "https://directpcw.com/en/products/ibqgiv-1"
+  ],
+  [
+   "PCW (seller): Iso-butyl quinoline 103831, Symrise",
+   "https://directpcw.com/en/products/ibqsym-3"
+  ],
+  [
+   "Api et al. (2025), RIFM safety assessment of 2-isobutylquinoline, Food and Chemical Toxicology",
+   "https://europepmc.org/article/MED/40350027"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009 on cosmetics, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: cosmetic ingredient lists",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "PubChem: hazard notifications for 6-sec-butylquinoline",
+   "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/103401/JSON?heading=GHS+Classification"
+  ]
+ ],
+ "form": [
+  "سائل زيتي بدون لون، يغمق للبني إذا انحفظ غلط",
+  "A colourless oily liquid that browns when badly stored"
+ ],
+ "layers": null,
+ "lasting": [
+  "قاعدة Perflavory تكتب لها 168 ساعة وهي مركّزة، يعني أسبوع كامل، وما توضح طريقة القياس. [1] وريحتها تتغير: أولها خضرا وخشبية، وبعد كم يوم تقلب لجذور رطبة وفيها شي حيواني. [2]",
+  "The Perflavory database gives 168 hours for the undiluted material, a full week, without explaining how it was measured. [1] The smell shifts over the days: green and woody first, then like damp roots with something animal. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "نوع ينباع بهالاسم (6-sec-butylquinoline)",
+    "One kind sold under this name (6-sec-butylquinoline)"
+   ],
+   "f": "C13H15N",
+   "smiles": "CCC(C)C1=CC2=C(C=C1)N=CC=C2",
+   "d": [
+    "أركتاندر، خبير مواد العطور، وصفه في 1969: تراب وقطران وطحلب، حلو وناشف مع بعض، ويذكّر بالجذور. [4] وقاعدة NIST الأمريكية تذكر تحت نفس الرقم خليط منه ومن قريبه 8-sec-butyl، بنسبة 4 إلى 1. [6]",
+    "Arctander, an expert on perfume materials, described it in 1969: earth, tar and moss, sweet and dry at once, and root-like. [4] The American NIST database also lists, under the same number, a mixture of it with its relative 8-sec-butyl, at 4 to 1. [6]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 276.0,104.1 L 237.2,92.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 237.2,92.9 L 208.1,120.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 208.1,120.8 L 217.8,160.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 208.1,120.8 L 169.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 169.4,109.6 L 140.3,137.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 162.7,107.7 L 138.6,130.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 140.3,137.6 L 101.5,126.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 101.5,126.3 L 91.9,87.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 91.9,87.1 L 121.0,59.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 121.0,59.2 L 159.7,70.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 122.6,66.0 L 154.7,75.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 91.9,87.1 L 58.8,77.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-7 atom-10' d='M 86.8,92.0 L 57.1,83.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 47.4,81.4 L 24.0,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 24.0,103.9 L 33.7,143.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 30.7,105.8 L 38.7,138.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 33.7,143.1 L 72.4,154.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-9 atom-4' d='M 159.7,70.4 L 169.4,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-6' d='M 72.4,154.3 L 101.5,126.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-13 atom-6' d='M 70.7,147.5 L 94.8,124.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 239.2,93.4 L 237.2,92.9 L 235.8,94.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.7,136.2 L 140.3,137.6 L 138.3,137.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 119.5,60.6 L 121.0,59.2 L 122.9,59.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 157.8,69.9 L 159.7,70.4 L 160.2,72.4' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 25.2,102.7 L 24.0,103.9 L 24.5,105.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 33.2,141.1 L 33.7,143.1 L 35.6,143.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 70.5,153.7 L 72.4,154.3 L 73.9,152.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 50.6 70.2\nL 54.3 76.3\nQ 54.7 76.9, 55.3 77.9\nQ 55.9 79.0, 55.9 79.1\nL 55.9 70.2\nL 57.4 70.2\nL 57.4 81.6\nL 55.9 81.6\nL 51.9 75.0\nQ 51.4 74.2, 50.9 73.4\nQ 50.4 72.5, 50.3 72.2\nL 50.3 81.6\nL 48.8 81.6\nL 48.8 70.2\nL 50.6 70.2\n' fill='currentColor'/>\n</svg>\n"
+  },
+  {
+   "n": [
+    "نوع ثاني بنفس الاسم (2-isobutylquinoline)",
+    "Another kind under the same name (2-isobutylquinoline)"
+   ],
+   "f": "C13H15N",
+   "smiles": "CC(C)CC1=NC2=CC=CC=C2C=C1",
+   "d": [
+    "نفس الذرات بترتيب ثاني. [7] عند أركتاندر ريحته خشب وتراب وطحلب مع لمحة بهار، ويشبه الجانب الترابي من الهيل. وكتب إنه كان المكوّن الرئيسي في المادة التجارية وقتها. [4]",
+    "The same atoms arranged another way. [7] For Arctander it is wood, earth and moss with a hint of spice, close to the earthy side of cardamom. He wrote that it was then the chief component of the commercial material. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,130.2 L 61.3,113.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 61.3,113.9 L 65.9,73.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 61.3,113.9 L 94.0,138.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 94.0,138.1 L 131.3,121.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 131.3,121.9 L 158.4,141.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 137.8,119.1 L 162.0,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 169.8,143.6 L 201.4,129.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 201.4,129.8 L 234.1,154.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 207.8,127.0 L 234.9,147.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 234.1,154.0 L 271.4,137.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 271.4,137.8 L 276.0,97.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 265.7,133.6 L 269.5,100.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 276.0,97.3 L 243.3,73.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 243.3,73.1 L 206.0,89.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 242.5,80.1 L 211.6,93.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 206.0,89.4 L 173.2,65.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 173.2,65.2 L 135.9,81.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 172.4,72.2 L 141.6,85.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-13 atom-4' d='M 135.9,81.4 L 131.3,121.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-11 atom-6' d='M 206.0,89.4 L 201.4,129.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 92.4,136.9 L 94.0,138.1 L 95.9,137.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 232.5,152.8 L 234.1,154.0 L 236.0,153.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 269.5,138.6 L 271.4,137.8 L 271.6,135.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 275.8,99.3 L 276.0,97.3 L 274.4,96.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 244.9,74.3 L 243.3,73.1 L 241.4,73.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 174.9,66.4 L 173.2,65.2 L 171.4,66.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 137.8,80.6 L 135.9,81.4 L 135.7,83.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-5' d='M 161.5 140.3\nL 165.3 146.4\nQ 165.7 147.0, 166.3 148.1\nQ 166.9 149.2, 166.9 149.3\nL 166.9 140.3\nL 168.4 140.3\nL 168.4 151.8\nL 166.9 151.8\nL 162.8 145.2\nQ 162.3 144.4, 161.8 143.5\nQ 161.3 142.6, 161.2 142.3\nL 161.2 151.8\nL 159.7 151.8\nL 159.7 140.3\nL 161.5 140.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "في تجربة شم من 1985 على المادة لحالها، أكثر وصف انختار «تراب وعفن»، بنسبة 44٪. [5] و«الجلد المحروق» وصف ScenTree، قاعدة بيانات صنّاع العطور. [3]",
+  "In a 1985 smelling test of the material on its own, the word picked most was \"musty, earthy, moldy\", at 44%. [5] \"Burnt leather\" is the description from ScenTree, a perfumers' database. [3]"
+ ],
+ "price": {
+  "fig": "€2,560 / €924",
+  "unit": [
+   "للكيلو",
+   "per kg"
+  ],
+  "basis": [
+   "سعر المادة نفسها عند متجر PCW، شامل الضريبة، لمنتجين يحملون نفس الاسم: الأول من جيفودان [8] والثاني من سيمرايز [9]. ولما دخلنا الموقع كان الطلب بالحجز المسبق.",
+   "Price of the material itself at the seller PCW, tax included, for two products under the same name: the first from Givaudan [8] and the second from Symrise [9]. The site was taking pre-orders when we opened it."
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "PCW: Givaudan, IBQ-2",
+   "PCW: Symrise, IBQ 103831"
+  ]
+ },
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. معهد RIFM لأبحاث سلامة مواد العطور قيّم نوع منها، وما شاف خوف على حساسية الجلد بالكميات المستعملة اليوم. [10] أما المادة المركّزة فضارة إذا انبلعت. [3]\nالنوع اللي قيّمه RIFM هو 2-isobutylquinoline (93-19-6). [10]\nما لقينا الأرقام 65442-31-1 و68198-80-1 و93-19-6 في التعديل 51 من معايير IFRA، [11] ولا في اللائحة الأوروبية 1223/2009، [12] ولا في اللي قدرنا نفتحه من قوائم هيئة الغذاء والدواء السعودية. [13]\nانتبه للاسم القريب: الكينولين نفسه (91-22-5) مادة ثانية، وهو ممنوع عند IFRA، [11] وفي أوروبا، [12] وفي السعودية. [13]\nرمز عبارة الخطر على المادة المركّزة H302، عند ScenTree للرقم 68198-80-1، [3] وعند أغلب الشركات اللي بلّغت الوكالة الأوروبية عن 6-sec-butylquinoline. [14]",
+  "These lines concern perfume and cosmetics. RIFM, the fragrance safety research institute, assessed one kind of it and saw no concern for skin allergy at the amounts used today. [10] The undiluted material is harmful if swallowed. [3]\nThe kind RIFM assessed is 2-isobutylquinoline (93-19-6). [10]\nWe did not find the numbers 65442-31-1, 68198-80-1 or 93-19-6 in the 51st Amendment of the IFRA Standards, [11] in EU Regulation 1223/2009, [12] or in the pages we could open of the Saudi Food and Drug Authority lists. [13]\nMind the similar name: quinoline itself (91-22-5) is another substance, banned by IFRA, [11] in the EU [12] and in Saudi Arabia. [13]\nThe hazard code for the undiluted material is H302, on ScenTree for 68198-80-1 [3] and from most companies that notified the European agency about 6-sec-butylquinoline. [14]"
+ ]
+}

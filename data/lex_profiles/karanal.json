@@ -1,0 +1,83 @@
+{
+ "id": "karanal",
+ "src": [
+  [
+   "ScenTree (perfumery database): Karanal",
+   "https://www.scentree.co/en/Karanal%C2%AE.html"
+  ],
+  [
+   "The Good Scents Company: amber dioxane (Karanal)",
+   "https://www.thegoodscentscompany.com/data/rw1038591.html"
+  ],
+  [
+   "AICIS, Australian government (2025): evaluation statement on Karanal",
+   "https://www.industrialchemicals.gov.au/sites/default/files/2025-06/EVA00171%20-%20%20Evaluation%20statement%20-%2026%20June%202025.pdf"
+  ],
+  [
+   "Givaudan, US patent 11,332,693: a replacement for Karanal",
+   "https://patents.google.com/patent/US11332693B2/en"
+  ],
+  [
+   "Commission Regulation (EU) 2020/171: REACH Annex XIV, entry 50",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R0171"
+  ],
+  [
+   "RIFM, the fragrance industry's research institute (2026): safety assessment, Food and Chemical Toxicology",
+   "https://doi.org/10.1016/j.fct.2026.116486"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "IFRA (31 August 2026): end of consultation letter for the 52nd Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/IFRA-52nd-Amendment-End-of-Consultation-Letter-Final-August-31-2026.pdf"
+  ],
+  [
+   "SFDA: list of prohibited ingredients in cosmetics",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "SFDA: list of restricted substances in cosmetics",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "REACH Regulation (EC) 1907/2006, Article 56 (text at reachonline.eu)",
+   "https://reachonline.eu/reach/en/title-vii-chapter-1-article-56.html"
+  ]
+ ],
+ "form": [
+  "المادة نفسها مثل ما كانت تنباع لصناع العطور: سائل بدون لون من المختبر",
+  "The material as it used to be sold to perfumers: a colourless, laboratory-made liquid"
+ ],
+ "layers": null,
+ "lasting": [
+  "ريحتها تثبت 400 ساعة بدون تخفيف حسب موقع The Good Scents Company، يعني أكثر من أسبوعين، وما وضّح كيف قاسوها. [2]",
+  "Its smell lasts 400 hours undiluted, according to The Good Scents Company: more than two weeks, without saying how it was measured. [2]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "كارانال",
+    "Karanal"
+   ],
+   "f": "C17H30O2",
+   "smiles": "O1CC(C)(COC1C2CCC(=CC2C)C)C(C)CC",
+   "d": [
+    "خشب عنبري فيه أرز، [1] ومعه لمسة حجرية جافة وحدّة تحرق، مثل ما توصفه جيفودان. [4] ويكفي 2.75 نانوغرام في لتر هواء عشان خشمك يلقطها (النانوغرام جزء من مليار من الجرام). [1]",
+    "Ambery wood with cedar, [1] plus a dry, mineral effect and a sharp, burning edge, as Givaudan describes it. [4] The nose picks it up at only 2.75 nanograms in a litre of air (a nanogram is a billionth of a gram). [1]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 163.4,122.7 L 188.1,121.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 188.1,121.0 L 201.1,94.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 201.1,94.4 L 222.4,73.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-2 atom-4' d='M 201.1,94.4 L 184.6,69.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 184.6,69.8 L 159.9,71.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 152.5,77.2 L 142.1,98.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 142.1,98.4 L 112.6,100.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 112.6,100.5 L 96.0,75.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 96.0,75.9 L 66.5,77.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 66.5,77.9 L 53.5,104.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 53.5,104.5 L 70.0,129.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 58.6,104.1 L 72.3,124.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 70.0,129.1 L 99.6,127.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 99.6,127.0 L 116.1,151.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-10 atom-14' d='M 53.5,104.5 L 24.0,106.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-2 atom-15' d='M 201.1,94.4 L 225.0,111.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-15 atom-16' d='M 225.0,111.8 L 221.9,141.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-15 atom-17' d='M 225.0,111.8 L 252.1,99.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-17 atom-18' d='M 252.1,99.8 L 276.0,117.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-18 atom-6 atom-0' d='M 142.1,98.4 L 155.1,117.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-19 atom-12 atom-7' d='M 99.6,127.0 L 112.6,100.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 186.9,121.0 L 188.1,121.0 L 188.8,119.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 185.4,71.1 L 184.6,69.8 L 183.4,69.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.9,77.1 L 96.0,75.9 L 94.6,76.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 68.0,77.8 L 66.5,77.9 L 65.9,79.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 69.2,127.8 L 70.0,129.1 L 71.5,129.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 250.7,100.4 L 252.1,99.8 L 253.3,100.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-0' d='M 154.7 123.0\nQ 154.7 121.0, 155.7 119.9\nQ 156.7 118.7, 158.6 118.7\nQ 160.5 118.7, 161.4 119.9\nQ 162.4 121.0, 162.4 123.0\nQ 162.4 125.0, 161.4 126.2\nQ 160.4 127.4, 158.6 127.4\nQ 156.7 127.4, 155.7 126.2\nQ 154.7 125.1, 154.7 123.0\nM 158.6 126.4\nQ 159.9 126.4, 160.6 125.6\nQ 161.3 124.7, 161.3 123.0\nQ 161.3 121.4, 160.6 120.5\nQ 159.9 119.7, 158.6 119.7\nQ 157.3 119.7, 156.6 120.5\nQ 155.9 121.4, 155.9 123.0\nQ 155.9 124.7, 156.6 125.6\nQ 157.3 126.4, 158.6 126.4\n' fill='currentColor'/>\n<path class='atom-5' d='M 151.2 71.9\nQ 151.2 69.9, 152.2 68.7\nQ 153.2 67.6, 155.1 67.6\nQ 156.9 67.6, 157.9 68.7\nQ 158.9 69.9, 158.9 71.9\nQ 158.9 73.9, 157.9 75.1\nQ 156.9 76.2, 155.1 76.2\nQ 153.2 76.2, 152.2 75.1\nQ 151.2 73.9, 151.2 71.9\nM 155.1 75.3\nQ 156.4 75.3, 157.1 74.4\nQ 157.8 73.6, 157.8 71.9\nQ 157.8 70.2, 157.1 69.4\nQ 156.4 68.6, 155.1 68.6\nQ 153.8 68.6, 153.1 69.4\nQ 152.4 70.2, 152.4 71.9\nQ 152.4 73.6, 153.1 74.4\nQ 153.8 75.3, 155.1 75.3\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الجزيء واحد، بس ذراته تترتب بأكثر من شكل، لين 16 شكل نظريًا، واللي ينباع خليط منها. [3] رسمنا الهيكل المشترك بينها.",
+  "It is one molecule whose atoms can be arranged in several ways, up to 16 in theory, and what is sold is a mix of them. [3] We drew the skeleton they share."
+ ],
+ "price": null,
+ "safety": [
+  "هالأسطر تخص العطور ومستحضرات التجميل. أوروبا منعت كارانال إلا بإذن، والسبب البيئة، وما ذكرت ضرر على البشرة. [5]\nومعهد صناعة العطور RIFM ما عنده مخاوف من تحسس الجلد بمستوى الاستخدام الحالي. [6] وفي السعودية ما لقيناها في اللي قريناه من قائمتي هيئة الغذاء والدواء، المحظور [9] والمقيّد. [10]\nقوائم الهيئة انقرت يوم 22 ديسمبر 2026، وصفحتين من قائمة المحظور (39 و48) ما انفتحت لنا. [9]\nالمنع الأوروبي مكتوب في نظام المواد الكيميائية (REACH)، الملحق 14، المدخل 50، وبدأ من 27 أغسطس 2023: ما تنباع ولا تنستخدم إلا بإذن. [5] والمنع ما يعني صفر: الخلطات اللي فيها أقل من 0.1٪ من المادة ما تحتاج هالإذن. [11]\nما لقينا للمادة معيار عند IFRA في تعديلها رقم 51، [7] ولا لقيناها في رسالة التعديل 52. [8]\nعن المادة المركّزة، قبل ما تتخفف في العطر: ScenTree يكتب عليها عبارتين: ممكن تضر الأعضاء مع التعرض الطويل أو المتكرر (H373)، وسامة جدًا للكائنات المائية وأثرها طويل (H410). [1]",
+  "These lines concern perfume and cosmetics. Europe banned Karanal without permission because of the environment, and names no harm to skin. [5]\nRIFM, the perfume industry's institute, has no concerns about skin allergy at current use levels. [6] In Saudi Arabia we did not find it in what we read of the Saudi Food and Drug Authority's two lists, prohibited [9] and restricted. [10]\nThe Authority's lists were read on 22 December 2026, and two pages of the prohibited list (39 and 48) would not open for us. [9]\nThe European ban sits in the chemicals law (REACH), Annex XIV, entry 50, and took effect on 27 August 2023: no sale or use without permission. [5] The ban does not mean zero: blends with less than 0.1% of the material do not need this permission. [11]\nWe found no IFRA standard for the material in the 51st Amendment, [7] and did not find it in the letter on the 52nd. [8]\nOn the concentrated material, before it is diluted in perfume: ScenTree gives two hazard statements: may cause damage to organs through prolonged or repeated exposure (H373), and very toxic to aquatic life with long-lasting effects (H410). [1]"
+ ]
+}

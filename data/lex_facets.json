@@ -6121,6 +6121,105 @@
    "kind": "molecule",
    "alt": "melonal melonale ميلونال الميلونال ميلونل ملونال ألدهيد الشمام الدهيد الشمام هيبتينال الشمام melon aldehyde melon heptenal bergamal elanal melolal melomor melonalox 2,6-dimethyl-5-heptenal 106-72-9",
    "film": []
+  },
+  "isobutyl-quinoline": {
+   "fam": [
+    "animal",
+    "earthy"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "isobutyl quinoline isobutylquinoline iso-butyl quinoline ibq butyl quinoline sec-butylquinoline 6-sec-butylquinoline 2-isobutylquinoline 6-isobutylquinoline pyralone isobutyl quinoline 54 ibq-2 quinoleine isobutyl isobutyl quinoleine 65442-31-1 68198-80-1 93-19-6 أيزوبوتيل كينولين ايزوبوتيل كينولين إيزوبيوتيل كينولين ايزوبيوتيل كينولين إيزوبوتيل كينولين الأيزوبوتيل كينولين بيرالون",
+   "film": []
+  },
+  "galbascone": {
+   "fam": [
+    "green",
+    "fruit"
+   ],
+   "role": [
+    "top",
+    "heart"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "galbascone galbascon dynascone dinascone dynascon alpha-dynascone neobutenone neobutenone alpha galbanone neogal neogalbenum verdascone galbarone dynamor 1-(5,5-dimethyl-1-cyclohexen-1-yl)-4-penten-1-one 56973-85-4 غالباسكون الغالباسكون جالباسكون قالباسكون دايناسكون الدايناسكون ديناسكون نيوبوتينون",
+   "film": []
+  },
+  "karanal": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "karanal karanol karenal caranal karanaorg amber dioxane ambre dioxane amberdioxane spiky woods كارانال كرانال كارنال الكارانال ديوكسان العنبر أمبر ديوكسان الأخشاب الشائكة 117933-89-8",
+   "film": []
+  },
+  "ambrocenide": {
+   "fam": [
+    "woody",
+    "animal"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "ambrocenide ambrocenide cryst ambrocenide crystals ambrocénide ambrocenid ambrocinide ambrosenide ambrocether amber nova greywood crystals woody amber 211299-54-6 أمبروسينيد امبروسينيد الأمبروسينيد الامبروسينيد أمبروسنيد امبروسنيد عنبر خشبي وودي امبر",
+   "film": []
+  },
+  "georgywood": {
+   "fam": [
+    "woody"
+   ],
+   "role": [
+    "base"
+   ],
+   "ext": [
+    "synth"
+   ],
+   "reg": [],
+   "land": [
+    "",
+    ""
+   ],
+   "kind": "molecule",
+   "alt": "georgywood georgy wood georgiwood georgy-wood georgyone georgewood beta-georgywood 185429-83-8 جورجي وود الجورجي وود جورجيوود الجورجيوود جورجي ود الخشب الجورجي خشب جورجي",
+   "film": []
   }
  }
 }

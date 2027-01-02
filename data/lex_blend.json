@@ -2401,5 +2401,50 @@
    "ريحة قشر الشمام، وموجودة في الجح",
    "Smells of melon skin, and hides in watermelon"
   ]
+ },
+ {
+  "id": "isobutyl-quinoline",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أصنع ريحة الجلد، ولحالي أقرب للتراب",
+   "I make leather, yet smell of earth"
+  ]
+ },
+ {
+  "id": "galbascone",
+  "layer": "top",
+  "c": "",
+  "d": [
+   "ريحتي أناناس أخضر وأنا من المصنع",
+   "Green pineapple smell, straight from a factory"
+  ]
+ },
+ {
+  "id": "karanal",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "خشب ناشف يلسع الأنف، ومنعتني أوروبا",
+   "Dry wood that stings; Europe banned me"
+  ]
+ },
+ {
+  "id": "ambrocenide",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بلورات بيضا أصلها زيت خشب، وقليلها يكفي",
+   "White crystals from wood oil; traces suffice"
+  ]
+ },
+ {
+  "id": "georgywood",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "اسمي فيه خشب، وأصلي من المختبر",
+   "Wood in my name, born in a lab"
+  ]
  }
 ]

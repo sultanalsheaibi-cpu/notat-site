@@ -461,6 +461,36 @@
   }
  },
  {
+  "id": "ambrocenide",
+  "t": "الأمبروسينيد",
+  "lat": "Ambrocenide",
+  "d": "مادة كيميائية وحدة تبدا من زيت خشب الأرز، وريحتها خشب ناشف وعنبر بحر. قليل منها يكفي.",
+  "src": [
+   [
+    "Symrise (the maker): Ambrocenide Cryst., data sheet (PDF)",
+    "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_PC_Datenblaetter/SYM_PC-Ambrocenide_Cryst.pdf"
+   ],
+   [
+    "ScenTree (perfumery database): Ambrocenide",
+    "https://www.scentree.co/en/Ambrocenide%C2%AE.html"
+   ],
+   [
+    "Leibniz Institute for Catalysis, press release (January 2021): a new synthesis for Ambrocenide",
+    "https://idw-online.de/en/news760724"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/ambrocenide.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "(4aR,5R,7aS,9R)-octahydro-2,2,5,8,8,9a-hexamethyl-4H-4a,9-methanoazuleno[5,6-d]-1,3-dioxole",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "calone",
   "t": "الكالون",
   "lat": "Calone",
@@ -1336,6 +1366,58 @@
   }
  },
  {
+  "id": "georgywood",
+  "t": "الجورجي وود",
+  "lat": "Georgywood",
+  "d": "مادة مصنّعة ريحتها خشب وعنبر، تسمّت على الكيميائي غيورغ فراتر. ما هي خشب ولا هي من جورجيا.",
+  "src": [
+   [
+    "Gautschi, Bajgrowicz and Kraft (Givaudan, 2001), Fragrance Chemistry: Milestones and Perspectives, Chimia 55",
+    "https://www.chimia.ch/chimia/article/download/2001_379/2715/13400"
+   ],
+   [
+    "The Good Scents Company: Georgywood",
+    "https://www.thegoodscentscompany.com/data/rw1378721.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/georgywood.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-(1,2,8,8-tetramethyl-1,3,4,5,6,7-hexahydronaphthalen-2-yl)ethanone",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "karanal",
+  "t": "كارانال",
+  "lat": "Karanal",
+  "d": "مادة مصنّعة ريحتها خشب عنبري جاف يلسع الأنف، ممنوعة في أوروبا من 2023 إلا بإذن.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Karanal",
+    "https://www.scentree.co/en/Karanal%C2%AE.html"
+   ],
+   [
+    "Commission Regulation (EU) 2020/171: REACH Annex XIV, entry 50",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R0171"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/karanal.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "Amber Dioxane",
+   "part": "",
+   "origin": "",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
   "id": "vanillin",
   "t": "الفانيلين",
   "lat": "Vanillin",
@@ -2101,6 +2183,32 @@
    "sci": "Betula pendula, Betula pubescens",
    "part": "قشر الشجرة",
    "origin": "أوروبا وآسيا",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "isobutyl-quinoline",
+  "t": "أيزوبوتيل كينولين",
+  "lat": "Isobutyl quinoline",
+  "d": "مادة مصنّعة لريحة الجلد في العطور. ولما شمّها الناس لحالها قالوا تراب وخشب أكثر من الجلد.",
+  "src": [
+   [
+    "ScenTree (perfumery database): Isobutyl quinoline",
+    "https://www.scentree.co/en/Isobutyl_quinoline.html"
+   ],
+   [
+    "Dravnieks (1985), Atlas of Odor Character Profiles, data table in the Pyrfume archive",
+    "https://raw.githubusercontent.com/pyrfume/pyrfume-data/main/dravnieks_1985/behavior_2.csv"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/isobutyl-quinoline.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "6-sec-Butylquinoline",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }
@@ -6692,6 +6800,32 @@
    "sci": "Ferula gummosa",
    "part": "الصمغ اللي داخل الساق والجذر",
    "origin": "من تركمانستان إلى شمال ووسط إيران",
+   "steps": [],
+   "src": []
+  }
+ },
+ {
+  "id": "galbascone",
+  "t": "الغالباسكون",
+  "lat": "Galbascone",
+  "d": "مادة مصنّعة ريحتها أناناس أخضر وهياسنت وصمغ القنة. تنعرف باسم الدايناسكون بعد.",
+  "src": [
+   [
+    "dsm-firmenich (maker): Dynascone",
+    "https://studio.dsm-firmenich.com/product/dynasconer-pe-939745"
+   ],
+   [
+    "ScenTree (perfumery database): Dynascone",
+    "https://www.scentree.co/en/Dynascone%C2%AE.html"
+   ]
+  ],
+  "card": {
+   "img": "assets/lex/galbascone.jpg",
+   "cr": "",
+   "crl": "",
+   "sci": "1-(5,5-Dimethylcyclohex-1-en-1-yl)pent-4-en-1-one",
+   "part": "",
+   "origin": "",
    "steps": [],
    "src": []
   }

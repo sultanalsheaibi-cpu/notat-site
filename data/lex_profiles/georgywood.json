@@ -1,0 +1,79 @@
+{
+ "id": "georgywood",
+ "src": [
+  [
+   "US patent 5,707,961 (Givaudan-Roure, 1998): Odorant compounds and compositions",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5707961"
+  ],
+  [
+   "The Good Scents Company: Georgywood",
+   "https://www.thegoodscentscompany.com/data/rw1378721.html"
+  ],
+  [
+   "Stepanyuk and Kirschning (2019), Iso E Super is the showcase, Beilstein J. Org. Chem. 15",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6839564/fullTextXML"
+  ],
+  [
+   "Boix Camps (2004), Artistry and Craft, Perfumer & Flavorist 29",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_29_04_042_20.pdf"
+  ],
+  [
+   "Première Peau (perfume house), Arabic glossary: Georgywood",
+   "https://premierepeau.com/ar/pages/glossary-terms/georgywood"
+  ],
+  [
+   "Nose Paris: interview with Yann Vasnier, perfumer at Givaudan",
+   "https://noseparis.com/en/meet-our-nose-yann-vasnier/"
+  ],
+  [
+   "US patent 7,569,732 (Givaudan, 2009): Cyclisation process",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7569732"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: cosmetic ingredient lists",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون، مادة مصنّعة",
+  "A colourless liquid, synthetic"
+ ],
+ "layers": null,
+ "lasting": [
+  "لحاله على شريط الشم: أكثر من 200 ساعة، يعني قرابة 8 أيام، حسب معجم دار العطور Première Peau، وما يوضّح كيف انقاس. [5] وداخل عطر كامل: صانع العطور يان فاسنييه يقول إنه يجلس يومين، هو ومادتين معه. [6]",
+  "On its own on a smelling strip: more than 200 hours, about 8 days, according to the glossary of the perfume house Première Peau, which does not explain how it was measured. [5] Inside a finished perfume: the perfumer Yann Vasnier says it lasts two days, along with two other materials. [6]"
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الجورجي وود (الشكل بيتا)",
+    "Georgywood (beta form)"
+   ],
+   "f": "C16H26O",
+   "smiles": "CC1C2=C(CCCC2(C)C)CCC1(C)C(=O)C",
+   "d": [
+    "خشب وعنبر ومعهم تبغ، كذا وصفت الشركة في براءتها العيّنة اللي سوّتها في تجربتها، وكان فيها شكل ثاني بعد. وتقول عن عيلته كلها إنها دافية وطبيعية وتنتشر بقوة. [1] وموقع The Good Scents Company يزيد عليها لمحة زهر. [2] وصانع العطور أركادي بوا كامبس قارنه بمادة خشبية ثانية اسمها Ysamber K، ولقى ريحة الراتنج (صمغ الشجر) فيه أوضح. [4]",
+    "Wood and amber with tobacco: that is how the company's patent describes the sample it made, which held a second form too. It calls the whole family warm, natural and strongly spreading. [1] The Good Scents Company website adds a floral touch. [2] The perfumer Arcadi Boix Camps finds it more resinous, more like tree gum, than a woody material called Ysamber K. [4]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 151.8,184.6 L 152.4,135.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 152.4,135.0 L 109.9,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 109.9,109.6 L 110.6,60.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 117.4,105.4 L 117.9,64.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 110.6,60.0 L 68.0,34.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 68.0,34.6 L 24.7,58.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 24.7,58.8 L 24.0,108.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 24.0,108.4 L 66.6,133.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 66.6,133.8 L 97.9,172.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 66.6,133.8 L 34.2,171.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-3 atom-10' d='M 110.6,60.0 L 153.8,35.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 153.8,35.8 L 196.4,61.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 196.4,61.2 L 195.7,110.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 195.7,110.8 L 212.0,157.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 195.7,110.8 L 244.7,102.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 247.4,106.2 L 262.3,66.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-15' d='M 240.4,103.6 L 255.4,64.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-15 atom-14 atom-16' d='M 244.7,102.9 L 276.0,141.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-16 atom-12 atom-1' d='M 195.7,110.8 L 152.4,135.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-17 atom-7 atom-2' d='M 66.6,133.8 L 109.9,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 70.1,35.9 L 68.0,34.6 L 65.8,35.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 26.9,57.6 L 24.7,58.8 L 24.7,61.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 24.0,105.9 L 24.0,108.4 L 26.1,109.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 151.7,37.0 L 153.8,35.8 L 156.0,37.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 194.3,60.0 L 196.4,61.2 L 196.4,63.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 242.2,103.3 L 244.7,102.9 L 246.2,104.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-15' d='M 255.8 56.6\nQ 255.8 53.2, 257.5 51.3\nQ 259.2 49.4, 262.3 49.4\nQ 265.4 49.4, 267.0 51.3\nQ 268.7 53.2, 268.7 56.6\nQ 268.7 60.0, 267.0 61.9\nQ 265.3 63.8, 262.3 63.8\nQ 259.2 63.8, 257.5 61.9\nQ 255.8 60.0, 255.8 56.6\nM 262.3 62.2\nQ 264.4 62.2, 265.6 60.8\nQ 266.7 59.4, 266.7 56.6\nQ 266.7 53.8, 265.6 52.4\nQ 264.4 51.0, 262.3 51.0\nQ 260.1 51.0, 259.0 52.4\nQ 257.8 53.8, 257.8 56.6\nQ 257.8 59.4, 259.0 60.8\nQ 260.1 62.2, 262.3 62.2\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الخليط اللي ينباع فيه كذا شكل، والمرسوم أقواها واسمه بيتا. [7] وبيتا نفسه له نسختين، وحدة عكس الثانية مثل المراية: وحدة ريحتها طيبة، والثانية حادة ومعفّنة، [3] والرسمة ما تفرّق بينهم.",
+  "The mixture on sale holds several forms, and the one drawn, called beta, is the strongest. [7] Beta itself comes in two mirror versions, one pleasant and one sharp and musty, [3] and the drawing does not tell them apart."
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. ما لقينا له حد خاص عند IFRA، [8] ولا لقينا له ورقة سلامة منشورة، يعني المعلومات عنه ناقصة، وما نقدر نقول إنه يناسب كل بشرة.\nبحثنا عنه بالاسم وبالرقم 185429-83-8 وما لقيناه في معايير IFRA، التعديل 51، [8] ولا في اللائحة الأوروبية 1223/2009، [9] ولا في اللي قدرنا نفتحه من قوائم هيئة الغذاء والدواء السعودية. [10]\nقريبه آيزو إي سوبر (OTNE) عليه حد من IFRA: 20٪ في العطر الجاهز (الفئة 4)، من أسبابه حساسية الجلد. وهالحد مكتوب باسم OTNE، وفيه نفس ذرات الجورجي وود بترتيب ثاني، وما ذكر الجورجي وود بالاسم. [8]",
+  "These lines concern perfume and cosmetics. We found no limit of its own from IFRA [8] nor a published safety sheet, so information about it is incomplete, and we cannot say it suits every skin.\nWe searched by name and by the number 185429-83-8 and did not find it in the IFRA Standards, Amendment 51, [8] in EU Regulation 1223/2009, [9] or in the pages we could open of the Saudi Food and Drug Authority lists. [10]\nIts relative Iso E Super (OTNE) has an IFRA limit: 20% in the finished perfume (category 4), with skin allergy among the reasons. That standard is for OTNE, a different arrangement of the same atoms, and does not name Georgywood. [8]"
+ ]
+}
