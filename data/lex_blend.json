@@ -2446,5 +2446,50 @@
    "اسمي فيه خشب، وأصلي من المختبر",
    "Wood in my name, born in a lab"
   ]
+ },
+ {
+  "id": "clearwood",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "بديت سكر قصب، وصرت ريحة خشب",
+   "I began as cane sugar and became wood"
+  ]
+ },
+ {
+  "id": "akigalawood",
+  "layer": "base",
+  "c": "",
+  "d": [
+   "أبدأ من الباتشولي، وأطلع ريحتي فلفل",
+   "I start as patchouli and end as pepper"
+  ]
+ },
+ {
+  "id": "nympheal",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "اسمي من لوحات زهور تطفو على الموية",
+   "Named after paintings of flowers on water"
+  ]
+ },
+ {
+  "id": "super-muguet",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "شالوا مني الكتمة فبان زهري",
+   "They took my must away; my flower showed"
+  ]
+ },
+ {
+  "id": "lilybelle",
+  "layer": "heart",
+  "c": "",
+  "d": [
+   "بديت قشر برتقال، وصرت ريحة زنبق الوادي",
+   "Orange peel once, lily of the valley now"
+  ]
  }
 ]

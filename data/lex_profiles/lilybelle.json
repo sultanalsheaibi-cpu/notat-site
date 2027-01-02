@@ -1,0 +1,94 @@
+{
+ "id": "lilybelle",
+ "src": [
+  [
+   "Symrise (the maker): Lilybelle data sheet (PDF)",
+   "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_PC_Datenblaetter/SYM_PC-Lilybelle.pdf"
+  ],
+  [
+   "Symrise patent EP2578671B1 (filed 2011, granted 2015): lily of the valley note",
+   "https://patents.google.com/patent/EP2578671B1/en"
+  ],
+  [
+   "Perfumer's Apprentice (shop): Lilybelle",
+   "https://shop.perfumersapprentice.com/p-9745-lilybelle-symrise.aspx"
+  ],
+  [
+   "PubChem: 3-(4-propan-2-ylcyclohexen-1-yl)propanal, CID 89491190",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/89491190"
+  ],
+  [
+   "Symrise: Lilybelle IFRA certificate (22 September 2023, PDF)",
+   "https://scentfriends.com/wp-content/uploads/2026/09/Lilybelle_IFRA.pdf"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of prohibited cosmetic ingredients",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList?page=166"
+  ],
+  [
+   "Saudi Food and Drug Authority: restricted substances list",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Symrise / BLH: Lilybelle safety data sheet (26 September 2025, in German, PDF)",
+   "https://scentfriends.com/wp-content/uploads/2022/09/lilybelle_sds.pdf"
+  ]
+ ],
+ "form": [
+  "السائل نفسه، حسب نشرة الشركة: صافي، بدون لون إلى أصفر فاتح",
+  "The liquid itself, according to its maker's data sheet: clear, colourless to light yellow"
+ ],
+ "layers": null,
+ "lasting": [
+  "عندنا رقمين من الشركة نفسها، وكلهم على ورقة الشم، مو على الجلد. نشرتها تقول قرابة 10 ساعات. [1] وفي براءتها 15 شخص شمّوا الليلي بيل مخفف إلى 10٪، وبعد 9 أيام كانت ريحته عندهم أقوى من ريحة الليليال، وهو مادة أقدم ريحتها قريبة. [2] يعني مرة ساعات ومرة أيام، وما لقينا شرح للفرق.",
+  "There are two figures from the same company, both on a smelling strip and not on skin. Its data sheet says about 10 hours. [1] In its patent, 15 people smelled Lilybelle diluted to 10%, and after 9 days they rated it stronger than Lilial, an older material with a similar smell. [2] So one speaks of hours and the other of days, and we found no explanation for the gap."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "الليلي بيل",
+    "Lilybelle"
+   ],
+   "f": "C12H20O",
+   "smiles": "CC(C)[C@H]1CC=C(CCC=O)CC1",
+   "d": [
+    "ريحة زهر، وأبرز شي فيها زنبق الوادي. وفيها جانب أخضر، ولمسة نظيفة ولامعة يسمّيها صنّاع العطور «ألدهيدية»، وشي من زهرة السيكلامين. [1] وبراءة الشركة تزيد إنها حلوة ومائية وبودرية. [2]",
+    "Flowers, with lily of the valley in front. There is a green side, an aldehydic touch (clean and bright) and a hint of cyclamen flower. [1] The company's patent adds sweet, watery and powdery. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,90.4 L 48.2,117.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 48.2,117.2 L 37.1,151.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 80.0,110.1 L 80.1,110.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 76.4,110.5 L 76.6,111.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 72.8,111.0 L 73.2,112.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 69.2,111.5 L 69.7,113.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 65.6,111.9 L 66.2,114.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 62.0,112.4 L 62.7,115.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 58.4,112.8 L 59.3,117.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 54.8,113.3 L 55.8,118.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-3 atom-1' d='M 51.2,113.8 L 52.3,119.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 83.6,109.6 L 107.8,136.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 107.8,136.4 L 143.1,128.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 143.1,128.8 L 154.2,94.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 138.9,124.2 L 148.1,95.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 154.2,94.4 L 189.5,86.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 189.5,86.9 L 213.8,113.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 213.8,113.7 L 249.1,106.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 249.1,106.1 L 267.6,126.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 247.2,112.1 L 263.5,130.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-6 atom-11' d='M 154.2,94.4 L 130.0,67.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-11 atom-12' d='M 130.0,67.6 L 94.7,75.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-3' d='M 94.7,75.2 L 83.6,109.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 47.0,115.8 L 48.2,117.2 L 47.7,118.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 84.8,110.9 L 83.6,109.6 L 84.1,107.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 106.6,135.1 L 107.8,136.4 L 109.5,136.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 141.3,129.2 L 143.1,128.8 L 143.7,127.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 187.8,87.2 L 189.5,86.9 L 190.7,88.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 212.5,112.3 L 213.8,113.7 L 215.5,113.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 247.3,106.5 L 249.1,106.1 L 250.0,107.1' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 131.2,69.0 L 130.0,67.6 L 128.2,68.0' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 96.4,74.8 L 94.7,75.2 L 94.1,76.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-10' d='M 266.6 134.7\nQ 266.6 132.3, 267.8 130.9\nQ 269.0 129.5, 271.3 129.5\nQ 273.6 129.5, 274.8 130.9\nQ 276.0 132.3, 276.0 134.7\nQ 276.0 137.2, 274.8 138.6\nQ 273.5 140.1, 271.3 140.1\nQ 269.0 140.1, 267.8 138.6\nQ 266.6 137.2, 266.6 134.7\nM 271.3 138.9\nQ 272.9 138.9, 273.7 137.9\nQ 274.6 136.8, 274.6 134.7\nQ 274.6 132.7, 273.7 131.7\nQ 272.9 130.7, 271.3 130.7\nQ 269.7 130.7, 268.9 131.7\nQ 268.1 132.7, 268.1 134.7\nQ 268.1 136.8, 268.9 137.9\nQ 269.7 138.9, 271.3 138.9\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "وصف الريحة كله من كلام الشركة اللي تصنعها. ورسمة الجزيء طابقناها مع قاعدة بيانات PubChem، [4] وعرفنا من نشرة الشركة أي نسخة هي (4R). [1]",
+  "All the smell descriptions here come from the company that makes it. We matched the shape of the molecule with PubChem; [4] the company's data sheet tells us which version it is (4R). [1]"
+ ],
+ "price": {
+  "fig": "$539",
+  "unit": [
+   "للكيلو، سعر التجزئة",
+   "per kilo, retail"
+  ],
+  "basis": [
+   "هذا سعر المادة الصافية عند متجر Perfumer's Apprentice الأمريكي، والضريبة مو مذكورة. رقم بائع واحد بس. [3]",
+   "List price of a 1 kg pack of the pure material at the US shop Perfumer's Apprentice; tax is not mentioned. One seller only. [3]"
+  ],
+  "trade": null,
+  "date": "2026-12-24",
+  "by": [
+   "Perfumer's Apprentice"
+  ]
+ },
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل: ما لقينا المادة في قوائم الممنوع والمقيّد في أوروبا والسعودية. [7][8][9] والشركة نفسها تحدد كم ينحط منها في العطر، وما تسمح بها في منتجات الشفايف والفم. [5] والمادة الصافية ممكن تسبب حساسية للجلد. [10]\nالحدود هذي حطّتها الشركة بتقييمها هي، في شهادة بتاريخ سبتمبر 2023 تقول إنها متوافقة مع قواعد IFRA، وكلها نسب من المنتج الجاهز: العطر 0.88٪، وعطر بعد الحلاقة 0.26٪، ومزيل العرق 0.13٪، وكريم الجسم 0.03٪، وكريم الأطفال 0.0087٪. وممنوعة في منتجات الشفايف والفم وألعاب الأطفال. [5]\nوما لقينا لها معيار برقمها في كتاب معايير IFRA نفسه، التعديل 51. [6]\nبحثنا برقم CAS وبالاسم الكيميائي. قوائم هيئة الغذاء والدواء قريناها يوم 22 ديسمبر 2026، وما فتحت معنا صفحتين من قائمة الممنوع (39 و48) وصفحة من المقيّد (3). [8][9]\nهالسطر عن المادة الصافية، مو عن العطر الجاهز: تهيّج الجلد، وممكن تسبب له حساسية، وسامة جدًا للكائنات المائية، حسب نشرة السلامة. [10]",
+  "These lines concern perfume and cosmetics: we did not find the material on the prohibited and restricted lists in Europe or Saudi Arabia. [7][8][9] Its maker sets how much may go into a perfume, and does not allow it in lip or mouth products. [5] The pure material may cause a skin allergy. [10]\nThe limits are the maker's own assessment, in a September 2023 certificate that states compliance with the rules of IFRA. All are shares of the finished product: perfume 0.88%, aftershave 0.26%, deodorant 0.13%, body cream 0.03%, baby cream 0.0087%. It is prohibited in lip and mouth products and children's toys. [5]\nWe found no standard under its number in the IFRA book of standards itself, 51st Amendment. [6]\nWe searched by CAS number and chemical name. The Saudi Food and Drug Authority lists were read on 22 December 2026, and two pages of the prohibited list (39 and 48) and one of the restricted list (3) did not open. [8][9]\nThis line is about the pure material, not a finished perfume: it irritates skin, may cause a skin allergy and is very toxic to aquatic life, according to the safety data sheet. [10]"
+ ]
+}

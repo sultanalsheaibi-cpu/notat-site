@@ -1,0 +1,71 @@
+{
+ "id": "nympheal",
+ "src": [
+  [
+   "Givaudan (the maker): Nympheal",
+   "https://www.givaudan.com/fragrance-beauty/eindex/nympheal"
+  ],
+  [
+   "Goeke, Kraft and others (Givaudan), Perfumer & Flavorist (2018): Discovery of Nympheal, the Definitive Muguet Aldehyde",
+   "https://www.perfumerflavorist.com/fragrance/ingredients/article/21856694/discovery-of-nympheal-the-definitive-muguet-aldehyde"
+  ],
+  [
+   "Givaudan: Nympheal safety data sheet, version 19.0 (26 June 2023)",
+   "https://perfumiarz.com/cdn/shop/files/1489703_NYMPHEAL_SDS_EN.pdf"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of prohibited cosmetic ingredients",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Saudi Food and Drug Authority: list of restricted cosmetic substances",
+   "https://www.sfda.gov.sa/ar/RestrictedSubstancesList"
+  ],
+  [
+   "Regulation (EC) No 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "Patent WO 2014/180945 A1 (Givaudan, 2014)",
+   "https://patents.google.com/patent/WO2014180945A1/en"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون من مادة وحدة",
+  "A colourless liquid made of one compound"
+ ],
+ "layers": null,
+ "lasting": [
+  "تبقى ريحته شهور على ورقة الشم، حسب جيفودان. [1] الشركة ما تشرح كيف قاسوها، وما لقينا رقم على البشرة.",
+  "The smell stays for months on a paper blotter, says Givaudan. [1] The company does not explain the test, and we found no figure for skin."
+ ],
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "النيمفيال",
+    "Nympheal"
+   ],
+   "f": "C14H20O",
+   "smiles": "CC(C)Cc1ccc(CCC=O)c(C)c1",
+   "d": [
+    "زنبق وادي وزهرة السيكلامين، وفوحانه قوي، ومعه خضرة وموية وزهر زيزفون، [1] ولمسة فاكهة. [2] وفي عيّنة المختبر المكتوبة في البراءة شمّوا معها لمسة مطاط. [8]",
+    "Lily of the valley and cyclamen flowers that spread strongly, with green and watery notes, linden blossom [1] and a touch of fruit. [2] In the patent's sample they also noted a touch of rubber. [8]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 24.0,133.0 L 53.9,123.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 53.9,123.3 L 60.5,92.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3' d='M 53.9,123.3 L 77.3,144.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 77.3,144.4 L 107.2,134.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-4 atom-5' d='M 107.2,134.7 L 130.5,155.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 130.5,155.7 L 160.4,146.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 131.6,150.4 L 156.4,142.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 160.4,146.0 L 167.0,115.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 167.0,115.3 L 196.9,105.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-8 atom-9' d='M 196.9,105.6 L 220.2,126.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 220.2,126.7 L 250.1,117.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 250.1,117.0 L 268.4,133.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 249.0,122.3 L 265.2,136.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-7 atom-12' d='M 167.0,115.3 L 143.6,94.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-11 atom-7 atom-12' d='M 161.8,117.0 L 142.5,99.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-12 atom-12 atom-13' d='M 143.6,94.2 L 150.2,63.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-13 atom-12 atom-14' d='M 143.6,94.2 L 113.7,103.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-4' d='M 113.7,103.9 L 107.2,134.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-14 atom-14 atom-4' d='M 117.8,107.6 L 112.3,133.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 76.1,143.3 L 77.3,144.4 L 78.8,143.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 129.3,154.7 L 130.5,155.7 L 132.0,155.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 158.9,146.5 L 160.4,146.0 L 160.7,144.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 195.4,106.1 L 196.9,105.6 L 198.1,106.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 219.1,125.6 L 220.2,126.7 L 221.7,126.2' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 248.7,117.4 L 250.1,117.0 L 251.1,117.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 115.2,103.4 L 113.7,103.9 L 113.4,105.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-11' d='M 267.8 139.8\nQ 267.8 137.7, 268.9 136.5\nQ 269.9 135.3, 271.9 135.3\nQ 273.9 135.3, 274.9 136.5\nQ 276.0 137.7, 276.0 139.8\nQ 276.0 142.0, 274.9 143.2\nQ 273.9 144.4, 271.9 144.4\nQ 270.0 144.4, 268.9 143.2\nQ 267.8 142.0, 267.8 139.8\nM 271.9 143.4\nQ 273.3 143.4, 274.0 142.5\nQ 274.7 141.6, 274.7 139.8\nQ 274.7 138.1, 274.0 137.2\nQ 273.3 136.3, 271.9 136.3\nQ 270.6 136.3, 269.8 137.2\nQ 269.1 138.0, 269.1 139.8\nQ 269.1 141.6, 269.8 142.5\nQ 270.6 143.4, 271.9 143.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "أنفك يلقط منه كمية صغيرة مرة. الشركة عندها رقمين: 0.021 نانوجرام في لتر الهوا في ورقة علمائها، [2] و0.06 في نشرة السلامة. [3]",
+  "Your nose picks up a very tiny amount of it. The company has two figures: 0.021 nanograms per litre of air in its scientists' paper, [2] and 0.06 in its safety data sheet. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "هالكلام عن العطور ومستحضرات التجميل. ما لقينا النيمفيال في قوائم المحظور والمقيّد اللي قريناها في السعودية والاتحاد الأوروبي، [4][5][6] والمادة الصافية، يعني غير المخففة، ممكن تسبب حساسية في الجلد، حسب نشرة الشركة الصانعة. [3]\nالسعودية: ما لقيناه في قائمتي هيئة الغذاء والدواء للمحظور والمقيّد بتاريخ 22 ديسمبر 2026. صفحتين من قائمة المحظور (39 و48) وصفحة من المقيّد (3) ما انفتحت لنا. [4][5]\nالاتحاد الأوروبي: ما لقيناه في لائحة 1223/2009 بنسختها الموحدة في 1 مايو 2026. [6]\nمعايير IFRA، وهي من صناعة العطور مو قانون: ما لقينا له معيار باسمه في التعديل 51. [7]\nالمادة الصافية في نشرة جيفودان: تهيّج الجلد والعين (H315 وH319)، وممكن تسبب حساسية في الجلد (H317)، وتضر لو استنشقتها (H332)، وسامة للأحياء اللي بالموية وأثرها يطوّل (H411). [3]",
+  "This is about perfume and cosmetics. We did not find Nympheal on the Saudi and European Union lists of prohibited and restricted substances that we read, [4][5][6] and the pure, undiluted material may cause skin allergy, says its maker's data sheet. [3]\nSaudi Arabia: not found on the Food and Drug Authority's prohibited and restricted lists on 22 December 2026. Two pages of the prohibited list (39 and 48) and one of the restricted list (3) did not open for us. [4][5]\nEuropean Union: not found in Regulation 1223/2009 as consolidated on 1 May 2026. [6]\nIFRA standards, set by the perfume industry and not a law: we found no standard under its name in the 51st Amendment. [7]\nThe pure material, in Givaudan's data sheet: irritates skin and eyes (H315 and H319), may cause skin allergy (H317), is harmful if inhaled (H332), and is toxic to water life with long-lasting effects (H411). [3]"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "super-muguet",
+ "src": [
+  [
+   "Frater, Kraft and Müller (Givaudan), US patent 6,297,211 (2001): Odorant compositions",
+   "https://patents.google.com/patent/US6297211"
+  ],
+  [
+   "Boix Camps (2004), Perfumery: Techniques in Evolution, Perfumer & Flavorist 29, September",
+   "https://img.perfumerflavorist.com/files/base/allured/all/document/2016/02/pf.PF_29_06_042_21.pdf"
+  ],
+  [
+   "PubChem (US National Library of Medicine): 6-ethyl-3-methyloct-6-en-1-ol, CID 6438027",
+   "https://pubchem.ncbi.nlm.nih.gov/compound/6438027"
+  ],
+  [
+   "IFRA Standards, 51st Amendment",
+   "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf"
+  ],
+  [
+   "EU Regulation 1223/2009, consolidated 1 May 2026",
+   "http://publications.europa.eu/resource/celex/02009R1223-20260501"
+  ],
+  [
+   "Saudi Food and Drug Authority: cosmetic ingredient lists",
+   "https://www.sfda.gov.sa/ar/ProhibitedIngredientsList"
+  ],
+  [
+   "Fragrance material review on 6-ethyl-3-methyloct-6-en-1-ol, Food and Chemical Toxicology (2010)",
+   "https://doi.org/10.1016/j.fct.2009.11.025"
+  ]
+ ],
+ "form": [
+  "سائل بدون لون ريحته قوية",
+  "A colourless liquid with a strong smell"
+ ],
+ "layers": null,
+ "lasting": null,
+ "part": null,
+ "mols": [
+  {
+   "n": [
+    "السوبر موغيه (6-ethyl-3-methyloct-6-en-1-ol)",
+    "Super Muguet (6-ethyl-3-methyloct-6-en-1-ol)"
+   ],
+   "f": "C11H22O",
+   "smiles": "CC/C(=C\\C)CCC(C)CCO",
+   "d": [
+    "ريحته زهر نظيف ومنعش، زنبق وادي صريح، هذا وصف جيفودان، الشركة اللي طوّرته. [1] وصانع العطور الإسباني أركادي بوا كامبس يقول إنه ينتشر حولك بقوة وريحته طبيعية. [2]",
+    "A clean, crisp flower, plainly lily of the valley: that is how Givaudan, the company that developed it, describes it. [1] The Spanish perfumer Arcadi Boix Camps says it spreads strongly and smells natural. [2]"
+   ],
+   "svg": "<svg version='1.1' baseProfile='full'\n              xmlns='http://www.w3.org/2000/svg'\n                      \n                      \n                  \n viewBox='0 0 300 220'>\n\n<path class='bond-0 atom-0 atom-1' d='M 213.5,52.5 L 234.3,85.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-1 atom-1 atom-2' d='M 234.3,85.9 L 215.8,120.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 215.8,120.6 L 236.7,154.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-2 atom-3' d='M 222.6,120.4 L 239.9,148.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-3 atom-4' d='M 236.7,154.0 L 276.0,152.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-4 atom-2 atom-5' d='M 215.8,120.6 L 176.5,122.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-5 atom-5 atom-6' d='M 176.5,122.0 L 155.7,88.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-6 atom-6 atom-7' d='M 155.7,88.6 L 116.4,90.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-7 atom-7 atom-8' d='M 116.4,90.0 L 95.5,56.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-8 atom-7 atom-9' d='M 116.4,90.0 L 97.9,124.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-9 atom-9 atom-10' d='M 97.9,124.8 L 58.6,126.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-10 atom-10 atom-11' d='M 58.6,126.1 L 43.8,153.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path d='M 233.3,84.2 L 234.3,85.9 L 233.4,87.6' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 235.6,152.3 L 236.7,154.0 L 238.7,153.9' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 178.5,121.9 L 176.5,122.0 L 175.5,120.3' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 156.7,90.3 L 155.7,88.6 L 153.7,88.7' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 98.8,123.0 L 97.9,124.8 L 95.9,124.8' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path d='M 60.5,126.1 L 58.6,126.1 L 57.8,127.5' style='fill:none;stroke:currentColor;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />\n<path class='atom-11' d='M 24.0 155.4\nL 25.5 155.4\nL 25.5 160.1\nL 31.2 160.1\nL 31.2 155.4\nL 32.7 155.4\nL 32.7 166.5\nL 31.2 166.5\nL 31.2 161.4\nL 25.5 161.4\nL 25.5 166.5\nL 24.0 166.5\nL 24.0 155.4\n' fill='currentColor'/>\n<path class='atom-11' d='M 35.0 160.9\nQ 35.0 158.2, 36.3 156.7\nQ 37.6 155.2, 40.1 155.2\nQ 42.6 155.2, 43.9 156.7\nQ 45.2 158.2, 45.2 160.9\nQ 45.2 163.6, 43.9 165.1\nQ 42.6 166.7, 40.1 166.7\nQ 37.7 166.7, 36.3 165.1\nQ 35.0 163.6, 35.0 160.9\nM 40.1 165.4\nQ 41.8 165.4, 42.7 164.3\nQ 43.7 163.1, 43.7 160.9\nQ 43.7 158.7, 42.7 157.6\nQ 41.8 156.5, 40.1 156.5\nQ 38.4 156.5, 37.5 157.6\nQ 36.6 158.7, 36.6 160.9\nQ 36.6 163.1, 37.5 164.3\nQ 38.4 165.4, 40.1 165.4\n' fill='currentColor'/>\n</svg>\n"
+  }
+ ],
+ "molnote": [
+  "الخشم يلقطه حتى لو ما فيه إلا 6 نانوجرام في لتر هوا، والنانوجرام جزء من مليار من الجرام. [1] وله شكلين قريبين من بعض، [1] والرسمة لواحد منها. [3]",
+  "A nose picks it up from just 6 nanograms in a litre of air; a nanogram is a billionth of a gram. [1] It has two closely similar forms, [1] and the drawing shows one of them. [3]"
+ ],
+ "price": null,
+ "safety": [
+  "الكلام هنا عن العطور ومستحضرات التجميل. ما لقينا المادة ممنوعة ولا مقيّدة في القوائم اللي قدرنا نفتحها، بس هذا مو ضمان إنها تناسب كل بشرة.\nبحثنا بالاسم وبالرقم 26330-65-4 في التعديل 51 من معايير IFRA، [4] وفي اللائحة الأوروبية 1223/2009، [5] وفي قوائم هيئة الغذاء والدواء السعودية ما عدا 3 صفحات ما انفتحت. [6]\nوفيه مراجعة علمية لسلامتها انشرت في 2010، قرينا ملخصها بس، والملخص ما يذكر النتيجة. [7]",
+  "These lines concern perfume and cosmetics. We did not find the material banned or restricted in the lists we could open, but that is no guarantee that it suits every skin.\nWe searched by name and by the number 26330-65-4 in the 51st Amendment of the IFRA Standards, [4] in EU Regulation 1223/2009, [5] and in the Saudi Food and Drug Authority lists, except for 3 pages that did not open. [6]\nA scientific review of its safety was published in 2010; we could read only the abstract, which does not state the result. [7]"
+ ]
+}
