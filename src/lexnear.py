@@ -5,10 +5,10 @@ Every entry gets at least MIN_IN links from other pages' lists. Usage: python3 s
 import re, os, sys, glob, json, collections, math, html
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
 LO, HI, MIN_IN, MAX_IN = 4, 6, 2, 12
-T = {'ar': dict(h='قريب منه', both='يجمعهم {}', has='جزيء {} موجود هنا', inn='جزيء موجود في {}', fam='نفس العائلة: {}', role='نفس المكان في العطر: {}', j='، ', a=' و', t1='مصطلح ثاني عن بناء العطر', t2='مصطلح ثاني عن أنواع العطور ولبسها'),
-     'en': dict(h='Related in the lexicon', both='Molecules in common: {}', both1='Molecule in common: {}', has='Contains: {}', inn='Molecule found in: {}', fam='Same family: {}', role='Same place in a perfume: {}', j=', ', a=', ', t1='Another term about how a perfume is built', t2='Another term about types of perfume and wearing them'),
-     'fr': dict(h='À voir aussi dans le lexique', both='Molécules en commun : {}', both1='Molécule en commun : {}', has='Contient : {}', inn='Molécule présente dans : {}', fam='Même famille : {}', role='Même place dans le parfum : {}', j=', ', a=', ', t1='Un autre terme sur la construction du parfum', t2='Un autre terme sur les types de parfums et la façon de les porter'),
-     'es': dict(h='Relacionados en el glosario', both='Moléculas en común: {}', both1='Molécula en común: {}', has='Contiene: {}', inn='Molécula presente en: {}', fam='Misma familia: {}', role='Mismo lugar en el perfume: {}', j=', ', a=', ', t1='Otro término sobre la construcción del perfume', t2='Otro término sobre los tipos de perfume y su uso')}
+T = {'ar': dict(h='قريب منه', both='يجمعهم {}', has='جزيء {} موجود هنا', inn='جزيء موجود في {}', fam='نفس العائلة: {}', role='نفس المكان في العطر: {}', j='، ', a=' و', t1='مصطلح ثاني عن بناء العطر', t2='مصطلح ثاني عن العطور ولبسها'),
+     'en': dict(h='Related in the lexicon', both='Molecules in common: {}', both1='Molecule in common: {}', has='Contains: {}', inn='Molecule found in: {}', fam='Same family: {}', role='Same place in a perfume: {}', j=', ', a=', ', t1='Another term about how a perfume is built', t2='Another term about perfumes and how they are worn'),
+     'fr': dict(h='À voir aussi dans le lexique', both='Molécules en commun : {}', both1='Molécule en commun : {}', has='Contient : {}', inn='Molécule présente dans : {}', fam='Même famille : {}', role='Même place dans le parfum : {}', j=', ', a=', ', t1='Un autre terme sur la construction du parfum', t2='Un autre terme sur les parfums et la façon de les porter'),
+     'es': dict(h='Relacionados en el glosario', both='Moléculas en común: {}', both1='Molécula en común: {}', has='Contiene: {}', inn='Molécula presente en: {}', fam='Misma familia: {}', role='Mismo lugar en el perfume: {}', j=', ', a=', ', t1='Otro término sobre la construcción del perfume', t2='Otro término sobre los perfumes y su uso')}
 TERMS = {'t1': ['notes', 'pyramid', 'accord', 'families', 'fougere', 'chypre'], 't2': ['mukhammaria', 'mukhallat', 'aging', 'sillage', 'concentration', 'niche']}
 # one molecule written in several ways
 ALIAS = {'transanethole': 'anethole', '18cineole': 'eucalyptol', 'betamyrcene': 'myrcene', 'alphathujone': 'thujone', 'delta3carene': '3carene', 'phenylethylalcohol': 'phenethylalcohol',
@@ -44,6 +44,7 @@ def body(i):  # entries the visitor already gets in "From Notat"
     m = re.search(r'<ul class="rel">.*?</ul>', ar[i], re.S)
     return set(re.findall(r'href="(?:\.\./lexicon/)?([\w-]+)"', m[0])) if m else set()
 have = {i: body(i) for i in ids}
+linked = collections.Counter(b for v in have.values() for b in v)
 def score(a, b):
     A, B = F[a], F[b]; s = 0
     c = set(mol[a]) & set(mol[b])
@@ -62,9 +63,9 @@ for n in range(HI):  # one choice per page per round, so no entry takes all the 
         if c: s, b = max(c, key=lambda x: (x[0], x[1])); pick[a].append(b); into[b] += 1
 for b in sorted(ing):  # an entry with too few links takes the place of the weakest choice on its nearest pages
     for s, a in S[b]:
-        if into[b] >= MIN_IN: break
+        if into[b] + linked[b] >= MIN_IN: break
         if b in pick[a] or b in have[a]: continue
-        w = [x for x in pick[a] if into[x] > MIN_IN and not set(mol[a]) & set(mol[x])]
+        w = [x for x in pick[a] if into[x] > MIN_IN and not (nat(a) != nat(x) and set(mol[a]) & set(mol[x]))]  # never the molecule's own page or a source of it
         if len(pick[a]) < HI: pick[a].append(b); into[b] += 1
         elif w: x = min(w, key=lambda x: (score(a, x), x)); pick[a][pick[a].index(x)] = b; into[x] -= 1; into[b] += 1
 for a in ing: pick[a].sort(key=lambda b: (-score(a, b), b))
@@ -111,6 +112,6 @@ for l in ('ar', 'en', 'fr', 'es'):
         if k < 0: print('lexnear: no place on', d + a); continue
         g = h[:k] + s + h[k:]
         if g != rd(f'{d}lexicon/{a}.html'): open(f'{R}/{d}lexicon/{a}.html', 'w', encoding='utf-8').write(g); done += 1
-few = [i for i in ids if len(pick[i]) < LO]; low = [i for i in ids if into[i] < MIN_IN]
+few = [i for i in ids if len(pick[i]) < LO]; low = [i for i in ids if into[i] + linked[i] < MIN_IN]
 print('lexnear', done, 'pages,', len(ids), 'entries; under', LO, 'links:', few, '; under', MIN_IN, 'incoming:', low)
 if '--dump' in sys.argv: json.dump({'pick': pick, 'into': into, 'shared': {a: {b: sorted(set(mol[a]) & set(mol[b])) for b in pick[a]} for a in ing}}, open('/tmp/near.json', 'w'))
