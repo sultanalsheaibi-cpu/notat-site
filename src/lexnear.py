@@ -5,16 +5,29 @@ Every entry gets at least MIN_IN links from other pages' lists. Usage: python3 s
 import re, os, sys, glob, json, collections, math, html
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
 LO, HI, MIN_IN, MAX_IN = 4, 6, 2, 12
-T = {'ar': dict(h='قريب منه', both='يجمعهم {}', has='جزيء {} موجود هنا', inn='جزيء موجود في {}', fam='نفس العائلة: {}', role='نفس المكان في العطر: {}', j='، ', a=' و', t1='مصطلح ثاني عن بناء العطر', t2='مصطلح ثاني عن العطور ولبسها'),
-     'en': dict(h='Related in the lexicon', both='Molecules in common: {}', both1='Molecule in common: {}', has='Contains: {}', inn='Molecule found in: {}', fam='Same family: {}', role='Same place in a perfume: {}', j=', ', a=', ', t1='Another term about how a perfume is built', t2='Another term about perfumes and how they are worn'),
-     'fr': dict(h='À voir aussi dans le lexique', both='Molécules en commun : {}', both1='Molécule en commun : {}', has='Contient : {}', inn='Molécule présente dans : {}', fam='Même famille : {}', role='Même place dans le parfum : {}', j=', ', a=', ', t1='Un autre terme sur la construction du parfum', t2='Un autre terme sur les parfums et la façon de les porter'),
-     'es': dict(h='Relacionados en el glosario', both='Moléculas en común: {}', both1='Molécula en común: {}', has='Contiene: {}', inn='Molécula presente en: {}', fam='Misma familia: {}', role='Mismo lugar en el perfume: {}', j=', ', a=', ', t1='Otro término sobre la construcción del perfume', t2='Otro término sobre los perfumes y su uso')}
+T = {'ar': dict(h='قريب منه', both='يجمعهم {}', has='جزيء {} موجود هنا', inn='جزيء موجود في {}', fam='نفس العائلة: {}', role='نفس المكان في العطر: {}', j='، ', a=' و', t1='مصطلح ثاني عن بناء العطر', t2='مصطلح ثاني عن العطور'),
+     'en': dict(h='Related in the lexicon', both='Molecules in common: {}', both1='Molecule in common: {}', has='Contains: {}', inn='Molecule found in: {}', fam='Same family: {}', fam2='Same families: {}', role='Same notes: {}', j=', ', a=', ', t1='Another term about how a perfume is built', t2='Another perfume term'),
+     'fr': dict(h='À voir aussi dans le lexique', both='Molécules en commun : {}', both1='Molécule en commun : {}', has='Contient : {}', inn='Molécule présente dans : {}', fam='Même famille : {}', fam2='Mêmes familles : {}', role='Même place dans le parfum : {}', j=', ', a=', ', t1='Un autre terme sur la construction du parfum', t2='Un autre terme de parfumerie'),
+     'es': dict(h='Relacionados en el glosario', both='Moléculas en común: {}', both1='Molécula en común: {}', has='Contiene: {}', inn='Molécula presente en: {}', fam='Misma familia: {}', fam2='Mismas familias: {}', role='Mismo lugar en el perfume: {}', j=', ', a=', ', t1='Otro término sobre la construcción del perfume', t2='Otro término de perfumería')}
 TERMS = {'t1': ['notes', 'pyramid', 'accord', 'families', 'fougere', 'chypre'], 't2': ['mukhammaria', 'mukhallat', 'aging', 'sillage', 'concentration', 'niche']}
 # one molecule written in several ways
 ALIAS = {'transanethole': 'anethole', '18cineole': 'eucalyptol', 'betamyrcene': 'myrcene', 'alphathujone': 'thujone', 'delta3carene': '3carene', 'phenylethylalcohol': 'phenethylalcohol',
          'mintcarvone': 'carvone', 'carawaycarvone': 'carvone', 'pentadecanolide': 'exaltolide', 'methylbetaorcinolcarboxylate': 'evernyl'}
 # listed on the page, but the page itself says it is hardly there, comes from burning, or comes from another part; and ambrettolide, where the two pages draw two isomers
-SKIP = {('ho-wood', 'camphor'), ('oud', 'benzaldehyde'), ('pine', 'vanillin'), ('ambrette', 'ambrettolide')}
+SKIP = {('ho-wood', 'camphor'), ('oud', 'benzaldehyde'), ('pine', 'vanillin'), ('ambrette', 'ambrettolide'),
+        ('honey', 'phenylacetaldehyde'),  # smelled in mead, not in honey
+        ('yarrow', 'chamazulene'),  # measured in its relatives
+        ('carnation', 'isoeugenol'),  # not in the absolute
+        ('vanilla', 'guaiacol')}  # true, but it only led to tars
+MIRROR = {'spearmint': {'caraway', 'dill', 'palo-santo'}}  # the other form of carvone, with another smell
+# names as they stand inside a sentence; the rest come from the pages
+NAME = {'ar': {'methylisoeugenol': 'ميثيل أيزوأوجينول', 'betaionone': 'بيتا أيونون'},
+        'en': {'thujone': 'thujone', 'zalphasantalol': 'alpha-santalol', 'alphasantalol': 'alpha-santalol'},
+        'fr': {'thujone': 'thuyone', 'alphasantalol': 'alpha-santalol'},
+        'es': {'thujone': 'tuyona', 'alphasantalol': 'alfa-santalol', 'betahimachalene': 'beta-himacaleno', 'patchoulol': 'pachulol'}}
+FEM = {'fr': {'fruité': 'fruitée', 'floral': 'florale', 'vert': 'verte', 'herbacé': 'herbacée', 'épicé': 'épicée', 'boisé': 'boisée', 'terreux': 'terreuse', 'balsamique, résineux': 'balsamique', 'sucré': 'sucrée', 'fumé': 'fumée', 'animal': 'animale', 'marin': 'marine', 'musqué': 'musquée'},
+       'es': {'cítrico': 'cítrica', 'afrutado': 'afrutada', 'especiado': 'especiada', 'amaderado': 'amaderada', 'terroso': 'terrosa', 'balsámico, resinoso': 'balsámica', 'dulce': 'dulce', 'ahumado': 'ahumada', 'marino': 'marina', 'almizclado': 'almizclada'},
+       'en': {'balsamic, resinous': 'balsamic'}}
 def key(n):
     k = re.sub(r'\(.*?\)', '', n.lower())
     for a, b in (('α', 'alpha'), ('β', 'beta'), ('γ', 'gamma'), ('δ', 'delta')): k = k.replace(a, b)
@@ -41,6 +54,8 @@ for i in ing:
 df = collections.Counter(k for i in ing for k in mol[i])
 OLD = re.compile(r'<!--near-->.*?<!--/near-->', re.S)
 ar = {i: OLD.sub('', rd(f'lexicon/{i}.html')) for i in ids}
+def common(a, b):
+    return set() if b in MIRROR.get(a, ()) or a in MIRROR.get(b, ()) else set(mol[a]) & set(mol[b])
 def body(i):  # entries the visitor already gets in "From Notat"
     m = re.search(r'<ul class="rel">.*?</ul>', ar[i], re.S)
     return set(re.findall(r'href="(?:\.\./lexicon/)?([\w-]+)"', m[0])) if m else set()
@@ -48,10 +63,10 @@ have = {i: body(i) for i in ids}
 linked = collections.Counter(b for v in have.values() for b in v)
 def score(a, b):
     A, B = F[a], F[b]; s = 0
-    c = set(mol[a]) & set(mol[b])
+    c = common(a, b)
     if c: s += 10 + sum(6 * math.log(len(ing) / df[k]) / (1 + .25 * (mol[a][k] + mol[b][k])) for k in c) / 3
     fa, fb = set(A['fam']), set(B['fam']); f = len(fa & fb) / max(1, len(fa | fb)); r = len(set(A['role']) & set(B['role'])) / max(1, len(set(A['role']) | set(B['role'])))
-    if fa & fb: s += 4 * f + 1.5 * r + (.5 if A['kind'] == B['kind'] else 0) + (.5 if A['fam'][:1] == B['fam'][:1] else 0)
+    if fa & fb: s += 4 * f + 1.5 * r + (.5 if A['kind'] == B['kind'] else 0) + (2.5 if A['fam'][:1] == B['fam'][:1] else 0)
     return s
 S = {a: sorted(((score(a, b), b) for b in ing if b != a and b not in have[a]), key=lambda x: (-x[0], x[1])) for a in ing}
 S = {a: [(s, b) for s, b in v if s > 0] for a, v in S.items()}
@@ -66,7 +81,7 @@ for b in sorted(ing):  # an entry with too few links takes the place of the weak
     for s, a in S[b]:
         if into[b] + linked[b] >= MIN_IN: break
         if b in pick[a] or b in have[a]: continue
-        w = [x for x in pick[a] if into[x] > MIN_IN and not (nat(a) != nat(x) and set(mol[a]) & set(mol[x]))]  # never the molecule's own page or a source of it
+        w = [x for x in pick[a] if into[x] > MIN_IN and not (nat(a) != nat(x) and common(a, x))]  # never the molecule's own page or a source of it
         if len(pick[a]) < HI: pick[a].append(b); into[b] += 1
         elif w: x = min(w, key=lambda x: (score(a, x), x)); pick[a][pick[a].index(x)] = b; into[x] -= 1; into[b] += 1
 for a in ing: pick[a].sort(key=lambda b: (-score(a, b), b))
@@ -89,10 +104,15 @@ for l in ('ar', 'en', 'fr', 'es'):
         ms = json.loads(rd(f)).get('mols') or []; c = re.findall(r'<figcaption><b>(.*?)</b><i dir="ltr"', P[i], re.S)
         if len(c) == len(ms):
             for m, x in zip(ms, c): mn[key(m['n'][1])][bare(x)] += 1
-    def nm(k): return bare(name[page[k]]) if k in page else max(mn[k].items(), key=lambda x: (x[1], x[0]))[0]  # one spelling per molecule
+    def nm(k):  # one spelling per molecule
+        if k in NAME[l]: return NAME[l][k]
+        x = bare(name[page[k]]) if k in page else max(mn[k].items(), key=lambda x: (x[1], x[0]))[0]
+        if l == 'ar' or x in ('Evernyl', 'Furaneol', 'Furanéol'): return x
+        for g, v in (('α', ('alpha', 'alfa')), ('β', ('bêta' if l == 'fr' else 'beta',) * 2), ('δ', ('delta',) * 2)): x = x.replace(g, v[l == 'es'])
+        x = re.sub(r'^\(Z\)-', '', x); return re.sub(r'(?<=-)[A-Z](?=[a-zéè]{3})', lambda m: m[0].lower(), x[0].lower() + x[1:])
     def why(a, b):
         if a in term: return t[term[b]]
-        c = sorted(set(mol[a]) & set(mol[b]), key=lambda k: (mol[a][k] + mol[b][k], k))[:2]
+        c = sorted(common(a, b), key=lambda k: (mol[a][k] + mol[b][k], k))[:2]
         if c:
             if any(page.get(k) == b for k in c) and nat(a): return t['inn'].format(name[a])
             if any(page.get(k) == a for k in c) and nat(b): return t['has'].format(nm(c[0]))
@@ -100,7 +120,7 @@ for l in ('ar', 'en', 'fr', 'es'):
         f = [x for x in F[a]['fam'] if x in F[b]['fam']][:2]; r = [x for x in F[a]['role'] if x in F[b]['role']]
         low = (lambda x: x) if l == 'ar' else str.lower
         rl = lambda x: re.sub(r'^(note de |nota de )| note$', '', low(lab['r', x]))
-        s = t['fam'].format(t['a'].join(low(lab['f', x]) for x in f))
+        f = [FEM.get(l, {}).get(low(lab['f', x]), low(lab['f', x])) for x in f]; s = (t.get('fam2', t['fam']) if len(f) > 1 else t['fam']).format(t['a'].join(f))
         return s + ('<br>' + t['role'].format(t['a'].join(rl(x) for x in r)) if r else '')
     for a in ids:
         h = P[a]; px = re.search(r'src="((?:\.\./)+)assets/lex/', h)
@@ -116,4 +136,4 @@ for l in ('ar', 'en', 'fr', 'es'):
         if g != rd(f'{d}lexicon/{a}.html'): open(f'{R}/{d}lexicon/{a}.html', 'w', encoding='utf-8').write(g); done += 1
 few = [i for i in ids if len(pick[i]) < LO]; low = [i for i in ids if into[i] + linked[i] < MIN_IN]
 print('lexnear', done, 'pages,', len(ids), 'entries; under', LO, 'links:', few, '; under', MIN_IN, 'incoming:', low)
-if '--dump' in sys.argv: json.dump({'pick': pick, 'into': into, 'shared': {a: {b: sorted(set(mol[a]) & set(mol[b])) for b in pick[a]} for a in ing}}, open('/tmp/near.json', 'w'))
+if '--dump' in sys.argv: json.dump({'pick': pick, 'into': into, 'shared': {a: {b: sorted(common(a, b)) for b in pick[a]} for a in ing}}, open('/tmp/near.json', 'w'))
